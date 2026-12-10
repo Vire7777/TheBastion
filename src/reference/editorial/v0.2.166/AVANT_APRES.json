@@ -1,0 +1,590 @@
+[
+  {
+    "language": "fr",
+    "key": "drugs.event.drug_infirmary_leak.scene",
+    "before": "{name} recompte à mi-voix les fioles d'eau de mycélium de l'infirmerie, entre deux patients. L'une d'elles ne rejoint pas la caisse : roulée dans un tissu taché, elle glisse dans une poche. Le comptage reprend comme si de rien n'était. Vous êtes à deux pas, et vous avez tout vu.",
+    "after": "Entre deux patients, {name} aligne les fioles d'eau de mycélium sur une tablette. Une infirmière réclame du linge propre depuis l'autre pièce. Personne ne répond.\n\n— J'arrive ! répond-on depuis la tablette, sans bouger.\n\nLe dernier flacon passe dans un chiffon taché puis dans une poche. Le compte reprend à voix haute, à partir du chiffre précédent.\n\n— Tu en as oublié une, dites-vous.\n\nLa personne se retourne si vite qu'une fiole manque de tomber. Une main la rattrape.\n\n— Une quoi ?\n\nVous regardez la poche. Elle suit votre regard, puis pose très doucement la fiole sauvée sur la tablette.\n\n— Il y a du monde derrière. Tu peux me laisser finir ?",
+    "path": "src/javascript/52-drugs/01-drugs-copy-fr.js"
+  },
+  {
+    "language": "fr",
+    "key": "drugs.event.drug_infirmary_leak.result.ask",
+    "before": "{name} hésite, puis répond à mi-voix. « Certaines doses ne passent pas par le registre. Si tu en as besoin, viens me voir après le service. »",
+    "after": "— Elle va où, cette fiole ?\n\n{name} tire le chiffon de sa poche, sans sortir le verre.\n\n— T'es venu vérifier les soins ou faire la police des poches ?\n\nVous ne partez pas. Dans la pièce voisine, on réclame encore du linge.\n\n— Écoute. Il y a des gens qui ne veulent pas donner leur nom pour une dose. D'autres qui en paieraient une au prix fort. Je ne te dis pas que c'est bien. Je te dis que ça existe.\n\n— Et toi, tu fais quoi ?\n\nElle replie le chiffon.\n\n— Si tu veux parler d'une fiole, après le service. Pas devant les malades.\n\nVous savez maintenant à qui poser la question. Vous ne savez toujours pas qui recevra cette dose.",
+    "path": "src/javascript/52-drugs/01-drugs-copy-fr.js"
+  },
+  {
+    "language": "fr",
+    "key": "drugs.event.drug_infirmary_leak.result.report",
+    "before": "On note votre signalement, puis on recompte les fioles. Le comptage s’arrête un instant ; on vérifie le fond de la caisse.",
+    "after": "Vous faites votre signalement à la personne qui tient le registre.\n\n— Une fiole dans sa poche ?\n\n— Dans un chiffon.\n\n— Bon. Attends là.\n\nLe registre est rouvert, puis on recompte les fioles. La personne reste près de la porte, sans intervenir.\n\n— Il en manque une, dit enfin la personne au registre.\n\n— C'est ce que je vous disais.\n\n— J'ai entendu. Je vérifie, c'est tout.\n\nDans l'autre pièce, un malade appelle. Personne ne quitte encore la tablette. Vous avez signalé la disparition, sans savoir ce qu'il adviendra de la fiole.",
+    "path": "src/javascript/52-drugs/01-drugs-copy-fr.js"
+  },
+  {
+    "language": "fr",
+    "key": "drugs.event.drug_infirmary_leak.result.ignore",
+    "before": "Vous regardez ailleurs. Le tissu et la fiole disparaissent ; le compte est refermé. Vous ne savez pas à qui cette dose est destinée.",
+    "after": "Vous ne dites rien. La personne vous regarde une seconde, comme pour vérifier que vous avez bien vu, puis se remet au compte.\n\n— Six... sept... huit.\n\nLa fiole enveloppée reste dans la poche. Une aide entre, demande où est passé le linge propre ; La personne lui indique une étagère sans lever la tête.\n\nVous sortez avant la fin du comptage. Vous ignorez pour qui la dose a été prise, et si quelqu'un la cherchera plus tard.",
+    "path": "src/javascript/52-drugs/01-drugs-copy-fr.js"
+  },
+  {
+    "language": "en",
+    "key": "drugs.event.drug_infirmary_leak.scene",
+    "before": "Between patients, {name} counts the infirmary's mycelium-water vials under their breath. One of them never makes it back to the crate: rolled in a stained cloth, it slides into a pocket. The counting carries on as if nothing happened. You're two steps away, and you saw all of it.",
+    "after": "Between patients, {name} lines up the vials of mycelium water on a shelf. A nurse calls for clean linen from the next room. No one answers.\n\n\"Coming!\" comes the answer, without anyone moving.\n\nThe last vial goes into a stained cloth, then into a pocket. The counting resumes aloud, starting with the previous number.\n\n\"You missed one,\" you say.\n\nThe worker turns so sharply that another vial nearly falls. A hand catches it.\n\n\"Missed what?\"\n\nYou look at the pocket. They follow your eyes and place the rescued vial very gently on the shelf.\n\n\"There are people waiting back there,\" comes the reply. \"Can you let me finish?\"",
+    "path": "src/javascript/52-drugs/00-drugs-copy-en.js"
+  },
+  {
+    "language": "en",
+    "key": "drugs.event.drug_infirmary_leak.result.ask",
+    "before": "{name} hesitates, then answers quietly. \"Some doses never go in the register. If you need one, come and see me after my shift.\"",
+    "after": "\"Where's that vial going?\"\n\n{name} pulls the cloth partway from a pocket, keeping the glass hidden.\n\n\"Did you come to check on patients, or to inspect everybody's pockets?\"\n\nYou stay where you are. Someone in the next room asks for linen again.\n\n\"Listen. Some people won't put their names down for a dose. Others would pay dearly for one. I'm not telling you it's right. I'm telling you it happens.\"\n\n\"And what are you doing?\"\n\nThey fold the cloth back in.\n\n\"If you want to talk about a vial, after my shift. Not in front of the sick.\"\n\nYou now know whom to ask. You still don't know who will receive that dose.",
+    "path": "src/javascript/52-drugs/00-drugs-copy-en.js"
+  },
+  {
+    "language": "en",
+    "key": "drugs.event.drug_infirmary_leak.result.report",
+    "before": "Your report is written down, then the vials are counted again. The counting pauses; someone checks the bottom of the crate.",
+    "after": "You tell the person keeping the register what you saw.\n\n\"A vial in a pocket?\"\n\n\"Wrapped in cloth.\"\n\n\"All right. Wait there.\"\n\nThe register is opened again, and the vials are counted. The worker stands near the door without interrupting.\n\n\"One is missing,\" the clerk finally says.\n\n\"That's what I told you.\"\n\n\"I heard you. I'm checking.\"\n\nA patient calls from the next room. No one has left the shelf yet. You've reported the missing vial without knowing what will become of it.",
+    "path": "src/javascript/52-drugs/00-drugs-copy-en.js"
+  },
+  {
+    "language": "en",
+    "key": "drugs.event.drug_infirmary_leak.result.ignore",
+    "before": "You look away. The cloth and vial disappear; the account is closed. You don't know who the dose is meant for.",
+    "after": "You say nothing. The worker glances at you, as though checking whether you really saw, then returns to the count.\n\n\"Six... seven... eight.\"\n\nThe wrapped vial stays in the pocket. An orderly comes in asking for clean linen; The worker points to a shelf without looking up.\n\nYou leave before the count ends. You don't know whom the dose was taken for, or whether anyone will come looking for it.",
+    "path": "src/javascript/52-drugs/00-drugs-copy-en.js"
+  },
+  {
+    "language": "es",
+    "key": "drugs.event.drug_infirmary_leak.scene",
+    "before": "Entre dos pacientes, {name} cuenta a media voz los frascos de agua de micelio de la enfermería. Uno no vuelve a la caja: envuelto en un paño manchado, se desliza en un bolsillo. El recuento sigue como si nada. Estás a dos pasos, y lo has visto todo.",
+    "after": "Entre un paciente y otro, {name} alinea los frascos de agua de micelio en una repisa. Desde la habitación contigua, una enfermera pide ropa limpia. Nadie contesta.\n\n— ¡Ya voy! —responden desde la repisa, sin moverse.\n\nEl último frasco desaparece en un trapo manchado y luego en un bolsillo. La cuenta continúa en voz alta, empezando por el número anterior.\n\n— Te has saltado uno —dices.\n\nLa persona se vuelve tan deprisa que casi tira otro frasco. Una mano lo sujeta.\n\n— ¿Uno de qué?\n\nMiras el bolsillo. Sigue tu mirada y deja con muchísimo cuidado el frasco salvado sobre la repisa.\n\n— Hay gente esperando ahí detrás. ¿Me dejas terminar?",
+    "path": "src/javascript/52-drugs/02-drugs-copy-es.js"
+  },
+  {
+    "language": "es",
+    "key": "drugs.event.drug_infirmary_leak.result.ask",
+    "before": "{name} vacila y luego responde en voz baja. «Algunas dosis no pasan por el registro. Si necesitas una, ven a verme después del turno.»",
+    "after": "— ¿Adónde va ese frasco?\n\n{name} saca un poco el trapo del bolsillo, pero no deja ver el vidrio.\n\n— ¿Has venido a ver a los enfermos o a revisar bolsillos?\n\nNo te mueves. Desde la habitación de al lado vuelven a pedir ropa limpia.\n\n— Escucha. Hay gente que no quiere dar su nombre para recibir una dosis. Y otros pagarían mucho por una. No digo que esté bien. Digo que pasa.\n\n— ¿Y tú qué haces?\n\nVuelve a guardar el trapo.\n\n— Si quieres hablar de un frasco, después de mi turno. No delante de los enfermos.\n\nAhora sabes a quién preguntar. Sigues sin saber quién recibirá esa dosis.",
+    "path": "src/javascript/52-drugs/02-drugs-copy-es.js"
+  },
+  {
+    "language": "es",
+    "key": "drugs.event.drug_infirmary_leak.result.report",
+    "before": "Anotan lo que has visto y vuelven a contar los frascos. El recuento se interrumpe un momento; revisan el fondo de la caja.",
+    "after": "Informas de lo que has visto a la persona que lleva el registro.\n\n— ¿Un frasco en el bolsillo?\n\n— Envuelto en un trapo.\n\n— Bien. Espera aquí.\n\nAbren el registro y vuelven a contar los frascos. Esa persona permanece cerca de la puerta sin intervenir.\n\n— Falta uno —dice por fin quien lleva el registro.\n\n— Eso os estaba diciendo.\n\n— Te he oído. Solo lo estoy comprobando.\n\nUn enfermo llama desde la habitación contigua. Nadie se ha alejado aún de la repisa. Has informado de la desaparición, sin saber qué ocurrirá con el frasco.",
+    "path": "src/javascript/52-drugs/02-drugs-copy-es.js"
+  },
+  {
+    "language": "es",
+    "key": "drugs.event.drug_infirmary_leak.result.ignore",
+    "before": "Miras hacia otro lado. Desaparecen el paño y el frasco; se cierra el recuento. No sabes para quién es esa dosis.",
+    "after": "No dices nada. Esa persona te mira un instante, como para comprobar que de verdad lo has visto, y vuelve a contar.\n\n— Seis... siete... ocho.\n\nEl frasco envuelto sigue en el bolsillo. Entra un auxiliar buscando ropa limpia; Esa persona señala una estantería sin levantar la cabeza.\n\nTe marchas antes de que termine el recuento. No sabes para quién era la dosis ni si alguien la echará en falta.",
+    "path": "src/javascript/52-drugs/02-drugs-copy-es.js"
+  },
+  {
+    "language": "hu",
+    "key": "drugs.event.drug_infirmary_leak.scene",
+    "before": "Két beteg között {name} halkan számolja a gyengélkedő micéliumvizes fioláit. Az egyik nem kerül vissza a ládába: foltos rongyba tekerve egy zsebbe csúszik. A számolás folytatódik, mintha mi sem történt volna. Két lépésre állsz, és mindent láttál.",
+    "after": "Két beteg között {name} sorba rakja a micéliumvizes fiolákat egy polcon. A szomszéd szobából egy ápoló tiszta vásznat kér. Senki sem válaszol.\n\n– Megyek! – hangzik a válasz, de senki sem mozdul.\n\nAz utolsó fiola egy foltos rongyba, onnan pedig egy zsebbe kerül. Hangosan folytatódik a számolás, az előző számnál kezdve.\n\n– Egyet kihagytál – mondod.\n\nOlyan hirtelen fordul meg, hogy egy másik fiola majdnem leesik. Az utolsó pillanatban elkapja.\n\n– Mit hagytam ki?\n\nA zsebre nézel. Követi a tekinteted, aztán nagyon óvatosan visszateszi a megmentett fiolát a polcra.\n\n– Betegek várnak odabent. Hagynád, hogy befejezzem?",
+    "path": "src/javascript/52-drugs/03-drugs-copy-hu.js"
+  },
+  {
+    "language": "hu",
+    "key": "drugs.event.drug_infirmary_leak.result.ask",
+    "before": "{name} habozik, aztán halkan válaszol. „Néhány adag nem kerül be a nyilvántartásba. Ha kell egy, keress meg a műszak után.”",
+    "after": "– Hová viszed azt a fiolát?\n\n{name} kicsit kihúzza a rongyot a zsebéből, de az üveget nem mutatja meg.\n\n– A betegeket jöttél ellenőrizni, vagy mindenki zsebében kutatni?\n\nNem mozdulsz. A másik szobából megint tiszta vásznat kérnek.\n\n– Figyelj. Van, aki nem akarja a nevét adni egy adagért. Mások sokat fizetnének érte. Nem mondom, hogy helyes. Azt mondom, hogy így van.\n\n– És te mit csinálsz?\n\nVisszahajtja a rongyot.\n\n– Ha egy fioláról akarsz beszélni, műszak után. Ne a betegek előtt.\n\nMost már tudod, kitől kérdezhetsz. Azt továbbra sem, hogy ki kapja meg az adagot.",
+    "path": "src/javascript/52-drugs/03-drugs-copy-hu.js"
+  },
+  {
+    "language": "hu",
+    "key": "drugs.event.drug_infirmary_leak.result.report",
+    "before": "Felírják, amit láttál, majd újraszámolják a fiolákat. Egy pillanatra megáll a számolás; megnézik a láda alját.",
+    "after": "Elmondod a történteket annak, aki a nyilvántartást vezeti.\n\n– Fiola a zsebében?\n\n– Rongyba csavarva.\n\n– Rendben. Várj itt.\n\nÚjra kinyitják a nyilvántartást, és megszámolják a fiolákat. Az ott dolgozo az ajtó mellett áll, nem szól közbe.\n\n– Egy hiányzik – mondja végül a nyilvántartó.\n\n– Éppen ezt mondtam.\n\n– Hallottam. Csak ellenőrzöm.\n\nA szomszéd szobából egy beteg kiált. Még senki sem mozdult el a polctól. Jelentetted a hiányt, de nem tudod, mi lesz a fiolával.",
+    "path": "src/javascript/52-drugs/03-drugs-copy-hu.js"
+  },
+  {
+    "language": "hu",
+    "key": "drugs.event.drug_infirmary_leak.result.ignore",
+    "before": "Félrenézel. A rongy és a fiola eltűnik, a számadást lezárják. Nem tudod, kinek szánják az adagot.",
+    "after": "Nem szólsz. Az ott dolgozo egy pillantást vet rád, mintha azt nézné, valóban láttad-e, majd újra számolni kezd.\n\n– Hat... hét... nyolc.\n\nA rongyba tekert fiola a zsebben marad. Egy segítő tiszta vásznat keresve lép be; Az ott dolgozo fel sem nézve a polcra mutat.\n\nMég a számolás vége előtt távozol. Nem tudod, kinek szánták az adagot, és később keresni fogja-e valaki.",
+    "path": "src/javascript/52-drugs/03-drugs-copy-hu.js"
+  },
+  {
+    "language": "fr",
+    "key": "public040.worksite.scene",
+    "before": "Une toile de récupération, des attaches tordues et quelques outils encombrent le devant de l'atelier. Parmi les {count} personnes réunies, quelqu'un tient l'auvent pendant qu'une autre voix proteste : « De travers. Tu le mets de travers. » La toile redescend un peu. « Alors viens tenir ce côté. » On se décale pour laisser passer.",
+    "after": "Outside the workshop, a salvaged canvas hangs from three bent fasteners. Among the {count} people gathered, a worker holds the awning up with both arms while a neighbour judges the angle.\n\n\"Further left.\"\n\"I am left.\"\n\"The other left.\"\n\nThe worker swears. The woman who brought the fasteners gathers them under her apron.\n\n\"If you're going to break them, I'll take them back.\"\n\"Nobody's broken anything!\"\n\nThe canvas slips. Three people rush to catch it and, for a few seconds, everybody pulls in a different direction. They came to fix the same awning. They still have to agree how to hold it.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "fr",
+    "key": "public040.worksite.result.witnessed",
+    "before": "La toile reste en place quand on retire les mains. « Attends, faut voir si ça tire de l'autre côté. » Quelqu'un retourne vérifier les attaches.",
+    "after": "The awning stays up when everyone lets go. A boy starts to applaud; his neighbour stops him with one hand.\n\n\"Not yet. Look at that corner.\"\n\nThat corner holds too. Only then does someone laugh. The worker who's been corrected for an hour sits on the ground without letting go of his hammer.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "fr",
+    "key": "public040.worksite.result.left",
+    "before": "Vous vous éloignez en contournant les outils. Derrière vous, on cherche encore comment faire tenir la toile.",
+    "after": "You step around the tools and leave. Behind you, the neighbour asks them to measure again.\n\n\"Can't you just say it's fine?\"\n\"When it's fine, I will.\"\n\nThe argument carries on without you, and so does the repair.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "fr",
+    "key": "public040.worksite.result.join_success",
+    "before": "Vous redressez deux attaches tordues et la toile tient enfin en place. Les autres peuvent continuer.",
+    "after": "You straighten two fasteners and show how to secure them without pulling the canvas crooked. The worker holding it up lets you finish, then tries to let go.\n\n\"Will it hold?\"\n\"Let go and see.\"\n\nHe lets go. Nothing falls.\n\n\"Right. Anyone want to tell me why we didn't do that an hour ago?\"\n\nThe neighbour opens her mouth. Everyone begs her at once not to answer. Then they get back to work.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "fr",
+    "key": "public040.worksite.result.join_failure",
+    "before": "Vous serrez la mauvaise attache et tout est à refaire. Quelqu'un vous reprend l'outil, sans méchanceté, mais sans attendre.",
+    "after": "You tighten the one fastener that was meant to stay loose. The canvas folds over the worker's arms.\n\n\"Wait! Stop!\"\n\nYou loosen it, too late. The whole arrangement must be redone. The woman with the fasteners takes the tool from you.\n\n\"Here. Hold this end instead. At least then I'll know what your hands are doing.\"\n\nShe doesn't send you away, but she doesn't return the hammer either.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "fr",
+    "key": "public040.worksite.result.oppose_success",
+    "before": "Vous proposez de fixer un côté avant de tirer sur l'autre. On essaie ; la toile cesse d'échapper aux mains. « On allait le faire », marmonne quelqu'un.",
+    "after": "You suggest fixing the short edge first, then stretching the canvas instead of pulling from every side. The neighbour objects.\n\n\"We tried that already.\"\n\"No,\" says the worker, \"we talked about trying it.\"\n\nHe places a fastener where you point. The edge stops slipping.\n\n\"There,\" says the woman with the tools. \"Now slowly. I'd like to keep what scrap iron I've got left.\"\n\nThey adopt your method, though the argument doesn't end.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "fr",
+    "key": "public040.worksite.result.oppose_failure",
+    "before": "Les ouvriers rejettent votre proposition et continuent à leur façon.",
+    "after": "You explain that fixing one edge first would save fasteners. The worker interrupts you.\n\n\"Could you hold this instead of telling me how I ought to hold it?\"\n\nThe neighbour comes to your defence, then starts disputing your figures. Two minutes later they're back to their original arrangement, and no one has been persuaded.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "en",
+    "key": "public040.worksite.scene",
+    "before": "Salvaged canvas, bent fixings and a few tools clutter the front of the workshop. Among the {count} people gathered, someone holds up the awning while another voice protests, \"Crooked. You're putting it up crooked.\" The canvas sags a little. \"Then come and hold this side.\" People move to make room.",
+    "after": "Outside the workshop, a salvaged canvas hangs from three bent fasteners. Among the {count} people gathered, a worker holds the awning up with both arms while a neighbour judges the angle.\n\n\"Further left.\"\n\"I am left.\"\n\"The other left.\"\n\nThe worker swears. The woman who brought the fasteners gathers them under her apron.\n\n\"If you're going to break them, I'll take them back.\"\n\"Nobody's broken anything!\"\n\nThe canvas slips. Three people rush to catch it and, for a few seconds, everybody pulls in a different direction. They came to fix the same awning. They still have to agree how to hold it.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "en",
+    "key": "public040.worksite.result.witnessed",
+    "before": "When they let go, the canvas stays in place. \"Wait. We need to see if it's pulling on the other side.\" Someone goes back to check the fixings.",
+    "after": "The awning stays up when everyone lets go. A boy starts to applaud; his neighbour stops him with one hand.\n\n\"Not yet. Look at that corner.\"\n\nThat corner holds too. Only then does someone laugh. The worker who's been corrected for an hour sits on the ground without letting go of his hammer.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "en",
+    "key": "public040.worksite.result.left",
+    "before": "You step around the tools and walk away. Behind you, they are still working out how to secure the canvas.",
+    "after": "You step around the tools and leave. Behind you, the neighbour asks them to measure again.\n\n\"Can't you just say it's fine?\"\n\"When it's fine, I will.\"\n\nThe argument carries on without you, and so does the repair.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "en",
+    "key": "public040.worksite.result.join_success",
+    "before": "You straighten two bent fixings and the canvas finally stays put. The others can carry on.",
+    "after": "You straighten two fasteners and show how to secure them without pulling the canvas crooked. The worker holding it up lets you finish, then tries to let go.\n\n\"Will it hold?\"\n\"Let go and see.\"\n\nHe lets go. Nothing falls.\n\n\"Right. Anyone want to tell me why we didn't do that an hour ago?\"\n\nThe neighbour opens her mouth. Everyone begs her at once not to answer. Then they get back to work.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "en",
+    "key": "public040.worksite.result.join_failure",
+    "before": "You tighten the wrong fixing and it all has to be redone. Someone takes the tool out of your hands, not unkindly, but without waiting.",
+    "after": "You tighten the one fastener that was meant to stay loose. The canvas folds over the worker's arms.\n\n\"Wait! Stop!\"\n\nYou loosen it, too late. The whole arrangement must be redone. The woman with the fasteners takes the tool from you.\n\n\"Here. Hold this end instead. At least then I'll know what your hands are doing.\"\n\nShe doesn't send you away, but she doesn't return the hammer either.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "en",
+    "key": "public040.worksite.result.oppose_success",
+    "before": "You suggest fastening one side before pulling on the other. They try it; the canvas stops slipping out of their hands. \"We were going to do that,\" someone mutters.",
+    "after": "You suggest fixing the short edge first, then stretching the canvas instead of pulling from every side. The neighbour objects.\n\n\"We tried that already.\"\n\"No,\" says the worker, \"we talked about trying it.\"\n\nHe places a fastener where you point. The edge stops slipping.\n\n\"There,\" says the woman with the tools. \"Now slowly. I'd like to keep what scrap iron I've got left.\"\n\nThey adopt your method, though the argument doesn't end.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "en",
+    "key": "public040.worksite.result.oppose_failure",
+    "before": "The workers reject your plan and continue their own way.",
+    "after": "You explain that fixing one edge first would save fasteners. The worker interrupts you.\n\n\"Could you hold this instead of telling me how I ought to hold it?\"\n\nThe neighbour comes to your defence, then starts disputing your figures. Two minutes later they're back to their original arrangement, and no one has been persuaded.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "es",
+    "key": "public040.worksite.scene",
+    "before": "Una lona recuperada, ganchos doblados y algunas herramientas ocupan la entrada del taller. Entre las {count} personas reunidas, alguien sostiene el toldo mientras otra voz protesta: «Torcido. Lo estás poniendo torcido». La lona baja un poco. «Pues ven a sujetar este lado.» Se apartan para dejar paso.",
+    "after": "Outside the workshop, a salvaged canvas hangs from three bent fasteners. Among the {count} people gathered, a worker holds the awning up with both arms while a neighbour judges the angle.\n\n\"Further left.\"\n\"I am left.\"\n\"The other left.\"\n\nThe worker swears. The woman who brought the fasteners gathers them under her apron.\n\n\"If you're going to break them, I'll take them back.\"\n\"Nobody's broken anything!\"\n\nThe canvas slips. Three people rush to catch it and, for a few seconds, everybody pulls in a different direction. They came to fix the same awning. They still have to agree how to hold it.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "es",
+    "key": "public040.worksite.result.witnessed",
+    "before": "La lona se queda en su sitio al retirar las manos. «Espera. Hay que ver si tira del otro lado.» Alguien vuelve a comprobar los ganchos.",
+    "after": "The awning stays up when everyone lets go. A boy starts to applaud; his neighbour stops him with one hand.\n\n\"Not yet. Look at that corner.\"\n\nThat corner holds too. Only then does someone laugh. The worker who's been corrected for an hour sits on the ground without letting go of his hammer.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "es",
+    "key": "public040.worksite.result.left",
+    "before": "Te alejas esquivando las herramientas. A tu espalda, siguen buscando cómo sujetar la lona.",
+    "after": "You step around the tools and leave. Behind you, the neighbour asks them to measure again.\n\n\"Can't you just say it's fine?\"\n\"When it's fine, I will.\"\n\nThe argument carries on without you, and so does the repair.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "es",
+    "key": "public040.worksite.result.join_success",
+    "before": "Enderezas dos ganchos torcidos y la lona por fin se queda en su sitio. Los demás pueden seguir.",
+    "after": "You straighten two fasteners and show how to secure them without pulling the canvas crooked. The worker holding it up lets you finish, then tries to let go.\n\n\"Will it hold?\"\n\"Let go and see.\"\n\nHe lets go. Nothing falls.\n\n\"Right. Anyone want to tell me why we didn't do that an hour ago?\"\n\nThe neighbour opens her mouth. Everyone begs her at once not to answer. Then they get back to work.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "es",
+    "key": "public040.worksite.result.join_failure",
+    "before": "Aprietas el gancho equivocado y hay que rehacerlo todo. Alguien te quita la herramienta de las manos, sin malas formas, pero sin esperar.",
+    "after": "You tighten the one fastener that was meant to stay loose. The canvas folds over the worker's arms.\n\n\"Wait! Stop!\"\n\nYou loosen it, too late. The whole arrangement must be redone. The woman with the fasteners takes the tool from you.\n\n\"Here. Hold this end instead. At least then I'll know what your hands are doing.\"\n\nShe doesn't send you away, but she doesn't return the hammer either.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "es",
+    "key": "public040.worksite.result.oppose_success",
+    "before": "Propones sujetar un lado antes de tirar del otro. Lo prueban; la lona deja de escaparse de las manos. «Ya íbamos a hacerlo», murmura alguien.",
+    "after": "You suggest fixing the short edge first, then stretching the canvas instead of pulling from every side. The neighbour objects.\n\n\"We tried that already.\"\n\"No,\" says the worker, \"we talked about trying it.\"\n\nHe places a fastener where you point. The edge stops slipping.\n\n\"There,\" says the woman with the tools. \"Now slowly. I'd like to keep what scrap iron I've got left.\"\n\nThey adopt your method, though the argument doesn't end.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "es",
+    "key": "public040.worksite.result.oppose_failure",
+    "before": "Los trabajadores rechazan tu plan y siguen a su manera.",
+    "after": "You explain that fixing one edge first would save fasteners. The worker interrupts you.\n\n\"Could you hold this instead of telling me how I ought to hold it?\"\n\nThe neighbour comes to your defence, then starts disputing your figures. Two minutes later they're back to their original arrangement, and no one has been persuaded.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "hu",
+    "key": "public040.worksite.scene",
+    "before": "Régi ponyva, meghajlott rögzítők és néhány szerszám hever a műhely előtt. Összesen {count} ember gyűlt össze. Valaki tartja az előtetőt, miközben egy másik hang tiltakozik: „Ferde. Ferdén teszed fel.” A ponyva kissé megereszkedik. „Akkor gyere, tartsd ezt az oldalát.” Félrehúzódnak, hogy legyen hely.",
+    "after": "Outside the workshop, a salvaged canvas hangs from three bent fasteners. Among the {count} people gathered, a worker holds the awning up with both arms while a neighbour judges the angle.\n\n\"Further left.\"\n\"I am left.\"\n\"The other left.\"\n\nThe worker swears. The woman who brought the fasteners gathers them under her apron.\n\n\"If you're going to break them, I'll take them back.\"\n\"Nobody's broken anything!\"\n\nThe canvas slips. Three people rush to catch it and, for a few seconds, everybody pulls in a different direction. They came to fix the same awning. They still have to agree how to hold it.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "hu",
+    "key": "public040.worksite.result.witnessed",
+    "before": "A ponyva a helyén marad, amikor elengedik. „Várj. Meg kell nézni, nem húzza-e a másik oldalt.” Valaki visszamegy ellenőrizni a rögzítőket.",
+    "after": "The awning stays up when everyone lets go. A boy starts to applaud; his neighbour stops him with one hand.\n\n\"Not yet. Look at that corner.\"\n\nThat corner holds too. Only then does someone laugh. The worker who's been corrected for an hour sits on the ground without letting go of his hammer.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "hu",
+    "key": "public040.worksite.result.left",
+    "before": "A szerszámokat kerülgetve távozol. Mögötted még mindig azt próbálják kitalálni, hogyan rögzítsék a ponyvát.",
+    "after": "You step around the tools and leave. Behind you, the neighbour asks them to measure again.\n\n\"Can't you just say it's fine?\"\n\"When it's fine, I will.\"\n\nThe argument carries on without you, and so does the repair.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "hu",
+    "key": "public040.worksite.result.join_success",
+    "before": "Kiegyenesítesz két meghajlott rögzítőt, és a ponyva végre a helyén marad. A többiek folytathatják.",
+    "after": "You straighten two fasteners and show how to secure them without pulling the canvas crooked. The worker holding it up lets you finish, then tries to let go.\n\n\"Will it hold?\"\n\"Let go and see.\"\n\nHe lets go. Nothing falls.\n\n\"Right. Anyone want to tell me why we didn't do that an hour ago?\"\n\nThe neighbour opens her mouth. Everyone begs her at once not to answer. Then they get back to work.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "hu",
+    "key": "public040.worksite.result.join_failure",
+    "before": "Rossz rögzítőt húzol meg, és mindent újra kell csinálni. Valaki kiveszi a kezedből a szerszámot. Nem goromba, csak nem vár tovább.",
+    "after": "You tighten the one fastener that was meant to stay loose. The canvas folds over the worker's arms.\n\n\"Wait! Stop!\"\n\nYou loosen it, too late. The whole arrangement must be redone. The woman with the fasteners takes the tool from you.\n\n\"Here. Hold this end instead. At least then I'll know what your hands are doing.\"\n\nShe doesn't send you away, but she doesn't return the hammer either.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "hu",
+    "key": "public040.worksite.result.oppose_success",
+    "before": "Azt javaslod, előbb rögzítsék az egyik oldalt, és csak utána húzzák meg a másikat. Kipróbálják; a ponyva már nem csúszik ki a kezükből. „Mi is ezt akartuk” – morogja valaki.",
+    "after": "You suggest fixing the short edge first, then stretching the canvas instead of pulling from every side. The neighbour objects.\n\n\"We tried that already.\"\n\"No,\" says the worker, \"we talked about trying it.\"\n\nHe places a fastener where you point. The edge stops slipping.\n\n\"There,\" says the woman with the tools. \"Now slowly. I'd like to keep what scrap iron I've got left.\"\n\nThey adopt your method, though the argument doesn't end.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "hu",
+    "key": "public040.worksite.result.oppose_failure",
+    "before": "A munkások elutasítják a tervedet, és a saját módjukon folytatják.",
+    "after": "You explain that fixing one edge first would save fasteners. The worker interrupts you.\n\n\"Could you hold this instead of telling me how I ought to hold it?\"\n\nThe neighbour comes to your defence, then starts disputing your figures. Two minutes later they're back to their original arrangement, and no one has been persuaded.",
+    "path": "src/javascript/40-world/43-public-community-copy-040.js"
+  },
+  {
+    "language": "fr",
+    "key": "story244.public.scene.quarrel",
+    "before": "Des éclats de voix au milieu de la rue. {actor} et {target} s'accrochent devant tout le monde, et à entendre les badauds, ce n'est pas la première fois. Plus personne ne sait très bien qui a commencé.",
+    "after": "Sur la place, {actor} et {target} discutent si fort que les gens doivent contourner leur dispute pour passer.\n\n— Tu vas me laisser finir une phrase, oui ?\n— Quand tu diras quelque chose de nouveau.\n\nUn voisin essaie de leur rappeler que d'autres veulent circuler. Les deux lui répondent « une minute » exactement en même temps. Plusieurs badauds prétendent savoir ce qui s'est passé auparavant, mais leurs versions ne coïncident pas. Les intéressés, eux, semblent surtout furieux d'être contredits devant tout le monde.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "fr",
+    "key": "story244.public.scene.theftConfrontation",
+    "before": "{actor} interpelle {target} au sujet d'une ration disparue. Quelques témoins s'arrêtent. Vous n'avez pas vu le vol.",
+    "after": "Au milieu du passage, {actor} réclame des comptes à {target} au sujet d'une ration disparue.\n\n— Tu étais là quand je l'ai posée.\n— J'étais là aussi quand tu l'as cherchée, ça ne fait pas de moi un voleur.\n\nUne femme avec un panier s'arrête :\n— Vous bloquez toute la rue pour une ration ?\n— Pour savoir où elle est passée !\n\nPersonne ne montre la moindre preuve. Vous n'avez pas assisté au vol — s'il y en a eu un. Mais les deux parlent déjà comme si céder devant les témoins était devenu impossible.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "fr",
+    "key": "story244.public.scene.rankChallenge",
+    "before": "{actor} tient tête à {target} devant quelques personnes. « Tu crois que je vais toujours baisser la tête ? » Autour, les conversations s’arrêtent. On attend la réponse.",
+    "after": "{actor} s'arrête devant {target}, assez près pour forcer l'autre à lever la tête.\n\n— Tu me parles comme si j’étais obligé de baisser la tête. On est obligés d’en faire un spectacle ?\n— Et là, qu'est-ce que tu fais ?\n\nUn rire échappe à quelqu'un dans la foule. Il s'arrête vite. La personne qui a protesté regarde autour de soi, puis revient à son interlocuteur.\n\n— Je te demande juste de me parler autrement.\n— Alors demande-le autrement.\n\nLes gens attendent. Aucun des deux ne veut être le premier à baisser la voix.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "fr",
+    "key": "story244.public.result.watch",
+    "before": "Vous avez observé la scène sans prendre parti.",
+    "after": "Vous restez à quelques pas. Une personne vous demande à voix basse de quel côté vous êtes ; vous répondez que vous regardez. Elle hausse les épaules et retourne écouter. La dispute continue sans votre aide.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "fr",
+    "key": "story244.public.result.sideA",
+    "before": "Vous prenez parti à voix haute. Votre soutien trouve aussitôt un écho ; en face, les reproches vous visent aussi, maintenant.",
+    "after": "Vous prenez parti devant tout le monde. La personne que vous soutenez en profite aussitôt pour reprendre son argument, un peu plus fort. En face, on vous lance : « Ah, maintenant vous êtes deux. Ça prouve quoi ? » Vous avez gagné un allié dans la discussion, et contrarié l'autre.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "fr",
+    "key": "story244.public.result.sideB",
+    "before": "Vous choisissez votre camp devant tout le monde. En face, quelqu'un ne vous quitte plus des yeux.",
+    "after": "Vous donnez raison à l'autre partie. Elle n'a pas le temps de vous remercier : on vous demande déjà pourquoi vous vous en mêlez. La conversation compte désormais trois voix, et aucune ne semble vouloir écouter les deux autres.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "fr",
+    "key": "story244.public.result.mediate",
+    "before": "Vous vous glissez entre les deux pour calmer le jeu.",
+    "after": "Vous essayez de leur faire reprendre la discussion un à un. Ils vous regardent comme si vous veniez de proposer un travail supplémentaire. Il reste à voir s'ils acceptent de vous écouter.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "fr",
+    "key": "story244.public.result.mediationAccepted",
+    "before": "Les voix retombent, pour l’instant. Puis les deux s’éloignent dans des directions différentes, en se retournant encore pour se surveiller.",
+    "after": "Vous les faites parler chacun leur tour. Au troisième échange, l'un reconnaît enfin avoir mal entendu une phrase. L'autre n'en profite pas pour se moquer ; c'est presque plus surprenant. Ils se séparent sans accord, mais cessent de s'invectiver devant les passants.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "fr",
+    "key": "story244.public.result.mediationRejected",
+    "before": "« Mêlez-vous de vos affaires ! » Les deux vous repoussent et reprennent de plus belle.",
+    "after": "— Tu étais là, toi ? demande l'un.\n— Laisse tomber, répond l'autre. Même lui ne sait pas.\n\nVous essayez une dernière fois. Ils vous écartent et reprennent leur dispute, avec cette fois un grief supplémentaire : votre intervention.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "fr",
+    "key": "story244.public.result.leave",
+    "before": "Vous vous éloignez. Derrière vous, les voix se perdent dans le bruit du quartier.",
+    "after": "Vous poursuivez votre chemin. Derrière vous, quelqu'un réclame qu'on lui laisse passer son panier. La querelle ne s'interrompt même pas pour lui répondre.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "en",
+    "key": "story244.public.scene.quarrel",
+    "before": "Raised voices in the middle of the street. {actor} and {target} are going at it in front of everyone, and from what the onlookers say, it isn't the first time. Nobody really remembers who started it.",
+    "after": "In the square, {actor} and {target} are arguing so loudly that people have to walk around them.\n\n\"Will you let me finish one sentence?\"\n\"When you've got something new to say.\"\n\nA neighbour reminds them that others need to get through. Both answer \"one minute\" at exactly the same time. Several onlookers claim to know what happened earlier, but none of their accounts match. The two arguing seem angriest about being contradicted in public.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "en",
+    "key": "story244.public.scene.theftConfrontation",
+    "before": "{actor} confronts {target} about a missing ration. People stop to listen. You did not witness the theft.",
+    "after": "In the middle of the passage, {actor} confronts {target} about a missing ration.\n\n\"You were there when I put it down.\"\n\"I was there when you looked for it, too. Doesn't make me a thief.\"\n\nA woman carrying a basket stops.\n\"You're blocking the whole street over one ration?\"\n\"Over finding out where it went!\"\n\nNo one offers proof. You didn't see a theft — if there was one. But both are already talking as though giving way in front of witnesses would be unbearable.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "en",
+    "key": "story244.public.scene.rankChallenge",
+    "before": "{actor} stands up to {target} in front of a few onlookers. “You think I’ll always keep my head down?” The conversations around them stop. Everyone waits for an answer.",
+    "after": "{actor} stops in front of {target}, close enough to force the other to look up.\n\n\"You talk to me like I have to keep my head down. Do we really need an audience for this?\"\n\"And what are you doing now?\"\n\nSomeone in the crowd laughs, then quickly stops. The challenger glances around before looking back at the other.\n\n\"I'm just asking you to speak to me differently.\"\n\"Then ask differently.\"\n\nPeople wait. Neither wants to lower their voice first.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "en",
+    "key": "story244.public.result.watch",
+    "before": "You watch without choosing sides.",
+    "after": "You stay a few steps away. Someone asks quietly whose side you're on. You say you're watching. They shrug and go back to listening. The argument continues without your help.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "en",
+    "key": "story244.public.result.sideA",
+    "before": "You take a side out loud. Your support is welcomed; across from you, the reproaches are aimed at you now as well.",
+    "after": "You take a side in front of everyone. The person you support immediately repeats their argument, only louder. The other snaps, \"Oh, now there's two of you. What's that supposed to prove?\" You've gained an ally in the dispute and offended the other side.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "en",
+    "key": "story244.public.result.sideB",
+    "before": "You pick your side in front of everyone. Across from you, someone won't take their eyes off you now.",
+    "after": "You agree with the other party. They barely have time to thank you before someone asks what business this is of yours. There are now three voices arguing, and none seems interested in hearing the other two.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "en",
+    "key": "story244.public.result.mediate",
+    "before": "You step in between the two of them to calm things down.",
+    "after": "You try to get them to speak one at a time. They look at you as though you've just assigned them extra work. Whether they'll listen remains to be seen.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "en",
+    "key": "story244.public.result.mediationAccepted",
+    "before": "The voices drop, for now. Each of them heads off their own way, looking back twice.",
+    "after": "You get them to take turns. By the third exchange, one finally admits to having misheard a sentence. The other doesn't seize the chance to mock them. That's almost more surprising. They part without an agreement, but stop shouting at each other in front of passers-by.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "en",
+    "key": "story244.public.result.mediationRejected",
+    "before": "\"Mind your own business!\" Both of them shove you aside and go at it again, louder.",
+    "after": "\"Were you even there?\" one demands.\n\"Forget it,\" says the other. \"They don't know either.\"\n\nYou try once more. They move you aside and resume their quarrel, now with one extra complaint: your interference.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "en",
+    "key": "story244.public.result.leave",
+    "before": "You walk away. Behind you, the voices fade into the noise of the district.",
+    "after": "You keep walking. Behind you, someone asks to be allowed through with a basket. The argument doesn't even pause to answer.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "es",
+    "key": "story244.public.scene.quarrel",
+    "before": "Gritos en medio de la calle. {actor} y {target} se enzarzan delante de todos y, a juzgar por los mirones, no es la primera vez. Ya nadie sabe muy bien quién empezó.",
+    "after": "En la plaza, {actor} y {target} discuten tan fuerte que los demás tienen que rodearlos para pasar.\n\n— ¿Me vas a dejar terminar una frase?\n— Cuando digas algo nuevo.\n\nUn vecino les recuerda que hay gente intentando cruzar. Los dos contestan «un minuto» exactamente a la vez. Varios curiosos aseguran saber lo que pasó antes, pero ninguno cuenta lo mismo. A los dos que discuten parece enfurecerlos sobre todo que les lleven la contraria delante de todos.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "es",
+    "key": "story244.public.scene.theftConfrontation",
+    "before": "{actor} se enfrenta a {target} por una ración desaparecida. Algunos escuchan. No viste el robo.",
+    "after": "En mitad del paso, {actor} exige explicaciones a {target} por una ración desaparecida.\n\n— Estabas allí cuando la dejé.\n— También estaba cuando la buscaste. Eso no me convierte en ladrón.\n\nUna mujer con una cesta se detiene.\n— ¿Cortáis toda la calle por una ración?\n— ¡Por saber adónde ha ido!\n\nNadie muestra prueba alguna. No presenciaste el robo, si es que lo hubo. Pero ambos hablan como si ceder delante de los testigos fuera ya imposible.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "es",
+    "key": "story244.public.scene.rankChallenge",
+    "before": "{actor} planta cara a {target} ante varias personas. «¿Crees que voy a bajar la cabeza siempre?» Las conversaciones se interrumpen. Se espera la respuesta.",
+    "after": "{actor} se planta delante de {target}, lo bastante cerca para obligar a la otra persona a alzar la vista.\n\n— Me hablas como si tuviera que agachar la cabeza. ¿Hace falta montar un espectáculo?\n— ¿Y qué estás haciendo ahora?\n\nAlguien del público suelta una carcajada y enseguida se calla. Quien ha protestado mira alrededor y vuelve a mirar a la otra persona.\n\n— Solo te pido que me hables de otra manera.\n— Pues pídelo de otra manera.\n\nLa gente espera. Ninguno quiere ser el primero en bajar la voz.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "es",
+    "key": "story244.public.result.watch",
+    "before": "Observas sin tomar partido.",
+    "after": "Te quedas a unos pasos. Alguien te pregunta en voz baja de parte de quién estás. Dices que solo miras. Se encoge de hombros y vuelve a escuchar. La discusión sigue sin tu ayuda.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "es",
+    "key": "story244.public.result.sideA",
+    "before": "Tomas partido en voz alta. Tu apoyo encuentra respuesta enseguida; desde el otro lado, los reproches empiezan a dirigirse también a ti.",
+    "after": "Tomas partido delante de todos. La persona a la que apoyas aprovecha para repetir su argumento, esta vez más alto. Enfrente te sueltan: «Ah, ahora sois dos. ¿Y eso qué demuestra?» Has ganado un aliado en la discusión y molestado a la otra parte.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "es",
+    "key": "story244.public.result.sideB",
+    "before": "Eliges bando delante de todos. Enfrente, alguien ya no te quita los ojos de encima.",
+    "after": "Das la razón a la otra parte. Apenas tiene tiempo de darte las gracias: ya te están preguntando por qué te metes. Ahora hay tres voces discutiendo y ninguna parece escuchar a las otras dos.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "es",
+    "key": "story244.public.result.mediate",
+    "before": "Te interpones para calmar los ánimos.",
+    "after": "Intentas que hablen de uno en uno. Te miran como si acabaras de encargarles más trabajo. Falta saber si quieren escucharte.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "es",
+    "key": "story244.public.result.mediationAccepted",
+    "before": "Las voces se apagan, por ahora. Luego se separan y se marchan en direcciones distintas, volviéndose a mirar.",
+    "after": "Consigues que se turnen. En el tercer intercambio, uno reconoce por fin que había entendido mal una frase. El otro no aprovecha para burlarse; eso casi sorprende más. Se separan sin ponerse de acuerdo, pero dejan de gritarse delante de los transeúntes.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "es",
+    "key": "story244.public.result.mediationRejected",
+    "before": "«¡No te metas!» Te apartan de un empujón y siguen con más ganas.",
+    "after": "— ¿Tú estabas allí? —pregunta uno.\n— Déjalo —dice el otro—. Tampoco sabe nada.\n\nLo intentas una vez más. Te apartan y siguen discutiendo, ahora con una queja adicional: que te hayas metido.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "es",
+    "key": "story244.public.result.leave",
+    "before": "Te alejas. A tu espalda, las voces se pierden entre los ruidos del barrio.",
+    "after": "Sigues caminando. Detrás, alguien pide que lo dejen pasar con su cesta. Ni siquiera interrumpen la discusión para contestarle.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "hu",
+    "key": "story244.public.scene.quarrel",
+    "before": "Kiabálás hallatszik az utca közepén. {actor} és {target} mindenki szeme láttára esik egymásnak, és a bámészkodók szerint nem először. Már senki sem tudja pontosan, ki kezdte.",
+    "after": "A téren {actor} és {target} olyan hangosan veszekszik, hogy a járókelőknek ki kell kerülniük őket.\n\n– Hagynád, hogy egyetlen mondatot befejezzek?\n– Ha végre valami újat mondasz.\n\nEgy szomszéd figyelmezteti őket, hogy mások is szeretnének átjutni. Mindketten pontosan egyszerre felelik: „Egy perc!” A bámészkodók közül többen azt állítják, tudják, mi történt korábban, de mindenki másképp meséli. A két vitázót leginkább az bosszantja, hogy mások előtt mondanak nekik ellent.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "hu",
+    "key": "story244.public.scene.theftConfrontation",
+    "before": "{actor} hangosan kér számon egy eltűnt adag ételt. A vád {target} ellen szól. Néhányan megállnak hallgatózni. Te nem láttad a lopást.",
+    "after": "Az átjáró közepén {actor} számon kér egy eltűnt élelmiszeradagot {target} személyén.\n\n– Ott voltál, amikor letettem.\n– Akkor is ott voltam, amikor kerested. Ettől még nem vagyok tolvaj.\n\nEgy kosarat cipelő asszony megtorpan.\n– Egy adag miatt álljátok el az egész utcát?\n– Azért, mert tudni akarom, hová lett!\n\nSenki nem mutat bizonyítékot. Te nem láttál lopást, ha egyáltalán történt. De már mindketten úgy beszélnek, mintha a tanúk előtti meghátrálás elviselhetetlen volna.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "hu",
+    "key": "story244.public.scene.rankChallenge",
+    "before": "{actor} nem hátrál meg {target} előtt. „Azt hiszed, mindig lesütöm majd a szemem?” A közelben elhallgatnak a beszélgetések. Mindenki a választ várja.",
+    "after": "{actor} megáll {target} előtt, olyan közel, hogy a másik kénytelen felnézni.\n\n– Úgy beszélsz velem, mintha mindig engedelmeskednem kellene. Muszáj ebből műsort csinálni?\n– És most te mit csinálsz?\n\nValaki felnevet a tömegben, aztán gyorsan elhallgat. A kihívó körülnéz, majd újra a másik felé fordul.\n\n– Csak azt kérem, beszélj velem másképp.\n– Akkor kérd másképp.\n\nMindenki vár. Egyikük sem akarja elsőként lehalkítani a hangját.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "hu",
+    "key": "story244.public.result.watch",
+    "before": "Megfigyeled a jelenetet, de nem foglalsz állást.",
+    "after": "Néhány lépésre megállsz. Valaki halkan megkérdezi, kinek az oldalán állsz. Azt mondod, csak figyelsz. Vállat von, és tovább hallgatózik. A vita nélküled folytatódik.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "hu",
+    "key": "story244.public.result.sideA",
+    "before": "Hangosan állást foglalsz. Az egyik fél felbátorodik, a másik már neked is visszaszól.",
+    "after": "Mindenki előtt állást foglalsz. Akit támogatsz, azonnal újra előadja az érveit, csak hangosabban. A másik rád förmed: „Most már ketten vagytok. Ez mit bizonyít?” Szereztél egy szövetségest a vitában, és magadra haragítottad a másikat.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "hu",
+    "key": "story244.public.result.sideB",
+    "before": "Mindenki előtt választasz oldalt. Szemben valaki onnantól le sem veszi rólad a szemét.",
+    "after": "A másik félnek adsz igazat. Megköszönni sincs ideje, mert máris számon kérik rajtad, miért avatkozol bele. Most hárman beszélnek egyszerre, és egyikük sem figyel a másik kettőre.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "hu",
+    "key": "story244.public.result.mediate",
+    "before": "Beállsz kettejük közé, hogy lecsillapítsd őket.",
+    "after": "Megpróbálod rávenni őket, hogy egymás után beszéljenek. Úgy néznek rád, mintha még több munkát osztottál volna rájuk. Kérdés, meghallgatnak-e.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "hu",
+    "key": "story244.public.result.mediationAccepted",
+    "before": "Egyelőre elcsitulnak a hangok. Mindketten elindulnak a maguk útján, de kétszer is hátranéznek.",
+    "after": "Eléred, hogy felváltva beszéljenek. A harmadik váltásnál az egyik végre elismeri, hogy félrehallott egy mondatot. A másik nem csap le rá gúnyolódva; ez szinte még meglepőbb. Megegyezés nélkül válnak el, de legalább nem kiabálnak tovább a járókelők előtt.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "hu",
+    "key": "story244.public.result.mediationRejected",
+    "before": "„Ne üsd bele az orrod!” Mindketten félrelöknek, és még hangosabban folytatják.",
+    "after": "– Te egyáltalán ott voltál? – kérdezi az egyik.\n– Hagyd – feleli a másik. – Ő sem tud semmit.\n\nMég egyszer próbálkozol. Félretolnak, és folytatják a veszekedést, immár egy újabb sérelemmel: a te beavatkozásoddal.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  },
+  {
+    "language": "hu",
+    "key": "story244.public.result.leave",
+    "before": "Továbbmész. Mögötted a hangokat lassan elnyeli a negyed zaja.",
+    "after": "Továbbmész. Mögötted valaki azt kéri, engedjék át a kosarával. A vitázók még a válasz kedvéért sem hagyják abba.",
+    "path": "src/javascript/40-world/38-public-social-244.js"
+  }
+]

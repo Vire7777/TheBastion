@@ -1,0 +1,116 @@
+/* v0.3.71 / v0.3.72: copper/charcoal journal and local roster, matching bag and record. */
+.soupir-modal:is(.pilot-journal-modal,.pilot-roster-modal) {
+    --pilot-surface:#191918; --pilot-inset:#121313; --pilot-line:#62503e;
+    --pilot-bright:#d7ad81; --pilot-muted:#b6aa9d;
+    width:min(1280px,100%);height:min(820px,90vh);height:min(820px,90dvh);
+    max-height:calc(100vh - 2.5rem);max-height:calc(100dvh - 2.5rem);
+    background:#101111;border:1px solid #9c7550;border-radius:4px;
+}
+.soupir-modal:is(.pilot-journal-modal,.pilot-roster-modal) > .soupir-modal-header {
+    background:linear-gradient(110deg,#493120,#25221e 68%,#191918);
+    border-bottom:1px solid #8e6949;min-height:3.2rem;
+}
+.soupir-modal:is(.pilot-journal-modal,.pilot-roster-modal) > .soupir-modal-header h2 {color:#ecd4b4;font-size:1.24rem;}
+.soupir-modal:is(.pilot-journal-modal,.pilot-roster-modal) > .soupir-modal-content {
+    display:flex;flex-direction:column;flex:1 1 auto;min-height:0;
+    padding:.8rem;gap:.65rem;scrollbar-color:#806349 #191918;
+}
+/* Reserve the outer gutter for every Chronicle tab, even when empty. The
+   backdrop uses the same layout-viewport width while a tab is rebuilt;
+   GameModal can still override its width for the mobile visual viewport. */
+.soupir-modal-backdrop:has(> .pilot-journal-modal) {width:100vw;right:auto;}
+.pilot-journal-modal > .soupir-modal-content {scrollbar-gutter:stable;}
+.pilot-journal-modal .pilot-journal-tabs {
+    position:sticky;top:0;z-index:2;display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));
+    flex:0 0 auto;gap:.35rem;margin:0;padding:.4rem;background:#191918;
+    border:1px solid #62503e;border-radius:4px;
+}
+.pilot-journal-modal :is(.chronicle-tab,.pilot-mission-tabs button) {
+    display:flex;align-items:center;justify-content:center;gap:.4rem;min-width:0;
+    color:#e7c7a6;background:linear-gradient(180deg,#30271f,#201d19);
+    border:1px solid #77583e;border-radius:3px;min-height:2.4rem;
+    padding:.35rem .55rem;font-size:.84rem;white-space:normal;overflow-wrap:anywhere;
+}
+.pilot-journal-modal :is(.chronicle-tab,.pilot-mission-tabs button):hover {background:#493422;border-color:#ca9b70;color:#fff1d9;}
+.pilot-journal-modal :is(.chronicle-tab,.pilot-mission-tabs button)[aria-pressed="true"] {color:#ffe2bc;background:#523b27;border-color:#c49a72;box-shadow:inset 0 -2px #b58b60;}
+.pilot-journal-modal .pilot-missions {display:flex;flex-direction:column;flex:1 1 auto;min-height:0;gap:.5rem;}
+.pilot-journal-modal .pilot-missions > h3 {flex:0 0 auto;margin:0;}
+.pilot-journal-modal .pilot-mission-tabs {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));flex:0 0 auto;gap:.35rem;}
+.pilot-journal-modal .pilot-mission-scroll {flex:1 1 0;min-height:0;overflow:auto;scrollbar-color:#806349 #191918;scrollbar-gutter:stable;}
+.pilot-journal-modal :is(.pilot-mission-list,.pilot-journal-list) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;align-items:start;gap:.55rem;min-width:0;}
+.pilot-journal-modal .pilot-mission-list > h3,.pilot-journal-modal .pilot-mission-list > .modal-empty {grid-column:1/-1;}
+.pilot-journal-modal .pilot-mission-list > h3 {display:flex;align-items:center;gap:.4rem;margin:.25rem 0 .1rem;font-size:.85rem;}
+.pilot-journal-modal .pilot-journal-list > .chronicle-entry,.pilot-journal-modal .pilot-mission-list > .task-card {
+    min-width:0;margin:0;padding:.8rem .85rem;background:linear-gradient(145deg,#20201e,#171817 72%);
+    border:1px solid #62503e;border-radius:4px;overflow-wrap:anywhere;
+}
+.pilot-journal-modal .pilot-journal-list > .chronicle-entry {border-left:3px solid #9f7956;}
+.pilot-journal-modal .task-card.task-active {border-left:3px solid #ba905e;}
+.pilot-journal-modal .task-card.task-completed {border-left:3px solid #879973;}
+.pilot-journal-modal .task-card.task-failed {border-left:3px solid #b66f61;}
+.pilot-journal-modal .chronicle-date {color:#c8ab8a;font-size:.76rem;opacity:1;}
+.pilot-journal-modal :is(.chronicle-entry h3,.task-card h4) {color:#e9c09c;font-size:1rem;line-height:1.4;margin:.2rem 0 .55rem;letter-spacing:.025em;text-transform:none;}
+.pilot-journal-modal :is(.chronicle-entry p,.task-card p) {color:#ddd3c5;font-size:.88rem;line-height:1.55;white-space:pre-line;}
+.pilot-journal-modal .task-card dl {border-top:1px solid #514131;padding-top:.55rem;grid-template-columns:minmax(5.5rem,auto) minmax(0,1fr);}
+/* v0.3.73: identical mission cards in every state and row. The narrative
+   can scroll without resizing the card; dates remain anchored at the bottom. */
+.pilot-journal-modal .pilot-mission-list > .task-card {
+    display:flex;flex-direction:column;align-self:stretch;box-sizing:border-box;
+    height:16rem;min-height:0;gap:.45rem;min-width:0;
+}
+.pilot-journal-modal .pilot-mission-copy {
+    flex:1 1 0;min-height:0;min-width:0;overflow:auto;
+    scrollbar-gutter:stable;scrollbar-color:#806349 #191918;
+}
+.pilot-journal-modal .pilot-mission-copy > :last-child {margin-bottom:0;}
+.pilot-journal-modal .pilot-mission-list > .task-card > dl {
+    flex:0 1 auto;min-height:0;max-height:55%;overflow:auto;
+    scrollbar-gutter:stable;scrollbar-color:#806349 #191918;
+}
+.pilot-journal-modal .pilot-mission-copy:focus-visible,
+.pilot-journal-modal .pilot-mission-list > .task-card > dl:focus-visible {outline:1px solid #ca9b70;outline-offset:1px;}
+.pilot-journal-modal .task-progress-note {background:#151513;}
+.pilot-journal-modal .npc-notebook {padding:.75rem;box-sizing:border-box;border:1px solid #62503e;border-radius:4px;background:linear-gradient(145deg,#20201e,#171817);margin:0;}
+.pilot-journal-modal .npc-notebook-results {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-content:start;max-height:14rem;}
+.pilot-journal-modal .npc-notebook-results > .modal-empty {grid-column:1/-1;}
+.pilot-journal-modal .npc-notebook-person {min-width:0;border:1px solid #62503e;border-radius:3px;background:#151615;color:#e5c4a3;padding:.55rem;display:flex;align-items:center;gap:.45rem;}
+.pilot-journal-modal .npc-notebook-person:hover {background:#392b20;border-color:#ca9b70;}
+.pilot-journal-modal .npc-notebook-fact {border:1px solid #4f4133;border-left:3px solid #9f7956;border-radius:3px;background:#131414;}
+.pilot-journal-modal .chronicle-living-history-heading {margin:.3rem 0 .1rem;font-family:Georgia,serif;color:#d7ad81;}
+.pilot-roster-modal .pilot-roster-toolbar {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(8rem,.7fr) auto;align-items:center;gap:.5rem;flex:0 0 auto;}
+.pilot-roster-modal .pilot-roster-location {margin:0;display:flex;align-items:center;gap:.45rem;color:#d7ad81;font-size:.95rem;}
+.pilot-roster-modal :is(input[type="search"],select),.pilot-journal-modal .npc-notebook-search {min-width:0;width:100%;box-sizing:border-box;color:#e8d8c3;background:#141514;border:1px solid #77583e;border-radius:3px;font:inherit;font-size:.84rem;padding:.5rem;min-height:2.45rem;}
+.pilot-roster-modal .pilot-roster-count {font-size:.77rem;color:#b6aa9d;text-align:right;}
+/* The scroll viewport is independent of the intrinsically-sized inner grid.
+   Equal 1fr rows therefore use the tallest visible card, across ALL rows,
+   without clipping longer descriptions or stretching the last row to fill. */
+.pilot-roster-modal .pilot-roster-grid {display:block;flex:1 1 0;min-height:0;overflow:auto;scrollbar-gutter:stable;scrollbar-color:#806349 #191918;padding:.1rem .2rem .1rem .1rem;}
+.pilot-roster-modal .pilot-roster-cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;align-content:start;align-items:stretch;gap:.6rem;}
+.pilot-roster-modal .pilot-roster-cards > [hidden] {display:none!important;}
+.pilot-roster-modal .pilot-roster-cards > .modal-empty {grid-column:1/-1;}
+.pilot-roster-modal .person-card {display:flex;flex-direction:column;min-width:0;box-sizing:border-box;background:linear-gradient(145deg,#20201e,#171817 72%);padding:.75rem;border:1px solid #62503e;border-radius:4px;}
+.pilot-roster-modal .person-card > dl {margin-bottom:.75rem;}
+.pilot-roster-modal .person-card .person-availability {margin-top:auto;}
+.pilot-roster-modal .person-card.is-interactive:hover,.pilot-roster-modal .person-card.is-interactive:focus-visible {border-color:#ca9b70;background:#32271e;transform:none;box-shadow:inset 0 0 0 1px #8e6949;}
+.pilot-roster-modal .person-card.is-unavailable {opacity:1;filter:none;background:#171817;border-color:#463e35;}
+.pilot-roster-modal .pilot-roster-identity {display:flex;align-items:center;gap:.65rem;padding-bottom:.5rem;margin-bottom:.6rem;border-bottom:1px solid #514131;}
+.pilot-roster-modal .pilot-roster-portrait {flex:0 0 auto;width:2.7rem;height:2.7rem;object-fit:contain;box-sizing:border-box;padding:.25rem;border:1px solid #62503e;border-radius:3px;background:#121313;}
+.pilot-roster-modal .person-card h3 {margin:0;color:#e8c5a1;}
+.pilot-roster-modal .person-card dl {grid-template-columns:minmax(5rem,auto) minmax(0,1fr);gap:.25rem .55rem;}
+.pilot-roster-modal .person-card.is-interactive .person-availability strong {color:#a7bf91;}
+.pilot-roster-modal .person-card.is-unavailable .person-availability strong {color:#b0a093;}
+@media (max-width:1000px){
+ .pilot-roster-modal .pilot-roster-cards {grid-template-columns:repeat(2,minmax(0,1fr));}
+ .pilot-roster-modal .pilot-roster-toolbar {grid-template-columns:repeat(2,minmax(0,1fr));}
+ .pilot-roster-modal .pilot-roster-location,.pilot-roster-modal .pilot-roster-count {grid-column:1/-1;}
+}
+@media (max-width:700px){
+ .soupir-modal:is(.pilot-journal-modal,.pilot-roster-modal) {height:calc(100vh - 1.1rem);height:calc(100dvh - 1.1rem);max-height:calc(100dvh - 1.1rem);}
+ .soupir-modal:is(.pilot-journal-modal,.pilot-roster-modal) > .soupir-modal-content {padding:.55rem;gap:.45rem;}
+ .pilot-journal-modal .pilot-journal-tabs,.pilot-journal-modal .pilot-mission-tabs {grid-template-columns:repeat(2,minmax(0,1fr));}
+ .pilot-journal-modal :is(.pilot-mission-list,.pilot-journal-list),.pilot-roster-modal .pilot-roster-cards {grid-template-columns:1fr;}
+ .pilot-journal-modal .pilot-mission-list > .task-card {height:19rem;}
+ .pilot-journal-modal .npc-notebook-results {grid-template-columns:repeat(2,minmax(0,1fr));}
+ .pilot-roster-modal .person-card dd {margin:0;}
+}
+@media (max-height:520px){.pilot-journal-modal .pilot-missions {min-height:15rem;}.pilot-roster-modal .pilot-roster-grid {min-height:10rem;}}

@@ -1,0 +1,560 @@
+{
+  "summary": {
+    "stories": 50,
+    "scenes": 119,
+    "choices": 305,
+    "keysPerLanguage": 906,
+    "families": {
+      "relations": 17,
+      "power": 17,
+      "community": 16
+    }
+  },
+  "stories": [
+    {
+      "id": "bottle_ledger",
+      "family": "relations",
+      "title": "Le carnet sous les fioles",
+      "scenes": [
+        "opening",
+        "names",
+        "ward",
+        "return"
+      ],
+      "requires": {
+        "minDay": 2
+      }
+    },
+    {
+      "id": "borrowed_coat",
+      "family": "relations",
+      "title": "Le manteau à trois propriétaires",
+      "scenes": [
+        "opening",
+        "owner"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "second_bowl",
+      "family": "relations",
+      "title": "Le deuxième bol",
+      "scenes": [
+        "opening",
+        "thanks"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "quiet_hours",
+      "family": "relations",
+      "title": "Les heures des autres",
+      "scenes": [
+        "opening",
+        "arrangement"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "unsent_letter",
+      "family": "relations",
+      "title": "La lettre qui ne part pas",
+      "scenes": [
+        "opening",
+        "reply"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "borrowed_name",
+      "family": "relations",
+      "title": "Un nom emprunté",
+      "scenes": [
+        "opening",
+        "office",
+        "return"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "witness_shoes",
+      "family": "relations",
+      "title": "Des semelles pour témoigner",
+      "scenes": [
+        "opening",
+        "testimony"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "shared_key",
+      "family": "relations",
+      "title": "La clé rendue trop propre",
+      "scenes": [
+        "opening",
+        "missing",
+        "guard",
+        "settled"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "last_joke",
+      "family": "relations",
+      "title": "La mauvaise plaisanterie",
+      "scenes": [
+        "opening"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "friend_uniform",
+      "family": "relations",
+      "title": "L'ami en uniforme",
+      "scenes": [
+        "opening",
+        "favor",
+        "injured",
+        "return"
+      ],
+      "requires": {
+        "minDay": 5
+      }
+    },
+    {
+      "id": "bedside_turn",
+      "family": "relations",
+      "title": "Quelqu'un doit rester",
+      "scenes": [
+        "opening",
+        "after"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "little_stove",
+      "family": "relations",
+      "title": "Le petit poêle",
+      "scenes": [
+        "opening",
+        "smoke",
+        "home"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "honest_thief",
+      "family": "relations",
+      "title": "Le voleur qui rend la monnaie",
+      "scenes": [
+        "opening",
+        "claim"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "portrait",
+      "family": "relations",
+      "title": "Le visage au charbon",
+      "scenes": [
+        "opening",
+        "gift"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "old_tune",
+      "family": "relations",
+      "title": "Une chanson sans les paroles",
+      "scenes": [
+        "opening"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "washed_shirt",
+      "family": "relations",
+      "title": "La chemise sur le fil",
+      "scenes": [
+        "opening",
+        "neighbor"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "name_for_grave",
+      "family": "relations",
+      "title": "Un nom pour la pierre",
+      "scenes": [
+        "opening",
+        "registry"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "empty_chair",
+      "family": "power",
+      "title": "La chaise de l'autre côté",
+      "scenes": [
+        "opening",
+        "complaint",
+        "record",
+        "cover",
+        "reckoning"
+      ],
+      "requires": {
+        "guardGrade": 2,
+        "minDay": 12
+      }
+    },
+    {
+      "id": "weighted_scale",
+      "family": "power",
+      "title": "Le poids de la ficelle",
+      "scenes": [
+        "opening",
+        "customer"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "sealed_list",
+      "family": "power",
+      "title": "La liste sous le coude",
+      "scenes": [
+        "opening",
+        "delivery"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "burner_receipt",
+      "family": "power",
+      "title": "Deux fois la protection",
+      "scenes": [
+        "opening",
+        "trader",
+        "after"
+      ],
+      "requires": {
+        "minDay": 6
+      }
+    },
+    {
+      "id": "safe_machine",
+      "family": "power",
+      "title": "Tant qu'elle tourne",
+      "scenes": [
+        "opening",
+        "repair",
+        "return"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "quarantine_mark",
+      "family": "power",
+      "title": "Une croix à la craie",
+      "scenes": [
+        "opening",
+        "street"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "election_table",
+      "family": "power",
+      "title": "Les noms des généreux",
+      "scenes": [
+        "opening",
+        "beds"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "borrowed_stamp",
+      "family": "power",
+      "title": "Le tampon prêté",
+      "scenes": [
+        "opening",
+        "audit",
+        "recipient"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "confession_copy",
+      "family": "power",
+      "title": "La dernière phrase",
+      "scenes": [
+        "opening",
+        "witness"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "priority_bed",
+      "family": "power",
+      "title": "Le lit près du poêle",
+      "scenes": [
+        "opening",
+        "promise",
+        "linen"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "invisible_overtime",
+      "family": "power",
+      "title": "L'heure effacée",
+      "scenes": [
+        "opening",
+        "colleague"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "council_stool",
+      "family": "power",
+      "title": "Porter une chaise",
+      "scenes": [
+        "opening",
+        "petition"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "grain_of_proof",
+      "family": "power",
+      "title": "De la cendre dans une poche",
+      "scenes": [
+        "opening",
+        "witness",
+        "report"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "polite_search",
+      "family": "power",
+      "title": "S'il vous plaît",
+      "scenes": [
+        "opening"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "price_of_silence",
+      "family": "power",
+      "title": "Le silence à crédit",
+      "scenes": [
+        "opening",
+        "complaint"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "clean_apron",
+      "family": "power",
+      "title": "Le tablier propre",
+      "scenes": [
+        "opening",
+        "breeder",
+        "settle"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "mercy_tax",
+      "family": "power",
+      "title": "Le prix de la souplesse",
+      "scenes": [
+        "opening"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "cistern_queue",
+      "family": "community",
+      "title": "Le fond de la citerne",
+      "scenes": [
+        "opening",
+        "repair",
+        "allocation",
+        "after"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "common_rope",
+      "family": "community",
+      "title": "La corde commune",
+      "scenes": [
+        "opening",
+        "vigil"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "patched_window",
+      "family": "community",
+      "title": "La fenêtre de la salle",
+      "scenes": [
+        "opening",
+        "repair",
+        "room"
+      ],
+      "requires": {
+        "weather": [
+          "rain",
+          "wind",
+          "ash"
+        ]
+      }
+    },
+    {
+      "id": "mycelium_offcuts",
+      "family": "community",
+      "title": "Les grandes chutes",
+      "scenes": [
+        "opening",
+        "door",
+        "stock"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "escaped_insects",
+      "family": "community",
+      "title": "Ce qui grouille sous la porte",
+      "scenes": [
+        "opening",
+        "breeding",
+        "buyer"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "feast_salt",
+      "family": "community",
+      "title": "Une pincée pour la fête",
+      "scenes": [
+        "opening",
+        "spice",
+        "advert",
+        "evening"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "missing_bell",
+      "family": "community",
+      "title": "La cloche sans langue",
+      "scenes": [
+        "opening",
+        "keeper",
+        "metal",
+        "test"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "soup_turn",
+      "family": "community",
+      "title": "Le fond pour qui ?",
+      "scenes": [
+        "opening"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "night_watch",
+      "family": "community",
+      "title": "La ronde du palier",
+      "scenes": [
+        "opening",
+        "caught",
+        "explanation",
+        "official"
+      ],
+      "requires": {
+        "minDay": 3
+      }
+    },
+    {
+      "id": "ronde_manifest",
+      "family": "community",
+      "title": "La place sur la charrette",
+      "scenes": [
+        "opening",
+        "ledger",
+        "return"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "verrier_story",
+      "family": "community",
+      "title": "Le récit transparent",
+      "scenes": [
+        "opening",
+        "infirmary"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "ignifere_box",
+      "family": "community",
+      "title": "Le trou dans la boîte",
+      "scenes": [
+        "opening"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "sweet_panic",
+      "family": "community",
+      "title": "L'odeur douce",
+      "scenes": [
+        "opening"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "dry_corner",
+      "family": "community",
+      "title": "Sous le même auvent",
+      "scenes": [
+        "opening"
+      ],
+      "requires": {
+        "weather": [
+          "rain",
+          "ash"
+        ]
+      }
+    },
+    {
+      "id": "lost_spoon",
+      "family": "community",
+      "title": "La cuillère tordue",
+      "scenes": [
+        "opening"
+      ],
+      "requires": {}
+    },
+    {
+      "id": "rain_names",
+      "family": "community",
+      "title": "Les lettres sous l'eau",
+      "scenes": [
+        "opening"
+      ],
+      "requires": {
+        "weather": [
+          "rain"
+        ]
+      }
+    }
+  ]
+}

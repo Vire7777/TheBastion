@@ -1,0 +1,108 @@
+{
+  "base_version": "0.2.151",
+  "version": "0.2.152",
+  "verification": "Static source inspection; no targeted execution or browser reproduction claimed.",
+  "observations": [
+    {
+      "event": "npc_spontaneous_approach",
+      "source_modified": false,
+      "tests_run": false,
+      "observations": [
+        {
+          "id": "npc-grantNeed-ignores-inventory-capacity-result",
+          "status": "documented_not_changed",
+          "files": [
+            "src/javascript/50-npc/44-npc-initiative-events.js",
+            "src/javascript/40-world/30-inventory-system.js"
+          ],
+          "functions": [
+            "NPCInitiatives.grantNeed",
+            "NPCInitiatives.resolveAid",
+            "NPCInitiatives.resolveFavorOffer",
+            "NPCInitiatives.resolveRepayHelp",
+            "Inventory.addSupply"
+          ],
+          "evidence": "Pour food/water, grantNeed décrémente le stock PNJ puis appelle Inventory.addSupply(...,{silent:true}) sans lire son résultat et retourne toujours 1. Inventory.addSupply retourne 0 si freeSpace < requested et !allowPartial. Les appels aid/favorOffer/repayHelp peuvent donc montrer le don accepté, et repayHelp régler un service, sans ajout dans un inventaire plein.",
+          "impact": "Comportement moteur préexistant, non corrigeable par une traduction exacte de {gift}. Pas de validation runtime exécutée.",
+          "editorial_handling": "Ne pas ajouter de promesse de rangement, de place libérée ou de transfert maximal. Conserver les valeurs réellement transmises, signaler à la racine, ne pas modifier le moteur."
+        },
+        {
+          "id": "npc-grantNeed-fallback-kind-not-returned",
+          "status": "documented_not_changed",
+          "files": [
+            "src/javascript/50-npc/44-npc-initiative-events.js"
+          ],
+          "functions": [
+            "NPCInitiatives.grantNeed",
+            "NPCInitiatives.resolveAid",
+            "NPCInitiatives.resolveFavorOffer",
+            "NPCInitiatives.resolveRepayHelp"
+          ],
+          "evidence": "grantNeed peut substituer bestAidKind au kind demandé devenu indisponible, mais retourne seulement un nombre. Ses trois appelants traduisent toujours npc.initiative.gift.${kind} avec le kind initial.",
+          "impact": "Libellé de don potentiellement différent de la ressource transférée si le type disponible change avant le clic. Cas conditionnel déduit du code, non reproduit.",
+          "editorial_handling": "Aucun ajout de variable ni changement de routage ; dictionnaires de dons conservés comme fragments."
+        }
+      ],
+      "id": "npc-aid-transfer-observations",
+      "verification": "Static source inspection only; no targeted execution or browser reproduction.",
+      "base_version": "0.2.151",
+      "source_integrity": [
+        {
+          "file": "src/javascript/50-npc/44-npc-initiative-events.js",
+          "byte_identical_to_v151": true,
+          "sha256": "9ae83c2bcab56975fd1ab51855c3792bdc61060866318e1d0593347d811b601e"
+        },
+        {
+          "file": "src/javascript/40-world/30-inventory-system.js",
+          "byte_identical_to_v151": true,
+          "sha256": "f8c21639a1c772c837cd7215daa82cae8def8f702bc779b605fc47c9a742c6ed"
+        }
+      ],
+      "report_summary": "Dons spontanés des habitants : grantNeed ignore le refus d’ajout de l’inventaire plein et peut annoncer un don sans objet ajouté ; il peut aussi changer de ressource de secours sans renvoyer ce type aux libellés. Ces deux écarts préexistants sont constatés dans le code, sans reproduction ciblée ni correction mécanique dans cette version. Les formulations n’ajoutent aucune promesse de rangement."
+    },
+    {
+      "id": "npc-aftermath-echo-id-not-carried",
+      "file": "src/javascript/50-npc/44-npc-initiative-events.js",
+      "evidence": [
+        "NPCInitiatives.typeFor : delayed=SocialAftermath.next(person), puis return {type:aftermath,priority:142,echoId:delayed.id}.",
+        "register(npc_spontaneous_approach).createInstance : copie personId, initiativeType, debtId, aidKind, requestKind, pressureKind, approachMotive, actorIds ; aucun champ echoId.",
+        "NPCInitiatives.render : cherche item.id===instance.echoId && status===pending ; aucune entrée normale ne correspond à undefined ; finish(cancelled,{reason:aftermathResolved}).",
+        "Usage alternatif actif : SocialAftermath.opening retourne echoId ; ConversationProviders.socialAftermath.mode le retrouve et resolveAction le transmet à respond."
+      ],
+      "decision": "Ne pas corriger ce routage pendant la reprise éditoriale. Ne revendiquer ni branche spontanée jouée ni nouvel effet. Conserver la mécanique actuelle ; les textes partagés sont relus pour leur usage réel en conversation normale.",
+      "patch_created": false,
+      "test_run": false,
+      "event_id": "npc_spontaneous_approach",
+      "status": "observed_existing_behavior_not_changed",
+      "verification": "Static source inspection; no new execution test or browser reproduction.",
+      "baseline_runtime_source_byte_identical_at_observation": true,
+      "report_summary": "L’approche spontanée ne transmet pas echoId à sa branche de suivi social, qui se ferme alors. Les mêmes répliques restent utilisées dans les conversations ordinaires avec les PNJ."
+    },
+    {
+      "event_id": "drug_ritual_invitation",
+      "status": "observed_existing_behavior_not_changed",
+      "sources": [
+        {
+          "file": "src/javascript/52-drugs/16-drug-context-events.js",
+          "function": "ContextEvents.registry.drug_ritual_invitation.open / drink callback",
+          "observation": "Calcule quality clean/diluted, appelle grantDose(quality, ritualCircle, actor, {ignoreCapacity:true}), puis consumeMyceliumWater() sans lotIndex ; les valeurs de texte et details.quality utilisent la qualité proposée calculée avant consommation."
+        },
+        {
+          "file": "src/javascript/52-drugs/10-drug-core.js",
+          "function": "setup.Drugs.registerCarriedDose",
+          "observation": "Ajoute la dose au bout de state.carriedLots avec push."
+        },
+        {
+          "file": "src/javascript/52-drugs/14-drug-effects.js",
+          "function": "setup.Drugs.consumeMyceliumWater",
+          "observation": "Sans options.lotIndex, requestedLotIndex vaut 0 ; takeLot(0) puis removeDoseFromInventory(0), effets et résultat calculés à partir du lot sélectionné."
+        }
+      ],
+      "effect": "Si au moins un lot préexiste, le callback peut consommer le premier lot porté au lieu de la dose rituelle nouvellement ajoutée. Le résultat (relief/badReaction/overdose) provient du lot consommé, tandis que {quality} continue de décrire la qualité proposée de la coupe. La nouvelle dose peut rester portée. Sans lot préexistant, les deux coïncident.",
+      "scope": "Observation technique distincte de la reprise éditoriale. Aucun fichier source ou calcul modifié pour ce comportement.",
+      "verification": "Static source inspection; no new execution test or browser reproduction.",
+      "baseline_runtime_sources_byte_identical_at_observation": true,
+      "report_summary": "Lors du rite, la consommation sélectionne par défaut le premier lot porté. En présence d’un stock antérieur, cette dose peut différer de celle qui vient d’être offerte ; la qualité affichée décrit la coupe proposée."
+    }
+  ]
+}

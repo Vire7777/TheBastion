@@ -1,0 +1,76 @@
+/* SOUPIR novels: independent reading surface, no SugarCube passage transitions. */
+body.soupir-books-open { overflow: hidden; }
+#menu-item-library[hidden] { display: none !important; }
+.soupir-books-overlay {
+    position: fixed; inset: 0; z-index: 100000;
+    padding: max(0.7rem, env(safe-area-inset-top, 0px)) max(0.6rem, env(safe-area-inset-right, 0px)) max(0.7rem, env(safe-area-inset-bottom, 0px)) max(0.6rem, env(safe-area-inset-left, 0px));
+    box-sizing: border-box; display: flex; align-items: center; justify-content: center;
+    background: rgba(5, 8, 8, 0.97); color: #e7e0d4;
+    font-family: Georgia, "Palatino Linotype", serif;
+}
+.soupir-books-dialog {
+    display: flex; flex-direction: column; width: min(100%, 1140px); height: 100%; max-height: 960px;
+    min-height: 0; overflow: hidden; border: 1px solid rgba(198, 164, 119, 0.35);
+    background: #171a19; box-shadow: 0 20px 80px rgba(0,0,0,0.7);
+}
+.soupir-books-top {
+    display: flex; justify-content: space-between; align-items: center;
+    gap: 1rem; flex-shrink: 0; border-bottom: 1px solid rgba(208, 174, 124, 0.2);
+    padding: 0.65rem 1rem; background: #101312;
+}
+.soupir-books-brand { color: #d7c2a0; font-size: .87rem; letter-spacing: .12em; font-weight: 600; }
+.soupir-books-overlay button {
+    box-sizing: border-box; cursor: pointer; border: 1px solid rgba(203, 157, 107, .55);
+    border-radius: 3px; background: #342c23; color: #f6e6cc;
+    padding: .55rem .8rem; min-height: 42px; font-family: inherit; font-size: .92rem;
+    text-align: center; line-height: 1.3; transition: background-color .15s ease;
+}
+.soupir-books-overlay button:hover:not(:disabled),
+.soupir-books-overlay button:focus-visible:not(:disabled) { background: #574232; outline: 2px solid #ccac80; outline-offset: 2px; }
+.soupir-books-overlay button:disabled { opacity: .35; cursor: default; }
+.soupir-books-overlay button.soupir-books-subtle,
+.soupir-books-overlay button.soupir-books-back { background: #222522; border-color: #505049; }
+.soupir-books-close { flex-shrink: 0; font-size: 1.7rem !important; width: 44px; padding: .2rem .5rem !important; }
+.soupir-books-content { min-height: 0; flex: 1; overflow-y: auto; padding: 1.4rem 1.8rem 1.8rem; box-sizing: border-box; display: flex; flex-direction: column; }
+.soupir-books-heading { color: #f1e4ce; font-size: clamp(1.45rem, 2.7vw, 2.2rem); font-weight: 500; margin: .2rem 0 .6rem; letter-spacing: .02em; }
+.soupir-books-intro { color: #d9d2c7; font-size: 1.05rem; margin: 0 0 .7rem; }
+.soupir-books-warning { color: #c0a58b; font-size: .95rem; margin: 0 0 1.5rem; line-height: 1.5; }
+.soupir-books-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.3rem; align-items: stretch; margin-top: .5rem; }
+.soupir-books-card { padding: 1rem; display: flex; flex-direction: column; align-items: center; text-align: center; background: #202320; border: 1px solid #373b35; }
+.soupir-books-cover { display: block; width: min(100%, 230px); aspect-ratio: 373 / 607; object-fit: contain; background: #141615; border: 1px solid #45453d; }
+.soupir-books-card h2 { font-size: 1.35rem; font-weight: 500; margin: 1rem 0 .35rem; color: #f5e6c5; }
+.soupir-books-meta { color: #b8ad9f; font-size: .83rem; line-height: 1.4; margin: 0 0 auto; }
+.soupir-books-summary { color: #dbd1c2; font-size: .86rem; line-height: 1.45; margin: .6rem 0 0; }
+.soupir-books-card-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; width: 100%; }
+.soupir-books-chapter-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; margin-top: 1rem; padding-bottom: 1rem; }
+.soupir-books-overlay button.soupir-books-chapter { display: block; width: 100%; text-align: left; background: #252824; border: 1px solid #4a4940; padding: .75rem .85rem; }
+.soupir-books-back { align-self: flex-start; margin-bottom: .85rem; }
+.soupir-books-continue { align-self: flex-start; margin: .75rem 0; }
+.soupir-books-loading { text-align: center; margin: auto; }
+.soupir-books-reader-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem; margin-bottom: .65rem; }
+.soupir-books-reader-toolbar .soupir-books-back { margin: 0 auto 0 0; }
+.soupir-books-reading-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; background: #1e201e; border: 1px solid #373930; }
+.soupir-books-reading-page { max-width: 710px; margin: 0 auto; padding: 2rem clamp(1rem, 5vw, 3rem) 4rem; line-height: 1.73; color: #eee3ce; }
+.soupir-books-reading-page h1 { font-weight: 500; font-size: 1.65em; color: #f1d9ae; margin: .35em 0 1.5em; line-height: 1.3; }
+.soupir-books-reading-page p { margin: 0 0 1.05em; text-indent: 0; overflow-wrap: break-word; hyphens: auto; white-space: pre-line; }
+.soupir-books-reading-page .soupir-books-volume-label { text-transform: uppercase; color: #aa9881; letter-spacing: .14em; font-size: .65em; margin: 0 0 .9em; }
+.soupir-books-footer { padding: .5rem 0 0; font-size: .75rem; text-align: right; color: #a99e8c; }
+@media (max-width: 650px) {
+    .soupir-books-overlay { padding: 0; }
+    .soupir-books-dialog { max-height: none; border: 0; }
+    .soupir-books-top { padding: .5rem .7rem; }
+    .soupir-books-brand { font-size: .75rem; }
+    .soupir-books-content { padding: 1rem .8rem 1.4rem; }
+    .soupir-books-grid { grid-template-columns: 1fr; gap: .8rem; }
+    .soupir-books-card { display: grid; grid-template-columns: 100px 1fr; text-align: left; column-gap: 1rem; align-items: start; }
+    .soupir-books-cover { grid-row: span 3; width: 100px; }
+    .soupir-books-card h2 { margin: .2rem 0; }
+    .soupir-books-summary { color: #dbd1c2; font-size: .86rem; line-height: 1.45; margin: .6rem 0 0; }
+.soupir-books-card-actions { margin-top: .5rem; justify-content: flex-start; }
+    .soupir-books-chapter-list { grid-template-columns: 1fr; }
+    .soupir-books-reader-toolbar { gap: .3rem; }
+    .soupir-books-reader-toolbar button { flex: 1 1 auto; padding: .35rem .5rem; font-size: .82rem; }
+    .soupir-books-reader-toolbar .soupir-books-back { flex: 1 0 100%; }
+    .soupir-books-reading-page { padding: 1.4rem .95rem 3rem; line-height: 1.65; }
+}
+@media (prefers-reduced-motion: reduce) { .soupir-books-overlay button { transition: none; } }

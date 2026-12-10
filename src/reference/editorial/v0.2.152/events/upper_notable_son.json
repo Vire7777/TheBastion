@@ -1,0 +1,300 @@
+{
+  "sequence": 75,
+  "id": "upper_notable_son",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "upper.story.notable.lead",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.notable.result.bribeFailed",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.notable.result.bribed",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.notable.result.compensated",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.notable.result.compensationFailed",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.notable.result.family",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.notable.result.investigationUnclear",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.notable.result.neutral",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.notable.result.victim",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.notable.truth.lead",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 9,
+  "localized_changes": 30,
+  "notes": "Dix clés relues dans les quatre langues. Investigation incertaine conservée intégralement ; seules les fautes ES de compensated et compensationFailed retouchées dans ces deux clés. Parent et victime sans sexe ou métier imposé ; seul le fils reste explicitement adulte et masculin. Placeholders et leur multiplicité inchangés, sans suffixe HU sur les noms. truth garde provocation/menace initiale, premier coup défendable, puis poursuite punitive à terre ; peut être ouvert par enquête, compensation ou corruption. family/victim/neutral ne prétendent à aucune enquête préalable et ne promettent pas de peine judiciaire. Réactions visibles remplacent jugements généraux ; aucun nouveau combat ni biographie. Douze jetons d’indemnité toujours famille vers victime en fiction, sans crédit joueur ; corruption crédite seulement {amount}=10 et échec ne paie rien. Aucun changement de moteur.",
+  "entries": {
+    "upper.story.notable.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Des cris dans une cour des Quartiers Hauts. Quand vous arrivez, deux personnes retiennent quelqu'un par les bras. {son}, fils adulte de {parent}, frappait encore l'homme à terre quand on s'est interposé. {victim} a du mal à se relever. La famille parle de légitime défense ; {victim} dit que le danger était déjà passé. Tout le monde cherche déjà un témoin prêt à choisir sa version.",
+        "after": "Des cris dans une cour des Quartiers Hauts. Quand vous arrivez, deux personnes retiennent quelqu’un par les bras. {parent} se tient à côté. C’est son fils adulte, {son}, qui frappait encore la personne à terre quand on s’est interposé. {victim} a du mal à se relever. La famille parle de légitime défense ; {victim} dit que le danger était déjà passé. « Vous allez laisser dire ça ? » La question vient des deux côtés."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "Shouting in an Upper District courtyard. When you get there, two people are holding someone back by the arms. {son}, the adult son of {parent}, was still hitting the man on the ground when others stepped in. {victim} can barely get up. The family calls it self-defence; {victim} says the danger was already over. Everyone is already looking for a witness willing to pick a version.",
+        "after": "Shouting in an Upper District courtyard. When you get there, two people are holding someone back by the arms. {parent} stands close by. It was their adult son, {son}, who was still hitting the person on the ground when others stepped in. {victim} can barely get up. The family calls it self-defence; {victim} says the danger was already over. \"Are you going to let them say that?\" The question comes from both sides."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Gritos en un patio de los Barrios Altos. Cuando llegas, dos personas sujetan a alguien por los brazos. {son}, el hijo adulto de {parent}, seguía golpeando al hombre caído cuando la gente se interpuso. {victim} apenas consigue levantarse. La familia habla de defensa propia; {victim} dice que el peligro ya había pasado. Todos buscan ya un testigo dispuesto a elegir una versión.",
+        "after": "Gritos en un patio de los Barrios Altos. Cuando llegas, dos personas sujetan a alguien por los brazos. {parent} está al lado. Su hijo adulto, {son}, seguía golpeando a la persona que estaba en el suelo cuando la gente se interpuso. {victim} apenas consigue levantarse. La familia habla de defensa propia; {victim} dice que el peligro ya había pasado. «¿Vas a dejar que digan eso?» La pregunta llega de ambos lados."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Kiabálás egy Felső Negyedbeli udvaron. Mire odaérsz, ketten valakit a karjánál fogva tartanak vissza. {son}, {parent} felnőtt fia, még akkor is ütötte a földön fekvő férfit, amikor mások közbeléptek. {victim} alig tud felállni. A család önvédelemről beszél; {victim} szerint a veszély már elmúlt. Mindenki máris olyan tanút keres, aki hajlandó választani egy változatot.",
+        "after": "Kiabálás a Felső negyed egyik udvarán. Mire odaérsz, ketten valakit a karjánál fogva tartanak vissza. {parent} a közelben áll. A felnőtt fia, {son}, még akkor is ütötte a földön fekvő embert, amikor mások közbeléptek. {victim} alig tud felállni. A család önvédelemről beszél; {victim} szerint a veszély már elmúlt. „És ezt hagyod?” Mindkét oldalról tőled várnak választ."
+      }
+    },
+    "upper.story.notable.result.bribeFailed": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Votre demande d'argent insulte la famille sans acheter sa coopération. Vous repartez sans paiement et sans confiance.",
+        "after": "« Vous nous prenez pour qui ? » Votre demande coupe court à la discussion. Personne ne sort de jetons."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The request for money insults the family without buying their cooperation. You leave with neither payment nor trust.",
+        "after": "\"What do you take us for?\" Your request brings the discussion to an abrupt stop. No money changes hands."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "La petición de dinero ofende a la familia sin comprar su cooperación. Te marchas sin pago y sin confianza.",
+        "after": "«¿Por quién nos tomas?» Tu petición corta la conversación. Nadie saca una sola ficha."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A pénzkérés megsérti a családot, de nem vásárol együttműködést. Fizetség és bizalom nélkül távozol.",
+        "after": "„Minek nézel minket?” A kérésedre véget ér a beszélgetés. Senki sem vesz elő zsetont."
+      }
+    },
+    "upper.story.notable.result.bribed": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "La famille paie {amount} jetons pour une version qui protège son fils. Vous gagnez de l'argent et du crédit en haut tandis que le coût est supporté ailleurs.",
+        "after": "La famille compte {amount} jetons pour vous. « Vous voyez bien qu’il se défendait. » Vous rangez l’argent. La victime vous tourne le dos."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The family pays {amount} tokens for a version of events that protects its son. You gain money and standing upstairs while the cost is carried elsewhere.",
+        "after": "The family counts out {amount} tokens for you. \"Surely you can see he was defending himself.\" You put the money away. The victim turns away from you."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "La familia paga {amount} fichas por una versión que protege a su hijo. Ganas dinero y posición arriba mientras el coste se soporta en otra parte.",
+        "after": "La familia cuenta {amount} fichas para ti. «Estaba defendiéndose, ya lo ves.» Guardas el dinero. La víctima te da la espalda."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A család {amount} zsetont fizet egy olyan történetért, amely védi a fiát. Pénzt és felső negyedbeli tekintélyt nyersz, miközben a költséget más viseli.",
+        "after": "A család leszámol neked {amount} zsetont. „Hát nem látod, hogy csak védekezett?” Elteszed a pénzt. Az áldozat elfordul tőled."
+      }
+    },
+    "upper.story.notable.result.compensated": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "La famille verse les douze jetons. La victime les prend sans accepter de dire que les coups n'étaient rien. On vous reproche le montant des deux côtés, mais personne ne reprend l'argent.",
+        "after": "La famille verse les douze jetons. La victime les prend sans accepter de dire que les coups n'étaient rien. On vous reproche le montant des deux côtés, mais personne ne reprend l'argent."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The family pays the twelve tokens. The victim takes them without agreeing that the beating was nothing. Both sides complain to you about the amount. Nobody takes the money back.",
+        "after": "The family pays the twelve tokens. The victim takes them without agreeing that the beating was nothing. Both sides complain to you about the amount. Nobody takes the money back."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "La familia paga los doce fichas. La víctima los acepta sin decir que la paliza no fue nada. Ambos bandos se quejan de la cantidad, pero nadie retira el dinero.",
+        "after": "La familia paga las doce fichas. La víctima las acepta sin decir que la paliza no fue nada. Ambos bandos se quejan de la cantidad, pero nadie retira el dinero."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A család kifizeti a tizenkét zsetont. Az áldozat elfogadja, de nem mondja, hogy az ütések nem számítottak. Mindkét oldal az összeget kifogásolja nálad. A pénzt senki sem veszi vissza.",
+        "after": "A család kifizeti a tizenkét zsetont. Az áldozat elfogadja, de nem mondja, hogy az ütések nem számítottak. Mindkét oldal az összeget kifogásolja nálad. A pénzt senki sem veszi vissza."
+      }
+    },
+    "upper.story.notable.result.compensationFailed": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "« Vous ne comprenez pas. » Vous l'entendez des deux côtés. Votre compromis n'aboutit pas ; les accusations reprennent avant même que vous ayez fini de parler.",
+        "after": "« Vous ne comprenez pas. » Vous l'entendez des deux côtés. Votre compromis n'aboutit pas ; les accusations reprennent avant même que vous ayez fini de parler."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "\"You don't understand.\" You hear it from both sides. Your compromise goes nowhere; the accusations resume before you've finished speaking.",
+        "after": "\"You don't understand.\" You hear it from both sides. Your compromise goes nowhere; the accusations resume before you've finished speaking."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "«No lo entiendes.» Lo oyes de ambos lados. Tu compromiso no prospera; las acusaciones vuelven antes de que termines de hablar.",
+        "after": "«No lo entiendes.» Lo oyes de ambos lados. Tu propuesta de acuerdo no prospera; las acusaciones vuelven antes de que termines de hablar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "„Ezt maga nem érti.” Mindkét oldalról ezt hallod. A kompromisszumból semmi sem lesz; a vádaskodás már azelőtt újrakezdődik, hogy befejeznéd a mondatot.",
+        "after": "„Ezt maga nem érti.” Mindkét oldalról ezt hallod. A kompromisszumból semmi sem lesz; a vádaskodás már azelőtt újrakezdődik, hogy befejeznéd a mondatot."
+      }
+    },
+    "upper.story.notable.result.family": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "La version de la famille devient celle qui compte. Les Quartiers Hauts apprécient votre loyauté. En bas, on raconte l'histoire autrement, et votre nom y figure, du mauvais côté.",
+        "after": "La famille répète vos paroles à ceux qui s’approchent. « Voilà. » On vous serre la main. Dans les Bas quartiers, ces mêmes paroles vous valent des reproches."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The family's version becomes the one that counts. The Upper District appreciates your loyalty. Down below, they tell the story differently, and your name is in it, on the wrong side.",
+        "after": "The family repeats your words to anyone who comes closer. \"Exactly.\" Someone offers you a handshake. In the Lower District, those same words earn you reproaches."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "La versión de la familia se convierte en la que cuenta. Los Barrios Altos agradecen tu lealtad. Abajo, la historia se cuenta de otra manera, y tu nombre aparece en ella, en el lado equivocado.",
+        "after": "La familia repite tus palabras a quienes se acercan. «Eso es.» Te estrechan la mano. En los Barrios Bajos, esas mismas palabras te valen reproches."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A család változata lesz az, ami számít. A Felső Negyed értékeli a lojalitásodat. Odalent másképp mesélik a történetet, és a te neved is benne van, a rossz oldalon.",
+        "after": "A család megismétli a szavaidat az odalépőknek. „Pontosan.” Kezet fognak veled. Az Alsó negyedben ugyanezekért a szavakért szemrehányást kapsz."
+      }
+    },
+    "upper.story.notable.result.neutral": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous refusez d'être le témoin décisif. Les deux camps continuent sans vous, et tous deux remarquent que vous avez choisi de ne pas les aider.",
+        "after": "Vous dites que vous ne prendrez pas parti. On se tourne aussitôt vers quelqu’un derrière vous : « Et vous ? » La dispute continue pendant que vous vous écartez."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You refuse to become the decisive witness. Both sides continue without you, and both notice that you chose not to help them.",
+        "after": "You say you are not taking sides. The question moves straight to someone behind you. \"What about you?\" The argument continues as you step aside."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Te niegas a convertirte en el testigo decisivo. Ambos bandos siguen sin ti y ambos recuerdan que elegiste no ayudarlos.",
+        "after": "Dices que no vas a tomar partido. Enseguida se vuelven hacia alguien que está detrás de ti: «¿Y tú?» La discusión continúa mientras te apartas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Nem vállalod a döntő tanú szerepét. Mindkét oldal nélküled folytatja, és mindkettő megjegyzi, hogy úgy döntöttél, nem segítesz.",
+        "after": "Kijelented, hogy nem foglalsz állást. Máris a mögötted állóhoz fordulnak. „És te?” A vita folytatódik, miközben félreállsz."
+      }
+    },
+    "upper.story.notable.result.victim": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous affirmez que les coups ont continué après la fin de la menace. La famille perd le contrôle du récit et retiendra votre nom ; ailleurs, des travailleurs apprennent qu'une personne a enfin refusé de se coucher.",
+        "after": "Vous affirmez que les coups ont continué une fois la menace passée. La famille vous coupe pour revenir au début de l’altercation ; vous maintenez ce que vous avez dit. Dans les Bas quartiers, on vous remercie d’avoir pris la parole pour la victime."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You state that the beating continued after the threat was over. The family loses control of the story and will remember your name; workers elsewhere hear that someone finally refused to bend.",
+        "after": "You state that the blows continued after the threat was over. The family interrupts to return to how the fight began; you stand by what you said. In the Lower District, people thank you for speaking up for the victim."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Declaras que los golpes continuaron después de terminar la amenaza. La familia pierde el control del relato y recordará tu nombre; trabajadores de otros lugares oyen que alguien finalmente se negó a inclinarse.",
+        "after": "Afirmas que los golpes continuaron cuando la amenaza ya había pasado. La familia te interrumpe para volver al inicio de la pelea, pero mantienes lo que has dicho. En los Barrios Bajos te agradecen que hayas hablado en favor de la víctima."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Kijelented, hogy a verés a fenyegetés megszűnése után is folytatódott. A család elveszíti az irányítást a történet felett és megjegyzi a neved; máshol a munkások azt hallják, hogy valaki végre nem hajolt meg.",
+        "after": "Kijelented, hogy az ütések a veszély elmúltával is folytatódtak. A család közbevág, és a vita elejére tereli a szót, de kitartasz amellett, amit mondtál. Az Alsó negyedben megköszönik, hogy kiálltál az áldozat mellett."
+      }
+    },
+    "upper.story.notable.truth.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Les détails sont mauvais pour tout le monde. {victim} a bien provoqué et menacé {son}, et le premier coup pouvait se défendre. Mais une fois {victim} à terre, {son} a continué à le battre pour le punir. {parent} veut que cette distinction disparaisse.",
+        "after": "Les faits se précisent. {victim} a bien provoqué et menacé {son}. Le premier coup pouvait se défendre. Mais une fois {victim} à terre, {son} a continué à frapper pour punir. Quand on en vient à ces coups-là, {parent} ramène aussitôt la discussion à la menace du début."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The details line up badly for everyone. {victim} did provoke and threaten {son}, and the first blow was defensible. But once {victim} was down, {son} kept beating him as punishment. {parent} wants the distinction buried.",
+        "after": "{victim} did provoke and threaten {son}. The first blow could be justified. But once {victim} was down, {son} kept beating them as punishment. Whenever those later blows come up, {parent} steers the conversation back to the original threat."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Los detalles dejan mal a todos. {victim} sí provocó y amenazó a {son}, y el primer golpe podía justificarse. Pero una vez {victim} estaba en el suelo, {son} siguió golpeándolo como castigo. {parent} quiere borrar esa diferencia.",
+        "after": "{victim} provocó y lanzó amenazas. {son} respondió con un primer golpe que podía justificarse. Pero, una vez {victim} en el suelo, {son} siguió dando golpes como castigo. Cuando se mencionan esos golpes, {parent} vuelve enseguida a la amenaza inicial."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A részletek senkinek sem kedveznek. {victim} valóban provokálta és megfenyegette {son} személyt, az első ütés pedig védhető volt. De amikor {victim} már a földön feküdt, {son} büntetésként tovább verte. {parent} azt akarja, hogy ez a különbség eltűnjön.",
+        "after": "{victim} provokált és fenyegetőzött, {son} első ütése ezért még védhető volt. De miután {victim} földre került, {son} büntetésből tovább ütötte. Ha a későbbi ütésekről esik szó, {parent} rögtön a kezdeti fenyegetésre tereli vissza a beszélgetést."
+      }
+    }
+  }
+}

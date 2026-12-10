@@ -1,0 +1,53 @@
+:: BastionUpperDistrict [nobr]
+<<run setup.UpperDistrict.prepareVisit()>>
+<<set _upperDescription = setup.UpperDistrict.currentDescription()>>
+<section class="district-shell bastion-location-screen upper-district-screen">
+    <h1><<i18n "bastion.map.location.13">></h1>
+    <div class="district-intro story-text-block upper-district-introduction">
+        <<textlines _upperDescription>>
+    </div>
+    <<upperdistrictpanel>>
+</section>
+
+:: BastionUpperGamingHouse [nobr]
+<<if !setup.UpperDistrict.hasAccess() || !setup.UpperDistrict.isGamingOpen()>>
+    <<goto "BastionUpperDistrict">>
+<<else>>
+<<run setup.World.arrive(13)>>
+<section class="district-shell bastion-location-screen upper-gaming-screen">
+    <h1><<i18n "upper.gaming.name">></h1>
+    <div class="story-text-block">
+        <div><<i18n "upper.gaming.description.1">></div>
+        <div><<i18n "upper.gaming.description.2">></div>
+    </div>
+    <<uppergamingpanel>>
+    <div class="passage-actions">
+        <<i18nlink "upper.gaming.leave" "BastionUpperDistrict">>
+    </div>
+</section>
+<</if>>
+
+:: BastionUpperHome [nobr]
+<<if setup.UpperDistrict.isOwner()>>
+    <<goto "BastionHome">>
+<<else>>
+    <<goto "BastionUpperDistrict">>
+<</if>>
+
+
+:: BastionBossResidence [nobr]
+<<if !setup.UnderworldVenues || !setup.UnderworldVenues.canEnterResidence()>>
+    <<goto "BastionUpperDistrict">>
+<<else>>
+<<run setup.World.arrive(13)>>
+<section class="district-shell bastion-location-screen boss-residence-screen">
+    <h1><<i18n "boss035.title">></h1>
+    <div class="story-text-block boss-residence-introduction">
+        <<i18n "boss035.intro">>
+    </div>
+    <<bossresidencepanel>>
+    <div class="passage-actions">
+        <<i18nlink "council.home.leaveUpper" "BastionUpperDistrict">>
+    </div>
+</section>
+<</if>>

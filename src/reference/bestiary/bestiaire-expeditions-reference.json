@@ -1,0 +1,314 @@
+{
+  "title": "Bestiaire transversal SOUPIR / Haven pour les expeditions",
+  "documentationVersion": "0.3.50",
+  "playable": false,
+  "source_haven": {
+    "archive": "Soupir_In_Search_Of_Haven_FULL_v0.0.160(1).zip",
+    "bytes": 86195121,
+    "sha256": "6a9643f450a796ad53f21cccad0ca08307fa7f489b20a9e3f43b121dde945bc6",
+    "entries": 325
+  },
+  "source_bastion": "SOUPIR_The_Bastion_src_v0.3.49_CANDIDAT.zip",
+  "canon_profiles": [
+    {
+      "id": "ronde",
+      "name": "Rondes",
+      "provenance": "novelCanon",
+      "kind": "organisme_ressource",
+      "nature": "Production organique du réseau mycélien",
+      "description": "Excroissances vivantes du réseau ; elles peuvent gonfler, arriver à maturité et exploser. La récolte donne une ressource précieuse mais expose à des projections corrosives. Le sol et le Bourdon peuvent donner des signes avant-coureurs.",
+      "habitats": "Extérieur, champs de Rondes ; dans Haven, ressource de marais (liste des ressources).",
+      "source": "SOUPIR I, scène de Ronde et Crocheuses ; SOUPIR II, ouverture ; SOUPIR III, ressources et dangers ; Haven resources:67 et events:169.",
+      "limitations": "Les modalités numériques de la récolte relèvent de The Bastion. Une case exploitée ne produit plus de Rondes durant cette expédition."
+    },
+    {
+      "id": "crocheuse",
+      "name": "Crocheuses",
+      "provenance": "novelCanon",
+      "kind": "creature",
+      "nature": "Prédateurs filamenteux associés au réseau",
+      "description": "Corps effilés, rapides, sans tête ni yeux reconnaissables ; filaments torsadés, chair et fibres d’aspect végétal. Elles peuvent se dissimuler dans le bois et fondre brutalement sur une proie ; leur attaque est extrêmement dangereuse.",
+      "habitats": "Lisières, forêts, abords des Rondes ; Haven les associe à la forêt.",
+      "source": "SOUPIR I, scène d’observation d’une attaque (vers paragraphes 265-276 du DOCX FR) ; SOUPIR II, attaque de convoi ; Haven terrain_definitions.gd:59.",
+      "limitations": "Toute échappatoire doit rester cohérente avec la vitesse et la gravité attestées dans les romans."
+    },
+    {
+      "id": "mange_douce",
+      "name": "Mange-Douce",
+      "provenance": "novelCanon",
+      "kind": "creature",
+      "nature": "Masse vivante prédatrice",
+      "description": "Masse molle, jaunâtre, qui attire et apaise sa proie par une sensation trompeuse ; la lourdeur puis la paralysie s’installent avant la digestion. Elle n’est ni une drogue, ni une ressource de commerce ordinaire.",
+      "habitats": "Dans Haven, danger possible en plaine, forêt, forêt dense et marais ; le roman II la montre en extérieur.",
+      "source": "SOUPIR II, chapitres 5-6 ; Haven terrain_definitions.gd:19 et event_definitions.gd:52.",
+      "limitations": "Ne pas inventer un effet hallucinogène de type potion ; ne pas rendre le contact sans danger."
+    },
+    {
+      "id": "verrier",
+      "name": "Verriers",
+      "provenance": "novelCanon",
+      "kind": "creature",
+      "nature": "Hybrides plante/animal/champignon",
+      "description": "Organismes gélatineux translucides, très faiblement lumineux, adhérant aux parois ; l’intérieur montre des structures et de petits insectes lentement intégrés. Leur beauté silencieuse est une rencontre en soi, pas une menace automatique.",
+      "habitats": "Parois et abris rocheux dans le roman III ; rencontre de route dans Haven.",
+      "source": "SOUPIR III, chapitre 10 Les Verriers ; Haven event_definitions.gd:91.",
+      "limitations": "Le roman ne justifie pas de les faire attaquer intentionnellement les humains ; un événement dangereux exigera une raison précise et validée."
+    },
+    {
+      "id": "ignifere",
+      "name": "Ignifères",
+      "provenance": "novelCanon",
+      "kind": "creature",
+      "nature": "Petits reptiles ou salamandres thermiques",
+      "description": "Animaux de la taille d’une paume, proches de petits lézards à longue queue ; ils s’immobilisent puis avancent par bonds ou accélérations brusques. Attirés par la chaleur, ils peuvent se rassembler massivement et s’agripper à la peau et aux vêtements, devenant mortels.",
+      "habitats": "Secteurs très chauds, pierre chauffée, plaine brûlée, forêt brûlée ; mine/foyer du roman III.",
+      "source": "SOUPIR III, chapitre 11 Le feu purificateur ; Haven terrain_definitions.gd:138 et event_definitions.gd:134.",
+      "limitations": "Leur danger dépend du contexte ; ne jamais les représenter comme des spores ou comme du mycélium."
+    },
+    {
+      "id": "voilard",
+      "name": "Voilards",
+      "provenance": "gameOriginal",
+      "kind": "creature_ressource",
+      "nature": "Petits mammifères arboricoles gris à membrane de vol plané",
+      "description": "Petits mammifères gris pouvant planer entre les arbres. Le Bastion les traite comme gibier possible ; Haven les répertorie aussi parmi les ressources de colline, dont la peau sert à confectionner une couverture.",
+      "habitats": "Arbres / bordure forestière dans The Bastion ; collines comme ressource dans Haven.",
+      "source": "The Bastion, src/javascript/10-core/06-canon-registry.js (gameOriginal) ; Haven resources:32, items:302, craft:57 et illustration voilard.png.",
+      "limitations": "Non attestés comme espèce des romans SOUPIR dans le registre actuel."
+    }
+  ],
+  "haven_profiles_original_records": [
+    {
+      "id": "soot_viper",
+      "name": "Vipère de suie",
+      "category": "danger / animal nommé",
+      "locations": [
+        "plaine",
+        "colline (rare)",
+        "forêt",
+        "marais"
+      ],
+      "evidence": [
+        "terrain:16",
+        "terrain:39",
+        "terrain:60",
+        "terrain:99"
+      ],
+      "mechanics": "Répertoriée comme danger potentiel dans les biomes ; aucune mécanique individualisée propre à la vipère identifiée.",
+      "image": null,
+      "novel": "Non attestée par recherche nominale dans les trois manuscrits français fournis.",
+      "description": "Aucune anatomie ou conduite vérifiable, hormis le nom de vipère et ses terrains.",
+      "present_in_bastion_v040_canon_registry": false,
+      "status": "haven_v0160_source_sans_attestation_roman",
+      "nature_of_evidence": "donnée de terrain / inventaire ou texte ; non équivalent à une IA de créature",
+      "recommended_game_status": "à traiter comme ajout du jeu Haven, sans confirmer canon romanesque"
+    },
+    {
+      "id": "saw_winged_locusts",
+      "name": "Criquets aux ailes dentelées",
+      "category": "danger / insectes",
+      "locations": [
+        "plaine"
+      ],
+      "evidence": [
+        "terrain:17",
+        "terrain:224",
+        "hazard_runtime:2079"
+      ],
+      "mechanics": "Sur place plusieurs phases, peut détruire des vivres marqués locust_food dans le stock commun : exposition minimale 2 phases, probabilité initiale 30 % (croît par phase, plafonnée à 78 %), 1 à 3 unités selon exposition.",
+      "image": null,
+      "novel": "Non attestés par recherche nominale dans les trois manuscrits français fournis.",
+      "description": "La forme des ailes est donnée par le nom, pas de détail supplémentaire.",
+      "present_in_bastion_v040_canon_registry": false,
+      "status": "haven_v0160_source_sans_attestation_roman",
+      "nature_of_evidence": "donnée de terrain / inventaire ou texte ; non équivalent à une IA de créature",
+      "recommended_game_status": "à traiter comme ajout du jeu Haven, sans confirmer canon romanesque"
+    },
+    {
+      "id": "glass_flowers",
+      "name": "Fleurs de verre",
+      "category": "danger / végétal ou organisme floral (type exact non établi)",
+      "locations": [
+        "plaine",
+        "colline",
+        "plaine brûlée (occasionnel)"
+      ],
+      "evidence": [
+        "terrain:18",
+        "terrain:37",
+        "terrain:140"
+      ],
+      "mechanics": "Présentes dans les listes de dangers ; pas d’effet comportemental dédié identifié.",
+      "image": null,
+      "novel": "Non attestées par recherche nominale dans les trois manuscrits français fournis.",
+      "description": "Ne pas assimiler automatiquement aux Verriers, organismes canoniques distinctement nommés.",
+      "present_in_bastion_v040_canon_registry": false,
+      "status": "haven_v0160_source_sans_attestation_roman",
+      "nature_of_evidence": "donnée de terrain / inventaire ou texte ; non équivalent à une IA de créature",
+      "recommended_game_status": "à traiter comme ajout du jeu Haven, sans confirmer canon romanesque"
+    },
+    {
+      "id": "smoke_hornets",
+      "name": "Frelons-fumée",
+      "category": "danger / insectes",
+      "locations": [
+        "colline",
+        "montagne"
+      ],
+      "evidence": [
+        "terrain:38",
+        "terrain:119"
+      ],
+      "mechanics": "Dangers de terrain nommés ; aucune mécanique individualisée constatée.",
+      "image": null,
+      "novel": "Non attestés par recherche nominale dans les trois manuscrits français fournis.",
+      "description": "La biologie et la relation à la fumée ne sont pas explicitées par les sources.",
+      "present_in_bastion_v040_canon_registry": false,
+      "status": "haven_v0160_source_sans_attestation_roman",
+      "nature_of_evidence": "donnée de terrain / inventaire ou texte ; non équivalent à une IA de créature",
+      "recommended_game_status": "à traiter comme ajout du jeu Haven, sans confirmer canon romanesque"
+    },
+    {
+      "id": "grey_weavers",
+      "name": "Tisseurs gris",
+      "category": "danger / organisme colonial (taxonomie indéfinie)",
+      "locations": [
+        "forêt",
+        "forêt dense (colonies massives)"
+      ],
+      "evidence": [
+        "terrain:56",
+        "terrain:78"
+      ],
+      "mechanics": "Dangers de terrain nommés ; colonies massives évoquées en forêt dense ; aucune mécanique individualisée constatée.",
+      "image": null,
+      "novel": "Non attestés par recherche nominale dans les trois manuscrits français fournis.",
+      "description": "Le code ne dit pas que ce sont des araignées : ne pas attribuer de toile, de poison ou de morphologie inventés.",
+      "present_in_bastion_v040_canon_registry": false,
+      "status": "haven_v0160_source_sans_attestation_roman",
+      "nature_of_evidence": "donnée de terrain / inventaire ou texte ; non équivalent à une IA de créature",
+      "recommended_game_status": "à traiter comme ajout du jeu Haven, sans confirmer canon romanesque"
+    },
+    {
+      "id": "iron_eater",
+      "name": "Mange-Fer",
+      "category": "danger / organisme non décrit",
+      "locations": [
+        "montagne",
+        "forêt brûlée"
+      ],
+      "evidence": [
+        "terrain:121",
+        "terrain:158",
+        "terrain:235",
+        "hazard_runtime:2080"
+      ],
+      "mechanics": "Après au moins 3 phases sur une case concernée, peut détruire du matériel/objets marqués metal, y compris inventaires personnels : chance initiale 25 %, maximum 65 %, 1-2 unités selon exposition.",
+      "image": null,
+      "novel": "Non attesté par recherche nominale dans les trois manuscrits français fournis.",
+      "description": "Le code établit qu’il attaque le métal, sans établir sa morphologie, sa taille ou sa nature.",
+      "present_in_bastion_v040_canon_registry": false,
+      "status": "haven_v0160_source_sans_attestation_roman",
+      "nature_of_evidence": "donnée de terrain / inventaire ou texte ; non équivalent à une IA de créature",
+      "recommended_game_status": "à traiter comme ajout du jeu Haven, sans confirmer canon romanesque"
+    },
+    {
+      "id": "cendrier",
+      "name": "Cendriers",
+      "category": "insectes / prédateurs canoniques",
+      "locations": [
+        "colline",
+        "montagne",
+        "plaine brûlée",
+        "forêt brûlée",
+        "mine abandonnée (fréquents)"
+      ],
+      "evidence": [
+        "terrain:36",
+        "terrain:120",
+        "terrain:139",
+        "terrain:157",
+        "special_places:52"
+      ],
+      "mechanics": "Menace de terrain dans Haven ; pas de routine individualisée détectée. Dans le roman III ch.8, organismes à corps segmenté, camouflés en débris, s’accrochant et mordant, douloureux.",
+      "image": null,
+      "novel": "ATTESTÉS dans SOUPIR III, chapitre 8 « Les Cendriers » ; plusieurs scènes autour de la morsure et de leur camouflage.",
+      "description": "Ne pas les décrire comme de simples résidus inertes : la dissimulation fait partie de leur danger.",
+      "present_in_bastion_v040_canon_registry": false,
+      "status": "canon_roman",
+      "nature_of_evidence": "donnée de terrain / inventaire ou texte ; non équivalent à une IA de créature",
+      "recommended_game_status": "novelCanon (preuve roman III)"
+    },
+    {
+      "id": "black_pocket",
+      "name": "Poche-Noire",
+      "category": "ressource naturelle nommée / nature biologique non définie dans le code",
+      "locations": [
+        "marais"
+      ],
+      "evidence": [
+        "resources:28",
+        "resources:85",
+        "items:297",
+        "craft:61"
+      ],
+      "mechanics": "Ressource récoltable. Combinée à des insectes en appâts pour chasse aux rongeurs (une Poche-Noire + un lot d’insectes donnent deux appâts).",
+      "image": "assets/tiles/resources/black_pocket.png",
+      "novel": "Non attestée par recherche nominale dans les trois manuscrits français fournis.",
+      "description": "Illustration montrant une poche sombre bulbeuse organique ; classification biologique NON établie par la définition de l’objet.",
+      "present_in_bastion_v040_canon_registry": false,
+      "status": "haven_v0160_source_sans_attestation_roman",
+      "nature_of_evidence": "donnée de terrain / inventaire ou texte ; non équivalent à une IA de créature",
+      "recommended_game_status": "à traiter comme ajout du jeu Haven, sans confirmer canon romanesque"
+    },
+    {
+      "id": "broutemousse",
+      "name": "Broutemousse",
+      "category": "ressource naturelle nommée / silhouette animale sur illustration",
+      "locations": [
+        "colline",
+        "zones rocheuses (description d’objet)"
+      ],
+      "evidence": [
+        "resources:36",
+        "resources:82",
+        "items:307",
+        "craft:57"
+      ],
+      "mechanics": "Ressource récoltable ; utilisée notamment dans une couverture de peaux avec Voilard et lianes.",
+      "image": "assets/tiles/resources/broutemousse.png",
+      "novel": "Non attesté par recherche nominale dans les trois manuscrits français fournis.",
+      "description": "Illustration représentant deux animaux trapus de type rongeur couverts de mousse ; le code le traite comme un matériau, sans comportement animal simulé.",
+      "present_in_bastion_v040_canon_registry": false,
+      "status": "haven_v0160_source_sans_attestation_roman",
+      "nature_of_evidence": "donnée de terrain / inventaire ou texte ; non équivalent à une IA de créature",
+      "recommended_game_status": "à traiter comme ajout du jeu Haven, sans confirmer canon romanesque"
+    }
+  ],
+  "unknowns_to_confirm": {
+    "soot_viper": "Le nom et les habitats sont attestés. Est-elle venimeuse ? Quelle taille, quel comportement et quels signes d’alerte souhaites-tu ? ",
+    "glass_flowers": "Sont-elles un organisme passif, tranchant, toxique ou simplement sensible au contact ? Aucun de ces effets n’est encore prouvé par la source.",
+    "smoke_hornets": "Leur anatomie, leur agressivité et le sens de « fumée » ne sont pas décrits. Ont-ils un lien réel avec la fumée ? ",
+    "grey_weavers": "Leur nom et leurs colonies sont attestés, mais pas leur morphologie. Sont-ils des insectes, des filaments, ou autre chose ? ",
+    "iron_eater": "Seul l’effet sur le métal est attesté. Quel aspect, taille et mode d’attaque voudrais-tu retenir ?",
+    "broutemousse": "L’image représente deux animaux recouverts de mousse mais Haven les code comme ressource. Souhaites-tu en faire une espèce animale vivante explicitement rencontrable ?",
+    "black_pocket": "Haven la classe comme ressource de marais. Est-ce une poche organique végétale, une production mycélienne ou autre chose ?"
+  },
+  "map_rule": {
+    "cartography_skill": "navigation",
+    "localized_fr": "Orientation",
+    "range_hexes": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5
+    },
+    "reveals": "outline only, not contents",
+    "other_skills": "events and decisions only"
+  },
+  "harvest_rule": {
+    "ronde_tile": "one extraction attempt per expedition; never regenerate on revisit"
+  },
+  "source_integrity_note": "Original v0.0.160 research JSON preserved unchanged at src/reference/haven/bestiary-v0.0.160/"
+}

@@ -1,0 +1,48 @@
+{
+  "tones": [
+    "plain",
+    "reserved",
+    "warm",
+    "dry",
+    "direct",
+    "anxious"
+  ],
+  "keyed": {
+    "council.investigator.advanced.resists045.0": {
+      "fr": "{name} secoue la tête. « Je n’ai rien à ajouter. » La réponse s’arrête là.",
+      "en": "{name} shakes their head. \"I’ve nothing to add.\" That is all you get.",
+      "es": "{name} niega con la cabeza. «No tengo nada que añadir.» No obtienes más respuesta.",
+      "hu": "{name} megrázza a fejét. „Nincs mit hozzátennem.” Ennél többet nem kapsz."
+    },
+    "council.investigator.advanced.resists045.1": {
+      "fr": "{name} regarde ailleurs. « Pas maintenant. » Vous attendez. Rien ne vient.",
+      "en": "{name} looks away. \"Not now.\" You wait. Nothing follows.",
+      "es": "{name} aparta la mirada. «Ahora no.» Esperas. No añade nada.",
+      "hu": "{name} elfordítja a tekintetét. „Most ne.” Vársz. Hiába."
+    },
+    "council.investigator.advanced.resists045.2": {
+      "fr": "« Je comprends que vous ayez besoin d’une réponse. » {name} frotte ses mains l’une contre l’autre. « Je peux pas vous en donner une. Désolé. »",
+      "en": "\"I understand you need an answer.\" {name} rubs their hands together. \"I can’t give you one. Sorry.\"",
+      "es": "«Entiendo que necesites una respuesta.» {name} se frota las manos. «No puedo dártela. Lo siento.»",
+      "hu": "„Értem, hogy válaszra van szüksége.” {name} a kezét dörzsöli. „Nem tudok válaszolni. Sajnálom.”"
+    },
+    "council.investigator.advanced.resists045.3": {
+      "fr": "« C’est la question qui change, ou c’est moi qui dois finir par trouver la bonne réponse ? » {name} vous regarde. La plaisanterie ne livre aucun renseignement.",
+      "en": "\"Is the question supposed to change, or am I supposed to guess the right answer eventually?\" {name} looks at you. The joke gives you nothing useful.",
+      "es": "«¿La pregunta va a cambiar o se supone que al final adivinaré la respuesta correcta?» {name} te mira. La broma no aporta ningún dato útil.",
+      "hu": "„A kérdés fog változni, vagy nekem kell egyszer csak kitalálnom a helyes választ?” {name} rád néz. A tréfával nem jutottál előrébb."
+    },
+    "council.investigator.advanced.resists045.4": {
+      "fr": "{name} vous coupe. « Non. Je ne réponds pas à ça. » Le silence qui suit est délibéré.",
+      "en": "{name} cuts you off. \"No. I’m not answering that.\" The silence that follows is deliberate.",
+      "es": "{name} te interrumpe. «No. A eso no voy a responder.» El silencio que sigue es deliberado.",
+      "hu": "{name} félbeszakít. „Nem. Erre nem válaszolok.” Az utána következő csend szándékos."
+    },
+    "council.investigator.advanced.resists045.5": {
+      "fr": "{name} commence une phrase, puis s’arrête. « Non, laissez. Je préfère ne rien dire. » Vous n’obtenez rien que vous puissiez consigner.",
+      "en": "{name} starts a sentence, then stops. \"No, leave it. I’d rather not say anything.\" You get nothing you can put on record.",
+      "es": "{name} empieza una frase y se detiene. «No, déjalo. Prefiero no decir nada.» No obtienes nada que puedas registrar.",
+      "hu": "{name} belekezd egy mondatba, majd elhallgat. „Nem, hagyjuk. Inkább nem mondok semmit.” Nincs mit jegyzőkönyvbe venned."
+    }
+  }
+}

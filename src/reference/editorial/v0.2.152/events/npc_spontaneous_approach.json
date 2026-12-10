@@ -1,0 +1,2589 @@
+{
+  "sequence": 56,
+  "id": "npc_spontaneous_approach",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "npc.initiative.aid.result.accept",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.aid.result.decline",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.aid.scene",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.callFavor.result.accept",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.callFavor.result.refuse",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.callFavor.scene",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.debtDemand.result.extended",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.debtDemand.result.extensionRefused",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.debtDemand.result.gone",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.debtDemand.result.paid",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.debtDemand.result.partial",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.debtDemand.result.refuse",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.debtDemand.scene",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.favorOffer.result.accept",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.favorOffer.result.decline",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.favorOffer.scene",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.loanOffer.result.accept",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.loanOffer.result.decline",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.loanOffer.scene",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.repayHelp.result.accept",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.repayHelp.result.delayed",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.repayHelp.result.waive",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.repayHelp.scene",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.requestHelp.result.give",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.requestHelp.result.refuse",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.requestHelp.result.unable",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.requestHelp.scene",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.requestHelp.scene.burnerTribute",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.requestHelp.scene.ordinary",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.requestHelp.scene.sabotage",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.gift.food",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.gift.water",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.gift.tokens",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.favorRefused",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.debtRefused",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.extorted",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.scammed",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.pickpocketed",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.result.counterFailure",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.result.counterSuccess",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.result.defuseFailure",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.result.defuseSuccess",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.result.leave",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.result.resistFailure",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.result.resistSuccess",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.result.standFailure",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.result.standSuccess",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.result.yield",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.scene.blackmail",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.scene.force",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.scene.intimidation",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.scene.manipulation",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.coercion.scene.retaliation",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.grudge.memory",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.grudge.result.apologize",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.grudge.result.dismiss",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.grudge.scene",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.romanticApproach.result.decline",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.romanticApproach.result.scheduleFailed",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.romanticApproach.result.scheduled",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.romanticApproach.scene",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.sexualApproach.result.decline",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.sexualApproach.result.scheduleFailed",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.sexualApproach.result.scheduled",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.sexualApproach.scene.compulsion",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.initiative.sexualApproach.scene.desire",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.cruelJoke",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.grudgeDismissed",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.hurt",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.insult",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.intimidated",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.romanticApproachDeclined",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.sexualApproachDeclined",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.sexualBoundaryDefied",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.spatOn",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "npc.memory.targetedByRumor",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "romance.date.task.description",
+      "files": [
+        "javascript/60-social/10-social-dialogue-en.js",
+        "javascript/60-social/11-social-dialogue-fr.js",
+        "javascript/60-social/12-social-dialogue-es.js",
+        "javascript/60-social/13-social-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "chronicle.romance.date.text",
+      "files": [
+        "javascript/40-world/13-meetings-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.already",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.open.gratitude.guarded",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.open.gratitude.warm",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.open.grudge.hard",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.open.grudge.quiet",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.open.leverage.hard",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.open.leverage.quiet",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.open.respect.guarded",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.open.respect.warm",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.open.rumour.gratitude",
+      "files": [
+        "javascript/50-npc/49-npc-social-ripples-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.open.rumour.grudge",
+      "files": [
+        "javascript/50-npc/49-npc-social-ripples-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.open.rumour.respect",
+      "files": [
+        "javascript/50-npc/49-npc-social-ripples-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.result.answerHard",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.result.answerQuiet",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.result.answerWarm",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.result.cannotHelp",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.result.gaveHelp",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.result.gaveSupport",
+      "files": [
+        "javascript/50-npc/49-npc-social-ripples-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.result.listen",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.result.refusedHostile",
+      "files": [
+        "javascript/50-npc/49-npc-social-ripples-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.result.refusedSupport",
+      "files": [
+        "javascript/50-npc/49-npc-social-ripples-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.result.requestRejected",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.result.strings",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.accusation",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.debt",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.foreman",
+      "files": [
+        "javascript/50-npc/49-npc-social-ripples-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.guard",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.infirmary",
+      "files": [
+        "javascript/50-npc/49-npc-social-ripples-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.locker",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.market",
+      "files": [
+        "javascript/50-npc/49-npc-social-ripples-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.missing",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.mycelium",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.other",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.quarrel",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.racket",
+      "files": [
+        "javascript/50-npc/49-npc-social-ripples-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.shark",
+      "files": [
+        "javascript/50-npc/49-npc-social-ripples-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.soup",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    },
+    {
+      "key": "social.aftermath.scene.workshop",
+      "files": [
+        "javascript/50-npc/47-npc-social-aftermath-translations.js"
+      ]
+    }
+  ],
+  "changed_keys": 75,
+  "localized_changes": 229,
+  "notes": "Périmètre A uniquement : 38 clés relues dans FR/EN/ES/HU contre NPCInitiatives (rendu, choix et résolveurs), NPCMemory (services et producteurs des souvenirs), NPCEconomy (besoins et pressions externes), EconomicPressure (paiement/prolongation) et les quatre consommateurs de gift. Quatorze clés déjà naturelles conservées intégralement, dont scènes aid/callFavor/favorOffer/loanOffer/requestHelp ordinaire+fallback, paiement complet, dette absente, prolongation refusée, remboursement différé, renoncement, et trois souvenirs. L’aide sans contrepartie ne prétend plus supprimer toute obligation antérieure ni imposer le soulagement du joueur. Refuser un service règle un seul service ; {favors} reste le solde exact, sans promesse que le PNJ ne demandera jamais rien à nouveau. Prolongation de quarante-huit heures en plus, un jeton de frais, pas une échéance invariable depuis le dialogue. Refus d’une nouvelle offre sans annulation des anciens services. Prêt accepté compatible avec frais nuls et amount=owed ; résultat décliné compatible avec refus, capacité nulle ou plafond, sans refus volontaire imposé. Rétribution d’un seul service, sans le solder nécessairement avec tous les autres et sans imposer que le service provienne du dernier dépannage financier ; cette dette de service peut venir de plusieurs scènes. requestHelp.refuse reste compatible avec le bouton cannot et requestHelp.unable avec un échec de contrôle après acceptation ; aucune pauvreté générale déduite du seul manque de la ressource demandée. Sabotage possible au lieu de vie ou de travail : pas d’arrêt personnel de travail ni de réparations intégrales inventés. Tribut : gêne et besoin exprimés sans toutes les réserves ni une perte personnelle de proches garanties. Dons HU : les trois fragments passent à l’accusatif, et leurs quatre seules phrases consommatrices, toutes dans A, sont adaptées ensemble pour une insertion grammaticale naturelle ; valeurs FR/EN/ES des dons conservées. Deux souvenirs HU deviennent des groupes nominaux propositionnels adaptés au gabarit grudge.memory, sans scène autonome ni ponctuation finale. Aucun article HU devant un montant variable ; aucun sexe imposé ni placeholder ajouté. Deux limites préexistantes de grantNeed relevées statiquement dans npc-runtime-observations-a.json : résultat addSupply ignoré en cas d’inventaire plein, et type de remplacement non répercuté au libellé. La racine a confirmé de laisser ces mécaniques inchangées ; aucune promesse de rangement ou de place libérée ajoutée. Aucun src, apply, upload ou test runtime ; #57 non commencé.\nRelecture racine : aid.scene HU ne situe plus la rencontre obligatoirement dans un couloir ; les treize passages de déclenchement comprennent des espaces ouverts.\nPartie B complète : 40 clés relues dans les quatre langues, dont les dix fragments de souvenirs et les deux annonces directement associés.\nLes scènes de coercition décrivent désormais paroles, gestes et départs plutôt que le traitement de la scène par le jeu. Tous les refus maintenus terminent la confrontation ; aucun échec ne conduit à une intimité. Yield demeure un acte sous la menace, sans désir mutuel, avec une heure écoulée.\nLes deux macros FR de resistFailure conservent leurs sélecteurs et leurs trois branches. La troisième alternative de la première macro a été rendue neutre après relecture, avec une phrase qui accepte les trois formes. Les formulations ES qui imposaient le genre du joueur ou du duo ont été neutralisées. Aucun âge, genre, statut professionnel ni passé précis n’est attribué aux acteurs.\nLe chantage reste une menace prononcée par le PNJ ; il ne provoque ni licenciement ni rumeur effective dans ces textes. La pression manipulatrice ne suppose aucun service passé.\nLes excuses apaisent sans effacer le souvenir ni garantir le pardon. Les fragments gardent leur rôle dans grudge.memory ; le souvenir de refus maintenu décrit exactement la pression à laquelle le joueur a résisté.\nConservation intégrale des retrouvailles de rancune, du refus sec, du refus sexuel ordinaire, des deux résultats de rendez-vous fixé et des souvenirs déjà naturels. Les annonces FR/EN/ES sont inchangées ; le HU évite la fausse construction rencontre en compagnie de et garde nom, lieu, date, heure et avance maximale.\nAucun changement de conditions, effets, délais, appels, source, routage aftermath ou module externe d’intimité. Les variables et la structure des macros ont été comparées aux valeurs source.\nSeconde lecture : grudgeDismissed ne dit pas dernière fois. NPCMemory fusionne seulement les répétitions du même jour ; strongest peut retenir une journée plus ancienne et plus lourde que la dernière occurrence du même type.\nPartie C complète : 38 clés relues dans les quatre langues contre SocialAftermath et SocialRipples, sans modification du routage echoId ni des conversations.\nLes quinze fragments restent des compléments ou des sujets insérables, pas des scènes indépendantes. Les onze ouvertures ont été contrôlées avec les quinze fragments dans les quatre langues (660 assemblages). Les cadres FR/ES évitent les contractions impossibles ; les cadres HU acceptent les fragments au nominatif sans suffixe ajouté au placeholder.\nLes douze fragments déjà bons sont conservés. other ne suppose plus une histoire vécue ensemble dans les rumeurs ; foreman évite le genre imposé de la personne responsable des entrepôts ; shark désigne la fausse garantie et la demande de paiement sans attribuer un sexe au joueur ni au recouvrement.\nLa rumeur est toujours rapportée comme telle. Les ouvertures gardent les différences gratitude/rancune/pression/respect, et les citations restent des paroles de PNJ, sans savoir universel ajouté.\nDeux jetons effectivement remis dans gaveHelp. cannotHelp ne suppose plus de bourse vide. gaveSupport et refusedSupport ne supposent aucun emploi. Écouter clôt la prise de parole sans pardon automatique ; les demandes intéressées restent de simples paroles, sans service dû créé.\nConservation de already, answerQuiet, answerWarm et strings, ainsi que de nombreuses valeurs locales dans les clés partiellement corrigées. Aucune règle, somme, durée, obligation, mémoire ni conséquence ajoutée.\nSeconde lecture : le fragment HU other perd son démonstratif pour rester compatible avec után ; rumour.grudge décrit un regard alentour dans les quatre langues, sans couloir imposé.\nTrois relectures croisées closes avant application ; tous les paramètres, variables, macros et fragments directement associés sont couverts. Les statistiques finales sont celles recalculées par le journal d’intégration. Observations préexistantes de routage et de transfert de dons documentées séparément, sans correction mécanique.",
+  "entries": {
+    "npc.initiative.aid.result.accept": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous acceptez {gift}. {name} balaie vos remerciements d'un geste : rien à rendre, pas d'ardoise. Pour une fois, vous n'avez rien à calculer.",
+        "after": "Vous acceptez {gift}. {name} coupe court à vos remerciements : « Pour ça, tu ne me dois rien. Ça te servira plus qu’à moi. »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You accept {gift}. {name} waves your thanks away: nothing to pay back, no tab. For once, there's nothing to work out.",
+        "after": "You accept {gift}. {name} cuts your thanks short. “You don’t owe me for this. You’ll have more use for it than I will.”"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Aceptas {gift}. {name} le quita importancia a tus gracias con un gesto: nada que devolver, ninguna cuenta pendiente. Por una vez, no tienes nada que calcular.",
+        "after": "Aceptas {gift}. {name} corta tus agradecimientos. «Por esto no me debes nada. Te hará más falta a ti que a mí.»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Elfogadod: {gift}. {name} egy kézlegyintéssel elhárítja a köszönetet: nincs mit visszaadni, nincs adósság. Most az egyszer nem kell semmit számolgatnod.",
+        "after": "Elfogadsz {gift}. {name} egy kézlegyintéssel elhárítja a köszönetet. „Ezért nem tartozol semmivel. Te most több hasznát veszed, mint én.”"
+      }
+    },
+    "npc.initiative.aid.result.decline": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "« Comme tu veux. » {name} n'insiste pas, et ne vous demande même pas pourquoi. Ça repose.",
+        "after": "« Comme tu veux. » {name} n’insiste pas et ne vous demande même pas pourquoi."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "\"As you like.\" {name} doesn't push, doesn't even ask why. It makes a nice change.",
+        "after": "“As you like.” {name} doesn’t push, doesn’t even ask why."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "«Como quieras.» {name} no insiste, ni siquiera te pregunta por qué. Se agradece.",
+        "after": "«Como quieras.» {name} no insiste, ni siquiera te pregunta por qué."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "„Ahogy gondolod.” {name} nem erőlteti, és azt sem kérdezi, miért. Ez jólesik.",
+        "after": "„Ahogy gondolod.” {name} nem erőlteti, és azt sem kérdezi, miért."
+      }
+    },
+    "npc.initiative.callFavor.result.accept": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Une heure de manutention pour {name}, et vos bras s'en souviennent. Au moins, ce service-là est rendu. Services encore dus : {favors}.",
+        "after": "Une heure de manutention pour {name}, et vos bras s'en souviennent. Au moins, ce service-là est rendu. Services encore dus : {favors}."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "An hour shifting loads for {name}, and your arms remember it. At least that favour is paid. Favours still owed: {favors}.",
+        "after": "An hour shifting loads for {name}, and your arms remember it. At least that favour is paid. Favours still owed: {favors}."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Una hora moviendo cargas para {name}; los brazos lo recuerdan. Al menos ese favor está saldado. Favores pendientes: {favors}.",
+        "after": "Una hora moviendo cargas para {name}; los brazos lo recuerdan. Al menos ese favor está saldado. Favores pendientes: {favors}."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Egy órát pakolsz; {name} kérte, a karod emlékszik rá. Ez a szívesség legalább teljesítve. Hátralévő szívességek: {favors}.",
+        "after": "Egy órát pakolsz {name} kérésére, és a végére a karod is megérzi. Ezt a szívességet letudtad. Hátralévő szívességek: {favors}."
+      }
+    },
+    "npc.initiative.callFavor.result.refuse": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "« D'accord. Je m'en souviendrai. » {name} ne vous le redemandera pas, et ne comptera plus beaucoup sur vous non plus. Services encore dus : {favors}.",
+        "after": "« D’accord. Ce service-là, laisse tomber. » {name} marque une pause. « Je vois comment tu tiens parole. » Services encore dus : {favors}."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "\"All right. I'll remember that.\" {name} won't ask again, and won't be counting on you much from now on either. Favours still owed: {favors}.",
+        "after": "“All right. Forget this one.” {name} pauses. “So much for your word.” Favours still owed: {favors}."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "«De acuerdo. Lo tendré en cuenta.» {name} no te lo volverá a pedir, y tampoco contará mucho contigo a partir de ahora. Favores pendientes: {favors}.",
+        "after": "«De acuerdo. Ese favor, déjalo.» {name} hace una pausa. «Ya veo lo que vale tu palabra.» Favores pendientes: {favors}."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "„Rendben. Észben tartom.” {name} többé nem kéri, és ezentúl nem is nagyon számít rád. Hátralévő szívességek: {favors}.",
+        "after": "„Rendben. Ezt hagyjuk.” {name} egy pillanatra elhallgat. „Ennyit ér a szavad.” Hátralévő szívességek: {favors}."
+      }
+    },
+    "npc.initiative.debtDemand.result.extended": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "« Quarante-huit heures. Et un jeton pour m'avoir fait attendre. » {name} vous laisse ce délai, pas un cadeau. Total à rendre : {amount}.",
+        "after": "« Quarante-huit heures de plus. Et un jeton pour le délai. » {name} refait le compte devant vous. Total à rendre : {amount}."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "\"Forty-eight hours. And a token for making me wait.\" {name} gives you time, not a gift. Total owed: {amount}.",
+        "after": "“Another forty-eight hours. And a token for the extension.” {name} recalculates the figure in front of you. Total owed: {amount}."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "«Cuarenta y ocho horas. Y una ficha por hacerme esperar.» {name} te da plazo, no un regalo. Total a devolver: {amount}.",
+        "after": "«Cuarenta y ocho horas más. Y una ficha por el plazo.» {name} vuelve a calcular la deuda delante de ti. Total a devolver: {amount}."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "„Negyvennyolc óra. Meg egy zseton a várakoztatásért.” {name} időt ad, nem ajándékot. Összesen visszajár: {amount}.",
+        "after": "„Még negyvennyolc óra. Egy zseton a haladékért.” {name} újraszámolja a tartozást. Összesen vissza kell fizetned: {amount}."
+      }
+    },
+    "npc.initiative.debtDemand.result.partial": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} prend les {paid} jetons et les fait sauter dans sa paume. « C'est un début. » Reste à rendre : {remaining}.",
+        "after": "{name} prend les {paid} jetons et les fait sauter dans sa paume. « C'est un début. » Reste à rendre : {remaining}."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} takes the {paid} tokens and bounces them in one palm. \"It's a start.\" Still owed: {remaining}.",
+        "after": "{name} takes the {paid} tokens and bounces them in one palm. \"It's a start.\" Still owed: {remaining}."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} recoge las {paid} fichas y las hace saltar en la palma. «Es un comienzo.» Queda por devolver: {remaining}.",
+        "after": "{name} recoge las {paid} fichas y las hace saltar en la palma. «Es un comienzo.» Queda por devolver: {remaining}."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} elveszi a {paid} zsetont, és megdobálja a tenyerében. „Kezdetnek jó.” Még hátravan: {remaining}.",
+        "after": "{name} átvesz {paid} zsetont, és megdobálja a tenyerében. „Kezdetnek jó.” Még hátravan: {remaining}."
+      }
+    },
+    "npc.initiative.debtDemand.result.refuse": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous refusez de payer {name}. La dette ne bouge pas d'un jeton. La rancune, elle, vient de grossir.",
+        "after": "Vous refusez de payer {name}. « J’ai entendu. Mais tu me le dois toujours. » Le ton ne laisse plus de place à la discussion."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You refuse to pay {name}. The debt doesn't shrink by a single token. The grudge just got bigger.",
+        "after": "You refuse to pay {name}. “I heard you. You still owe me.” The tone leaves no room for discussion."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Te niegas a pagar a {name}. La deuda no baja ni una ficha. El rencor, en cambio, acaba de crecer.",
+        "after": "Te niegas a pagar a {name}. «Te he oído. Sigues debiéndomelo.» El tono no deja espacio para discutir."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Nem fizetsz: {name} ezt a választ kapja. A tartozás egy zsetonnal sem lesz kevesebb. A harag viszont most nőtt meg.",
+        "after": "Nem vagy hajlandó fizetni. {name} rád néz. „Hallottam. Attól még tartozol.” A hangja nem hagy teret a vitának."
+      }
+    },
+    "npc.initiative.debtDemand.scene": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} vous arrête. « {amount} jetons. Tu sais lesquels. J'aimerais bien qu'on puisse parler d'autre chose la prochaine fois. »",
+        "after": "{name} vous arrête. « {amount} jetons. Tu sais lesquels. J'aimerais bien qu'on puisse parler d'autre chose la prochaine fois. »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} stops you. \"{amount} tokens. You know which ones. I'd like us to talk about something else next time.\"",
+        "after": "{name} stops you. \"{amount} tokens. You know which ones. I'd like us to talk about something else next time.\""
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} te para. «{amount} fichas. Ya sabes cuáles. Me gustaría poder hablar de otra cosa la próxima vez.»",
+        "after": "{name} te para. «{amount} fichas. Ya sabes cuáles. Me gustaría poder hablar de otra cosa la próxima vez.»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} megállít. „{amount} zseton. Tudod, melyik. Legközelebb szívesen beszélnék másról.”",
+        "after": "{name} megállít. „{amount} zseton. Tudod, miről beszélek. Legközelebb szívesen beszélnék másról.”"
+      }
+    },
+    "npc.initiative.favorOffer.result.accept": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous prenez {gift}. {name} ne veut pas de jetons. « Un service. Plus tard. Je te dirai quoi. » Services encore dus : {favors}.",
+        "after": "Vous prenez {gift}. {name} ne veut pas de jetons. « Un service. Plus tard. Je te dirai quoi. » Services encore dus : {favors}."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You take {gift}. {name} doesn't want tokens. \"A favour. Later. I'll tell you what.\" Favours still owed: {favors}.",
+        "after": "You take {gift}. {name} doesn't want tokens. \"A favour. Later. I'll tell you what.\" Favours still owed: {favors}."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Aceptas {gift}. {name} no quiere fichas. «Un favor. Más adelante. Ya te diré cuál.» Favores pendientes: {favors}.",
+        "after": "Aceptas {gift}. {name} no quiere fichas. «Un favor. Más adelante. Ya te diré cuál.» Favores pendientes: {favors}."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Elfogadod: {gift}. {name} nem kér zsetont. „Egy szívesség. Később. Majd megmondom, mi.” Hátralévő szívességek: {favors}.",
+        "after": "Elfogadsz {gift}. {name} nem kér zsetont. „Egy szívesség. Később. Majd megmondom, mi.” Hátralévő szívességek: {favors}."
+      }
+    },
+    "npc.initiative.favorOffer.result.decline": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous refusez. {name} range l'offre avec un petit haussement d'épaules. « Comme tu veux. Tu me dois rien, alors. »",
+        "after": "Vous refusez. {name} hausse légèrement les épaules. « Comme tu veux. Pas de marché, alors. »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You refuse. {name} puts the offer away with a small shrug. \"Suit yourself. You owe me nothing, then.\"",
+        "after": "You refuse. {name} gives a small shrug. “Suit yourself. No deal, then.”"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Rechazas. {name} retira la oferta encogiéndose de hombros. «Como quieras. Entonces no me debes nada.»",
+        "after": "No aceptas. {name} se encoge de hombros. «Como quieras. Entonces no hay trato.»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Visszautasítod. {name} egy kis vállrándítással elteszi, amit kínált. „Ahogy gondolod. Akkor nem tartozol semmivel.”",
+        "after": "Visszautasítod. {name} megvonja a vállát. „Ahogy akarod. Akkor nincs alku.”"
+      }
+    },
+    "npc.initiative.loanOffer.result.accept": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous recevez {amount} jetons de {name}. Avec les frais convenus, il faudra en rendre {owed}. La différence n'est pas une erreur de calcul.",
+        "after": "{name} compte {amount} jetons devant vous. « Tu me devras {owed} en tout. » Vous prenez l’argent."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You receive {amount} tokens from {name}. With the agreed fees, you'll owe {owed}. The difference isn't an arithmetic mistake.",
+        "after": "{name} counts out {amount} tokens in front of you. “You’ll owe me {owed} in all.” You take the money."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Recibes {amount} fichas de {name}. Con los gastos acordados, deberás devolver {owed}. La diferencia no es un error de cálculo.",
+        "after": "{name} cuenta {amount} fichas ante ti. «En total me deberás {owed}.» Tomas el dinero."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} átad {amount} zsetont. A megbeszélt díjakkal együtt {owed} jár vissza. A különbség nem számolási hiba.",
+        "after": "{name} leszámol eléd {amount} zsetont. „Összesen {owed} zsetont kell visszaadnod.” Elveszed a pénzt."
+      }
+    },
+    "npc.initiative.loanOffer.result.decline": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous refusez le prêt. {name} range les jetons. Ils vous manquent toujours, mais au moins ce manque n'a pas de créancier.",
+        "after": "« Bon. On en reste là. » {name} met fin à l’échange. Aucun prêt n’est conclu."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You refuse the loan. {name} puts the tokens away. You're still short, but at least this shortfall has no creditor.",
+        "after": "“All right. Let’s leave it there.” {name} brings the conversation to an end. No loan is taken out."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Rechazas el préstamo. {name} guarda las fichas. Siguen faltándote, pero al menos esa falta no tiene acreedor.",
+        "after": "«Bueno. Lo dejamos aquí.» {name} da por terminada la conversación. El préstamo no se concreta."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Visszautasítod a kölcsönt. {name} elteszi a zsetonokat. Még mindig hiányoznak, de legalább ennek a hiánynak nincs hitelezője.",
+        "after": "„Rendben. Akkor ennyiben maradunk.” {name} lezárja a beszélgetést. Nem veszel fel kölcsönt."
+      }
+    },
+    "npc.initiative.repayHelp.result.accept": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} vous donne {gift}. Ce n’est écrit nulle part, mais entre vous deux, c’est réglé.",
+        "after": "{name} vous remet {gift}. « Ça, c’est pour le service. » Vous acceptez : ce service-là est réglé."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} gives you {gift}. It isn't written down anywhere, but between the two of you, it's settled.",
+        "after": "{name} hands you {gift}. “For that favour.” You accept; that one is settled."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} te da {gift}. No está escrito en ningún sitio, pero entre vosotros dos queda saldado.",
+        "after": "{name} te entrega {gift}. «Por aquel favor.» Aceptas; ese favor queda saldado."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} átad neked valamit: {gift}. Sehol sincs leírva, de kettőtök között ez most rendezve van.",
+        "after": "{name} átad neked {gift}. „Ezzel letudtam egy szívességet.” Elfogadod."
+      }
+    },
+    "npc.initiative.repayHelp.scene": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} vous arrête, quelque chose déjà en main. « La dernière fois que j’étais à court, vous étiez là. Je n’ai pas oublié. »",
+        "after": "{name} vous arrête et commence à fouiller dans ses affaires. « Je te dois un service. Je voudrais régler ça. »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} stops you with something already in hand. ‘Last time I was short, you were there. I haven’t forgotten.’",
+        "after": "{name} stops you and begins searching through their things. “I owe you a favour. I’d like to settle it.”"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} te detiene con algo ya en la mano. «La última vez que me quedé sin nada, estuviste ahí. No lo he olvidado.»",
+        "after": "{name} te detiene y empieza a buscar entre sus cosas. «Te debo un favor. Quiero saldarlo.»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} megállít, már tart is valamit a kezében. „Amikor legutóbb kifogytam, te ott voltál. Nem felejtettem el.”",
+        "after": "{name} megállít, és keresgélni kezd a holmija között. „Tartozom neked egy szívességgel. Szeretném rendezni.”"
+      }
+    },
+    "npc.initiative.requestHelp.result.give": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous donnez {gift} à {name}. Un merci à mi-voix, sans oser vous regarder longtemps. Ce genre de chose, au Bastion, on ne l’oublie pas.",
+        "after": "Vous donnez {gift} à {name}. « Merci. Je te revaudrai ça. » Les mots viennent à mi-voix, après une hésitation."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You give {gift} to {name}. A thank-you under the breath, eyes not quite meeting yours. In the Bastion, people don't forget that kind of thing.",
+        "after": "You give {gift} to {name}. “Thank you. I’ll repay the favour.” The words come quietly, after a moment’s hesitation."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Le das {gift} a {name}. Un gracias en voz baja, sin atreverse a mirarte mucho. En el Bastión, esas cosas no se olvidan.",
+        "after": "Le das {gift} a {name}. «Gracias. Te devolveré el favor.» Lo dice en voz baja, tras un momento de duda."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Odaadod neki: {gift}. {name} halkan köszönetet mond, a tekintete kerüli a tiédet. A Bástyában az ilyesmit nem felejtik el.",
+        "after": "Átadsz {gift}. {name} egy pillanatig hallgat, aztán halkan megszólal. „Köszönöm. Ezt még meghálálom.”"
+      }
+    },
+    "npc.initiative.requestHelp.result.refuse": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous refusez. {name} n’insiste pas. Un hochement de tête, et un dos qui s’éloigne un peu trop droit.",
+        "after": "Vous ne donnez rien. {name} hoche la tête, puis s’éloigne sans insister."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You refuse. {name} doesn't push. A nod, and a back that walks away a little too straight.",
+        "after": "You don’t give anything. {name} nods and moves away without pressing you."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Te niegas. {name} no insiste. Un gesto con la cabeza, y una espalda que se aleja demasiado recta.",
+        "after": "No entregas nada. {name} asiente y se aleja sin insistir."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Visszautasítod. {name} nem erősködik. Egy biccentés, aztán kicsit túl egyenes háttal elmegy.",
+        "after": "Nem adsz semmit. {name} bólint, és erősködés nélkül továbbmegy."
+      }
+    },
+    "npc.initiative.requestHelp.result.unable": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous aideriez bien, mais vos poches sont presque aussi vides que les siennes. {name} hoche la tête. « Je comprends. Tant pis. »",
+        "after": "Vous vérifiez ce que vous avez : il n’y a pas de quoi répondre à la demande. {name} hoche la tête. « Je comprends. Tant pis. »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You’d help if you could, but your pockets are nearly as empty as theirs. {name} nods. ‘I understand. Never mind.’",
+        "after": "You check what you have, but you can’t provide what was asked for. {name} nods. “I understand. Never mind.”"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Ayudarías si pudieras, pero tus bolsillos están casi tan vacíos como los suyos. {name} asiente. «Lo entiendo. Qué le vamos a hacer.»",
+        "after": "Revisas lo que tienes, pero no alcanza para lo que te han pedido. {name} asiente. «Lo entiendo. Qué le vamos a hacer.»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Segítenél, de a te zsebeid is majdnem olyan üresek, mint az övéi. {name} bólint. „Megértem. Sebaj.”",
+        "after": "Átnézed, mid van, de a kért segítséget nem tudod megadni. {name} bólint. „Megértem. Sebaj.”"
+      }
+    },
+    "npc.initiative.requestHelp.scene.burnerTribute": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} jette un regard vers la cour des expéditions avant de parler. « Le tribut des Brûleurs a pris les gens, et le reste avec. Les réserves, les jetons mis de côté. Il me reste presque rien. Vous pourriez m’aider à passer le cap ? »",
+        "after": "{name} vous retient un instant. « Depuis le tribut des Brûleurs, j’arrive plus à suivre. Ce qu’il me reste ne suffit pas. Vous pourriez me dépanner ? »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} glances toward the expedition yard before speaking. ‘The Burners’ levy took the people, and everything else with them. The stores, the tokens put aside. I’ve hardly anything left. Could you help me get through this?’",
+        "after": "{name} stops you for a moment. “Since the Burners’ levy, I can’t keep up. What I’ve got left isn’t enough. Could you spare something?”"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} mira hacia el patio de expediciones antes de hablar. «El tributo de los Quemadores se llevó a la gente, y todo lo demás con ella. Las reservas, las fichas que tenía guardadas. Casi no me queda nada. ¿Podrías ayudarme a pasar estos días?»",
+        "after": "{name} te retiene un momento. «Desde el tributo de los Quemadores no consigo salir del paso. Lo que me queda no alcanza. ¿Podrías echarme una mano?»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} az expedíciós udvar felé pillant, mielőtt megszólal. „Az Égetők adója elvitte az embereket, és velük minden mást is. A tartalékot, a félretett zsetonokat. Alig maradt valamim. Tudnál segíteni, hogy átvészeljem?”",
+        "after": "{name} egy pillanatra megállít. „Az Égetők adója óta nehezen boldogulok. Ami maradt, nem elég. Tudnál kisegíteni?”"
+      }
+    },
+    "npc.initiative.requestHelp.scene.sabotage": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} vous prend à l’écart. « Le travail s’est encore arrêté. Des journées de paie qui sautent, et tout ce qu’il y avait en réserve est parti dans les réparations. Je suis à court. Vous pourriez m’aider ? »",
+        "after": "{name} vous prend à l’écart. « Ce sabotage… Je ne sais pas comment on va s’en sortir. Pour l’instant, je suis à court. Vous pourriez m’aider ? »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} draws you aside. ‘Work’s been stopped again. Days of pay gone, and everything in reserve went on repairs. I’m short. Could you help?’",
+        "after": "{name} draws you aside. “This sabotage… I don’t know how we’re going to get through it. Right now, I’m short. Could you help?”"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} te lleva aparte. «Otra vez se ha parado el trabajo. Días de paga perdidos, y todo lo que había en reserva se fue en reparaciones. No me llega. ¿Podrías ayudarme?»",
+        "after": "{name} te lleva aparte. «Este sabotaje… No sé cómo vamos a salir de esta. Ahora mismo no me alcanza. ¿Podrías ayudarme?»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} félrehív. „Megint leállt a munka. Kiesett napi bérek, és minden tartalék elment a javításokra. Kifogytam. Tudnál segíteni?”",
+        "after": "{name} félrehív. „Ez a szabotázs… Nem tudom, hogyan jutunk túl rajta. Most épp kifogytam. Tudnál segíteni?”"
+      }
+    },
+    "npc.initiative.gift.food": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "une ration de nourriture",
+        "after": "une ration de nourriture"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "one food ration",
+        "after": "one food ration"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "una ración de comida",
+        "after": "una ración de comida"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "egy adag étel",
+        "after": "egy adag ételt"
+      }
+    },
+    "npc.initiative.gift.water": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "une gourde d’eau",
+        "after": "une gourde d’eau"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "one flask of water",
+        "after": "one flask of water"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "una cantimplora de agua",
+        "after": "una cantimplora de agua"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "egy kulacs víz",
+        "after": "egy kulacs vizet"
+      }
+    },
+    "npc.initiative.gift.tokens": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{amount} jetons",
+        "after": "{amount} jetons"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{amount} tokens",
+        "after": "{amount} tokens"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{amount} fichas",
+        "after": "{amount} fichas"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{amount} zseton",
+        "after": "{amount} zsetont"
+      }
+    },
+    "npc.memory.debtRefused": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "la dette que vous avez ouvertement refusé de payer",
+        "after": "la dette que vous avez ouvertement refusé de payer"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "the debt you openly refused to pay",
+        "after": "the debt you openly refused to pay"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "la deuda que te negaste abiertamente a pagar",
+        "after": "la deuda que te negaste abiertamente a pagar"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "a tartozás, amelyet nyíltan megtagadtál kifizetni",
+        "after": "az, hogy nyíltan megtagadtad a tartozás kifizetését"
+      }
+    },
+    "npc.memory.pickpocketed": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "votre main, surprise dans sa poche",
+        "after": "votre main, surprise dans sa poche"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "your hand, caught in their pocket",
+        "after": "your hand, caught in their pocket"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "tu mano, sorprendida dentro de su bolsillo",
+        "after": "tu mano, sorprendida dentro de su bolsillo"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "a kezed, amit a zsebében kapott rajta",
+        "after": "az, hogy rajtakapott, amikor a zsebében nyúlkáltál"
+      }
+    },
+    "npc.initiative.aid.scene": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} vous rattrape dans le passage, à bout de souffle. « Tiens. Non, c'est pas un prêt. Prends, si ça te sert. » La main reste tendue, et rien d'autre ne vient avec.",
+        "after": "{name} vous rattrape dans le passage, à bout de souffle. « Tiens. Non, c'est pas un prêt. Prends, si ça te sert. » La main reste tendue, et rien d'autre ne vient avec."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} catches up with you in the passage, out of breath. \"Here. No, it's not a loan. Take it, if it helps.\" The hand stays held out, and nothing else comes with it.",
+        "after": "{name} catches up with you in the passage, out of breath. \"Here. No, it's not a loan. Take it, if it helps.\" The hand stays held out, and nothing else comes with it."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} te alcanza en el pasaje, sin aliento. «Toma. No, no es un préstamo. Si te sirve, es tuyo.» La mano sigue tendida, y no viene nada más con ella.",
+        "after": "{name} te alcanza en el pasaje, sin aliento. «Toma. No, no es un préstamo. Si te sirve, es tuyo.» La mano sigue tendida, y no viene nada más con ella."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} utolér a folyosón, kifulladva. „Tessék. Nem, nem kölcsön. Vedd el, ha segít.” A keze kinyújtva marad, és semmi más nem jár vele.",
+        "after": "{name} kifulladva utolér. „Tessék. Nem, nem kölcsön. Vedd el, ha segít.” A keze kinyújtva marad, és semmi más nem jár vele."
+      }
+    },
+    "npc.initiative.coercion.result.counterFailure": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Votre menace en retour n’impressionne pas {name}. La confrontation s’envenime avant que vous ne vous sépariez enfin, avec de la colère des deux côtés.",
+        "after": "Votre menace en retour n’impressionne pas {name}. La confrontation s’envenime avant que vous ne vous sépariez enfin, avec de la colère des deux côtés."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "Your counter-threat does not frighten {name}. The confrontation sharpens before you finally separate, leaving anger on both sides.",
+        "after": "You threaten {name} in return, but they don't back down. The argument grows uglier before you finally part."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Tu contraamenaza no asusta a {name}. La confrontación empeora antes de que por fin os separéis, dejando rabia a ambos lados.",
+        "after": "Respondes con otra amenaza, pero {name} no retrocede. La discusión sube de tono antes de que por fin os separéis."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "A viszontfenyegetés nem rémíti meg {name} személyét. A helyzet kiéleződik, mielőtt végre szétváltok, mindkét oldalon haragot hagyva.",
+        "after": "{name} a te fenyegetésedtől sem hátrál meg. A vita még jobban eldurvul, mire végre különváltok."
+      }
+    },
+    "npc.initiative.coercion.result.counterSuccess": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous renvoyez la menace. {name} recule d’un pas. Votre limite tient ; entre vous, quelque chose vient de casser pour de bon.",
+        "after": "Vous menacez à votre tour. {name} recule d’un pas, mais le regard reste mauvais."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You make it clear that threats can travel in both directions. {name} backs off. The boundary holds, but the relationship has become openly hostile.",
+        "after": "You answer with a threat of your own. {name} takes a step back, but the look they give you is still hostile."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Dejas claro que las amenazas pueden ir en ambas direcciones. {name} retrocede. Tu límite se mantiene, pero la relación se vuelve abiertamente hostil.",
+        "after": "Respondes con otra amenaza. {name} da un paso atrás, pero sigue mirándote con rabia."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Világossá teszed, hogy a fenyegetések két irányba is működhetnek. {name} meghátrál. A határod megmarad, de a kapcsolat nyíltan ellenségessé válik.",
+        "after": "Te is megfenyegeted. {name} hátrál egy lépést, de a tekintetéből nem tűnik el a harag."
+      }
+    },
+    "npc.initiative.coercion.result.defuseFailure": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Votre tentative d’apaisement ne fait que donner à {name} davantage d’espace pour insister. Vous refusez toujours, mais l’échange se termine sur une rancune ouverte.",
+        "after": "Vous essayez d’apaiser {name}, qui en profite pour insister encore. Vous répétez non et finissez par partir sous les reproches."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "Your attempt to calm things only gives {name} more room to argue. You still refuse, but the exchange ends with open resentment.",
+        "after": "You try to calm {name} down, but they take the opening to press you again. You keep saying no and leave while they're still arguing."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Tu intento de calmar la situación solo da a {name} más espacio para insistir. Sigues rechazando, pero el intercambio acaba con resentimiento abierto.",
+        "after": "Intentas calmar a {name}, pero aprovecha para insistir. Vuelves a decir que no y acabas marchándote entre reproches."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "A békítés csak több teret ad {name} számára az erőltetéshez. Továbbra is nemet mondasz, de a beszélgetés nyílt nehezteléssel ér véget.",
+        "after": "Próbálod elsimítani a vitát, de {name} csak tovább erősködik. Újra nemet mondasz, és végül a szemrehányások közepette távozol."
+      }
+    },
+    "npc.initiative.coercion.result.defuseSuccess": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous maintenez votre réponse tout en donnant à {name} une porte de sortie sans humiliation. La pression cesse, même si le rejet reste douloureux.",
+        "after": "Vous maintenez votre réponse tout en donnant à {name} une porte de sortie sans humiliation. La pression cesse, même si le rejet reste douloureux."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You keep the answer firm while giving {name} a way to back down without losing face. The pressure stops, though the rejection still stings.",
+        "after": "You keep the answer firm while giving {name} a way to back down without losing face. The pressure stops, though the rejection still stings."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Mantienes la respuesta firme mientras das a {name} una forma de retirarse sin perder la cara. La presión cesa, aunque el rechazo sigue doliendo.",
+        "after": "Mantienes tu respuesta, pero das a {name} una forma de echarse atrás sin quedar mal. Deja de presionarte, aunque el rechazo aún escuece."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Határozott maradsz, miközben lehetőséget adsz {name} számára, hogy arcvesztés nélkül visszavonuljon. A nyomás megszűnik, bár az elutasítás továbbra is fáj.",
+        "after": "Nem engedsz, de úgy beszélsz, hogy {name} szégyenkezés nélkül visszakozhasson. Abbamarad az erősködés, bár a sértettség megmarad."
+      }
+    },
+    "npc.initiative.coercion.result.leave": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous répétez votre refus et partez. {name} vous laisse faire, mais sans élégance. La rancune est réelle, et l’affaire n’est peut-être pas terminée.",
+        "after": "Vous répétez non et partez. {name} vous laisse passer, mais son regard vous suit. Vous doutez que l’affaire en reste là."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You repeat the refusal and walk away. {name} lets you go, but not graciously. The resentment is real, and this may not be the end of it.",
+        "after": "You say no again and walk away. {name} lets you pass, but you can feel their eyes on you. You doubt they'll let this go."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Repites el rechazo y te marchas. {name} te deja ir, pero no de buen grado. El resentimiento es real y puede que esto no termine aquí.",
+        "after": "Repites que no y te marchas. {name} te deja pasar, pero no te quita los ojos de encima. Dudas que vaya a dejarlo ahí."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Megismétled a nemet és elmész. {name} elenged, de nem jó szívvel. A neheztelés valódi, és lehet, hogy ennek még nincs vége.",
+        "after": "Újra nemet mondasz, és elindulsz. {name} utat enged, de végig rajtad tartja a szemét. Nem hinnéd, hogy ezzel vége van."
+      }
+    },
+    "npc.initiative.coercion.result.resistFailure": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "La lutte est brutale et vous êtes [[player|blessé|blessée|atteint]] avant de réussir à vous dégager. Aucune intimité ne suit, mais la tentative de contrainte vous laisse [[player|secoué|secouée|sous le choc]] et l’hostilité demeure.",
+        "after": "La prise se resserre. La lutte vous laisse [[player|blessé|blessée|avec une blessure]], mais vous réussissez finalement à vous dégager et à partir. Vous restez [[player|secoué|secouée|sous le choc]] bien après avoir quitté les lieux."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "The struggle is rough and you are hurt before you manage to get away. No intimacy follows, but the attempted coercion leaves you shaken and the hostility unresolved.",
+        "after": "The grip tightens. You get hurt in the struggle, but eventually manage to break free and leave. You're still shaken long after you've got away."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "El forcejeo es duro y resultas herido antes de lograr apartarte. No hay intimidad después, pero el intento de coacción te deja alterado y la hostilidad sigue abierta.",
+        "after": "El agarre se hace más fuerte. Te haces daño en el forcejeo, pero al final consigues soltarte y marcharte. Sigues temblando mucho después de salir de allí."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "A dulakodás durva, és megsérülsz, mielőtt sikerül elszabadulnod. Nem következik intimitás, de a kényszerítési kísérlet megráz, és az ellenségesség megmarad.",
+        "after": "A szorítás erősödik. Megsérülsz a dulakodásban, de végül sikerül kiszabadulnod és elmenned. Már messze jársz, de még mindig remegsz."
+      }
+    },
+    "npc.initiative.coercion.result.resistSuccess": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous brisez la prise et vous dégagez. Aucune intimité ne suit. {name} a franchi une limite qui sera difficile à oublier.",
+        "after": "Vous brisez la prise et reculez hors de portée. {name} reste là à vous fixer. Vous gardez vos distances."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You break the grip and get clear. No intimacy follows. {name} has crossed a line that will be difficult to forget.",
+        "after": "You break the grip and step out of reach. {name} stays where they are, staring at you. You keep your distance."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Rompes el agarre y consigues apartarte. No hay intimidad después. {name} ha cruzado una línea difícil de olvidar.",
+        "after": "Rompes el agarre y retrocedes hasta quedar fuera de su alcance. {name} se queda mirándote. Mantienes la distancia."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Kiszabadulsz a fogásból és eltávolodsz. Nem következik intimitás. {name} olyan határt lépett át, amit nehéz lesz elfelejteni.",
+        "after": "Kiszabadítod a karod, és elhátrálsz, hogy ne érjen el. {name} csak áll, és néz téged. Tartod a távolságot."
+      }
+    },
+    "npc.initiative.coercion.result.standFailure": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "La pression vous atteint, mais votre réponse reste non. Vous parvenez à partir avec votre limite intacte et la menace toujours suspendue entre vous.",
+        "after": "Votre voix tremble, mais vous répétez non. Vous finissez par partir, mais la menace continue de vous travailler."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "The pressure gets under your skin, but your answer remains no. You get away with the boundary intact and the threat still hanging between you.",
+        "after": "Your voice shakes, but you say no again. You manage to leave. The threat keeps going round in your head."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "La presión te afecta, pero tu respuesta sigue siendo no. Consigues marcharte con el límite intacto y la amenaza todavía entre vosotros.",
+        "after": "Te tiembla la voz, pero vuelves a decir que no. Consigues marcharte, aunque la amenaza no se te va de la cabeza."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "A nyomás hat rád, de a válaszod továbbra is nem. Úgy távozol, hogy a határod megmaradt, a fenyegetés azonban köztetek marad.",
+        "after": "Remeg a hangod, de újra nemet mondasz. Sikerül elmenned. A fenyegetés még sokáig nem hagy nyugodni."
+      }
+    },
+    "npc.initiative.coercion.result.standSuccess": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous ne bougez pas et vous n’adoucissez pas votre réponse. {name} finit par reculer. Respect et rancune se mélangent dans le silence qui suit.",
+        "after": "Vous soutenez son regard. « J’ai dit non. » {name} finit par reculer. La colère est toujours là, mais l’insistance cesse."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You do not move and you do not soften the answer. {name} finally backs down. Respect and resentment mix in the silence that follows.",
+        "after": "You hold their gaze. “I said no.” {name} finally backs down. The anger is still there, but the pressure stops."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "No te mueves ni suavizas la respuesta. {name} acaba retrocediendo. Respeto y resentimiento se mezclan en el silencio posterior.",
+        "after": "Sostienes la mirada. «He dicho que no.» {name} acaba cediendo. La rabia sigue ahí, pero deja de insistir."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Nem mozdulsz, és nem puhítod fel a válaszodat. {name} végül meghátrál. Tisztelet és neheztelés keveredik az utána maradó csendben.",
+        "after": "Állod a tekintetét. „Nemet mondtam.” {name} végül meghátrál. A harag megmarad, de az erősködés abbamarad."
+      }
+    },
+    "npc.initiative.coercion.result.yield": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous cédez parce que la menace vous paraît réelle. Ce qui suit n’est pas traité comme une romance ni comme une intimité mutuelle. Lorsque vous vous retrouvez seul, une heure s’est écoulée et la pression vous reste en tête.",
+        "after": "Vous cédez par peur de ce qui arrivera si vous continuez à refuser. Ce n’est pas ce que vous voulez. Une heure plus tard, vous vous retrouvez enfin à l’écart, mais la peur reste."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You give in because the threat feels real. What follows is not treated as romance or mutual intimacy. When you are alone again, an hour has passed and the pressure remains with you.",
+        "after": "You give in because you're afraid of what will happen if you keep refusing. This isn't what you want. An hour later, you're finally alone again, but the fear is still with you."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Cedes porque la amenaza parece real. Lo que sigue no se trata como romance ni como intimidad mutua. Cuando vuelves a estar a solas, ha pasado una hora y la presión sigue contigo.",
+        "after": "Cedes por miedo a lo que pueda pasar si sigues negándote. No es lo que quieres. Una hora después, por fin vuelves a estar a solas, pero el miedo sigue ahí."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Engedsz, mert a fenyegetés valósnak tűnik. Ami ezután történik, azt a játék nem romantikaként vagy kölcsönös intimitásként kezeli. Mire újra egyedül vagy, eltelt egy óra, és a nyomás érzése veled marad.",
+        "after": "Engedsz, mert félsz attól, mi lesz, ha továbbra is nemet mondasz. Nem ezt akarod. Egy óra múlva végre újra egyedül vagy, de a félelem nem múlik."
+      }
+    },
+    "npc.initiative.coercion.scene.blackmail": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} sourit sans chaleur. « Tu peux dire non. Bien sûr. Mais les gens parlent, les emplois dépendent des gens, et j’en sais assez sur toi pour rendre les choses pénibles. » L’invitation est devenue un moyen de pression.",
+        "after": "{name} sourit sans chaleur. « Tu peux dire non. Bien sûr. Mais les gens parlent. Il suffit parfois d’une parole pour te faire perdre un boulot. Et sur toi, j’ai de quoi parler. »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} smiles without warmth. “You can say no. Of course you can. But people talk, jobs depend on people, and I know enough about you to make things unpleasant.” The invitation has become leverage.",
+        "after": "{name} gives you a cold smile. “Of course you can say no. But people talk. A few words can cost someone a job. And I know enough about you to make trouble.”"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} sonríe sin calidez. «Puedes decir que no. Claro. Pero la gente habla, los trabajos dependen de la gente y sé lo suficiente de ti para complicarte las cosas.» La invitación se ha convertido en presión.",
+        "after": "{name} sonríe sin alegría. «Claro que puedes decir que no. Pero la gente habla. A veces basta un comentario para perder un trabajo. Y de ti tengo mucho que contar.»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} melegség nélkül mosolyog. „Mondhatsz nemet. Persze. De az emberek beszélnek, az állások emberektől függnek, és eleget tudok rólad ahhoz, hogy kellemetlenné tegyem az életed.” A meghívás zsarolássá vált.",
+        "after": "{name} hidegen mosolyog. „Persze hogy mondhatsz nemet. De az emberek beszélnek. Néha egyetlen megjegyzés is elég, hogy valaki elveszítse a munkáját. Rólad pedig volna mit mesélnem.”"
+      }
+    },
+    "npc.initiative.coercion.scene.force": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} réduit la distance et vous saisit le bras lorsque vous essayez de vous éloigner. Le geste n’a rien d’affectueux. Le refus vient de transformer la rencontre en confrontation physique.",
+        "after": "Vous essayez de vous éloigner, mais {name} vous saisit le bras. La prise se resserre quand vous tirez pour vous dégager."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} closes the distance and catches your arm when you try to move away. The gesture is not affectionate. The refusal has turned the encounter into a physical confrontation.",
+        "after": "You try to move away, but {name} grabs your arm. The grip tightens when you pull back."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} acorta la distancia y te agarra del brazo cuando intentas alejarte. El gesto no tiene nada de afectuoso. El rechazo ha convertido el encuentro en una confrontación física.",
+        "after": "Intentas alejarte, pero {name} te agarra del brazo. Cuanto más tiras para soltarte, más fuerte aprieta."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} közelebb lép, és elkapja a karodat, amikor megpróbálsz távozni. A mozdulatban nincs semmi gyengédség. A visszautasítás fizikai összecsapássá változtatta a helyzetet.",
+        "after": "Megpróbálsz elmenni, de {name} megragadja a karodat. Amikor elhúznád, még erősebben szorítja."
+      }
+    },
+    "npc.initiative.coercion.scene.intimidation": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} vous barre le passage au lieu de vous laisser partir. La voix baisse. « Ne m’oblige pas à demander deux fois. » Quel que soit le désir de départ, il s’agit maintenant d’une menace.",
+        "after": "{name} vous barre le passage. Sa voix baisse. « Ne m’oblige pas à demander deux fois. »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} steps into your way instead of letting you leave. The voice drops. “Do not make me ask twice.” Whatever the original desire was, this is now a threat.",
+        "after": "{name} steps into your path and lowers their voice. “Don't make me ask twice.”"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} se interpone en tu camino en vez de dejarte marchar. Baja la voz. «No me obligues a pedirlo dos veces.» Sea cual fuera el deseo inicial, ahora es una amenaza.",
+        "after": "{name} te corta el paso y baja la voz. «No me obligues a pedirlo dos veces.»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} az utadba áll ahelyett, hogy elengedne. Lehalkítja a hangját. „Ne kelljen kétszer kérnem.” Bármi volt is az eredeti vágy, ez most már fenyegetés.",
+        "after": "{name} az utadba áll, és lehalkítja a hangját. „Ne kelljen kétszer kérnem.”"
+      }
+    },
+    "npc.initiative.coercion.scene.manipulation": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} ne considère pas votre refus comme la fin de la conversation. Le ton devient intime et insistant ; la faute glisse vers vous, la culpabilité et l’obligation sont testées comme si votre limite n’était qu’un argument à vaincre.",
+        "after": "{name} baisse la voix. « C’est tout ce que je te demande. Tu vas vraiment me laisser comme ça ? » Vous avez déjà répondu, mais à chaque refus vient un nouveau reproche."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} does not accept the refusal as the end of the conversation. The tone turns intimate and insistent, shifting blame onto you, testing guilt and obligation as if your boundary were only another argument to win.",
+        "after": "{name} lowers their voice. “It's all I'm asking. Are you really going to leave me like this?” You've already answered, but every no brings another reproach."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} no acepta el rechazo como final de la conversación. El tono se vuelve íntimo e insistente; desplaza la culpa hacia ti y tantea la obligación como si tu límite fuera solo otro argumento que vencer.",
+        "after": "{name} baja la voz. «Es lo único que te pido. ¿De verdad vas a dejarme así?» Ya has respondido, pero cada negativa trae otro reproche."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} nem tekinti lezártnak a beszélgetést a visszautasítással. A hangja bizalmasabb és erőszakosabb lesz; rád tolja a bűntudatot és a kötelességet, mintha a határod csak egy újabb érv lenne, amit le kell győzni.",
+        "after": "{name} lehalkítja a hangját. „Csak ennyit kérek. Tényleg képes vagy így itt hagyni?” Már megadtad a választ, de minden újabb nemet újabb szemrehányás követ."
+      }
+    },
+    "npc.initiative.coercion.scene.retaliation": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} se fige après votre refus. « Très bien. » Le mot est plat, mais pas le regard. « Souviens-toi simplement que c’est toi qui as choisi ça. »",
+        "after": "{name} se fige après votre refus. « Très bien. » Le regard reste fixé sur vous. « Souviens-toi simplement que c’est toi qui as choisi ça. »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} goes still after your refusal. “Fine.” The word is flat, but the look is not. “Just remember you made this choice.”",
+        "after": "{name} goes still after your refusal. “Fine.” Their eyes stay on you. “Just remember you made this choice.”"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} se queda inmóvil tras tu rechazo. «Muy bien.» La palabra es plana, pero la mirada no. «Solo recuerda que tú elegiste esto.»",
+        "after": "{name} se queda inmóvil tras tu negativa. «Muy bien.» No te quita los ojos de encima. «Solo recuerda que tú elegiste esto.»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} megmerevedik a visszautasításod után. „Rendben.” A szó üres, a tekintet nem az. „Csak ne feledd, hogy ezt te választottad.”",
+        "after": "{name} megmerevedik a visszautasításod után. „Rendben.” Végig a szemedbe néz. „Csak ne feledd, hogy ezt te választottad.”"
+      }
+    },
+    "npc.initiative.grudge.result.apologize": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous reconnaissez le tort sans essayer de le rendre plus petit. {name} vous écoute. Tout n'est pas pardonné, mais la conversation n'a plus tout à fait les mêmes dents.",
+        "after": "Vous reconnaissez ce qui s’est passé et présentez vos excuses. {name} vous écoute jusqu’au bout. La colère est encore là, mais le ton s’adoucit."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You acknowledge the harm without trying to shrink it. {name} listens. Not everything is forgiven, but the conversation has lost a little of its bite.",
+        "after": "You acknowledge what happened and apologize. {name} hears you out. The anger hasn't gone, but their voice loses some of its edge."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Reconoces el daño sin empequeñecerlo. {name} escucha. No todo queda perdonado, pero la conversación muerde algo menos.",
+        "after": "Reconoces lo que pasó y pides disculpas. {name} te escucha hasta el final. La rabia sigue ahí, pero el tono se suaviza."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Elismered a sérelmet anélkül, hogy kisebbítenéd. {name} meghallgat. Nincs minden megbocsátva, de a beszélgetés valamivel kevésbé mar.",
+        "after": "Elismered, ami történt, és bocsánatot kérsz. {name} végighallgat. A harag nem múlik el, de a hangja megenyhül."
+      }
+    },
+    "npc.initiative.romanticApproach.result.decline": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous refusez. {name} acquiesce un peu trop vite. « D'accord. Merci de me l'avoir dit. » La déception reste, pas l'invitation.",
+        "after": "Vous refusez. {name} acquiesce un peu trop vite. « D’accord. Merci de me l’avoir dit. » La déception se voit, mais votre réponse n’est pas discutée."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You refuse. {name} nods a little too quickly. \"All right. Thanks for telling me.\" The disappointment remains; the invitation doesn't.",
+        "after": "You decline. {name} nods a little too quickly. “All right. Thanks for telling me.” They look disappointed, but don't press you."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Rechazas. {name} asiente demasiado deprisa. «Vale. Gracias por decírmelo.» Queda la decepción, no la invitación.",
+        "after": "Dices que no. {name} asiente demasiado deprisa. «Vale. Gracias por decírmelo.» Se le nota la decepción, pero no insiste."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Visszautasítod. {name} kissé túl gyorsan bólint. „Rendben. Köszönöm, hogy megmondtad.” A csalódás megmarad, a meghívás nem.",
+        "after": "Nemet mondasz. {name} kissé túl gyorsan bólint. „Rendben. Köszönöm, hogy megmondtad.” Látszik rajta a csalódottság, de nem próbál rábeszélni."
+      }
+    },
+    "npc.initiative.romanticApproach.result.scheduleFailed": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Vous avez tous les deux envie de vous voir, mais le Bastion ne laisse aucun vrai créneau dans les prochains jours. Vous vous séparez sans fixer de date.",
+        "after": "Vous avez envie de vous revoir, mais vous ne trouvez aucun moment qui convienne dans les prochains jours. Vous vous séparez sans fixer de date."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You both want to meet, but the Bastion leaves no clean opening in the next few days. You part without fixing a time.",
+        "after": "You both want to meet, but can't find a time that works over the next few days. You part without making an appointment."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Los dos queréis veros, pero el Bastión no deja ningún hueco limpio en los próximos días. Os separáis sin fijar hora.",
+        "after": "Queréis veros, pero no encontráis un momento que os venga bien en los próximos días. Os despedís sin fijar una fecha."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Mindketten szeretnétek találkozni, de a Bastion a következő napokban nem hagy valódi szabad időt. Időpont nélkül váltok el.",
+        "after": "Mindketten szeretnétek találkozni, de a következő napokban nem találtok megfelelő időpontot. Végül időpont nélkül váltok el."
+      }
+    },
+    "npc.initiative.romanticApproach.scene": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} vient vous parler, puis perd un instant son assurance. « J'avais une façon moins maladroite de demander, dans ma tête. Je voudrais te voir. Juste nous deux. Ça te plairait ? »",
+        "after": "{name} vient vous parler, puis perd un instant son assurance. « J'avais une façon moins maladroite de demander, dans ma tête. Je voudrais te voir. Juste nous deux. Ça te plairait ? »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} comes over, then loses a little of that confidence. \"This sounded less awkward in my head. I'd like to see you. Just us. Would you like that?\"",
+        "after": "{name} comes over, then loses a little of that confidence. \"This sounded less awkward in my head. I'd like to see you. Just us. Would you like that?\""
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} se acerca y pierde un poco de seguridad. «En mi cabeza sonaba menos torpe. Me gustaría verte. Solo los dos. ¿Te apetecería?»",
+        "after": "{name} se acerca y pierde un poco de seguridad. «En mi cabeza sonaba menos torpe. Me gustaría que nos viéramos. A solas. ¿Te apetecería?»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} odajön, aztán kissé elveszíti a magabiztosságát. „Fejben ez kevésbé volt ügyetlen. Találkoznék veled. Csak ketten. Lenne kedved?”",
+        "after": "{name} odajön, aztán egy pillanatra elbizonytalanodik. „Fejben ez jobban hangzott. Szeretnék veled találkozni. Csak ketten. Lenne kedved?”"
+      }
+    },
+    "npc.initiative.sexualApproach.result.scheduleFailed": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "L’envie est partagée, mais aucun moment réellement libre ne se dégage dans les prochains jours. Rien n’est fixé pour l’instant.",
+        "after": "L’envie est partagée, mais aucun moment réellement libre ne se dégage dans les prochains jours. Rien n’est fixé pour l’instant."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "You are both willing, but no genuinely free moment can be found in the next few days. Nothing is fixed yet.",
+        "after": "You both want to, but can't find a free moment over the next few days. You leave it for now."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Los dos queréis, pero no aparece ningún momento realmente libre en los próximos días. Por ahora no queda nada fijado.",
+        "after": "Os apetece, pero no encontráis ningún momento libre en los próximos días. Por ahora, no fijáis una fecha."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Mindketten benne lennétek, de a következő napokban nincs valóban szabad időpont. Egyelőre semmit sem rögzítetek.",
+        "after": "Mindketten benne lennétek, de a következő napokban nincs valóban szabad időpont. Egyelőre semmit sem rögzítetek."
+      }
+    },
+    "npc.initiative.sexualApproach.scene.compulsion": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} croise votre regard et vient droit vers vous. Peu de préambule, rien de discret dans sa façon de vous regarder. « Tu me plais. Si tu veux, on peut disparaître un moment. »",
+        "after": "{name} croise votre regard et vient droit vers vous. Peu de préambule, rien de discret dans sa façon de vous regarder. « Tu me plais. Si tu veux, on peut disparaître un moment. »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} catches your eye and comes straight over. There is little preamble and nothing subtle about the look. ‘You appeal to me. If you want, we can disappear for a while.’",
+        "after": "{name} catches your eye and comes straight over, without bothering with small talk. “I like the look of you. If you want, we could slip away for a while.”"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} cruza tu mirada y viene directamente hacia ti. Hay poco preámbulo y nada discreto en su forma de mirarte. «Me gustas. Si quieres, podemos desaparecer un rato.»",
+        "after": "{name} te mira y viene directamente hacia ti, sin rodeos. «Me gustas. Si quieres, podemos desaparecer un rato.»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} elkapja a tekinteted, és egyenesen odajön. Kevés a bevezetés, a pillantásában pedig nincs semmi finomkodás. „Tetszel nekem. Ha akarod, eltűnhetünk egy időre.”",
+        "after": "{name} elkapja a tekinteted, és egyenesen odajön. Nem kerülgeti a dolgot. „Tetszel nekem. Ha akarod, eltűnhetünk egy időre.”"
+      }
+    },
+    "npc.initiative.sexualApproach.scene.desire": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "{name} trouve un moment pour venir près de vous, suffisamment près pour que l’intention soit claire. « Je pensais à toi. Ça te dit qu’on trouve un endroit plus tranquille ? »",
+        "after": "{name} trouve un moment pour venir près de vous, suffisamment près pour que l’intention soit claire. « Je pensais à toi. Ça te dit qu’on trouve un endroit plus tranquille ? »"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "{name} finds a moment beside you, close enough that the intention is clear. ‘I’ve been thinking about you. Want to find somewhere quieter?’",
+        "after": "{name} comes to stand beside you, close enough to leave little doubt about what they want. “I've been thinking about you. Want to find somewhere quieter?”"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "{name} encuentra un momento para acercarse, lo bastante como para que la intención quede clara. «He estado pensando en ti. ¿Buscamos un sitio más tranquilo?»",
+        "after": "{name} encuentra un momento para acercarse, lo bastante como para que la intención quede clara. «He estado pensando en ti. ¿Buscamos un sitio más tranquilo?»"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "{name} talál egy pillanatot, hogy közel lépjen hozzád; elég közel ahhoz, hogy a szándék egyértelmű legyen. „Mostanában sokat gondoltam rád. Keressünk egy nyugodtabb helyet?”",
+        "after": "{name} egészen közel lép hozzád. A pillantásából világos, mit szeretne. „Mostanában sokat gondoltam rád. Keressünk egy nyugodtabb helyet?”"
+      }
+    },
+    "npc.memory.grudgeDismissed": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "la dernière fois que vous avez balayé sa rancune",
+        "after": "la fois où vous lui avez dit de passer à autre chose"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "the last time you dismissed their grievance",
+        "after": "the time you dismissed their grievance"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "la última vez que despreciaste su resentimiento",
+        "after": "la vez que le dijiste que pasara página"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "amikor legutóbb lesöpörted a sérelmét",
+        "after": "amikor azt mondtad, hogy lépjen túl rajta"
+      }
+    },
+    "npc.memory.intimidated": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "la fois où vous avez essayé de l’effrayer pour le faire céder",
+        "after": "la fois où vous avez essayé de lui faire peur pour obtenir ce que vous vouliez"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "the time you tried to frighten them into submission",
+        "after": "the time you tried to scare them into doing what you wanted"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "la vez que intentaste asustarle para que cediera",
+        "after": "la vez que intentaste asustarle para que cediera"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "amikor megpróbáltad megfélemlíteni, hogy engedjen",
+        "after": "amikor megpróbáltad megfélemlíteni, hogy engedjen"
+      }
+    },
+    "npc.memory.sexualBoundaryDefied": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "le refus auquel vous vous êtes tenu quand cette personne a tenté de le transformer en pression",
+        "after": "votre refus de céder à ses pressions"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "the refusal you held to when they tried to turn it into pressure",
+        "after": "your refusal to give in to their pressure"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "el rechazo que mantuviste cuando intentó convertirlo en presión",
+        "after": "tu negativa a ceder a sus presiones"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "az a visszautasítás, amelyhez ragaszkodtál, amikor nyomássá próbálta változtatni",
+        "after": "hogy a nyomás ellenére is nemet mondtál"
+      }
+    },
+    "npc.memory.targetedByRumor": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "la rumeur que vous avez fait courir sur son compte",
+        "after": "la rumeur que vous avez fait courir sur son compte"
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "the rumour you spread about them",
+        "after": "the rumour you spread about them"
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "el rumor que hiciste correr a su costa",
+        "after": "el rumor que difundiste sobre esa persona"
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "a pletyka, amit róla terjesztettél",
+        "after": "a pletyka, amit róla terjesztettél"
+      }
+    },
+    "romance.date.task.description": {
+      "fr": {
+        "file": "src/javascript/60-social/11-social-dialogue-fr.js",
+        "before": "Retrouvez {name} à {place} le {date} à {time}. Vous pouvez arriver jusqu’à une heure en avance.",
+        "after": "Retrouvez {name} à {place} le {date} à {time}. Vous pouvez arriver jusqu’à une heure en avance."
+      },
+      "en": {
+        "file": "src/javascript/60-social/10-social-dialogue-en.js",
+        "before": "Meet {name} at {place} on {date} at {time}. You may arrive up to one hour early.",
+        "after": "Meet {name} at {place} on {date} at {time}. You may arrive up to one hour early."
+      },
+      "es": {
+        "file": "src/javascript/60-social/12-social-dialogue-es.js",
+        "before": "Reúnete con {name} en {place} el {date} a las {time}. Puedes llegar hasta una hora antes.",
+        "after": "Reúnete con {name} en {place} el {date} a las {time}. Puedes llegar hasta una hora antes."
+      },
+      "hu": {
+        "file": "src/javascript/60-social/13-social-dialogue-hu.js",
+        "before": "Találkozz {name} társaságában itt: {place}, {date}, {time}. Legfeljebb egy órával korábban is érkezhetsz.",
+        "after": "{name} és te itt találkoztok: {place}. Időpont: {date}, {time}. Legfeljebb egy órával korábban is érkezhetsz."
+      }
+    },
+    "chronicle.romance.date.text": {
+      "fr": {
+        "file": "src/javascript/40-world/13-meetings-translations.js",
+        "before": "Vous avez convenu de retrouver {name} à {place}, le {date} à {time}.",
+        "after": "Vous avez convenu de retrouver {name} à {place}, le {date} à {time}."
+      },
+      "en": {
+        "file": "src/javascript/40-world/13-meetings-translations.js",
+        "before": "You arranged to meet {name} at {place} on {date} at {time}.",
+        "after": "You arranged to meet {name} at {place} on {date} at {time}."
+      },
+      "es": {
+        "file": "src/javascript/40-world/13-meetings-translations.js",
+        "before": "Acordaste encontrarte con {name} en {place}, el {date} a las {time}.",
+        "after": "Acordaste encontrarte con {name} en {place}, el {date} a las {time}."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/13-meetings-translations.js",
+        "before": "Megbeszélted, hogy {name} társaságában találkozol itt: {place}, {date} napján, {time} órakor.",
+        "after": "{name} és te megbeszéltétek, hogy találkoztok. Helyszín: {place}. Időpont: {date}, {time}."
+      }
+    },
+    "social.aftermath.open.gratitude.guarded": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "La personne continue son travail à votre approche. « Pour {reason}... je m'en souviens. N'allez pas croire qu'on est amis pour autant. » La fin de sa phrase manque un peu de conviction.",
+        "after": "On continue de s'affairer à votre approche. « Pour {reason}... je m'en souviens. Ne prenez pas ça pour de l'amitié. » La fin de la phrase manque un peu de conviction."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "They keep working as you approach. ‘About {reason}... I remember. Don't go thinking that makes us friends.’ The last words come out less firmly than the first.",
+        "after": "They keep busy as you approach. ‘About {reason}... I remember. Don't go thinking that makes us friends.’ The last words come out less firmly than the first."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Sigue trabajando cuando te acercas. «Sobre {reason}... me acuerdo. No creas que ahora somos amigos». La última frase no suena tan firme.",
+        "after": "Sigue a lo suyo cuando te acercas. «Sobre {reason}... me acuerdo. No confundas eso con amistad.» La última frase no suena tan firme."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Amikor közeledsz, tovább dolgozik. „Ami {reason} dolgát illeti... emlékszem. Ne hidd, hogy ettől barátok lettünk.” A vége már kevésbé határozott.",
+        "after": "Közeledtedre sem hagyja abba, amit csinál. „Szóval {reason}... emlékszem. Ne hidd, hogy ettől barátok lettünk.” A vége már kevésbé határozott."
+      }
+    },
+    "social.aftermath.open.gratitude.warm": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Cela fait plusieurs jours depuis {reason}. La personne vous regarde un instant, puis se décale pour vous laisser une place. « Je n'ai pas oublié. Mais je ne vais pas le crier devant tout le monde. »",
+        "after": "Un geste vous invite à rester. « Je n'ai pas oublié {reason}. Je vais pas le crier devant tout le monde, mais je tenais à vous le dire. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "It's been days since {reason}. The other person looks at you for a moment, then shifts aside to let you sit. ‘I haven't forgotten. I won't say it out loud where everyone can hear.’",
+        "after": "A small gesture invites you to stay. ‘I haven't forgotten {reason}. I won't announce it to everyone, but I wanted you to know.’"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Han pasado días desde {reason}. La persona te mira un instante y se aparta para dejarte sitio. «No lo he olvidado. Pero no voy a gritarlo delante de todos». ",
+        "after": "Te hace un gesto para que te quedes. «No he olvidado {reason}. No voy a anunciarlo delante de todo el mundo, pero quería que lo supieras.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Napok teltek el azóta, hogy történt {reason}. Rád néz, majd helyet csinál maga mellett. „Nem felejtettem el. De nem fogom mindenki előtt hangoztatni.”",
+        "after": "Int, hogy maradj még. „Még mindig eszembe jut {reason}. Nem kürtölöm világgá, de szerettem volna, hogy tudd.”"
+      }
+    },
+    "social.aftermath.open.grudge.hard": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "« Vous. » Le mot tombe avant le bonjour. « Après {reason}, vous osez encore venir me parler ? Ici, certains ont payé cher pour moins que ça. »",
+        "after": "« Vous. » Le mot tombe avant le bonjour. « Après {reason}, vous osez encore venir me parler ? Ici, certains ont payé cher pour moins que ça. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "‘You.’ The word comes before any greeting. ‘After {reason}, you still come over and talk to me? There are people here who pay dearly for less.’",
+        "after": "‘You.’ The word comes before any greeting. ‘After {reason}, you still come over and talk to me? There are people here who pay dearly for less.’"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "«Tú». La palabra llega antes del saludo. «Después de {reason}, ¿todavía vienes a hablarme? Aquí otros han pagado caro por menos».",
+        "after": "«Tú.» La palabra llega antes del saludo. «No he olvidado {reason}. ¿Y todavía vienes a hablarme? Aquí otros han pagado caro por menos.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "„Te.” A szó köszönés előtt hangzik el. „{reason} után még van képed idejönni beszélni? Itt mások kevesebbért is megfizettek.”",
+        "after": "„Te.” A szó köszönés előtt hangzik el. „Hát {reason} után még van képed idejönni beszélni? Itt mások kevesebbért is megfizettek.”"
+      }
+    },
+    "social.aftermath.open.grudge.quiet": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "La personne interrompt son geste. « Je me souviens de {reason}. » Puis, plus bas : « J'ai pas envie d'une nouvelle histoire. Ne faites pas comme si rien ne s'était passé. »",
+        "after": "Un geste s'interrompt. « Je n'ai pas oublié {reason}. » Puis, plus bas : « J'ai pas envie d'une nouvelle histoire. Ne faites pas comme si rien ne s'était passé. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "They stop what they were doing. ‘I remember {reason}.’ Then, much more quietly: ‘I don't want another scene. Just don't pretend it never happened.’",
+        "after": "They stop what they were doing. ‘I remember {reason}.’ Then, much more quietly: ‘I don't want another scene. Just don't pretend it never happened.’"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Deja lo que estaba haciendo. «Recuerdo {reason}». Luego, muy bajo: «No quiero otra escena. No finjas que no ocurrió».",
+        "after": "Deja lo que estaba haciendo. «Recuerdo {reason}». Luego, muy bajo: «No quiero otra escena. No finjas que no ocurrió»."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Megáll a mozdulatban. „Emlékszem, mi történt: {reason}.” Aztán halkan: „Nem akarok újabb botrányt. Ne tégy úgy, mintha semmi sem történt volna.”",
+        "after": "Megáll a mozdulatban. „Ugye rémlik még {reason}?” Aztán halkan: „Nem akarok újabb botrányt. Ne tégy úgy, mintha semmi sem történt volna.”"
+      }
+    },
+    "social.aftermath.open.leverage.hard": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "La personne se rapproche pour parler sans témoin. « On sait tous les deux pour {reason}. Ne prenez pas mon silence pour un cadeau. Un jour, j'aurai besoin de vous. »",
+        "after": "La personne se rapproche pour parler plus bas. « Vous n'avez pas oublié {reason}, j'imagine. Ne prenez pas mon silence pour un cadeau. Un jour, j'aurai besoin de vous. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "They move close enough not to be overheard. ‘We both know about {reason}. Don't mistake my silence for a gift. One day I'll need something.’",
+        "after": "They move close enough not to be overheard. ‘We both know about {reason}. Don't mistake my silence for a gift. One day I'll need something.’"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Se acerca para que nadie escuche. «Ambos sabemos lo de {reason}. No confundas mi silencio con un regalo. Algún día necesitaré algo».",
+        "after": "Se acerca para que nadie escuche. «Tú recuerdas {reason} tan bien como yo. No confundas mi silencio con un regalo. Algún día necesitaré algo.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Közelebb lép, hogy más ne hallja. „Mindketten tudjuk, mi történt: {reason}. Ne hidd, hogy ingyen hallgatok. Egyszer még kérek valamit.”",
+        "after": "Közelebb lép, hogy más ne hallja. „Ugye nem merült feledésbe {reason}? Ne hidd, hogy ingyen hallgatok. Egyszer még kérek valamit.”"
+      }
+    },
+    "social.aftermath.open.leverage.quiet": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Son regard s'attarde sur vos mains. « {reason}... Vaut mieux qu'on n'en parle plus. » La personne regarde derrière vous avant de finir.",
+        "after": "Son regard s'attarde sur vos mains. « Pour {reason}... Vaut mieux qu'on n'en parle plus. » La personne regarde derrière vous avant de finir."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Their glance lingers on your hands. ‘{reason}... Better if neither of us mentions it again.’ They look past you before finishing.",
+        "after": "Their glance lingers on your hands. ‘About {reason}... Better if neither of us mentions it again.’ They look past you before finishing."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Su mirada se detiene en tus manos. «{reason}... Será mejor no volver a mencionarlo». Mira por encima de tu hombro.",
+        "after": "Su mirada se detiene en tus manos. «Sobre {reason}... Será mejor que no volvamos a hablar del tema.» Mira por encima de tu hombro."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "A kezedet nézi. „{reason}... Jobb, ha egyikünk sem beszél erről.” Mielőtt befejezné, mögéd pillant.",
+        "after": "A kezedet nézi. „Szóval {reason}... Jobb, ha egyikünk sem beszél erről.” Mielőtt befejezné, mögéd pillant."
+      }
+    },
+    "social.aftermath.open.respect.guarded": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Un signe de tête bref. « J'ai vu comment vous avez géré {reason}. Ça ne veut pas dire que je vous fais confiance. Mais j'ai vu. »",
+        "after": "Un signe de tête bref. « J'ai vu comment vous avez géré {reason}. Ça ne veut pas dire que je vous fais confiance. Mais j'ai vu. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "They give a short nod. ‘I saw how you handled {reason}. Doesn't mean I trust you, but I saw it.’",
+        "after": "They give a short nod. ‘I saw how you handled {reason}. Doesn't mean I trust you, but I saw it.’"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Asiente brevemente. «Vi cómo manejaste {reason}. No significa que confíe en ti, pero lo vi».",
+        "after": "Asiente brevemente. «Vi cómo manejaste {reason}. No significa que confíe en ti, pero lo vi»."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Biccent. „Láttam, hogyan kezelted ezt: {reason}. Attól még nem bízom benned. De láttam.”",
+        "after": "Biccent. „Nem kerülte el a figyelmemet {reason}. Láttam, hogyan viselkedtél. Attól még nem bízom benned.”"
+      }
+    },
+    "social.aftermath.open.respect.warm": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "« J'ai repensé à {reason}. » La voix est basse. « Vous auriez pu empirer les choses. Vous ne l'avez pas fait. »",
+        "after": "« Je repense encore à ça : {reason}. » La voix est basse. « Vous auriez pu empirer les choses. Vous ne l'avez pas fait. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "‘I've been thinking about {reason}.’ Their voice is low. ‘You could have made it worse. You didn't.’",
+        "after": "‘I've been thinking about {reason}.’ Their voice is low. ‘You could have made it worse. You didn't.’"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "«He pensado en {reason}», murmura. «Podrías haberlo empeorado. No lo hiciste».",
+        "after": "«He pensado en {reason}», murmura. «Podrías haberlo empeorado. No lo hiciste»."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "„Gondolkodtam azon, ami történt: {reason}.” Halkabban folytatja: „Rosszabbá is tehetted volna. Nem tetted.”",
+        "after": "„Eszembe jutott {reason}.” Halkabban folytatja: „Rosszabbá is tehetted volna. Nem tetted.”"
+      }
+    },
+    "social.aftermath.open.rumour.gratitude": {
+      "fr": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "La voix baisse. « On m'a parlé de {reason}. Paraît que vous avez aidé. J'étais pas là. Je sais pas ce qu'il faut croire, alors je préfère vous demander. »",
+        "after": "La voix baisse. « On m'a raconté cette histoire : {reason}. Paraît que vous avez aidé. J'étais pas là. Je sais pas ce qu'il faut croire, alors je préfère vous demander. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "They lower their voice. 'Someone told me how you helped with {reason}. I wasn't there. I don't know what to believe, but I wanted to hear you.'",
+        "after": "They lower their voice. 'Someone told me how you helped with {reason}. I wasn't there. I don't know what to believe, but I wanted to hear you.'"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "Baja la voz. «Me han hablado de {reason}. Dicen que ayudaste. No estuve allí. No sé qué creer, por eso prefiero preguntarte». ",
+        "after": "Baja la voz. «Me han contado lo que pasó: {reason}. Dicen que ayudaste. No estuve allí. No sé qué creer, por eso prefiero preguntarte.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "Lehalkítja a hangját. „Hallottam arról, ami történt: {reason}. Azt mondják, segítettél. Én nem voltam ott. Nem tudom, kinek higgyek, ezért inkább téged kérdezlek.”",
+        "after": "Lehalkítja a hangját. „Egy beszélgetésben előkerült {reason}. Azt mondják, segítettél. Én nem voltam ott. Nem tudom, kinek higgyek, ezért inkább téged kérdezlek.”"
+      }
+    },
+    "social.aftermath.open.rumour.grudge": {
+      "fr": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "« Ça parle de vous, à cause de {reason}. » Un regard vers le couloir. « J'ai entendu qu'une version. Quelle est votre version ? »",
+        "after": "« On parle de vous, à cause de ça : {reason}. » Un coup d’œil alentour. « J'ai entendu qu'une version. Quelle est la vôtre ? »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "'They're talking about {reason}.' Their eyes dart toward the corridor. 'I only heard one version. Tell me yours.'",
+        "after": "'They're talking about {reason}.' They glance around. 'I only heard one version. Tell me yours.'"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "«Hablan de ti por {reason}». Mira hacia el pasillo. «Solo he oído una versión. ¿Cuál es la tuya?». ",
+        "after": "«Hablan de ti por {reason}». Mira a su alrededor. «Solo he oído una versión. ¿Cuál es la tuya?»."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "„Beszélnek rólad az eset miatt: {reason}.” A folyosóra pillant. „Csak az egyik változatot hallottam. Te hogyan emlékszel rá?”",
+        "after": "„Rólad beszélnek. Szóba került {reason}.” Körbepillant. „Csak az egyik változatot hallottam. Te hogyan emlékszel rá?”"
+      }
+    },
+    "social.aftermath.open.rumour.respect": {
+      "fr": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "« J'ai entendu parler de {reason}. On dit que vous n'avez pas baissé les yeux. » La personne hésite. « J'y étais pas. »",
+        "after": "« J'ai entendu parler de cette histoire : {reason}. On dit que vous n'avez pas baissé les yeux. » La personne hésite. « J'y étais pas. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "'I heard about {reason}. You seem to have stood your ground.' They hesitate. 'I didn't see it myself.'",
+        "after": "'I heard about {reason}. You seem to have stood your ground.' They hesitate. 'I didn't see it myself.'"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "«He oído hablar de {reason}. Dicen que no te dejaste pisotear». Vacila. «Yo no lo vi». ",
+        "after": "«Me han contado esto: {reason}. Dicen que no te dejaste pisotear.» Vacila. «Yo no lo vi.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "„Hallottam erről: {reason}. Állítólag nem hagytad magad.” Elbizonytalanodik. „Én magam nem láttam, mi történt.”",
+        "after": "„Szóba került {reason}. Állítólag nem hagytad magad.” Elbizonytalanodik. „Én magam nem láttam, mi történt.”"
+      }
+    },
+    "social.aftermath.result.answerHard": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Vous répondez sans céder. Sa mâchoire se serre. Aucun de vous ne retire ses paroles, et l'affaire est loin d'être réglée.",
+        "after": "Vous répondez sans céder. Sa mâchoire se serre. Personne ne retire ses paroles, et l'affaire est loin d'être réglée."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "You answer without yielding. Their jaw tightens. Neither of you takes back a word, and the matter is no closer to ending.",
+        "after": "You answer without yielding. Their jaw tightens. Neither of you takes back a word, and the matter is no closer to ending."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Respondes sin ceder. Aprieta la mandíbula. Nadie retira sus palabras y el asunto sigue abierto.",
+        "after": "Respondes sin ceder. Aprieta la mandíbula. Nadie retira sus palabras y el asunto sigue abierto."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Nem hátrálsz meg. Összeszorítja az állkapcsát. Egyikőtök sem vonja vissza a szavait, az ügy nem zárult le.",
+        "after": "Nem hátrálsz meg. Összeszorítja az állkapcsát. Egyikőtök sem vonja vissza a szavait, az ügy nem zárult le."
+      }
+    },
+    "social.aftermath.result.cannotHelp": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Un regard vers sa bourse presque vide. « Pas aujourd'hui. J'ai mes propres emmerdes. » La personne s'éloigne avant une deuxième demande.",
+        "after": "« Pas aujourd'hui. J'ai mes propres emmerdes. » La personne se détourne avant que vous puissiez insister."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "They glance at their thin purse. ‘Not today. I have my own problems.’ They turn away before you can ask again.",
+        "after": "‘Not today. I've got my own problems.’ They turn away before you can ask again."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Mira su bolsa casi vacía. «Hoy no. Tengo mis propios problemas». Se aleja antes de que insistas.",
+        "after": "«Hoy no. Tengo mis propios problemas.» Se aleja antes de que insistas."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Vékony erszényére pillant. „Ma nem. Nekem is megvannak a gondjaim.” Elfordul, mielőtt újra kérhetnéd.",
+        "after": "„Ma nem. Nekem is megvannak a gondjaim.” Elfordul, mielőtt újra kérhetnéd."
+      }
+    },
+    "social.aftermath.result.gaveHelp": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "La personne compte deux jetons dans sa propre bourse. « Ne me faites pas regretter ça. » L'argent est bien réel, tout comme son hésitation à vous les tendre.",
+        "after": "On compte deux jetons avant de vous les tendre. « Ne me faites pas regretter ça. » Vous les prenez."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "They count out two tokens from their own pouch. ‘Don't make me regret this.’ The money is real; so is the pause before they hand it over.",
+        "after": "They count out two tokens and hand them to you. ‘Don't make me regret this.’"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Saca su propia bolsa y cuenta dos fichas antes de entregártelas. «No hagas que me arrepienta de esto». Las monedas son reales; también lo es la larga vacilación que precede al gesto.",
+        "after": "Saca dos fichas de su bolsa y te las entrega. «No hagas que me arrepienta.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Kinyitja a saját erszényét, és lassan kiszámol belőle két zsetont. „Ne érd el, hogy megbánjam.” A pénz valódi, ahogyan a hosszú habozás is, mielőtt a kezedbe adná.",
+        "after": "Kiszámol két zsetont az erszényéből, és a kezedbe adja. „Ne kelljen ezt megbánnom.”"
+      }
+    },
+    "social.aftermath.result.gaveSupport": {
+      "fr": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "La personne accepte de dire devant les autres que votre version mérite d'être entendue. Ça ne règle rien, mais à son travail, on pourra moins facilement prétendre que tout le monde vous méprise.",
+        "after": "« D'accord. Je dirai aux autres que votre version mérite aussi d'être entendue. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "They agree to say publicly that you deserve a fair hearing. It doesn't settle the old affair, but the people at their workplace now have one less excuse to pretend everyone despises you.",
+        "after": "‘All right. I'll tell the others they should hear your side too.’"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "Acepta decir en público que mereces ser escuchado. No resuelve el asunto, pero en su trabajo ya no pueden fingir tan fácilmente que todos te desprecian.",
+        "after": "«De acuerdo. Diré a los demás que también deberían escuchar tu versión.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "Beleegyezik, hogy mások előtt is elmondja: megérdemled, hogy meghallgassanak. A régi ügy nem oldódik meg, de a munkahelyén többé nem állíthatják olyan könnyen, hogy mindenki megvet téged.",
+        "after": "„Rendben. Megmondom a többieknek, hogy a te változatodat is hallgassák meg.”"
+      }
+    },
+    "social.aftermath.result.listen": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Vous laissez la personne finir. Ni pardon ni promesse. Elle semble seulement soulagée d'avoir pu le dire.",
+        "after": "Vous écoutez jusqu'au bout. « Voilà. C'est ce que je voulais vous dire. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "You let them finish. They do not forgive you or promise anything; they simply seem relieved to have said it.",
+        "after": "You let them finish. ‘There. That's what I wanted to say.’"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Le dejas terminar todo lo que necesitaba decir. No te perdona ni promete hacer nada por ti; solo parece aliviado de haber podido hablar al fin.",
+        "after": "Dejas que termine. «Eso es lo que quería decirte.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "Végighallgatod. Nem bocsát meg, és nem ígér semmit. Csak megkönnyebbül, hogy kimondhatta.",
+        "after": "Végighallgatod. „Ennyi. Ezt akartam elmondani.”"
+      }
+    },
+    "social.aftermath.result.refusedHostile": {
+      "fr": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "« Vous défendre ? Après ce que j'ai entendu ? » La personne recule d'un pas. L'histoire d'un autre est déjà devenue sa vérité.",
+        "after": "« Vous défendre ? Après ce que j'ai entendu ? » La personne recule d'un pas."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "'Defend you? After what I've heard?' They step away. You realize someone else's version of the story has already become their own.",
+        "after": "‘Defend you? After what I've heard?’ They step away."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "«¿Defenderte? ¿Después de lo que he oído?». Da un paso atrás. La versión de otra persona ya se ha convertido en su verdad.",
+        "after": "«¿Defenderte? ¿Después de lo que he oído?» Da un paso atrás."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "„Hogy megvédjelek? Azok után, amiket rólad hallottam?” Hátralép. Egy másik ember története már a saját igazságává vált számára.",
+        "after": "„Hogy megvédjelek? Azok után, amiket rólad hallottam?” Hátralép."
+      }
+    },
+    "social.aftermath.result.refusedSupport": {
+      "fr": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "Les yeux se baissent. « Je veux bien croire une partie de ce qu'on m'a dit. Mais j'ai besoin de ce boulot. Je vais pas me mettre les chefs à dos pour vous. »",
+        "after": "Les yeux se baissent. « Je veux bien croire une partie de ce qu'on m'a dit. Mais vous défendre devant tout le monde, non. Je n'ai pas envie que ça me retombe dessus. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "They look down at the floor. 'I believe some of it. But I need this job. I'm not speaking against the people who decide whether I eat.'",
+        "after": "They look down. ‘I can believe some of what I heard. But standing up for you in front of everyone? No. I don't want that coming back on me.’"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "Baja la mirada. «Quizá crea algo de lo que oí. Pero necesito este empleo. No voy a enfrentarme a quienes deciden si como mañana». ",
+        "after": "Baja la mirada. «Puede que sea verdad parte de lo que he oído. Pero salir a defenderte delante de todo el mundo, no. No quiero que luego se vuelva contra mí.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "Lesüti a szemét. „Talán elhiszem, amit hallottam, de szükségem van erre az állásra. Nem fogok szembeszállni azokkal, akik eldöntik, jut-e holnap étel az asztalomra.”",
+        "after": "Lesüti a szemét. „Lehet igazság abban, amit hallottam. De hogy mindenki előtt kiálljak melletted? Nem. Nem akarom, hogy még engem vegyenek elő miatta.”"
+      }
+    },
+    "social.aftermath.result.requestRejected": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "« Vous me demandez de l'aide, à moi, après ça ? » Le ton monte. Deux têtes se tournent vers vous.",
+        "after": "« Vous me demandez de l'aide, à moi, après ça ? » Le ton monte. Deux têtes se tournent vers vous."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "‘You're asking *me* for help after that?’ Their voice rises. A couple of heads turn toward you.",
+        "after": "‘You're asking *me* for help after that?’ Their voice rises. A couple of heads turn toward you."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "«¿Me pides ayuda a mí, después de eso?». Alza la voz. Un par de cabezas se giran.",
+        "after": "«¿Me pides ayuda a mí, después de eso?». Alza la voz. Un par de cabezas se giran."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "„Tőlem kérsz segítséget mindezek után?” Felemelkedik a hangja. Néhányan felétek fordulnak.",
+        "after": "„Tőlem kérsz segítséget mindezek után?” Felemeli a hangját. Néhányan felétek fordulnak."
+      }
+    },
+    "social.aftermath.scene.foreman": {
+      "fr": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "la faveur louche du contremaître",
+        "after": "la proposition louche aux entrepôts"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "the foreman’s crooked favor",
+        "after": "the supervisor's crooked favor"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "el favor turbio del capataz",
+        "after": "la propuesta turbia en los almacenes"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "a művezető gyanús szívessége",
+        "after": "a művezető gyanús szívessége"
+      }
+    },
+    "social.aftermath.scene.other": {
+      "fr": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "ce qui s'est passé entre nous",
+        "after": "ce qui s'est passé"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "what happened between us",
+        "after": "what happened"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "lo que ocurrió entre nosotros",
+        "after": "lo ocurrido"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/47-npc-social-aftermath-translations.js",
+        "before": "a köztünk történtek",
+        "after": "a korábbi eset"
+      }
+    },
+    "social.aftermath.scene.shark": {
+      "fr": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "le faux garant et son créancier",
+        "after": "cette fausse garantie et les jetons réclamés"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "the false guarantor and his collector",
+        "after": "the false guarantee and the demand for tokens"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "el falso avalista y su cobrador",
+        "after": "la falsa garantía y las fichas reclamadas"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/49-npc-social-ripples-translations.js",
+        "before": "a hamis kezesség és a behajtó ügye",
+        "after": "a hamis kezesség és a behajtó ügye"
+      }
+    }
+  }
+}

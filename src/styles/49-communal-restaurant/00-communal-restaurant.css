@@ -1,0 +1,56 @@
+.restaurant-job-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.restaurant-job-card {
+    padding: 0.85rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.restaurant-job-card h3 {
+    margin-top: 0;
+}
+
+.restaurant-job-terms {
+    opacity: 0.78;
+}
+
+.restaurant-rumour-list {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.restaurant-rumour-list li + li {
+    margin-top: 0.75rem;
+}
+
+@media (max-width: 720px) {
+    .restaurant-job-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.restaurant-table-group {
+    margin: 0 0 0.8rem;
+    opacity: 0.78;
+}
+
+.restaurant-table-debate-introduction {
+    margin-bottom: 1rem;
+}
+
+.restaurant-table-debate-prompt {
+    margin: 1rem 0;
+    padding: 0.9rem 1rem;
+    border-left: 3px solid rgba(169, 144, 105, 0.48);
+    background: rgba(0, 0, 0, 0.18);
+    font-weight: 600;
+}
+
+.restaurant-table-debate-actions {
+    margin-top: 1rem;
+}

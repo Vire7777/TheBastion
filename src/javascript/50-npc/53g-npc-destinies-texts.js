@@ -1,0 +1,228 @@
+"use strict";
+/* v237: later social consequences and individual voices. Four complete languages. */
+Object.assign(setup.translations.fr, {
+    "npc.continuity.rumour.theftRift": "Depuis l\u2019affaire de la ration, {actor} et {target} ne s\u2019adressent plus la parole. On ignore qui a ferm\u00e9 la porte le premier.",
+    "npc.continuity.account.theftRift.actor": "\"{other} m’avait [[speaker|regardé|regardée]] en face ce jour-là. Depuis, je mange à l’écart. Ce n’est pas une punition officielle.\"",
+    "npc.continuity.account.theftRift.target": "Le bol reste vide entre les deux places. \"Il y a eu la confrontation ce jour-là. Après, nous n’avons plus partagé de table.\"",
+    "npc.continuity.account.theftRift.actor.alt1": "\"Après cet épisode, {other} a cessé de me saluer. Je pensais que ce serait plus facile.\"",
+    "npc.continuity.account.theftRift.target.alt1": "\"Je n\u2019ai jamais trouv\u00e9 comment lui reparler. Certaines paroles restent entre nous, m\u00eame apr\u00e8s tout ce temps.\"",
+    "npc.continuity.rumour.theftTruce": "Apr\u00e8s une ration vol\u00e9e et une confrontation, {actor} et {target} auraient fini par se reparler. Personne ne parle de pardon.",
+    "npc.continuity.account.theftTruce.actor": "\"Ce jour-là, {other} m’a demandé des comptes. Aujourd’hui je peux passer près de sa porte. Ce n’est pas pareil qu’être [[speaker|pardonné|pardonnée]].\"",
+    "npc.continuity.account.theftTruce.target": "\"Nous avons parlé sans hausser la voix. Après cet épisode, c’est déjà une sorte de changement.\"",
+    "npc.continuity.account.theftTruce.actor.alt1": "\"{other} n\u2019a pas oubli\u00e9 la ration. Moi non plus. Mais nous pouvons encore travailler dans la m\u00eame pi\u00e8ce.\"",
+    "npc.continuity.account.theftTruce.target.alt1": "\"Je n’ai pas récupéré ma ration. Juste une conversation qui n’a pas tourné à la menace.\"",
+    "npc.continuity.rumour.rankPact": "Il se dit que {actor} continue de tenir tête à {target}, et que la paie n’a plus été touchée. Jusqu’à quand, c’est une autre question.",
+    "npc.continuity.account.rankPact.actor": "\"J’avais osé parler. Ce jour-là, {other} a reculé. Et depuis, il faut se croiser chaque matin.\"",
+    "npc.continuity.account.rankPact.target": "« Je me suis [[speaker|retenu|retenue]] de toucher au salaire. Cette fois, j’ai tenu parole. Jusqu’ici. »",
+    "npc.continuity.account.rankPact.actor.alt1": "\"Je n\u2019ai pas gagn\u00e9. {other} s\u2019est seulement [[other|abstenu|abstenue]] de se venger. Ici, c\u2019est beaucoup.\"",
+    "npc.continuity.account.rankPact.target.alt1": "\"Ne me demandez pas si j\u2019ai chang\u00e9. Demandez \u00e0 {other} si j\u2019ai recommenc\u00e9.\"",
+    "npc.continuity.rumour.recoveryRelapse": "Malgr\u00e9 les soins re\u00e7us, {target} traverserait une nouvelle p\u00e9riode de manque. {actor} n\u2019a pas quitt\u00e9 la pi\u00e8ce.",
+    "npc.continuity.account.recoveryRelapse.actor": "\"Ce jour-là, je pensais que le pire était passé. {other} tremble de nouveau. Je ne retire pas mon aide pour autant.\"",
+    "npc.continuity.account.recoveryRelapse.target": "\"Ce n’est pas la première mauvaise nuit. {other} m’avait déjà [[speaker|accompagné|accompagnée]] ce jour-là. Je n’ai rien promis.\"",
+    "npc.continuity.account.recoveryRelapse.actor.alt1": "\"Je n\u2019ai pas de rem\u00e8de dans ma poche. Seulement une chaise pour rester pr\u00e8s de {other}.\"",
+    "npc.continuity.account.recoveryRelapse.target.alt1": "\"J\u2019ai cru que la derni\u00e8re fois serait la derni\u00e8re. Je ne le dis plus.\"",
+    "npc.continuity.rumour.recoveryResolve": "Les mains de {target} auraient cess\u00e9 de trembler aussi souvent. {actor} continue pourtant de prendre de ses nouvelles.",
+    "npc.continuity.account.recoveryResolve.actor": "\"Ce jour-là, nous redoutions le matin. Aujourd’hui {other} a pu garder son bol sans le renverser.\"",
+    "npc.continuity.account.recoveryResolve.target": "\"{other} ne m\u2019a pas [[speaker|sauv\u00e9|sauv\u00e9e]] d\u2019un coup. J\u2019ai simplement pu me lever un jour de plus. Je m\u2019en souviens.\"",
+    "npc.continuity.account.recoveryResolve.actor.alt1": "\"Il reste des nuits difficiles. J\u2019ai cess\u00e9 de compter les promesses de {other}. Je regarde les gestes.\"",
+    "npc.continuity.account.recoveryResolve.target.alt1": "« Je repense parfois à ces matins-là. Puis je regarde mes mains. Aujourd’hui, elles ne tremblent plus. »",
+    "npc.continuity.rumour.sanctionAftermath": "Depuis la plainte confirm\u00e9e, {actor} a cess\u00e9 de harceler {target}. Certains disent que la sanction a seulement chang\u00e9 ses habitudes.",
+    "npc.continuity.account.sanctionAftermath.actor": "« Ma faute figure au registre. Lors de l’audience, ils ont écouté {other}. Depuis, je laisse cette personne tranquille. Cela ne veut pas dire que je lui pardonne. »",
+    "npc.continuity.account.sanctionAftermath.target": "\"Depuis cette affaire, {other} n’a pas recommencé. Je ne sais pas si le Conseil m’a offert une protection ou seulement gagné du temps.\"",
+    "npc.continuity.account.sanctionAftermath.actor.alt1": "\"On m\u2019a [[speaker|sanctionn\u00e9|sanctionn\u00e9e]]. Maintenant je sais combien une signature peut peser. {other} le sait aussi.\"",
+    "npc.continuity.account.sanctionAftermath.target.alt1": "\"{other} croise encore mon chemin. Cette fois, le registre porte autre chose que mon nom.\"",
+    "npc.continuity.account.theftConfrontation.actor.alt1": "\"Le vol a eu lieu ce jour-là. J’ai attendu avant de parler à {other}. Il fallait encore travailler ensemble.\"",
+    "npc.continuity.account.theftConfrontation.target.alt1": "\"Ce jour-là, {other} a vu le manque dans son bol. Depuis, je ne touche plus la nourriture sans compter les yeux sur moi.\"",
+    "npc.continuity.account.theftRestitution.actor.alt1": "« {other} m’a rendu une ration. Ce souvenir ne me quitte pas. Je n’ai pas dit merci. »",
+    "npc.continuity.account.theftRestitution.target.alt1": "\"J\u2019ai rendu la nourriture. Pas la nuit o\u00f9 {other} est [[other|rest\u00e9|rest\u00e9e]] sans rien.\"",
+    "npc.continuity.account.rankReprisal.actor.alt1": "\"Ce jour-là, {other} m’a [[speaker|défié|défiée]]. La paie a servi de réponse. Je ne l’ai pas dit devant les autres.\"",
+    "npc.continuity.account.rankReprisal.target.alt1": "\"Ce jour-là, j’ai parlé. {other} a attendu pour me prendre mon salaire. C’est une façon de répondre.\"",
+    "npc.continuity.account.rankConcession.actor.alt1": "\"Je n’ai pas puni {other} après cet épisode. Ne me demandez pas d’appeler cela de la bonté.\"",
+    "npc.continuity.account.rankConcession.target.alt1": "\"{other} n’a pas retenu ma paie. Depuis cette affaire, j’ose entrer sans baisser les yeux.\"",
+    "npc.continuity.account.recoveryStrain.actor.alt1": "\"J’ai tenu ce jour-là. Puis les mains ont recommencé. {other} ne m’a pas reproché cela.\"",
+    "npc.continuity.account.recoveryStrain.target.alt1": "\"Je n’ai pas promis de sauver {other}. Ce jour-là, j’ai seulement apporté de quoi passer la nuit.\"",
+    "npc.continuity.account.recoveryProgress.actor.alt1": "\"Depuis cette affaire, je prends les matins un par un. {other} vient parfois s’asseoir sans parler.\"",
+    "npc.continuity.account.recoveryProgress.target.alt1": "\"{other} peut à nouveau boire sans renverser le bol. Ce jour-là, je n’aurais pas parié dessus.\""
+});
+Object.assign(setup.translations.en, {
+    "npc.continuity.rumour.theftRift": "Since the missing-ration affair, {actor} and {target} no longer speak. Nobody knows who shut the door first.",
+    "npc.continuity.account.theftRift.actor": "\"{other} faced me that day. Since then I eat apart. It was never an official punishment.\"",
+    "npc.continuity.account.theftRift.target": "An empty bowl separates the places. \"We argued that day. After that, we stopped sitting together.\"",
+    "npc.continuity.account.theftRift.actor.alt1": "\"After that day, {other} stopped greeting me. I thought it would be easier.\"",
+    "npc.continuity.account.theftRift.target.alt1": "\"I never found a way to speak to them again. Some things remain unresolved, even after all this time.\"",
+    "npc.continuity.rumour.theftTruce": "After the ration theft and confrontation, {actor} and {target} may be speaking again. Nobody calls it forgiveness.",
+    "npc.continuity.account.theftTruce.actor": "\"That day, {other} demanded an answer. Now I can pass their door. That is not the same as being forgiven.\"",
+    "npc.continuity.account.theftTruce.target": "\"We spoke without raising our voices. After that day, even that counts as a change.\"",
+    "npc.continuity.account.theftTruce.actor.alt1": "\"{other} has not forgotten the ration. Neither have I. But we can work in the same room.\"",
+    "npc.continuity.account.theftTruce.target.alt1": "\"I didn't get my ration back. Just a conversation that didn't turn into a threat.\"",
+    "npc.continuity.rumour.rankPact": "Word is {actor} still stands up to {target}, and the wages haven't been touched again. For how long is another question.",
+    "npc.continuity.account.rankPact.actor": "\"I dared speak. That day, {other} backed down. We still pass each other every morning.\"",
+    "npc.continuity.account.rankPact.target": "\"I have kept my hands off the wages. This time, I have kept my word. So far.\"",
+    "npc.continuity.account.rankPact.actor.alt1": "\"I did not win. {other} merely refrained from striking back. Here that means something.\"",
+    "npc.continuity.account.rankPact.target.alt1": "\"Do not ask if I have changed. Ask {other} whether I did it again.\"",
+    "npc.continuity.rumour.recoveryRelapse": "Despite earlier care, {target} is struggling again. {actor} has not left the room.",
+    "npc.continuity.account.recoveryRelapse.actor": "\"That day, we thought the worst had passed. {other} is shaking again. I am not withdrawing my help.\"",
+    "npc.continuity.account.recoveryRelapse.target": "\"It was not my first bad night. {other} was there that day. I promised nothing.\"",
+    "npc.continuity.account.recoveryRelapse.actor.alt1": "\"I carry no cure in my pocket. Only a chair I can put beside {other}.\"",
+    "npc.continuity.account.recoveryRelapse.target.alt1": "\"I thought last time would be the last time. I do not say that now.\"",
+    "npc.continuity.rumour.recoveryResolve": "{target} seems to shake less often now. {actor} still comes to check on them.",
+    "npc.continuity.account.recoveryResolve.actor": "\"That day, we feared the morning. Today {other} held the bowl without spilling it.\"",
+    "npc.continuity.account.recoveryResolve.target": "\"{other} did not rescue me in one stroke. I managed to get up one more day. I remember that.\"",
+    "npc.continuity.account.recoveryResolve.actor.alt1": "\"There are still hard nights. I no longer count {other}\u2019s promises. I watch what they do.\"",
+    "npc.continuity.account.recoveryResolve.target.alt1": "\"I still remember those mornings. Then I look at my hands. They are steady today.\"",
+    "npc.continuity.rumour.sanctionAftermath": "After a complaint was upheld, {actor} stopped pressuring {target}. Some say the sanction only changed their methods.",
+    "npc.continuity.account.sanctionAftermath.actor": "\"The ledger carries my fault. They listened to {other} at the hearing. I have stopped pressuring {other}. That is not forgiveness.\"",
+    "npc.continuity.account.sanctionAftermath.target": "\"Since then, {other} has not done it again. I cannot tell if the council protected me or merely bought time.\"",
+    "npc.continuity.account.sanctionAftermath.actor.alt1": "\"They sanctioned me. Now I know how much a signature can weigh. {other} knows too.\"",
+    "npc.continuity.account.sanctionAftermath.target.alt1": "\"{other} still passes me. This time the ledger holds something other than my name.\"",
+    "npc.continuity.account.theftConfrontation.actor.alt1": "\"The ration went missing that day. I waited before speaking to {other}. We still had to work together.\"",
+    "npc.continuity.account.theftConfrontation.target.alt1": "\"That day, {other} saw what was missing. Since then I count how many eyes follow my hands.\"",
+    "npc.continuity.account.theftRestitution.actor.alt1": "\"{other} returned a ration. I still remember that day. I never said thank you.\"",
+    "npc.continuity.account.theftRestitution.target.alt1": "\"I returned the food. Not the night {other} spent on an empty stomach.\"",
+    "npc.continuity.account.rankReprisal.actor.alt1": "\"That day, {other} defied me. I answered through the wages, not in front of witnesses.\"",
+    "npc.continuity.account.rankReprisal.target.alt1": "\"I spoke that day. {other} waited before taking my pay. That was the answer.\"",
+    "npc.continuity.account.rankConcession.actor.alt1": "\"I did not punish {other} after that day. Do not mistake restraint for kindness.\"",
+    "npc.continuity.account.rankConcession.target.alt1": "\"{other} left my wages alone. Since then, I can enter without lowering my eyes.\"",
+    "npc.continuity.account.recoveryStrain.actor.alt1": "\"I held on that day. Then the shaking came back. {other} did not blame me.\"",
+    "npc.continuity.account.recoveryStrain.target.alt1": "\"I never promised to save {other}. That day, I only brought enough for one night.\"",
+    "npc.continuity.account.recoveryProgress.actor.alt1": "\"Since then, I take one morning at a time. {other} sometimes sits beside me without a word.\"",
+    "npc.continuity.account.recoveryProgress.target.alt1": "\"{other} can drink without spilling the bowl now. That day, I would not have bet on it.\""
+});
+Object.assign(setup.translations.es, {
+    "npc.continuity.rumour.theftRift": "Desde la disputa por una raci\u00f3n desaparecida, {actor} y {target} apenas se hablan. Nadie sabe qui\u00e9n cerr\u00f3 primero la puerta.",
+    "npc.continuity.account.theftRift.actor": "\"{other} me enfrentó aquel día. Desde entonces como aparte. No hubo castigo oficial.\"",
+    "npc.continuity.account.theftRift.target": "El cuenco queda entre dos sitios vacíos. \"Discutimos aquel día. Después dejamos de sentarnos juntos.\"",
+    "npc.continuity.account.theftRift.actor.alt1": "\"Desde entonces, {other} ya no me saluda. Pensé que sería más fácil.\"",
+    "npc.continuity.account.theftRift.target.alt1": "\"Nunca encontr\u00e9 la manera de volver a hablarle. Hay cosas que siguen sin resolverse, incluso despu\u00e9s de tanto tiempo.\"",
+    "npc.continuity.rumour.theftTruce": "Despu\u00e9s del robo y la confrontaci\u00f3n, {actor} y {target} quiz\u00e1s vuelvan a hablarse. Nadie lo llama perd\u00f3n.",
+    "npc.continuity.account.theftTruce.actor": "\"Aquel día, {other} me exigió una respuesta. Ahora puedo pasar por su puerta. Eso no significa que me perdone.\"",
+    "npc.continuity.account.theftTruce.target": "\"Hablamos sin gritar. Después de aquel día, eso ya es un cambio.\"",
+    "npc.continuity.account.theftTruce.actor.alt1": "\"{other} no ha olvidado la raci\u00f3n. Yo tampoco. Pero podemos trabajar en el mismo lugar.\"",
+    "npc.continuity.account.theftTruce.target.alt1": "\"No recuperé mi ración. Solo una conversación que no acabó en amenazas.\"",
+    "npc.continuity.rumour.rankPact": "Dicen que {actor} sigue plantando cara a {target} y que no le han vuelto a tocar la paga. Hasta cuándo, ya es otra cuestión.",
+    "npc.continuity.account.rankPact.actor": "\"Me atreví a hablar. Aquel día, {other} retrocedió. Aún nos cruzamos cada mañana.\"",
+    "npc.continuity.account.rankPact.target": "«No volví a tocar su salario. Esta vez he cumplido mi palabra. De momento».",
+    "npc.continuity.account.rankPact.actor.alt1": "\"No gan\u00e9 nada. {other} se abstuvo de vengarse. Aqu\u00ed eso ya cuenta.\"",
+    "npc.continuity.account.rankPact.target.alt1": "\"No me pregunte si cambi\u00e9. Pregunte a {other} si volv\u00ed a hacerlo.\"",
+    "npc.continuity.rumour.recoveryRelapse": "A pesar de los cuidados, {target} vuelve a atravesar una crisis. {actor} no ha salido de la habitaci\u00f3n.",
+    "npc.continuity.account.recoveryRelapse.actor": "\"Aquel día creímos haber pasado lo peor. {other} vuelve a temblar. No voy a retirar mi ayuda.\"",
+    "npc.continuity.account.recoveryRelapse.target": "\"No fue mi primera mala noche. {other} estuvo conmigo aquel día. No prometí nada.\"",
+    "npc.continuity.account.recoveryRelapse.actor.alt1": "\"No llevo una cura en el bolsillo. Solo una silla que puedo poner junto a {other}.\"",
+    "npc.continuity.account.recoveryRelapse.target.alt1": "\"Cre\u00ed que aquella ser\u00eda la \u00faltima vez. Ya no lo digo.\"",
+    "npc.continuity.rumour.recoveryResolve": "Parece que a {target} le tiemblan menos las manos. {actor} sigue pasando a comprobar c\u00f3mo est\u00e1.",
+    "npc.continuity.account.recoveryResolve.actor": "\"Aquel día temíamos la mañana. Hoy {other} pudo sostener el cuenco sin derramar nada.\"",
+    "npc.continuity.account.recoveryResolve.target": "\"{other} no me salv\u00f3 de golpe. Solo consegu\u00ed levantarme un d\u00eda m\u00e1s. Me acuerdo.\"",
+    "npc.continuity.account.recoveryResolve.actor.alt1": "\"A\u00fan hay noches dif\u00edciles. Ya no cuento las promesas de {other}. Miro lo que hace.\"",
+    "npc.continuity.account.recoveryResolve.target.alt1": "«Todavía recuerdo aquellas mañanas. Luego miro mis manos. Hoy están firmes».",
+    "npc.continuity.rumour.sanctionAftermath": "Tras aceptar una denuncia, {actor} dej\u00f3 de presionar a {target}. Algunos creen que la sanci\u00f3n solo cambi\u00f3 sus m\u00e9todos.",
+    "npc.continuity.account.sanctionAftermath.actor": "«Mi falta consta en el registro. En la audiencia escucharon a {other}. He dejado de presionar a esa persona. Eso no significa que la perdone».",
+    "npc.continuity.account.sanctionAftermath.target": "\"Desde entonces, {other} no ha repetido el abuso. No sé si el Consejo me protegió o solo ganó tiempo.\"",
+    "npc.continuity.account.sanctionAftermath.actor.alt1": "\"Me sancionaron. Ahora s\u00e9 cu\u00e1nto pesa una firma. {other} tambi\u00e9n lo sabe.\"",
+    "npc.continuity.account.sanctionAftermath.target.alt1": "\"{other} todav\u00eda se cruza conmigo. Esta vez el registro contiene algo m\u00e1s que mi nombre.\"",
+    "npc.continuity.account.theftConfrontation.actor.alt1": "\"La ración desapareció aquel día. Esperé para hablar con {other}. Seguíamos trabajando juntos.\"",
+    "npc.continuity.account.theftConfrontation.target.alt1": "\"Aquel día, {other} vio lo que faltaba. Desde entonces cuento las miradas sobre mis manos.\"",
+    "npc.continuity.account.theftRestitution.actor.alt1": "«{other} devolvió una ración. No he olvidado aquel momento. No di las gracias».",
+    "npc.continuity.account.theftRestitution.target.alt1": "\"Devolví la comida. No la noche que {other} pasó con el estómago vacío.\"",
+    "npc.continuity.account.rankReprisal.actor.alt1": "\"Aquel día, {other} me desafió. Respondí quitándole salario, lejos de los testigos.\"",
+    "npc.continuity.account.rankReprisal.target.alt1": "\"Hablé aquel día. {other} esperó antes de quitarme la paga. Esa fue su respuesta.\"",
+    "npc.continuity.account.rankConcession.actor.alt1": "\"No castigué a {other} después de aquel día. No lo confundas con bondad.\"",
+    "npc.continuity.account.rankConcession.target.alt1": "\"{other} no tocó mi paga. Desde entonces, entro sin bajar la mirada.\"",
+    "npc.continuity.account.recoveryStrain.actor.alt1": "\"Resistí aquel día. Luego volví a temblar. {other} no me reprochó nada.\"",
+    "npc.continuity.account.recoveryStrain.target.alt1": "\"Nunca prometí salvar a {other}. Aquel día solo pude ayudar durante una noche.\"",
+    "npc.continuity.account.recoveryProgress.actor.alt1": "\"Desde entonces vivo una mañana tras otra. A veces {other} se sienta junto a mí en silencio.\"",
+    "npc.continuity.account.recoveryProgress.target.alt1": "\"{other} ya puede sostener el cuenco sin derramarlo. Aquel día parecía imposible.\""
+});
+Object.assign(setup.translations.hu, {
+    "npc.continuity.rumour.theftRift": "Az elt\u0171nt adag miatti vita \u00f3ta {actor} \u00e9s {target} alig besz\u00e9l egym\u00e1ssal. Senki nem tudja, ki csukta be el\u0151bb az ajt\u00f3t.",
+    "npc.continuity.account.theftRift.actor": "\"Azon a napon {other} szembesített. Azóta külön eszem. Hivatalos büntetést nem kaptam.\"",
+    "npc.continuity.account.theftRift.target": "Két hely között üres tál áll. \"Azon a napon vitatkoztunk. Utána már nem ültünk egy asztalhoz.\"",
+    "npc.continuity.account.theftRift.actor.alt1": "\"Azóta {other} nem köszön. Azt hittem, könnyebb lesz.\"",
+    "npc.continuity.account.theftRift.target.alt1": "\"Soha nem tal\u00e1ltam m\u00f3dot arra, hogy \u00fajra besz\u00e9ljek vele. Vannak dolgok, amelyek ennyi id\u0151 ut\u00e1n is rendezetlenek maradnak.\"",
+    "npc.continuity.rumour.theftTruce": "A lop\u00e1s \u00e9s a szembes\u00edt\u00e9s ut\u00e1n {actor} \u00e9s {target} tal\u00e1n \u00fajra sz\u00f3ba \u00e1llnak. Ezt senki nem h\u00edvja megbocs\u00e1t\u00e1snak.",
+    "npc.continuity.account.theftTruce.actor": "\"Azon a napon {other} választ követelt. Most el tudok menni az ajtaja előtt. Ez még nem bocsánat.\"",
+    "npc.continuity.account.theftTruce.target": "\"Kiabálás nélkül beszéltünk. A korábbi vitánk után már ez is változás.\"",
+    "npc.continuity.account.theftTruce.actor.alt1": "\"{other} nem felejtette el az adagot. \u00c9n sem. De egy helyis\u00e9gben dolgozhatunk.\"",
+    "npc.continuity.account.theftTruce.target.alt1": "\"Az adagomat nem kaptam vissza. Csak egy beszélgetést, ami nem fordult fenyegetésbe.\"",
+    "npc.continuity.rumour.rankPact": "Azt mondják, {actor} továbbra is szembeszáll {target} akaratával, és a béréhez azóta nem nyúltak. Hogy meddig, az más kérdés.",
+    "npc.continuity.account.rankPact.actor": "\"Mertem beszélni. Azon a napon {other} meghátrált. Azóta is mindennap találkozunk.\"",
+    "npc.continuity.account.rankPact.target": "„Nem nyúltam újra a béréhez. Ezúttal megtartottam a szavam. Eddig.”",
+    "npc.continuity.account.rankPact.actor.alt1": "\"Nem gy\u0151ztem. {other} egyszer\u0171en nem \u00e1llt bossz\u00fat. Itt m\u00e1r ez is sok.\"",
+    "npc.continuity.account.rankPact.target.alt1": "\"Ne azt k\u00e9rdezze, megv\u00e1ltoztam-e. K\u00e9rdezze {other} szem\u00e9lyt, \u00fajra megtettem-e.\"",
+    "npc.continuity.rumour.recoveryRelapse": "A kor\u00e1bbi gondoskod\u00e1s ellen\u00e9re {target} ism\u00e9t rosszul van. {actor} nem hagyta el a szob\u00e1t.",
+    "npc.continuity.account.recoveryRelapse.actor": "\"Azon a napon azt hittük, túl vagyunk a nehezén. {other} újra remeg. Attól még segítek.\"",
+    "npc.continuity.account.recoveryRelapse.target": "\"Nem ez volt az első rossz éjszakám. Azon a napon {other} velem maradt. Nem ígértem semmit.\"",
+    "npc.continuity.account.recoveryRelapse.actor.alt1": "\"Nincs gy\u00f3gyszer a zsebemben. Csak egy sz\u00e9k {other} mellett.\"",
+    "npc.continuity.account.recoveryRelapse.target.alt1": "\"Azt hittem, legut\u00f3bb utolj\u00e1ra t\u00f6rt\u00e9nt. Ma m\u00e1r nem mondok ilyet.\"",
+    "npc.continuity.rumour.recoveryResolve": "{target} keze mintha kev\u00e9sb\u00e9 remegne. {actor} m\u00e9g mindig rendszeresen ben\u00e9z hozz\u00e1.",
+    "npc.continuity.account.recoveryResolve.actor": "\"Azon a napon féltünk a reggeltől. Ma {other} kilötykölés nélkül tartotta a tálat.\"",
+    "npc.continuity.account.recoveryResolve.target": "\"{other} nem mentett meg egy csap\u00e1sra. Csak m\u00e9g egy nap fel tudtam kelni. Erre eml\u00e9kszem.\"",
+    "npc.continuity.account.recoveryResolve.actor.alt1": "\"M\u00e9g vannak neh\u00e9z \u00e9jszak\u00e1k. M\u00e1r nem {other} \u00edg\u00e9reteit sz\u00e1molom, hanem a tetteit n\u00e9zem.\"",
+    "npc.continuity.account.recoveryResolve.target.alt1": "„Néha visszagondolok azokra a reggelekre. Aztán a kezemre nézek. Ma nyugodt.”",
+    "npc.continuity.rumour.sanctionAftermath": "A helybenhagyott panasz ut\u00e1n {actor} felhagyott {target} zaklat\u00e1s\u00e1val. Egyesek szerint csak \u00faj m\u00f3dszert keresett.",
+    "npc.continuity.account.sanctionAftermath.actor": "„A nyilvántartásban ott a vétkem. A meghallgatáson figyeltek {other} szavaira. Azóta békén hagyom. Ez nem megbocsátás.”",
+    "npc.continuity.account.sanctionAftermath.target": "\"Azóta {other} nem ismételte meg. Nem tudom, a Tanács megvédett-e, vagy csak időt nyert.\"",
+    "npc.continuity.account.sanctionAftermath.actor.alt1": "\"Megb\u00fcntettek. Most m\u00e1r tudom, mennyit \u00e9r egy al\u00e1\u00edr\u00e1s. {other} is tudja.\"",
+    "npc.continuity.account.sanctionAftermath.target.alt1": "\"{other} m\u00e9g mindig elhalad mellettem. Most nem csak az \u00e9n nevem szerepel a jegyz\u00e9kben.\"",
+    "npc.continuity.account.theftConfrontation.actor.alt1": "\"Azon a napon tűnt el az adag. Vártam, mielőtt {other} felé fordultam. Együtt kellett dolgoznunk.\"",
+    "npc.continuity.account.theftConfrontation.target.alt1": "\"Azon a napon {other} észrevette a hiányt. Azóta figyelem, ki nézi a kezem.\"",
+    "npc.continuity.account.theftRestitution.actor.alt1": "„{other} visszaadott egy adagot. Nem felejtettem el azt a pillanatot. Nem köszöntem meg.”",
+    "npc.continuity.account.theftRestitution.target.alt1": "\"Az ételt visszaadtam. Azt az éjszakát nem, amit {other} üres gyomorral töltött.\"",
+    "npc.continuity.account.rankReprisal.actor.alt1": "\"Azon a napon {other} szembeszállt velem. A bérén álltam bosszút, nem a tanúk előtt.\"",
+    "npc.continuity.account.rankReprisal.target.alt1": "\"Azon a napon beszéltem. {other} megvárta, míg elveheti a bérem. Ez volt a válasz.\"",
+    "npc.continuity.account.rankConcession.actor.alt1": "\"Azóta nem büntettem meg {other} személyt. Ne nevezze ezt jóságnak.\"",
+    "npc.continuity.account.rankConcession.target.alt1": "\"{other} nem nyúlt a béremhez. Azóta fel tudom emelni a fejem.\"",
+    "npc.continuity.account.recoveryStrain.actor.alt1": "\"Azon a napon kitartottam. Aztán visszatért a remegés. {other} nem hibáztatott.\"",
+    "npc.continuity.account.recoveryStrain.target.alt1": "\"Nem ígértem, hogy megmentem {other} életét. Azon a napon csak az estét segítettem átvészelni.\"",
+    "npc.continuity.account.recoveryProgress.actor.alt1": "\"Azóta csak a következő reggelre gondolok. Néha {other} szó nélkül mellém ül.\"",
+    "npc.continuity.account.recoveryProgress.target.alt1": "\"{other} már kiöntés nélkül tartja a tálat. Azon a napon ezt el sem hittem volna.\""
+});
+
+Object.assign(setup.translations.fr, {"npc.autonomy.account.rationTheft.actor.opportunity": "« La ration de {target} était là. Je l'ai prise parce que je pouvais. Si je te racontais que j'allais mourir de faim, ce serait plus facile à entendre, mais faux. »"} );
+
+Object.assign(setup.translations.en, {"npc.autonomy.account.rationTheft.actor.opportunity": "\"{target}'s ration was there. I took it because I could. Saying I was starving would be easier to hear, but false.\""} );
+
+Object.assign(setup.translations.es, {"npc.autonomy.account.rationTheft.actor.opportunity": "«La ración de {target} estaba ahí. La cogí porque podía. Decir que me moría de hambre sonaría mejor, pero sería mentira.»"} );
+
+Object.assign(setup.translations.hu, {"npc.autonomy.account.rationTheft.actor.opportunity": "„{target} adagja ott volt. Elvettem, mert megtehettem. Könnyebb lenne azt hallani, hogy éhen haltam volna, de nem lenne igaz.”"} );
+
+Object.assign(setup.translations.fr, {"npc.grievance.ask": "Lui demander pourquoi cette vieille accusation revient encore", "npc.grievance.unavailable": "Cette affaire ne peut plus être reprise ici.", "npc.grievance.refused": "Pas un mot. Le bol est repoussé au centre de la table, sans qu’on y ait touché.", "npc.grievance.reprisal": "« Quand {other} a donné mon nom au Conseil, je n’ai pas oublié. Plus tard, quand ils ont cherché un autre responsable, j’ai prononcé le sien. » Ce n’est pas un aveu de sabotage.", "npc.grievance.grudge": "« Il s’est passé quelque chose entre {other} et moi. Je ne l’ai jamais oublié. Plus tard, quand j’ai pu parler contre cette personne, je l’ai fait. » Rien ne dit qui avait raison."});
+
+Object.assign(setup.translations.en, {"npc.grievance.ask": "Ask why that old accusation keeps coming back", "npc.grievance.unavailable": "That matter cannot be discussed here any longer.", "npc.grievance.refused": "Not a word. The bowl gets pushed to the middle of the table, untouched.", "npc.grievance.reprisal": "\"When {other} gave the Council my name, I did not forget. Later, when they wanted another culprit, I gave them that name in return.\" This is not proof of sabotage.", "npc.grievance.grudge": "\"Something happened between {other} and me. I never forgot. When I had the chance to speak against them later, I took it.\" Who was right remains unsaid."});
+
+Object.assign(setup.translations.es, {"npc.grievance.ask": "Preguntar por qué vuelve todavía esa vieja acusación", "npc.grievance.unavailable": "Ya no se puede hablar de ese asunto aquí.", "npc.grievance.refused": "Ni una palabra. El cuenco acaba en el centro de la mesa, sin tocar.", "npc.grievance.reprisal": "«Cuando {other} dio mi nombre al Consejo, no lo olvidé. Más tarde, cuando buscaron otro culpable, pronuncié el suyo». Eso no demuestra ningún sabotaje.", "npc.grievance.grudge": "«Pasó algo entre {other} y yo. Nunca lo olvidé. Cuando tuve ocasión de hablar en su contra, lo hice». No dice quién tenía razón."});
+
+Object.assign(setup.translations.hu, {"npc.grievance.ask": "Megkérdezni, miért jön elő újra a régi vád", "npc.grievance.unavailable": "Erről az ügyről itt már nem lehet beszélni.", "npc.grievance.refused": "Egy szó sem hangzik el. A tál érintetlenül az asztal közepére kerül.", "npc.grievance.reprisal": "„Amikor {other} a Tanács elé vitte a nevemet, nem felejtettem el. Később, amikor újabb bűnbak kellett, én is kimondtam az övét.” Ez nem bizonyít szabotázst.", "npc.grievance.grudge": "„Történt valami {other} és köztem. Nem felejtettem el. Amikor később ellene szólhattam, megtettem.” Arról nem beszél, kinek volt igaza."});
+
+/* Third narratively distinct voice for selected recurring consequences. */
+Object.assign(setup.translations.fr, {
+    "npc.continuity.account.theftConfrontation.actor.alt2": "Les yeux ne se baissent plus. Depuis la ration prise ce jour-là, {other} me regarde comme ce matin-là.",
+    "npc.continuity.account.theftConfrontation.target.alt2": "Ce jour-là, il manquait une ration. {other} a compris que je ne voulais pas seulement compter les bols.",
+    "npc.continuity.account.rankPact.actor.alt2": "Ce jour-là, je croyais qu'on me ferait payer mes mots. {other} a tenu parole jusque-là. Je ne me sens pourtant pas en sécurité.",
+    "npc.continuity.account.rankPact.target.alt2": "Depuis cette affaire, je garde ma signature en repos. {other} attend encore la sanction, je le vois bien.",
+    "npc.continuity.account.recoveryRelapse.actor.alt2": "Ce jour-là, nous avons tenu sans flacon. Ensuite le manque est revenu. {other} m'a demandé de rester, pas de promettre une guérison.",
+    "npc.continuity.account.recoveryRelapse.target.alt2": "Je n'ai pas tout perdu ce jour-là. {other} était là. Après, le manque a repris sa place."
+});
+Object.assign(setup.translations.en, {
+    "npc.continuity.account.theftConfrontation.actor.alt2": "Eyes do not look away anymore. Since I took that ration that day, {other} has looked at me as on that morning.",
+    "npc.continuity.account.theftConfrontation.target.alt2": "That day, a ration was missing. {other} understood I was not just counting bowls.",
+    "npc.continuity.account.rankPact.actor.alt2": "That day, I thought my words would cost me. {other} kept their word until now. I still do not feel safe.",
+    "npc.continuity.account.rankPact.target.alt2": "Since then, I have kept my signature off the wages. {other} still expects a punishment. I can see it.",
+    "npc.continuity.account.recoveryRelapse.actor.alt2": "That day, we managed without a flask. Then the craving returned. {other} asked me to stay, not to promise a cure.",
+    "npc.continuity.account.recoveryRelapse.target.alt2": "I did not lose everything that day. {other} was there. Afterwards, the craving reclaimed its place."
+});
+Object.assign(setup.translations.es, {
+    "npc.continuity.account.theftConfrontation.actor.alt2": "Ya nadie aparta la mirada. Desde que tomé aquella ración aquel día, {other} me mira como esa mañana.",
+    "npc.continuity.account.theftConfrontation.target.alt2": "Aquel día faltó una ración. {other} entendió que yo no estaba contando solamente los cuencos.",
+    "npc.continuity.account.rankPact.actor.alt2": "Aquel día pensé que pagaría por mis palabras. {other} ha mantenido su promesa hasta hoy, pero sigo sin sentirme a salvo.",
+    "npc.continuity.account.rankPact.target.alt2": "Desde entonces no he firmado ninguna retención. {other} todavía espera el castigo; lo veo.",
+    "npc.continuity.account.recoveryRelapse.actor.alt2": "Aquel día aguantamos sin frasco. Después volvió el deseo. {other} me pidió que me quedara, no que prometiera curarlo todo.",
+    "npc.continuity.account.recoveryRelapse.target.alt2": "No lo perdí todo aquel día. {other} estaba allí. Luego volvió el deseo de consumir."
+});
+Object.assign(setup.translations.hu, {
+    "npc.continuity.account.theftConfrontation.actor.alt2": "Már senki sem kapja el a tekintetét. Az akkor elvett adag óta {other} úgy néz rám, mint azon a reggelen.",
+    "npc.continuity.account.theftConfrontation.target.alt2": "Azon a napon eltűnt egy adag. {other} megértette, hogy nem csak a tálakat számolom.",
+    "npc.continuity.account.rankPact.actor.alt2": "Azon a napon azt hittem, megfizetek a szavaimért. {other} eddig tartotta a szavát. Ettől még nem vagyok biztonságban.",
+    "npc.continuity.account.rankPact.target.alt2": "Azóta nem írtam alá újabb bérvisszatartást. {other} még mindig büntetést vár. Látom rajta.",
+    "npc.continuity.account.recoveryRelapse.actor.alt2": "Azon a napon kibírtuk az üveg nélkül. Aztán visszatért a sóvárgás. {other} csak azt kérte, hogy maradjak, ne ígérjek gyógyulást.",
+    "npc.continuity.account.recoveryRelapse.target.alt2": "Azon a napon nem veszítettem el mindent. {other} ott volt. Aztán újra elfogott a sóvárgás."
+});

@@ -1,0 +1,44 @@
+/* SOUPIR v0.3.51: fog of war and layered, repeating convoy landscapes. */
+.expedition-test-hexmap { max-height: 310px; }
+.expedition-test-hex.is-visited polygon { fill: #44483d; }
+.expedition-test-hex.is-hidden polygon { fill: #090c0d; stroke: #565a52; }
+.expedition-test-hex.is-truck polygon { fill: #6e5940; stroke: #ddba8f; }
+.expedition-test-hex.is-current polygon { fill: #9b734b; stroke: #f2d8a7; }
+.expedition-test-hex text { font-size: 18px; paint-order: stroke fill; stroke: #111415; stroke-width: 1.5px; }
+.expedition-test-hex text.is-exhausted { fill: #887e71; }
+.expedition-test-v351 { background: #202522; --expedition-env-duration:19s; --expedition-scrap-duration:5s; --expedition-ground-duration:1.05s; }
+.expedition-test-v351 .expedition-test-horizon { display: none; }
+.expedition-test-v351 .expedition-test-scenery { position: absolute; left:0;right:0;top:0;bottom:21%; z-index:0; background-repeat:repeat-x; background-size:880px 100%; background-position:0 0; -webkit-mask-image:linear-gradient(#000 0%, #000 82%, transparent 100%); mask-image:linear-gradient(#000 0%, #000 82%, transparent 100%); }
+.expedition-test-v351.expedition-test-biome-forest-sparse .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/forest-sparse.webp"); }
+.expedition-test-v351.expedition-test-biome-forest-dense .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/forest-dense.webp"); }
+.expedition-test-v351.expedition-test-biome-forest-very-dense .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/forest-very-dense.webp"); }
+.expedition-test-v351.expedition-test-biome-ruins .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/ruins.webp"); }
+.expedition-test-v351.expedition-test-biome-mountains .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/mountains.webp"); }
+.expedition-test-v351.expedition-test-biome-lake .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/lake.webp"); }
+.expedition-test-v351 .expedition-test-scrap { top:59%;bottom:19%; opacity:.64;z-index:1; background: repeating-linear-gradient(95deg,transparent 0 65px, #262723 65px 70px, transparent 74px 130px, #252722 134px 146px, transparent 150px 240px); background-size:280px 100%; background-position:0 0; }
+.expedition-test-v351 .expedition-test-ground { top:76%;bottom:0;z-index:2;background-color:#1b1917;background-image:linear-gradient(180deg,rgba(177,139,96,.35) 0 2px,transparent 3px),repeating-linear-gradient(108deg,#211e1a 0 20px,#322b24 23px 27px,#1d1b18 30px 58px);background-size:220px 100%; background-position:0 0; }
+.expedition-test-v351 .expedition-test-truck { z-index:4; width:min(61%,390px); max-width:none; height:auto; aspect-ratio:250 / 126; left:14%; bottom:7%; }
+.expedition-test-v351.is-moving .expedition-test-scenery { animation: expedition-test-environment-351 var(--expedition-env-duration) linear infinite; }
+.expedition-test-v351.is-moving .expedition-test-scrap { animation: expedition-test-vegetation-351 var(--expedition-scrap-duration) linear infinite; }
+.expedition-test-v351.is-moving .expedition-test-ground { animation: expedition-test-road-351 var(--expedition-ground-duration) linear infinite; }
+@keyframes expedition-test-environment-351 { to {background-position-x:-880px;} }
+@keyframes expedition-test-vegetation-351 { to {background-position-x:-280px;} }
+@keyframes expedition-test-road-351 { to {background-position-x:-220px;} }
+@media (max-width:800px) { .expedition-test-hexmap { max-height:265px; } }
+@media (max-width:500px) { .expedition-test-hexmap { max-height:235px; } }
+@media (prefers-reduced-motion:reduce) { .expedition-test-v351.is-moving .expedition-test-scenery,.expedition-test-v351.is-moving .expedition-test-scrap,.expedition-test-v351.is-moving .expedition-test-ground {animation:none!important;} }
+
+/* v0.3.52 natural convoy panoramas; v0.3.53 restores the original ruins biome in the route pool. */
+.expedition-test-v351.expedition-test-biome-forest-highlands .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/forest-highlands.webp"); }
+.expedition-test-v351.expedition-test-biome-forest-abyss .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/forest-abyss.webp"); }
+.expedition-test-v351.expedition-test-biome-forest-tunnel .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/forest-tunnel.webp"); }
+.expedition-test-v351.expedition-test-biome-rail-viaduct .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/rail-viaduct.webp"); }
+.expedition-test-v351.expedition-test-biome-marsh .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/marsh.webp"); }
+.expedition-test-v351.expedition-test-biome-ash-desert .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/ash-desert.webp"); }
+.expedition-test-v351.expedition-test-biome-mountain-high .expedition-test-scenery { background-image: url("assets/backgrounds/convoy/mountain-high.webp"); }
+/* v0.3.56: the railway viaduct contains its own deck; position the original truck's tires within the lower three-quarters of that roadway, not floating above it. */
+.expedition-test-v351.expedition-test-biome-rail-viaduct .expedition-test-scenery { bottom:0; -webkit-mask-image:none; mask-image:none; }
+.expedition-test-v351.expedition-test-biome-rail-viaduct .expedition-test-scrap { display:none; }
+/* No superimposed generic road: the rails/deck are already painted in the viaduct image. */
+.expedition-test-v351.expedition-test-biome-rail-viaduct .expedition-test-ground { display:none; }
+.expedition-test-v351.expedition-test-biome-rail-viaduct .expedition-test-truck { width:min(50%,325px); left:19%; bottom:35%; filter:drop-shadow(0 1px 2px rgba(0,0,0,.65)); }

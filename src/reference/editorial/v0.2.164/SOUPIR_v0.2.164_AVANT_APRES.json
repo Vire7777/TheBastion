@@ -1,0 +1,902 @@
+{
+  "version": "0.2.164",
+  "base_version": "0.2.163",
+  "changes": [
+    {
+      "language": "en",
+      "key": "upper.story.wall.inspect.lead",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The visible growth runs through the cracked plaster and along a damp seam. You cannot see how far it reaches behind the wall. {owner} follows your gaze. \"This can be fixed, can’t it?\"",
+      "after": "You pull the tapestry a little farther aside. Filaments are caught in the cracked plaster; a damp seam runs towards the corner of the wall. There's no way to see what is happening behind it.\n\n'Is that all?' asks {owner}.\n'It's all we can see.'\n'Right. So you can fix it?'\n\nYou don't answer immediately. The owner looks at the wardrobe, then at your hands.\n\n'Sorry. I know you didn't come to do this. I just want to know whether I can still sleep in this room.' "
+    },
+    {
+      "language": "en",
+      "key": "upper.story.wall.result.silenceDemanded",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "“Thirteen?” {owner} studies you for a moment. Then the tokens hit the table one by one. “I hope you'll keep your word.”\n\nYou push the wardrobe back. As you leave, {owner} adds, “You could have just helped me fix it.” You go with {amount} tokens and no answer.",
+      "after": " 'Thirteen?' repeats {owner}. 'You heard me offer seven, didn't you?'\n\nYou do not lower your price. Tokens emerge from a box, two at a time at first, then singly. The owner counts them again.\n\n'I could have paid for a repair with that.'\n'Then why give them to me?'\n\nThe question brings them up short. The tokens still pass into your hand: {amount} in all. You help push the wardrobe back. As you leave, the owner mutters:\n\n'If someone asks where that smell comes from, are you going to sell me the answer as well?'\n\nYou go. The wall is hidden, not fixed."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.wall.result.reported",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "When the inspectors arrive, {owner} lets them in without a word. “We'll need to clear this room,” one says after seeing the wall.\n\n{owner} turns to you. “I told you I was going to take care of it.”\n\nThe inspectors begin talking about evacuation and structural repairs. Nobody has decided where the residents will go.",
+      "after": "The inspector first asks for the wardrobe to be moved. {owner} starts explaining that it is heavy, the floor is delicate and this is a terrible time.\n\n'I'm not asking you to move it alone,' replies the inspector. 'I'm asking you to let us see.'\n\nWhen the crack is exposed, the inspector calls a colleague and talks about closing the room while they assess how far the growth goes.\n\n'But I live here,' the owner protests.\n'I know.'\n'You say \"I know\" as if that answers anything!'\n\nRepairs and a partial evacuation are being prepared. Nobody has yet been promised another room. The owner looks at you and says nothing."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.wall.result.repaired",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "You clean the seam, cut away the affected material and seal the crack. The growth appears contained. {owner} leans in to look at the seal. \"Thank you. I owe you one.\"",
+      "after": "You cut away the affected plaster, clean the seam and seal it carefully. This time the edge stays dry; no filaments break through.\n\n{owner} reaches out to touch the joint, then draws back.\n\n'Can we stop looking at it now?'\n\nYou ask them to check the seal. They trace it very slowly with one finger.\n\n'Right. It isn't moving. Is that good?'\n\nYou explain what you've repaired, without promising that every wall in the Bastion is sound.\n\n'Thank you,' they say at last. 'If you need a hand one day, come and find me. I mean it.'\n\nThe wardrobe goes back. This time it isn't hiding an open crack."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.wall.result.repairFailed",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The repair looks sound from a few steps away. Then a damp thread pushes through the fresh seal.",
+      "after": "You scrape, clean and dry the seam. The owner holds the lamp and comments on every attempt.\n\n'That's better.'\n'Wait.'\n'Oh, there. Better.'\n\nYou ask for one minute of silence. The new seal looks solid. Then a tiny pale line pushes through the fresh material.\n\nThe owner lowers the lamp.\n\n'That isn't what I think it is?'\n\nYou lean closer. The filament holds.\n\n'Right,' the owner says. 'So... what now?'\n\nYou have not stopped the growth. It will need attention again. Calling this a successful repair would be a lie."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.wall.result.neighborsWarned",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "You knock on the doors along the landing. “Mycelium? Behind which wall?” a neighbour asks. Someone wants the Council called at once; someone else wants to look first.\n\nWithin an hour the corridor is crowded with people talking over one another. {owner} stands in the open doorway with arms folded.",
+      "after": "You knock on the door opposite. The person who opens it listens until you say 'mycelium'.\n\n'Which room?'\n\nYou point out the wall. They call to a neighbour without closing the door.\n\n'Come and look, you who always say I imagine smells!'\n\nThe neighbour arrives, sniffs and says he can't smell a thing.\n\n'I didn't ask you to smell it. I asked you to look!'\n\nAnother door opens. Someone wants the Council summoned; someone else wants the stain measured first. Soon the whole landing is arguing. {owner} stands in the doorway, arms folded, unable to decide whom to answer."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.wall.follow.worse",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "A few days later, the smell reaches the corridor. The plaster is darkening beyond the crack. People are stopping outside the door to sniff.",
+      "after": "The first thing you notice is that the door is shut. Usually it stands open onto the landing. The second is the smell: warm, damp, almost sweet.\n\nTwo neighbours are arguing by the wall.\n\n'I told you it came from here.'\n'You told me it was the pipes.'\n'Well, it's behind the pipes, then!'\n\nThe plaster has darkened beyond the crack. A hand pulls the tapestry aside; behind it, something moves very slowly. The joking stops. Someone needs to decide what happens before the whole landing starts shouting."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.wall.follow.warned",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The neighbours you warned come looking for you. \"We’re trying to keep the wall dry, but it keeps spreading. Come and look.\" The stain has grown again. They wait to hear what you think.",
+      "after": "The neighbours you warned come to fetch you. One is carrying an empty basin.\n\n'We put this underneath,' he says. 'As if it could catch what's growing *inside* the wall. My idea, yes, I know.'\n\nA woman interrupts him.\n\n'Your idea was to wait. I wanted to go to the Council.'\n'Did I stop you?'\n'You told me to stop frightening everybody.'\n\nThe stain has spread while they argued. They turn to you, not because they particularly trust you, but because someone has to do something."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.wall.follow.result.evacuated",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The rooms are emptied. Bags and bundles pass through the corridor while workers open part of the wall under supervision. \"Where do we go now?\" The question travels from one doorway to the next.",
+      "after": "Doors open one after another. A woman refuses to leave three chipped plates behind.\n\n'They were my mother's. I can carry them.'\n'Ma'am, we need to keep the corridor clear.'\n'Then let me through with them!'\n\nNeighbours help wrap the plates in a towel. Nobody has time to make a joke. Workers open the wall under supervision while the section is evacuated.\n\n'Where do we sleep tonight?' a man asks.\n\nSomeone says they're looking into it. That's not a place to sleep."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.wall.follow.result.contained",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "You isolate the affected material before it reaches the deeper structure. The neighbours can stay in their rooms. As you pass, someone stops you just long enough to say thank you.",
+      "after": "You cut away the affected material and isolate the filaments before they reach the deeper structure. Twice you have to redo a seal that won't hold. A neighbour stays with a lamp and says nothing.\n\nWhen you ask him to bring it closer, he jumps.\n\n'Sorry. I was thinking about my daughter. She sleeps on the other side.'\n\nAt last the containment holds. The residents can stay in their rooms.\n\n'Thank you,' says the neighbour. 'But I'm coming back to look tomorrow.'\n\nHe points out the corner of the wall, as if asking permission to distrust it."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.wall.follow.result.breach",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The containment does not hold. Workers open up more of the wall and find filaments beyond the stain. Calls go up for extra hands and more materials. Voices rise in the corridor.",
+      "after": "You think the growth has been isolated. Then a pale line climbs through the seal, followed by another. A worker tears off the fresh panel.\n\n'We're opening the lot. No more putting a lid on this rubbish.'\n\nIn the corridor, someone protests that they were promised they could stay. Nobody remembers making the promise; everyone remembers hearing it.\n\nMore workers, materials and, as a precaution, medics are called. The wall has to be opened well past the first stain. Neighbours start packing before anyone tells them to."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.wall.follow.result.hiddenBreach",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The wardrobe and tapestry hide the damage for a while longer. Then filaments begin to show around the cloth. Someone stops you in the corridor. \"How long have you known?\"",
+      "after": "You help move the wardrobe back and pull the tapestry across the stain. For a while, the room looks clean. Then a pale filament appears around the cloth at the edge of the wardrobe.\n\nA neighbour sees it before the owner does.\n\n'Don't touch that!'\n\nShe steps backwards, bumps into someone and accuses them of shoving her. Other doors open. The cloth is lifted; underneath, the growth has spread.\n\n'How long have you known?' someone asks, looking at you.\n\nYou might answer. Nobody leaves enough silence for that to be easy. The section now needs urgent work."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.lead",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "A note pinned up by a stairway in the Upper District leads you to {landlord}, who is letting an apartment for only {rent} tokens a week. It's clean, warm and far better than the price suggests. The former occupants left all at once: a cup still sits on the shelf, a coat hangs behind the door.",
+      "after": "The notice is pinned at the foot of a staircase: Upper District rooms, {rent} tokens a week. You make {landlord} repeat the price.\n\n'Yes, yes. My ears still work.'\n\nInside, it's warm. Almost too warm for an empty room. A cup sits on a shelf. Behind the door, a coat still holds the shape of someone's shoulders.\n\n'We can take that away,' says {landlord}, lifting the coat with two fingers.\n'When did they leave?'\n'The last tenants? Depends what you mean by leave.'\n\nThe coat stays on its hook.\n\n'You wanted to see the windows, didn't you? They shut properly. And for {rent} tokens I won't be repainting them.' "
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.letters.lead",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "Behind a drawer you find folded letters: pressure, then threats, from the Upper District to drive out the former tenants. {landlord} brings the conversation back to the price. \"{rent} tokens a week. Are you looking for a home or for trouble?\"",
+      "after": "A drawer catches when you pull it. Behind the back panel, several letters have been folded so tightly they still hold the creases. Residents of the Upper District demanded that the previous tenants leave. The demands became threats.\n\n{landlord} enters without knocking and sees the pages in your hand.\n\n'Have you taken the furniture apart?'\n'I opened a drawer.'\n'Well, put it back as it was.'\n\nYou read a line aloud. {landlord} lifts their chin but does not deny what is written.\n\n'{rent} tokens a week. Are you looking for a home, or have you decided to reopen the history of this building?' "
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.result.rented",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "You pay {rent} tokens for the first week. The key turns easily; the door closes. At that price, you check it a second time.",
+      "after": "You pay {rent} tokens for the first week. the landlord counts them again quite openly, then hands you the key.\n\n'It catches when it rains. Lift it a little as you turn.'\n\nYou try it. The key turns perfectly.\n\n'Oh. Good,' says the landlord, almost disappointed that the advice wasn't needed.\n\nFor now, the room is yours. The cup and coat are still there. You can move them, but nobody has told you whom to give them back to."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.result.noMoney",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "You cannot come up with the required {rent} tokens. You leave without the key.",
+      "after": "You cannot find the {rent} tokens for the week. the landlord looks at your purse, then at the key.\n\n'I could hold it until this evening, but I'd need to know you were coming back.'\n\nYou cannot promise that. The key goes back into a pocket.\n\n'Then no. Sorry. Well... mostly I'm in a hurry.'\n\nYou are shown onto the landing. Behind you, the room door stays ajar for the next viewing."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.result.inspectionNothing",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The apartment is comfortable. You find signs of a hurried departure, but nothing to explain the rush. You finish looking and step back out without renting the place.",
+      "after": "You check the windows, the bed, beneath the sink. Everything seems sound. Only the hasty departure has left its marks: a blanket rolled up too quickly, a forgotten cup.\n\n'Looking for mice?' asks the landlord.\n'Just checking.'\n'Well, check. The walls are solid.'\n\nNothing you find explains why the old tenants left so fast. You hand back the viewing key and leave without renting or learning anything more."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.result.landlordEvasive",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "\"People come and go, you know.\" {landlord} returns to the comforts of the apartment whenever you ask a question. You learn nothing more and leave.",
+      "after": "You ask why the previous tenants left. {landlord} taps the window frame.\n\n'Look at this instead. No draught at all.'\n'That wasn't my question.'\n'People move. Families, debts, moods... Am I expected to keep a record of their arguments now?'\n\nYou repeat your question. The smile fades.\n\n'Are you renting it or not?'\n\nYou aren't. {landlord} walks you out without explaining the departure."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.result.formerNotFound",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "You search for the former occupants without finding a trace. When you get back, someone else is already being shown round, and the landlord doesn't even turn when you walk in.",
+      "after": "You look for the former tenants. One neighbour remembers their footsteps on the stairs, another the coat that remained hanging by the door.\n\n'We never said goodbye,' says the first. 'I thought they'd come back.'\n'You just wanted their shelf,' says the other.\n\nNobody knows where they went. When you return, the landlord is showing the room to someone else. You get a nod of recognition, then the sales pitch about the windows resumes. You never rented the room."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.result.refused",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "You turn the offer down and step out onto the landing. The door stays open behind you for other viewings.",
+      "after": "You say you won't take the room. the landlord is still holding the key out.\n\n'At this price?'\n'No, thank you.'\n'Right. You could have led with that.'\n\nOn the landing you hear the key being tried in the lock again.\n\n'Works perfectly well, too!'\n\nYou go downstairs. The door remains open for other visitors."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.return.lead",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "A knock. On the landing, {former} looks past your shoulder into the room, the way people look at their own home. Not vanished, then: just lying low until things settled. Before so much as a hello, the question comes: \"The letters. Did you find them?\"",
+      "after": "Three quick knocks. {former} is standing on the landing, out of breath, trying to hide a torn sleeve with the other hand. Their eyes move past your shoulder.\n\n'Is the coat still there?'\n\nYou turn. It is still hanging behind the door.\n\n'Right... Listen. I used to live here. I know it's not your doing.'\n\nIt sounds like the beginning of an apology, but {former} is already leaning forward to look at the drawer.\n\n'The letters. Did you find any letters? Not bills, not old papers. The other ones.'\n\nThe question comes much too fast. You realise they have been waiting a long time to ask it."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.return.result.lettersReturned",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "{former} reads the first page twice before folding everything away. The fear hasn't left their face. At the door, though: \"I owe you one. A real one.\"",
+      "after": "You bring out the letters. {former} does not take them straight away.\n\n'Did you read them?'\n\nYou answer. This time the question is not repeated. The first sheet unfolds. A finger finds a name, then follows the line a second time to be sure.\n\n'That's them. I thought they'd taken these with everything else.'\n\nThe sheets are folded carefully, though one corner still sticks out.\n\n'I don't know what use they'll be. But I'd rather have them, even if they're useless.'\n\nOn the landing, one last look back at you.\n\n'If you ever need something, ask. I'm not saying I can help. Just ask me.' "
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.return.result.denied",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "Your lie holds. {former} leaves without proof, but their gaze lingers a second too long on the furniture, then on the drawer.",
+      "after": " 'Letters? No. I checked the drawers. Nothing.'\n\n{former} studies you.\n\n'Did you look behind it?'\n'Behind what?'\n'No, never mind. Stupid question.'\n\nYou ask whether the letters mattered.\n\n'If they didn't, I wouldn't have come back.'\n\n{former} peers into the room one last time and steps away. You hold the door open just far enough not to look like you're shutting it. The lie has worked. When the footsteps fade, you're left with the letters you did not return."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.return.result.caughtLying",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The lie gives way on one detail: exactly where the letters were hidden. {former} looks at you for a long moment, then leaves without another word.",
+      "after": " 'I saw nothing. And I never looked behind the drawer.'\n\n{former} stops looking into the room.\n\n'Which drawer?'\n\nYou try to talk about the furniture you were shown during the viewing. {former} shakes their head.\n\n'I never told you where they were. I only asked if you'd found them.'\n\nYou reach for another explanation. None comes quickly enough.\n\n'Keep them, then,' says {former}. 'I hope you know what to do with them.'\n\nThe footsteps go quietly down the stairs. You still have the letters. You can no longer pretend this conversation never took place."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.return.result.lettersSold",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The letters change hands for {amount} tokens. The buyer checks every sheet before putting them away. You can no longer return the copies the former tenant came here to find.",
+      "after": "The person buying the letters does not start by asking who they belong to.\n\n'Are they all here?'\n'Everything I found.'\n'That isn't what I asked.'\n\nYou spread out the sheets. The buyer checks the signatures, not the threats. Then {amount} tokens slide across to you.\n\n'You're not going to burn them?' you ask.\n\nThe reply comes as the pages are put away.\n\n'Why would I?'\n\nYou leave with the money. If the former tenant comes asking again, you can no longer return the letters. You do not know what the buyer intends to do with them."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.return.result.truthTold",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "You tell {former} what you know about the apartment and the letters, and what you do not know. There is a pause before the reply. \"I see.\"",
+      "after": "You tell {former} what you found, what you did with it, and what you never knew. You do not pretend you can give the letters back.\n\n{former} interrupts once.\n\n'All right. So they aren't here now?'\n'No.'\n\nThe answer hangs between you.\n\n'Right. That's mostly what I came to find out.'\n\n{former} looks at the coat, then at you.\n\n'You can keep that, by the way. I didn't come back for the coat.'\n\nOn the landing, one last hesitation, with neither an apology nor a word of thanks. Then the door closes."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.room.return.result.dismissed",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "You close the door on {former}. For a moment, you can still hear breathing on the other side. Then the footsteps move away.",
+      "after": " 'The room is mine now. I'm not arguing on my doorstep.'\n\n{former} looks at the key in your hand.\n\n'I know it's not my home any more.'\n'Then what else do you want?'\n'You heard me.'\n\nYou start closing the door. {former} does not put a foot in the gap or raise their voice.\n\n'At least tell me if you found the letters.'\n\nYou close it without answering. On the other side there is a movement, as if {former} is about to knock again. Then nothing. The lock, at least, works perfectly."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.dinner.after.result.profit",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The Council announces {policy}. Your advance position pays out {amount} tokens in total, including the money you put in. At the counter you collect the sum while two residents reread the posted notice.\n\n“So it was true,” one says. The other checks a purse before asking when people will have to pay more.",
+      "after": "The Council announces {policy}. At the counter, you receive {amount} tokens back, your stake included. The cashier slides them towards you, then retrieves one that has rolled under his cuff.\n\n'Here, this one too. I don't rob my customers.'\n\nBeside you, two residents are reading the notice. One counts on his fingers.\n\n'Hang on. When does this start?'\n'It's written at the bottom.'\n'I can read. I'm asking when we're going to feel it.'\n\nYou put the tokens away. The cashier is already calling the next customer."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.dinner.after.result.warned",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The Council announces {policy}. In the Lower District, some families managed to buy supplies or make plans before the rise. “We're not better off,” a woman says, lifting her basket, “but at least we knew beforehand.”\n\nIn the Upper District, talk stops when you approach a table. Word of your warning has reached it before you.",
+      "after": "The Council announces {policy}. Down in the Lower District, some people were able to prepare because you warned them. A woman shows you figures scrawled on a scrap of paper.\n\n'I managed to plan part of it. For once I got to do something before the bad news arrived.'\n\nHer neighbour shrugs.\n\n'I had nothing to put aside. Am I supposed to be happy about your sums?'\n\nShe folds the paper, ready to answer, then thinks better of it. They know each other too well for a long quarrel and not well enough to comfort each other.\n\nUpstairs, word has got around that you spoke. People still greet you. They tell you less."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.dinner.after.result.sold",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The Council announces {policy}. The person who bought your information has already made arrangements. In a queue, somebody points them out with a nod.\n\n“Funny how some people always know yesterday what the rest of us find out tomorrow.” Nobody says your name; people talk only about those who knew.",
+      "after": "The Council announces {policy}. In the market queue, a seller has already changed his prices. A customer points it out.\n\n'I've seen you changing those labels for three days. Three days!'\n'Wood, deliveries... You want to see my books?'\n'No. I want to know how you guessed before everyone else.'\n\nHe holds out an item at the marked price, as though that answered her. Elsewhere, the person who bought the information from you has already made arrangements. You got paid. The people arguing here don't know that."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.dinner.after.result.council",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The Council announces {policy} while investigating the leak on the side. In the Upper District, some doors now open more slowly when it's you knocking.",
+      "after": "The Council announces {policy}. You return to the registry, where your report of the leak was recorded.\n\nYou recognise the person who took notes that day.\n\n'Well? Did you find out who was talking?'\n'We've taken statements.'\n'That's not the same thing.'\n'No, it isn't.'\n\nIn the Upper District, a door opens a crack when you knock. Someone sees it's you, says it's a bad time, and closes it before you can explain why you came."
+    },
+    {
+      "language": "en",
+      "key": "upper.story.dinner.after.result.silent",
+      "path": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+      "before": "The Council announces {policy}. Nearby, someone reads the notice aloud. One person objects; another asks whether the measure is already in force.\n\nYou recognise the words from dinner. At that table, days earlier, nobody thought to ask that question.",
+      "after": "The Council announces {policy}. A man reads the notice aloud, stumbling twice over the same line.\n\n'So it starts today?'\n'No,' says a woman behind him. 'Today is when they're telling us.'\n'Oh. That's very kind of them.'\n\nNobody laughs. Someone asks him to move so the others can read. You recognise what you heard at dinner days ago. You did nothing with it. All around you, the questions are only beginning."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.inspect.lead",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "La pousse visible se limite au plâtre fissuré et à une jointure humide. Ce qui se passe derrière, vous ne le voyez pas. {owner} suit votre regard. « Ça peut se réparer, non ? »",
+      "after": "Vous écartez un peu plus la tapisserie. Les filaments sont pris dans le plâtre fissuré ; une jointure humide file vers le coin du mur. Impossible de voir ce qui se passe derrière.\n\n— C'est tout ? demande {owner}.\n— C'est tout ce qu'on voit.\n— Bon. Ça se répare, alors ?\n\nVous ne répondez pas tout de suite. Le propriétaire regarde l'armoire, puis vos mains.\n\n— Pardon. Je sais bien que tu n'es pas venu pour ça. Je voudrais juste savoir si je peux encore dormir dans cette pièce."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.result.silenceDemanded",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "« Treize ? » {owner} vous regarde un instant. Puis les jetons arrivent un par un sur la table. « J'espère au moins que tu tiendras parole. »\n\nVous repoussez l'armoire. Au moment de partir, {owner} ajoute : « Tu aurais pu simplement m'aider à réparer. » Vous repartez avec {amount} jetons et sans réponse à donner.",
+      "after": "— Treize ? répète {owner}. Tu m'as entendu proposer sept, pourtant.\n\nVous ne changez pas de prix. Les jetons sortent d'une boîte, d'abord par poignées de deux, puis un seul à la fois. Le propriétaire recompte.\n\n— C'est une réparation que je pouvais payer avec ça.\n— Alors pourquoi me les donner ?\n\nLa question l'arrête. Les jetons passent quand même dans votre main : {amount} au total. Vous aidez à repousser l'armoire. Avant de vous ouvrir, le propriétaire glisse :\n\n— Si on me demande d'où vient cette odeur, tu ne vas pas venir me vendre la réponse aussi ?\n\nVous repartez. Le mur reste caché, pas réparé."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.result.reported",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Quand les inspecteurs arrivent, {owner} leur ouvre sans un mot. « Il faudra dégager cette pièce », annonce l'un d'eux après avoir vu le mur.\n\n{owner} se tourne vers vous. « J'avais dit que j'allais m'en occuper. »\n\nLes inspecteurs commencent à parler d'évacuation et de travaux. Personne n'a encore décidé où iront les habitants.",
+      "after": "L'inspecteur qui arrive demande d'abord qu'on écarte l'armoire. {owner} commence à expliquer que ce meuble est lourd, que le parquet est fragile, que l'heure est mal choisie.\n\n— Je ne vous demande pas de déplacer le meuble seul, répond l'inspecteur. Je vous demande de nous laisser regarder.\n\nQuand la fissure apparaît, l'inspecteur appelle son collègue et parle de fermer la pièce le temps de comprendre l'étendue de la pousse.\n\n— Mais j'habite ici, proteste le propriétaire.\n— Je sais.\n— Vous dites « je sais » comme si ça répondait !\n\nLes travaux et une évacuation partielle se préparent. On n'a encore promis de logement à personne. Le propriétaire vous regarde sans vous adresser un mot."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.result.repaired",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Vous nettoyez la jointure, retirez la matière atteinte et rebouchez la fissure. La pousse ne traverse plus. {owner} se penche pour regarder le joint. « Merci. Je vous en dois une. »",
+      "after": "Vous retirez le plâtre atteint, nettoyez la jointure puis la refermez avec soin. Cette fois, le bord reste sec ; aucun filament ne traverse le scellement.\n\n{owner} avance une main pour toucher, puis la retire.\n\n— On peut arrêter de regarder, maintenant ?\n\nVous lui faites vérifier le joint. Il le suit du doigt, très lentement.\n\n— Bon. Ça ne bouge pas. C'est bon, ça ?\n\nVous expliquez ce que vous avez réparé, sans lui promettre que tous les murs du Bastion sont sains.\n\n— Merci, dit-il enfin. Si tu as un jour besoin d'un coup de main, viens me voir. Je le dis sérieusement.\n\nL'armoire revient à sa place. Cette fois, elle ne sert pas à dissimuler une fissure ouverte."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.result.repairFailed",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "À deux pas, la réparation fait illusion. Puis un filament humide perce le joint neuf.",
+      "after": "Vous grattez, nettoyez, séchez la jointure. Le propriétaire tient la lampe et commente chacune de vos tentatives.\n\n— Là, c'est mieux.\n— Attends.\n— Ah. Tu vois ? C'est mieux.\n\nVous lui demandez de se taire une minute. Le nouveau joint a l'air solide. Puis une minuscule ligne pâle traverse la matière fraîche.\n\nLe propriétaire baisse la lampe.\n\n— C'est pas ce que je crois ?\n\nVous vous approchez. Le filament tient bon.\n\n— Bon, dit-il. Alors... on fait quoi, maintenant ?\n\nVous n'avez pas arrêté la pousse. Le problème reviendra ; il n'est plus possible d'appeler cela une réparation réussie."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.result.neighborsWarned",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Vous frappez aux portes du palier. « Du mycélium ? Derrière quel mur ? » demande une voisine. Quelqu'un veut prévenir le Conseil tout de suite ; un autre demande d'abord à voir.\n\nEn moins d'une heure, le couloir se remplit de voisins qui parlent tous à la fois. {owner} reste devant sa porte ouverte, les bras croisés.",
+      "after": "Vous frappez à la porte d'en face. La personne qui ouvre vous écoute jusqu'au mot « mycélium ».\n\n— Dans quelle pièce ?\n\nVous montrez le mur. Elle appelle son voisin sans refermer.\n\n— Viens voir, toi qui dis toujours que je sens des choses imaginaires !\n\nLe voisin arrive, renifle, puis répond qu'il n'a rien senti.\n\n— Je t'ai pas demandé de sentir, je t'ai demandé de regarder !\n\nUne autre porte s'ouvre. Quelqu'un veut faire venir le Conseil ; un autre veut d'abord mesurer la tache. La discussion prend tout le palier. {owner} reste devant sa porte, les bras croisés, incapable de décider à qui répondre."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.follow.worse",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Quelques jours plus tard, l'odeur atteint le couloir. Le plâtre s'assombrit au-delà de la fissure. Cette fois, on s'arrête devant la porte pour renifler.",
+      "after": "La première chose que vous remarquez, c'est que la porte est fermée. D'habitude, elle reste entrouverte sur le palier. La deuxième, c'est l'odeur : humide, chaude, presque sucrée.\n\nDeux voisins discutent près du mur.\n\n— Je t'avais dit que ça venait de là.\n— Tu m'avais dit que ça venait des canalisations.\n— Eh bien, c'est derrière les canalisations, alors !\n\nLe plâtre a noirci au-delà de la fissure. Une main pousse le tissu de la tapisserie ; derrière, quelque chose bouge lentement. La plaisanterie s'arrête. Il faut décider avant que tout le palier ne se mette à crier."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.follow.warned",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Les voisins que vous aviez prévenus viennent vous chercher. « On essaie de garder le mur au sec, mais ça continue. Venez voir. » La tache a encore grandi. On attend votre avis.",
+      "after": "Les voisins que vous aviez avertis viennent vous chercher. L'un porte une bassine vide.\n\n— On l'a mise dessous, dit-il. Comme si ça allait attraper ce qui pousse *dans* le mur. C'était mon idée, je sais.\n\nUne femme le coupe :\n\n— Ton idée, c'était d'attendre. Moi, je voulais aller au Conseil.\n— Et je t'ai empêchée ?\n— Tu m'as dit d'arrêter de faire peur à tout le monde.\n\nLa tache s'est étendue pendant leur dispute. Ils se tournent vers vous, pas parce qu'ils vous font confiance, mais parce qu'il faut bien que quelqu'un fasse quelque chose."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.follow.result.evacuated",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Les pièces se vident. Des sacs et des paquets passent dans le couloir pendant que les ouvriers ouvrent une partie du mur sous surveillance. « On va où, maintenant ? » La question revient d’une porte à l’autre.",
+      "after": "Les portes s'ouvrent les unes après les autres. Une femme refuse de laisser derrière elle trois assiettes ébréchées.\n\n— Elles étaient à ma mère. Je peux les porter.\n— Madame, le couloir doit rester libre.\n— Alors laissez-moi passer avec !\n\nDes voisins l'aident à envelopper les assiettes dans un torchon. Personne n'a le temps de plaisanter. Sous surveillance, des ouvriers ouvrent le mur pendant qu'on évacue la section.\n\n— On dort où ce soir ? demande un homme.\n\nOn lui répond qu'on cherche. Ce n'est pas un lieu où dormir."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.follow.result.contained",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Vous isolez la matière atteinte avant qu’elle ne gagne la structure profonde. Les voisins peuvent rester dans leurs pièces. Au passage, quelqu’un vous arrête juste le temps de vous dire merci.",
+      "after": "Vous dégagez la partie atteinte et isolez les filaments avant qu'ils ne gagnent la structure. Il faut recommencer deux fois un joint qui ne tient pas. Un voisin reste avec une lampe, sans parler.\n\nQuand vous lui demandez de l'approcher, il sursaute.\n\n— Pardon. Je pensais à ma fille. Elle dort de l'autre côté.\n\nLe confinement finit par tenir. Les habitants peuvent rester dans leurs pièces.\n\n— Merci, dit le voisin. Mais je vais revenir voir demain.\n\nIl vous montre l'angle du mur, comme s'il fallait vous demander la permission de vous en méfier."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.follow.result.breach",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Le confinement ne tient pas. Les ouvriers ouvrent une section plus large du mur et trouvent des filaments au-delà de la tache. On appelle du renfort et on réclame davantage de matériaux. Dans le couloir, les voix montent.",
+      "after": "Vous croyez avoir isolé la pousse. Puis, sous le joint, une ligne pâle remonte, suivie d'une autre. Un ouvrier arrache le panneau neuf.\n\n— On ouvre tout. On ne va pas coller un couvercle sur cette saleté.\n\nDans le couloir, quelqu'un proteste qu'on lui avait promis qu'il pourrait rester. Personne ne retrouve qui a fait cette promesse ; tout le monde se souvient l'avoir entendue.\n\nOn appelle des bras, des matériaux, puis des soignants par précaution. Le mur est ouvert plus loin que la première tache, et les voisins commencent à emballer leurs affaires sans attendre qu'on le leur demande."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.wall.follow.result.hiddenBreach",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "L’armoire et la tapisserie cachent les dégâts encore un temps. Puis les filaments apparaissent autour du tissu. Dans le couloir, on vous arrête : « Depuis quand vous savez ? »",
+      "after": "Vous aidez à ramener l'armoire et à tirer la tapisserie sur la tache. Pendant quelque temps, la pièce paraît propre. Puis un filament pâle dépasse du tissu, au bord du meuble.\n\nUne voisine le voit avant le propriétaire.\n\n— Ne touchez pas à ça !\n\nElle recule, heurte quelqu'un, l'accuse de la pousser. D'autres portes s'ouvrent. On soulève le tissu ; dessous, la pousse a gagné.\n\n— Depuis quand vous le saviez ? demande-t-on en vous regardant.\n\nVous pourriez répondre. Personne ne vous laisse assez de silence pour que ce soit simple. La section doit maintenant être reprise en urgence."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.lead",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Un papier punaisé près d'un escalier des Quartiers Hauts vous mène jusqu'à {landlord}, qui loue un appartement pour seulement {rent} jetons par semaine. C'est propre, chaud, bien mieux que ce que le prix laisse croire. Les anciens occupants sont partis d'un coup : une tasse attend encore sur l'étagère, un manteau pend derrière la porte.",
+      "after": "L'annonce est épinglée au bas d'un escalier : logement des Quartiers Hauts, {rent} jetons par semaine. Vous faites répéter le prix à {landlord}.\n\n— Oui, oui. J'ai encore mes oreilles.\n\nÀ l'intérieur, il fait chaud. Trop chaud pour une pièce vide. Une tasse attend sur l'étagère ; derrière la porte, un manteau a gardé la forme des épaules de quelqu'un.\n\n— On peut retirer ça, dit {landlord} en prenant le manteau du bout des doigts.\n— Ils sont partis quand ?\n— Les anciens ? Ça dépend de ce que vous appelez « partis ».\n\nLe manteau reste à son clou.\n\n— Vous vouliez voir les fenêtres, non ? Elles ferment bien. Et pour {rent} jetons, vous n'allez pas me demander de les repeindre."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.letters.lead",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Derrière un tiroir, vous trouvez des lettres pliées : des pressions, puis des menaces, venues des Quartiers Hauts pour faire partir les anciens locataires. {landlord} ramène la discussion au prix. « {rent} jetons par semaine. Vous cherchez un logement, ou des ennuis ? »",
+      "after": "En tirant un tiroir, vous sentez une résistance. Derrière le fond, plusieurs lettres ont été pliées si serré que le papier en garde les marques. Des habitants des Quartiers Hauts exigeaient que les anciens locataires quittent les lieux ; les demandes sont devenues des menaces.\n\n{landlord} entre sans frapper et voit les feuillets dans votre main.\n\n— Vous avez démonté le meuble ?\n— J'ai ouvert un tiroir.\n— Eh bien, il faudra le remettre comme il était.\n\nVous lui lisez une ligne. {landlord} hausse le menton, mais n'essaie pas de nier qu'elle est écrite.\n\n— {rent} jetons par semaine. Vous cherchez une chambre ou vous avez décidé de refaire l'histoire de cette maison ?"
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.result.rented",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Vous payez {rent} jetons pour la première semaine. La clé tourne sans forcer ; la porte ferme. Pour ce prix-là, vous vérifiez une seconde fois.",
+      "after": "Vous versez {rent} jetons pour la première semaine. le propriétaire les recompte sans se cacher, puis vous remet la clé.\n\n— Elle accroche un peu quand il pleut. Il faut la pousser vers le haut.\n\nVous essayez. La clé tourne sans difficulté.\n\n— Ah, tant mieux, répond le propriétaire, presque déçu d'avoir perdu son conseil.\n\nLe logement est à vous pour l'instant. La tasse et le manteau sont toujours là. Vous pouvez les déplacer ; personne ne vous a dit à qui les rendre."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.result.noMoney",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Vous ne pouvez pas réunir les {rent} jetons demandés. Vous repartez sans la clé.",
+      "after": "Il vous manque de quoi payer les {rent} jetons de la semaine. le propriétaire regarde votre bourse, puis la clé.\n\n— Je pourrais vous laisser jusqu'à ce soir, mais il faudrait que je sache que vous reviendrez.\n\nVous ne pouvez pas le promettre. La clé retourne dans une poche.\n\n— Alors non. Je suis désolé. Enfin... je suis surtout pressé.\n\nOn vous accompagne jusqu'au palier. Derrière vous, la porte du logement reste entrouverte pour la visite suivante."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.result.inspectionNothing",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "La pièce est confortable. Vous examinez les marques laissées par le déménagement, sans comprendre pourquoi il a fallu partir aussi vite. Vous finissez la visite et repartez sans louer.",
+      "after": "Vous vérifiez les fenêtres, le lit, le dessous de l'évier. Tout semble en état. Seul le départ précipité des anciens habitants laisse des traces : une couverture roulée trop vite, la tasse oubliée.\n\n— Vous cherchez des souris ? demande le propriétaire.\n— Je regarde.\n— Eh bien, regardez. Les murs sont solides.\n\nVous ne trouvez rien qui explique leur fuite. Après un dernier tour, vous rendez la clé de visite. Vous repartez sans louer, et sans savoir davantage."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.result.landlordEvasive",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "« Les gens vont et viennent, vous savez. » {landlord} revient au confort du logement chaque fois que vous posez une question. Vous n’obtenez rien de plus et repartez.",
+      "after": "Vous demandez pourquoi les anciens occupants sont partis. {landlord} tapote le montant de la fenêtre.\n\n— Regardez plutôt ça. Pas un courant d'air.\n— Ce n'était pas ma question.\n— Les gens déménagent. Ils ont des familles, des dettes, des humeurs... Il faut que je tienne un registre de leurs disputes, maintenant ?\n\nVous répétez la question. Le sourire disparaît.\n\n— Vous louez ou pas ?\n\nVous ne louez pas. {landlord} vous raccompagne sans expliquer le départ."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.result.formerNotFound",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Vous cherchez les anciens occupants sans trouver leur trace. À votre retour, on fait déjà visiter le logement à quelqu’un d’autre, sans un regard pour vous.",
+      "after": "Vous cherchez les anciens locataires. Une voisine se souvient de leurs pas dans l'escalier, une autre du manteau qui pendait toujours à la porte.\n\n— On ne s'est pas dit au revoir, dit la première. Je pensais qu'ils reviendraient.\n— Tu pensais surtout récupérer leur étagère, répond l'autre.\n\nPersonne ne sait où ils sont. Quand vous revenez, le propriétaire fait visiter la chambre à quelqu'un d'autre. On vous reconnaît, on hoche la tête, puis on continue de vanter les fenêtres. Vous n'avez pas loué."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.result.refused",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Vous déclinez l’offre et sortez sur le palier. Derrière vous, la porte reste ouverte pour les visites.",
+      "after": "Vous dites que vous ne prendrez pas le logement. le propriétaire reste la main tendue avec la clé.\n\n— À ce prix-là ?\n— Non, merci.\n— Bon. Il fallait commencer par ça.\n\nSur le palier, vous entendez encore le bruit de la clé qu'on essaie de remettre dans la serrure.\n\n— Elle marche très bien, pourtant !\n\nVous redescendez. La porte reste ouverte pour d'autres visiteurs."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.return.lead",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "On frappe. Sur le palier, {former} jette un regard par-dessus votre épaule, vers l'intérieur, comme on regarde chez soi. Pas de disparition, donc : une fuite, le temps que ça se tasse. Avant même un bonjour, la question tombe : « Les lettres. Vous les avez trouvées ? »",
+      "after": "On frappe trois coups rapides. {former} attend sur le palier, essoufflé, avec une manche déchirée que la main libre essaie de cacher. Son regard passe au-dessus de votre épaule.\n\n— Le manteau est encore là ?\n\nVous vous retournez. Le manteau pend toujours derrière la porte.\n\n— Bon... Écoutez. Je vivais ici avant. Je sais que vous n'y êtes pour rien.\n\nCela ressemble au début d'excuses, mais {former} se penche déjà pour regarder le tiroir.\n\n— Les lettres. Vous avez trouvé des lettres ? Pas les factures, pas les vieux papiers. Les autres.\n\nLa question est posée trop vite. Vous comprenez qu'elle attend sa réponse depuis longtemps."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.return.result.lettersReturned",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "{former} lit deux fois la première page avant de tout replier. La peur n'a pas quitté son visage. Sur le seuil, pourtant : « Je vous en dois une. Une vraie. »",
+      "after": "Vous sortez les lettres. {former} ne les prend pas immédiatement.\n\n— Vous les avez lues ?\n\nVous répondez. Cette fois, la question ne revient pas. Le premier feuillet se déplie. Un doigt cherche un nom, puis suit de nouveau la ligne pour être sûr.\n\n— C'est bien ça. Je croyais qu'ils les avaient prises avec le reste.\n\nLes feuilles sont repliées avec soin, bien qu'un coin dépasse encore.\n\n— Je sais pas ce que je pourrai en faire. Mais je préfère les avoir, même si ça ne sert à rien.\n\nSur le palier, un dernier regard dans votre direction.\n\n— Si vous avez besoin de quelque chose, demandez. Je dis pas que je pourrai. Je demande juste que vous essayiez."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.return.result.denied",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Votre mensonge tient. {former} repart sans preuve, mais son regard s'attarde une seconde de trop sur les meubles, puis sur le tiroir.",
+      "after": "— Des lettres ? Non. J'ai regardé les tiroirs, rien.\n\n{former} vous fixe un instant.\n\n— Vous avez regardé derrière ?\n— Derrière quoi ?\n— Non, laissez. C'est idiot.\n\nVous demandez si ces lettres étaient importantes.\n\n— Si elles l'étaient pas, je serais pas revenu.\n\n{former} se penche encore vers la pièce, puis recule. Vous tenez la porte ouverte juste assez pour ne pas avoir l'air de la fermer. Le mensonge a tenu. Quand les pas s'éloignent, vous restez avec les lettres que vous n'avez pas rendues."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.return.result.caughtLying",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Le mensonge cède sur un détail : l’endroit exact où les lettres étaient cachées. {former} vous regarde longuement, puis s’en va sans un mot de plus.",
+      "after": "— Je n'ai rien vu. Et je n'ai pas fouillé derrière le tiroir.\n\n{former} cesse de regarder la pièce.\n\n— Derrière quel tiroir ?\n\nVous essayez de parler des meubles qu'on vous a montrés à la visite. {former} secoue la tête.\n\n— Je ne vous ai pas dit où elles étaient. Je voulais savoir si vous les aviez, c'est tout.\n\nVous cherchez autre chose à répondre. Rien ne vient assez vite.\n\n— Gardez-les, alors, dit {former}. J'espère que vous saurez quoi en faire.\n\nLes pas descendent l'escalier sans bruit. Vous avez gardé les lettres ; il n'est plus possible de prétendre que la conversation ne s'est jamais produite."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.return.result.lettersSold",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Les lettres changent de mains contre {amount} jetons. La personne qui les achète vérifie chaque feuillet avant de tout ranger. Vous n’avez plus les copies qu’on vous réclamait.",
+      "after": "La personne venue acheter les lettres ne demande pas d'abord à qui elles appartiennent.\n\n— Elles sont toutes là ?\n— Tout ce que j'ai trouvé.\n— Ce n'est pas ce que j'ai demandé.\n\nVous étalez les feuillets. L'acheteur vérifie les signatures, pas les menaces. Puis {amount} jetons glissent vers vous.\n\n— Vous n'allez pas les brûler ? demandez-vous.\n\nOn vous répond en rangeant les pages :\n\n— Pourquoi ferais-je ça ?\n\nVous repartez avec l'argent. Lorsque l’ancien locataire reviendra demander ses lettres, vous ne pourrez pas les lui rendre. Vous ignorez ce que l'acheteur compte en faire."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.return.result.truthTold",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Vous expliquez à {former} ce que vous savez du logement et des lettres. Vous dites aussi ce que vous ignorez. Après un silence, la réponse vient : « Je vois. »",
+      "after": "Vous expliquez à {former} ce que vous avez découvert, ce que vous avez fait et ce que vous n'avez jamais su. Vous ne prétendez pas pouvoir rendre les lettres.\n\n{former} vous interrompt une seule fois.\n\n— D'accord. Donc elles ne sont pas ici, maintenant ?\n— Non.\n\nLa réponse reste entre vous.\n\n— Bon. C'était surtout ça que je voulais savoir.\n\n{former} regarde le manteau, puis vous.\n\n— Vous pouvez le garder, celui-là. Je suis pas revenu pour le manteau.\n\nSur le palier, un bref temps d'arrêt, sans excuse ni remerciement. Puis la porte se referme."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.room.return.result.dismissed",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Vous fermez la porte devant {former}. Un moment, vous entendez encore une respiration de l’autre côté. Puis les pas s’éloignent.",
+      "after": "— Ce logement est à moi maintenant. Je ne vais pas discuter sur mon seuil.\n\n{former} regarde la clé dans votre main.\n\n— Je sais que c'est plus chez moi.\n— Alors qu'est-ce que vous voulez encore ?\n— Vous m'avez entendu.\n\nVous commencez à fermer. {former} ne met pas le pied dans l'entrebâillement, ne hausse pas la voix.\n\n— Dites au moins si vous avez trouvé les lettres.\n\nVous fermez avant de répondre. De l'autre côté, il y a un mouvement, comme si {former} allait frapper encore. Puis plus rien. La serrure, elle, fonctionne parfaitement."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.dinner.after.result.profit",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Le Conseil annonce {policy}. Votre mise rapporte {amount} jetons au total, somme récupérée comprise. Au comptoir, on vous remet le paiement pendant que deux habitants relisent l'avis affiché.\n\n« C'était donc vrai », dit l'un. L'autre regarde sa bourse avant de demander à partir de quand il faudra payer davantage.",
+      "after": "Le Conseil annonce {policy}. Au comptoir, on vous rend {amount} jetons, mise comprise. Le caissier les pousse vers vous, puis en reprend un qui a roulé sous sa manche.\n\n— Tiens, celui-là aussi. Je ne vole pas mes clients, moi.\n\nÀ côté, deux habitants lisent l'avis. L'un compte sur ses doigts.\n\n— Attends. Ça commence quand, cette histoire ?\n— C'est écrit en bas.\n— Je sais lire. Je te demande quand on va le sentir.\n\nVous rangez vos jetons. Le caissier a déjà appelé la personne suivante."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.dinner.after.result.warned",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Le Conseil annonce {policy}. Dans les Bas Quartiers, certaines familles ont pu acheter ou s'organiser avant la hausse. « On ne s'en sort pas mieux », dit une femme en soulevant son panier, « mais au moins on l'a su avant. »\n\nDans les Quartiers hauts, on cesse de parler lorsque vous approchez d'une table. La rumeur de votre avertissement vous a précédé.",
+      "after": "Le Conseil annonce {policy}. Dans les Bas Quartiers, quelques habitants s'étaient organisés grâce à votre avertissement. Une femme vous montre des calculs griffonnés sur un bout de papier.\n\n— J'ai pu prévoir une partie. Pour une fois que je peux faire quelque chose avant qu'on m'annonce une mauvaise nouvelle.\n\nSon voisin hausse les épaules.\n\n— Moi, j'avais rien de côté. Tu veux que je me réjouisse pour tes calculs ?\n\nElle replie son papier, prête à répondre, puis se ravise. Ils se connaissent trop bien pour se disputer longtemps et trop peu pour se consoler.\n\nPlus haut, on sait que vous avez parlé. On continue à vous saluer ; on vous confie moins de choses."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.dinner.after.result.sold",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Le Conseil annonce {policy}. La personne qui vous avait acheté la nouvelle a déjà pris ses dispositions. Dans une file d'attente, quelqu'un la montre du menton.\n\n« Curieux comme certains savent toujours la veille ce que les autres apprennent le lendemain. » Personne ne prononce votre nom ; on parle seulement de ceux qui savaient.",
+      "after": "Le Conseil annonce {policy}. Dans la file du marché, un vendeur a déjà corrigé ses prix. Une cliente le lui fait remarquer.\n\n— Ça fait trois jours que je te vois changer tes étiquettes. Trois jours !\n— Le bois, les livraisons... Tu veux mon registre ?\n— Non. Je veux savoir comment t'as deviné avant tout le monde.\n\nIl lui tend un article au prix affiché, comme si cela répondait à la question. Plus loin, la personne qui vous a acheté le renseignement a déjà pris ses dispositions. Vous avez été payé ; ceux qui discutent ici ne le savent pas."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.dinner.after.result.council",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Le Conseil annonce {policy} tout en enquêtant de son côté sur la fuite. Dans les Quartiers Hauts, certaines portes s'ouvrent désormais moins vite quand c'est vous qui frappez.",
+      "after": "Le Conseil annonce {policy}. Vous retournez au greffe, où votre signalement de la fuite avait été enregistré.\n\nVous reconnaissez la personne qui prenait des notes ce jour-là.\n\n— Alors ? Vous avez trouvé qui parlait ?\n— Nous avons recueilli des témoignages.\n— C'est pas la même chose.\n— Non, en effet.\n\nDans les Quartiers Hauts, une porte s'entrouvre quand vous frappez. On vous voit, on dit que ce n'est pas le bon moment, et la porte se referme avant que vous ayez pu expliquer votre visite."
+    },
+    {
+      "language": "fr",
+      "key": "upper.story.dinner.after.result.silent",
+      "path": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+      "before": "Le Conseil annonce {policy}. Près de vous, quelqu'un lit le texte à voix haute. Une personne proteste, une autre demande si la mesure est déjà entrée en vigueur.\n\nVous reconnaissez les mots du dîner. À cette table, plusieurs jours plus tôt, personne n'avait posé cette question.",
+      "after": "Le Conseil annonce {policy}. Un homme déchiffre le texte à voix haute devant l'affiche, en revenant deux fois à la même ligne.\n\n— Donc, ça commence aujourd'hui ?\n— Non, répond une femme derrière lui. Aujourd'hui, ils nous le disent.\n— Ah. C'est gentil de leur part.\n\nPersonne ne rit. Quelqu'un lui demande de laisser lire les autres. Vous reconnaissez l'annonce entendue au dîner plusieurs jours plus tôt. Vous n'en avez rien fait. Autour de vous, les questions commencent seulement."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.inspect.lead",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Lo que se ve del micelio se limita al yeso agrietado y a una junta húmeda. No puedes ver hasta dónde llega por detrás. {owner} sigue tu mirada. «Se puede arreglar, ¿no?»",
+      "after": "Apartas un poco más el tapiz. Los filamentos se aferran al yeso agrietado; una junta húmeda corre hacia la esquina. No puedes ver qué ocurre detrás.\n\n— ¿Eso es todo? —pregunta {owner}.\n— Es todo lo que se ve.\n— Bueno. ¿Se puede reparar?\n\nNo respondes enseguida. Mira el armario y después tus manos.\n\n— Perdona. Ya sé que no has venido para esto. Solo quiero saber si todavía puedo dormir en esta habitación."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.result.silenceDemanded",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "«¿Trece?» {owner} te mira un momento. Luego las fichas van cayendo sobre la mesa, una a una. «Espero que al menos cumplas tu palabra».\n\nVolvéis a colocar el armario. Cuando te marchas, {owner} añade: «Podrías haberme ayudado a arreglarlo». Te vas con {amount} fichas y sin contestar.",
+      "after": "— ¿Trece? —repite {owner}—. Me oíste ofrecer siete, ¿no?\n\nNo rebajas el precio. Las fichas salen de una caja, primero de dos en dos y luego de una en una. Las vuelve a contar.\n\n— Con eso podría haber pagado una reparación.\n— ¿Entonces por qué me lo das?\n\nLa pregunta le corta el impulso. Aun así te entrega las {amount} fichas. Ayudas a mover el armario. Antes de abrirte la puerta, murmura:\n\n— Si alguien pregunta de dónde sale ese olor, ¿también vas a venderme la respuesta?\n\nTe marchas. El muro queda oculto, no reparado."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.result.reported",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Cuando llegan los inspectores, {owner} les abre sin decir palabra. «Habrá que desalojar esta habitación», dice uno al ver la pared.\n\n{owner} se vuelve hacia ti. «Te dije que iba a ocuparme».\n\nLos inspectores empiezan a hablar de evacuaciones y obras. Nadie ha decidido aún dónde irán los habitantes.",
+      "after": "La persona que inspecciona pide primero que aparten el armario. {owner} empieza a explicar que pesa mucho, que el suelo es delicado y que no es buen momento.\n\n— No le pido que lo mueva sin ayuda —responde la inspectora—. Le pido que nos deje mirar.\n\nCuando aparece la grieta, llama a un compañero y habla de cerrar la habitación hasta saber cuánto ha avanzado la infección.\n\n— ¡Pero vivo aquí! —protesta el propietario.\n— Lo sé.\n— ¡Dice «lo sé» como si eso arreglara algo!\n\nSe preparan obras y una evacuación parcial. Nadie ha prometido todavía dónde alojarán a los vecinos. El propietario te mira sin decir nada."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.result.repaired",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Limpias la junta, retiras el material afectado y sellas la grieta. El micelio parece contenido. {owner} se inclina para mirar la junta. «Gracias. Te debo una.»",
+      "after": "Retiras el yeso afectado, limpias la junta y la sellas con cuidado. Esta vez el borde queda seco y no lo atraviesa ningún filamento.\n\n{owner} extiende una mano para tocarlo, pero la retira.\n\n— ¿Podemos dejar de mirarlo ya?\n\nLe haces comprobar el cierre. Lo recorre despacio con el dedo.\n\n— Bueno. No se mueve. ¿Eso está bien?\n\nExplicas qué has reparado sin prometer que todos los muros del Bastión estén sanos.\n\n— Gracias —dice al fin—. Si algún día necesitas ayuda, ven a buscarme. Lo digo en serio.\n\nEl armario vuelve a su sitio. Esta vez no tapa una grieta abierta."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.result.repairFailed",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "A un par de pasos, el arreglo parece aguantar. Entonces un filamento húmedo atraviesa el sellado nuevo.",
+      "after": "Rascas, limpias y secas la junta. El propietario sostiene la lámpara y comenta cada intento.\n\n— Ahora está mejor.\n— Espera.\n— ¿Ves? Mucho mejor.\n\nLe pides un minuto de silencio. El nuevo cierre parece firme. Entonces una línea pálida atraviesa la materia fresca.\n\nEl propietario baja la lámpara.\n\n— Eso no será lo que creo, ¿verdad?\n\nTe acercas. El filamento sigue ahí.\n\n— Bueno —dice—. Entonces... ¿qué hacemos?\n\nNo has detenido la infección. Habrá que volver a intervenir. Llamarlo una reparación lograda sería mentir."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.result.neighborsWarned",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Llamas a las puertas del rellano. «¿Micelio? ¿En qué pared?», pregunta una vecina. Alguien quiere avisar al Consejo de inmediato; otro prefiere ver primero.\n\nEn menos de una hora el pasillo se llena de vecinos hablando a la vez. {owner} sigue ante la puerta abierta, con los brazos cruzados.",
+      "after": "Llamas a la puerta de enfrente. Quien abre te escucha hasta que dices «micelio».\n\n— ¿En qué habitación?\n\nSeñalas el muro. Llama a un vecino sin cerrar.\n\n— ¡Ven a ver, tú que siempre dices que me invento los olores!\n\nEl vecino llega, olfatea y dice que no huele nada.\n\n— ¡No te pedí que olieras, te pedí que miraras!\n\nSe abre otra puerta. Alguien quiere llamar al Consejo y otra persona propone medir la mancha antes. Pronto discute todo el rellano. {owner} permanece en su puerta, cruzado de brazos, sin saber a quién contestar."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.follow.worse",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Unos días después, el olor llega al pasillo. El yeso se oscurece más allá de la grieta. Ahora la gente se para ante la puerta y olfatea.",
+      "after": "Lo primero que notas es que la puerta está cerrada. Normalmente queda entornada hacia el rellano. Lo segundo es el olor: humedad caliente, casi dulce.\n\nDos vecinos discuten junto a la pared.\n\n— Ya te dije que venía de aquí.\n— Dijiste que eran las tuberías.\n— ¡Pues está detrás de las tuberías!\n\nEl yeso ha oscurecido más allá de la grieta. Una mano aparta el tapiz; detrás, algo se mueve muy despacio. Se acabaron las bromas. Alguien tendrá que decidir qué hacer antes de que empiece a gritar todo el rellano."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.follow.warned",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Los vecinos a los que avisaste vienen a buscarte. «Intentamos mantener seca la pared, pero sigue extendiéndose. Ven a verlo.» La mancha ha vuelto a crecer. Esperan a que digas qué te parece.",
+      "after": "Los vecinos a los que avisaste vienen a buscarte. Uno lleva una palangana vacía.\n\n— La pusimos debajo —dice—. Como si fuera a recoger lo que crece *dentro* de la pared. Fue idea mía, ya lo sé.\n\nUna mujer lo interrumpe.\n\n— Tu idea era esperar. Yo quería ir al Consejo.\n— ¿Te lo impedí?\n— Me dijiste que dejara de asustar a todo el mundo.\n\nLa mancha ha crecido mientras discutían. Se vuelven hacia ti, no porque confíen mucho en ti, sino porque alguien tiene que hacer algo."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.follow.result.evacuated",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Las habitaciones se vacían. Bolsas y bultos pasan por el pasillo mientras los trabajadores abren parte del muro bajo supervisión. «¿Y ahora adónde vamos?» La pregunta se repite de una puerta a otra.",
+      "after": "Las puertas se abren una tras otra. Una mujer se niega a dejar tres platos desportillados.\n\n— Eran de mi madre. Puedo llevarlos.\n— Señora, hay que dejar el pasillo libre.\n— ¡Pues déjeme pasar con ellos!\n\nUnos vecinos la ayudan a envolverlos en un paño. Nadie tiene ganas de bromear. Los obreros abren la pared bajo supervisión mientras se evacua la sección.\n\n— ¿Dónde dormimos esta noche? —pregunta un hombre.\n\nLe contestan que lo están buscando. Eso no es un sitio para dormir."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.follow.result.contained",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Aíslas el material afectado antes de que alcance la estructura profunda. Los vecinos pueden quedarse en sus habitaciones. Al pasar, alguien te detiene solo para darte las gracias.",
+      "after": "Retiras la materia afectada y aíslas los filamentos antes de que alcancen la estructura. Tienes que rehacer dos veces una junta que no aguanta. Un vecino se queda con una lámpara, callado.\n\nCuando le pides que la acerque, se sobresalta.\n\n— Perdón. Pensaba en mi hija. Duerme al otro lado.\n\nPor fin el aislamiento aguanta. Los vecinos pueden quedarse en sus cuartos.\n\n— Gracias —dice—. Pero mañana voy a volver a mirar.\n\nTe señala la esquina de la pared, como si necesitara permiso para desconfiar de ella."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.follow.result.breach",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "La contención no aguanta. Los trabajadores abren una sección mayor del muro y encuentran filamentos más allá de la mancha. Piden refuerzos y más materiales. Las voces se alzan en el pasillo.",
+      "after": "Crees haber aislado la infección. Entonces una línea pálida atraviesa la junta, seguida de otra. Un obrero arranca el panel recién puesto.\n\n— Lo abrimos todo. Basta de tapar esta porquería.\n\nEn el pasillo alguien protesta porque le habían prometido que podría quedarse. Nadie recuerda quién hizo la promesa; todos recuerdan haberla oído.\n\nPiden más manos, materiales y, por precaución, sanitarios. Hay que abrir el muro mucho más allá de la primera mancha. Los vecinos empiezan a hacer los fardos antes de que nadie se lo ordene."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.wall.follow.result.hiddenBreach",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "El armario y el tapiz ocultan el daño durante un tiempo más. Luego los filamentos aparecen por los bordes de la tela. Te detienen en el pasillo: «¿Desde cuándo lo sabes?»",
+      "after": "Ayudas a colocar de nuevo el armario y extiendes el tapiz sobre la mancha. Durante un tiempo la habitación parece limpia. Luego asoma un filamento pálido entre la tela y el mueble.\n\nUna vecina lo ve antes que el propietario.\n\n— ¡No toquéis eso!\n\nRetrocede, choca con alguien y lo acusa de empujarla. Se abren otras puertas. Levantan la tela: la infección ha avanzado.\n\n— ¿Desde cuándo lo sabías? —te preguntan mirándote.\n\nPodrías contestar. Nadie deja suficiente silencio para hacerlo fácilmente. Ahora hay que intervenir de urgencia en toda la sección."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.lead",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Un papel clavado junto a una escalera de los Barrios Altos te lleva hasta {landlord}, que alquila un apartamento por solo {rent} fichas a la semana. Está limpio, caliente y es mucho mejor de lo que sugiere el precio. Los antiguos ocupantes se fueron de golpe: todavía queda una taza en el estante y un abrigo colgado detrás de la puerta.",
+      "after": "El anuncio está clavado al pie de una escalera: alojamiento en los Barrios Altos, {rent} fichas a la semana. Haces que {landlord} repita el precio.\n\n— Sí, sí. Todavía oigo bien.\n\nDentro hace calor. Demasiado para una habitación vacía. Una taza sigue en la repisa; detrás de la puerta cuelga un abrigo con la forma de los hombros de alguien.\n\n— Podemos quitar eso —dice {landlord}, sujetándolo con dos dedos.\n— ¿Cuándo se fueron?\n— ¿Los de antes? Depende de qué entiendas por «irse».\n\nEl abrigo se queda en el gancho.\n\n— Querías ver las ventanas, ¿no? Cierran bien. Y por {rent} fichas no esperes que las pinte."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.letters.lead",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Detrás de un cajón encuentras cartas dobladas: presiones y luego amenazas desde los Barrios Altos para echar a los antiguos inquilinos. {landlord} vuelve al precio. «{rent} fichas por semana. ¿Buscas una casa o problemas?»",
+      "after": "Al tirar de un cajón notas una resistencia. Detrás del fondo hay varias cartas dobladas con tanta fuerza que conservan las marcas. Vecinos de los Barrios Altos exigían que los antiguos inquilinos se marcharan. Las exigencias acabaron en amenazas.\n\n{landlord} entra sin llamar y ve los papeles en tu mano.\n\n— ¿Has desmontado el mueble?\n— He abierto un cajón.\n— Pues habrá que dejarlo como estaba.\n\nLees una línea en voz alta. {landlord} alza la barbilla, pero no niega que esté escrita.\n\n— {rent} fichas por semana. ¿Buscas una casa o te has puesto a investigar la historia del edificio?"
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.result.rented",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Pagas {rent} fichas por la primera semana. La llave gira sin atascarse; la puerta cierra. Por ese precio, lo compruebas otra vez.",
+      "after": "Pagas {rent} fichas por la primera semana. el propietario las vuelve a contar sin disimulo y te da la llave.\n\n— Se atasca cuando llueve. Hay que levantarla un poco.\n\nLo pruebas. Gira perfectamente.\n\n— Ah. Mejor —dice el propietario, casi con pena de no haber podido ayudarte.\n\nDe momento, el alojamiento es tuyo. La taza y el abrigo siguen allí. Puedes moverlos, pero nadie te ha dicho a quién devolvérselos."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.result.noMoney",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "No puedes reunir las {rent} fichas exigidas. Te marchas sin la llave.",
+      "after": "No consigues reunir las {rent} fichas de esa semana. el propietario mira tu bolsa y después la llave.\n\n— Podría guardártelo hasta la noche, pero tendría que saber que volverás.\n\nNo puedes prometerlo. La llave vuelve al bolsillo.\n\n— Entonces no. Lo siento. Bueno... es que tengo prisa.\n\nTe acompaña hasta el rellano. La puerta queda entreabierta para la siguiente visita."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.result.inspectionNothing",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "La vivienda es cómoda. Ves señales de una mudanza precipitada, pero nada que explique las prisas. Terminas la visita y te marchas sin alquilarla.",
+      "after": "Revisas las ventanas, la cama, debajo del fregadero. Todo parece estar en buen estado. Solo quedan señales de una salida apresurada: una manta enrollada a toda prisa, la taza olvidada.\n\n— ¿Buscas ratones? —pregunta el propietario.\n— Estoy mirando.\n— Pues mira. Las paredes están firmes.\n\nNo descubres nada que explique la partida. Devuelves la llave de la visita y te marchas sin alquilar ni saber más."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.result.landlordEvasive",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "«La gente va y viene, ya sabes.» {landlord} vuelve a hablar de las comodidades del apartamento cada vez que haces una pregunta. No consigues saber más y te marchas.",
+      "after": "Preguntas por qué se fueron los antiguos inquilinos. {landlord} golpea suavemente el marco de la ventana.\n\n— Mira esto. Ni una corriente.\n— Esa no era mi pregunta.\n— La gente se muda. Familias, deudas, malos humores... ¿Ahora tengo que llevar un registro de sus discusiones?\n\nVuelves a preguntar. La sonrisa desaparece.\n\n— ¿Vas a alquilar o no?\n\nNo alquilas. {landlord} te acompaña a la salida sin explicar nada."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.result.formerNotFound",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Buscas a los antiguos ocupantes sin encontrar rastro de ellos. Cuando vuelves, ya están enseñando la vivienda a otra persona. Nadie te mira al entrar.",
+      "after": "Buscas a los antiguos inquilinos. Una vecina recuerda sus pasos por la escalera; otra, el abrigo que quedó en la puerta.\n\n— Ni nos despedimos —dice la primera—. Pensé que volverían.\n— Tú solo querías su estantería —responde la otra.\n\nNadie sabe adónde fueron. Cuando regresas, el propietario ya enseña la habitación a otra persona. Te saluda con la cabeza y sigue hablando de las ventanas. No has alquilado."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.result.refused",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Rechazas la oferta y sales al rellano. La puerta queda abierta para otras visitas.",
+      "after": "Dices que no quieres la habitación. el propietario sigue tendiéndote la llave.\n\n— ¿A ese precio?\n— No, gracias.\n— Bueno. Podrías haber empezado por ahí.\n\nEn el rellano oyes que vuelve a probar la llave en la cerradura.\n\n— ¡Y funciona perfectamente!\n\nBajas las escaleras. La puerta queda abierta para otras visitas."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.return.lead",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Llaman a la puerta. En el rellano, {former} mira por encima de tu hombro hacia dentro, como quien mira su propia casa. No había desaparecido, entonces: solo había huido hasta que se calmaran las cosas. Antes incluso de saludar, llega la pregunta: «Las cartas. ¿Las encontraste?»",
+      "after": "Tres golpes rápidos. {former} espera en el rellano, sin aliento, intentando ocultar una manga rasgada con la otra mano. Mira por encima de tu hombro.\n\n— ¿Sigue ahí el abrigo?\n\nTe vuelves. Todavía cuelga detrás de la puerta.\n\n— Bueno... Escucha. Antes vivía aquí. Sé que tú no tienes la culpa.\n\nParece el principio de una disculpa, pero {former} ya se inclina para mirar el cajón.\n\n— Las cartas. ¿Encontraste cartas? No facturas, ni papeles viejos. Las otras.\n\nLa pregunta sale demasiado deprisa. Comprendes que lleva mucho tiempo esperando una respuesta."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.return.result.lettersReturned",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "{former} lee dos veces la primera página antes de volver a doblarlo todo. El miedo no se le ha ido de la cara. Aun así, en el umbral: «Te debo una. Y de las grandes.»",
+      "after": "Sacas las cartas. {former} no las recoge enseguida.\n\n— ¿Las leíste?\n\nRespondes. Esta vez no vuelve a preguntar. La primera hoja se despliega. Un dedo busca un nombre y vuelve a recorrer la línea para asegurarse.\n\n— Son estas. Creí que se las habían llevado con todo lo demás.\n\nDobla los papeles con cuidado, aunque una esquina queda fuera.\n\n— No sé para qué me servirán. Pero prefiero tenerlas, aunque no sirvan de nada.\n\nDesde el rellano se vuelve una última vez.\n\n— Si necesitas algo, pídemelo. No digo que pueda ayudarte. Solo que me lo pidas."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.return.result.denied",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Tu mentira aguanta. {former} se marcha sin pruebas, pero su mirada se detiene un segundo de más en los muebles, y luego en el cajón.",
+      "after": "— ¿Cartas? No. Miré los cajones. Nada.\n\n{former} te observa un momento.\n\n— ¿Miraste detrás?\n— ¿Detrás de qué?\n— No, déjalo. Es una tontería.\n\nPreguntas si eran importantes.\n\n— Si no lo fueran, no habría vuelto.\n\n{former} echa otra mirada al interior y retrocede. Mantienes la puerta abierta lo justo para que no parezca que vas a cerrarla. La mentira ha funcionado. Cuando se alejan los pasos, te quedas con las cartas que no devolviste."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.return.result.caughtLying",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "La mentira cede por un detalle: el sitio exacto donde estaban escondidas las cartas. {former} te mira un buen rato y luego se marcha sin decir nada más.",
+      "after": "— No vi nada. Y ni siquiera miré detrás del cajón.\n\n{former} deja de observar la habitación.\n\n— ¿Qué cajón?\n\nIntentas hablar de los muebles que te enseñaron durante la visita. {former} niega con la cabeza.\n\n— No te dije dónde estaban. Solo pregunté si las encontraste.\n\nBuscas otra explicación. No llega a tiempo.\n\n— Quédatelas, entonces —dice {former}—. Espero que sepas qué hacer con ellas.\n\nLos pasos bajan la escalera en silencio. Conservas las cartas, pero ya no puedes fingir que esta conversación nunca ocurrió."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.return.result.lettersSold",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Las cartas cambian de manos por {amount} fichas. Quien las compra revisa cada hoja antes de guardarlas. Ya no podrás devolver estas copias a quien vino a buscarlas.",
+      "after": "Quien viene a comprar las cartas no pregunta primero de quién son.\n\n— ¿Están todas?\n— Todo lo que encontré.\n— No es eso lo que he preguntado.\n\nExtiendes las hojas. La persona compradora comprueba las firmas, no las amenazas. Luego desliza {amount} fichas hacia ti.\n\n— ¿No vas a quemarlas? —preguntas.\n\nTe responde mientras guarda los papeles:\n\n— ¿Por qué iba a hacerlo?\n\nTe marchas con el dinero. Si el antiguo inquilino vuelve a pedir las cartas, ya no podrás devolverlas. Ignoras qué piensa hacer con ellas quien las compró."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.return.result.truthTold",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Le cuentas a {former} lo que sabes sobre la vivienda y las cartas, y también lo que no sabes. Tras un silencio llega la respuesta: «Ya veo».",
+      "after": "Le explicas a {former} lo que encontraste, lo que hiciste y lo que nunca llegaste a saber. No finges que puedas devolver las cartas.\n\n{former} te interrumpe una sola vez.\n\n— Vale. Entonces, ¿ahora no están aquí?\n— No.\n\nLa respuesta queda entre ambos.\n\n— Bueno. Sobre todo quería saber eso.\n\n{former} mira el abrigo y después te mira a ti.\n\n— Puedes quedártelo. No he vuelto por el abrigo.\n\nSe queda un instante en el rellano sin disculparse ni dar las gracias. Después se cierra la puerta."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.room.return.result.dismissed",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "Cierras la puerta ante {former}. Durante un momento aún oyes una respiración al otro lado. Luego los pasos se alejan.",
+      "after": "— Ahora esta habitación es mía. No pienso discutir en la puerta.\n\n{former} mira la llave que llevas en la mano.\n\n— Sé que ya no vivo aquí.\n— Entonces, ¿qué más quieres?\n— Ya me has oído.\n\nEmpiezas a cerrar. {former} no mete el pie ni levanta la voz.\n\n— Al menos dime si encontraste las cartas.\n\nCierras sin responder. Al otro lado se oye un movimiento, como si {former} fuera a llamar otra vez. Luego nada. Por lo menos la cerradura funciona perfectamente."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.dinner.after.result.profit",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "El Consejo anuncia {policy}. Tu operación rinde {amount} fichas en total, incluida la inversión inicial. Cobras en el mostrador mientras dos vecinos releen el aviso expuesto.\n\n«Así que era verdad», dice uno. El otro mira su bolsa antes de preguntar cuándo tendrán que pagar más.",
+      "after": "El Consejo anuncia {policy}. En el mostrador te entregan {amount} fichas, incluida la inversión inicial. El cajero te las acerca y recupera una que se le ha deslizado bajo la manga.\n\n— Toma, esta también. Yo no robo a mis clientes.\n\nA tu lado, dos vecinos leen el aviso. Uno cuenta con los dedos.\n\n— Espera. ¿Cuándo empieza esto?\n— Lo pone abajo.\n— Sé leer. Pregunto cuándo vamos a notarlo.\n\nGuardas las fichas. El cajero ya está llamando a la siguiente persona."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.dinner.after.result.warned",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "El Consejo anuncia {policy}. En los Barrios Bajos, algunas familias pudieron comprar o prepararse antes de la subida. «No estamos mejor», dice una mujer levantando su cesta, «pero por lo menos nos avisaron».\n\nEn los Barrios Altos, las conversaciones se interrumpen cuando te acercas a una mesa. Allí ya han oído que diste la alerta.",
+      "after": "El Consejo anuncia {policy}. En los Barrios Bajos, algunas personas pudieron prepararse gracias a tu aviso. Una mujer te enseña cuentas garabateadas en un papel.\n\n— Pude prever una parte. Por una vez pude hacer algo antes de recibir una mala noticia.\n\nSu vecino se encoge de hombros.\n\n— Yo no tenía nada guardado. ¿Tengo que alegrarme por tus cuentas?\n\nElla dobla el papel, lista para responder, pero se contiene. Se conocen demasiado para discutir mucho rato y demasiado poco para consolarse.\n\nArriba ya saben que hablaste. Siguen saludándote, pero te cuentan menos cosas."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.dinner.after.result.sold",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "El Consejo anuncia {policy}. La persona que te compró el aviso ya ha tomado sus medidas. En una cola, alguien la señala con la barbilla.\n\n«Qué curioso que algunos sepan ayer lo que los demás nos enteramos mañana». Nadie dice tu nombre; solo hablan de quienes lo sabían.",
+      "after": "El Consejo anuncia {policy}. En la cola del mercado, un vendedor ya ha cambiado los precios. Una clienta se lo reprocha.\n\n— Llevo tres días viéndote cambiar las etiquetas. ¡Tres!\n— La leña, los transportes... ¿Quieres ver mis cuentas?\n— No. Quiero saber cómo lo adivinaste antes que los demás.\n\nÉl le ofrece un artículo al precio marcado, como si eso contestara. En otra parte, quien te compró la información ya ha tomado medidas. Tú cobraste. Quienes discuten aquí no lo saben."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.dinner.after.result.council",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "El Consejo anuncia {policy} mientras investiga por su cuenta la filtración. En los Barrios Altos, algunas puertas tardan ahora más en abrirse cuando eres tú quien llama.",
+      "after": "El Consejo anuncia {policy}. Regresas al registro, donde quedó anotada tu denuncia de la filtración.\n\nReconoces a la persona que tomó notas aquel día.\n\n— ¿Y bien? ¿Averiguasteis quién hablaba?\n— Hemos recogido declaraciones.\n— No es lo mismo.\n— No, no lo es.\n\nEn los Barrios Altos una puerta se entreabre cuando llamas. Te reconocen, dicen que no es buen momento y cierran antes de que puedas explicar tu visita."
+    },
+    {
+      "language": "es",
+      "key": "upper.story.dinner.after.result.silent",
+      "path": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+      "before": "El Consejo anuncia {policy}. Cerca de ti, alguien lee el aviso en voz alta. Una persona protesta; otra pregunta si la medida ya está en vigor.\n\nReconoces las palabras de la cena. En aquella mesa, días antes, a nadie se le ocurrió hacer esa pregunta.",
+      "after": "El Consejo anuncia {policy}. Un hombre lee el aviso en voz alta, tropezando dos veces con la misma línea.\n\n— ¿Entonces empieza hoy?\n— No —contesta una mujer a sus espaldas—. Hoy es cuando nos lo cuentan.\n— Ah. Qué amables.\n\nNadie se ríe. Alguien le pide que deje leer a los demás. Reconoces la medida que oíste durante la cena días atrás. No hiciste nada con la noticia. A tu alrededor las preguntas apenas empiezan."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.inspect.lead",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Egyelőre csak a repedt vakolaton és egy nedves illesztésnél látszik micélium. A fal mögé nem látsz be. {owner} követi a tekintetedet. „Ezt azért meg lehet javítani, nem?”",
+      "after": "Még jobban félrehúzod a faliszőnyeget. A fonalak a repedt vakolatba kapaszkodnak; nedves fuga fut a sarok felé. Nem látni, mi történik mögötte.\n\n– Ennyi az egész? – kérdezi {owner}.\n– Ennyit látunk.\n– Jó. Akkor meg lehet javítani?\n\nNem felelsz azonnal. A tulajdonos a szekrényre, aztán a kezedre néz.\n\n– Bocsánat. Tudom, nem ezért jöttél. Csak azt szeretném tudni, alhatok-e még ebben a szobában."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.result.silenceDemanded",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "„Tizenhármat?” {owner} egy ideig csak néz. Aztán a zsetonok egyenként koppannak az asztalon. „Remélem, legalább megtartod a szavad.”\n\nVisszatoljátok a szekrényt. Induláskor {owner} még hozzáteszi: „Akár segíthettél is volna megjavítani.” {amount} zsetonnal távozol, válasz nélkül.",
+      "after": "– Tizenhárom? – ismétli {owner}. – Hallottad, hogy hetet ajánlottam, ugye?\n\nNem engedsz az árból. A zsetonok egy dobozból kerülnek elő, előbb párosával, aztán egyenként. A tulajdonos újraszámolja.\n\n– Ennyiből fizethettem volna a javítást.\n– Akkor miért nekem adod?\n\nA kérdés megakasztja. Mégis a kezedbe adja a {amount} zsetont. Segítesz visszatolni a szekrényt. Az ajtónál odaveti:\n\n– Ha megkérdezik, honnan ez a szag, a választ is eladod nekem?\n\nElmész. A fal el van takarva, de nincs megjavítva."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.result.reported",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Amikor megérkeznek az ellenőrök, {owner} szó nélkül beengedi őket. „Ezt a szobát ki kell üríteni” – mondja az egyik, miután meglátta a falat.\n\n{owner} feléd fordul. „Mondtam, hogy intézem.”\n\nAz ellenőrök kitelepítésről és szerkezeti javításról beszélnek. Arról még senki sem döntött, hová mennek majd a lakók.",
+      "after": "Az ellenőr először a szekrény elhúzását kéri. {owner} magyarázni kezdi, milyen nehéz a bútor, milyen kényes a padló és mennyire alkalmatlan az időpont.\n\n– Nem azt kérem, hogy egyedül mozdítsa meg – feleli az ellenőr. – Csak engedje, hogy megnézzük.\n\nAmikor előtűnik a repedés, az ellenőr odahívja a kollégáját, és a szoba lezárásáról beszél, amíg felmérik a növedék kiterjedését.\n\n– De hát itt lakom! – tiltakozik a tulajdonos.\n– Tudom.\n– Azt mondja, „tudom”, mintha ez válasz volna!\n\nElőkészítik a munkát és a részleges kiürítést. Még senkinek sem ígértek új szobát. A tulajdonos rád néz, de nem szól hozzád."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.result.repaired",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Kitisztítod az illesztést, eltávolítod a fertőzött anyagot, és lezárod a repedést. Úgy látszik, sikerült megállítani a micéliumot. {owner} közelebb hajol, hogy megnézze a tömítést. „Köszönöm. Jövök neked eggyel.”",
+      "after": "Eltávolítod a fertőzött vakolatot, megtisztítod a fugát, majd gondosan betömöd. Ezúttal a szél száraz marad, és egyetlen fonál sem tör át.\n\n{owner} megérintené, aztán visszakapja a kezét.\n\n– Most már abbahagyhatjuk a nézegetését?\n\nMegkéred, ellenőrizze a tömítést. Lassan végigköveti az ujjával.\n\n– Jó. Nem mozog. Ez jó, ugye?\n\nElmagyarázod, mit javítottál ki, de nem ígéred meg, hogy a Bastion minden fala egészséges.\n\n– Köszönöm – mondja végül. – Ha egyszer segítség kell, keress meg. Komolyan mondom.\n\nA szekrény visszakerül a helyére. Most nem nyitott repedést takar."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.result.repairFailed",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Pár lépésnyiről még jónak látszik a javítás. Aztán egy nedves szál áttör a friss tömítésen.",
+      "after": "Kaparod, tisztítod, szárítod a fugát. A tulajdonos lámpát tart, és minden mozdulatodat megjegyzi.\n\n– Így jobb.\n– Várj.\n– Na ugye, sokkal jobb.\n\nEgy perc csendet kérsz. Az új tömítés szilárdnak tűnik. Aztán vékony, halvány csík tör át a friss anyagon.\n\nA tulajdonos lejjebb engedi a lámpát.\n\n– Ugye nem az, aminek gondolom?\n\nKözelebb hajolsz. A fonál nem tűnik el.\n\n– Jó – mondja. – Akkor... most mit csinálunk?\n\nNem állítottad meg a növedéket. Újra foglalkozni kell vele. Sikeres javításnak nevezni hazugság volna."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.result.neighborsWarned",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Végigkopogtatod az emelet ajtóit. „Micélium? Melyik fal mögött?” – kérdezi az egyik szomszéd. Valaki azonnal hívná a Tanácsot, más előbb látni akarja.\n\nEgy órán belül a folyosó tele lesz egyszerre beszélő szomszédokkal. {owner} összefont karral áll a nyitott ajtóban.",
+      "after": "Bekopogsz a szemközti ajtón. Az ajtót nyitó ember addig hallgat, amíg ki nem mondod: „micélium”.\n\n– Melyik szobában?\n\nA falra mutatsz. Az illető becsukás nélkül kiált a szomszédnak.\n\n– Gyere, nézd meg, te, aki szerint én mindig képzelem a szagokat!\n\nA szomszéd megérkezik, szimatol, és közli, hogy semmit sem érez.\n\n– Nem azt kértem, hogy szagold! Azt, hogy nézd meg!\n\nMásik ajtó nyílik. Valaki a Tanácsot hívná, más előbb megmérné a foltot. Hamarosan az egész folyosó vitatkozik. {owner} keresztbe font karral áll az ajtóban, és azt sem tudja, kinek feleljen."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.follow.worse",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Néhány nappal később a szag már a folyosót is eléri. A vakolat a repedésen túl is sötétedik. Most már megállnak az ajtó előtt szimatolni.",
+      "after": "Először azt veszed észre, hogy az ajtó csukva van. Máskor résnyire nyitva szokott állni a folyosóra. Aztán megérzed a szagot: nedves, meleg, majdnem édeskés.\n\nKét szomszéd vitatkozik a falnál.\n\n– Mondtam én, hogy innen jön.\n– Azt mondtad, a csövekből.\n– Hát akkor a csövek mögül!\n\nA vakolat a repedésen túl is elsötétült. Valaki félrehúzza a faliszőnyeget; mögötte valami nagyon lassan mozog. Vége a tréfálkozásnak. Valakinek döntenie kell, mielőtt az egész folyosó kiabálni kezd."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.follow.warned",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "A szomszédok, akiket figyelmeztettél, megkeresnek. „Próbáljuk szárazon tartani a falat, de csak terjed. Gyere, nézd meg.” A folt megint nagyobb lett. Arra várnak, mit javasolsz.",
+      "after": "A szomszédok, akiket figyelmeztettél, érted jönnek. Az egyik egy üres lavórt szorongat.\n\n– Alátettük – mondja. – Mintha felfogná azt, ami *a falban* nő. Én találtam ki, tudom.\n\nEgy nő félbeszakítja.\n\n– A te ötleted az volt, hogy várjunk. Én a Tanácshoz akartam menni.\n– Talán megtiltottam?\n– Azt mondtad, ne ijesztgessek mindenkit.\n\nA folt közben tovább terjedt. Most feléd fordulnak, nem azért, mert feltétlenül bíznak benned, hanem mert valakinek tennie kell valamit."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.follow.result.evacuated",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Kiürítik a szobákat. Zsákokat és batyukat cipelnek végig a folyosón, miközben a munkások felügyelet mellett felbontják a fal egy részét. „Most hová menjünk?” Ajtóról ajtóra ugyanaz a kérdés hallatszik.",
+      "after": "Egymás után nyílnak az ajtók. Egy nő három csorba tányért nem hajlandó hátrahagyni.\n\n– Anyámé volt. El tudom vinni.\n– Asszonyom, szabadon kell hagyni a folyosót.\n– Akkor engedjen át velük!\n\nA szomszédok segítenek konyharuhába csavarni a tányérokat. Senkinek sincs kedve viccelni. Felügyelet mellett bontják a falat, miközben kiürítik az épületrészt.\n\n– És ma éjjel hol alszunk? – kérdezi egy férfi.\n\nA válasz az, hogy keresik a megoldást. Csakhogy az nem alvóhely."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.follow.result.contained",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Elszigeteled a fertőzött anyagot, mielőtt elérné a mélyebb szerkezetet. A szomszédok a szobáikban maradhatnak. Ahogy elhaladsz, valaki megállít egy pillanatra, hogy megköszönje.",
+      "after": "Eltávolítod a fertőzött részt, és elszigeteled a fonalakat, mielőtt a mélyebb szerkezetbe jutnának. Kétszer is újra kell tömítened egy makacs illesztést. Egy szomszéd lámpát tart, némán.\n\nAmikor közelebb kéred, összerezzen.\n\n– Bocsánat. A lányomra gondoltam. A fal túloldalán alszik.\n\nVégül a szigetelés kitart. A lakók a szobáikban maradhatnak.\n\n– Köszönöm – mondja a szomszéd. – De holnap megint megnézem.\n\nA fal sarkára mutat, mintha engedélyt kérne, hogy továbbra se bízzon benne."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.follow.result.breach",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Az elszigetelés nem állítja meg a micéliumot. A munkások nagyobb szakaszt bontanak fel a falból, és a folton túl is szálakat találnak. Segítséget és még több anyagot kérnek. Egyre hangosabb a folyosó.",
+      "after": "Azt hiszed, sikerült elszigetelni a növedéket. Aztán egy halvány csík áttör a tömítésen, majd még egy. Egy munkás letépi a frissen rögzített lapot.\n\n– Mindent felnyitunk. Elég volt a takargatásból.\n\nA folyosón valaki tiltakozik: megígérték neki, hogy maradhat. Senki sem emlékszik, ki ígérte; mindenki úgy emlékszik, hogy hallotta.\n\nTovábbi munkásokat, anyagot és elővigyázatosságból gyógyítókat hívnak. A falat az első folton jóval túl is fel kell bontani. A szomszédok már csomagolnak, mielőtt bárki erre utasítaná őket."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.wall.follow.result.hiddenBreach",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "A szekrény és a kárpit még egy ideig eltakarja a kárt. Aztán a szövet széleinél is megjelennek a micéliumszálak. A folyosón megállítanak. „Mióta tudsz erről?”",
+      "after": "Segítesz visszatolni a szekrényt, és a faliszőnyeget a foltra húzod. Egy ideig tisztának tűnik a szoba. Aztán a szövet mellől, a bútor szélénél halvány fonál bújik elő.\n\nEgy szomszédasszony előbb látja meg, mint a tulajdonos.\n\n– Ahhoz ne nyúljatok!\n\nHátralép, nekimegy valakinek, aztán azzal vádolja, hogy meglökte. Más ajtók is kinyílnak. Felemelik a szövetet: alatta továbbterjedt a fertőzés.\n\n– Mióta tudtad? – kérdezi valaki, rád nézve.\n\nFelelhetnél. Senki sem hallgat el elég hosszan ahhoz, hogy könnyű legyen. Most már sürgősen fel kell bontani az egész épületrészt."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.lead",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Egy lépcsőháznál kitűzött cetli vezet el hozzá: {landlord} mindössze heti {rent} zsetonért ad ki egy lakást a Felső Negyedben. Tiszta, meleg, és sokkal jobb, mint amit az ára sejtet. Az előző lakók egyik napról a másikra mentek el: egy bögre még ott áll a polcon, egy kabát lóg az ajtó mögött.",
+      "after": "A lépcső alján hirdetmény: felső negyedi lakás heti {rent} zsetonért. Megkéred {landlord} nevű bérbeadót, hogy ismételje meg az árat.\n\n– Igen, igen. A fülem még működik.\n\nBent meleg van. Egy üres szobához képest túlságosan is. Csésze áll a polcon; az ajtó mögött egy kabát őrzi valakinek a vállformáját.\n\n– Ezt eltehetjük – mondja {landlord}, két ujjal megemelve a kabátot.\n– Mikor mentek el?\n– Az előző lakók? Attól függ, mit nevezel elmenetelnek.\n\nA kabát a fogason marad.\n\n– Az ablakokat akartad megnézni, nem? Jól zárnak. És heti {rent} zsetonért újrafesteni nem fogom őket."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.letters.lead",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Egy fiók mögött összehajtott leveleket találsz: előbb nyomásgyakorlás, aztán fenyegetések a Felső Negyedből, hogy távozásra bírják a régi lakókat. {landlord} visszatér az árra. „Heti {rent} zseton. Lakást keres, vagy bajt?”",
+      "after": "Amikor kihúzol egy fiókot, valami megakad. A hátlap mögött összehajtogatott levelek lapulnak, olyan szorosan hajtva, hogy a papír már megtartotta a gyűrődést. Felső negyedi lakók követelték az előző bérlők távozását; a követeléseket fenyegetések követték.\n\n{landlord} kopogás nélkül lép be, és meglátja a lapokat a kezedben.\n\n– Szétszedted a bútort?\n– Kihúztam egy fiókot.\n– Akkor vissza is kell tenni, ahogy volt.\n\nFelolvasol egy sort. {landlord} felvonja az állát, de nem tagadja az írást.\n\n– Heti {rent} zseton. Lakást keresel, vagy az egész ház történetét akarod kivizsgálni?"
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.result.rented",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Kifizeted az első hétre járó {rent} zsetont. A kulcs könnyen fordul, az ajtó záródik. Ennyiért inkább még egyszer ellenőrzöd.",
+      "after": "Kifizeted az első hétre a {rent} zsetont. a bérbeadó szemérmetlenül újraszámolja, aztán átadja a kulcsot.\n\n– Esőben néha szorul. Felfelé kell nyomni közben.\n\nKipróbálod. A kulcs akadálytalanul fordul.\n\n– Ó, jó – mondja a bérbeadó, szinte csalódottan, hogy a tanácsára nem volt szükség.\n\nEgyelőre a tiéd a lakás. A csésze és a kabát még ott van. Elteheted őket, de senki sem mondta meg, kinek add vissza."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.result.noMoney",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Nem tudod előteremteni a szükséges {rent} zsetont. Kulcs nélkül távozol.",
+      "after": "Nem tudod összeszedni a heti {rent} zsetont. a bérbeadó a pénzeszacskódra néz, aztán a kulcsra.\n\n– Estig talán tartanám neked. De tudnom kellene, hogy visszajössz.\n\nEzt nem ígérheted meg. A kulcs visszakerül a zsebbe.\n\n– Akkor nem. Sajnálom. Igazából... leginkább sietek.\n\nKikísérnek a folyosóra. A lakás ajtaja résnyire nyitva marad a következő érdeklődőnek."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.result.inspectionNothing",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "A lakás kényelmes. Látszanak a sietős költözés nyomai, de nem derül ki belőlük, miért kellett ilyen gyorsan távozni. Végül elmész anélkül, hogy kivennéd a lakást.",
+      "after": "Megnézed az ablakokat, az ágyat, a mosogató alját. Minden rendben lévőnek tűnik. Csak a sietős költözés nyomai látszanak: egy kapkodva feltekert takaró, az ottfelejtett csésze.\n\n– Egeret keresel? – kérdi a bérbeadó.\n– Körülnézek.\n– Hát nézz. A falak erősek.\n\nSemmi nem magyarázza meg, miért mentek el olyan gyorsan. Visszaadod a megtekintéshez kapott kulcsot, és lakás nélkül, ugyanannyi tudással távozol."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.result.landlordEvasive",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "„Az emberek jönnek-mennek.” {landlord} minden kérdésed után újra a lakás kényelméről kezd beszélni. Semmi többet nem tudsz meg, így végül elmész.",
+      "after": "Megkérdezed, miért mentek el az előző lakók. {landlord} megkopogtatja az ablakkeretet.\n\n– Ezt nézd inkább. Semmi huzat.\n– Nem ezt kérdeztem.\n– Az emberek költöznek. Család, adósság, rossz kedv... Most már minden veszekedésükről jegyzőkönyvet vezessek?\n\nÚjra felteszed a kérdést. A mosoly eltűnik.\n\n– Kiveszed vagy nem?\n\nNem veszed ki. {landlord} kikísér anélkül, hogy magyarázatot adna."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.result.formerNotFound",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Keresed a korábbi lakókat, de nyomukat sem találod. Mire visszaérsz, már valaki más nézi a lakást, és a tulajdonos meg sem fordul, amikor belépsz.",
+      "after": "Az előző bérlőket keresed. Egy szomszéd emlékszik a lépteikre a lépcsőn, egy másik a kabátra, amelyik ott maradt az ajtónál.\n\n– El sem búcsúztunk – mondja az első. – Azt hittem, visszajönnek.\n– Te csak a polcukra pályáztál – feleli a másik.\n\nSenki sem tudja, hová mentek. Mire visszaérsz, a bérbeadó már másnak mutatja a lakást. Rád biccent, aztán folytatja az ablakok dicséretét. Nem béreltél semmit."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.result.refused",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Visszautasítod az ajánlatot, és kilépsz a folyosóra. Az ajtót nyitva hagyják a következő érdeklődőnek.",
+      "after": "Kijelented, hogy nem veszed ki a lakást. a bérbeadó még mindig feléd nyújtja a kulcsot.\n\n– Ennyiért sem?\n– Nem, köszönöm.\n– Hát jó. Kezdhetted volna ezzel.\n\nA folyosón hallod, ahogy újra megpróbálja a kulcsot a zárban.\n\n– Pedig tökéletesen működik!\n\nLemész a lépcsőn. Az ajtó nyitva marad a többi érdeklődő számára."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.return.lead",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Kopognak. A lépcsőfordulóban {former} a vállad fölött befelé néz, ahogy az ember a saját otthonára néz. Nem tűnt el tehát: csak meghúzta magát, amíg a dolgok elcsendesednek. Még köszönés előtt elhangzik a kérdés: „A levelek. Megtalálta őket?”",
+      "after": "Három gyors kopogás. {former} áll az ajtó előtt, kapkodja a levegőt, és a másik kezével a szakadt ruhaujját próbálja eltakarni. A vállad fölött benéz.\n\n– A kabát még ott van?\n\nHátranézel. Még mindig az ajtó mögött lóg.\n\n– Jó... Figyelj. Régen én laktam itt. Tudom, hogy te nem tehetsz róla.\n\nÚgy hangzik, mintha mentegetőzni kezdene, de {former} már a fiókot lesi.\n\n– A levelek. Találtál leveleket? Nem számlákat vagy régi iratokat. A másikakat.\n\nTúl gyorsan teszi fel a kérdést. Rájössz, milyen régóta várja, hogy valakitől választ kapjon."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.return.result.lettersReturned",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "{former} kétszer elolvassa az első oldalt, mielőtt mindent összehajtana. A félelem nem tűnt el az arcáról. Az ajtóban mégis megszólal: „Jövök magának eggyel. Egy igazival.”",
+      "after": "Előveszed a leveleket. {former} nem nyúl értük azonnal.\n\n– Elolvastad őket?\n\nVálaszolsz. Másodszor már nem kérdezi meg. Kihajtja az első lapot, megkeres rajta egy nevet, aztán az ujjával követve újra elolvassa.\n\n– Ezek azok. Azt hittem, a többi holmival együtt elvitték.\n\nGondosan összehajtja a lapokat, bár az egyik sarka kilóg.\n\n– Nem tudom, mire megyek velük – mondja. – De inkább legyenek nálam, még ha semmit sem érnek.\n\nA folyosón még egyszer visszafordul.\n\n– Ha kell valami, szólj. Nem ígérem, hogy segíthetek. Csak kérdezz meg."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.return.result.denied",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "A hazugságod megáll. {former} bizonyíték nélkül távozik, de a tekintete egy pillanattal tovább időzik a bútorokon, aztán a fiókon.",
+      "after": "– Levelek? Nem. Megnéztem a fiókokat. Semmi.\n\n{former} egy darabig figyel.\n\n– Mögé is benéztél?\n– Minek a mögé?\n– Mindegy. Hülyeség volt.\n\nMegkérdezed, fontosak voltak-e.\n\n– Ha nem volnának fontosak, nem jöttem volna vissza.\n\n{former} még egyszer benéz a szobába, aztán hátralép. Csak annyira tartod nyitva az ajtót, hogy ne tűnjön ajtóbecsapásnak. A hazugság bevált. Amikor a léptek elhalnak, nálad maradnak a vissza nem adott levelek."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.return.result.caughtLying",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "A hazugság egyetlen részleten bukik el: hol voltak pontosan elrejtve a levelek. {former} hosszan rád néz, aztán szó nélkül távozik.",
+      "after": "– Semmit sem láttam. És a fiók mögé se néztem.\n\n{former} elfordul a szobától.\n\n– Melyik fiók mögé?\n\nAzokról a bútorokról kezdesz beszélni, amelyeket a lakás megtekintésekor mutattak. {former} megrázza a fejét.\n\n– Nem mondtam, hol voltak. Csak azt kérdeztem, megtaláltad-e őket.\n\nÚjabb magyarázat után kutatsz. Nem jut eszedbe időben semmi.\n\n– Akkor tartsd meg – mondja {former}. – Remélem, tudni fogod, mit kezdj velük.\n\nHalkan indul lefelé a lépcsőn. A levelek nálad maradtak, de többé nem tehetsz úgy, mintha ez a beszélgetés meg sem történt volna."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.return.result.lettersSold",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "A levelek {amount} zsetonért cserélnek gazdát. A vevő minden lapot ellenőriz, mielőtt elteszi őket. A korábbi bérlőnek már nem adhatod vissza az itt keresett példányokat.",
+      "after": "A levelek vevője először nem azt kérdezi, kié a papír.\n\n– Mind itt van?\n– Minden, amit találtam.\n– Nem ezt kérdeztem.\n\nKiteríted a lapokat. A vevő az aláírásokat ellenőrzi, nem a fenyegetéseket. Aztán {amount} zsetont tol feléd.\n\n– Ugye nem égeted el őket? – kérdezed.\n\nMiközben elteszi a lapokat, felel:\n\n– Miért tenném?\n\nA pénzzel távozol. Ha a korábbi lakó újra a levelekért jön, már nem tudod visszaadni őket. Fogalmad sincs, mit akar tenni velük a vevő."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.return.result.truthTold",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Elmondod, amit a lakásról és a levelekről tudsz, és azt is, amiről nincs tudomásod. {former} egy darabig hallgat, aztán válaszol. „Értem.”",
+      "after": "Elmondod {former} számára, mit találtál, mihez kezdtél vele, és mit nem tudtál meg. Nem ígéred, hogy visszaadhatod a leveleket.\n\n{former} egyszer szakít félbe.\n\n– Rendben. Szóval most nincsenek itt?\n– Nincsenek.\n\nA válasz egy darabig köztetek marad.\n\n– Jó. Leginkább ezt akartam tudni.\n\n{former} a kabátra néz, aztán rád.\n\n– Azt megtarthatod. Nem azért a kabátért jöttem vissza.\n\nA folyosón még habozik egy pillanatig, bocsánatkérés és köszönet nélkül. Aztán becsukódik az ajtó."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.room.return.result.dismissed",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "Becsukod az ajtót {former} előtt. Egy darabig még hallod a lélegzetét a túloldalról. Aztán távolodó léptek.",
+      "after": "– Ez most már az én lakásom. Nem fogok a küszöbön vitatkozni.\n\n{former} a kezedben tartott kulcsra néz.\n\n– Tudom, hogy már nem lakom itt.\n– Akkor mit akarsz még?\n– Hallottad a kérdést.\n\nElkezded becsukni az ajtót. {former} nem teszi a lábát a résbe, és nem emeli fel a hangját.\n\n– Legalább azt mondd meg, megtaláltad-e a leveleket.\n\nVálasz nélkül becsukod. A túloldalon moccan valami, mintha {former} újra kopogni akarna. Aztán csend. A zár legalább tökéletesen működik."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.dinner.after.result.profit",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "A Tanács bejelenti az intézkedést: {policy}. A korábbi befektetésed összesen {amount} zsetont hoz, a betett összeggel együtt. A pultnál átveszed a pénzt, miközben két lakó újraolvassa a kifüggesztett hirdetményt.\n\n„Szóval igaz volt” – mondja az egyik. A másik a pénztárcájába néz, majd megkérdezi, mikor kell majd többet fizetni.",
+      "after": "A Tanács bejelenti: {policy}. A pultnál {amount} zsetont kapsz vissza, a befektetett összeggel együtt. A pénztáros feléd tolja őket, aztán előhúz még egyet, amelyik a ruhaujja alá gurult.\n\n– Tessék, ez is a tiéd. Én nem lopom meg a vevőimet.\n\nMelletted ketten a hirdetményt olvassák. Az egyik az ujjain számol.\n\n– Várj. Mikortól lesz ez?\n– Oda van írva az aljára.\n– Olvasni tudok. Azt kérdem, mikor fogjuk megérezni.\n\nElteszed a zsetonokat. A pénztáros már a következő vevőt szólítja."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.dinner.after.result.warned",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "A Tanács bejelenti az intézkedést: {policy}. Az Alsó Negyedben néhány családnak sikerült előre vásárolnia vagy felkészülnie. „Nem lett könnyebb” – mondja egy nő, felemelve a kosarát –, „de legalább tudtunk róla.”\n\nA Felső Negyedben egy asztalnál elhallgatnak, amikor odalépsz. Híre ment, hogy figyelmeztetted az embereket.",
+      "after": "A Tanács bejelenti: {policy}. Az Alsó Negyedben néhányan előre fel tudtak készülni a figyelmeztetésednek köszönhetően. Egy nő összefirkált papíron mutatja a számításait.\n\n– Egy részét előre el tudtam intézni. Egyszer az életben tehettem valamit, mielőtt ránk zúdult a rossz hír.\n\nA szomszédja vállat von.\n\n– Nekem nem volt miből félretennem. Most örüljek a te számolgatásodnak?\n\nA nő összehajtja a papírt, már válaszolna, aztán meggondolja magát. Túl régóta ismerik egymást egy hosszas veszekedéshez, de nem eléggé ahhoz, hogy megvigasztalják egymást.\n\nFent már tudják, hogy beszéltél. Köszönnek, csak kevesebbet mondanak el."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.dinner.after.result.sold",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "A Tanács bejelenti az intézkedést: {policy}. Aki megvette tőled az információt, már megtette a lépéseit. Egy sorban valaki az állával feléje int.\n\n„Érdekes, egyesek mindig tegnap tudják meg azt, amiről mi csak holnap hallunk.” A nevedet senki sem mondja ki; csak azokról beszélnek, akik tudták.",
+      "after": "A Tanács bejelenti: {policy}. A piaci sorban egy árus már átírta az árait. Egy vevő szóvá teszi.\n\n– Három napja látom, hogy cserélgeted az árcédulákat. Három napja!\n– A fa, a szállítás... Megmutassam a könyvelést?\n– Nem. Azt mondd meg, honnan tudtad előbb, mint mindenki más.\n\nAz árus átnyújt egy árut a kiírt áron, mintha ezzel válaszolt volna. Aki tőled megvette az értesülést, már intézkedett. Téged kifizettek. Az itt vitatkozók ezt nem tudják."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.dinner.after.result.council",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "A Tanács most bejelenti, mit vezetnek be: {policy}. Közben külön vizsgálat folyik a kiszivárogtatás ügyében. A Felső negyedben mostantól néhány ajtó lassabban nyílik, ha te kopogsz.",
+      "after": "A Tanács bejelenti: {policy}. Visszamész az iktatóhoz, ahol feljegyezték a kiszivárogtatásról tett bejelentésedet.\n\nFelismered azt, aki akkor jegyzetelt.\n\n– Nos? Megtudták, ki beszélt?\n– Tanúvallomásokat vettünk fel.\n– Az nem ugyanaz.\n– Nem, valóban nem.\n\nA Felső Negyedben résnyire nyílik egy ajtó a kopogásodra. Meglátnak, azt mondják, most nem alkalmas, és becsukják, mielőtt elmondhatnád, miért jöttél."
+    },
+    {
+      "language": "hu",
+      "key": "upper.story.dinner.after.result.silent",
+      "path": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+      "before": "A Tanács bejelenti az intézkedést: {policy}. A közeledben valaki hangosan olvassa a hirdetményt. Egy ember tiltakozik; egy másik azt kérdezi, életbe lépett-e már.\n\nFelismersz néhány szót a vacsoráról. Annál az asztalnál, napokkal korábban senkinek sem jutott eszébe ezt megkérdezni.",
+      "after": "A Tanács bejelenti: {policy}. Egy férfi hangosan olvassa a hirdetményt, kétszer is elakad ugyanannál a sornál.\n\n– Szóval ma lép életbe?\n– Nem – feleli mögötte egy nő. – Ma csak elmondják nekünk.\n– Ó. Milyen kedves tőlük.\n\nSenki sem nevet. Valaki megkéri, engedje oda a többieket is olvasni. Felismered a rendelkezést, amelyről napokkal korábban a vacsorán hallottál. Nem kezdtél vele semmit. Körülötted most kezdődnek csak a kérdések."
+    }
+  ]
+}

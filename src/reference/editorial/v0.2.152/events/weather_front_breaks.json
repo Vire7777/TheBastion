@@ -1,0 +1,92 @@
+{
+  "sequence": 79,
+  "id": "weather_front_breaks",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "frontRain",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "frontAsh",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "frontHelpResult",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "frontWaitResult",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "frontGoResult",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "resultTitle",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    }
+  ],
+  "changed_keys": 2,
+  "localized_changes": 5,
+  "notes": "Cinq textes narratifs et resultTitle relus dans les quatre langues. Deux introductions, départ et titre déjà naturels conservés. Aide commune à pluie/cendre centrée sur les paniers mis à l’abri et la réaction de la porteuse ; retrait du goût d’air sale qui privilégiait la cendre. Aucun vêtement exclusivement mouillé, dépôt de cendre ou arrêt météo imposé dans les résultats communs. Dernière phrase HU de l’attente clarifiée, sans prévision certaine. Le moteur force ash 180 ou rain 240 minutes dès l’ouverture ; aide trente minutes/réputation +1, attente quinze minutes/stress -1, départ sans effet explicite. Aucun paiement même dans la variante pluie de ce front, aucun autre changement.",
+  "entries": {
+    "frontHelpResult": {
+      "fr": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "Vous poussez les paniers dans l'embrasure d'une remise. Elle remet une sangle en place, t'adresse un signe de tête et disparaît aussitôt. Tu gardes le goût de l'air sale dans la bouche.",
+        "after": "À deux, vous poussez les paniers dans l’embrasure d’une remise. Elle remet une sangle en place, t’adresse un signe de tête et disparaît à l’intérieur."
+      },
+      "en": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "You drag the baskets into a storeroom doorway. She straightens a strap, gives you a short nod and vanishes. The dirty taste of the air stays in your mouth.",
+        "after": "Together, you drag the baskets into a storeroom doorway. She straightens a strap, gives you a short nod and disappears inside."
+      },
+      "es": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "Empujáis los cestos hasta una puerta. Ella endereza una correa, asiente brevemente y desaparece. Te queda el sabor sucio del aire en la boca.",
+        "after": "Empujáis los cestos hasta el umbral de un almacén. Ella endereza una correa, asiente brevemente y desaparece en el interior."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "A kosarakat egy raktár ajtajához húzzátok. A nő eligazít egy szíjat, biccent és eltűnik. A rossz íz még sokáig a szádban marad.",
+        "after": "A kosarakat egy raktár ajtajához húzzátok. A nő eligazít egy szíjat, biccent, és eltűnik odabent."
+      }
+    },
+    "frontWaitResult": {
+      "fr": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "Tu restes contre la pierre froide. D'autres s'abritent à côté de toi, sans un mot. Personne ne sait combien de temps cela durera.",
+        "after": "Tu restes contre la pierre froide. D'autres s'abritent à côté de toi, sans un mot. Personne ne sait combien de temps cela durera."
+      },
+      "en": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "You stand against cold stone. Others shelter beside you without speaking. Nobody knows how long this will last.",
+        "after": "You stand against cold stone. Others shelter beside you without speaking. Nobody knows how long this will last."
+      },
+      "es": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "Te pegas a la piedra fría. Otros se refugian junto a ti, sin hablar. Nadie sabe cuánto durará.",
+        "after": "Te pegas a la piedra fría. Otros se refugian junto a ti, sin hablar. Nadie sabe cuánto durará."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "A hideg kőnek dőlsz. Mások húzódnak melléd, szó nélkül. Senki sem tudja, meddig tart ez az idő.",
+        "after": "A hideg kőnek dőlsz. Mások húzódnak melléd, szó nélkül. Senki sem tudja, mikor lesz vége."
+      }
+    }
+  }
+}

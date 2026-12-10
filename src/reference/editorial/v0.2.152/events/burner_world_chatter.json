@@ -1,0 +1,203 @@
+{
+  "sequence": 21,
+  "id": "burner_world_chatter",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "expedition.burner.chatter.councilDoubt",
+      "files": [
+        "javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "javascript/85-expedition-yard/03-expedition-yard-texts-hu.js"
+      ]
+    },
+    {
+      "key": "expedition.burner.chatter.defiant",
+      "files": [
+        "javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "javascript/85-expedition-yard/03-expedition-yard-texts-hu.js"
+      ]
+    },
+    {
+      "key": "expedition.burner.chatter.distribution",
+      "files": [
+        "javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "javascript/85-expedition-yard/03-expedition-yard-texts-hu.js"
+      ]
+    },
+    {
+      "key": "expedition.burner.chatter.fearful",
+      "files": [
+        "javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "javascript/85-expedition-yard/03-expedition-yard-texts-hu.js"
+      ]
+    },
+    {
+      "key": "expedition.burner.chatter.hardship",
+      "files": [
+        "javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "javascript/85-expedition-yard/03-expedition-yard-texts-hu.js"
+      ]
+    },
+    {
+      "key": "expedition.burner.chatter.heavy",
+      "files": [
+        "javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "javascript/85-expedition-yard/03-expedition-yard-texts-hu.js"
+      ]
+    },
+    {
+      "key": "expedition.burner.chatter.imminent",
+      "files": [
+        "javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "javascript/85-expedition-yard/03-expedition-yard-texts-hu.js"
+      ]
+    },
+    {
+      "key": "expedition.burner.chatter.resigned",
+      "files": [
+        "javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "javascript/85-expedition-yard/03-expedition-yard-texts-hu.js"
+      ]
+    },
+    {
+      "key": "expedition.burner.chatter.revision",
+      "files": [
+        "javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "javascript/85-expedition-yard/03-expedition-yard-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 15,
+  "notes": "Neuf variantes relues dans les quatre langues ; quatre clés déjà naturelles conservées intégralement. Cinq clés corrigées, en conservant aussi les langues déjà justes : heavy garde les personnes demandées (quota humain garanti) sans imposer de ressources, car les demandes matérielles peuvent toutes être nulles. revision ne fixe plus une échéance de deux jours, puisque la hausse peut être annoncée à un ou deux jours puis entendue plus tard. hardship compte sur les doigts sans imposer deux jetons dans une bourse éventuellement vide ; le prix antérieur reste un propos du personnage, sans transaction. resigned ne fixe plus le sexe du locuteur en FR/ES. La conclusion HU de defiant est reformulée naturellement sans changer son jugement. Attaque, rumeurs et prévisions restent des paroles attribuées, sans nouvelle conséquence ni personnage persistant.",
+  "entries": {
+    "expedition.burner.chatter.heavy": {
+      "fr": {
+        "file": "src/javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "before": "{name} jette un regard vers la Cour des expéditions. « Tu as vu ce qu’ils réclament, cette fois ? Des gens, et les réserves avec. Ce soir, dans chaque logement, quelqu’un fait le compte de ce qu’on peut encore perdre. »",
+        "after": "{name} jette un regard vers la Cour des expéditions. « Tu as vu ce qu'ils réclament, cette fois ? Quand j'ai entendu, j'ai fait répéter. Ils veulent vraiment emmener autant de gens ? Je sais pas ce qu'il va nous rester. »"
+      },
+      "en": {
+        "file": "src/javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "before": "{name} glances toward the Expedition Yard. “You seen what they want this time? People, and the stores on top. Tonight, in every home, somebody’s working out what they can still afford to lose.”",
+        "after": "{name} glances toward the Expedition Yard. \"You seen what they want this time? I asked them to say it again. They really want to take that many people? I don't know what we'll have left.\""
+      },
+      "es": {
+        "file": "src/javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "before": "{name} mira hacia el Patio de Expediciones. «¿Has visto lo que piden esta vez? Gente, y las reservas de propina. Esta noche, en cada casa, alguien está haciendo la cuenta de lo que todavía puede perder.»",
+        "after": "{name} mira hacia el Patio de Expediciones. «¿Has visto lo que piden esta vez? Cuando lo oí, pedí que lo repitieran. ¿De verdad quieren llevarse a tanta gente? No sé qué nos va a quedar.»"
+      },
+      "hu": {
+        "file": "src/javascript/85-expedition-yard/03-expedition-yard-texts-hu.js",
+        "before": "{name} az Expedíciós Udvar felé pillant. „Láttad, mit követelnek most? Embereket, meg mellé a készleteket. Ma este minden szálláson ül valaki, aki azt számolgatja, mit veszíthet még el.”",
+        "after": "{name} az Expedíciós Udvar felé pillant. „Láttad, mit követelnek most? Amikor meghallottam, visszakérdeztem. Tényleg ennyi embert akarnak elvinni? Nem tudom, mi marad nekünk.”"
+      }
+    },
+    "expedition.burner.chatter.revision": {
+      "fr": {
+        "file": "src/javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "before": "{name} parle sans vous regarder. « Ils ont encore changé la liste. À deux jours, comme ça, ils en veulent plus. Et pas un greffier qui ait le droit de demander pourquoi. »",
+        "after": "{name} parle sans vous regarder. « Ils ont encore changé la liste. Comme ça, ils en veulent plus. Et pas un greffier qui ait le droit de demander pourquoi. »"
+      },
+      "en": {
+        "file": "src/javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "before": "{name} talks without looking at you. “They’ve changed the list again. Two days to go, and just like that they want more. And not one clerk who’s allowed to ask why.”",
+        "after": "{name} talks without looking at you. “They’ve changed the list again. Just like that, they want more. And not one clerk who’s allowed to ask why.”"
+      },
+      "es": {
+        "file": "src/javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "before": "{name} habla sin mirarte. «Han vuelto a cambiar la lista. A dos días, así sin más, quieren más. Y ni un escribano con derecho a preguntar por qué.»",
+        "after": "{name} habla sin mirarte. «Han vuelto a cambiar la lista. Así sin más, quieren más. Y ni un escribano con derecho a preguntar por qué.»"
+      },
+      "hu": {
+        "file": "src/javascript/85-expedition-yard/03-expedition-yard-texts-hu.js",
+        "before": "{name} rád sem nézve beszél. „Megint átírták a listát. Két nappal előtte, csak úgy, többet akarnak. És egyetlen írnoknak sincs joga megkérdezni, miért.”",
+        "after": "{name} rád sem nézve beszél. „Megint átírták a listát. Csak úgy, többet akarnak. És egyetlen írnoknak sincs joga megkérdezni, miért.”"
+      }
+    },
+    "expedition.burner.chatter.defiant": {
+      "fr": {
+        "file": "src/javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "before": "{name} baisse la voix, un œil sur les gardes. « Chaque semaine un peu plus. Au Conseil, ils appellent ça acheter la paix. Moi, j’appelle ça se rendre par petits morceaux, en signant le reçu. »",
+        "after": "{name} baisse la voix, un œil sur les gardes. « Chaque semaine un peu plus. Au Conseil, ils appellent ça acheter la paix. Moi, j’appelle ça se rendre par petits morceaux, en signant le reçu. »"
+      },
+      "en": {
+        "file": "src/javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "before": "{name} lowers their voice, one eye on the guards. “A little more every week. The Council calls it buying peace. I call it surrendering in instalments, and signing the receipt.”",
+        "after": "{name} lowers their voice, one eye on the guards. “A little more every week. The Council calls it buying peace. I call it surrendering in instalments, and signing the receipt.”"
+      },
+      "es": {
+        "file": "src/javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "before": "{name} baja la voz, sin quitarles ojo a los guardias. «Cada semana un poco más. En el Consejo lo llaman comprar la paz. Yo lo llamo rendirse a plazos, y encima firmar el recibo.»",
+        "after": "{name} baja la voz, sin quitarles ojo a los guardias. «Cada semana un poco más. En el Consejo lo llaman comprar la paz. Yo lo llamo rendirse a plazos, y encima firmar el recibo.»"
+      },
+      "hu": {
+        "file": "src/javascript/85-expedition-yard/03-expedition-yard-texts-hu.js",
+        "before": "{name} lehalkítja a hangját, fél szemmel az őröket figyeli. „Minden héten egy kicsivel több. A Tanács ezt a béke megvásárlásának hívja. Én részletekben megadásnak, amiről még nyugtát is írunk alá.”",
+        "after": "{name} lehalkítja a hangját, fél szemmel az őröket figyeli. „Minden héten egy kicsivel több. A Tanács ezt a béke megvásárlásának hívja. Szerintem meg apránként megadjuk magunkat, és még nyugtát is aláírunk róla.”"
+      }
+    },
+    "expedition.burner.chatter.hardship": {
+      "fr": {
+        "file": "src/javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "before": "{name} fait rouler deux jetons dans sa paume. « Plus ils prennent, plus les étals se vident. Le mois dernier, ces deux-là me payaient une soupe. Le Conseil peut appeler sa politique comme il veut : moi, je compte. »",
+        "after": "{name} lève deux doigts. « Deux jetons. Le mois dernier, ça me payait une soupe. Plus ils prennent, plus les étals se vident. Le Conseil peut appeler sa politique comme il veut : moi, je compte. »"
+      },
+      "en": {
+        "file": "src/javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "before": "{name} rolls two tokens around in one palm. “The more they take, the emptier the stalls. Last month these two bought me a bowl of soup. The Council can call its policy whatever it likes. I just count.”",
+        "after": "{name} holds up two fingers. \"Two tokens. Last month that bought me a bowl of soup. The more they take, the emptier the stalls. The Council can call its policy whatever it likes. I just count.\""
+      },
+      "es": {
+        "file": "src/javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "before": "{name} hace rodar dos fichas en la palma. «Cuanto más se llevan, más vacíos están los puestos. El mes pasado, con estas dos me pagaba una sopa. Que el Consejo llame a su política como quiera: yo cuento.»",
+        "after": "{name} levanta dos dedos. «Dos fichas. El mes pasado me daban para una sopa. Cuanto más se llevan, más vacíos están los puestos. Que el Consejo llame a su política como quiera: yo cuento.»"
+      },
+      "hu": {
+        "file": "src/javascript/85-expedition-yard/03-expedition-yard-texts-hu.js",
+        "before": "{name} két zsetont forgat a tenyerében. „Minél többet visznek, annál üresebbek a standok. Múlt hónapban ez a kettő még kijött egy levesre. A Tanács hívja a politikáját, aminek akarja. Én számolok.”",
+        "after": "{name} két ujját mutatja. „Két zseton. Múlt hónapban ennyiből még kijött egy leves. Minél többet visznek, annál üresebbek a piaci pultok. A Tanács hívja a politikáját, aminek akarja. Én számolok.”"
+      }
+    },
+    "expedition.burner.chatter.resigned": {
+      "fr": {
+        "file": "src/javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+        "before": "{name} hausse les épaules. « Ça gronde, ça a peur, ça jure que cette fois on dira non. Et le jour du prélèvement, tout le monde regarde ses pieds. Moi le premier. »",
+        "after": "{name} hausse les épaules. « Ça gronde, ça a peur, ça jure que cette fois on dira non. Et le jour du prélèvement, tout le monde regarde ses pieds. À commencer par moi. »"
+      },
+      "en": {
+        "file": "src/javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+        "before": "{name} shrugs. “Everyone grumbles, everyone’s scared, everyone swears this time we’ll say no. Then collection day comes and we all stare at our feet. Me first.”",
+        "after": "{name} shrugs. “Everyone grumbles, everyone’s scared, everyone swears this time we’ll say no. Then collection day comes and we all stare at our feet. Me first.”"
+      },
+      "es": {
+        "file": "src/javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+        "before": "{name} se encoge de hombros. «Todos protestan, todos tienen miedo, todos juran que esta vez dirán que no. Y el día de la entrega, todo el mundo mirándose los pies. Yo el primero.»",
+        "after": "{name} se encoge de hombros. «Todos protestan, todos tienen miedo, todos juran que esta vez dirán que no. Y el día de la entrega, todo el mundo mirándose los pies. Empezando por mí.»"
+      },
+      "hu": {
+        "file": "src/javascript/85-expedition-yard/03-expedition-yard-texts-hu.js",
+        "before": "{name} vállat von. „Mindenki morog, mindenki fél, mindenki fogadkozik, hogy most nemet mondunk. Aztán eljön a begyűjtés napja, és mindenki a cipőjét bámulja. Én elsőként.”",
+        "after": "{name} vállat von. „Mindenki morog, mindenki fél, mindenki fogadkozik, hogy most nemet mondunk. Aztán eljön a begyűjtés napja, és mindenki a cipőjét bámulja. Én elsőként.”"
+      }
+    }
+  }
+}

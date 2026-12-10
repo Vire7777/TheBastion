@@ -1,0 +1,3 @@
+# SOUPIR: The Bastion — v0.3.82 CANDIDAT
+
+Base v0.3.81 CANDIDAT. Correctif ciblé : « Ce qui se dit » (`burner_world_chatter`) : Continuer ferme la fenêtre verrouillée, actualise le passage courant et ignore les résolutions déjà enregistrées. Aucun autre système de gameplay ni ressource modifié. Le benchmark métier Forge v10.4 de Mara, conservé à l'identique, est intégré aux sources pour reproduction. La nouvelle exécution franchit le jour 15 et atteint le dernier échelon J40 ; fin J43 06:15, 35 services, aucun arrêt ni exception. Pas de modification de l'équilibrage. Voir le rapport et les preuves QA séparés.

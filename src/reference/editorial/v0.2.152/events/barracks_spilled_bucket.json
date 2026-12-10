@@ -1,0 +1,216 @@
+{
+  "sequence": 18,
+  "id": "barracks_spilled_bucket",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "barracks.daily.bucket.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bucket.result.cleared",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bucket.result.notbelieved",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bucket.result.witness",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bucket.result.witness_fail",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bucket.result.cheap",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bucket.result.value_fail",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bucket.result.paid",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 6,
+  "localized_changes": 24,
+  "notes": "8 blocs relus ; ouverture et défense non crue conservées. Six résultats repris. Macro de genre player du témoin français préservée. Échec de contestation du prix : refus de l'interlocuteur, sans imposer une erreur de calcul ou un mensonge au joueur. Paiement sans quantité inventée, puisque le moteur prélève de 1 à 3 jetons selon la bourse.",
+  "entries": {
+    "barracks.daily.bucket.result.cleared": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous répondez assez fort pour que l'accusation cesse d'être la seule version entendue dans la cour. La foule ne vous adore pas, mais la certitude quitte le visage de {name}.",
+        "after": "Vous montrez où vous étiez et d'où venait la personne qui a heurté le seau. Votre réponse porte dans la cour. Face à vous, {name} finit par baisser le doigt. « Bon... J'ai pas bien vu. »"
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You answer loudly enough for the accusation to stop being the only version in the yard. The crowd does not love you, but the certainty drains from {name}.",
+        "after": "You point out where you were and which way the person who hit the bucket came from. Your answer carries across the yard. At last, {name} lowers the pointing finger. \"Well... I didn't get a proper look.\""
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Respondes lo bastante alto para que la acusación deje de ser la única versión que circula. La gente no te adora, pero la certeza desaparece del rostro de {name}.",
+        "after": "Señalas dónde estabas y de dónde venía la persona que golpeó el cubo. Tu respuesta se oye por el patio. Al final, {name} deja de señalarte. «Bueno... No lo he visto bien.»"
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Elég hangosan válaszolsz ahhoz, hogy a vád ne maradjon az egyetlen történet az udvaron. A tömeg nem szeret meg, de {name} bizonyossága meginog.",
+        "after": "Megmutatod, hol álltál, és merről jött, aki meglökte a vödröt. A válaszod az udvaron is hallatszik. Végül {name} leengedi a rád szegezett ujját. „Jó... Nem láttam rendesen.”"
+      }
+    },
+    "barracks.daily.bucket.result.witness": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "« C'est pas [[player|lui|elle]] qui l'a renversé. » Le témoin doit le répéter avant qu'on l'écoute : quelqu'un d'autre a heurté le seau. {name} ravale son accusation, sans un mot d'excuse.",
+        "after": "« J'ai vu. C'était pas [[player|lui|elle]]. » Il faut le répéter pour couvrir les accusations, puis le récit se précise : quelqu'un a accroché le seau en passant. En face, {name} reprend l'anse. Pas d'excuse, mais le doigt ne vous désigne plus."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "\"Wasn't them who knocked it.\" The witness has to say it twice before anyone listens: someone else hit the bucket. {name} swallows the accusation without a word of apology.",
+        "after": "\"I saw it. It wasn't them.\" It takes a second try to be heard over the accusations, then the account becomes clear: someone caught the bucket as they passed. Opposite you, {name} takes up the handle. No apology, but the finger no longer points at you."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "«No fue esa persona quien lo tiró.» El testigo tiene que repetirlo para que le hagan caso: fue otro quien golpeó el cubo. {name} se traga la acusación sin una palabra de disculpa.",
+        "after": "«Lo he visto. No fue esa persona.» Hay que repetirlo para hacerse oír por encima de las acusaciones. Después se aclara lo ocurrido: alguien golpeó el cubo al pasar. Frente a ti, {name} vuelve a coger el asa. No hay disculpa, pero ya no te señala."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "„Nem ő borította fel.” A tanúnak meg kell ismételnie, mire meghallgatják: valaki más lökte meg a vödröt. {name} lenyeli a vádat, bocsánatkérés nélkül.",
+        "after": "„Láttam. Nem ő volt.” Meg kell ismételni, hogy túlharsogja a vádaskodást, aztán összeáll a történet: valaki elhaladtában meglökte a vödröt. Veled szemben {name} felveszi a vödör fülét. Bocsánatot nem kér, de már nem mutogat rád."
+      }
+    },
+    "barracks.daily.bucket.result.witness_fail": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Personne ne veut prendre part à la dispute. Ceux qui ont vu la scène se souviennent soudain qu'ils ont quelque chose d'urgent à faire ailleurs.",
+        "after": "Vous interpellez les personnes les plus proches. « Vous avez vu, non ? » Une réponse arrive sans que la marche s'arrête : « J'ai rien vu. » Les autres continuent aussi leur chemin."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Nobody wants to become part of the argument. The people who saw it suddenly remember somewhere else they need to be.",
+        "after": "You call to the nearest people. \"You saw it, didn't you?\" An answer comes without anyone slowing down: \"Didn't see a thing.\" The others keep walking too."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Nadie quiere formar parte de la discusión. Quienes lo vieron recuerdan de pronto que tienen algo urgente que hacer en otra parte.",
+        "after": "Llamas a quienes tienes más cerca. «Lo habéis visto, ¿no?» Llega una respuesta sin que se detenga el paso: «No he visto nada.» El resto también sigue su camino."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Senki sem akar belekeveredni. Akik látták az esetet, hirtelen mind emlékeznek valami sürgős dolgukra máshol.",
+        "after": "Megszólítod a legközelebb állókat. „Láttátok, nem?” Megállás nélkül jön a válasz: „Semmit sem láttam.” A többiek is továbbmennek."
+      }
+    },
+    "barracks.daily.bucket.result.cheap": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous laissez tomber la question de la faute et parlez prix. Le liquide ne valait presque rien. Même {name} n'ose plus réclamer la somme de tout à l'heure.",
+        "after": "Vous désignez l'eau grise qui s'enfonce dans la terre. « Tout ça pour ça ? » Vous reprenez le prix annoncé, à voix haute. Cette fois, {name} ramasse le seau au lieu de tendre la main."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You drop the question of blame and talk price instead. The liquid was worth next to nothing. Even {name} no longer dares ask for the sum from a moment ago.",
+        "after": "You point to the grey water soaking into the ground. \"All this over that?\" You repeat the price aloud. This time, {name} picks up the bucket instead of holding out a hand."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Dejas a un lado quién tuvo la culpa y hablas de precio. El líquido no valía casi nada. Ni siquiera {name} se atreve ya a pedir la cantidad de antes.",
+        "after": "Señalas el agua gris que se filtra en la tierra. «¿Todo esto por eso?» Repites el precio en voz alta. Esta vez, {name} recoge el cubo en lugar de tender la mano."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Félreteszed a bűnösség kérdését, és az árról kezdesz beszélni. A folyadék szinte semmit sem ért. Már {name} sem meri követelni a korábbi összeget.",
+        "after": "A földbe szivárgó szürke vízre mutatsz. „Ezért ez az egész?” Hangosan megismétled a kért árat. Erre {name} a vödröt veszi fel, nem a kezét nyújtja."
+      }
+    },
+    "barracks.daily.bucket.result.value_fail": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous contestez le prix et vous vous trompez de chiffre. {name} n'en demandait pas tant : voilà la preuve que vous cherchez à vous défiler, et la moitié de la cour hoche la tête.",
+        "after": "« Vous savez ce qu'il m'a fallu pour remplir ce seau ? » Chaque fois que vous parlez du prix, {name} revient au travail perdu. Votre estimation n'obtient qu'un geste impatient. La somme réclamée ne change pas."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You dispute the price and get the figure wrong. {name} couldn't have asked for better: there's the proof you're trying to wriggle out of it, and half the yard nods along.",
+        "after": "\"Do you know what it took me to fill that bucket?\" Whenever you discuss the price, {name} comes back to the wasted work. Your estimate gets only an impatient gesture. The amount demanded does not change."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Discutes el precio y te equivocas de cifra. {name} no podía pedir más: ahí está la prueba de que intentas escabullirte, y medio patio asiente.",
+        "after": "«¿Sabes lo que me ha costado llenar ese cubo?» Cada vez que hablas del precio, {name} vuelve al trabajo perdido. Tu cálculo solo recibe un gesto impaciente. La cantidad exigida no cambia."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Vitatod az árat, és elszámolod magad. {name} ennél jobbat nem is kívánhatott: tessék, a bizonyíték, hogy csak ki akarsz bújni alóla, és az udvar fele bólogat.",
+        "after": "„Tudod te, mennyi munka volt megtölteni azt a vödröt?” Ahányszor az árról beszélsz, {name} az elveszett munkára tér vissza. A becslésedre csak türelmetlen legyintést kapsz. A követelt összeg nem változik."
+      }
+    },
+    "barracks.daily.bucket.result.paid": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous lâchez quelques jetons. Dès que l'argent a changé de main, plus personne ne se demande qui a renversé ce seau.",
+        "after": "Vous payez. L'argent est rangé aussitôt, le seau redressé. On vous laisse passer sans vous demander une nouvelle fois ce qui s'est produit."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You hand over a few tokens. The moment the money changes hands, nobody wonders any more who knocked that bucket over.",
+        "after": "You pay. The money is put away at once and the bucket stood upright. You are allowed past without another question about what happened."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Entregas unos cuantos fichas. A nadie le importa ya quién volcó de verdad el cubo en cuanto cambia de manos el dinero.",
+        "after": "Pagas. Guardan el dinero enseguida y enderezan el cubo. Te dejan pasar sin volver a preguntarte qué ocurrió."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Odaadsz néhány zsetont. Abban a pillanatban, hogy a pénz gazdát cserél, senkit sem érdekel többé, ki borította fel azt a vödröt.",
+        "after": "Fizetsz. A pénzt rögtön elteszik, a vödröt felállítják. Elengednek anélkül, hogy még egyszer megkérdeznék, mi történt."
+      }
+    }
+  }
+}

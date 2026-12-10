@@ -1,0 +1,31 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import { versionAtLeast as atLeast, versionBetween as between } from "./version-utils.mjs";
+const versionAtLeast=(min,v)=>atLeast(v,min);
+const versionBetween=(min,max,v)=>between(v,min,max);
+const root = path.resolve(import.meta.dirname, '..');
+const ref = JSON.parse(fs.readFileSync(path.join(root, 'reference/bestiary/bestiaire-expeditions-reference.json'),'utf8'));
+const haven = JSON.parse(fs.readFileSync(path.join(root,'reference/haven/bestiary-v0.0.160/BESTIAIRE_HAVEN_160_POUR_BASTION.json'),'utf8'));
+const md = fs.readFileSync(path.join(root,'reference/bestiary/BESTIAIRE_SOUPIR_HAVEN_EXPEDITIONS.md'),'utf8');
+const historical = fs.readFileSync(path.join(root,'docs/history/notes-techniques/BESTIAIRE-TRANSVERSAL-SOUPIR-HAVEN.md'),'utf8');
+const expectedCanon = ['ronde','crocheuse','mange_douce','verrier','ignifere','voilard'];
+const canonIds = ref.canon_profiles.map(x=>x.id);
+assert.deepEqual(canonIds,expectedCanon);
+assert.equal(ref.haven_profiles_original_records.length,9);
+assert.deepEqual(ref.haven_profiles_original_records,haven.new_or_missing_entries);
+assert.deepEqual(ref.source_haven,haven.source_haven);
+const ids = [...canonIds,...ref.haven_profiles_original_records.map(x=>x.id)];
+assert.equal(ids.length,15);
+assert.equal(new Set(ids).size,15);
+for (const entry of [...ref.canon_profiles,...ref.haven_profiles_original_records]) {
+  assert.ok(md.includes('### '+entry.name), 'missing Markdown profile: '+entry.name);
+}
+assert.equal(ref.map_rule.cartography_skill,'navigation');
+assert.deepEqual(Object.values(ref.map_rule.range_hexes),[1,2,3,4,5]);
+assert.match(ref.map_rule.reveals,/outline only/);
+assert.match(md,/Fleurs de verre ne sont pas des Verriers/);
+assert.match(md,/Une case exploit/);
+assert.match(historical,/src\/reference\/bestiary\//);
+assert.ok(versionAtLeast("0.3.51",JSON.parse(fs.readFileSync(path.join(root,'version.json'),'utf8')).version));
+console.log('PASS: 15 complete names, original Haven entries unchanged, source provenance, map rule, no repeat harvest, version');

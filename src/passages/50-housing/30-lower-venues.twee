@@ -1,0 +1,78 @@
+:: BastionLowerBar
+<<nobr>>
+<section class="district-shell bastion-location-screen lower-venue-screen lower-bar-screen">
+    <h1><<print setup.t("lower.venue.bar.name")>></h1>
+    <<lowervenuepanel "bar">>
+    <<romancedateaction>>
+    <div class="passage-actions">
+        <<link setup.t("lower.venue.leave")>><<run setup.LowerDistrict.leaveVenue()>><</link>>
+    </div>
+</section>
+<</nobr>>
+
+:: BastionLowerRestaurant
+<<nobr>>
+<section class="district-shell bastion-location-screen lower-venue-screen lower-restaurant-screen">
+    <h1><<print setup.t("lower.venue.restaurant.name")>></h1>
+    <<lowervenuepanel "restaurant">>
+    <<romancedateaction>>
+    <div class="passage-actions">
+        <<link setup.t("lower.venue.leave")>><<run setup.LowerDistrict.leaveVenue()>><</link>>
+    </div>
+</section>
+<</nobr>>
+
+:: BastionLowerLender
+<<nobr>>
+<section class="district-shell bastion-location-screen lower-venue-screen lower-lender-screen">
+    <h1><<print setup.t("lower.venue.lender.name")>></h1>
+    <<lowervenuepanel "lender">>
+    <div class="passage-actions">
+        <<link setup.t("lower.venue.leave")>><<run setup.LowerDistrict.leaveVenue()>><</link>>
+    </div>
+</section>
+<</nobr>>
+
+:: BastionLowerHealer
+<<nobr>>
+<section class="district-shell bastion-location-screen lower-venue-screen lower-healer-screen">
+    <h1><<print setup.t("lower.venue.healer.name")>></h1>
+    <<lowervenuepanel "healer">>
+    <div class="passage-actions">
+        <<link setup.t("lower.venue.leave")>><<run setup.LowerDistrict.leaveVenue()>><</link>>
+    </div>
+</section>
+<</nobr>>
+
+:: BastionLowerJunkRoom
+<<nobr>>
+<section class="district-shell bastion-location-screen lower-venue-screen lower-junk-screen">
+    <h1><<print setup.t("lower.venue.junk.name")>></h1>
+    <<lowervenuepanel "junk">>
+    <div class="passage-actions">
+        <<link setup.t("lower.venue.leave")>><<run setup.LowerDistrict.leaveVenue()>><</link>>
+    </div>
+</section>
+<</nobr>>
+
+:: BastionLowerMaterialDealer
+<<nobr>>
+<section class="district-shell bastion-location-screen lower-venue-screen lower-material-dealer-screen">
+    <h1><<print setup.t("lower.venue.blackMarket.name")>></h1>
+    <<lowervenuepanel "blackMarket">>
+    <div class="passage-actions">
+        <<link setup.t("lower.venue.leave")>><<run setup.LowerDistrict.leaveVenue()>><</link>>
+    </div>
+</section>
+<</nobr>>
+
+:: BastionLowerArtStudio
+<<nobr>>
+<section class="district-shell bastion-location-screen lower-venue-screen lower-art-studio-screen">
+    <h1><<print setup.t("lower.venue.artStudio.name")>></h1>
+    <<lowervenuepanel "artStudio">>
+    <div class="passage-actions">
+        <<link setup.t("lower.venue.leave")>><<run setup.LowerDistrict.leaveVenue()>><</link>>
+    </div>
+</section>
+<</nobr>>

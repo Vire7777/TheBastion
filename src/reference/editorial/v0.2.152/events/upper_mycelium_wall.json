@@ -1,0 +1,150 @@
+{
+  "sequence": 73,
+  "id": "upper_mycelium_wall",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "upper.story.wall.inspect.lead",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.lead",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.result.neighborsWarned",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.result.repairFailed",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.result.repaired",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.result.reported",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.result.silenceDemanded",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.result.silencePaid",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 3,
+  "localized_changes": 12,
+  "notes": "Huit clés relues dans les quatre langues. Conservation exacte des cinq clés v142 : lead, silencePaid, silenceDemanded, reported et neighborsWarned. Seules les trois autres clés changent. Inspection sans jet compatible avec accès direct ou négociation ratée ; mycélium visible et étendue derrière le mur encore inconnue. Réparation ratée montre le filament qui traverse, sans gain de temps garanti. Réussite garde les gestes de réparation, pousse contenue et service réellement ajouté par US.favor ; aucune autorisation ou condamnation du Conseil inventée. Aucun salaire supplémentaire, versement, délai ni autre changement de moteur.",
+  "entries": {
+    "upper.story.wall.inspect.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "La pousse est bien réelle, mais encore limitée au plâtre fissuré et à une jointure humide. Elle pourrait rester mineure, ou annoncer quelque chose de bien pire. {owner} vous regarde évaluer le risque.",
+        "after": "La pousse visible se limite au plâtre fissuré et à une jointure humide. Ce qui se passe derrière, vous ne le voyez pas. {owner} suit votre regard. « Ça peut se réparer, non ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The growth is real, but still limited to the cracked plaster and a damp seam. It could remain minor, or it could be the beginning of something much worse. {owner} watches you measure the risk.",
+        "after": "The visible growth runs through the cracked plaster and along a damp seam. You cannot see how far it reaches behind the wall. {owner} follows your gaze. \"This can be fixed, can’t it?\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El crecimiento es real, pero todavía está limitado al yeso agrietado y a una junta húmeda. Podría seguir siendo menor o ser el comienzo de algo mucho peor. {owner} te observa mientras evalúas el riesgo.",
+        "after": "Lo que se ve del micelio se limita al yeso agrietado y a una junta húmeda. No puedes ver hasta dónde llega por detrás. {owner} sigue tu mirada. «Se puede arreglar, ¿no?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A növedék valódi, de egyelőre a repedt vakolatra és egy nedves illesztésre korlátozódik. Maradhat jelentéktelen, vagy valami sokkal rosszabb kezdete lehet. {owner} figyeli, hogyan méred fel a kockázatot.",
+        "after": "Egyelőre csak a repedt vakolaton és egy nedves illesztésnél látszik micélium. A fal mögé nem látsz be. {owner} követi a tekintetedet. „Ezt azért meg lehet javítani, nem?”"
+      }
+    },
+    "upper.story.wall.result.repairFailed": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "À deux pas, la réparation fait illusion. Puis un filament humide perce le joint neuf. Vous avez acheté du temps, pas supprimé la contamination.",
+        "after": "À deux pas, la réparation fait illusion. Puis un filament humide perce le joint neuf."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The repair looks convincing until a damp thread pushes back through the seal. You have bought time, not solved the contamination.",
+        "after": "The repair looks sound from a few steps away. Then a damp thread pushes through the fresh seal."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "La reparación parece convincente hasta que un hilo húmedo vuelve a atravesar el sellado. Has ganado tiempo, no has resuelto la contaminación.",
+        "after": "A un par de pasos, el arreglo parece aguantar. Entonces un filamento húmedo atraviesa el sellado nuevo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A javítás meggyőzőnek látszik, amíg egy nedves szál újra át nem tör a tömítésen. Időt nyertél, de a fertőzést nem oldottad meg.",
+        "after": "Pár lépésnyiről még jónak látszik a javítás. Aztán egy nedves szál áttör a friss tömítésen."
+      }
+    },
+    "upper.story.wall.result.repaired": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous grattez la jointure, retirez la matière atteinte et bourrez la fissure jusqu’à ce qu’elle cesse de respirer. Le Conseil n’approuverait probablement pas la méthode, mais la pousse ne traverse plus. {owner} n’oubliera pas qui a sauvé la pièce.",
+        "after": "Vous nettoyez la jointure, retirez la matière atteinte et rebouchez la fissure. La pousse ne traverse plus. {owner} se penche pour regarder le joint. « Merci. Je vous en dois une. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You clean the seam, cut away compromised material and seal the crack. It is not a Council-approved repair, but the growth appears contained and {owner} will remember who saved the room.",
+        "after": "You clean the seam, cut away the affected material and seal the crack. The growth appears contained. {owner} leans in to look at the seal. \"Thank you. I owe you one.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Limpias la junta, retiras el material comprometido y sellas la grieta. No es una reparación autorizada por el Consejo, pero el crecimiento parece contenido y {owner} recordará quién salvó la habitación.",
+        "after": "Limpias la junta, retiras el material afectado y sellas la grieta. El micelio parece contenido. {owner} se inclina para mirar la junta. «Gracias. Te debo una.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Kitisztítod az illesztést, eltávolítod a károsodott anyagot és lezárod a repedést. A javítás nem tanácsi engedéllyel történt, de a növedék visszaszorulni látszik, és {owner} emlékezni fog arra, ki mentette meg a szobát.",
+        "after": "Kitisztítod az illesztést, eltávolítod a fertőzött anyagot, és lezárod a repedést. Úgy látszik, sikerült megállítani a micéliumot. {owner} közelebb hajol, hogy megnézze a tömítést. „Köszönöm. Jövök neked eggyel.”"
+      }
+    }
+  }
+}

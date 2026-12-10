@@ -1,0 +1,9 @@
+{
+  "protocol": "SOUPIR_BENCHMARK_STANDARD_V6_2026-11-11",
+  "files": {
+    "METHOD-v6.md": "d236221f94f77ecbb41cb07f0322ccd65e6a88b108a7fdb3298d4e1aa30e71e6",
+    "career-bot-v6.mjs": "c013fe5c064f67407a91200f44f69a90724237a8979b9f829880effc5f5dff44",
+    "matrix-v6.mjs": "6280f125cd85e40ad1e9f8efd6d662beb6bb95d650767f35e6306abf59bc3ebf",
+    "run-matrix-v6.sh": "be7f003b9e6c05d4c17439adc7cd6132fa7dafe4b829b2e08ae9a86f4aa5621e"
+  }
+}

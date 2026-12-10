@@ -1,0 +1,316 @@
+/* v0.3.75 - faithful implementation of the approved forge mockup.
+   One narrative column, decorative icon plates, copper actions, real scenery.
+   Do not alter the validated Inventory/Record/Chronicle/People geometry. */
+:root {
+  --refit-copper: #dbab79;
+  --refit-heading: #e6b987;
+  --refit-border: #8a6748;
+  --refit-panel: linear-gradient(115deg,rgba(23,22,20,.96),rgba(12,13,13,.96));
+  --refit-arrow: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012h14m-6-6%206%206-6%206%22%2F%3E%3C%2Fsvg%3E");
+  --refit-work: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m4%2020%209-9m-3-7%204%204%204-4%203%203-4%204%203%203-3%203-3-3-9%209M3%205l4-2%204%204-4%204-4-4z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-anvil: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22currentColor%22%20stroke%3D%22none%22%20d%3D%22M2%205h20l-5%205h-3l-1%204h3v3h3v3H5v-3h3v-3h3l-2-4H6z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-gear: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22%2F%3E%3Cpath%20d%3D%22M10%203h4l.6%203%202%20.9%202.6-1.6%202%203.4-2.2%202.1v2.4l2.2%202.1-2%203.4-2.6-1.6-2%20.9-.6%203h-4l-.6-3-2-.9-2.6%201.6-2-3.4%202.2-2.1v-2.4L2.8%208.7l2-3.4%202.6%201.6%202-.9z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-box: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m3%207%209-4%209%204v11l-9%204-9-4zM3%207l9%204%209-4M12%2011v11M7.5%205l9%204v5%22%2F%3E%3C%2Fsvg%3E");
+  --refit-materials: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%203h8l2%205H6zM4%2010h7l2%205H2zm9%200h7l2%205h-7zM3%2017h8l1%205H1zm10%200h8l2%205H12z%22%20fill%3D%22currentColor%22%20stroke%3D%22none%22%2F%3E%3C%2Fsvg%3E");
+  --refit-search: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2210.5%22%20cy%3D%2210.5%22%20r%3D%226.5%22%2F%3E%3Cpath%20d%3D%22m16%2016%206%206%22%2F%3E%3C%2Fsvg%3E");
+  --refit-eye: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M2%2012s4-7%2010-7%2010%207%2010%207-4%207-10%207S2%2012%202%2012z%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22%2F%3E%3C%2Fsvg%3E");
+  --refit-clipboard: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%225%22%20y%3D%224%22%20width%3D%2214%22%20height%3D%2218%22%20rx%3D%221%22%2F%3E%3Cpath%20d%3D%22M9%202h6v4H9zM8%2010h8m-8%204h8m-8%204h5%22%2F%3E%3C%2Fsvg%3E");
+  --refit-book: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%205C8%202%204%203%202%204v15c4-1%207%200%2010%202%203-2%206-3%2010-2V4c-4-1-7-1-10%201zM12%205v16%22%2F%3E%3C%2Fsvg%3E");
+  --refit-factory: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22currentColor%22%20stroke%3D%22none%22%20d%3D%22M2%2011l6-4v5l6-5v5h2V3h4l2%2019H2z%22%2F%3E%3Cpath%20stroke%3D%22%2321170e%22%20d%3D%22M6%2017v2m5-2v2m5-2v2%22%2F%3E%3C%2Fsvg%3E");
+  --refit-recycle: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m9%204%203-2%204%206m-1-4%201%204-4%201M20%2011l2%204-4%206h-6m4-3-4%203%204%202M8%2021H4l-2-5%204-7m-4%201%204-1%201%204%22%2F%3E%3C%2Fsvg%3E");
+  --refit-handshake: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m2%208%204-4%205%202%203-2%208%205-3%206-5%205-3-1-6-5zm9-2-4%205%203%202%204-3%205%205M6%2015l3-3m0%206%203-3m0%205%203-3%22%2F%3E%3C%2Fsvg%3E");
+  --refit-bag: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%205V3h8v2M5%208a3%203%200%200%201%203-3h8a3%203%200%200%201%203%203v12H5zM8%2012h8v6H8zM5%2010H3v8h2m14-8h2v8h-2%22%2F%3E%3C%2Fsvg%3E");
+  --refit-person: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%226%22%20r%3D%224%22%20fill%3D%22currentColor%22%20stroke%3D%22none%22%2F%3E%3Cpath%20fill%3D%22currentColor%22%20stroke%3D%22none%22%20d%3D%22M3%2022v-4a9%209%200%200%201%2018%200v4z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-people: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%226%22%20r%3D%223.5%22%20fill%3D%22currentColor%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%224%22%20cy%3D%228%22%20r%3D%222.6%22%20fill%3D%22currentColor%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%228%22%20r%3D%222.6%22%20fill%3D%22currentColor%22%20stroke%3D%22none%22%2F%3E%3Cpath%20fill%3D%22currentColor%22%20stroke%3D%22none%22%20d%3D%22M6%2022v-5a6%206%200%200%201%2012%200v5zM0%2019v-5a4%204%200%200%201%206-3l-2%207zM24%2019v-5a4%204%200%200%200-6-3l2%207z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-calendar: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%225%22%20width%3D%2218%22%20height%3D%2217%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M7%202v6m10-6v6M3%2010h18M7%2014h1m4%200h1m4%200h1M7%2018h1m4%200h1m4%200h1%22%2F%3E%3C%2Fsvg%3E");
+  --refit-clock: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22%2F%3E%3Cpath%20d%3D%22M12%206v6l4%202%22%2F%3E%3C%2Fsvg%3E");
+  --refit-cloud: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22currentColor%22%20stroke%3D%22none%22%20d%3D%22M5%2019a5%205%200%201%201%201-10%207%207%200%200%201%2013%203%204%204%200%200%201%200%208z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-water: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22currentColor%22%20stroke%3D%22none%22%20d%3D%22M12%202c2%205%208%209%208%2014a8%208%200%201%201-16%200c0-5%206-9%208-14z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-food: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%202v7m3-7v7m3-7v7M4%206v3a3%203%200%200%200%206%200V6M7%2012v10m12-20c-4%203-5%206-5%2010h5m0-10v20%22%2F%3E%3C%2Fsvg%3E");
+  --refit-bed: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M2%204v18m20-5v5M2%2017h20v-6a3%203%200%200%200-3-3H9v9M2%209h6%22%2F%3E%3C%2Fsvg%3E");
+  --refit-bolt: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22currentColor%22%20stroke%3D%22none%22%20d%3D%22m13%201-9%2013h7l-2%209%2011-14h-8z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-heart: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22currentColor%22%20stroke%3D%22none%22%20d%3D%22M12%2022%203%2013C-3%205%207-1%2012%206%2017-1%2027%205%2021%2013z%22%2F%3E%3Cpath%20stroke%3D%22%2321170e%22%20d%3D%22M3%2012h5l2-4%203%208%202-4h6%22%2F%3E%3C%2Fsvg%3E");
+  --refit-hourglass: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%202h14M5%2022h14M7%202v4l5%206-5%206v4m10-20v4l-5%206%205%206v4%22%2F%3E%3C%2Fsvg%3E");
+  --refit-map: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22currentColor%22%20stroke%3D%22none%22%20d%3D%22m1%204%207-3v20l-7%203zm9-3%205%203v19l-5-3zm7%203%206-3v20l-6%203z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-home: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M2%2010%2012%202l10%208M5%209v13h14V9M10%2022v-8h4v8%22%2F%3E%3C%2Fsvg%3E");
+  --refit-shield: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%202%203%206v6c0%205%205%209%209%2011%204-2%209-6%209-11V6zM8%2012l3%203%205-6%22%2F%3E%3C%2Fsvg%3E");
+  --refit-cross: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22currentColor%22%20stroke%3D%22none%22%20d%3D%22M9%202h6v7h7v6h-7v7H9v-7H2V9h7z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-coins: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2210%22%20cy%3D%225%22%20rx%3D%227%22%20ry%3D%223%22%2F%3E%3Cpath%20d%3D%22M3%205v5c0%204%2014%204%2014%200V5M3%2010v5c0%204%2014%204%2014%200v-3m-7%206c1%204%2012%204%2012%200v-6m-5-3c3%200%205%201%205%203s-2%203-5%203%22%2F%3E%3C%2Fsvg%3E");
+  --refit-market: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2010%205%203h14l2%207M3%2010v11h18V10M2%2010h20M6%2010v3m6-3v3m6-3v3M7%2021v-6h10v6%22%2F%3E%3C%2Fsvg%3E");
+  --refit-dice: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%223%22%2F%3E%3Cpath%20stroke-width%3D%223%22%20d%3D%22M8%208h.1m8%200h.1m-4%204h.1m-4%204h.1m8%200h.1%22%2F%3E%3C%2Fsvg%3E");
+  --refit-leaf: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%202C7%203%201%208%204%2017c7%205%2015%201%2017-15zM3%2022%2016%208%22%2F%3E%3C%2Fsvg%3E");
+  --refit-bug: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2212%22%20cy%3D%2213%22%20rx%3D%225%22%20ry%3D%228%22%2F%3E%3Cpath%20d%3D%22m9%205-3-3m9%203%203-3M7%209%202%206m5%207H1m6%204-5%204m15-12%205-3m-5%207h6m-6%204%205%204M12%206v15%22%2F%3E%3C%2Fsvg%3E");
+  --refit-cup: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%204h15v9c0%205-3%207-7.5%207S3%2018%203%2013zm15%203h2a3%203%200%200%201%200%206h-2M2%2022h20%22%2F%3E%3C%2Fsvg%3E");
+  --refit-council: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m2%207%2010-5%2010%205zM4%2010h16M6%2010v10m6-10v10m6-10v10M2%2022h20%22%2F%3E%3C%2Fsvg%3E");
+  --refit-flag: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2022V2m0%201h14l-3%205%203%205H5%22%2F%3E%3C%2Fsvg%3E");
+  --refit-compass: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2210%22%2F%3E%3Cpath%20d%3D%22m16%207-2%207-6%203%202-7z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-warning: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m12%202%2011%2019H1zM12%208v6m0%203v1%22%2F%3E%3C%2Fsvg%3E");
+  --refit-chat: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%203h18v14H10l-6%205v-5H3zM7%208h10M7%2012h7%22%2F%3E%3C%2Fsvg%3E");
+  --refit-pen: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m3%2017%2013-13%204%204L7%2021l-5%201zM13%207l4%204%22%2F%3E%3C%2Fsvg%3E");
+  --refit-save: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%202h15l4%204v16H2V2zm3%200v7h11V2M6%2022V14h12v8%22%2F%3E%3C%2Fsvg%3E");
+  --refit-lock: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%224%22%20y%3D%2210%22%20width%3D%2216%22%20height%3D%2212%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M7%2010V7a5%205%200%200%201%2010%200v3m-5%205v3%22%2F%3E%3C%2Fsvg%3E");
+  --refit-star: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m12%202%203%207%208%201-6%205%202%208-7-4-7%204%202-8-6-5%208-1z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-restart: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%208a9%209%200%201%201-1%209M4%202v7h7%22%2F%3E%3C%2Fsvg%3E");
+}
+[data-ui-icon="arrow"] { --refit-icon: var(--refit-arrow); }
+[data-ui-icon="work"] { --refit-icon: var(--refit-work); }
+[data-ui-icon="anvil"] { --refit-icon: var(--refit-anvil); }
+[data-ui-icon="gear"] { --refit-icon: var(--refit-gear); }
+[data-ui-icon="box"] { --refit-icon: var(--refit-box); }
+[data-ui-icon="materials"] { --refit-icon: var(--refit-materials); }
+[data-ui-icon="search"] { --refit-icon: var(--refit-search); }
+[data-ui-icon="eye"] { --refit-icon: var(--refit-eye); }
+[data-ui-icon="clipboard"] { --refit-icon: var(--refit-clipboard); }
+[data-ui-icon="book"] { --refit-icon: var(--refit-book); }
+[data-ui-icon="factory"] { --refit-icon: var(--refit-factory); }
+[data-ui-icon="recycle"] { --refit-icon: var(--refit-recycle); }
+[data-ui-icon="handshake"] { --refit-icon: var(--refit-handshake); }
+[data-ui-icon="bag"] { --refit-icon: var(--refit-bag); }
+[data-ui-icon="person"] { --refit-icon: var(--refit-person); }
+[data-ui-icon="people"] { --refit-icon: var(--refit-people); }
+[data-ui-icon="calendar"] { --refit-icon: var(--refit-calendar); }
+[data-ui-icon="clock"] { --refit-icon: var(--refit-clock); }
+[data-ui-icon="cloud"] { --refit-icon: var(--refit-cloud); }
+[data-ui-icon="water"] { --refit-icon: var(--refit-water); }
+[data-ui-icon="food"] { --refit-icon: var(--refit-food); }
+[data-ui-icon="bed"] { --refit-icon: var(--refit-bed); }
+[data-ui-icon="bolt"] { --refit-icon: var(--refit-bolt); }
+[data-ui-icon="heart"] { --refit-icon: var(--refit-heart); }
+[data-ui-icon="hourglass"] { --refit-icon: var(--refit-hourglass); }
+[data-ui-icon="map"] { --refit-icon: var(--refit-map); }
+[data-ui-icon="home"] { --refit-icon: var(--refit-home); }
+[data-ui-icon="shield"] { --refit-icon: var(--refit-shield); }
+[data-ui-icon="cross"] { --refit-icon: var(--refit-cross); }
+[data-ui-icon="coins"] { --refit-icon: var(--refit-coins); }
+[data-ui-icon="market"] { --refit-icon: var(--refit-market); }
+[data-ui-icon="dice"] { --refit-icon: var(--refit-dice); }
+[data-ui-icon="leaf"] { --refit-icon: var(--refit-leaf); }
+[data-ui-icon="bug"] { --refit-icon: var(--refit-bug); }
+[data-ui-icon="cup"] { --refit-icon: var(--refit-cup); }
+[data-ui-icon="council"] { --refit-icon: var(--refit-council); }
+[data-ui-icon="flag"] { --refit-icon: var(--refit-flag); }
+[data-ui-icon="compass"] { --refit-icon: var(--refit-compass); }
+[data-ui-icon="warning"] { --refit-icon: var(--refit-warning); }
+[data-ui-icon="chat"] { --refit-icon: var(--refit-chat); }
+[data-ui-icon="pen"] { --refit-icon: var(--refit-pen); }
+[data-ui-icon="save"] { --refit-icon: var(--refit-save); }
+[data-ui-icon="lock"] { --refit-icon: var(--refit-lock); }
+[data-ui-icon="star"] { --refit-icon: var(--refit-star); }
+[data-ui-icon="restart"] { --refit-icon: var(--refit-restart); }
+
+/* Scene and main title: retain the original narrative and leave scenery visible. */
+body.scene-background:has(.district-shell.bastion-location-screen)::after {
+    background: linear-gradient(90deg,rgba(0,0,0,.24),rgba(0,0,0,.10) 40%,rgba(0,0,0,.18) 72%,rgba(0,0,0,.27));
+}
+#passages:has(.district-shell.bastion-location-screen) { max-width: 1280px; }
+#story:has(.district-shell.bastion-location-screen) { margin-top:.5rem; }
+.district-shell.bastion-location-screen {
+    width: 100%; max-width: 1240px; box-sizing: border-box;
+    --refit-icon: var(--refit-compass);
+}
+.district-shell.workshops-screen { --refit-icon: var(--refit-work); }
+.district-shell.central-square-screen { --refit-icon: var(--refit-market); }
+.district-shell.mycelium-works-screen { --refit-icon: var(--refit-leaf); }
+.district-shell:is(.insect-works-screen,.insect-fight-pit-screen) { --refit-icon: var(--refit-bug); }
+.district-shell.warehouses-screen { --refit-icon: var(--refit-box); }
+.district-shell:is(.communal-restaurant-screen,.lower-restaurant-screen) { --refit-icon: var(--refit-food); }
+.district-shell.lower-bar-screen { --refit-icon: var(--refit-cup); }
+.district-shell:is(.lower-district-screen,.upper-district-screen,.housing-home-screen) { --refit-icon: var(--refit-home); }
+.district-shell:is(.infirmary-screen,.lower-healer-screen) { --refit-icon: var(--refit-cross); }
+.district-shell:is(.council-house-screen,.council-office-screen) { --refit-icon: var(--refit-council); }
+.district-shell:is(.assembly-house-screen,.assembly-cell-screen) { --refit-icon: var(--refit-people); }
+.district-shell.expedition-yard-screen { --refit-icon: var(--refit-compass); }
+.district-shell.entrance-barracks-screen { --refit-icon: var(--refit-shield); }
+.district-shell.boss-residence-screen { --refit-icon: var(--refit-flag); }
+.district-shell.upper-gaming-screen { --refit-icon: var(--refit-dice); }
+.district-shell.lower-art-studio-screen { --refit-icon: var(--refit-pen); }
+.district-shell.lower-lender-screen { --refit-icon: var(--refit-coins); }
+.district-shell:is(.lower-material-dealer-screen,.lower-junk-screen) { --refit-icon: var(--refit-materials); }
+.district-shell.bastion-location-screen > h1 {
+    display:flex; align-items:center; gap: .9rem; margin:0 0 1.05rem;
+    color:var(--refit-heading); font-size:clamp(1.45rem,2.4vw,2.5rem); line-height:1.15;
+    letter-spacing:.055em; text-shadow:0 2px 6px #000; overflow-wrap:anywhere;
+}
+.district-shell.bastion-location-screen > h1::before {
+    content:""; flex:0 0 4rem; width:4rem; height:3.85rem;
+    background:var(--refit-icon) center/2.5rem 2.5rem no-repeat, linear-gradient(150deg,#30251d,#151413);
+    border:1px solid var(--refit-border); border-radius:6px; box-sizing:border-box;
+    box-shadow:inset 0 0 10px #d5a27018,0 3px 12px #0009;
+}
+.district-shell.bastion-location-screen > h1::after {
+    content:""; min-width:1.8rem; flex:1 1 8rem; height:1px;
+    background:linear-gradient(90deg,#d9a775,#b28356 75%,#9f704322);
+}
+.district-shell.bastion-location-screen > .story-text-block:first-of-type {
+    box-sizing:border-box; margin-bottom: .95rem; padding:.7rem 1rem;
+    border-left:2px solid #aa7e52; border-radius:2px; background:rgba(12,12,11,.70);
+    color:#e1dcd3; line-height:1.55; gap:.55rem;
+}
+.district-shell .district-panel,.district-shell .central-square-panel {
+    grid-template-columns:minmax(0,1fr); align-items:stretch; gap:.85rem; margin-top:.85rem; min-width:0;
+}
+/* The main stack follows the mockup: icons in a gutter, never a two-column dashboard. */
+@media (min-width:1150px) {
+    .district-shell:not(.survival-death-screen) > :is(.district-panel,.central-square-panel,.boss-residence-panel),
+    .district-shell > .story-text-block:first-of-type {
+        margin-left:clamp(5rem,24%,18.5rem); margin-right:clamp(0rem,5%,4rem); max-width:100%;
+    }
+}
+.district-shell .central-summary {
+    border:1px solid #75583d; border-radius:4px; background:var(--refit-panel);
+    padding:.55rem .85rem; gap:.4rem 1.1rem; box-shadow:0 3px 12px #0005;
+}
+.district-shell .central-info-label {color:#bfb5a7; font-size:.78rem;}
+.district-shell .central-info-row strong {color:#e6d2b7; overflow-wrap:anywhere;}
+.district-shell .central-info-row {min-width:0;}
+:is(.district-shell,.soupir-modal) :is(.district-actions,.central-action-group) {
+    box-sizing:border-box; min-width:0; padding:.85rem 1rem;
+    background:var(--refit-panel); border:1px solid var(--refit-border); border-radius:5px;
+    box-shadow:0 4px 14px #0005,inset 0 1px 0 #e6bc8610;
+}
+.district-shell .district-panel > :is(.district-actions,.central-action-group),
+.district-shell .boss-residence-panel > :is(.district-actions,.central-action-group) {
+    position:relative; --section-icon:var(--refit-icon,var(--refit-work));
+}
+.district-shell .district-panel > :is(.district-actions,.central-action-group):not([data-ui-icon]),
+.district-shell .boss-residence-panel > :is(.district-actions,.central-action-group):not([data-ui-icon]) { --section-icon:var(--refit-work); }
+.district-shell .district-panel > .art123-scavenge { --section-icon:var(--refit-recycle)!important; }
+.district-shell .district-panel > .housing-action-group { --section-icon:var(--refit-home); }
+.district-shell .district-panel > .art107-workshop { --section-icon:var(--refit-pen); }
+.district-shell .district-panel > :is(.story-object-ground,.inventory-pickup-group) { --section-icon:var(--refit-search); }
+.district-shell .district-panel > .insect-pit-shop079 { --section-icon:var(--refit-market); }
+.district-shell :is(.district-actions,.central-action-group) > h2 {
+    margin:0 0 .45rem; color:var(--refit-heading); font-size:clamp(1.05rem,1.45vw,1.5rem);
+    letter-spacing:.055em; line-height:1.25; overflow-wrap:anywhere;
+}
+@media (min-width:1150px) {
+    .district-shell.bastion-location-screen > h1 { position:sticky; top:0; z-index:3; padding:.45rem 0; background:linear-gradient(90deg,rgba(8,8,7,.97),rgba(8,8,7,.92) 80%,rgba(8,8,7,.80)); }
+    .district-shell .district-panel > :is(.district-actions,.central-action-group)::before,
+    .district-shell .boss-residence-panel > :is(.district-actions,.central-action-group)::before {
+        content:""; position:absolute; box-sizing:border-box; left:-5rem; top:0;
+        width:4.6rem; height:4.25rem; border:1px solid var(--refit-border); border-radius:6px;
+        background:var(--section-icon) center/2.75rem 2.75rem no-repeat,linear-gradient(150deg,#30251d,#171614);
+        box-shadow:inset 0 0 12px #e9ae7420,0 4px 14px #0006; pointer-events:none;
+    }
+}
+@media (max-width:1149px) {
+    .district-shell :is(.district-actions,.central-action-group) > h2::before {
+        content:""; display:inline-block; width:1.55rem; height:1.55rem; vertical-align:-.35rem;
+        margin-right:.5rem; background:var(--refit-icon,var(--refit-work)) center/contain no-repeat;
+    }
+}
+.district-shell :is(.district-actions,.central-action-group) > p {
+    color:#e0dcd5; font-size:1rem; line-height:1.4; margin:0 0 .65rem;
+}
+.district-shell .district-action-note {color:#c5b8a7;}
+/* The original DOM and listeners stay intact; icons are CSS decoration only. */
+:is(.district-shell,.soupir-modal) .central-action {
+    box-sizing:border-box; max-width:100%; min-width:0; min-height:2.55rem;
+    padding:.48rem .78rem; color:#e7bb8d; font-weight:550; font-size:.96rem; line-height:1.25;
+    background:linear-gradient(130deg,#34291e,#201b16 68%,#1c1916); border:1px solid #916741;
+    border-radius:4px; white-space:normal; overflow-wrap:anywhere; box-shadow:inset 0 1px 0 #e6b27812;
+}
+:is(.district-shell,.soupir-modal) .central-action[data-ui-icon]::before {
+    content:""; display:inline-block; width:1.65rem; height:1.65rem; vertical-align:-.37rem;
+    margin-right:.65rem; background:var(--refit-icon,var(--refit-arrow)) center/contain no-repeat;
+}
+:is(.district-shell,.soupir-modal) .central-action:hover:not(:disabled),
+:is(.district-shell,.soupir-modal) .central-action.is-highlighted:not(:disabled) {
+    background:linear-gradient(130deg,#63482c,#32261d); color:#fff0d9; border-color:#d6a26b;
+}
+:is(.district-shell,.soupir-modal) .central-action.is-dangerous:not(:disabled) {
+    background:linear-gradient(130deg,#482b24,#271b18); border-color:#ab6556; color:#f0bbac;
+}
+:is(.district-shell,.soupir-modal) .central-action:disabled {
+    background:#252320; border-color:#514b43; color:#989187; opacity:.72; box-shadow:none;
+}
+.central-action:disabled::before {filter:grayscale(1);opacity:.6;}
+:is(.district-shell,.soupir-modal) .central-action:focus-visible {outline:2px solid #e3b27e;outline-offset:2px;}
+.district-shell .central-action-list,.district-shell .central-inline-actions {
+    display:flex; flex-wrap:wrap; align-items:center; gap:.5rem .85rem; min-width:0;
+}
+.district-shell .central-action-list > .action-disabled-reason { flex:1 0 100%; margin:0; }
+.district-shell :is(.district-result,.central-result,.district-warning) {
+    border-radius:4px; background:rgba(29,25,20,.95); color:#e4d7c6;
+}
+.district-shell .passage-actions {gap:.6rem;}
+.district-shell .passage-actions a {padding:.52rem .9rem;background:#231d18;border:1px solid #936e4a;border-radius:4px;}
+.district-shell .passage-actions a:hover {background:#45301f;}
+/* Matching side navigation and survival gauges, while keeping the existing order,
+   the conditional buttons, native menu and scroll/stow behavior. */
+#ui-bar {background:linear-gradient(140deg,#2c2823,#191816 55%,#161615);border-right:1px solid #795b41;}
+#ui-bar-body {scrollbar-width:thin;scrollbar-color:#7a624b #201d19;}
+#story-title {padding-top:.9rem;}
+#story-title::before {color:#f1e7d8;}
+.sidebar-bastion-name {border-top:1px solid #795b41;margin:.15rem .9rem .8rem;padding:.6rem 0 0;}
+.sidebar-game-status {border:1px solid #795b41;background:linear-gradient(145deg,#27211b,#151514);border-radius:4px;text-align:left;padding:.65rem .75rem;}
+.sidebar-game-status :is(.sidebar-day,.sidebar-time,.bastion-weather-status) {display:flex;align-items:center;gap:.7rem;}
+.sidebar-game-status .sidebar-day {font-family:inherit;color:#e8dfd3;font-size:.86rem;}
+.sidebar-game-status .sidebar-time {color:#dc9a63;font-size:1.2rem;}
+.sidebar-game-status .bastion-weather-status {border:0;padding:0;margin:.45rem 0 0;font-size:.78rem;color:#ddd2c2;}
+.sidebar-game-status .sidebar-day::before {--refit-icon:var(--refit-calendar);}
+.sidebar-game-status .sidebar-time::before {--refit-icon:var(--refit-clock);}
+.sidebar-game-status .bastion-weather-status::before {--refit-icon:var(--refit-cloud);}
+.sidebar-game-status :is(.sidebar-day,.sidebar-time,.bastion-weather-status)::before {
+    content:"";display:block;width:1.35rem;height:1.35rem;flex:0 0 1.35rem;background:var(--refit-icon) center/contain no-repeat;
+}
+.sidebar-survival-status {background:rgba(10,11,11,.77);border:1px solid #4d4034;border-radius:4px;gap:.43rem;padding:.65rem .6rem;}
+.sidebar-survival-status .sidebar-need {position:relative;padding-left:1.75rem;min-width:0;}
+.sidebar-need-thirst {--refit-icon:var(--refit-water);}.sidebar-need-hunger {--refit-icon:var(--refit-food);}
+.sidebar-need-fatigue {--refit-icon:var(--refit-bed);}.sidebar-need-stress {--refit-icon:var(--refit-bolt);}
+.sidebar-survival-status .sidebar-need::before,.sidebar-health-status::before {
+    content:"";position:absolute;left:0;top:.1rem;width:1.28rem;height:1.28rem;background:var(--refit-icon) center/contain no-repeat;opacity:.86;
+}
+.sidebar-need-state {white-space:normal;overflow:visible;text-overflow:clip;line-height:1.15;}
+.sidebar-need-heading {gap:.25rem;}
+.sidebar-survival-status .sidebar-need-track {border:0;border-radius:2px;height:.38rem;background:#37332d;}
+.sidebar-health-status {position:relative;padding-left:1.75rem;--refit-icon:var(--refit-heart);}
+.sidebar-health-status::before {top:.4rem;}
+.sidebar-game-links {gap:.32rem;}
+.sidebar-game-links button {
+    display:flex;align-items:center;justify-content:flex-start;gap:.75rem;min-height:2.25rem;
+    color:#ebddcb;border:1px solid #806044;border-radius:4px;
+    background:linear-gradient(125deg,#33291f,#211d18 65%,#211e19);text-align:left;
+    padding:.37rem .65rem;font-size:.79rem;letter-spacing:.045em;
+}
+.sidebar-game-links button[data-ui-icon]::before {
+    content:"";flex:0 0 1.45rem;height:1.45rem;background:var(--refit-icon) center/contain no-repeat;
+}
+.sidebar-game-links button:hover {background:linear-gradient(125deg,#58402b,#2d2219);border-color:#c6996c;}
+.sidebar-game-links .sidebar-map-button {margin-top:0;}
+#menu {padding:.2rem .75rem 0;}
+@media (max-width:900px) { #menu {padding-bottom:2rem;} }
+#menu ul {border:0;}
+#menu li {border:0;margin-bottom:.3rem;}
+#menu li a {border:1px solid #72553d;border-radius:4px;display:block;text-align:left;background:linear-gradient(125deg,#30271f,#201b17);color:#e7d6c1;padding:.42rem .65rem;font-size:.78rem;letter-spacing:.045em;}
+#menu li a:hover {background:#493421;}
+#menu-item-saves {--refit-icon:var(--refit-save);}#menu-item-settings {--refit-icon:var(--refit-gear);}
+#menu-item-restart {--refit-icon:var(--refit-restart);}#menu-item-achievements {--refit-icon:var(--refit-star);}
+#menu-item-library {--refit-icon:var(--refit-book);}
+#menu li:is(#menu-item-saves,#menu-item-settings,#menu-item-restart,#menu-item-achievements,#menu-item-library) a::before {
+    content:"";display:inline-block;width:1.25rem;height:1.25rem;vertical-align:-.28rem;margin-right:.65rem;
+    -webkit-mask-image:none;mask-image:none;background:var(--refit-icon) center/contain no-repeat;
+}
+/* Modals: shared copper heading and card surfaces, no global size change.
+   Specialised map, journal, inventory, record and encounter layouts remain intact. */
+.soupir-modal {border-radius:4px;border-color:#94704f;}
+.soupir-modal > .soupir-modal-header {background:linear-gradient(105deg,#513521,#2b241d 65%,#191918);border-bottom-color:#896347;}
+.soupir-modal > .soupir-modal-header h2 {color:#ead3b7;}
+.soupir-modal > .soupir-modal-content {scrollbar-color:#806349 #191918;}
+.soupir-modal :is(.central-market-card,.central-career-card,.central-notice-card,.workshop-service-card,.workshop-order-status,.restaurant-job-card,.warehouse-job-card,.warehouse-stock-card,.work-person-card,.insect-fighter-card,.lower-venue-offer-card,.lower-venue-person-card,.expedition-relic-card) {
+    border:1px solid #6c513b;border-radius:4px;background:linear-gradient(135deg,#24221e,#151615);min-width:0;
+}
+@media (max-width:760px) {
+    .district-shell.bastion-location-screen > h1 {gap:.55rem;}
+    .district-shell.bastion-location-screen > h1::before {width:2.8rem;height:2.8rem;flex-basis:2.8rem;background-size:1.8rem 1.8rem,auto;}
+    .district-shell.bastion-location-screen > h1::after {display:none;}
+    .district-shell :is(.district-actions,.central-action-group) {padding:.7rem;}
+    .district-shell .central-action-list > .central-action {flex:1 1 12rem;text-align:left;}
+    .district-shell .central-action-list,.district-shell .central-inline-actions {gap:.45rem;}
+    .district-shell .central-action {font-size:.87rem;}
+}
+@media (max-width:420px) {
+    .district-shell.bastion-location-screen > h1 {font-size:1.32rem;}
+    .district-shell .central-action-list > .central-action {flex-basis:100%;}
+}
+

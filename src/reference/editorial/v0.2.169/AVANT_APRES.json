@@ -1,0 +1,869 @@
+{
+  "version": "0.2.169",
+  "base": "0.2.168",
+  "completed": [
+    "long_barracks_prisoner",
+    "investigation_case_aftermath",
+    "expedition_secret_relic_peddler",
+    "lower_extortion"
+  ],
+  "changes": {
+    "fr": {
+      "long.prisoner.lead": {
+        "before": "À la Caserne, on vous confie un interrogatoire. {prisoner} garde les mains posées sur la table. « Je sais où est la nourriture. Mais je veux une part pour {sister}, avant que vos gens emportent tout. Quelqu’un de ma famille compte sur moi. » Les mains se serrent l’une contre l’autre. « Alors, vous me le promettez ou pas ? »",
+        "after": "À la Caserne, on vous confie l'interrogatoire de {prisoner}. La chaise grince chaque fois que la personne en face de vous change de position. Sur la table, un bol d'eau est resté intact.\n\n— Les sacs ? Oui, je sais où ils sont. Je l'ai déjà dit au garde. Il a répondu « on verra ». Ça veut dire non, chez vous, « on verra » ?\n— Tu demandes quoi, exactement ?\n— Une part pour {sister}. Pas pour moi. Pour cette personne.\n\nUne main rapproche le bol, puis le repousse.\n\n— Vous allez tout prendre. Je les connais, vos inventaires : une fois les sacs derrière votre porte, on ne voit plus rien. Moi, je veux que quelqu'un reçoive quelque chose avant. Et je veux vous entendre le promettre.\n\nAu bout du couloir, quelqu'un réclame une clé. On attend que le bruit passe, sans vous quitter des yeux.\n\n— Tu peux me dire non. Mais alors arrêtez de me demander l'adresse."
+      },
+      "long.prisoner.result.resisted": {
+        "before": "« Vous voulez l'adresse. Moi, je veux une promesse. » {prisoner} se tait. Sans accord, vous ne récupérez ni emplacement ni nourriture.",
+        "after": "— Tu pourrais au moins me dire où regarder.\n— Et vous pourriez me dire oui.\n\n{prisoner} se penche vers le bol, le regarde longtemps, puis pousse la chaise avec les genoux.\n\n— Tu vois ? On vient de perdre une demi-heure à répéter deux phrases. Tu voulais une adresse, je voulais une promesse. On n'a rien.\n\nL'interrogatoire se termine sans emplacement ni nourriture récupérée."
+      },
+      "long.prisoner.result.threat_failed": {
+        "before": "{prisoner} ne baisse pas les yeux. « Faites donc. D’autres m’en veulent déjà. » La menace ne vous rapporte aucun emplacement.",
+        "after": "La menace ne fait pas parler {prisoner}. Au contraire, un rire nerveux échappe à la personne assise en face de vous.\n\n— Vous pensez que ça va être la première fois qu'on me cogne pour de la nourriture ?\n\nVous insistez. Le rire disparaît.\n\n— Je ne vous donnerai pas une adresse pour que la personne qui attend cette nourriture regarde ensuite les sacs passer. Vous pouvez appeler qui vous voulez.\n\nVous quittez la pièce sans connaître la cache. La menace, elle, n'aura pas été oubliée."
+      },
+      "long.prisoner.result.closed": {
+        "before": "Vous mettez fin à l’interrogatoire. La porte se referme sans qu’on vous ait donné d’adresse. Vous repartez avec vos questions.",
+        "after": "Vous refermez le dossier.\n\n— C'est tout ? demande la personne assise en face de vous.\n— Pour aujourd'hui.\n— Alors dites au garde de ne plus m'annoncer quelqu'un toutes les heures. Il me pose toujours les mêmes questions, mais il n'écoute jamais la réponse.\n\nDans le couloir, vous entendez déjà une autre serrure. Vous repartez sans l'adresse de la cache."
+      },
+      "long.prisoner.cache.lead": {
+        "before": "Il faut se glisser entre les caisses de rations et les sacs pour voir le fond de la cache. De quoi nourrir des dizaines de gens pendant des semaines. Cette réserve, des habitants la remplissent en prévision de la prochaine pénurie ; le vol de {prisoner} est venu s’y ajouter. {sister} compte aussi sur ces sacs.",
+        "after": "Vous devez passer de profil entre deux rangées de caisses pour atteindre le fond de la cache. Une corde lâche retient encore trois sacs ; sur l'un d'eux, une écriture effacée ressemble à une liste de noms.\n\nCe n'est pas le butin d'une seule personne. Des habitants ont mis de côté de quoi tenir pendant une pénurie. La nourriture volée par {prisoner} a rejoint leur réserve, avec les sacs qu'ils avaient eux-mêmes apportés.\n\nVous faites le compte, revenez à la première pile, recommencez : de quoi nourrir des dizaines de personnes pendant des semaines. {sister} attend aussi une part de cette réserve. Tout emporter, tenir votre promesse ou dissimuler une partie des stocks ne revient pas au même."
+      },
+      "long.prisoner.cache.result.all": {
+        "before": "Vous remettez toute la réserve à la Caserne. Les caisses sont comptées et emportées, puis les sacs. Quand les porteurs repartent, il ne reste que des marques dans la poussière.",
+        "after": "Vous faites enlever l'intégralité des caisses et des sacs pour les réserves de la Caserne. À la troisième pile, les porteurs commencent à discuter : l'un compte deux sacs de moins, l'autre jure qu'ils sont déjà dehors.\n\n— Alors recomptez à l'entrée, lâche quelqu'un. Moi, je ne vais pas les ramener pour le plaisir.\n\nVous faites recompter. Tout part finalement avec le convoi officiel. Là où les sacs étaient empilés, une poussière plus claire marque le sol. Personne n'a été chargé de prévenir les habitants qui avaient rempli la cache."
+      },
+      "long.prisoner.cache.result.promise": {
+        "before": "Avant qu’on touche au reste de la cache, vous faites remettre une part à {sister}. Les sacs sont mis à l’écart pour cette livraison. Dans le rapport, vous inscrivez la part remise, en toutes lettres.",
+        "after": "Vous faites isoler la part destinée à {sister} avant que le reste soit réparti. Au moment de refermer un sac, une personne chargée du compte vous demande :\n\n— On met ça sur quel registre ?\n— Sur celui de la découverte. Avec le nom du destinataire.\n— Ça va faire parler.\n— Alors écris lisiblement.\n\nLa part est remise à la personne désignée. Dans votre rapport, vous indiquez ce qui a été livré et ce qui reste pour les stocks officiels. Cette fois, votre promesse a une trace vérifiable."
+      },
+      "long.prisoner.cache.result.protected": {
+        "before": "Vous déclarez une trouvaille plus petite. Quelques sacs partent vers les stocks officiels ; l’essentiel reste derrière les caisses du fond. Dans le rapport, vous vous en tenez aux sacs emportés.",
+        "after": "Vous déclarez quelques sacs et laissez les autres au fond, derrière les caisses. Au moment du chargement, quelqu'un montre la rangée que vous avez épargnée.\n\n— Et ceux-là ?\n— Ils ne figurent pas dans la saisie.\n\nLa personne vous regarde, puis reprend son travail. Personne ne pose une troisième question.\n\nVous rédigez un rapport limité aux sacs emportés. Le reste demeure caché pour ceux qui comptaient dessus ; si l'on découvre un jour la différence, votre signature sera sur le papier."
+      },
+      "long.prisoner.cache.result.skimmed": {
+        "before": "Vous ouvrez votre sac avant de rédiger le rapport. Votre prélèvement : {amount} ration(s). Vous refermez le sac et reprenez le compte des caisses.",
+        "after": "Avant de remplir le rapport, vous glissez {amount} ration(s) dans votre sac. Le tissu craque si fort que vous vous immobilisez un instant. Personne ne vient.\n\nVous refermez la boucle, remettez d'aplomb la rangée devant vous et retournez au décompte. La feuille ne mentionne pas ce prélèvement. Les rations, elles, pèsent dans votre sac quand vous repartez."
+      },
+      "council.investigator.aftermath.supervisorApprove.text": {
+        "before": "On tapote votre rapport du bout des doigts. « Ça a tenu. On a vérifié. » Vous attendez la suite. « C’est un compliment. Vous pouvez arrêter de me regarder comme ça. »",
+        "after": "Votre supérieur repose le rapport devant vous.\n\n— Bon. On a vérifié. Ça tient.\n— Et les annexes ?\n— Elles tiennent aussi. Tu sais, quand je dis « ça tient », j'ai vérifié les annexes.\n\nLa personne range le dossier, puis le ressort aussitôt de la pile.\n\n— Je voulais seulement être sûr qu'on n'accusait personne sur une erreur de copie. Pas cette fois. Tu as bien travaillé.\n\nLe compliment semble coûter davantage que le contrôle des chiffres."
+      },
+      "council.investigator.aftermath.supervisorRebuke.text": {
+        "before": "Le rapport retombe devant vous. « Votre conclusion ne tient pas. Voilà ce qu’on a trouvé après. » Le ton reste égal. « Relisez. Et expliquez-moi comment vous avez abouti à ça. »",
+        "after": "Votre supérieur vous rend le dossier avec deux pages pliées à leurs coins.\n\n— Là. Et là. On a trouvé autre chose après ton rapport.\n— Ce sont des détails ?\n— Des détails qui changent la conclusion, oui.\n\nVous essayez d'expliquer votre raisonnement. La personne écoute jusqu'au bout, puis montre la deuxième page.\n\n— Tu ne pouvais peut-être pas savoir. Mais tu as écrit que tu étais certain. Ça, c'est différent.\n\nLe dossier vous revient. Il faudra expliquer les contradictions au lieu de simplement défendre votre signature."
+      },
+      "council.investigator.aftermath.supervisorUneasy.text": {
+        "before": "« Le rapport est accepté. » On relit une ligne sans vous regarder. « Je ne sais pas si j’aurais fait mieux. Ça ne veut pas dire que ça me plaît. »",
+        "after": "Le rapport est accepté. Votre supérieur vous l'annonce sans lever les yeux.\n\n— Tu peux le classer.\n— Vous avez une objection ?\n— Si j'en avais une que je puisse défendre, je l'aurais écrite.\n\nLa personne reste un moment devant la même ligne.\n\n— J'ai relu les témoignages hier soir. Je me suis dit que j'aurais peut-être pris la même décision. Puis j'ai passé la nuit à espérer que non.\n\nOn vous rend le dossier. Il est accepté, pas oublié."
+      },
+      "council.investigator.aftermath.politicalShock.text": {
+        "before": "L'affaire a quitté le bureau des enquêtes. Les conseillers se disputent ; ailleurs, on baisse la voix dès qu'un nom est prononcé. Des inconnus vous demandent ce que vous savez. D'autres veulent surtout savoir de quel côté vous êtes.",
+        "after": "L'affaire ne tient plus dans un dossier. Dans un couloir du Conseil, deux personnes se coupent la parole à propos de votre conclusion. L'une prétend l'avoir toujours su. L'autre demande pourquoi personne n'a parlé plus tôt.\n\n— Tu as lu le rapport ?\n— J'ai lu ce qui suffit.\n— Alors tu ne l'as pas lu.\n\nDans les Quartiers, on vous arrête pour demander ce qui s'est réellement passé. Certains veulent connaître les faits ; d'autres attendent seulement un nom à répéter. Votre réponse ne met personne d'accord."
+      },
+      "council.investigator.aftermath.retaliation.text": {
+        "before": "{name} vous barre le passage. Ce nom figure dans un de vos dossiers. « Tu croyais que ça s’arrêtait quand t’avais rendu ton papier ? »",
+        "after": "À la sortie d'un passage étroit, {name} se place devant vous. Vous reconnaissez le visage avant de retrouver le nom du dossier.\n\n— Regarde-moi. Pas ton papier. Moi.\n\nVous essayez de passer sur le côté. La personne se décale aussi.\n\n— Ils ont lu ce que t'as écrit. Chez moi, ils n'ont pas attendu les explications. Alors, tu vas m'écouter deux minutes. Pour une fois.\n\nLa main se referme sur votre manche. Vous comprenez que cette conversation ne se terminera pas simplement en refermant le dossier."
+      },
+      "council.investigator.aftermath.retaliation.fightIntro": {
+        "before": "{name} avance encore. Vous n'aurez pas le temps de reprendre les pièces du dossier.",
+        "after": "{name} vous attrape plus fermement. Vous tentez de dégager votre bras.\n\n— Ah, maintenant tu veux partir ?\n\nLa première poussée vous fait heurter la paroi. Vous n'aurez pas le temps d'exposer les pièces du dossier."
+      },
+      "council.investigator.aftermath.retaliation.result": {
+        "before": "Les bruits de la rue vous parviennent de nouveau. Des voix demandent ce qui s’est passé. Au milieu des réponses, vous entendez encore le nom de l’affaire.",
+        "after": "Quand les coups s'arrêtent, une personne derrière vous demande si quelqu'un a besoin de soins. Une autre répond qu'il faut d'abord séparer les gens ; personne ne sait très bien à qui elle parle.\n\nVous entendez le nom de l'enquête, puis quelqu'un le répète en le déformant. La dispute est finie pour le moment. Elle n'a pas rendu le rapport moins réel."
+      },
+      "council.investigator.aftermath.retaliation.leaveResult": {
+        "before": "Vous vous écartez et partez sans répondre. Un rire mauvais vous suit jusqu’au coin de la rue. Vous tournez ; le rire finit par se perdre derrière les autres voix.",
+        "after": "Vous vous dégagez et partez au lieu de répondre aux provocations.\n\n— C'est ça. Retourne écrire, lance-t-on derrière vous.\n\nAu coin de la rue, vous croisez une personne qui s'arrête pour vous laisser passer, puis se retourne vers l'agitation. Vous continuez. Vous n'avez pas été frappé, mais cette rencontre vous suivra plus longtemps que le trajet jusqu'à chez vous."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.chargeStorekeeper": {
+        "before": "Votre rapport accuse le magasinier. Le nom figure en tête, bien lisible. Les autres signatures des registres ne sont pas discutées dans votre conclusion. Le dossier est classé ; les caisses, elles, ne sont pas réapparues.",
+        "after": "Votre rapport accuse le magasinier. Devant le tableau des livraisons, quelqu'un demande qui a signé le dernier transfert.\n\n— Le magasinier, c'est écrit.\n— Je sais lire. Je demande qui lui a dit de le faire.\n\nLa réponse ne vient pas. Dans votre conclusion, les autres signatures ne sont pas discutées. Le dossier est classé, mais les caisses ne sont pas revenues et la question reste posée dans le couloir."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.arrestAdviser": {
+        "before": "Le conseiller a été mis en cause. Sur votre bureau, deux demandes attendent : l’une réclame la restitution des caisses, l’autre veut savoir qui répondra aux Brûleurs si le tribut manque. Le greffe les a reliées avec la même ficelle.",
+        "after": "Le conseiller est mis en cause dans votre dossier. Au greffe, deux demandes arrivent presque ensemble : une réclame les caisses manquantes, l'autre veut savoir comment répondre aux Brûleurs si le tribut est incomplet.\n\n— Je réponds laquelle en premier ? demande le greffier.\n— Celle dont on sait quelque chose.\n— C'est bien le problème.\n\nIl attache les deux demandes avec la même ficelle. Personne ne rit. Il aurait pourtant aimé que ce soit une plaisanterie."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.concealReserve": {
+        "before": "Aucune accusation n’est partie du bureau. Les caisses restent hors du registre public. Une nouvelle feuille arrive pourtant à signer : les quantités attendues par les Brûleurs, les quantités déclarées, la différence. Vous savez maintenant d’où vient cette troisième colonne.",
+        "after": "Vous n'avez accusé personne. La réserve cachée reste absente des registres publics.\n\nUne personne chargée du tribut vous tend une feuille à signer.\n\n— La quantité demandée. La quantité déclarée. Et ça, au milieu... c'est quoi ?\n— La différence.\n— Je vois bien. Je demande où elle va.\n\nVous connaissez la réponse, maintenant. La personne attend toujours, avec son doigt posé sur la troisième colonne."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.legalizeReserve": {
+        "before": "Vous avez consigné l’existence de la réserve cachée et demandé qu’elle soit soumise à des règles publiques. Rien ne dit encore qui en aura la clé, qui pourra l’ouvrir, ni comment expliquer l’attente à ceux qui avaient faim pendant qu’on remplissait ces caisses.",
+        "after": "Vous avez demandé que la réserve cachée soit reconnue et soumise à des règles publiques. Au bureau, une discussion éclate aussitôt.\n\n— Qui garde la clé ?\n— On n'en est pas là.\n— Si. Dès qu'on l'écrit, quelqu'un doit ouvrir la porte.\n\nUne autre voix demande qui expliquera l'existence de ces caisses aux familles qui attendaient leur ration. On parle de règlement. La question revient chaque fois que quelqu'un essaie de changer de sujet."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.blameWorker": {
+        "before": "Le rapport attribue l’accident à l’ouvrier. La question des journées sans salaire reste entière. La conclusion tient sur une ligne ; la dette née de l’accident, elle, ne se laisse pas rayer aussi facilement.",
+        "after": "Le rapport attribue l'accident à l'ouvrier. Un employé du bureau suit la conclusion du doigt.\n\n— Donc on peut fermer ?\n— Le dossier, oui.\n— Et les jours sans salaire ?\n\nVous lui montrez la rubrique correspondante. L'employé la lit, puis cherche un espace pour ajouter une note.\n\n— Il y a presque rien pour ça.\n\nL'accident a son responsable. La dette et le manque à gagner, eux, restent entiers."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.chargeForeman": {
+        "before": "Le contremaître a été mis en cause. Les machines n’ont pas disparu de l’atelier, pas plus que les dettes de l’ouvrier. Quelqu’un a ajouté au dossier une question sans réponse : qui vérifiera les protections lors du prochain service ?",
+        "after": "Le contremaître est mis en cause. Dans l'atelier, la machine tourne toujours. Quelqu'un a griffonné une question au bas du rapport : « Qui vérifiera les protections au prochain service ? »\n\n— Pas moi, dit une voix près du bureau.\n— On ne te l'a pas demandé.\n— Justement. On ne l'a demandé à personne.\n\nLes ouvriers continuent à travailler. Les dettes de la personne blessée, elles, n'ont pas disparu avec la conclusion."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.challengeLender": {
+        "before": "Le créancier est mis en cause dans le rapport. On a trouvé des mots pour les intérêts et les échéances. Pour la main blessée qui a rendu cet emprunt nécessaire, le dossier n’a toujours qu’une autre rubrique.",
+        "after": "Votre rapport met en cause le créancier. Une personne au greffe cherche la case où ranger les échéances contestées.\n\n— Intérêts abusifs, j'ai. Remboursement contesté, j'ai aussi. Et la main qui ne peut plus travailler ?\n— C'est dans le dossier médical.\n— Bien sûr. Dans un autre dossier.\n\nLes chiffres sont consignés. Pour la blessure qui a rendu cet emprunt nécessaire, il faut encore ouvrir une autre porte."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.recordUnsafeWork": {
+        "before": "Votre rapport ne livre pas un coupable unique. Il relie la machine, les salaires retenus et l’emprunt contracté après l’accident. Le supérieur le relit et s’arrête à la dernière page. « Ça va nous faire trois bureaux à prévenir », dit-il. Il signe quand même.",
+        "after": "Votre rapport relie la machine défectueuse, les salaires retenus et l'emprunt pris après l'accident, sans désigner un seul coupable.\n\nVotre supérieur lit la dernière page, revient à la première, puis soupire.\n\n— Tu sais qu'il va falloir prévenir trois bureaux ?\n— Oui.\n— Et qu'ils vont tous me demander qui doit répondre ?\n— Oui.\n\nLa personne vous regarde un instant.\n\n— Au moins, tu n'as pas arrangé l'histoire pour m'éviter du travail.\n\nLa signature est apposée au bas du rapport."
+      },
+      "council.investigator.aftermath.specific.sweetSleep.exposeOfficial": {
+        "before": "Le dossier accuse un responsable du Conseil d’avoir fait droguer des participants avant un vote. Les feuilles médicales et la déposition du serveur ont été copiées séparément. Une annotation dans la marge demande : « Qui est autorisé à lire ceci ? » Personne n’a encore répondu.",
+        "after": "Vous avez dénoncé un responsable du Conseil pour avoir fait droguer des participants avant un vote. Le dossier comporte les feuilles de soins et la déposition du serveur, copiées séparément.\n\nAu greffe, quelqu'un repose une copie devant vous.\n\n— Qui peut lire ça ?\n— Les personnes autorisées.\n— D'accord. Mais lesquelles ?\n\nUne seconde personne entre, voit le titre et ralentit aussitôt. Le premier employé retourne la feuille. La question reste ouverte."
+      },
+      "council.investigator.aftermath.specific.sweetSleep.buryForOrder": {
+        "before": "Aucun nom de responsable ne figure dans votre conclusion. Le registre mentionne la panique, le désordre, le nombre de personnes tombées. Un des feuillets de soin donne aussi la substance. Il est rangé derrière les autres, face contre le bois.",
+        "after": "Votre conclusion ne nomme aucun responsable. Elle décrit la panique, les troubles et les personnes tombées pendant le vote.\n\nUne employée du greffe range les feuilles de soin derrière le rapport.\n\n— Celle-là aussi ? Elle parle d'une substance.\n— Elle reste au dossier.\n— Je n'ai pas demandé si on la gardait. J'ai demandé où je la mets.\n\nLa feuille finit derrière les autres, face contre le bois. Le registre public ne dira pas ce qu'elle contient."
+      },
+      "expedition.peddler.approach": {
+        "before": "{name} vous coupe la route entre deux charrettes, vérifie que personne ne regarde, puis entrouvre son manteau juste assez pour laisser deviner un paquet soigneusement enveloppé.",
+        "after": "Entre deux charrettes, {name} vous coupe la route puis se retourne aussitôt, vexé qu'un porteur ait failli bousculer son paquet.\n\n— Hé ! Regarde où tu mets tes pieds !\n\nLe sourire revient dès qu'il s'agit de vous vendre quelque chose.\n\n— Toi, approche. Je ne montre pas ça sur une table, on me le volerait. Et après, qui pleurerait ? Moi, évidemment."
+      },
+      "expedition.peddler.doubt": {
+        "before": "L’histoire est magnifique. C’est précisément pour cela que vous n’en croyez pas un mot.",
+        "after": "Le récit est admirablement invraisemblable. Vous avez surtout remarqué que le vendeur ne laisse jamais finir une question avant de raconter l'exploit suivant."
+      },
+      "expedition.peddler.hidden": {
+        "before": "Le paquet reste serré contre le manteau. Vous pouvez acheter le miracle ; vous ne pouvez pas l’examiner avant.",
+        "after": "Quand vous tendez la main vers le paquet, le manteau se referme d'un coup.\n\n— Tu achètes ce qu'il y a dedans, pas le droit de le tripoter. Il paraît que ça s'appelle le commerce."
+      },
+      "expedition.peddler.why.answer": {
+        "before": "La réponse vient sur un ton presque offensé. « Sur une couverture, entre les miroirs et les tasses ? Les greffiers me le prendraient avant midi. Ou un imbécile le ferait tomber en demandant à quoi ça sert. »",
+        "after": "— Avec les autres vieilleries ? Sur ma couverture ?\n\nLe vendeur fait mine de chercher un coin où poser son trésor.\n\n— Entre une tasse fêlée et un miroir qui déforme les visages ? Non. On me l'abîmerait. Ou on m'accuserait d'avoir volé quelque chose. Ce serait très injuste.\n\nVous le regardez.\n\n— Bon. D'accord. On m'accuse déjà assez, comme ça."
+      },
+      "expedition.peddler.result.bought": {
+        "before": "Vous payez {price} jetons et le paquet change enfin de mains. Vous défaites l’emballage et découvrez l’objet de tant d’éloges : {item}.",
+        "after": "Vous comptez {price} jetons. Le vendeur les recompte avec beaucoup moins de poésie que dans ses histoires.\n\n— Ça va, ça va. C'est le bon compte.\n\nLe paquet passe enfin entre vos mains. Sous les couches d'emballage, vous découvrez : {item}. Le vendeur guette votre expression, prêt à prétendre qu'il vous avait tout expliqué."
+      },
+      "expedition.peddler.result.refused": {
+        "before": "Le manteau se referme aussitôt. « Quelqu’un avec davantage d’imagination paiera. » Puis le paquet disparaît dans la foule.",
+        "after": "Vous refusez. Le sourire du vendeur se froisse une seconde.\n\n— Évidemment. Quand je serai mort, tout le monde dira que j'avais raison.\n— Tu n'as toujours pas dit ce qu'il y a dedans.\n— Voilà. C'est pour ça qu'on ne peut pas travailler avec les gens.\n\nLe manteau se referme et le marchand rejoint les charrettes."
+      },
+      "expedition.peddler.appraisal.0": {
+        "before": "Vous soupesez le paquet du regard sans disposer du moindre repère. Il pourrait cacher un trésor, un outil cassé ou un caillou très bien enveloppé.",
+        "after": "Vous regardez le paquet sous tous les angles. Impossible d'en déduire ce qu'il contient.\n\n— Tu vois quelque chose ? demande le vendeur.\n— Non.\n— Alors regarde avec davantage de respect.\n\nCela pourrait être précieux, ou n'être qu'un objet très bien emballé."
+      },
+      "expedition.peddler.appraisal.1": {
+        "before": "Vous ne reconnaissez pas l’objet. Entre les grands mots et les pauses étudiées, le prix vous paraît surtout bien gonflé.",
+        "after": "Vous n'identifiez pas l'objet. Le vendeur reprend exactement la même histoire, mais change le lieu où il prétend l'avoir trouvé. Quand vous le faites remarquer, il s'agace.\n\n— J'ai voyagé, moi. Les endroits se ressemblent.\n\nSa façon de vendre ne vous inspire pas confiance ; vous ne pouvez pourtant pas encore évaluer le contenu."
+      },
+      "expedition.peddler.appraisal.2": {
+        "before": "Vous ne savez toujours pas nommer la chose. La forme du paquet et les détails du récit évoquent un objet valant environ {low} à {high} jetons.",
+        "after": "La forme et le poids supposé du paquet vous donnent un premier repère : l'objet pourrait valoir entre {low} et {high} jetons.\n\n— Tu le tiens comment, pour savoir ça ? demande le marchand.\n— Je ne le tiens pas. Tu refuses.\n— Voilà. Donc tu devines.\n\nSur ce point, il n'a pas entièrement tort."
+      },
+      "expedition.peddler.appraisal.3": {
+        "before": "La forme du paquet et les détails du récit vous mettent sur une piste : {item}. Si vous avez vu juste, cela vaudrait environ {low} à {high} jetons.",
+        "after": "Les contours vous évoquent {item}. Si vous avez raison, sa valeur serait plutôt de {low} à {high} jetons.\n\n— Tu as l'air de reconnaître quelque chose, dit le vendeur.\n— Peut-être.\n— Ah. Alors je devrais augmenter le prix.\n\nVous gardez votre estimation pour vous."
+      },
+      "expedition.peddler.appraisal.4": {
+        "before": "Vous êtes [[player|presque certain|presque certaine|presque sûr]] de reconnaître ce qui est emballé : {item}. Cela devrait valoir entre {low} et {high} jetons.",
+        "after": "Vous êtes [[player|presque certain|presque certaine|presque sûr]] de deviner le contenu : {item}. Sa valeur raisonnable serait de {low} à {high} jetons.\n\nLe vendeur observe votre visage.\n\n— Tu m'as l'air d'avoir moins besoin de mes explications, tout à coup.\n\nIl rapproche discrètement le paquet de sa poitrine."
+      },
+      "expedition.peddler.appraisal.5": {
+        "before": "Vous avez reconnu l’objet malgré son emballage : {item}. Vous savez à quoi il sert et ce qu’il vaut : environ {value} jetons.",
+        "after": "À la forme et aux détails techniques de son récit, vous reconnaissez {item}. Sa valeur réelle tourne autour de {value} jetons.\n\n— Tu as déjà vu ça ?\n— Oui.\n— Alors ne raconte pas ma méthode aux autres, d'accord ?\n\nIl n'a plus l'air si pressé de décrire des miracles."
+      },
+      "expedition.peddler.haggle.exceptional": {
+        "before": "Le beau discours s’interrompt devant vos arguments. « Bon. J’avais annoncé {old} jetons. Pour toi, ce sera {price}. »",
+        "after": "Vous reprenez son histoire par le détail qui ne tient pas. Le vendeur ouvre la bouche, regarde le paquet, puis la referme.\n\n— Bon. J'ai demandé {old} jetons. Je te le laisse à {price}. Et si tu peux éviter de répéter ce que tu viens de dire devant mes clients, on sera deux à y gagner."
+      },
+      "expedition.peddler.haggle.success": {
+        "before": "Vous appuyez sur le point faible du récit. Après un long soupir : « J’en demandais {old}. Disons {price} jetons. »",
+        "after": "Vous insistez sur ce que le vendeur ne peut pas prouver. Il commence par vous interrompre, puis finit par compter sur ses doigts.\n\n— J'en voulais {old}. Mettons {price} jetons. Ce n'est pas une confession, hein. C'est une réduction."
+      },
+      "expedition.peddler.haggle.partial": {
+        "before": "« Je demandais {old} jetons. Mon offre, c’est {price}. Tu ne vas tout de même pas dire que je manque de générosité. »",
+        "after": "Le vendeur lève un doigt pour chaque argument que vous avancez, mais semble perdre le compte.\n\n— Je demandais {old} jetons. Je peux descendre à {price}, pas davantage. Si je cède encore, je vais devoir prétendre que l'objet est deux fois plus sacré."
+      },
+      "expedition.peddler.haggle.failure": {
+        "before": "Un sourire pour toute réponse. Le prix reste à {price} jetons.",
+        "after": "Vous faites votre proposition. Le vendeur se tourne un instant vers un porteur qui passe, comme s'il cherchait un témoin.\n\n— Tu as entendu ? On veut que je fasse cadeau de mon travail.\n\nLe prix reste à {price} jetons. Le porteur poursuit son chemin sans répondre."
+      },
+      "expedition.peddler.haggle.disaster": {
+        "before": "« Tu me fais perdre mon temps. C’était {old} jetons ; maintenant, c’est {price}. »",
+        "after": "Vous poussez trop loin. Le vendeur se redresse et referme le manteau.\n\n— Ah non. Je demandais {old} jetons. Maintenant, c'est {price}.\n— Tu montes le prix parce que je marchande ?\n— Non. Parce que tu marchandes mal.\n\nIl attend que vous décidiez si vous avez encore envie de discuter."
+      },
+      "expedition.peddler.haggle.exhausted": {
+        "before": "Le paquet est serré contre la poitrine. « On ne marchande plus. Tu achètes ou tu dégages. »",
+        "after": "Le vendeur serre le paquet contre ses côtes.\n\n— On a marchandé. On a reparlé de l'histoire. On a marchandé encore. Maintenant tu achètes, ou tu me laisses respirer.\n\nIl fait un pas de côté pour regarder si d'autres clients approchent."
+      },
+      "lower.context.extortion.scene": {
+        "before": "Trois personnes discutent à l'entrée d'une ruelle, entre deux parois rafistolées. Vous attendez qu'on vous fasse une place.\n\n{leader} se décale dans le même sens que vous, une clé à molette à la main.\n\n« Pas si vite. »\n\n{second} vient se placer derrière vous, un tuyau en main ; de l'autre côté, {third} tient un bout de tuyau contre sa jambe.\n\n« Je veux juste passer. »\n\n« Oui, on a compris. Tu nous laisses un petit quelque chose et tu passes. »\n\nLa clé descend le long d'une cuisse. Personne ne s'écarte.",
+        "after": "À l'entrée de la ruelle, trois personnes sont en train de se disputer pour savoir qui devait monter la garde. Elles s'arrêtent lorsque vous approchez.\n\n{leader} joue avec une clé à molette, sans vous quitter des yeux.\n\n— Ah, quelqu'un qui a l'air pressé. Ça tombe bien.\n— On avait dit qu'on arrêtait, murmure {second}, déjà derrière vous.\n— On a dit qu'on arrêtait quand ça rapporterait plus rien.\n\n{third} se tient contre l'autre paroi, un bout de tuyau à la main, et regarde vos poches plutôt que votre visage.\n\n— Il vous faut quoi pour me laisser passer ?\n— Un petit quelque chose. Après, on devient tout à fait charmants.\n— T'en fais trop, souffle une voix du groupe.\n\nLa clé descend le long d'une cuisse. Les deux sorties sont toujours occupées."
+      },
+      "lower.context.extortion.intimidateFailed": {
+        "before": "« Vas-y, alors. »\n\nLa personne qui tient la clé avance le menton. Derrière vous, un tuyau se relève.\n\nVous regardez de nouveau la sortie. Les trois se sont rapprochés ; il y a moins de place pour bouger qu'avant votre menace.",
+        "after": "Vous menacez la personne à la clé. Le sourire disparaît, mais personne ne recule.\n\n— Tu veux qu'on essaie ?\n— Laisse, dit une voix derrière vous. On veut juste qu'on nous paie.\n— Alors qu'on paie !\n\nLe tuyau se soulève. L'impatience a remplacé les plaisanteries et la ruelle paraît soudain plus étroite."
+      },
+      "lower.context.extortion.persuadeFailed": {
+        "before": "On vous laisse finir, puis la clé cogne une fois contre le mur.\n\n« Oui, on a compris. Toi, tu veux passer. Nous, on veut quelque chose. »\n\nUne main reste tendue devant vous. La personne derrière vous soupire bruyamment, comme si c'était vous qui faisiez perdre du temps à tout le monde.",
+        "after": "Vous essayez d'expliquer pourquoi vous n'avez rien à leur donner. On vous laisse finir, ce qui semble presque encourageant.\n\n— C'est triste, dit une voix. Tu veux que je pleure ?\n— Arrête, répond une autre. Ça n'aide pas.\n— Moi non plus, j'ai pas de quoi manger tous les jours.\n\nLa personne à la clé tape deux fois contre le mur.\n\n— Bon. Tu nous donnes quoi, alors ?\n\nIls n'ont pas renoncé. Leur désaccord n'a pas dégagé le passage."
+      },
+      "lower.context.extortion.intimateRejected": {
+        "before": "Vous finissez votre proposition à voix basse. Un instant, plus personne ne parle.\n\n« Non. Trouve autre chose. »\n\nUn rire bref part derrière vous. La clé à molette est toujours là, à hauteur de votre ventre, et les deux autres ne vous laissent aucune place pour passer.",
+        "after": "Vous proposez autre chose, à voix basse, dans l'espoir d'échapper au prix demandé. Il faut un instant pour que le groupe comprenne.\n\n— Non, dit sèchement la personne à la clé.\n\nQuelqu'un derrière vous ricane, puis s'arrête en voyant que personne ne suit.\n\n— On te demande de payer pour passer. Trouve autre chose.\n\nLa ruelle reste bloquée ; votre proposition n'a rendu aucun de ces gens plus aimable."
+      },
+      "lower.context.extortion.giftPrompt": {
+        "before": "« Fais voir ce que t'as. »\n\nLa main reste ouverte devant vous. Vous examinez vos affaires, en essayant de décider de quoi vous pourrez vous passer. Derrière votre épaule, quelqu'un s'impatiente.\n\n« On va pas y passer la journée. »",
+        "after": "La main s'ouvre devant vous.\n\n— Bon. Montre un peu ce que t'as.\n— Pas besoin de tout sortir, dit la personne au tuyau. On va pas faire un étal.\n— C'est toi qui vas choisir, peut-être ?\n\nVous cherchez parmi vos affaires ce dont vous pouvez vous séparer. Le groupe attend, pas tout à fait d'accord sur ce qui constituerait un paiement suffisant."
+      },
+      "lower.context.extortion.result.paid": {
+        "before": "« Ça vous va ? »\n\nVous montrez votre offre : {item}. Une main s'en empare avant la réponse.\n\n« Ça ira. »\n\nLes deux autres se serrent contre les parois. Vous passez de côté, en gardant les yeux sur la clé. Derrière vous, la conversation reprend, mais un rire s'interrompt quand vous vous retournez.",
+        "after": "Vous montrez votre offre : {item}.\n\n— Ça ira ?\n\nUne main prend l'objet ou la provision avant que le groupe ait décidé quoi répondre.\n\n— Oui, ça ira.\n— T'aurais pu demander un peu plus, marmonne quelqu'un.\n— Alors la prochaine fois, tu demanderas.\n\nIls se serrent contre les parois pour vous laisser passer. À votre dos, la dispute recommence, mais cette fois ce n'est plus de vous qu'il s'agit."
+      },
+      "lower.context.extortion.result.intimate": {
+        "before": "L'arrangement avec {leader} se fait à l'écart, sous la menace, pendant que les deux autres surveillent la ruelle.\n\nOn vous laisse enfin partir. Vous marchez sans vous retourner ; votre respiration met du temps à se calmer.",
+        "after": "L'arrangement avec {leader} a lieu à l'écart, sous la menace, pendant que les deux autres continuent de surveiller la ruelle.\n\nQuand on vous laisse partir, l'un des complices tente une plaisanterie. L'autre lui ordonne de se taire.\n\nAu tournant, vous réajustez votre manche, puis vous la réajustez encore. Derrière vous, les trois reprennent leur conversation et le bruit de la clé à molette revient cogner doucement contre la paroi."
+      },
+      "lower.context.extortion.result.persuade.success": {
+        "before": "« Vous allez vraiment m'empêcher de passer pour ça ? »\n\nVous reprenez patiemment. La main tendue finit par retomber.\n\n« Bon, allez. Passe. »\n\n« C'était pour discuter », ajoute une voix derrière vous.\n\nVous ne cherchez pas à savoir si c'est une plaisanterie. Vous avancez dès que la place se libère.",
+        "after": "Vous reprenez votre explication sans hausser le ton. La personne au tuyau écoute, puis regarde celle qui tient la clé.\n\n— Franchement, laisse passer. On a assez perdu de temps.\n— On n'a rien gagné, surtout.\n— Justement.\n\nLa clé finit par s'abaisser. Vous passez avant qu'on vous propose un nouveau marché.\n\n— C'était juste pour discuter, lance quelqu'un derrière vous.\n\nCette fois, personne ne rit."
+      }
+    },
+    "en": {
+      "long.prisoner.lead": {
+        "before": "At the Barracks, you are given an interrogation to handle. {prisoner} keeps both hands on the table. “I know where the food is. But I want a share for {sister}, before your people take it all. Someone in my family is counting on me.” The hands clasp together. “So, will you promise me or not?”",
+        "after": "At the Barracks, you're told to question {prisoner}. The chair creaks every time the person across from you shifts. A bowl of water sits untouched on the table.\n\n— The sacks? Yes, I know where they are. I told the guard already. He said, \"We'll see.\" Does that mean no, around here?\n— What do you actually want?\n— A share for {sister}. Not for me. For that person.\n\nA hand pulls the bowl closer, then pushes it away.\n\n— You'll take the lot. I know how your inventories work: once the sacks are behind your door, no one ever sees them again. I want someone to get something first. And I want to hear you promise it.\n\nDown the corridor, someone shouts for a key. Across the table, the wait passes without a glance away from you.\n\n— You can say no. But then stop asking me for the address."
+      },
+      "long.prisoner.result.resisted": {
+        "before": "\"You want the location. I want a promise.\" {prisoner} falls silent. Without a deal, you get neither the location nor the food.",
+        "after": "— You could at least tell me where to look.\n— And you could tell me yes.\n\n{prisoner} leans over the water bowl, stares into it, then shoves the chair back with both knees.\n\n— See? We just repeated the same two sentences three times. You wanted an address, I wanted a promise. Neither of us got anything.\n\nThe questioning ends without a location or any food recovered."
+      },
+      "long.prisoner.result.threat_failed": {
+        "before": "{prisoner} doesn't look away. \"Go on, then. You won't be the only ones with a grudge.\" The threat gets you no location.",
+        "after": "The threat doesn't make {prisoner} talk. Instead, a shaky laugh comes from across the table.\n\n— You think this would be the first time someone hit me over food?\n\nYou press harder. The laugh dies.\n\n— I'm not giving you an address just so the person waiting for that food can stand there watching the sacks go past. Call whoever you like.\n\nYou leave without finding the cache. The threat, however, won't be forgotten."
+      },
+      "long.prisoner.result.closed": {
+        "before": "You end the questioning. The door closes without anyone giving you an address. You leave with your questions unanswered.",
+        "after": "You close the file.\n\n— That's it? asks the person opposite you.\n— For today.\n— Then tell the guard to stop announcing someone every hour. They all ask the same questions, and none of them listens to the answer.\n\nOut in the corridor another lock is already turning. You leave without the cache's address."
+      },
+      "long.prisoner.cache.lead": {
+        "before": "You have to squeeze between ration crates and sacks to see the back of the cache. There is enough to feed dozens of people for weeks. Residents have been filling this reserve against the next shortage; what {prisoner} stole was added to it. {sister} is counting on these sacks too.",
+        "after": "You have to turn sideways between rows of crates to reach the back of the cache. A slack rope still holds three sacks together; on one, faded writing resembles a list of names.\n\nThis isn't one person's haul. Residents have put aside enough to survive another shortage. The food stolen by {prisoner} ended up among their own contributions.\n\nYou count, return to the first stack, count again: enough to feed dozens of people for weeks. {sister} is also waiting for a share of these stores. Taking everything, keeping your promise or concealing part of the stock are very different choices."
+      },
+      "long.prisoner.cache.result.all": {
+        "before": "You hand the entire reserve over to the Barracks. The crates are counted and carried out, then the sacks. When the porters leave, only marks in the dust remain.",
+        "after": "You order every crate and sack transferred to the Barracks stores. By the third stack the porters are arguing: one counts two fewer sacks, another swears they're already outside.\n\n— Then count them again at the entrance, someone snaps. I'm not carrying them back for fun.\n\nYou have the load recounted. Eventually everything leaves with the official shipment. Pale dust outlines where the sacks used to stand. No one has been assigned to tell the residents who filled the cache."
+      },
+      "long.prisoner.cache.result.promise": {
+        "before": "Before anyone touches the rest of the cache, you have a share delivered to {sister}. The sacks for that delivery are set apart. You record the share handed over in full in your report.",
+        "after": "You have the share meant for {sister} set aside before the rest is distributed. As a sack is tied shut, the person keeping count asks:\n\n— Which ledger does this go in?\n— The discovery ledger. Include the recipient's name.\n— People will talk.\n— Then write clearly.\n\nThe share reaches its recipient. Your report states what was handed over and what remains for the official stores. This time there's a record of your promise being kept."
+      },
+      "long.prisoner.cache.result.protected": {
+        "before": "You declare a smaller find. A few sacks go to the official stores; most of the reserve stays behind the crates at the back. Your report lists only what was taken out.",
+        "after": "You declare a few sacks and leave the others at the back, behind the crates. During loading, someone points at the row you've spared.\n\n— And those?\n— They're not part of the seizure.\n\nThe worker looks at you, then gets back to work. No one asks a third question.\n\nYour report lists only the sacks removed. The rest stays hidden for those depending on it; if the difference ever comes to light, your signature will be on the paper."
+      },
+      "long.prisoner.cache.result.skimmed": {
+        "before": "You open your bag before writing the report. Rations taken: {amount}. You close the bag and return to counting the crates.",
+        "after": "Before completing the report, you slip {amount} ration(s) into your bag. The fabric creaks so loudly you freeze for a moment. No one comes.\n\nYou fasten the buckle, straighten the stack in front of you, and return to counting. Your report doesn't mention what you took. The rations weigh down your bag as you leave."
+      },
+      "council.investigator.aftermath.supervisorApprove.text": {
+        "before": "Your supervisor taps the report. \"It held up. We checked.\" You wait for the rest. \"That was a compliment. You can stop looking at me like that.\"",
+        "after": "Your supervisor sets the report back in front of you.\n\n— Well. We checked it. It holds up.\n— And the annexes?\n— They hold up too. When I say it holds up, I've checked the annexes.\n\nThe file is put away, then pulled straight back out of the pile.\n\n— I just wanted to be sure we weren't accusing someone over a copying error. Not this time. Good work.\n\nThe praise seems harder to give than the figures were to check."
+      },
+      "council.investigator.aftermath.supervisorRebuke.text": {
+        "before": "The report lands in front of you. “Your conclusion doesn’t hold up. This is what we found afterwards.” Your supervisor’s voice stays level. “Read it again. Then tell me how you came to that conclusion.”",
+        "after": "Your supervisor returns the file with the corners of two pages folded down.\n\n— Here. And here. Something else turned up after your report.\n— Minor details?\n— Details that change the conclusion, yes.\n\nYou try to explain your reasoning. They listen to the end, then point to the second page.\n\n— Maybe you couldn't have known. But you wrote that you were certain. That's different.\n\nThe file is back in your hands. You'll have to explain the contradictions, not merely defend your signature."
+      },
+      "council.investigator.aftermath.supervisorUneasy.text": {
+        "before": "\"The report is accepted.\" Your supervisor rereads a line without looking at you. \"I don't know if I'd have done any better. Doesn't mean I like it.\"",
+        "after": "The report has been accepted. Your supervisor says so without looking up.\n\n— You can file it.\n— Do you object to anything?\n— If I had an objection I could defend, I'd have written it down.\n\nThey linger over the same line.\n\n— I read the testimony again last night. Thought perhaps I'd have made the same decision. Then spent the night hoping I wouldn't.\n\nThe file is handed back. Accepted doesn't mean forgotten."
+      },
+      "council.investigator.aftermath.politicalShock.text": {
+        "before": "The case has left the investigations office. Councillors argue; elsewhere, voices drop as soon as a name is spoken. Strangers ask you what you know. Others mostly want to know whose side you're on.",
+        "after": "The case no longer fits inside a file. In a Council corridor, two people talk over one another about your conclusion. One claims to have known all along. The other asks why nobody spoke sooner.\n\n— Have you actually read the report?\n— I've read enough.\n— Then you haven't read it.\n\nOut in the districts, strangers stop you to ask what really happened. Some want the facts; others are waiting for a name they can repeat. Nothing you say satisfies everyone."
+      },
+      "council.investigator.aftermath.retaliation.text": {
+        "before": "{name} blocks your way. You know the name from one of your case files. “Thought it was over once you’d handed in your bit of paper?”",
+        "after": "At the end of a narrow passage, {name} steps into your way. You recognize the face before remembering the case.\n\n— Look at me. Not your paperwork. Me.\n\nYou try to step around. The person moves with you.\n\n— They read what you wrote. Back where I live, nobody waited for an explanation. So you're going to listen to me for two minutes. For once.\n\nA hand closes around your sleeve. You realize this conversation won't end with a file being shut."
+      },
+      "council.investigator.aftermath.retaliation.fightIntro": {
+        "before": "{name} comes closer. There isn't going to be time to go over the evidence.",
+        "after": "{name} grips you harder. You try to wrench your arm free.\n\n— Oh, now you want to leave?\n\nThe first shove sends you against the wall. There won't be time to go through the evidence."
+      },
+      "council.investigator.aftermath.retaliation.result": {
+        "before": "The sounds of the street reach you again. Voices ask what happened. Among the answers, you hear the name of the case once more.",
+        "after": "When the blows stop, someone behind you asks whether anybody needs medical attention. Another voice says to separate the people first; it's not clear whom they're addressing.\n\nYou hear the name of the investigation, then someone repeats it incorrectly. The fight is over for now. It hasn't made the report any less real."
+      },
+      "council.investigator.aftermath.retaliation.leaveResult": {
+        "before": "You step aside and leave without a word. A nasty laugh follows you to the corner. You turn, and it finally fades among the other voices.",
+        "after": "You pull away and leave rather than answer the taunts.\n\n— That's right. Go back to writing, someone calls after you.\n\nAt the street corner you pass a person who stops to let you through, then turns toward the commotion. You keep walking. No one struck you, but the encounter stays with you longer than the walk home."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.chargeStorekeeper": {
+        "before": "Your report blames the storekeeper. His name is clear at the top. The other signatures in the ledgers are not addressed in your conclusion. The case is closed; the crates have not reappeared.",
+        "after": "Your report accuses the storekeeper. At the delivery board, someone asks who signed the last transfer.\n\n— The storekeeper. It's right there.\n— I can read. I'm asking who told them to do it.\n\nThere is no answer. Your conclusion doesn't discuss the other signatures. The case is closed, but the crates haven't come back and the question hangs in the corridor."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.arrestAdviser": {
+        "before": "The adviser has been charged. Two requests await you: one demands the crates back, the other asks who will answer to the Burners if the tribute falls short. The clerks have tied them together with the same string.",
+        "after": "A councillor is implicated in your case. Two requests arrive at the registry almost together: one demands the missing crates; the other asks how to answer the Burners if tribute falls short.\n\n— Which one do I answer first? the clerk asks.\n— The one we know something about.\n— That's exactly the problem.\n\nThe clerk ties both requests together with the same piece of string. No one laughs. It might have been nice if it were a joke."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.concealReserve": {
+        "before": "No charge has left the office. The crates remain off the public register. Yet another form arrives for signing: the quantities expected by the Burners, the quantities declared, the difference. Now you know what the third column means.",
+        "after": "You accused no one. The hidden stockpile remains absent from public records.\n\nThe person handling tribute holds out another sheet for you to sign.\n\n— The amount requested. The amount declared. And this column in between... what's that?\n— The difference.\n— I can see that. I mean where it goes.\n\nYou know the answer now. The clerk is still waiting, finger resting on the third column."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.legalizeReserve": {
+        "before": "You have recorded the hidden reserve and asked for rules governing it in public. No one has yet decided who holds the key, who can open it, or how to explain the delay to those who went hungry while the crates were filled.",
+        "after": "You asked for the hidden stockpile to be recognized and governed by public rules. An argument breaks out in the office almost immediately.\n\n— Who keeps the key?\n— We're not at that stage yet.\n— We are. Once we write it down, someone has to open the door.\n\nAnother voice asks who will explain these crates to the families who waited for their rations. People keep returning to the rulebook. The question comes back whenever someone changes the subject."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.blameWorker": {
+        "before": "The report blames the worker for the accident. The question of unpaid days remains unanswered. The ruling fits on one line; the debt that followed the injury is not so easily crossed out.",
+        "after": "The report holds the worker responsible for the accident. An office employee traces the conclusion with one finger.\n\n— So we can close it?\n— The case, yes.\n— And the days without wages?\n\nYou point to the relevant section. The employee reads it, then looks for space to add a note.\n\n— Hardly any room for that.\n\nThe accident has its culprit. The debt and lost pay remain."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.chargeForeman": {
+        "before": "The foreman has been charged. The machines are still in the workshop, and the worker’s debts have not gone away. Someone has added an unanswered question to the file: who will check the shields on the next shift?",
+        "after": "The foreman is implicated. Out in the workshop, the machine keeps running. Someone has scribbled a question at the bottom of the report: “Who checks the guards before the next shift?”\n\n— Not me, a voice says near the desk.\n— No one asked you.\n— Exactly. No one's been asked.\n\nThe workers carry on. The injured person's debts haven't disappeared with the conclusion."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.challengeLender": {
+        "before": "The report challenges the lender. There are precise terms for interest and repayment dates. The injured hand that made the loan necessary still belongs under a different heading in the file.",
+        "after": "Your report calls the lender to account. A registry clerk hunts for a box in which to record the disputed repayments.\n\n— Excessive interest, I've got that. Contested instalments, that too. And the hand that can't work anymore?\n— That's in the medical file.\n— Of course. Another file.\n\nThe numbers are recorded. For the injury that made the loan necessary, another door still has to be opened."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.recordUnsafeWork": {
+        "before": "Your report names no single culprit. It connects the machine, the withheld pay, and the loan taken out after the injury. Your supervisor reaches the last page. “That’s three offices we’ll have to notify,” he says. He signs anyway.",
+        "after": "Your report connects the unsafe machine, withheld wages and the loan taken after the accident, without picking a single culprit.\n\nYour supervisor reads the last page, returns to the first, and sighs.\n\n— You know this means notifying three offices?\n— Yes.\n— And they'll all ask me who's supposed to answer?\n— Yes.\n\nThey look at you for a moment.\n\n— At least you didn't tidy up the story just to save me work.\n\nThe report is signed."
+      },
+      "council.investigator.aftermath.specific.sweetSleep.exposeOfficial": {
+        "before": "The file accuses a Council official of drugging attendees before a vote. The medical notes and the server’s testimony have been copied separately. In the margin, someone has written: “Who is authorised to read this?” No answer yet.",
+        "after": "You accused a Council official of having participants drugged before a vote. Medical sheets and the server's testimony have been copied separately.\n\nAt the registry, someone sets a copy back before you.\n\n— Who's allowed to read this?\n— Authorized people.\n— Right. But which ones?\n\nAnother employee comes in, sees the title and slows down. The first turns the paper face down. The question stays open."
+      },
+      "council.investigator.aftermath.specific.sweetSleep.buryForOrder": {
+        "before": "Your conclusion names no official. The register lists panic, disorder, and the number of people who collapsed. One medical sheet also names the substance. It has been filed behind the others, face down.",
+        "after": "Your conclusion names no one responsible. It records the panic, the disorder and the people who fell during the vote.\n\nA registry employee sorts the treatment sheets behind the report.\n\n— This one too? It mentions a substance.\n— Keep it in the file.\n— I didn't ask whether to keep it. I asked where to put it.\n\nThe sheet ends up behind the others, face down on the wood. The public register won't say what's written on it."
+      },
+      "expedition.peddler.approach": {
+        "before": "{name} intercepts you between two carts, glances around, then opens the coat just enough to show a tightly wrapped bundle.",
+        "after": "Between two carts, {name} steps in your way, then spins around, offended that a porter nearly knocked the parcel from under his coat.\n\n— Hey! Watch your feet!\n\nHis smile returns as soon as there is something to sell you.\n\n— Come closer. I don't put this on a table; someone would steal it. And who'd be crying then? Me, obviously."
+      },
+      "expedition.peddler.doubt": {
+        "before": "The story is magnificent. That is precisely why you do not believe a word of it.",
+        "after": "The story is impressively unlikely. Mostly, you've noticed that the seller never lets you finish a question before launching into the next exploit."
+      },
+      "expedition.peddler.hidden": {
+        "before": "The bundle never leaves the seller's hands. You may buy the miracle; you may not inspect it first.",
+        "after": "When you reach for the parcel, the coat snaps shut.\n\n— You're buying what's inside, not the right to paw at it. Apparently that's called commerce."
+      },
+      "expedition.peddler.why.answer": {
+        "before": "The peddler looks almost offended. ‘On a blanket, between the mirrors and the teacups? The clerks would have it off me by noon. Or some idiot would drop it asking what it’s for.’",
+        "after": "— With the other junk? On my blanket?\n\nThe seller pretends to look for a spot to set down his treasure.\n\n— Between a cracked cup and a mirror that makes everyone's face funny? No. Someone would damage it. Or accuse me of stealing something. Very unfair.\n\nYou stare at him.\n\n— Fine. I get accused enough already."
+      },
+      "expedition.peddler.result.bought": {
+        "before": "You pay {price} tokens, and the bundle finally changes hands. You undo the wrapping to find the object behind all that praise: {item}.",
+        "after": "You count out {price} tokens. The seller counts them again with considerably less poetry than in his stories.\n\n— All right, all right. It's the right amount.\n\nAt last the parcel changes hands. Under the layers of wrapping you discover: {item}. The seller watches your face, ready to insist he'd explained everything."
+      },
+      "expedition.peddler.result.refused": {
+        "before": "The peddler closes the coat at once. ‘Someone with more imagination will pay.’ Then the bundle vanishes into the crowd.",
+        "after": "You decline. For a second the seller's smile crumples.\n\n— Of course. When I'm dead, everyone will say I was right.\n— You still haven't said what's inside.\n— There. That's why it's impossible to do business with people.\n\nHe closes his coat and disappears among the carts."
+      },
+      "expedition.peddler.appraisal.0": {
+        "before": "You have no frame of reference. The bundle might hide a treasure, a broken tool or a beautifully wrapped stone.",
+        "after": "You study the parcel from every angle. There's no way to tell what it holds.\n\n— See anything? asks the seller.\n— No.\n— Then look with more respect.\n\nIt might be valuable, or merely very well wrapped."
+      },
+      "expedition.peddler.appraisal.1": {
+        "before": "You cannot identify the object. Between the grand words and the rehearsed pauses, that price seems rather inflated.",
+        "after": "You can't identify the object. The seller tells exactly the same story again, except he changes where he claims to have found it. When you point this out, he bristles.\n\n— I've traveled. Places look alike.\n\nHis salesmanship inspires no confidence, but you still can't value the contents."
+      },
+      "expedition.peddler.appraisal.2": {
+        "before": "You still cannot put a name to it. The shape of the bundle and the details in the tale suggest something worth roughly {low}–{high} tokens.",
+        "after": "The parcel's shape and apparent weight give you a first estimate: perhaps {low} to {high} tokens.\n\n— How are you holding it to know that? asks the merchant.\n— I'm not. You won't let me.\n— Exactly. You're guessing.\n\nOn that one point, he's not entirely wrong."
+      },
+      "expedition.peddler.appraisal.3": {
+        "before": "The outline and the details in the pitch give you a likely answer: {item}. If you are right, it should be worth around {low}–{high} tokens.",
+        "after": "The outline suggests {item}. If you're right, it should be worth around {low} to {high} tokens.\n\n— You look like you recognize something, says the seller.\n— Maybe.\n— Then perhaps I should raise the price.\n\nYou keep your estimate to yourself."
+      },
+      "expedition.peddler.appraisal.4": {
+        "before": "You are almost certain of what is wrapped up: {item}. It should be worth around {low}–{high} tokens.",
+        "after": "You're almost certain the parcel contains {item}, with a fair value around {low} to {high} tokens.\n\nThe seller watches your face.\n\n— You look as if you don't need my explanations anymore.\n\nHe draws the parcel closer to his chest."
+      },
+      "expedition.peddler.appraisal.5": {
+        "before": "You have identified the object despite the wrapping: {item}. You know what it does and what it is worth: about {value} tokens.",
+        "after": "From the shape and technical details of the tale, you identify {item}. Its actual value is about {value} tokens.\n\n— You've seen one before?\n— Yes.\n— Then don't tell the others how I do it, all right?\n\nHe doesn't seem quite so eager to talk about miracles now."
+      },
+      "expedition.peddler.haggle.exceptional": {
+        "before": "Your arguments bring the grand speech to a halt. ‘Fine. I asked for {old} tokens. For you, it’s {price}.’",
+        "after": "You pick out the detail in his story that doesn't add up. The seller opens his mouth, looks at the parcel, and shuts it again.\n\n— Fine. I asked {old} tokens. You can have it for {price}. And if you don't repeat that observation in front of my customers, we'll both benefit."
+      },
+      "expedition.peddler.haggle.success": {
+        "before": "You press the weak point in the tale. After a long sigh: ‘I was asking {old}. Let’s say {price} tokens.’",
+        "after": "You press him on what he cannot prove. At first he talks over you, then starts counting on his fingers.\n\n— I wanted {old}. Let's say {price} tokens. That's not a confession, mind you. It's a discount."
+      },
+      "expedition.peddler.haggle.partial": {
+        "before": "‘I asked for {old} tokens. My offer is {price}. You can hardly say I am not being generous.’",
+        "after": "The seller raises a finger for every argument you make, then seems to lose count.\n\n— I was asking {old} tokens. I can come down to {price}, no further. Give in any more and I'll have to pretend the thing is twice as holy."
+      },
+      "expedition.peddler.haggle.failure": {
+        "before": "The peddler smiles through your argument. The price remains {price} tokens.",
+        "after": "You make your offer. The seller turns to a passing porter as though looking for a witness.\n\n— Hear that? Apparently I'm supposed to give my work away.\n\nThe price remains {price} tokens. The porter carries on without answering."
+      },
+      "expedition.peddler.haggle.disaster": {
+        "before": "‘You are wasting my time. It was {old} tokens. Now it’s {price}.’",
+        "after": "You push too far. The merchant straightens up and closes his coat.\n\n— No. I asked {old} tokens. Now it's {price}.\n— You're raising it because I'm bargaining?\n— No. Because you're bargaining badly.\n\nHe waits to see whether you still want to talk."
+      },
+      "expedition.peddler.haggle.exhausted": {
+        "before": "The seller folds both arms around the bundle. ‘No more bargaining. Buy it or move.’",
+        "after": "The seller hugs the parcel against his ribs.\n\n— We've bargained. We've gone over the story. We've bargained again. Now buy it or let me breathe.\n\nHe steps aside to check if any other customers are coming."
+      },
+      "lower.context.extortion.scene": {
+        "before": "Three people are talking at the mouth of an alley between patched walls. You wait for someone to make room.\n\n{leader} moves the same way you do, a wrench in one hand.\n\n“Not so fast.”\n\n{second} steps behind you with a pipe; on the other side, {third} holds a length of pipe against one leg.\n\n“I'm just trying to get past.”\n\n“Yeah, we got that. Leave us a little something and you can.”\n\nThe wrench hangs at thigh level. Nobody moves aside.",
+        "after": "At the entrance to the alley, three people are arguing about whose turn it was to keep watch. They stop when you approach.\n\n{leader} toys with a wrench, eyes on you.\n\n— Oh, someone in a hurry. Perfect timing.\n— We said we were stopping, mutters {second}, already moving in behind you.\n— We said we'd stop when it stopped paying.\n\n{third} stands against the opposite wall, a length of pipe in hand, studying your pockets rather than your face.\n\n— What will it take to let me through?\n— A little something. Then we become very charming people.\n— You're overdoing it, someone in the group mutters.\n\nThe wrench drops to a thigh. Both exits are still occupied."
+      },
+      "lower.context.extortion.intimidateFailed": {
+        "before": "“Go on, then.”\n\nThe person holding the wrench juts their chin at you. A pipe rises behind your shoulder.\n\nYou glance towards the exit again. All three have moved closer; there is less room to move than there was before your threat.",
+        "after": "You threaten the person holding the wrench. The smile disappears, but nobody backs off.\n\n— Want to try it?\n— Leave it, says a voice behind you. We just want payment.\n— Then let's get paid!\n\nThe pipe rises. Impatience has replaced the jokes, and the alley suddenly feels narrower."
+      },
+      "lower.context.extortion.persuadeFailed": {
+        "before": "They let you finish, then the wrench knocks once against the wall.\n\n“Yeah, we understand. You want to get past. We want something.”\n\nA hand stays out in front of you. Behind you, someone sighs loudly, as though you were the one wasting everybody's time.",
+        "after": "You explain why you have nothing to give them. They let you finish, which almost seems promising.\n\n— That's sad, says one voice. Want me to cry?\n— Stop it, says another. That's not helping.\n— I don't get to eat every day either.\n\nThe person with the wrench taps the wall twice.\n\n— Right. So what are you giving us?\n\nThey haven't relented. Their disagreement hasn't opened a way through."
+      },
+      "lower.context.extortion.intimateRejected": {
+        "before": "You finish making your offer in a low voice. For a moment nobody speaks.\n\n“No. Think of something else.”\n\nA short laugh comes from behind you. The wrench is still there, level with your stomach, and the other two leave you no room to pass.",
+        "after": "You quietly offer something else, hoping it will replace the payment they're demanding. It takes the group a moment to understand.\n\n— No, says the person with the wrench, flatly.\n\nSomeone behind you snickers, then stops when nobody joins in.\n\n— We asked you to pay to get through. Think of something else.\n\nThe alley stays blocked. Your offer hasn't made any of them kinder."
+      },
+      "lower.context.extortion.giftPrompt": {
+        "before": "“Let's see what you've got.”\n\nThe hand stays open in front of you. You look over your things, trying to decide what you can do without. Someone behind your shoulder grows impatient.\n\n“We haven't got all day.”",
+        "after": "A hand opens in front of you.\n\n— Come on. Let's see what you've got.\n— No need to unpack everything, says the one with the pipe. We're not setting up a market stall.\n— Oh, are you choosing now?\n\nYou search through your things for something you can spare. They wait, not entirely in agreement about what counts as payment."
+      },
+      "lower.context.extortion.result.paid": {
+        "before": "“Will this do?”\n\nYou show them your offer: {item}. A hand takes it before anyone answers.\n\n“That'll do.”\n\nThe other two move against the walls. You slip past sideways, watching the wrench. Behind you, their conversation resumes, but a laugh cuts short when you look back.",
+        "after": "You hold out your offer: {item}.\n\n— Will that do?\n\nA hand takes the item or provision before the group can agree on an answer.\n\n— Yes. That'll do.\n— Could've asked for more, someone mutters.\n— Then you can ask next time.\n\nThey press against the walls to let you through. Behind you, the argument resumes, but you're no longer the subject."
+      },
+      "lower.context.extortion.result.intimate": {
+        "before": "The arrangement with {leader} takes place out of sight, under threat, while the other two watch the alley.\n\nAt last they let you go. You walk away without looking back; it takes a while for your breathing to settle.",
+        "after": "The arrangement with {leader} takes place out of sight, under threat, while the other two keep watch over the alley.\n\nWhen they let you go, one accomplice attempts a joke. Another tells them to shut up.\n\nAt the corner you straighten your sleeve, then straighten it again. Behind you, the three resume their conversation, and the wrench starts tapping softly against the wall."
+      },
+      "lower.context.extortion.result.persuade.success": {
+        "before": "“Are you really going to keep me here over this?”\n\nYou patiently go over it again. At last the outstretched hand drops.\n\n“All right. Go on.”\n\n“Only having a chat,” someone adds behind you.\n\nYou do not stop to find out whether that is a joke. As soon as there is room, you move.",
+        "after": "You repeat your explanation without raising your voice. The one holding the pipe listens, then looks at the person with the wrench.\n\n— Seriously, let them through. We've wasted enough time.\n— More to the point, we haven't earned anything.\n— Exactly.\n\nAt last the wrench is lowered. You slip past before anyone can propose a new bargain.\n\n— We were only having a chat, someone calls after you.\n\nThis time nobody laughs."
+      }
+    },
+    "es": {
+      "long.prisoner.lead": {
+        "before": "En la Caserna te encargan un interrogatorio. {prisoner} mantiene las manos sobre la mesa. «Sé dónde está la comida. Pero quiero una parte para {sister}, antes de que los vuestros se lo lleven todo. Alguien de mi familia cuenta conmigo.» Las manos se aprietan entre sí. «Entonces, ¿me lo prometes o no?»",
+        "after": "En el Cuartel te encargan interrogar a {prisoner}. La silla cruje cada vez que la persona frente a ti cambia de postura. Sobre la mesa hay un cuenco de agua intacto.\n\n—¿Los sacos? Sí, sé dónde están. Ya se lo dije al guardia. Me contestó «ya veremos». ¿Eso quiere decir que no, aquí?\n—¿Qué pides exactamente?\n—Una parte para {sister}. No para mí. Para esa persona.\n\nUna mano acerca el cuenco y vuelve a apartarlo.\n\n—Os llevaréis todo. Ya sé cómo funcionan vuestros inventarios: una vez que los sacos entran por esa puerta, nadie vuelve a verlos. Quiero que alguien reciba algo antes. Y quiero oírte prometerlo.\n\nEn el pasillo alguien grita pidiendo una llave. La espera pasa sin que la persona frente a ti te quite los ojos de encima.\n\n—Puedes decir que no. Pero entonces dejad de pedirme la dirección."
+      },
+      "long.prisoner.result.resisted": {
+        "before": "«Quieres la dirección. Yo quiero una promesa.» {prisoner} calla. Sin acuerdo, no consigues ni ubicación ni comida.",
+        "after": "—Al menos podrías decirme dónde buscar.\n—Y tú podrías decirme que sí.\n\n{prisoner} se inclina sobre el cuenco, lo contempla un rato y aparta la silla con las rodillas.\n\n—¿Ves? Las mismas dos frases, una y otra vez. Tú querías una dirección y yo una promesa. No hemos conseguido nada.\n\nEl interrogatorio termina sin una ubicación ni alimento recuperado."
+      },
+      "long.prisoner.result.threat_failed": {
+        "before": "{prisoner} no baja la mirada. «Adelante. Ya hay quien me la tiene jurada.» La amenaza no te da ningún escondite.",
+        "after": "La amenaza no hace hablar a {prisoner}. Al contrario, del otro lado de la mesa sale una risa nerviosa.\n\n—¿Crees que sería la primera vez que me pegan por comida?\n\nInsistes. La risa desaparece.\n\n—No voy a darte una dirección para que luego quien espera esa comida vea pasar los sacos sin recibir nada. Llama a quien quieras.\n\nSales sin saber dónde está el escondite. La amenaza, en cambio, no se olvidará."
+      },
+      "long.prisoner.result.closed": {
+        "before": "Das por terminado el interrogatorio. La puerta se cierra sin que te hayan dado una dirección. Te marchas con tus preguntas sin respuesta.",
+        "after": "Cierras el expediente.\n\n—¿Ya está? —pregunta la persona frente a ti.\n—Por hoy.\n—Pues dile al guardia que deje de traer a alguien cada hora. Todos hacen las mismas preguntas, pero ninguno escucha la respuesta.\n\nEn el pasillo ya gira otra cerradura. Te marchas sin la dirección del escondite."
+      },
+      "long.prisoner.cache.lead": {
+        "before": "Tienes que pasar entre las cajas de raciones y los sacos para ver el fondo del escondite. Hay comida para decenas de personas durante semanas. Varios habitantes llevan llenando esta reserva para la próxima escasez; lo que robó {prisoner} vino a sumarse. {sister} también cuenta con estos sacos.",
+        "after": "Tienes que pasar de lado entre dos filas de cajas para llegar al fondo del escondite. Una cuerda floja mantiene unidos tres sacos; en uno se distingue una escritura borrada que parece una lista de nombres.\n\nNo es el botín de una sola persona. Varios vecinos han guardado alimentos para la próxima escasez. La comida robada por {prisoner} terminó mezclada con lo que ellos mismos habían aportado.\n\nCuentas, vuelves a la primera pila y cuentas otra vez: hay suficiente para alimentar a decenas de personas durante semanas. {sister} también espera una parte. Llevártelo todo, cumplir tu promesa u ocultar parte de la reserva son decisiones distintas."
+      },
+      "long.prisoner.cache.result.all": {
+        "before": "Entregas toda la reserva a la Caserna. Cuentan las cajas y se las llevan; después, los sacos. Cuando se marchan quienes cargaban con ellos, solo quedan las marcas en el polvo.",
+        "after": "Ordenas trasladar todas las cajas y los sacos a las reservas del Cuartel. En la tercera pila los porteadores se ponen a discutir: uno cuenta dos sacos menos y otro jura que ya están fuera.\n\n—Pues contadlos otra vez en la entrada —salta alguien—. Yo no voy a cargarlos de vuelta por gusto.\n\nHaces repetir el recuento. Al final todo sale con el cargamento oficial. En el suelo queda una marca de polvo más claro donde estaban los sacos. Nadie tiene el encargo de avisar a quienes llenaron aquel escondite."
+      },
+      "long.prisoner.cache.result.promise": {
+        "before": "Antes de que nadie toque el resto del escondite, haces llegar una parte a {sister}. Separan los sacos destinados a esa entrega. En el informe dejas por escrito qué parte se ha entregado.",
+        "after": "Ordenas apartar la parte destinada a {sister} antes de repartir el resto. Mientras atan un saco, la persona que lleva la cuenta pregunta:\n\n—¿En qué registro pongo esto?\n—En el del hallazgo. Con el nombre de quien lo recibe.\n—Se va a hablar mucho.\n—Pues escribe con letra clara.\n\nLa parte llega a su destinatario. En el informe consta qué se entregó y qué queda para los almacenes oficiales. Esta vez hay una prueba de que cumpliste tu palabra."
+      },
+      "long.prisoner.cache.result.protected": {
+        "before": "Declaras un hallazgo menor. Unos cuantos sacos van a los almacenes oficiales; la mayor parte de la reserva queda detrás de las cajas del fondo. Tu informe solo recoge lo que se ha retirado.",
+        "after": "Declaras unos pocos sacos y dejas el resto al fondo, detrás de las cajas. Durante la carga, alguien señala la fila que has respetado.\n\n—¿Y esos?\n—No forman parte de la incautación.\n\nLa persona te mira y sigue trabajando. Nadie hace una tercera pregunta.\n\nEn el informe solo figuran los sacos retirados. Lo demás queda escondido para quienes dependían de ello; si algún día descubren la diferencia, tu firma estará en el papel."
+      },
+      "long.prisoner.cache.result.skimmed": {
+        "before": "Abres tu bolsa antes de redactar el informe. Raciones que te llevas: {amount}. Cierras la bolsa y vuelves a contar las cajas.",
+        "after": "Antes de rellenar el informe, metes {amount} ración(es) en tu bolsa. La tela cruje con tanta fuerza que te quedas inmóvil un instante. Nadie viene.\n\nCierras la hebilla, enderezas la pila que tienes delante y sigues contando. El informe no menciona lo que tomaste. Las raciones pesan en tu bolsa al marcharte."
+      },
+      "council.investigator.aftermath.supervisorApprove.text": {
+        "before": "Tu superior da unos golpecitos al informe. «Se sostiene. Lo hemos comprobado.» Esperas lo que viene después. «Era un elogio. Puedes dejar de mirarme así.»",
+        "after": "Tu superior vuelve a dejarte el informe delante.\n\n—Bien. Lo hemos comprobado. Se sostiene.\n—¿Y los anexos?\n—También. Cuando digo que se sostiene, es porque he comprobado los anexos.\n\nGuarda el expediente y lo saca de la pila enseguida.\n\n—Solo quería asegurarme de que no acusábamos a nadie por un error de copia. Esta vez no. Buen trabajo.\n\nParece costarle más hacer el elogio que comprobar las cifras."
+      },
+      "council.investigator.aftermath.supervisorRebuke.text": {
+        "before": "El informe cae delante de ti. «Tu conclusión no se sostiene. Esto es lo que encontramos después.» El tono sigue siendo tranquilo. «Vuelve a leerlo. Y explícame cómo llegaste a esa conclusión.»",
+        "after": "Tu superior te devuelve el expediente con dos esquinas dobladas.\n\n—Aquí. Y aquí. Después de tu informe encontramos algo más.\n—¿Detalles sin importancia?\n—Detalles que cambian la conclusión, sí.\n\nIntentas explicar tus razones. Te escucha hasta el final y señala la segunda página.\n\n—Quizá no podías saberlo. Pero escribiste que estabas seguro. Eso es distinto.\n\nEl expediente vuelve a tus manos. Tendrás que explicar las contradicciones, no solo defender tu firma."
+      },
+      "council.investigator.aftermath.supervisorUneasy.text": {
+        "before": "«El informe está aceptado.» Tu superior relee una línea sin mirarte. «No sé si yo lo habría hecho mejor. Eso no significa que me guste.»",
+        "after": "El informe está aceptado. Tu superior lo anuncia sin levantar la vista.\n\n—Puedes archivarlo.\n—¿Tienes alguna objeción?\n—Si tuviera una que pudiera defender, la habría escrito.\n\nSe queda un rato mirando la misma línea.\n\n—Ayer por la noche volví a leer los testimonios. Pensé que quizá habría decidido lo mismo. Después me pasé la noche deseando que no fuera así.\n\nTe devuelve el expediente. Aceptado no significa olvidado."
+      },
+      "council.investigator.aftermath.politicalShock.text": {
+        "before": "El caso ha salido de la oficina de investigaciones. Los consejeros discuten; fuera, las voces bajan en cuanto se pronuncia un nombre. Hay desconocidos que te preguntan qué sabes. Otros quieren saber, sobre todo, de qué lado estás.",
+        "after": "El caso ya no cabe en un expediente. En un pasillo del Consejo, dos personas hablan a la vez sobre tu conclusión. Una asegura que siempre lo supo. La otra pregunta por qué nadie habló antes.\n\n—¿Has leído el informe?\n—He leído lo suficiente.\n—Entonces no lo has leído.\n\nEn los barrios, desconocidos te paran para preguntar qué ocurrió de verdad. Algunos quieren hechos; otros esperan un nombre que repetir. Tu respuesta no satisface a todos."
+      },
+      "council.investigator.aftermath.retaliation.text": {
+        "before": "{name} te corta el paso. Conoces el nombre por uno de tus expedientes. «¿Creías que se acababa al entregar tu papelito?»",
+        "after": "A la salida de un pasaje estrecho, {name} te cierra el paso. Reconoces la cara antes de recordar el expediente.\n\n—Mírame a mí. No a tus papeles. A mí.\n\nIntentas rodear a esa persona, pero se mueve contigo.\n\n—Han leído lo que escribiste. En mi barrio nadie esperó explicaciones. Así que vas a escucharme dos minutos. Por una vez.\n\nUna mano se cierra sobre tu manga. Comprendes que esta conversación no terminará con cerrar la carpeta."
+      },
+      "council.investigator.aftermath.retaliation.fightIntro": {
+        "before": "{name} se acerca más. No vas a tener tiempo de repasar las pruebas.",
+        "after": "{name} te agarra con más fuerza. Intentas liberar el brazo.\n\n—Ah, ¿ahora quieres marcharte?\n\nEl primer empujón te estrella contra la pared. No habrá tiempo para repasar las pruebas."
+      },
+      "council.investigator.aftermath.retaliation.result": {
+        "before": "Vuelves a oír los ruidos de la calle. Varias voces preguntan qué ha pasado. Entre las respuestas, oyes otra vez el nombre del caso.",
+        "after": "Cuando terminan los golpes, alguien a tu espalda pregunta si hace falta atender a alguien. Otra voz dice que primero separen a la gente; no está claro a quién se dirige.\n\nOyes el nombre de la investigación y luego alguien lo repite mal. La pelea ha terminado, al menos por ahora. No ha vuelto menos real el informe."
+      },
+      "council.investigator.aftermath.retaliation.leaveResult": {
+        "before": "Te apartas y te vas sin responder. Una risa desagradable te sigue hasta la esquina. Doblas la esquina y al fin se pierde entre las otras voces.",
+        "after": "Te apartas y te marchas en lugar de responder a las provocaciones.\n\n—Eso, vuelve a escribir —te gritan detrás.\n\nEn la esquina te cruzas con alguien que se detiene para dejarte pasar y mira hacia el alboroto. Sigues caminando. No te han golpeado, pero el encuentro dura en tu cabeza más que el camino a casa."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.chargeStorekeeper": {
+        "before": "Su informe acusa al almacenero. Su nombre aparece bien claro al principio. La conclusión no examina las otras firmas del registro. El caso se cierra; las cajas siguen sin aparecer.",
+        "after": "Tu informe acusa al encargado del almacén. Ante la tabla de entregas, alguien pregunta quién firmó el último traslado.\n\n—El encargado. Aquí lo pone.\n—Sé leer. Pregunto quién le dijo que lo hiciera.\n\nNo hay respuesta. Tu conclusión no examina las otras firmas. El caso está cerrado, pero las cajas no han vuelto y la pregunta sigue rondando el pasillo."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.arrestAdviser": {
+        "before": "El consejero ha sido acusado. Sobre su mesa esperan dos solicitudes: una exige devolver las cajas; la otra pregunta quién responderá ante los Quemadores si falta tributo. El registro las ha atado con el mismo cordel.",
+        "after": "Un consejero queda implicado en tu expediente. Casi a la vez llegan al registro dos solicitudes: una reclama las cajas desaparecidas; la otra pregunta qué responder a los Quemadores si falta tributo.\n\n—¿A cuál contesto primero? —pregunta el escribiente.\n—A la que sepamos responder.\n—Ese es justamente el problema.\n\nAta las dos solicitudes con el mismo cordel. Nadie se ríe. Habría sido agradable que fuera una broma."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.concealReserve": {
+        "before": "No ha salido ninguna acusación de la oficina. Las cajas siguen fuera del registro público. Llega otra hoja para firmar: lo que esperan los Quemadores, lo que se declara y la diferencia. Ahora sabe qué significa esa tercera columna.",
+        "after": "No has acusado a nadie. La reserva oculta sigue fuera de los registros públicos.\n\nQuien lleva las cuentas del tributo te tiende otra hoja para firmar.\n\n—La cantidad pedida. La cantidad declarada. Y esta columna en medio... ¿qué es?\n—La diferencia.\n—Ya lo veo. Pregunto adónde va.\n\nAhora sabes la respuesta. La otra persona sigue esperando, con el dedo en la tercera columna."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.legalizeReserve": {
+        "before": "Ha dejado constancia de la reserva oculta y ha pedido que se someta a normas públicas. Todavía no se sabe quién guardará la llave, quién podrá abrirla ni cómo explicar la espera a quienes pasaron hambre mientras se llenaban las cajas.",
+        "after": "Has pedido que la reserva oculta sea reconocida y tenga normas públicas. En la oficina estalla una discusión enseguida.\n\n—¿Quién guarda la llave?\n—Todavía no estamos en eso.\n—Sí que estamos. Si lo escribimos, alguien tendrá que abrir la puerta.\n\nOtra voz pregunta quién explicará esas cajas a las familias que esperaban sus raciones. Se habla de reglamentos. La pregunta vuelve cada vez que alguien intenta cambiar de tema."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.blameWorker": {
+        "before": "El informe culpa al obrero del accidente. Los días sin cobrar siguen sin resolverse. La conclusión cabe en una línea; la deuda nacida de la lesión no se tacha con tanta facilidad.",
+        "after": "El informe culpa al obrero del accidente. Un empleado sigue la conclusión con el dedo.\n\n—¿Entonces podemos cerrar?\n—El caso, sí.\n—¿Y los días sin jornal?\n\nLe señalas el apartado correspondiente. Lo lee y busca espacio para añadir una nota.\n\n—Aquí casi no hay sitio.\n\nEl accidente ya tiene culpable. La deuda y el salario perdido siguen ahí."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.chargeForeman": {
+        "before": "El capataz ha sido acusado. Las máquinas siguen en el taller y las deudas del obrero no han desaparecido. Alguien ha añadido una pregunta sin respuesta al expediente: ¿quién revisará las protecciones en el próximo turno?",
+        "after": "El capataz queda señalado. En el taller la máquina sigue funcionando. Alguien ha escrito una pregunta al pie del informe: «¿Quién revisará las protecciones en el siguiente turno?»\n\n—Yo no —dice una voz cerca del escritorio.\n—Nadie te lo ha pedido.\n—Exactamente. Nadie se lo ha pedido a nadie.\n\nLos obreros siguen trabajando. Las deudas de la persona herida no han desaparecido con la conclusión."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.challengeLender": {
+        "before": "El informe pone en cuestión al prestamista. Hay palabras precisas para los intereses y los plazos. La mano herida que hizo necesario el préstamo sigue archivada en otro apartado.",
+        "after": "Tu informe pone en cuestión al prestamista. En el registro, alguien busca dónde anotar los pagos discutidos.\n\n—Intereses abusivos, tengo casilla. Cuotas reclamadas, también. ¿Y la mano que ya no puede trabajar?\n—Eso está en el expediente médico.\n—Claro. Otro expediente.\n\nLas cifras quedan anotadas. Para la herida que hizo necesario el préstamo todavía hay que abrir otra puerta."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.recordUnsafeWork": {
+        "before": "Su informe no señala a un único culpable. Relaciona la máquina, los salarios retenidos y el préstamo contraído tras el accidente. El superior llega a la última página. « Habrá que avisar a tres oficinas », dice. Firma de todos modos.",
+        "after": "Tu informe relaciona la máquina insegura, los jornales retenidos y el préstamo pedido después del accidente, sin señalar a un único culpable.\n\nTu superior lee la última página, vuelve a la primera y suspira.\n\n—¿Sabes que habrá que avisar a tres oficinas?\n—Sí.\n—¿Y que todas me preguntarán quién debe responder?\n—Sí.\n\nTe mira un momento.\n\n—Al menos no arreglaste la historia solo para ahorrarme trabajo.\n\nFirma el informe."
+      },
+      "council.investigator.aftermath.specific.sweetSleep.exposeOfficial": {
+        "before": "El expediente acusa a un funcionario del Consejo de drogar a asistentes antes de una votación. Las notas médicas y la declaración del camarero se han copiado por separado. En el margen alguien pregunta: « ¿Quién tiene permiso para leer esto? ». Todavía no hay respuesta.",
+        "after": "Has acusado a un responsable del Consejo de drogar a participantes antes de una votación. Las hojas médicas y el testimonio del camarero se copiaron por separado.\n\nEn el registro, alguien te devuelve una copia.\n\n—¿Quién puede leer esto?\n—Las personas autorizadas.\n—Vale. Pero ¿cuáles?\n\nEntra otra persona, ve el título y reduce el paso. La primera pone la hoja boca abajo. La pregunta sigue abierta."
+      },
+      "council.investigator.aftermath.specific.sweetSleep.buryForOrder": {
+        "before": "Su conclusión no señala a ningún responsable. El registro menciona pánico, desorden y el número de personas que cayeron. Una hoja médica también identifica la sustancia. Ha quedado archivada detrás de las demás, boca abajo.",
+        "after": "Tu conclusión no señala a ningún responsable. Consigna el pánico, el desorden y a las personas que cayeron durante la votación.\n\nUna empleada del registro guarda las hojas médicas detrás del informe.\n\n—¿Esta también? Menciona una sustancia.\n—Se queda en el expediente.\n—No pregunté si había que guardarla. Pregunté dónde la pongo.\n\nLa hoja termina detrás de las otras, boca abajo sobre la madera. El registro público no dirá qué contiene."
+      },
+      "expedition.peddler.approach": {
+        "before": "{name} te corta el paso entre dos carros, mira alrededor y abre el abrigo lo justo para mostrar un bulto envuelto con cuidado.",
+        "after": "Entre dos carretas, {name} te corta el paso y enseguida se vuelve, ofendido porque un porteador casi golpea el paquete que lleva bajo el abrigo.\n\n—¡Eh! ¡Mira por dónde pisas!\n\nLa sonrisa vuelve en cuanto tiene algo que venderte.\n\n—Acércate. Esto no lo pongo en una mesa, me lo robarían. ¿Y quién lloraría? Yo, claro."
+      },
+      "expedition.peddler.doubt": {
+        "before": "La historia es magnífica. Precisamente por eso no te crees ni una palabra.",
+        "after": "El relato es admirablemente inverosímil. Sobre todo has observado que el vendedor nunca te deja acabar una pregunta antes de contar su siguiente hazaña."
+      },
+      "expedition.peddler.hidden": {
+        "before": "El bulto sigue apretado contra el abrigo. Puedes comprar el milagro, pero no examinarlo antes.",
+        "after": "Cuando estiras la mano hacia el paquete, el abrigo se cierra de golpe.\n\n—Compras lo que hay dentro, no el derecho a manosearlo. Por lo visto eso se llama comercio."
+      },
+      "expedition.peddler.why.answer": {
+        "before": "La respuesta llega en un tono casi ofendido. «¿En una manta, entre los espejos y las tazas? Los escribanos me lo quitarían antes del mediodía. O algún idiota lo tiraría al suelo preguntando para qué sirve».",
+        "after": "—¿Con los otros trastos? ¿En mi manta?\n\nEl vendedor finge buscar un rincón donde posar su tesoro.\n\n—¿Entre una taza rota y un espejo que deforma las caras? No. Alguien lo estropearía. O me acusaría de haber robado algo. Sería muy injusto.\n\nLo miras sin hablar.\n\n—Bueno. Ya me acusan bastante."
+      },
+      "expedition.peddler.result.bought": {
+        "before": "Pagas {price} fichas y el bulto por fin cambia de manos. Deshaces el envoltorio y aparece el objeto de tantos elogios: {item}.",
+        "after": "Cuentas {price} fichas. El vendedor las vuelve a contar con mucha menos poesía que la que emplea en sus historias.\n\n—Vale, vale. Están todas.\n\nPor fin el paquete cambia de manos. Bajo las capas de envoltorio descubres: {item}. El vendedor te estudia la cara, listo para insistir en que te lo había explicado todo."
+      },
+      "expedition.peddler.result.refused": {
+        "before": "El abrigo se cierra de inmediato. «Alguien con más imaginación pagará». Y el bulto desaparece entre la multitud.",
+        "after": "Rechazas la oferta. Por un segundo se le arruga la sonrisa al vendedor.\n\n—Claro. Cuando me muera, todo el mundo dirá que tenía razón.\n—Sigues sin decir qué hay dentro.\n—¿Ves? Por eso no se puede hacer negocios con la gente.\n\nCierra el abrigo y desaparece entre las carretas."
+      },
+      "expedition.peddler.appraisal.0": {
+        "before": "No tienes ningún punto de referencia. El bulto podría esconder un tesoro, una herramienta rota o una piedra muy bien envuelta.",
+        "after": "Examinas el paquete desde todos los ángulos. Es imposible saber qué contiene.\n\n—¿Ves algo? —pregunta el vendedor.\n—No.\n—Pues míralo con más respeto.\n\nPodría ser valioso o solo estar muy bien envuelto."
+      },
+      "expedition.peddler.appraisal.1": {
+        "before": "No reconoces el objeto. Entre las palabras solemnes y las pausas ensayadas, el precio te parece bastante inflado.",
+        "after": "No identificas el objeto. El vendedor repite exactamente la misma historia, salvo que cambia el lugar donde dice haberlo encontrado. Cuando se lo señalas, se irrita.\n\n—He viajado mucho. Los lugares se parecen.\n\nSu forma de vender no inspira confianza, pero todavía no puedes valorar el contenido."
+      },
+      "expedition.peddler.appraisal.2": {
+        "before": "Aún no sabes qué es. Por la forma del bulto y los detalles del relato, algo así debería valer entre {low} y {high} fichas.",
+        "after": "La forma y el peso aparente del paquete te dan una primera orientación: podría valer entre {low} y {high} fichas.\n\n—¿Cómo lo sostienes para saberlo? —pregunta el comerciante.\n—No lo sostengo. No me dejas.\n—Exacto. Estás adivinando.\n\nEn eso no le falta del todo razón."
+      },
+      "expedition.peddler.appraisal.3": {
+        "before": "La silueta y los detalles del relato te dan una pista: {item}. Si has acertado, debería valer entre {low} y {high} fichas.",
+        "after": "El contorno te recuerda a {item}. Si aciertas, debería valer entre {low} y {high} fichas.\n\n—Parece que reconoces algo —dice el vendedor.\n—Tal vez.\n—Entonces quizá debería subir el precio.\n\nTe guardas tu estimación."
+      },
+      "expedition.peddler.appraisal.4": {
+        "before": "Casi no te quedan dudas sobre lo que hay en el bulto: {item}. Debería valer entre {low} y {high} fichas.",
+        "after": "Estás casi seguro de que el paquete contiene {item}, cuyo precio razonable estaría entre {low} y {high} fichas.\n\nEl vendedor observa tu expresión.\n\n—De repente ya no pareces necesitar mis explicaciones.\n\nAcerca discretamente el paquete al pecho."
+      },
+      "expedition.peddler.appraisal.5": {
+        "before": "Reconoces lo que hay bajo el envoltorio: {item}. Sabes para qué sirve y cuánto vale: unas {value} fichas.",
+        "after": "Por la forma y los detalles técnicos del relato, reconoces {item}. Su valor real ronda las {value} fichas.\n\n—¿Ya habías visto uno?\n—Sí.\n—Entonces no cuentes a los demás cómo lo hago, ¿de acuerdo?\n\nYa no tiene tanta prisa por hablar de milagros."
+      },
+      "expedition.peddler.haggle.exceptional": {
+        "before": "Tus argumentos cortan el gran discurso. «Está bien. Había pedido {old} fichas. Para ti, serán {price}».",
+        "after": "Repasas su historia por el detalle que no encaja. El vendedor abre la boca, mira el paquete y la vuelve a cerrar.\n\n—Bien. Pedía {old} fichas. Te lo dejo por {price}. Y si no repites eso delante de mis clientes, los dos saldremos ganando."
+      },
+      "expedition.peddler.haggle.success": {
+        "before": "Insistes en el punto débil del relato. Tras un largo suspiro: «Pedía {old}. Dejémoslo en {price} fichas».",
+        "after": "Insistes en lo que el comerciante no puede demostrar. Primero intenta interrumpirte, luego empieza a contar con los dedos.\n\n—Pedía {old}. Digamos {price} fichas. No es una confesión, ¿eh? Es un descuento."
+      },
+      "expedition.peddler.haggle.partial": {
+        "before": "«Pedía {old} fichas. Mi oferta es {price}. No dirás que me falta generosidad».",
+        "after": "El vendedor levanta un dedo por cada argumento que das, pero parece perder la cuenta.\n\n—Pedía {old} fichas. Puedo bajar a {price}, no más. Si cedo otra vez tendré que fingir que esto es el doble de sagrado."
+      },
+      "expedition.peddler.haggle.failure": {
+        "before": "Recibes una sonrisa por toda respuesta. El precio sigue en {price} fichas.",
+        "after": "Haces tu oferta. El vendedor se vuelve hacia un porteador como si buscara un testigo.\n\n—¿Has oído? Resulta que tengo que regalar mi trabajo.\n\nEl precio sigue siendo {price} fichas. El porteador continúa su camino sin contestar."
+      },
+      "expedition.peddler.haggle.disaster": {
+        "before": "«Me estás haciendo perder el tiempo. Eran {old} fichas; ahora son {price}».",
+        "after": "Aprietas demasiado. El vendedor se endereza y se cierra el abrigo.\n\n—Ah, no. Pedía {old} fichas. Ahora son {price}.\n—¿Subes el precio porque regateo?\n—No. Porque regateas mal.\n\nEspera a ver si aún quieres discutir."
+      },
+      "expedition.peddler.haggle.exhausted": {
+        "before": "El bulto queda apretado contra el pecho. «Se acabó el regateo. Lo compras o te apartas».",
+        "after": "El vendedor aprieta el paquete contra las costillas.\n\n—Ya hemos regateado. Hemos vuelto a hablar de la historia. Otra vez a regatear. Ahora lo compras o me dejas respirar.\n\nSe hace a un lado para ver si vienen otros clientes."
+      },
+      "lower.context.extortion.scene": {
+        "before": "Tres personas conversan a la entrada de un callejón, entre dos paredes remendadas. Esperas a que te hagan sitio.\n\n{leader} se mueve hacia el mismo lado que tú, con una llave inglesa en la mano.\n\n«No tan deprisa.»\n\n{second} se coloca detrás de ti con un tubo en la mano; al otro lado, {third} sostiene un trozo de tubo contra una pierna.\n\n«Solo quiero pasar.»\n\n«Sí, eso ya lo hemos entendido. Nos dejas alguna cosita y pasas.»\n\nLa llave baja hasta la altura del muslo. Nadie se aparta.",
+        "after": "A la entrada del callejón, tres personas discuten sobre a quién le tocaba vigilar. Se callan cuando te acercas.\n\n{leader} juega con una llave inglesa sin apartar los ojos de ti.\n\n—Mira, alguien con prisa. Llegas en buen momento.\n—Dijimos que lo dejaríamos —murmura {second}, colocándose ya a tu espalda.\n—Dijimos que pararíamos cuando dejara de dar dinero.\n\n{third} espera contra la otra pared, con un trozo de tubo en la mano, mirando tus bolsillos más que tu cara.\n\n—¿Qué queréis para dejarme pasar?\n—Un pequeño detalle. Después nos volvemos encantadores.\n—Te estás pasando —murmura una voz del grupo.\n\nLa llave inglesa baja junto a un muslo. Las dos salidas siguen ocupadas."
+      },
+      "lower.context.extortion.intimidateFailed": {
+        "before": "«Pues venga.»\n\nLa persona de la llave inglesa alza la barbilla hacia ti. A tu espalda se levanta un tubo.\n\nVuelves a mirar la salida. Se han acercado; ahora tienes menos espacio para moverte que antes de lanzar tu amenaza.",
+        "after": "Amenazas a quien sostiene la llave inglesa. La sonrisa desaparece, pero nadie retrocede.\n\n—¿Quieres que lo probemos?\n—Déjalo —dice una voz detrás de ti—. Solo queremos que pague.\n—¡Pues que pague!\n\nEl tubo se levanta. Las bromas dejan paso a la impaciencia y el callejón parece de pronto más estrecho."
+      },
+      "lower.context.extortion.persuadeFailed": {
+        "before": "Te dejan terminar y la llave golpea una vez la pared.\n\n«Sí, lo hemos entendido. Tú quieres pasar. Queremos algo a cambio.»\n\nLa mano sigue tendida ante ti. A tu espalda alguien suspira con fuerza, como si fueras tú quien estuviera haciendo perder el tiempo a todo el mundo.",
+        "after": "Intentas explicar por qué no tienes nada que darles. Te dejan acabar, algo que casi parece prometedor.\n\n—Qué pena —dice una voz—. ¿Quieres que llore?\n—Déjalo —responde otra—. No ayudas.\n—Yo tampoco como todos los días.\n\nQuien lleva la llave golpea la pared dos veces.\n\n—Bueno. ¿Qué nos das, entonces?\n\nNo han cedido. Su desacuerdo no ha abierto el paso."
+      },
+      "lower.context.extortion.intimateRejected": {
+        "before": "Terminas la propuesta en voz baja. Por un momento nadie habla.\n\n«No. Piensa en otra cosa.»\n\nA tu espalda suena una risa breve. La llave inglesa sigue ahí, a la altura de tu vientre, y las otras dos personas no te dejan espacio para pasar.",
+        "after": "Propones otra cosa en voz baja, esperando evitar el pago exigido. El grupo tarda un instante en entenderlo.\n\n—No —responde secamente quien lleva la llave inglesa.\n\nAlguien detrás de ti suelta una risita, pero se calla al ver que nadie le sigue.\n\n—Te pedimos que pagues para pasar. Busca otra cosa.\n\nEl callejón sigue bloqueado. Tu oferta no ha vuelto a nadie más amable."
+      },
+      "lower.context.extortion.giftPrompt": {
+        "before": "«A ver qué llevas.»\n\nLa mano sigue abierta ante ti. Repasas tus cosas e intentas decidir de qué puedes prescindir. Alguien se impacienta detrás de tu hombro.\n\n«No vamos a pasar aquí todo el día.»",
+        "after": "Una mano se abre ante ti.\n\n—Vamos. A ver qué llevas.\n—No hace falta sacar todo —dice quien tiene el tubo—. No vamos a montar un puesto.\n—¿Y ahora eliges tú?\n\nBuscas entre tus cosas algo de lo que puedas prescindir. Esperan sin ponerse muy de acuerdo sobre qué sería un pago suficiente."
+      },
+      "lower.context.extortion.result.paid": {
+        "before": "«¿Os vale esto?»\n\nLes muestras lo que ofreces: {item}. Una mano se lo lleva antes de que llegue la respuesta.\n\n«Valdrá.»\n\nLas otras dos personas se pegan a las paredes. Pasas de lado, sin perder de vista la llave inglesa. A tu espalda vuelve la conversación, pero una risa se corta cuando miras atrás.",
+        "after": "Les enseñas tu oferta: {item}.\n\n—¿Os sirve?\n\nUna mano se queda con el objeto o la provisión antes de que el grupo decida qué responder.\n\n—Sí, vale.\n—Podríamos haber pedido más —murmura alguien.\n—Pues la próxima vez lo pides tú.\n\nSe aprietan contra las paredes para dejarte pasar. A tu espalda vuelve la discusión, pero ya no hablan de ti."
+      },
+      "lower.context.extortion.result.intimate": {
+        "before": "El arreglo con {leader} se cumple aparte, bajo amenaza, mientras las otras dos personas vigilan el callejón.\n\nAl fin te dejan marchar. Te alejas sin mirar atrás; tu respiración tarda en calmarse.",
+        "after": "El arreglo con {leader} tiene lugar aparte, bajo amenaza, mientras los otros dos vigilan el callejón.\n\nCuando te dejan marchar, uno de los cómplices intenta bromear. Otro le manda callar.\n\nEn la esquina te arreglas la manga y vuelves a arreglártela. Detrás de ti los tres reanudan su conversación y la llave inglesa vuelve a golpear suavemente la pared."
+      },
+      "lower.context.extortion.result.persuade.success": {
+        "before": "«¿De verdad vais a impedirme pasar por esto?»\n\nVuelves a explicarte con paciencia. Al final la mano tendida baja.\n\n«Bueno, anda. Pasa.»\n\n«Solo estábamos hablando», añade una voz a tu espalda.\n\nNo te paras a averiguar si es una broma. Avanzas en cuanto te dejan espacio.",
+        "after": "Repites tu explicación sin alzar la voz. Quien lleva el tubo escucha y mira a la persona de la llave inglesa.\n\n—En serio, deja que pase. Ya hemos perdido bastante tiempo.\n—Sobre todo, no hemos ganado nada.\n—Justo.\n\nAl fin baja la llave. Pasas antes de que alguien proponga un nuevo trato.\n\n—Solo queríamos hablar —gritan detrás de ti.\n\nEsta vez nadie se ríe."
+      }
+    },
+    "hu": {
+      "long.prisoner.lead": {
+        "before": "A Kaszárnyában rád bíznak egy kihallgatást. {prisoner} az asztalon tartja a kezét. „Tudom, hol az élelem. De előbb részt kérek belőle valakinek: {sister}. Mielőtt maguk elviszik az egészet. A családomhoz tartozik. Számít rám.” A két kéz összekulcsolódik. „Szóval megígéri, vagy nem?”",
+        "after": "A Kaszárnyában {prisoner} kihallgatását bízzák rád. A szék minden mozdulatra megnyikordul. Az asztalon egy tál víz áll érintetlenül.\n\n– A zsákok? Persze, hogy tudom, hol vannak. Az őrnek is elmondtam. Azt felelte: „Majd meglátjuk.” Nálatok ez azt jelenti, hogy nem?\n– Mit akarsz pontosan?\n– Egy részt {sister} számára. Nem magamnak. Neki.\n\nEgy kéz közelebb húzza a tálat, aztán visszatolja.\n\n– Mindent elvisztek. Ismerem én a nyilvántartásotokat: ha a zsákok egyszer bekerülnek az ajtótok mögé, senki sem látja őket többet. Azt akarom, hogy előbb jusson valakinek belőlük. És hallani akarom, hogy megígéred.\n\nA folyosón valaki kulcsért kiált. A csend visszatértéig a tekintet végig rajtad marad.\n\n– Mondhatsz nemet. De akkor ne kérdezzétek tovább a címet."
+      },
+      "long.prisoner.result.resisted": {
+        "before": "„Maga a helyet akarja. Én egy ígéretet.” {prisoner} elhallgat. Megegyezés nélkül nincs se hely, se étel.",
+        "after": "– Legalább azt elmondhatnád, hol keressük.\n– Te meg igent mondhatnál.\n\n{prisoner} a vizes tál fölé hajol, sokáig nézi, majd térddel hátratolja a széket.\n\n– Látod? Ugyanazt a két mondatot hajtogatjuk újra meg újra. Te címet akartál, én ígéretet. Egyikünk sem kapott semmit.\n\nA kihallgatás helyszín és visszaszerzett élelem nélkül ér véget."
+      },
+      "long.prisoner.result.threat_failed": {
+        "before": "{prisoner} nem süti le a szemét. „Hát rajta. Nem maguk lesznek az egyetlenek, akik haragszanak rám.” A fenyegetéssel nem jutsz közelebb a rejtekhelyhez.",
+        "after": "A fenyegetés nem töri meg {prisoner} hallgatását. A túloldalról inkább ideges nevetés hallatszik.\n\n– Azt hiszed, most vernének meg először étel miatt?\n\nTovább erősködsz. A nevetés elhal.\n\n– Nem mondok címet azért, hogy aztán az, aki arra az ételre vár csak nézze, ahogy elviszitek a zsákokat. Hívj, akit akarsz.\n\nA rejtekhelyet nem tudod meg, de a fenyegetésre emlékezni fognak."
+      },
+      "long.prisoner.result.closed": {
+        "before": "Lezárod a kihallgatást. Az ajtó becsukódik, de címet nem kaptál. A kérdéseid megválaszolatlanul maradnak.",
+        "after": "Becsukod az aktát.\n\n– Ennyi? – kérdezi a veled szemben ülő.\n– Mára.\n– Akkor mondd meg az őrnek, hogy ne hozzon ide óránként valakit. Mind ugyanazt kérdezi, de a választ egyik sem hallja meg.\n\nA folyosón már fordul egy másik zárban a kulcs. A rejtekhely címét nem tudtad meg."
+      },
+      "long.prisoner.cache.lead": {
+        "before": "Az adagokkal teli ládák és zsákok között kell átpréselődnöd, hogy a rejtekhely végébe láss. Több tucat embernek hetekre elég élelem. Lakók töltik fel ezt a tartalékot a következő ínségre; {prisoner} zsákmánya is ide került. {sister} is számít ezekre a zsákokra.",
+        "after": "Oldalazva kell átférned két ládasor között, hogy eljuss a rejtekhely végébe. Három zsákot laza kötél fog össze; az egyiken elmosódott írás látszik, mintha névsort firkáltak volna rá.\n\nEz nem egyetlen ember zsákmánya. A lakók élelmet tettek félre a következő hiány idejére. A {prisoner} által ellopott ennivaló a többiek készletéhez került.\n\nMegszámolod, visszamész az első halomhoz, újraszámolod: több tucat embernek hetekre elég. {sister} is számít egy részére. Nem mindegy, hogy mindent elviszel, betartod az ígéreted, vagy elrejtesz valamennyit."
+      },
+      "long.prisoner.cache.result.all": {
+        "before": "Az egész tartalékot átadod a Kaszárnyának. Megszámolják és elviszik a ládákat, aztán a zsákokat. Mire a hordárok elmennek, csak a nyomok maradnak a porban.",
+        "after": "Elrendeled, hogy minden ládát és zsákot vigyenek a Kaszárnya hivatalos raktárába. A harmadik halomnál a hordárok vitatkozni kezdenek: egyiküknek kettővel kevesebb zsák jön ki, a másik esküszik, hogy azok már kint vannak.\n\n– Akkor számoljátok meg a bejáratnál – vágja rá valaki. – Én biztos nem cipelem vissza őket csak úgy.\n\nÚjraszámoltatod a rakományt. Végül mindent elvisznek. A földön világos porcsíkok jelölik az egykori zsákhalmokat. Senkit sem bíztak meg azzal, hogy értesítse azokat, akik feltöltötték a rejtekhelyet."
+      },
+      "long.prisoner.cache.result.promise": {
+        "before": "Mielőtt bárki hozzányúlna a többihez, gondoskodsz róla, hogy {sister} megkapja a részét. A szállításhoz különrakják a zsákokat. A jelentésben pontosan feltünteted az átadott részt.",
+        "after": "Előbb félreteteted {sister} részét, csak azután osztják el a többit. Miközben bekötnek egy zsákot, a számolással megbízott ember megkérdezi:\n\n– Melyik könyvbe írjam?\n– A megtalált készletek közé. A címzett nevével.\n– Ebből beszéd lesz.\n– Akkor olvashatóan írd le.\n\nA részt eljuttatják a címzetthez. A jelentésedből kiderül, mit adtak át, és mi került a hivatalos készletbe. Ezúttal nyoma marad a betartott ígéretnek."
+      },
+      "long.prisoner.cache.result.protected": {
+        "before": "Kisebb leletet jelentesz. Néhány zsák a hivatalos raktárakba kerül; a tartalék nagy része a hátsó ládák mögött marad. A jelentésbe csak az elszállított zsákokat írod be.",
+        "after": "Néhány zsákot jelentesz be, a többit a ládák mögött hagyod. Rakodáskor valaki a meghagyott sorra mutat.\n\n– És azok?\n– Azok nem részei a lefoglalásnak.\n\nAz illető rád néz, majd folytatja a munkát. Harmadik kérdés már nem hangzik el.\n\nA jelentésed csak az elvitt zsákokat sorolja fel. A többi rejtve marad azoknak, akik számítottak rá; ha egyszer kiderül az eltérés, ott lesz az aláírásod a papíron."
+      },
+      "long.prisoner.cache.result.skimmed": {
+        "before": "A jelentés megírása előtt kinyitod a zsákodat. A kivett élelem: {amount} adag. Bezárod a zsákot, és folytatod a ládák számolását.",
+        "after": "Mielőtt megírnád a jelentést, {amount} adag élelmet csúsztatsz a táskádba. A szövet olyan hangosan reccsen, hogy egy pillanatra megdermedsz. Senki sem jön.\n\nBecsatolod a táskát, eligazítod az előtted álló halmot, majd folytatod a számolást. A jelentésben nincs szó arról, amit elvettél. Távozáskor az élelem súlyát érzed a válladon."
+      },
+      "council.investigator.aftermath.supervisorApprove.text": {
+        "before": "A felettesed megkocogtatja a jelentést. „Megállta a helyét. Ellenőriztük.” Várod a folytatást. „Ez dicséret volt. Ne nézzen már így rám.”",
+        "after": "A felettesed visszateszi eléd a jelentést.\n\n– Nos. Ellenőriztük. Rendben van.\n– És a mellékletek?\n– Azok is. Amikor azt mondom, rendben van, a mellékleteket is megnéztem.\n\nAz aktát félreteszi, aztán rögtön visszahúzza a halomból.\n\n– Csak biztos akartam lenni benne, hogy nem egy másolási hiba miatt vádolunk valakit. Most nem erről van szó. Szép munka.\n\nA dicséret mintha nehezebben menne, mint a számok ellenőrzése."
+      },
+      "council.investigator.aftermath.supervisorRebuke.text": {
+        "before": "Eléd esik a jelentés. „A következtetése nem állja meg a helyét. Ezt találtuk utána.” A felettesed hangja egyenletes marad. „Olvassa el újra. Aztán mondja el, hogyan jutott erre a következtetésre.”",
+        "after": "A felettesed két behajtott sarkú lappal adja vissza az aktát.\n\n– Itt. És itt. A jelentésed után mást is találtunk.\n– Apróságokat?\n– Olyan apróságokat, amelyek megváltoztatják a következtetést.\n\nElmagyarázod, hogyan jutottál erre. Végighallgat, aztán a második oldalra mutat.\n\n– Lehet, hogy ezt nem tudhattad. De te azt írtad, biztos vagy benne. Az nem ugyanaz.\n\nÚjra nálad az akta. Az ellentmondásokat kell megmagyaráznod, nem csupán az aláírásodat védened."
+      },
+      "council.investigator.aftermath.supervisorUneasy.text": {
+        "before": "„A jelentést elfogadtuk.” A felettesed rád sem nézve újraolvas egy sort. „Nem tudom, én jobban csináltam volna-e. Attól még nem tetszik.”",
+        "after": "A jelentést elfogadták. A felettesed fel sem néz, miközben közli.\n\n– Le lehet iktatni.\n– Valami kifogás?\n– Ha lenne olyan kifogásom, amit meg tudok védeni, leírtam volna.\n\nSokáig ugyanazt a sort nézi.\n\n– Tegnap este újraolvastam a vallomásokat. Arra gondoltam, talán én is így döntöttem volna. Aztán egész éjjel reméltem, hogy mégsem.\n\nVisszakapod az aktát. Elfogadva, de nem elfelejtve."
+      },
+      "council.investigator.aftermath.politicalShock.text": {
+        "before": "Az ügy kikerült a nyomozóirodából. A tanácsosok vitatkoznak; máshol elhalkulnak, amint elhangzik egy név. Idegenek kérdezik, mit tudsz. Másokat inkább az érdekel, kinek az oldalán állsz.",
+        "after": "Az ügy már nem fér el egy aktában. A Tanács folyosóján ketten egymás szavába vágva vitatkoznak a következtetéseden. Az egyik azt állítja, mindig is tudta. A másik azt kérdi, miért nem beszélt senki korábban.\n\n– Elolvastad egyáltalán a jelentést?\n– Eleget olvastam.\n– Akkor nem olvastad.\n\nA negyedekben idegenek állítanak meg, hogy megtudják, mi történt valójában. Van, aki tényeket akar; más csak egy nevet, amit továbbadhat. Egyik válaszoddal sem nyugtatsz meg mindenkit."
+      },
+      "council.investigator.aftermath.retaliation.text": {
+        "before": "{name} az utadba áll. A név ismerős az egyik aktádból. „Azt hitted, vége, amint leadtad azt a papírt?”",
+        "after": "Egy szűk átjáró végén {name} az utadba áll. Előbb ismered fel az arcát, mint hogy eszedbe jutna az akta.\n\n– Engem nézz. Ne a papírjaidat. Engem.\n\nMegpróbálsz kikerülni, de veled mozdul.\n\n– Elolvasták, amit írtál. Nálunk senki sem várta meg a magyarázatot. Úgyhogy most te hallgatsz meg engem két percig. Egyszer az életben.\n\nEgy kéz a ruhaujjadra szorul. Érted, hogy ezt a beszélgetést nem lehet egyszerűen egy akta becsukásával befejezni."
+      },
+      "council.investigator.aftermath.retaliation.fightIntro": {
+        "before": "{name} még közelebb lép. Nem marad idő a bizonyítékok átbeszélésére.",
+        "after": "{name} erősebben megragad. Megpróbálod kiszabadítani a karod.\n\n– Na, most már mennél?\n\nAz első lökés a falhoz vág. Nem lesz időd végigvenni a bizonyítékokat."
+      },
+      "council.investigator.aftermath.retaliation.result": {
+        "before": "Újra hallod az utca zaját. Hangok kérdezik, mi történt. A válaszok közül megint kihallod az ügy nevét.",
+        "after": "Amikor abbamaradnak az ütések, valaki mögötted megkérdi, kell-e orvosi segítség. Másvalaki azt mondja, előbb válasszák szét őket; nem világos, kihez beszél.\n\nMeghallod az ügy nevét, aztán valaki rosszul ismétli meg. A verekedés egyelőre véget ért. A jelentés ettől nem lett kevésbé valóságos."
+      },
+      "council.investigator.aftermath.retaliation.leaveResult": {
+        "before": "Félreállsz, és szó nélkül elmész. Gúnyos nevetés kísér a sarokig. Befordulsz, és a nevetés végül elvész a többi hang között.",
+        "after": "Kiszabadítod magad, és inkább elmész, mint hogy visszaszólj.\n\n– Úgy van. Menj csak vissza írogatni – kiáltják utánad.\n\nA sarkon valaki félreáll, hogy elengedjen, aztán visszanéz a zaj felé. Továbbmész. Senki sem ütött meg, de a találkozás tovább marad veled, mint az út hazáig."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.chargeStorekeeper": {
+        "before": "A jelentés a raktárost teszi felelőssé. A neve jól láthatóan ott áll az elején. A könyvek többi aláírását nem vizsgálja a lezárás. Az ügy lezárult; a ládák nem kerültek elő.",
+        "after": "A jelentésed a raktárost vádolja. A szállítási táblánál valaki megkérdezi, ki írta alá az utolsó átvételt.\n\n– A raktáros. Itt van.\n– Olvasni én is tudok. Azt kérdezem, ki mondta neki, hogy tegye meg.\n\nNem érkezik válasz. A többi aláírás nem szerepel a következtetésedben. Az ügyet lezárták, de a ládák nem kerültek elő, és a kérdés ott marad a folyosón."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.arrestAdviser": {
+        "before": "A tanácsadót felelősségre vonták. Két kérelem várja az asztalán: az egyik a ládák visszaadását követeli, a másik azt kérdezi, ki felel az Égetőknek, ha kevés lesz a sarc. A hivatal ugyanazzal a zsineggel kötötte össze őket.",
+        "after": "A jelentésed egy tanácsost hoz összefüggésbe az üggyel. Az iktatóba szinte egyszerre két kérelem érkezik: az egyik az eltűnt ládákat követeli, a másik azt kérdezi, mit feleljenek az Égetőknek, ha hiányos lesz az adó.\n\n– Melyikre válaszoljak előbb? – kérdezi az írnok.\n– Arra, amelyikről tudunk valamit.\n– Pont ez a baj.\n\nAz írnok ugyanazzal a madzaggal köti össze a két kérelmet. Senki sem nevet. Jó lenne, ha csak vicc volna."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.concealReserve": {
+        "before": "A hivatalból nem indult vád. A ládák továbbra sem szerepelnek a nyilvános nyilvántartásban. Újabb lapot kell aláírni: az Égetők által várt mennyiség, a bevallott mennyiség és a különbség. Most már tudja, mit jelent a harmadik oszlop.",
+        "after": "Senkit sem vádoltál meg. A titkos készlet továbbra sem szerepel a nyilvános nyilvántartásban.\n\nA sarc elszámolásával megbízott ember újabb aláírandó lapot nyújt át.\n\n– A kért mennyiség. A bevallott mennyiség. És ez a középső oszlop... mi ez?\n– A különbség.\n– Látom én. Azt kérdem, hová megy.\n\nMost már tudod a választ. A másik még mindig vár, ujjával a harmadik oszlopon."
+      },
+      "council.investigator.aftermath.specific.tributeReserve.legalizeReserve": {
+        "before": "Nyilvántartásba vette a titkos készletet, és nyilvános szabályokat követelt hozzá. Egyelőre nem dőlt el, kinél lesz a kulcs, ki nyithatja fel, vagy mit mondanak azoknak, akik éheztek, miközben a ládákat töltötték.",
+        "after": "Azt kérted, hogy a rejtett tartalékot ismerjék el, és nyilvános szabályok vonatkozzanak rá. Az irodában rögtön vita támad.\n\n– Kinél lesz a kulcs?\n– Még nem tartunk ott.\n– Dehogynem. Ha leírjuk, valakinek ki kell nyitnia az ajtót.\n\nEgy másik hang azt kérdezi, ki magyarázza majd meg ezeknek a ládáknak a létét az adagjukra váró családoknak. Mindenki a szabályzatról kezd beszélni. A kérdés mindig visszatér, amikor valaki témát váltana."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.blameWorker": {
+        "before": "A jelentés a munkást teszi felelőssé a balesetért. Az elmaradt munkabér kérdése megoldatlan marad. A döntés egy sorban elfér; a sérülésből lett adósságot nem lehet ilyen könnyen kihúzni.",
+        "after": "A jelentés a munkást teszi felelőssé a balesetért. Egy hivatali dolgozó ujjával követi a következtetést.\n\n– Akkor lezárhatjuk?\n– Az ügyet, igen.\n– És a kifizetetlen napok?\n\nA megfelelő pontra mutatsz. Elolvassa, aztán helyet keres egy megjegyzésnek.\n\n– Erre itt alig van hely.\n\nA balesetnek van felelőse. Az adósság és a kiesett bér ugyanúgy megmarad."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.chargeForeman": {
+        "before": "A művezetőt felelősségre vonták. A gépek tovább dolgoznak a műhelyben, a munkás adóssága pedig nem tűnt el. Valaki választalan kérdést írt az aktára: ki ellenőrzi a védőlapokat a következő műszakban?",
+        "after": "A jelentés a művezetőt hozza összefüggésbe a balesettel. A műhelyben a gép tovább jár. Valaki egy kérdést firkált a jelentés aljára: „Ki ellenőrzi a védőburkolatot a következő műszak előtt?”\n\n– Én nem – mondja egy hang az asztal mellől.\n– Téged nem is kértek.\n– Na, éppen ez az. Senkit sem kértek.\n\nA munkások tovább dolgoznak. A sérült ember adósságai nem tűntek el a döntéstől."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.challengeLender": {
+        "before": "A jelentés felelősségre vonja a hitelezőt. A kamatra és a törlesztésre pontos szavak vannak. A sérült kéznek, amely miatt a kölcsön kellett, még mindig másik rovat jut az aktában.",
+        "after": "A jelentésed felelősségre vonja a hitelezőt. Az iktatóban valaki rubrikát keres a vitatott törlesztéseknek.\n\n– Uzsorakamat, az van. Vitatott részlet, az is. És a kéz, amivel már nem lehet dolgozni?\n– Az az orvosi aktában van.\n– Persze. Egy másik aktában.\n\nA számokat feljegyzik. A sérüléshez, amely miatt a kölcsönt fel kellett venni, még egy ajtón át vezet az út."
+      },
+      "council.investigator.aftermath.specific.workshopDebt.recordUnsafeWork": {
+        "before": "A jelentése nem nevez meg egyetlen bűnöst. Összekapcsolja a gépet, a visszatartott bért és a sérülés után felvett kölcsönt. A felettese az utolsó oldalnál megáll. „Három hivatalt kell értesítenünk”, mondja. Azért aláírja.",
+        "after": "A jelentésed összeköti a veszélyes gépet, a visszatartott béreket és a baleset után felvett kölcsönt, anélkül hogy egyetlen bűnöst nevezne meg.\n\nA felettesed elolvassa az utolsó oldalt, visszalapoz az elsőre, és felsóhajt.\n\n– Tudod, hogy három hivatalnak kell szólnunk?\n– Igen.\n– És mind azt fogja kérdezni tőlem, ki válaszol?\n– Igen.\n\nEgy pillanatig rád néz.\n\n– Legalább nem csinosítottad ki a történetet, hogy kevesebb dolgom legyen.\n\nAláírja a jelentést."
+      },
+      "council.investigator.aftermath.specific.sweetSleep.exposeOfficial": {
+        "before": "Az akta egy tanácsi tisztviselőt vádol azzal, hogy a szavazás előtt elkábíttatta a résztvevőket. Az orvosi feljegyzéseket és a felszolgáló vallomását külön másolták le. A margón ez áll: „Ki olvashatja ezt?” Még nincs válasz.",
+        "after": "A jelentésed a Tanács egyik tisztviselőjét vádolja azzal, hogy a szavazás előtt bedrogoztatta a résztvevőket. Az orvosi lapokról és a felszolgáló vallomásáról külön másolat készült.\n\nAz iktatóban valaki visszatesz eléd egy példányt.\n\n– Ki olvashatja ezt?\n– Az arra jogosultak.\n– Jó. De pontosan kik?\n\nEgy másik alkalmazott lép be, meglátja a címet, és lelassít. Az első a lapot arccal lefelé fordítja. A kérdés nyitva marad."
+      },
+      "council.investigator.aftermath.specific.sweetSleep.buryForOrder": {
+        "before": "A lezárásban egyetlen felelős neve sem szerepel. A nyilvántartás pánikot, zavargást és az összeesettek számát említi. Az egyik orvosi lap az anyagot is megnevezi. A többi mögé került, írással lefelé.",
+        "after": "A következtetésed senkit sem nevez meg felelősként. Csak a pánikot, a rendzavarást és azokat sorolja fel, akik összeestek a szavazás alatt.\n\nAz iktató egyik dolgozója az orvosi lapokat a jelentés mögé teszi.\n\n– Ezt is? Itt egy anyagról írnak.\n– Maradjon az aktában.\n– Nem azt kérdeztem, marad-e. Azt kérdeztem, hová tegyem.\n\nA lap végül a többi mögé kerül, írással lefelé. A nyilvános jegyzékből nem derül majd ki, mi áll rajta."
+      },
+      "expedition.peddler.approach": {
+        "before": "{name} két szekér között elállja az utadat, körbenéz, majd éppen annyira nyitja szét a kabátját, hogy láthass egy szorosan becsomagolt tárgyat.",
+        "after": "Két szekér között {name} eléd áll, majd rögtön hátrafordul, mert egy hordár majdnem nekiment a kabátja alá rejtett csomagnak.\n\n– Hé! Nézz a lábad elé!\n\nAmint eladni akar valamit, visszatér a mosolya.\n\n– Gyere közelebb. Én ezt nem teszem ki asztalra, rögtön ellopnák. És ki sírna utána? Hát én, persze."
+      },
+      "expedition.peddler.doubt": {
+        "before": "A történet lenyűgöző. Éppen ezért egyetlen szavát sem hiszed el.",
+        "after": "A történet bámulatosan hihetetlen. Leginkább azt veszed észre, hogy az árus egyetlen kérdésedet sem hagyja befejezni, máris a következő hőstettét meséli."
+      },
+      "expedition.peddler.hidden": {
+        "before": "A csomag egy pillanatra sem kerül ki az árus kezéből. A csodát megveheted, de előtte nem vizsgálhatod meg.",
+        "after": "Amint a csomag felé nyúlsz, a kabát egy mozdulattal összecsukódik.\n\n– A benne lévő dolgot veszed meg, nem a tapogatás jogát. Állítólag így működik a kereskedelem."
+      },
+      "expedition.peddler.why.answer": {
+        "before": "Az árus szinte sértődött képet vág. 'Egy pokrócon, a tükrök meg a csészék között? A hivatalnokok délre elszednék tőlem. Vagy valami idióta leejtené, miközben azt kérdezi, mire jó.'",
+        "after": "– A többi kacat közé? A pokrócomra?\n\nAz árus úgy tesz, mintha helyet keresne a kincsének.\n\n– Egy repedt csésze meg egy torzító tükör közé? Nem. Valaki kárt tenne benne. Vagy még azt mondanák, hogy loptam. Micsoda igazságtalanság lenne.\n\nNémán nézed.\n\n– Jó, jó. Már így is eleget vádolnak."
+      },
+      "expedition.peddler.result.bought": {
+        "before": "Kifizetsz {price} zsetont, és végre hozzád kerül a csomag. Kibontod, és előkerül a sokat dicsért tárgy: {item}.",
+        "after": "Leszámolsz {price} zsetont. Az árus jóval kevesebb költészettel számolja újra, mint amennyivel a történeteit mesélte.\n\n– Jó, jó. Megvan mind.\n\nA csomag végre kezet cserél. A sok réteg alatt ez lapul: {item}. A kereskedő az arcodat figyeli, és már készül bizonygatni, hogy ő mindezt előre elmondta."
+      },
+      "expedition.peddler.result.refused": {
+        "before": "Az árus azonnal összezárja a kabátját. 'Majd fizet valaki, akinek több a képzelőereje.' Azzal a csomag eltűnik vele a tömegben.",
+        "after": "Nem kéred. Az árus mosolya egy pillanatra lehervad.\n\n– Persze. Ha meghalok, majd mindenki azt mondja, igazam volt.\n– Még mindig nem árultad el, mi van benne.\n– Na látod. Az emberekkel egyszerűen lehetetlen üzletelni.\n\nÖsszehúzza a kabátját, és eltűnik a szekerek között."
+      },
+      "expedition.peddler.appraisal.0": {
+        "before": "Nincs mihez viszonyítanod. A csomag rejthet kincset, törött szerszámot vagy akár egy szépen becsomagolt követ is.",
+        "after": "Minden oldalról szemügyre veszed a csomagot. Nem tudod megállapítani, mi van benne.\n\n– Látsz valamit? – kérdi az árus.\n– Nem.\n– Akkor nézd nagyobb tisztelettel.\n\nLehet értékes, de az is lehet, hogy csak szépen becsomagolt holmi."
+      },
+      "expedition.peddler.appraisal.1": {
+        "before": "Nem ismered fel a tárgyat. A nagy szavakból és a begyakorolt szünetekből ítélve jócskán felverhették az árát.",
+        "after": "Nem ismered fel a tárgyat. Az árus szóról szóra ugyanazt a történetet mondja, csak éppen most más helyen találta állítólag. Amikor szóvá teszed, megsértődik.\n\n– Sokat utaztam. A helyek hasonlítanak egymásra.\n\nAz előadás nem kelt benned bizalmat, de a csomag értékét továbbra sem tudod."
+      },
+      "expedition.peddler.appraisal.2": {
+        "before": "Még mindig nem tudod, mi lehet benne. A csomag alakja és a történet részletei alapján egy ilyen tárgy nagyjából {low}–{high} zsetont érhet.",
+        "after": "A csomag alakja és vélhető súlya alapján először tudsz becslést adni: talán {low}–{high} zsetont érhet.\n\n– Hogy tudod megmondani, ha meg sem fogod? – kérdi az árus.\n– Nem hagyod, hogy megfogjam.\n– Na ugye. Csak találgatsz.\n\nEbben azért nincs teljesen igaza nélkül."
+      },
+      "expedition.peddler.appraisal.3": {
+        "before": "A csomag alakja és a történet részletei alapján van egy jó tipped: {item}. Ha igazad van, nagyjából {low}–{high} zsetont érhet.",
+        "after": "A körvonalból arra gyanakszol, hogy {item} van benne. Ha igazad van, {low}–{high} zsetont érhet.\n\n– Mintha ismernéd – mondja az árus.\n– Talán.\n– Akkor lehet, hogy árat kell emelnem.\n\nInkább megtartod magadnak a becslésedet."
+      },
+      "expedition.peddler.appraisal.4": {
+        "before": "Szinte biztos vagy benne, mi van a csomagban: {item}. A reális értéke nagyjából {low}–{high} zseton.",
+        "after": "Szinte biztos vagy benne, hogy a csomagban {item} van, amelynek tisztességes ára körülbelül {low}–{high} zseton.\n\nAz árus az arcodat fürkészi.\n\n– Egyszerre úgy látom, már nincs szükséged a magyarázataimra.\n\nKözelebb húzza magához a csomagot."
+      },
+      "expedition.peddler.appraisal.5": {
+        "before": "Már tudod, mi rejtőzik a csomagban: {item}. Azt is tudod, mire való, és mennyit ér: nagyjából {value} zsetont.",
+        "after": "A forma és a történet műszaki részletei alapján felismered a tárgyat: {item}. A valós értéke nagyjából {value} zseton.\n\n– Láttál már ilyet?\n– Igen.\n– Akkor ne meséld el másoknak, hogyan csinálom, rendben?\n\nMár nem olyan lelkes a csodákat illetően."
+      },
+      "expedition.peddler.haggle.exceptional": {
+        "before": "Az érveid hallatán végre elakad a nagy szónoklat. „Jó. Eddig {old} zsetont kértem. Neked {price}.”",
+        "after": "Rámutatsz a történetében arra, ami nem stimmel. Az árus kinyitja a száját, a csomagra néz, aztán becsukja.\n\n– Jó. {old} zsetont kértem. Legyen {price}. És ha ezt nem ismétled el a többi vevőm előtt, mindketten jól járunk."
+      },
+      "expedition.peddler.haggle.success": {
+        "before": "A mese gyenge pontját feszegeted. Hosszú sóhaj után jön a válasz: „Eddig {old} volt. Legyen {price} zseton.”",
+        "after": "Azt firtatod, amit az árus nem tud bizonyítani. Eleinte a szavadba vág, aztán az ujjain számol.\n\n– {old} volt az ára. Legyen {price} zseton. Ez nem vallomás, hallod. Ez engedmény."
+      },
+      "expedition.peddler.haggle.partial": {
+        "before": "„Eddig {old} zsetont kértem. Az ajánlatom {price}. Azt azért nem mondhatod, hogy nem vagyok nagylelkű.”",
+        "after": "Az árus minden érvedre felemel egy ujjat, de közben mintha elvesztené a számolást.\n\n– {old} zsetont kértem. {price}-ig lemehetek, lejjebb nem. Ha még engedek, kénytelen leszek azt mondani, hogy kétszer ilyen szent."
+      },
+      "expedition.peddler.haggle.failure": {
+        "before": "Az árus mosolyog az érveléseden. Az ár marad {price} zseton.",
+        "after": "Megteszed az ajánlatodat. Az árus egy arra haladó hordár felé fordul, mintha tanút keresne.\n\n– Hallod? Azt szeretnék, hogy ingyen adjam a munkámat.\n\nAz ár marad {price} zseton. A hordár válasz nélkül továbbmegy."
+      },
+      "expedition.peddler.haggle.disaster": {
+        "before": "„Csak az időmet vesztegeted. Az előbb még {old} zseton volt. Most már {price}.”",
+        "after": "Túl messzire mész. Az árus kihúzza magát és összecsukja a kabátját.\n\n– Nem. {old} zsetont kértem. Most {price}.\n– Azért emeled, mert alkudozom?\n– Nem. Mert rosszul alkudozol.\n\nVárja, akarsz-e még vitatkozni."
+      },
+      "expedition.peddler.haggle.exhausted": {
+        "before": "Az árus mindkét karjával magához szorítja a csomagot. 'Nincs több alku. Megveszed, vagy továbbmész.'",
+        "after": "Az árus magához szorítja a csomagot.\n\n– Alkudoztunk. Újra végighallgattuk a történetet. Megint alkudoztunk. Most vagy megveszed, vagy hagysz levegőt venni.\n\nFélreáll, hogy megnézze, jön-e más vevő."
+      },
+      "lower.context.extortion.scene": {
+        "before": "Hárman beszélgetnek egy sikátor bejáratánál, a foltozott falak között. Várod, hogy helyet csináljanak.\n\n{leader} ugyanarra lép, amerre te, kezében egy franciakulccsal.\n\n„Ne olyan gyorsan.”\n\n{second} egy csővel a kezében mögéd áll; a másik oldalon {third} egy csődarabot tart a lába mellett.\n\n„Csak át akarok menni.”\n\n„Igen, azt értjük. Itt hagysz valami apróságot, és mehetsz.”\n\nA franciakulcs leereszkedik combmagasságba. Senki sem áll félre.",
+        "after": "A sikátor bejáratánál hárman azon veszekednek, kinek kellett volna őrködnie. Amikor közeledsz, elhallgatnak.\n\n{leader} csavarkulcsot forgat a kezében, és téged néz.\n\n– Nocsak, valaki siet. Épp jókor jöttél.\n– Azt mondtuk, abbahagyjuk – morogja {second}, miközben már mögéd lép.\n– Azt mondtuk, akkor hagyjuk abba, ha nem fizet.\n\n{third} a szemközti falnál áll, kezében egy csődarabbal, és az arcod helyett a zsebeidet figyeli.\n\n– Mit akartok azért, hogy átengedjetek?\n– Valami apróságot. Utána igazán kedves emberek leszünk.\n– Túlzásba viszed – dörmögi valaki.\n\nA csavarkulcs leereszkedik a comb mellé. Mindkét kijáratot elállják."
+      },
+      "lower.context.extortion.intimidateFailed": {
+        "before": "„Na, rajta.”\n\nA franciakulcsot tartó alak előretolja az állát. A vállad mögött megemelkedik egy csődarab.\n\nÚjra a kijárat felé pillantasz. Mindhárman közelebb húzódtak; most kevesebb helyed van mozogni, mint a fenyegetés előtt.",
+        "after": "Megfenyegeted azt, akinél a csavarkulcs van. A mosoly eltűnik, de senki sem hátrál.\n\n– Ki akarod próbálni?\n– Hagyd – szól valaki mögötted. – Csak azt akarjuk, hogy fizessen.\n– Akkor fizessen!\n\nFelemelkedik a cső. A tréfálkozást ingerültség váltja fel, a sikátor hirtelen szűkebbnek tűnik."
+      },
+      "lower.context.extortion.persuadeFailed": {
+        "before": "Végighallgatnak, aztán a franciakulcs egyszer a falhoz koppan.\n\n„Igen, értjük. Te át akarsz menni. Mi meg akarunk valamit.”\n\nEgy kéz továbbra is ott vár előtted. Mögötted valaki hangosan sóhajt, mintha te tartanál fel mindenkit.",
+        "after": "Elmagyarázod, miért nincs mit adnod. Végighallgatnak, ami már majdnem biztató.\n\n– Szomorú – mondja valaki. – Sírjak is?\n– Hagyd már – szól közbe egy másik. – Ezzel nem segítesz.\n– Én sem eszem mindennap.\n\nA csavarkulcs kétszer koppan a falon.\n\n– Jó. Akkor mit adsz?\n\nNem engednek. A köztük támadt vita sem nyitott utat."
+      },
+      "lower.context.extortion.intimateRejected": {
+        "before": "Halkan fejezed be az ajánlatodat. Egy pillanatra mindenki elhallgat.\n\n„Nem. Találj ki mást.”\n\nMögötted rövid nevetés hallatszik. A franciakulcs még mindig ott van a hasad magasságában, a másik kettő pedig nem hagy helyet, hogy elmenj mellettük.",
+        "after": "Halkan másféle ajánlatot teszel, abban bízva, hogy kiválthatod vele a követelt fizetséget. Egy pillanat kell, míg megértik.\n\n– Nem – mondja kurtán a csavarkulcsos.\n\nValaki mögötted felnevet, aztán elhallgat, mert senki sem csatlakozik.\n\n– Azért kérünk fizetséget, hogy átengedjünk. Találj ki valami mást.\n\nA sikátor zárva marad. Az ajánlatod nem tette kedvesebbé őket."
+      },
+      "lower.context.extortion.giftPrompt": {
+        "before": "„Mutasd, mid van.”\n\nA tenyér nyitva marad előtted. Végignézed a holmidat, próbálod eldönteni, mi nélkül boldogulnál. A vállad mögött valaki türelmetlenkedni kezd.\n\n„Nem érünk rá egész nap.”",
+        "after": "Egy tenyér nyílik ki előtted.\n\n– Na, mutasd, mid van.\n– Nem kell mindent kipakolni – mondja a csövet tartó alak. – Nem piacot nyitunk.\n– Most már te választasz?\n\nA holmid között keresel valamit, amit nélkülözni tudsz. Várnak, bár abban sincs teljes egyetértés, mi számítana megfelelő fizetségnek."
+      },
+      "lower.context.extortion.result.paid": {
+        "before": "„Ez megfelel?”\n\nMegmutatod, mit ajánlasz: {item}. Egy kéz már el is veszi, mielőtt válaszolnának.\n\n„Jó lesz.”\n\nA másik kettő a falhoz húzódik. Oldalazva mész el mellettük, a franciakulcsot figyelve. Mögötted újra beszélgetni kezdenek, de amikor visszanézel, egy nevetés félbeszakad.",
+        "after": "Felmutatod az ajánlatodat: {item}.\n\n– Ez jó lesz?\n\nEgy kéz máris elveszi a holmit, mielőtt a csoport megegyezne a válaszban.\n\n– Jó. Elég lesz.\n– Kérhettünk volna többet – morogja valaki.\n– Legközelebb majd te kérsz.\n\nA falhoz húzódnak, hogy elférj. Mögötted újrakezdődik a veszekedés, de már nem rólad szól."
+      },
+      "lower.context.extortion.result.intimate": {
+        "before": "{leader} félrevonul veled, a másik kettő a sikátort figyeli. A fenyegetés miatt mész bele az alkuba.\n\nVégül elengednek. Hátra sem nézel, miközben elindulsz; eltart egy ideig, mire megnyugszik a légzésed.",
+        "after": "A {leader} részvételével kötött alku félrevonulva, fenyegetés alatt történik, miközben a másik kettő a sikátort figyeli.\n\nAmikor elengednek, az egyik társ tréfálkozni próbál. A másik rászól, hogy fogja be.\n\nA sarkon megigazítod a ruhaujjad, aztán még egyszer megigazítod. Mögötted hárman újra beszélgetni kezdenek, a csavarkulcs pedig halkan a falnak koccan."
+      },
+      "lower.context.extortion.result.persuade.success": {
+        "before": "„Ezért tényleg nem akartok átengedni?”\n\nTürelmesen újrakezded. A kinyújtott kéz végül leereszkedik.\n\n„Jól van. Menj.”\n\n„Csak beszélgettünk” – teszi hozzá valaki mögötted.\n\nNem állsz meg kideríteni, hogy ezt viccnek szánták-e. Amint helyet kapsz, továbbindulsz.",
+        "after": "Hangemelés nélkül megismétled a magyarázatodat. A csövet tartó ember hallgat, majd a csavarkulcsosra néz.\n\n– Komolyan, engedd át. Elég időt vesztegettünk.\n– Inkább az a baj, hogy semmit sem kerestünk.\n– Pontosan.\n\nVégül leereszkedik a csavarkulcs. Elhaladsz mellettük, mielőtt új alkut kínálhatnának.\n\n– Csak beszélgettünk! – kiáltják utánad.\n\nMost senki sem nevet."
+      }
+    }
+  },
+  "caution": "Values are exact, gameplay unchanged"
+}

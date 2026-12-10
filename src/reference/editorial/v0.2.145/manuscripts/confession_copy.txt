@@ -1,0 +1,391 @@
+@@ confession_copy|opening|TEXT|
+== fr
+Au guichet, {a} trie des déclarations tachées d'encre. Une pile est signée, l'autre attend encore. Entre les deux, une tasse de boisson froide.
+
+« Tu sais lire une copie ? J'ai besoin d'un second regard avant la relève. »
+
+{a} vous tend deux feuilles. Sur l'original, {b} déclare : « J'ai pris la caisse sur ordre, devant deux témoins. » Sur la copie, il reste seulement : « J'ai pris la caisse. »
+
+« Il manque une phrase », faites-vous remarquer.
+
+« Je sais. »
+
+{a} tire sa chaise, manifestement épuisé.
+
+« On raccourcit les déclarations. Sinon, il faudrait encore trois personnes ici, et tu les vois, toi, les trois personnes ? »
+
+Vous montrez les mots supprimés. {a} les relit sans enthousiasme.
+
+« Oui, bon. Mais si je rajoute toutes les précisions, je suis encore là demain matin. Et eux, ils veulent leur copie avant ce soir. »
+
+La plume est posée entre vous deux. {a} attend de savoir si vous allez en faire une histoire.
+== en
+At the counter, {a} is sorting ink-stained statements. One pile has been signed; the other is still waiting. Between them sits a cup of cold drink.
+
+“Can you check a copy? I need another pair of eyes before the shift changes.”
+
+{a} hands you two sheets. On the original, {b} states: “I took the crate on orders, in front of two witnesses.” On the copy, only “I took the crate” remains.
+
+“There's a whole sentence missing,” you point out.
+
+“I know.”
+
+{a} pulls the chair closer, plainly exhausted.
+
+“We shorten statements. Otherwise we'd need three more people in here. Do you see three more people?”
+
+You point to the missing words. {a} reads them again without much enthusiasm.
+
+“Yes, all right. But if I put every detail back, I'll still be here tomorrow morning. And they want their copy tonight.”
+
+The pen lies between you. {a} waits to see whether you'll make an issue of it.
+== es
+En el mostrador, {a} ordena declaraciones manchadas de tinta. Una pila está firmada; la otra sigue pendiente. Entre ambas hay una taza con bebida fría.
+
+«¿Sabes revisar una copia? Necesito otros ojos antes del relevo».
+
+{a} te entrega dos hojas. En el original, {b} declara: «Cogí la caja por orden de alguien, delante de dos testigos». En la copia solo queda: «Cogí la caja».
+
+«Falta una frase entera», señalas.
+
+«Ya lo sé».
+
+{a} acerca la silla, con cara de agotamiento.
+
+«Resumimos las declaraciones. Si no, harían falta otras tres personas aquí. ¿Tú ves a esas tres personas?»
+
+Señalas las palabras omitidas. {a} vuelve a leerlas sin demasiado entusiasmo.
+
+«Sí, vale. Pero si pongo todos los detalles, sigo aquí mañana por la mañana. Y ellos quieren la copia esta noche».
+
+La pluma queda entre los dos. {a} espera a ver si vas a montar un problema.
+== hu
+A pultnál {a} tintafoltos vallomásokat rendez. Az egyik halom már alá van írva, a másik még vár. Közöttük egy kihűlt ital áll.
+
+„Át tudnál nézni egy másolatot? Kellene még egy szem a váltás előtt.”
+
+{a} két lapot ad át. Az eredetin {b} ezt vallja: „Parancsra vittem el a ládát, két tanú előtt.” A másolaton már csak ez áll: „Elvittem a ládát.”
+
+„Egy egész mondat hiányzik” – jegyzed meg.
+
+„Tudom.”
+
+{a} közelebb húzza a széket, láthatóan kimerült.
+
+„Rövidítjük a vallomásokat. Különben még három ember kellene ide. Látsz te itt még három embert?”
+
+A kihagyott szavakra mutatsz. {a} kedvetlenül újra elolvassa őket.
+
+„Jó, persze. De ha minden részletet visszaírok, holnap reggel is itt ülök. És nekik még ma este kell a másolat.”
+
+A toll ott hever kettőtök között. {a} várja, hogy ügyet csinálsz-e belőle.
+@@ confession_copy|opening|RESULT|restore
+== fr
+« Cette phrase change tout. Il faut la remettre. »
+
+{a} pose la tête dans ses mains un instant.
+
+« Bon. Donne-moi l'original. Et lis lentement, s'il te plaît. »
+
+Une nouvelle feuille sort du tiroir. Vous dictez mot à mot ; {a} écrit, puis vérifie la copie avec vous.
+
+« Voilà. Maintenant, au moins, c'est bien ce qui a été dit. »
+== en
+“That sentence changes everything. It has to go back in.”
+
+{a} rests a head in both hands for a moment.
+
+“All right. Give me the original. And read slowly, please.”
+
+A fresh sheet comes out of the drawer. You dictate word for word; {a} writes, then checks the new copy with you.
+
+“There. At least this is what was actually said.”
+== es
+«Esa frase lo cambia todo. Hay que ponerla».
+
+{a} se tapa la cara con las manos un instante.
+
+«Vale. Dame el original. Y lee despacio, por favor».
+
+Saca otra hoja del cajón. Dictas palabra por palabra; {a} escribe y luego comprueba contigo la nueva copia.
+
+«Ya está. Al menos ahora dice lo que se declaró».
+== hu
+„Ez a mondat mindent megváltoztat. Vissza kell írni.”
+
+{a} egy pillanatra két tenyerébe temeti az arcát.
+
+„Rendben. Add az eredetit. És lassan olvasd, kérlek.”
+
+Új lap kerül elő a fiókból. Szóról szóra diktálsz; {a} ír, aztán veled együtt ellenőrzi a másolatot.
+
+„Na. Legalább az van rajta, ami tényleg elhangzott.”
+@@ confession_copy|opening|RESULT|short
+== fr
+« Si c'est comme ça qu'on fait ici... »
+
+{a} ne vous laisse pas finir.
+
+« Merci. Il me reste encore toute cette pile. »
+
+La copie est signée. L'original disparaît dans un tiroir plus bas, sous d'autres déclarations.
+
+« Au suivant ! »
+
+La relève arrivera à l'heure. La phrase manquante, elle, ne reviendra pas toute seule.
+== en
+“If that's how things are done here...”
+
+{a} doesn't let you finish.
+
+“Thank you. I've still got this whole pile.”
+
+The copy gets signed. The original disappears into a lower drawer beneath other statements.
+
+“Next!”
+
+The shift will end on time. The missing sentence won't come back by itself.
+== es
+«Si es así como se hace aquí...»
+
+{a} no te deja terminar.
+
+«Gracias. Todavía me queda toda esta pila».
+
+La copia queda firmada. El original desaparece en un cajón inferior, bajo otras declaraciones.
+
+«¡Siguiente!»
+
+El relevo llegará a tiempo. La frase omitida no va a volver por sí sola.
+== hu
+„Ha itt így szokás...”
+
+{a} nem hagyja, hogy befejezd.
+
+„Köszönöm. Még itt van ez az egész halom.”
+
+A másolatot aláírják. Az eredeti egy alsó fiókba kerül, más vallomások alá.
+
+„Következő!”
+
+A váltás időben megérkezik. A hiányzó mondat magától nem fog visszakerülni.
+@@ confession_copy|opening|RESULT|leave
+== fr
+Vous rendez les feuilles.
+
+« Désolé, je préfère ne pas m'en mêler. »
+
+{a} les reprend sans protester.
+
+« Ouais. Je peux pas te forcer. »
+
+Vous vous éloignez. Derrière vous, le guichet s'ouvre à nouveau.
+
+« Est-ce que quelqu'un sait relire une déclaration ? Juste cinq minutes ! »
+== en
+You hand the papers back.
+
+“Sorry. I'd rather not get involved.”
+
+{a} takes them without arguing.
+
+“Yeah. Can't make you.”
+
+You walk away. Behind you, the counter opens again.
+
+“Can anyone check a statement? Five minutes, that's all!”
+== es
+Devuelves los papeles.
+
+«Lo siento. Prefiero no meterme».
+
+{a} los recoge sin protestar.
+
+«Ya. No puedo obligarte».
+
+Te alejas. A tu espalda, vuelven a abrir el mostrador.
+
+«¿Alguien sabe revisar una declaración? ¡Solo cinco minutos!»
+== hu
+Visszaadod a lapokat.
+
+„Sajnálom. Inkább nem keverednék bele.”
+
+{a} tiltakozás nélkül átveszi őket.
+
+„Aha. Nem kényszeríthetlek.”
+
+Elsétálsz. Mögötted újra kinyílik az ügyfélablak.
+
+„Át tudna valaki nézni egy vallomást? Csak öt perc!”
+@@ confession_copy|witness|TEXT|
+== fr
+En sortant du bâtiment, vous entendez quelqu'un appeler votre nom. {b} vous rejoint à petites foulées, puis s'arrête pour reprendre son souffle.
+
+« C'est toi qui as relu ma déclaration ? »
+
+Vous acquiescez.
+
+« Alors dis-moi... Ils ont gardé la fin ? Celle où je parle de l'ordre ? »
+
+{b} cherche votre réponse sur votre visage.
+
+« Je dis pas que j'ai pas pris la caisse. Je l'ai prise. Mais on m'a demandé de le faire, devant deux personnes. »
+
+« Elles peuvent témoigner ? »
+
+« Oui. Enfin... elles pourraient. Si elles ont encore envie de travailler demain. »
+
+Un moment passe. {b} tire sur sa manche, comme pour cacher quelque chose.
+
+« J'ai pas besoin que tu m'inventes une innocence. Je veux juste qu'on m'accuse de ce que j'ai fait. Pas d'une histoire arrangée après coup. »
+== en
+Outside the building, someone calls your name. {b} catches up at a jog, then stops to catch a breath.
+
+“Were you the one who checked my statement?”
+
+You nod.
+
+“Then tell me... Did they keep the last bit? About the order?”
+
+{b} searches your face for an answer.
+
+“I'm not saying I didn't take the crate. I did. But somebody told me to, in front of two people.”
+
+“Could they testify?”
+
+“Yes. Well... they could. If they still want a job tomorrow.”
+
+A pause. {b} pulls at a sleeve, as if trying to hide something.
+
+“I don't need you to invent some innocence for me. I just want to be accused of what I actually did. Not a story somebody tidied up afterwards.”
+== es
+Al salir del edificio, alguien te llama por tu nombre. {b} te alcanza casi corriendo y se detiene para recuperar el aliento.
+
+«¿Tú has revisado mi declaración?»
+
+Asientes.
+
+«Entonces dime... ¿Han dejado el final? Donde hablo de la orden».
+
+{b} te busca la respuesta en la cara.
+
+«No digo que no cogiera la caja. La cogí. Pero me lo ordenaron, delante de dos personas».
+
+«¿Pueden testificar?»
+
+«Sí. Bueno... podrían. Si quieren seguir teniendo trabajo mañana».
+
+Hay un silencio. {b} tira de una manga, como si quisiera esconder algo.
+
+«No necesito que me inventes una inocencia. Solo quiero que me acusen de lo que hice. No de una historia que alguien dejó bonita después».
+== hu
+Az épületből kilépve valaki a nevedet kiáltja. {b} kocogva utolér, aztán megáll, hogy levegőt vegyen.
+
+„Te nézted át a vallomásomat?”
+
+Bólintasz.
+
+„Akkor mondd meg... Benne hagyták a végét? A parancsról szóló részt?”
+
+{b} az arcodat figyeli, választ keresve.
+
+„Nem mondom, hogy nem vittem el a ládát. Elvittem. De utasításra, két ember előtt.”
+
+„Tanúskodhatnak?”
+
+„Igen. Vagyis... tudnának. Ha holnap is dolgozni akarnak.”
+
+Egy pillanatnyi csend. {b} a ruhaujját húzogatja, mintha el akarna rejteni valamit.
+
+„Nem kell ártatlannak beállítanod. Csak azért vádoljanak, amit tényleg megtettem. Ne azért, amit valaki később szépített hozzá.”
+@@ confession_copy|witness|RESULT|own
+== fr
+« Je peux dire ce que j'ai vu sur les feuilles. Pas ce qui s'est passé avec la caisse. »
+
+{b} hoche la tête, un peu trop vite.
+
+« Oui. C'est déjà ça. »
+
+Vous décrivez la copie et l'original, sans prétendre avoir assisté à la scène. {b} écoute jusqu'au bout.
+
+« Ça me blanchira peut-être pas. Mais au moins, on saura ce qu'ils ont enlevé. »
+== en
+“I can say what I saw on the papers. Not what happened with the crate.”
+
+{b} nods a little too quickly.
+
+“Yeah. That's something.”
+
+You describe the copy and the original without pretending you witnessed the incident. {b} listens to the end.
+
+“Maybe it won't clear me. But at least they'll know what was taken out.”
+== es
+«Puedo contar lo que vi en las hojas. No lo que pasó con la caja».
+
+{b} asiente un poco demasiado deprisa.
+
+«Sí. Algo es algo».
+
+Describes la copia y el original sin fingir que presenciaste los hechos. {b} escucha hasta el final.
+
+«Puede que no me libre de nada. Pero al menos sabrán qué quitaron».
+== hu
+„Arról tudok beszélni, amit a papírokon láttam. Arról nem, mi történt a ládával.”
+
+{b} kissé túl gyorsan bólint.
+
+„Igen. Az is valami.”
+
+Leírod az eredetit és a másolatot, de nem állítod, hogy láttad az esetet. {b} végighallgat.
+
+„Lehet, hogy ettől nem tisztázódom. De legalább tudni fogják, mit húztak ki.”
+@@ confession_copy|witness|RESULT|silence
+== fr
+« Je préfère ne pas témoigner. »
+
+{b} baisse les yeux vers les deux noms griffonnés sur un bout de papier.
+
+« D'accord. »
+
+Pas de colère, pas de plaidoyer. {b} replie le papier et le glisse dans une poche.
+
+« C'est ce qu'ils ont dit aussi. »
+
+Vous restez un instant devant l'entrée, puis chacun part de son côté.
+== en
+“I'd rather not testify.”
+
+{b} looks down at two names scribbled on a scrap of paper.
+
+“All right.”
+
+No anger, no pleading. {b} folds the paper and slips it into a pocket.
+
+“That's what they said too.”
+
+You stand by the entrance for a moment, then go your separate ways.
+== es
+«Prefiero no testificar».
+
+{b} baja la vista a dos nombres garabateados en un papel.
+
+«De acuerdo».
+
+No hay enfado ni súplicas. {b} dobla el papel y se lo guarda en el bolsillo.
+
+«Eso dijeron ellos también».
+
+Os quedáis un instante junto a la entrada y después cada uno sigue su camino.
+== hu
+„Inkább nem tanúskodnék.”
+
+{b} lenéz a két névre, amelyet egy papírfecnire firkált.
+
+„Rendben.”
+
+Se harag, se könyörgés. {b} összehajtja a papírt, és zsebre teszi.
+
+„Ők is ezt mondták.”
+
+Egy pillanatig még a bejáratnál álltok, aztán ki-ki a maga útjára indul.

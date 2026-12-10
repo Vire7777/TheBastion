@@ -1,0 +1,12 @@
+# SOUPIR: The Bastion — v0.2.127 (11 novembre 2026)
+
+Base intégrale : v0.2.126. Correctifs ciblés (non équivalents à une refonte exhaustive).
+
+- **Conseil** : lors de la création du Conseil et de nouvelles cooptations, priorité aux personnes indépendantes : exclusion des membres connus de la pègre et des escorts ; les sièges historiques déjà occupés sont conservés. Le calcul de l'élection à la présidence demande un soutien personnel et civique plus solide, tout en permettant un succès réellement soutenu. Trois refus documentés sur au moins deux conseillers différents au cours de 30 jours, plutôt que deux seuls refus, sont désormais nécessaires pour déclencher une audience. Les votes sur les motions destinées à remédier à une pénurie documentée tiennent légèrement compte de l'empathie propre au conseiller, sans garantir leur adoption.
+- **Artiste** : valeur initiale +8 % au premier niveau, progression limitée à +40 % au niveau 4 au lieu de +56 %, taux de rachat direct légèrement plus favorable au début puis dégressif. Le prix des composants, le coût réel des outils, les portefeuilles des acheteurs, les contrats, les fouilles et la demande sept jours sont conservés. Équilibrage provisoire ; bilan long sur la v127 encore à réaliser.
+- **Échos et Living Stories** : empêche l'écho « suite » de devenir un premier chapitre lorsque l'ouverture a été purgée ; un acteur féminin obtient les accords FR corrigés dans deux répliques. Rotation déterministe des trois souvenirs vécus les plus récents dans la phrase d'ouverture. Les réactions spontanées à la disparition d'un acteur de Living Story sont modérément plus fréquentes, sans inférer de mort.
+- **Anciennes sauvegardes** : une sauvegarde antérieure au système d'exploration des quatre étals conserve leurs accès historiques, sans régénération de marchandises ni coût.
+- **Casino** : les tables de jeux sont accessibles par sections repliables, avec contrôles de mise conservés et disposition à colonne unique en petit écran.
+- **QA** : tests de non-régression Conseil, marché, artiste, vie sociale, autonomie. Certains tests longs restent à certifier (2730+ tests généraux et appareils Android réels).
+
+**Non soldés par cette livraison** : bilan complet artiste J100 sur plusieurs mondes, remaniement de toutes les Living Stories, passe éditoriale exhaustive quatre langues, refonte de toutes les carrières mafieuses, migration de toutes les sauvegardes historiques, validation Android. Le présent changelog ne les revendique pas.

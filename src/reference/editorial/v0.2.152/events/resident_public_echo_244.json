@@ -1,0 +1,282 @@
+{
+  "sequence": 57,
+  "id": "resident_public_echo_244",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "story244.public.departed",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    },
+    {
+      "key": "story244.public.result.leave",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    },
+    {
+      "key": "story244.public.result.mediate",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    },
+    {
+      "key": "story244.public.result.mediationAccepted",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    },
+    {
+      "key": "story244.public.result.mediationRejected",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    },
+    {
+      "key": "story244.public.result.sideA",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    },
+    {
+      "key": "story244.public.result.sideB",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    },
+    {
+      "key": "story244.public.result.watch",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    },
+    {
+      "key": "story244.public.scene.quarrel",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    },
+    {
+      "key": "story244.public.scene.rankChallenge",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    },
+    {
+      "key": "story244.public.scene.theftConfrontation",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    },
+    {
+      "key": "story244.public.mediate",
+      "files": [
+        "javascript/40-world/38-public-social-244.js"
+      ]
+    }
+  ],
+  "changed_keys": 9,
+  "localized_changes": 22,
+  "notes": "Onze narratifs et le seul libellé ES de médiation relus dans les quatre langues contre PS244.candidates/open/resolve et le producteur rankChallenge. Dispute présente issue d’un ancien fait réel, sans rejouer le vol ni attribuer au joueur une connaissance des motifs privés. Les deux adultes peuvent désormais se trouver dans n’importe quel quartier public commun, pas nécessairement au travail : rankChallenge ne force plus les outils ou collègues sur place. Acteur et cible de sexe variable ; ES neutre pour médiation, HU sans személyt/személlyel artificiel. Partis : réactions des deux protagonistes compatibles avec confiance/ressentiment/familiarité, sans mémoire durable promise aux badauds. Médiation acceptée/rejetée reste distincte, sans blessure ou combat ajouté ; watch, sideB et querelle déjà naturels conservés. Fallback sans exiger la disparition de tous les personnages. Aucun changement de routage, score, temps ou mécanique.",
+  "entries": {
+    "story244.public.departed": {
+      "fr": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Le temps que vous arriviez, tout le monde s'est dispersé. Il n'y a plus rien à voir.",
+        "after": "Quand vous arrivez, la discussion est terminée. Vous poursuivez votre chemin."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "By the time you get there, everyone has scattered. There's nothing left to see.",
+        "after": "The argument is over by the time you arrive. You move on."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Para cuando llegas, todo el mundo se ha dispersado. Ya no hay nada que ver.",
+        "after": "Cuando llegas, la discusión ha terminado. Sigues tu camino."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Mire odaérsz, már mindenki szétszéledt. Nincs itt már mit nézni.",
+        "after": "Mire odaérsz, a vita véget ért. Továbbmész."
+      }
+    },
+    "story244.public.result.leave": {
+      "fr": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Vous partez. Leur histoire continue sans vous.",
+        "after": "Vous vous éloignez. Derrière vous, les voix se perdent dans le bruit du quartier."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "You move on. Their lives continue without you.",
+        "after": "You walk away. Behind you, the voices fade into the noise of the district."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Te alejas. Sus vidas continúan sin ti.",
+        "after": "Te alejas. A tu espalda, las voces se pierden entre los ruidos del barrio."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Továbbmész. Az ő életük nélküled is folytatódik.",
+        "after": "Továbbmész. Mögötted a hangokat lassan elnyeli a negyed zaja."
+      }
+    },
+    "story244.public.result.mediate": {
+      "fr": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Vous vous glissez entre les deux pour calmer le jeu.",
+        "after": "Vous vous glissez entre les deux pour calmer le jeu."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "You step in between the two of them to calm things down.",
+        "after": "You step in between the two of them to calm things down."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Te metes entre los dos para calmar los ánimos.",
+        "after": "Te interpones para calmar los ánimos."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Beállsz kettejük közé, hogy lecsillapítsd őket.",
+        "after": "Beállsz kettejük közé, hogy lecsillapítsd őket."
+      }
+    },
+    "story244.public.result.mediationAccepted": {
+      "fr": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Les voix retombent, pour l'instant. Chacun repart de son côté en se retournant deux fois.",
+        "after": "Les voix retombent, pour l’instant. Puis les deux s’éloignent dans des directions différentes, en se retournant encore pour se surveiller."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "The voices drop, for now. Each of them heads off their own way, looking back twice.",
+        "after": "The voices drop, for now. Each of them heads off their own way, looking back twice."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Las voces se apagan, por ahora. Cada uno se va por su lado, volviéndose a mirar un par de veces.",
+        "after": "Las voces se apagan, por ahora. Luego se separan y se marchan en direcciones distintas, volviéndose a mirar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Egyelőre elcsitulnak a hangok. Mindketten elindulnak a maguk útján, de kétszer is hátranéznek.",
+        "after": "Egyelőre elcsitulnak a hangok. Mindketten elindulnak a maguk útján, de kétszer is hátranéznek."
+      }
+    },
+    "story244.public.result.mediationRejected": {
+      "fr": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "« Mêlez-vous de vos affaires ! » Les deux vous repoussent et reprennent de plus belle.",
+        "after": "« Mêlez-vous de vos affaires ! » Les deux vous repoussent et reprennent de plus belle."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "\"Mind your own business!\" Both of them shove you aside and go at it again, louder.",
+        "after": "\"Mind your own business!\" Both of them shove you aside and go at it again, louder."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "«¡No te metas!» Los dos te apartan de un empujón y siguen con más ganas.",
+        "after": "«¡No te metas!» Te apartan de un empujón y siguen con más ganas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "„Ne üsd bele az orrod!” Mindketten félrelöknek, és még hangosabban folytatják.",
+        "after": "„Ne üsd bele az orrod!” Mindketten félrelöknek, és még hangosabban folytatják."
+      }
+    },
+    "story244.public.result.sideA": {
+      "fr": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Vous prenez parti à voix haute. Les témoins retiennent votre visage, et dans le camp d'en face, on le retient mieux encore.",
+        "after": "Vous prenez parti à voix haute. Votre soutien trouve aussitôt un écho ; en face, les reproches vous visent aussi, maintenant."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "You take a side out loud. The onlookers remember your face, and on the other side, they remember it even better.",
+        "after": "You take a side out loud. Your support is welcomed; across from you, the reproaches are aimed at you now as well."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Tomas partido en voz alta. Los testigos se quedan con tu cara, y en el bando contrario se quedan con ella todavía más.",
+        "after": "Tomas partido en voz alta. Tu apoyo encuentra respuesta enseguida; desde el otro lado, los reproches empiezan a dirigirse también a ti."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Hangosan kiállsz valaki mellett. A szemtanúk megjegyzik az arcodat, a másik oldalon pedig még jobban.",
+        "after": "Hangosan állást foglalsz. Az egyik fél felbátorodik, a másik már neked is visszaszól."
+      }
+    },
+    "story244.public.scene.rankChallenge": {
+      "fr": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "{actor} tient tête à {target} devant les autres travailleurs. Les outils se sont arrêtés ; tout le monde attend de voir qui baissera les yeux le premier.",
+        "after": "{actor} tient tête à {target} devant quelques personnes. « Tu crois que je vais toujours baisser la tête ? » Autour, les conversations s’arrêtent. On attend la réponse."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "{actor} stands up to {target} in front of the other workers. The tools have gone quiet; everyone is waiting to see who looks away first.",
+        "after": "{actor} stands up to {target} in front of a few onlookers. “You think I’ll always keep my head down?” The conversations around them stop. Everyone waits for an answer."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "{actor} planta cara a {target} delante del resto del equipo. Las herramientas se han detenido; todos esperan a ver quién baja la mirada primero.",
+        "after": "{actor} planta cara a {target} ante varias personas. «¿Crees que voy a bajar la cabeza siempre?» Las conversaciones se interrumpen. Se espera la respuesta."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "{actor} nyilvánosan szembeszáll {target} személlyel a munkások előtt. A szerszámok elhallgattak; mindenki azt várja, ki süti le előbb a szemét.",
+        "after": "{actor} nem hátrál meg {target} előtt. „Azt hiszed, mindig lesütöm majd a szemem?” A közelben elhallgatnak a beszélgetések. Mindenki a választ várja."
+      }
+    },
+    "story244.public.scene.theftConfrontation": {
+      "fr": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "{actor} interpelle {target} au sujet d'une ration disparue. Quelques témoins s'arrêtent. Vous n'avez pas vu le vol.",
+        "after": "{actor} interpelle {target} au sujet d'une ration disparue. Quelques témoins s'arrêtent. Vous n'avez pas vu le vol."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "{actor} confronts {target} about a missing ration. People stop to listen. You did not witness the theft.",
+        "after": "{actor} confronts {target} about a missing ration. People stop to listen. You did not witness the theft."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "{actor} se enfrenta a {target} por una ración desaparecida. Algunos escuchan. No viste el robo.",
+        "after": "{actor} se enfrenta a {target} por una ración desaparecida. Algunos escuchan. No viste el robo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "{actor} szembesíti {target} személyt egy eltűnt adag miatt. Nem láttad a lopást.",
+        "after": "{actor} hangosan kér számon egy eltűnt adag ételt. A vád {target} ellen szól. Néhányan megállnak hallgatózni. Te nem láttad a lopást."
+      }
+    },
+    "story244.public.mediate": {
+      "fr": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Essayer de les calmer",
+        "after": "Essayer de les calmer"
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Try to calm them",
+        "after": "Try to calm them"
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Intentar calmarlos",
+        "after": "Intentar calmar los ánimos"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-public-social-244.js",
+        "before": "Megpróbálni lecsillapítani őket",
+        "after": "Megpróbálni lecsillapítani őket"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "baseVersion": "0.2.171",
+  "version": "0.2.172",
+  "baseZipSHA256": "4a42a3bbd84c6ae4573c0733a15feb66785a7def87821838c1cdac954963bff8",
+  "distinctLiteraryKeysChanged": 30,
+  "localizedValueChanges": 120,
+  "revisionOperations": 32,
+  "build": {
+    "tweego": "PASS",
+    "javascriptModules": 563,
+    "jsValidation": "PASS",
+    "i18n": "PASS",
+    "keysPerLanguage": 12877,
+    "languages": 4,
+    "totalEntries": 51508
+  },
+  "tests": {
+    "v070_v071": {
+      "passed": 51,
+      "failed": 0
+    },
+    "v074_v080": {
+      "passed": 48,
+      "failed": 0
+    }
+  },
+  "chromium": {
+    "street080": "PASS",
+    "fence080": "PASS",
+    "politics099": "PASS",
+    "venues074": "FAIL_BASELINE_REPRODUCED",
+    "venues074_baseline_v171": "FAIL_SAME_bossHome_false"
+  },
+  "caveats": [
+    "Browser venues074 expects bossHome=true, but obtains false on v0.2.172 AND unmodified v0.2.171; incident types in the two runs differ.",
+    "Full suite of 2852 Node tests not run",
+    "All rewritten dialogue paths not individually played in browser",
+    "Native F5 save/reload and physical Android not run"
+  ],
+  "simulationsOrStateModified": false,
+  "sourceLogicModified": false,
+  "targetedContextEventsStillCovered": 46,
+  "underworldCareerFullyFinished": false,
+  "councilCareerFullyFinished": false
+}

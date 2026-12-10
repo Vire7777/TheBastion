@@ -1,0 +1,24 @@
+#!/usr/bin/env node
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { versionAtLeast as atLeast, versionBetween as between } from "./version-utils.mjs";
+const versionAtLeast=(min,v)=>atLeast(v,min);
+const versionBetween=(min,max,v)=>between(v,min,max);
+const src=path.resolve(import.meta.dirname,'..');
+const css=fs.readFileSync(path.join(src,'styles/85-expedition-yard/72-expedition-world.css'),'utf8');
+const bridge=css.match(/\.expedition-test-v351\.expedition-test-biome-rail-viaduct \.expedition-test-truck \{([^}]*)\}/);
+const standard=css.match(/\.expedition-test-v351 \.expedition-test-truck \{([^}]*)\}/);
+assert(bridge&&standard,'Both independent placement rules are required');
+assert.match(bridge[1],/bottom:35%;/);
+assert.match(bridge[1],/width:min\(50%,325px\)/);
+assert.match(standard[1],/bottom:7%;/);
+assert.match(standard[1],/width:min\(61%,390px\)/);
+assert.match(css,/\.expedition-test-v351\.expedition-test-biome-rail-viaduct \.expedition-test-ground \{ display:none; \}/);
+assert.match(css,/expedition-test-road-351 var\(--expedition-ground-duration\)/);
+const js=fs.readFileSync(path.join(src,'javascript/85-expedition-yard/72-expedition-world.js'),'utf8');
+assert(js.includes('r.routeMotion[routeIndex]'));
+const ver=JSON.parse(fs.readFileSync(path.join(src,'version.json'),'utf8'));
+assert(versionAtLeast("0.3.58",ver.gameVersion));
+assert.equal(ver.version,ver.gameVersion);
+console.log('PASS v358: bridge-only placement at 35%, all normal roads unchanged, variable speed retained');

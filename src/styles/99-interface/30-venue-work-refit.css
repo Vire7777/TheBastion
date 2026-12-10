@@ -1,0 +1,45 @@
+/* v0.3.78: bar and restaurant share the district panel primitives, not the
+   old shop grid. The professional dossier shares the main modal geometry. */
+.lower-venue-condition-378 > .lower-bar-drink-warning {
+    padding:.45rem .65rem; border-left:3px solid #b88d5a;
+    background:#201b16; color:#e6ceb1; opacity:1;
+}
+.lower-venue-condition-378 > .lower-venue-status {margin:0 0 .45rem;padding:0;border:0;background:none;}
+.lower-venue-condition-378 > .central-action-list:empty {display:none;}
+.lower-venue-menu-item-378 > .lower-bar-drink-effects {display:block; width:fit-content; max-width:100%; box-sizing:border-box;}
+.lower-venue-menu-item-378 > .central-action-list {margin-top:.55rem;}
+.soupir-modal.work-modal {
+    background:#101111; border-color:#9c7550; border-radius:4px;
+}
+.soupir-modal.work-modal > .soupir-modal-header {
+    background:linear-gradient(110deg,#493120,#25221e 68%,#191918);
+    border-bottom:1px solid #8e6949; min-height:3.2rem;
+}
+.soupir-modal.work-modal > .soupir-modal-header h2 {color:#ecd4b4;font-size:1.24rem;}
+.soupir-modal.work-modal > .soupir-modal-content {padding:.8rem; overflow-y:auto;}
+/* Use ordinary row flow rather than named areas: some professions have no
+   terms/advancement section. This keeps DOM and keyboard order intact. */
+.soupir-modal.work-modal .record-modal-layout.work-modal-layout {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-areas:none; grid-auto-rows:auto; gap:.75rem; align-items:stretch;
+}
+.soupir-modal.work-modal .work-modal-layout > * {
+    grid-area:auto; grid-column:1 / -1; width:auto; min-width:0; align-self:stretch;
+}
+.soupir-modal.work-modal .work-modal-layout > :is(.work-card-overview,.work-card-terms,.work-card-skills,.work-card-advancement,.work-card-position,.work-card-supervisor,.underworld-work-position,.underworld-work-advancement,.work-benefits-section,.work-reasoning-benefits-section) {grid-column:auto;}
+.soupir-modal.work-modal .work-modal-layout > :is(.work-card-offer,.work-card-team) {grid-column:1 / -1;}
+.soupir-modal.work-modal .work-benefits-section {--work-icon:var(--refit-gift);}
+.soupir-modal.work-modal .work-reasoning-benefits-section {--work-icon:var(--refit-book);}
+.soupir-modal.work-modal .underworld-work-position {--work-icon:var(--refit-rank);}
+.soupir-modal.work-modal .underworld-work-advancement {--work-icon:var(--refit-briefcase);}
+.soupir-modal.work-modal .underworld-work-assignment {--work-icon:var(--refit-clipboard);}
+.soupir-modal.work-modal .work-card-supervisor {--work-icon:var(--refit-person);}
+.soupir-modal.work-modal .work-record-details {grid-template-columns:minmax(5rem,auto) minmax(0,1fr);}
+.soupir-modal.work-modal .work-record-details > * {min-width:0;overflow-wrap:anywhere;}
+@media (max-width:860px) {
+    .soupir-modal.work-modal .record-modal-layout.work-modal-layout {grid-template-columns:minmax(0,1fr);}
+    .soupir-modal.work-modal .work-modal-layout > * {grid-column:1 / -1;}
+}
+@media (max-width:700px) {
+    .soupir-modal.work-modal > .soupir-modal-content {padding:.55rem;}
+}

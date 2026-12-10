@@ -1,0 +1,141 @@
+/* =========================================================
+   SOUPIR: THE BASTION — SUGARCUBE SIDEBAR AND GAME TITLE
+   ========================================================= */
+
+/* =========================================================
+   SUGARCUBE SIDEBAR
+   ========================================================= */
+
+#ui-bar {
+    /* The sidebar itself is viewport-sized; its inner scroller must fit below
+       SugarCube's 2.5em top tray, not add another full viewport beneath it. */
+    height: 100vh;
+    min-height: 0;
+    background: #202122;
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+@supports (height: 100dvh) {
+    #ui-bar { height: 100dvh; }
+}
+
+#ui-bar-body {
+    padding-top: 0.5rem;
+}
+
+#menu ul {
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+#menu li {
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+#menu li a {
+    color: #eeeae3;
+}
+
+#menu li a:hover {
+    color: #fff;
+    background: rgba(184, 117, 71, 0.24);
+}
+
+
+/* =========================================================
+   SIDEBAR GAME TITLE
+   StoryTitle must remain plain text:
+   SOUPIR: The Bastion
+   ========================================================= */
+
+#story-title {
+    order: 1;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 1.4rem 0.7rem 0;
+
+    font-size: 0;
+    line-height: 1;
+    text-align: center;
+}
+
+#story-author,
+#story-banner,
+#story-subtitle {
+    display: none;
+}
+
+#story-title a {
+    display: block;
+    color: inherit;
+    font-size: 0;
+    text-decoration: none;
+}
+
+#story-title::before {
+    content: "SOUPIR";
+    display: block;
+
+    color: #eee9df;
+
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Palatino,
+        Georgia,
+        serif;
+
+    font-size: 1.85rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.18em;
+
+    text-shadow:
+        0 2px 2px #000,
+        0 0 13px rgba(191, 112, 65, 0.25);
+}
+
+#story-title::after {
+    content: "THE BASTION";
+    display: block;
+
+    margin-top: 0.65rem;
+    padding-left: 0.25em;
+
+    color: var(--copper-light);
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 0.69rem;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0.35em;
+}
+
+/* v0.2.066 - framed Library row and matching monochrome menu icons. */
+#menu-core #menu-item-achievements a::before,
+#menu-core #menu-item-library a::before {
+    content: "";
+    display: inline-block;
+    width: 1.05em;
+    height: 1.05em;
+    margin-right: 0.38em;
+    vertical-align: -0.12em;
+    background-color: currentColor;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+}
+#menu-core #menu-item-achievements a::before {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2021h8m-4-4v4M7%204h10v7a5%205%200%200%201-10%200V4Z%22%2F%3E%3Cpath%20d%3D%22M7%206H4v2a4%204%200%200%200%204%204M17%206h3v2a4%204%200%200%201-4%204%22%2F%3E%3C%2Fsvg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2021h8m-4-4v4M7%204h10v7a5%205%200%200%201-10%200V4Z%22%2F%3E%3Cpath%20d%3D%22M7%206H4v2a4%204%200%200%200%204%204M17%206h3v2a4%204%200%200%201-4%204%22%2F%3E%3C%2Fsvg%3E");
+}
+#menu-core #menu-item-library a::before {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2019.5A2.5%202.5%200%200%201%206.5%2017H20%22%2F%3E%3Cpath%20d%3D%22M6.5%202H20v20H6.5A2.5%202.5%200%200%201%204%2019.5v-15A2.5%202.5%200%200%201%206.5%202Z%22%2F%3E%3C%2Fsvg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2019.5A2.5%202.5%200%200%201%206.5%2017H20%22%2F%3E%3Cpath%20d%3D%22M6.5%202H20v20H6.5A2.5%202.5%200%200%201%204%2019.5v-15A2.5%202.5%200%200%201%206.5%202Z%22%2F%3E%3C%2Fsvg%3E");
+}

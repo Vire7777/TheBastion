@@ -1,0 +1,36 @@
+{
+  "version": "0.2.176",
+  "baseVersion": "0.2.175",
+  "distinctNarrativeKeys": 11,
+  "translatedValues": 44,
+  "translationModules": 12,
+  "otherTranslationKeysChanged": 0,
+  "onlyLocaleTextChangesInJS": true,
+  "nonTranslationLogicChanged": false,
+  "placeholderCountsPreserved": true,
+  "jsModules": 563,
+  "jsSyntaxCheck": "PASS",
+  "i18nKeysPerLanguage": 12877,
+  "i18nTranslations": 51508,
+  "i18nAudit": "PASS",
+  "tweegoSugarCubeBuild": "PASS",
+  "targetedCouncilTests": {
+    "passed": 254,
+    "failed": 0,
+    "totalSuite": 2852
+  },
+  "chromiumFociPassed": [
+    "politics099",
+    "politics096",
+    "politics098",
+    "politics100",
+    "civic088"
+  ],
+  "full2852Suite": "NOT RUN",
+  "allIndividualEditedPathsInBrowser": "NOT RUN",
+  "nativeF5": "NOT RUN",
+  "AndroidPhysical": "NOT RUN",
+  "changedOrAddedSourceFiles": 18,
+  "totalSourceFiles": 1784,
+  "untouchedSourceFiles": 1766
+}

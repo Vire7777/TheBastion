@@ -1,0 +1,186 @@
+{
+  "version": "0.2.152",
+  "base_version": "0.2.151",
+  "fixes": [
+    {
+      "id": "small-debt-shark-borrower-name",
+      "file": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "return SA.finish(instance, \"arc.smallDebt.shark\", \"paid\", \"bad\", { name, paid: cost.paid, owed: cost.unpaid });",
+      "after": "return SA.finish(instance, \"arc.smallDebt.shark\", \"paid\", \"bad\", { name, borrower: borrowerName, paid: cost.paid, owed: cost.unpaid });",
+      "reason": "Le texte de paiement utilise {borrower}, mais le callback ne fournissait pas borrowerName déjà disponible dans la fonction. Fournir ce nom corrige uniquement son affichage.",
+      "behavior_unchanged": [
+        "Coût total8jetons, paiement immédiat et solde impayé inchangés",
+        "Relations et clôture du fil inchangées"
+      ],
+      "regression_test": "qa-environment152/test-shark-display.mjs"
+    },
+    {
+      "id": "barracks-mattress-lead-price",
+      "file": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "before": "setup.t(\"barracks.daily.mattress.lead\",{name})",
+      "after": "setup.t(\"barracks.daily.mattress.lead\",{name,price:instance.price})",
+      "reason": "Le texte d’ouverture emploie {price}, mais openMattress ne lui fournissait que name. Transmettre instance.price, déjà employé par le bouton et le paiement.",
+      "behavior_unchanged": [
+        "Même prix instance.price généré entre3et7",
+        "Même calcul de paiement, mêmes conditions, mêmes effets de literie"
+      ],
+      "regression_test": "qa-environment152/test-mattress-display.mjs"
+    },
+    {
+      "id": "everyday-debt-truth-names",
+      "file": "src/javascript/40-world/37-everyday-context-events.js",
+      "reason": "Les textes approuvés de v142 emploient {a} et {b}; le résultat doit recevoir les deux noms déjà connus dans EE.openDebt. Modification des seuls arguments d’affichage.",
+      "behavior_unchanged": [
+        "Conditions, jets, réputation et relations inchangés",
+        "Textes v142 préservés à l’identique"
+      ],
+      "regression_test": "qa-environment152/test-debt-display.mjs",
+      "before": "EE.finish(instance,\"everyday.debt\",\"truth\",\"neutral\");",
+      "after": "EE.finish(instance,\"everyday.debt\",\"truth\",\"neutral\",{a:EE.name(aPerson),b:EE.name(bPerson)});"
+    },
+    {
+      "id": "everyday-debt-side-caught-names",
+      "file": "src/javascript/40-world/37-everyday-context-events.js",
+      "reason": "Les textes approuvés de v142 emploient {a} et {b}; le résultat doit recevoir les deux noms déjà connus dans EE.openDebt. Modification des seuls arguments d’affichage.",
+      "behavior_unchanged": [
+        "Conditions, jets, réputation et relations inchangés",
+        "Textes v142 préservés à l’identique"
+      ],
+      "regression_test": "qa-environment152/test-debt-display.mjs",
+      "before": "EE.finish(instance,\"everyday.debt\",r.success?\"side\":\"caught\",\"bad\",{name:EE.name(aPerson)});",
+      "after": "EE.finish(instance,\"everyday.debt\",r.success?\"side\":\"caught\",\"bad\",{name:EE.name(aPerson),a:EE.name(aPerson),b:EE.name(bPerson)});"
+    },
+    {
+      "id": "everyday-debt-reconstructed-names",
+      "file": "src/javascript/40-world/37-everyday-context-events.js",
+      "reason": "Les textes approuvés de v142 emploient {a} et {b}; le résultat doit recevoir les deux noms déjà connus dans EE.openDebt. Modification des seuls arguments d’affichage.",
+      "behavior_unchanged": [
+        "Conditions, jets, réputation et relations inchangés",
+        "Textes v142 préservés à l’identique"
+      ],
+      "regression_test": "qa-environment152/test-debt-display.mjs",
+      "before": "EE.finish(instance,\"everyday.debt\",\"reconstructed\",\"good\");",
+      "after": "EE.finish(instance,\"everyday.debt\",\"reconstructed\",\"good\",{a:EE.name(aPerson),b:EE.name(bPerson)});"
+    },
+    {
+      "id": "everyday-debt-mess-names",
+      "file": "src/javascript/40-world/37-everyday-context-events.js",
+      "reason": "Les textes approuvés de v142 emploient {a} et {b}; le résultat doit recevoir les deux noms déjà connus dans EE.openDebt. Modification des seuls arguments d’affichage.",
+      "behavior_unchanged": [
+        "Conditions, jets, réputation et relations inchangés",
+        "Textes v142 préservés à l’identique"
+      ],
+      "regression_test": "qa-environment152/test-debt-display.mjs",
+      "before": "EE.finish(instance,\"everyday.debt\",\"mess\",\"neutral\");",
+      "after": "EE.finish(instance,\"everyday.debt\",\"mess\",\"neutral\",{a:EE.name(aPerson),b:EE.name(bPerson)});"
+    },
+    {
+      "id": "bad-batch-after-supervisor-name",
+      "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+      "reason": "Les quatre traductions de long.badBatchAfter.result.blameWorked emploient {supervisor}, mais le résultat ne reçoit que cost. Le responsable est déjà identifié par thread.supervisorId dans openBadBatchAfter ; transmettre son nom corrige uniquement l’affichage.",
+      "behavior_unchanged": [
+        "Conditions, jet de compétence, coût, réputation et relations inchangés",
+        "Aucun autre appel ni texte modifié"
+      ],
+      "regression_test": "qa-environment152/test-bad-batch-display.mjs",
+      "before": "LSA2.finish(instance, \"long.badBatchAfter\", \"blameWorked\", \"good\", { cost });",
+      "after": "LSA2.finish(instance, \"long.badBatchAfter\", \"blameWorked\", \"good\", { cost, supervisor: LSA2.name(supervisor) });"
+    },
+    {
+      "id": "condemned-inspected-stayed-owner-name",
+      "file": "src/javascript/40-world/39-long-story-arcs.js",
+      "reason": "Après l’inspection, long.condemned.result.stayed exige owner et resident dans les quatre langues. openHousingDecision ne transmet que resident, alors que ownerName est déjà calculé.",
+      "behavior_unchanged": [
+        "Paramètre resident conservé",
+        "Conditions, inspection, durée, relations et création du fil inchangées"
+      ],
+      "regression_test": "qa-environment152/test-condemned-display.mjs",
+      "before": "LSA.finish(instance, \"long.condemned\", \"stayed\", \"neutral\", { resident: residentName });",
+      "after": "LSA.finish(instance, \"long.condemned\", \"stayed\", \"neutral\", { resident: residentName, owner: ownerName });"
+    },
+    {
+      "id": "condemned-direct-stayed-owner-name",
+      "file": "src/javascript/40-world/39-long-story-arcs.js",
+      "reason": "Le choix direct hear_residents affiche le même résultat stayed, qui exige owner et resident dans les quatre langues. openCondemnedHousing possède déjà owner mais n’en transmet pas le nom au résultat.",
+      "behavior_unchanged": [
+        "Paramètre resident conservé",
+        "Conditions, relations et création du fil inchangées"
+      ],
+      "regression_test": "qa-environment152/test-condemned-display.mjs",
+      "before": "LSA.finish(instance, \"long.condemned\", \"stayed\", \"neutral\", { resident: LSA.name(resident) });",
+      "after": "LSA.finish(instance, \"long.condemned\", \"stayed\", \"neutral\", { resident: LSA.name(resident), owner: LSA.name(owner) });"
+    },
+    {
+      "id": "expedition-after-bonus-name",
+      "file": "src/javascript/40-world/39-long-story-arcs.js",
+      "reason": "Le résultat long.hardSeat.after.result.bonus exige name dans les quatre langues. openHardSeatAfter connaît déjà npc, mais le succès du bouton bonus ne transmet que amount.",
+      "behavior_unchanged": [
+        "Paramètre amount: 6 conservé",
+        "Jet, paiement, relations et fermeture du fil inchangés"
+      ],
+      "regression_test": "qa-environment152/test-expedition-after-display.mjs",
+      "before": "LSA.finish(instance, \"long.hardSeat.after\", \"bonus\", \"good\", { amount: 6 });",
+      "after": "LSA.finish(instance, \"long.hardSeat.after\", \"bonus\", \"good\", { amount: 6, name: LSA.name(npc) });"
+    },
+    {
+      "id": "expedition-after-bonus-refused-name",
+      "file": "src/javascript/40-world/39-long-story-arcs.js",
+      "reason": "Le résultat long.hardSeat.after.result.bonus_refused exige name dans les quatre langues. openHardSeatAfter connaît déjà npc, mais l’échec du bouton bonus transmet un objet vide.",
+      "behavior_unchanged": [
+        "Aucun montant ajouté à la branche de refus",
+        "Jet, relations et fermeture du fil inchangés"
+      ],
+      "regression_test": "qa-environment152/test-expedition-after-display.mjs",
+      "before": "LSA.finish(instance, \"long.hardSeat.after\", \"bonus_refused\", \"neutral\", {});",
+      "after": "LSA.finish(instance, \"long.hardSeat.after\", \"bonus_refused\", \"neutral\", { name: LSA.name(npc) });"
+    },
+    {
+      "id": "upper-empty-room-evasive-landlord-name",
+      "file": "src/javascript/40-world/41-upper-district-story-events.js",
+      "reason": "upper.story.room.result.landlordEvasive emploie {landlord} dans les quatre langues. Le propriétaire est déjà disponible dans US.openEmptyRoom, mais le résultat de l’échec du choix ask reçoit un objet vide.",
+      "behavior_unchanged": [
+        "Jet, relations et branches inchangés",
+        "Un seul argument d’affichage ajouté"
+      ],
+      "regression_test": "qa-environment152/test-empty-room-display.mjs",
+      "before": "US.finish(instance, \"upper.story.room\", \"landlordEvasive\", \"neutral\", {});",
+      "after": "US.finish(instance, \"upper.story.room\", \"landlordEvasive\", \"neutral\", { landlord: US.name(landlord) });"
+    },
+    {
+      "id": "upper-private-dinner-profit-host-name",
+      "file": "src/javascript/40-world/41-upper-district-story-events.js",
+      "reason": "upper.story.dinner.result.profit emploie {host} dans les quatre langues. US.openPrivateDinner possède déjà host, mais ne transmet pas son nom à ce résultat.",
+      "behavior_unchanged": [
+        "amount: 6 conservé",
+        "Paiement, réputation, relations, politique et création du fil inchangés"
+      ],
+      "regression_test": "qa-environment152/test-private-dinner-display.mjs",
+      "before": "US.finish(instance, \"upper.story.dinner\", \"profit\", \"good\", { amount: 6 });",
+      "after": "US.finish(instance, \"upper.story.dinner\", \"profit\", \"good\", { amount: 6, host: US.name(host) });"
+    },
+    {
+      "id": "upper-private-dinner-warned-host-name",
+      "file": "src/javascript/40-world/41-upper-district-story-events.js",
+      "reason": "upper.story.dinner.result.warned emploie {host} dans les quatre langues. US.openPrivateDinner possède déjà host, mais ne transmet pas son nom à ce résultat.",
+      "behavior_unchanged": [
+        "Réputation, relations, publication éventuelle, politique et création du fil inchangées",
+        "Un seul argument d’affichage ajouté"
+      ],
+      "regression_test": "qa-environment152/test-private-dinner-display.mjs",
+      "before": "US.finish(instance, \"upper.story.dinner\", \"warned\", \"neutral\", {});",
+      "after": "US.finish(instance, \"upper.story.dinner\", \"warned\", \"neutral\", { host: US.name(host) });"
+    },
+    {
+      "id": "upper-private-dinner-silent-host-name",
+      "file": "src/javascript/40-world/41-upper-district-story-events.js",
+      "reason": "upper.story.dinner.result.silent emploie {host} dans les quatre langues. US.openPrivateDinner possède déjà host, mais ne transmet pas son nom à ce résultat.",
+      "behavior_unchanged": [
+        "Réputation, relations, publication éventuelle, politique et création du fil inchangées",
+        "Un seul argument d’affichage ajouté"
+      ],
+      "regression_test": "qa-environment152/test-private-dinner-display.mjs",
+      "before": "US.finish(instance, \"upper.story.dinner\", \"silent\", \"neutral\", {});",
+      "after": "US.finish(instance, \"upper.story.dinner\", \"silent\", \"neutral\", { host: US.name(host) });"
+    }
+  ]
+}

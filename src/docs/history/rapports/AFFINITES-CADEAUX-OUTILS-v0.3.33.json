@@ -1,0 +1,304 @@
+{
+  "version": "0.3.33",
+  "category": "active professional tools",
+  "policy": {
+    "ideal": "+10 occupation-specific gift affinity",
+    "related": "+3 gift affinity",
+    "mismatch": "usually a puzzled acceptance or an offended refusal, never a delighted success",
+    "unfamiliar": "neutral; no assumption about trade"
+  },
+  "tools": {
+    "toolRoll": {
+      "ideal": [
+        "mechanic",
+        "repairer"
+      ],
+      "related": [
+        "blacksmith",
+        "scavenger",
+        "caretaker"
+      ]
+    },
+    "magnifyingLens": {
+      "ideal": [
+        "vendor",
+        "fence",
+        "storekeeper"
+      ],
+      "related": [
+        "clerk",
+        "official"
+      ]
+    },
+    "courierRouteMap": {
+      "ideal": [
+        "courier",
+        "driver",
+        "scout"
+      ],
+      "related": [
+        "rondeRunner",
+        "smuggler",
+        "scavenger"
+      ]
+    },
+    "smithingHammer": {
+      "ideal": [
+        "blacksmith"
+      ],
+      "related": [
+        "mechanic",
+        "repairer"
+      ]
+    },
+    "insectTongs": {
+      "ideal": [
+        "insectKeeper"
+      ],
+      "related": [
+        "rondeCutter",
+        "hunter"
+      ]
+    },
+    "measuringSpoon": {
+      "ideal": [
+        "myceliumWorker",
+        "chemist"
+      ],
+      "related": [
+        "cook",
+        "pharmacist"
+      ]
+    },
+    "hookedKnife": {
+      "ideal": [
+        "rondeCutter",
+        "rondeRunner"
+      ],
+      "related": [
+        "hunter",
+        "cook",
+        "scout"
+      ]
+    },
+    "skinningKnife": {
+      "ideal": [
+        "cook",
+        "hunter"
+      ],
+      "related": [
+        "rondeCutter",
+        "rondeRunner"
+      ]
+    },
+    "waxedPouch": {
+      "ideal": [
+        "server",
+        "servant",
+        "storekeeper"
+      ],
+      "related": [
+        "myceliumWorker",
+        "cook",
+        "smuggler",
+        "escort"
+      ]
+    },
+    "ropeCoil": {
+      "ideal": [
+        "porter",
+        "scavenger",
+        "caretaker"
+      ],
+      "related": [
+        "scout",
+        "driver",
+        "rondeRunner",
+        "smuggler"
+      ]
+    },
+    "writingKit": {
+      "ideal": [
+        "clerk",
+        "secretary",
+        "storekeeper"
+      ],
+      "related": [
+        "official",
+        "adviser"
+      ]
+    },
+    "carePouch": {
+      "ideal": [
+        "medic",
+        "orderly",
+        "caretaker"
+      ],
+      "related": [
+        "pharmacist",
+        "servant"
+      ]
+    },
+    "medicineVials": {
+      "ideal": [
+        "pharmacist",
+        "chemist"
+      ],
+      "related": [
+        "medic",
+        "dealer"
+      ]
+    },
+    "shortClub": {
+      "ideal": [
+        "guard"
+      ],
+      "related": [
+        "scout",
+        "rondeRunner"
+      ]
+    },
+    "notebook": {
+      "ideal": [
+        "official",
+        "adviser"
+      ],
+      "related": [
+        "secretary",
+        "clerk",
+        "scout"
+      ]
+    },
+    "sketchbook": {
+      "ideal": [
+        "artist"
+      ],
+      "related": [
+        "clerk",
+        "preacher"
+      ]
+    },
+    "merchantLedger": {
+      "ideal": [
+        "vendor",
+        "fence",
+        "storekeeper"
+      ],
+      "related": [
+        "dealer",
+        "clerk"
+      ]
+    },
+    "fireStriker": {
+      "ideal": [
+        "scout",
+        "hunter",
+        "rondeRunner"
+      ],
+      "related": [
+        "driver",
+        "scavenger",
+        "porter",
+        "rondeCutter"
+      ]
+    },
+    "cordCoil": {
+      "ideal": [
+        "smuggler",
+        "courier"
+      ],
+      "related": [
+        "scout",
+        "fence",
+        "scavenger"
+      ]
+    },
+    "debtLedger": {
+      "ideal": [
+        "fence",
+        "dealer"
+      ],
+      "related": [
+        "smuggler",
+        "storekeeper",
+        "vendor"
+      ]
+    },
+    "foldingKnife": {
+      "ideal": [
+        "smuggler",
+        "guard"
+      ],
+      "related": [
+        "hunter",
+        "rondeCutter",
+        "rondeRunner",
+        "scout"
+      ]
+    },
+    "escortBadge": {
+      "ideal": [
+        "dealer",
+        "fence"
+      ],
+      "related": [
+        "smuggler",
+        "official"
+      ]
+    },
+    "doseVial": {
+      "ideal": [
+        "dealer",
+        "chemist"
+      ],
+      "related": [
+        "myceliumWorker",
+        "pharmacist"
+      ]
+    },
+    "speechNotes": {
+      "ideal": [
+        "adviser",
+        "preacher",
+        "priest"
+      ],
+      "related": [
+        "official",
+        "secretary",
+        "clerk"
+      ]
+    },
+    "markedDice": {
+      "ideal": [
+        "dealer",
+        "fence"
+      ],
+      "related": [
+        "server",
+        "escort",
+        "smuggler"
+      ]
+    },
+    "insectCage": {
+      "ideal": [
+        "insectKeeper",
+        "dealer"
+      ],
+      "related": [
+        "hunter",
+        "rondeCutter"
+      ]
+    },
+    "pryBar": {
+      "ideal": [
+        "scavenger",
+        "smuggler"
+      ],
+      "related": [
+        "mechanic",
+        "repairer",
+        "porter"
+      ]
+    }
+  }
+}

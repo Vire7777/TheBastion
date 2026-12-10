@@ -1,0 +1,154 @@
+{
+  "sequence": 50,
+  "id": "long_hard_expedition_seat",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.hardSeat.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.reason.family",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.reason.fear",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.reason.illness",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.result.accepted",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.result.more_failed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.result.refused",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.result.refused_after_reason",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.result.reported",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 13,
+  "notes": "Neuf clés relues dans les quatre langues contre LSA.ensureHardSeatExpedition, acceptHardSeat, openHardSeat et openHardSeatReason. Départ programmé le lendemain, offre de 12 jetons ou de 20 après négociation réussie ; paiement et inscription conservés. L’ouverture, les motifs famille/peur, l’acceptation et l’échec de négociation sont déjà naturels et conservés. Le motif maladie est conservé, avec neutralisation du duo en ES. Les refus ne prêtent plus au joueur un jugement sur le prix de la tranquillité et ne garantissent plus le départ futur du PNJ. La dénonciation suit réputation/relation/flag, sans verrouillage mécanique de la liste ni peine inventée. Aucun gain, règle, durée, sexe ou passé supplémentaire.",
+  "entries": {
+    "long.hardSeat.reason.illness": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{name} finit par parler d'un proche gravement malade. « On me dit d'attendre. Alors j'attends. Mais attendre dehors, des jours, sans savoir si... » Le reste ne vient pas. La bourse reste tendue entre vous.",
+        "after": "{name} finit par parler d'un proche gravement malade. « On me dit d'attendre. Alors j'attends. Mais attendre dehors, des jours, sans savoir si... » Le reste ne vient pas. La bourse reste tendue entre vous."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{name} finally talks about someone close who is seriously ill. \"They tell me to wait. So I wait. But waiting out there, for days, not knowing whether...\" The rest doesn't come. The purse is still held out between you.",
+        "after": "{name} finally talks about someone close who is seriously ill. \"They tell me to wait. So I wait. But waiting out there, for days, not knowing whether...\" The rest doesn't come. The purse is still held out between you."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{name} acaba hablando de un ser querido muy enfermo. «Me dicen que espere. Pues espero. Pero esperar ahí fuera, días enteros, sin saber si...» El resto no llega. La bolsa sigue tendida entre los dos.",
+        "after": "{name} acaba hablando de un ser querido muy enfermo. «Me dicen que espere. Pues espero. Pero esperar ahí fuera, días enteros, sin saber si...» El resto no llega. La bolsa sigue tendida ante ti."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{name} végül beszél egy súlyos beteg hozzátartozóról. „Azt mondják, várjak. Hát várok. De odakint várni, napokig, és nem tudni, hogy vajon...” A folytatás nem jön. Az erszényt továbbra is feléd nyújtja.",
+        "after": "{name} végül beszél egy súlyos beteg hozzátartozóról. „Azt mondják, várjak. Hát várok. De odakint várni, napokig, és nem tudni, hogy vajon...” A folytatás nem jön. Az erszényt továbbra is feléd nyújtja."
+      }
+    },
+    "long.hardSeat.result.refused": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous refusez. {name} range la bourse sans insister. Demain, son nom sera appelé comme prévu.",
+        "after": "Vous refusez. {name} range la bourse sans insister, puis se retourne vers le tableau des départs."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You refuse. {name} puts the purse away without pushing. Tomorrow, their name will be called as planned.",
+        "after": "You refuse. {name} puts the purse away without pushing, then turns back to the departures board."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Te niegas. {name} guarda la bolsa sin insistir. Mañana llamarán su nombre, como estaba previsto.",
+        "after": "Te niegas. {name} guarda la bolsa sin insistir y vuelve a mirar el tablón de salidas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Visszautasítod. {name} erőltetés nélkül elteszi az erszényt. Holnap az ő nevét fogják szólítani, ahogy tervezték.",
+        "after": "Visszautasítod. {name} nem erőlteti tovább: elteszi az erszényt, majd visszafordul az indulási tábla felé."
+      }
+    },
+    "long.hardSeat.result.refused_after_reason": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous comprenez mieux, maintenant. Ça ne change pas votre réponse : vous n'irez pas risquer votre peau dehors pour acheter la tranquillité de quelqu'un d'autre.",
+        "after": "Vous écoutez jusqu'au bout, puis secouez la tête. « Je peux pas te remplacer. » La bourse reste un moment tendue avant de disparaître dans une poche."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You understand better now. It doesn't change your answer: you're not going to risk your skin out there to buy someone else's peace of mind.",
+        "after": "You hear them out, then shake your head. \"I can't take your place.\" The purse stays held out for a moment before being slipped into a pocket."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Ahora lo entiendes mejor. No cambia tu respuesta: no vas a jugarte el pellejo ahí fuera para comprar la tranquilidad de otra persona.",
+        "after": "Escuchas hasta el final y luego niegas con la cabeza. «No puedo ir en tu lugar.» La bolsa sigue tendida un momento antes de desaparecer en un bolsillo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Most már jobban érted. A válaszodon ez nem változtat: nem kockáztatod a bőrödet odakint, hogy valaki más nyugalmát megvedd.",
+        "after": "Végighallgatod, aztán megrázod a fejed. „Nem mehetek helyetted.” Az erszényt még egy darabig feléd tartja, majd elteszi."
+      }
+    },
+    "long.hardSeat.result.reported": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous signalez la tentative à la Cour. La liste est verrouillée, et {name} ne pourra plus acheter de remplaçant en douce. En passant devant vous, un seul regard. {name} partira demain, et saura à qui le devoir.",
+        "after": "Vous signalez la proposition à la Cour. On note les détails pendant que {name} vous observe depuis le tableau. Quand vous repassez à portée de voix : « Tu pouvais juste dire non. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You report the attempt to the Yard. The list is locked, and {name} can no longer quietly buy a replacement. One look as they pass you, just one. Tomorrow {name} will leave, knowing exactly who to thank for it.",
+        "after": "You report the offer to the Yard. Someone notes down the details while {name} watches from the board. As you pass within earshot: \"You could've just said no.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Denuncias el intento al Patio. La lista queda bloqueada y {name} ya no podrá comprar un sustituto a escondidas. Al pasar a tu lado, una sola mirada. Mañana {name} partirá, y sabrá a quién se lo debe.",
+        "after": "Denuncias la propuesta al Patio. Toman nota de los detalles mientras {name} te observa desde el tablón. Cuando vuelves a pasar cerca, oyes: «Podías haber dicho que no y ya está.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Jelented a kísérletet az Udvarnak. A listát lezárják, {name} pedig már nem vehet csendben helyettest. Amikor elhalad melletted, egyetlen pillantást vet rád. Holnap {name} elindul, és tudni fogja, kinek köszönheti.",
+        "after": "Jelented az ajánlatot az Udvarnak. Feljegyzik a részleteket, miközben {name} az indulási táblánál állva figyel téged. Amikor újra a közelébe érsz, odaszól: „Elég lett volna nemet mondanod.”"
+      }
+    }
+  }
+}

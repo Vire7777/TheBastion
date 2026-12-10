@@ -1,0 +1,4 @@
+/* Subdued, non-authoritative overheard voices in district rumour panels. */
+.resident-echo-context { margin: .65rem 0 .35rem; font-style: italic; opacity: .88; }
+.resident-echo-excerpt { margin: .1rem 0 .35rem; padding: .55rem .8rem; border-left: 2px solid currentColor; line-height: 1.55; }
+.resident-echo-note { margin: 0 0 .65rem; font-size: .88em; opacity: .75; }

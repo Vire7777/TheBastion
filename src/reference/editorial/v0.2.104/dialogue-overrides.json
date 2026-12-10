@@ -1,0 +1,41 @@
+{
+  "npc.autonomy.account.wagePressure.actor.repeat": {
+    "fr": "« Encore {other}. Oui. La dernière fois, on en parlait déjà. Je n'ai pas changé d'avis parce que la question revient. »",
+    "en": "\"{other} again. Yes. We were already discussing it the last time. The question coming back hasn't changed my mind.\"",
+    "es": "«Otra vez {other}. Sí. Ya lo hablábamos la otra vez. Que vuelva la pregunta no me hace cambiar de opinión.»",
+    "hu": "„Megint {other}. Igen. Legutóbb már beszéltünk róla. Attól, hogy újra előkerül a kérdés, nem változik a véleményem.”"
+  },
+  "npc.autonomy.account.wagePressure.target.repeat": {
+    "fr": "« La dernière fois, {other} retenait déjà ma paie. Ça recommence. Tu finis par prévoir tes dépenses avec de l'argent qui n'arrive pas. »",
+    "en": "\"The last time, {other} was already holding my pay. It's happening again. You end up planning expenses around money that doesn't arrive.\"",
+    "es": "«La otra vez, {other} ya retenía mi paga. Vuelve a pasar. Acabas planeando gastos con dinero que no llega.»",
+    "hu": "„Legutóbb {other} már visszatartotta a fizetésemet. Megint ez van. Olyan pénzből tervezed a kiadásaidat, ami nem érkezik meg.”"
+  },
+  "npc.autonomy.account.serviceDemand.actor.repeat": {
+    "fr": "« J'avais déjà parlé de ce service à {other} la fois précédente. Je ne veux pas passer mon temps à rappeler que j'attends. »",
+    "en": "\"I already spoke to {other} about that favour the last time. Don't want to spend my time reminding people I'm waiting.\"",
+    "es": "«Ya hablé con {other} de ese favor la otra vez. No quiero pasarme el tiempo recordando que espero.»",
+    "hu": "„Legutóbb már szóltam a szívességről. {other} tud róla. Nem akarok folyton arra emlékeztetni mindenkit, hogy várok.”"
+  },
+  "npc.autonomy.account.serviceDemand.target.repeat": {
+    "fr": "« {other} recommence avec le service. La dernière fois, je pensais qu'on allait finir par en voir le bout. Mauvais calcul. »",
+    "en": "\"{other} is on about the favour again. The last time, I thought we'd see the end of it. Bad calculation.\"",
+    "es": "«{other} vuelve con lo del favor. La otra vez pensaba que acabaríamos viendo el final. Calculé mal.»",
+    "hu": "„{other} megint a szívességgel jön. Legutóbb azt hittem, ennek egyszer vége lesz. Rosszul számoltam.”"
+  },
+  "npc.autonomy.account.quarrel.actor.repeat": {
+    "fr": "« {other} et moi, encore. La dernière fois, on avait déjà trouvé de quoi se disputer. On manque pas d'imagination pour les mauvaises choses. »",
+    "en": "\"{other} and me, again. The last time, we'd already found something to fight about. No shortage of imagination for the wrong things.\"",
+    "es": "«{other} y yo, otra vez. La otra vez ya encontramos de qué discutir. Para lo malo no nos falta imaginación.»",
+    "hu": "„Megint {other} meg én. Legutóbb is találtunk veszekednivalót. A rossz dolgokhoz van elég képzelőerőnk.”"
+  },
+  "npc.autonomy.account.quarrel.target.repeat": {
+    "fr": "« {other} et moi avions déjà eu une dispute. Je reconnais maintenant le moment où ça dérape. Ça m'empêche pas toujours d'y aller. »",
+    "en": "\"{other} and I already quarrelled the last time. I recognise the moment it goes wrong now. Doesn't always stop me going there.\"",
+    "es": "«{other} y yo ya discutimos la otra vez. Ahora reconozco el momento en que se tuerce. No siempre me impide seguir.»",
+    "hu": "„Legutóbb már összevesztünk, {other} meg én. Most már felismerem, mikor romlik el. Attól még nem mindig állok meg.”"
+  },
+  "npc.description.unknown": {
+    "en": "A {person}, {height}, {build}, with {hairLength} {hair} hair"
+  }
+}

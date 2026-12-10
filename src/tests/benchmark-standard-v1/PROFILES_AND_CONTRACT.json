@@ -1,0 +1,147 @@
+{
+  "protocolId": "SOUPIR_BENCHMARK_STANDARD_V1_2026-11-04",
+  "immutable": true,
+  "rules": {
+    "worldSeeds": [
+      "audit100:A",
+      "audit100:B",
+      "audit100:C",
+      "audit100:D",
+      "audit100:E"
+    ],
+    "days": 100,
+    "difficulties": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "defaultDifficulty": "medium",
+    "actionSelection": "rendered actions only, 0.90 for followup-curious, 0.80 listening-curious, 0.25 curious",
+    "youthAllowed": true,
+    "npcSchedulesRefreshed": true,
+    "visitHoursLocal": [
+      8,
+      12,
+      16,
+      19
+    ],
+    "maxConversationsPerVisit": 3,
+    "counting": [
+      "real rendered narrative records",
+      "first chapter",
+      "later chapter",
+      "terminal ending",
+      "late entry",
+      "no player omniscience"
+    ],
+    "authoredStories": "only count SugarCube scenes actually played; social-only lane excludes 50 LivingStories",
+    "survival": "track death, rescue, expulsion, paid travel in survival lane; social-only is narrative exposure only"
+  },
+  "personalities": {
+    "isole": {
+      "name": "Isole",
+      "places": [
+        4
+      ],
+      "maxConversations": 0,
+      "conversationPolicy": "passive",
+      "summary": "Works/rests, avoids conversations"
+    },
+    "travailleur-discret": {
+      "name": "Travailleur discret",
+      "places": [
+        4,
+        5,
+        4,
+        5,
+        9
+      ],
+      "maxConversations": 1,
+      "conversationPolicy": "curious",
+      "everyNDays": 3,
+      "summary": "Work-first, infrequent contacts"
+    },
+    "habitue": {
+      "name": "Habitue",
+      "places": [
+        4,
+        4,
+        5,
+        4,
+        9,
+        4,
+        7
+      ],
+      "maxConversations": 3,
+      "conversationPolicy": "followup-curious",
+      "summary": "Repeated familiar quarters; intentionally asks about follow-ups and young or adult residents"
+    },
+    "a-lecoute": {
+      "name": "A l ecoute",
+      "places": [
+        4,
+        5,
+        4,
+        7,
+        4,
+        9
+      ],
+      "maxConversations": 3,
+      "conversationPolicy": "listening-curious",
+      "summary": "Regular attentive visits, known witnesses first"
+    },
+    "explorateur": {
+      "name": "Explorateur",
+      "places": [
+        2,
+        9,
+        3,
+        11,
+        5,
+        7,
+        1,
+        8,
+        12,
+        6,
+        10,
+        4
+      ],
+      "maxConversations": 3,
+      "conversationPolicy": "followup-curious",
+      "summary": "Wide route, low repetition"
+    },
+    "mixte": {
+      "name": "Mixte",
+      "places": [
+        4,
+        5,
+        4,
+        9,
+        7,
+        4,
+        2,
+        4,
+        8,
+        4,
+        10,
+        4
+      ],
+      "maxConversations": 3,
+      "conversationPolicy": "followup-curious",
+      "summary": "Alternates regular places and varied districts"
+    },
+    "explorateur-fidele": {
+      "name": "Explorateur fidele",
+      "places": "observed places and previously seen witnesses only",
+      "maxConversations": 3,
+      "conversationPolicy": "followup-curious",
+      "summary": "Explores first, then returns to genuinely observed story witnesses, without knowing their current locations"
+    }
+  },
+  "comparability": {
+    "primary": "Only compare results using exactly this QA version and matching world seed/difficulty/lane/personality",
+    "historical": "The v057 audit at 08:00 without refreshing NPC positions is NOT directly comparable to V1",
+    "noEditedDefinitions": "Changes in scripts, frequency, clock, selection, metric definitions or survival policy require V2 and new baselines",
+    "testGameOnly": "When comparing versions, substitute the game sources, never the QA algorithm"
+  }
+}

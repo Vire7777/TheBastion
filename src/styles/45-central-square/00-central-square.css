@@ -1,0 +1,419 @@
+/* =========================================================
+   SOUPIR: THE BASTION - CENTRAL SQUARE
+   ========================================================= */
+
+.central-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem 1rem;
+    padding: 0.9rem 1rem;
+    background: rgba(17, 18, 19, 0.82);
+    border: 1px solid var(--border);
+}
+
+.central-info-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.8rem;
+}
+
+.central-info-label {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.central-info-row strong {
+    color: var(--text-light);
+    font-weight: 600;
+    text-align: right;
+}
+
+.central-action-list,
+.central-inline-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+}
+
+.central-work-subsection {
+    flex: 1 0 100%;
+    width: 100%;
+}
+
+.central-work-subsection + .central-work-subsection {
+    margin-top: 0.75rem;
+    padding-top: 0.7rem;
+    border-top: 1px solid rgba(202, 176, 150, 0.14);
+}
+
+.central-work-subheading {
+    margin: 0 0 0.45rem;
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.central-action {
+    appearance: none;
+    padding: 0.48rem 0.72rem;
+    color: var(--copper-light);
+    background: rgba(116, 66, 38, 0.13);
+    border: 1px solid rgba(212, 154, 109, 0.38);
+    font: inherit;
+    line-height: 1.25;
+    cursor: pointer;
+}
+
+.central-action:hover:not(:disabled),
+.central-action.is-highlighted {
+    color: #f2c39a;
+    background: rgba(116, 66, 38, 0.3);
+    border-color: rgba(212, 154, 109, 0.72);
+}
+
+.central-action:disabled {
+    color: #77726b;
+    background: rgba(255, 255, 255, 0.025);
+    border-color: rgba(255, 255, 255, 0.08);
+    cursor: not-allowed;
+}
+
+.central-modal-lead,
+.central-modal-section > p {
+    line-height: 1.55;
+}
+
+.central-market-grid,
+.central-career-grid,
+.central-notice-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.central-market-card,
+.central-career-card,
+.central-notice-card {
+    padding: 0.85rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.central-career-card.is-current {
+    background: rgba(116, 66, 38, 0.2);
+    border-color: rgba(212, 154, 109, 0.7);
+}
+
+.central-market-card h3,
+.central-career-card h3,
+.central-notice-card h3,
+.central-modal-section h3,
+.central-stall-modal h3 {
+    margin: 0 0 0.45rem;
+    color: var(--text-light);
+    font-size: 1rem;
+}
+
+.central-market-card p,
+.central-career-card p,
+.central-notice-card p {
+    margin: 0 0 0.7rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+}
+
+.central-modal-section {
+    margin-top: 1.2rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.central-sell-row,
+.central-stall-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem;
+    padding: 0.55rem 0;
+    border-bottom: 1px solid rgba(202, 176, 150, 0.12);
+}
+
+.central-requirements {
+    margin: 0.75rem 0 0;
+    padding-left: 1.2rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.central-requirements li + li {
+    margin-top: 0.25rem;
+}
+
+.central-rumour-list {
+    margin: 0;
+    padding-left: 1.35rem;
+}
+
+.central-rumour-list li {
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+}
+
+.central-pending-offer {
+    margin: 0 0 1rem;
+    padding: 0.9rem;
+    background: rgba(116, 66, 38, 0.18);
+    border: 1px solid rgba(212, 154, 109, 0.48);
+}
+
+.central-pending-offer p {
+    margin: 0 0 0.75rem;
+}
+
+.central-game-table {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: rgba(34, 30, 27, 0.82);
+    border: 1px solid rgba(212, 154, 109, 0.34);
+}
+
+.central-game-table p {
+    margin: 0.4rem 0;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 1.04rem;
+}
+
+.central-game-result {
+    padding: 0.75rem;
+    background: rgba(255, 255, 255, 0.035);
+    border-left: 3px solid var(--copper);
+}
+
+@media screen and (max-width: 720px) {
+    .central-summary,
+    .central-market-grid,
+    .central-career-grid,
+    .central-notice-list {
+        grid-template-columns: 1fr;
+    }
+
+    .central-sell-row,
+    .central-stall-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+.central-closed-note {
+    margin: 0;
+    padding: 0.75rem 0.85rem;
+    color: var(--text-muted);
+    background: rgba(255, 255, 255, 0.025);
+    border-left: 3px solid rgba(202, 176, 150, 0.3);
+    line-height: 1.45;
+}
+
+.work-career-section + .work-career-section {
+    margin-top: 1.25rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid rgba(202, 176, 150, 0.2);
+}
+
+.work-career-section > h3,
+.work-career-section > h4 {
+    color: var(--text-light);
+}
+
+.work-career-section > h3 {
+    margin: 0 0 0.45rem;
+}
+
+.work-career-section > h4 {
+    margin: 1rem 0 0.65rem;
+    font-size: 1rem;
+}
+
+.work-team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.work-person-card {
+    padding: 0.85rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.work-person-card.is-supervisor {
+    background: rgba(116, 66, 38, 0.18);
+    border-color: rgba(212, 154, 109, 0.5);
+}
+
+.work-person-card h4 {
+    margin: 0 0 0.35rem;
+    color: var(--text-light);
+}
+
+.work-person-rank,
+.work-person-relation {
+    margin: 0.25rem 0;
+    color: var(--text-muted);
+    line-height: 1.4;
+}
+
+.work-promotion-offer {
+    margin: 0.9rem 0;
+    padding: 0.9rem;
+    background: rgba(116, 66, 38, 0.2);
+    border: 1px solid rgba(212, 154, 109, 0.55);
+}
+
+.work-promotion-offer p {
+    margin: 0 0 0.75rem;
+}
+
+@media screen and (max-width: 720px) {
+    .work-team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Unified employment applications and hierarchy */
+.work-application-terms,
+.work-terms,
+.work-promotion-note {
+    margin: 0.85rem 0;
+    padding: 0.8rem 0.9rem;
+    color: var(--text-muted);
+    background: rgba(255, 255, 255, 0.025);
+    border-left: 3px solid rgba(212, 154, 109, 0.45);
+    line-height: 1.5;
+}
+
+.work-application-terms p,
+.work-terms {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.work-application-actions {
+    margin-top: 1rem;
+}
+
+
+
+/* Work panel now uses the same card structure as the personal record. */
+.work-modal-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+        "overview terms"
+        "skills advancement"
+        "offer offer"
+        "team team";
+    grid-auto-rows: max-content;
+    gap: 0.85rem;
+    align-items: start;
+}
+
+.work-info-card {
+    min-width: 0;
+    min-height: 0;
+    align-self: start;
+}
+
+.work-card-overview { grid-area: overview; }
+.work-card-terms { grid-area: terms; }
+.work-card-skills { grid-area: skills; }
+.work-card-advancement { grid-area: advancement; }
+.work-card-offer { grid-area: offer; }
+.work-card-team { grid-area: team; }
+
+.work-record-details {
+    margin-bottom: 0;
+}
+
+.work-card-team .work-team-grid {
+    margin-top: 0.15rem;
+}
+
+.work-card-advancement p,
+.work-card-offer p,
+.work-card-team p,
+.work-card-skills p,
+.work-card-terms p,
+.work-card-overview p {
+    margin-bottom: 0.65rem;
+}
+
+.work-card-advancement p:last-child,
+.work-card-offer p:last-child,
+.work-card-team p:last-child,
+.work-card-skills p:last-child,
+.work-card-terms p:last-child,
+.work-card-overview p:last-child {
+    margin-bottom: 0;
+}
+
+@media screen and (max-width: 860px) {
+    .work-modal-layout {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "overview"
+            "terms"
+            "skills"
+            "advancement"
+            "offer"
+            "team";
+    }
+}
+
+/* v0.3.23: every Work section reads from top to bottom, regardless of screen width. */
+.record-modal-layout.work-modal-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    align-items: stretch;
+}
+.work-modal-layout > * {
+    width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+}
+.underworld-work-line {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding: 0.45rem 0;
+    border-bottom: 1px solid rgba(202, 176, 150, 0.15);
+}
+.underworld-work-line:last-child { border-bottom: none; }
+.underworld-work-label { color: #c7bcb1; }
+.underworld-work-line strong { color: #f2eae0; text-align: right; }
+.underworld-work-line.is-met strong { color: #a2d7a6; }
+.underworld-work-line.is-pending strong { color: #e5b18c; }
+.underworld-work-card .underworld-work-note {
+    margin-top: 0.65rem;
+    color: #d3c9c0;
+    line-height: 1.5;
+}
+@media screen and (max-width: 640px) {
+    .underworld-work-line { align-items: flex-start; flex-direction: column; gap: 0.12rem; }
+    .underworld-work-line strong { text-align: left; }
+}
+
+/* v0.3.1 — communal-stock counts inside art recipes; readable on dark backgrounds. */
+.art107-shared-legend { font-size: .87rem; color: #bfbab3; }
+.art107-reserve-amount { font-weight: 600; }
+.art107-reserve-none { color: #d7d3cb; }
+.art107-reserve-low { color: #f08080; }
+.art107-reserve-medium { color: #f5d16a; }
+.art107-reserve-high { color: #8cda98; }

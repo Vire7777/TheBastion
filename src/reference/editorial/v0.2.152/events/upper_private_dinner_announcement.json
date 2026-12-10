@@ -1,0 +1,225 @@
+{
+  "sequence": 77,
+  "id": "upper_private_dinner_announcement",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "upper.story.dinner.after.result.council",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.after.result.gone",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.after.result.profit",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.after.result.silent",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.after.result.sold",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.after.result.warned",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.policy.food",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.policy.water",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.policy.tools",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 6,
+  "localized_changes": 21,
+  "notes": "Neuf clés relues dans les quatre langues, dont les trois policy conservées exactement depuis #76. Cinq résultats actifs acceptent les trois domaines ; contexte HU corrigé pour recevoir les fragments à l’accusatif. Soixante compositions vérifiées par regroupement des douze formulations de mesure et lecture de chaque résultat. profit verse {amount}=16 au total, mise comprise, sans deuxième paiement de six ; sold ne paie pas à nouveau huit. warned réduit les difficultés sans les supprimer, council ne bloque pas la mesure, silent ne rapporte pas d’argent. sold ne force plus la présence du destinataire au Marché ni son sexe. gone exprime l’absence de nouvelles sans inventer une mesure concurrente. Réactions concrètes, aucun combat, objet ou changement de moteur.",
+  "entries": {
+    "upper.story.dinner.after.result.council": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le Conseil annonce {policy} tout en enquêtant de son côté sur la fuite. Dans les Quartiers Hauts, certaines portes s'ouvrent désormais moins vite quand c'est vous qui frappez.",
+        "after": "Le Conseil annonce {policy} tout en enquêtant de son côté sur la fuite. Dans les Quartiers Hauts, certaines portes s'ouvrent désormais moins vite quand c'est vous qui frappez."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The Council announces {policy} while investigating the leak on the side. In the Upper District, some doors now open more slowly when it's you knocking.",
+        "after": "The Council announces {policy} while investigating the leak on the side. In the Upper District, some doors now open more slowly when it's you knocking."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El Consejo anuncia {policy} mientras investiga por su cuenta la filtración. En los Barrios Altos, algunas puertas tardan ahora más en abrirse cuando eres tú quien llama.",
+        "after": "El Consejo anuncia {policy} mientras investiga por su cuenta la filtración. En los Barrios Altos, algunas puertas tardan ahora más en abrirse cuando eres tú quien llama."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A Tanács bejelenti: {policy}, miközben külön vizsgálja a kiszivárogtatást. A Felső Negyedben mostantól néhány ajtó lassabban nyílik, ha te kopogsz.",
+        "after": "A Tanács most bejelenti, mit vezetnek be: {policy}. Közben külön vizsgálat folyik a kiszivárogtatás ügyében. A Felső negyedben mostantól néhány ajtó lassabban nyílik, ha te kopogsz."
+      }
+    },
+    "upper.story.dinner.after.result.gone": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Avant que la décision attendue produise quoi que ce soit, d’autres mesures la rendent presque sans importance.",
+        "after": "Vous n’apprenez rien de nouveau sur la mesure évoquée au dîner."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The expected announcement is overtaken by other decisions before it becomes relevant.",
+        "after": "You hear nothing new about the measure discussed at dinner."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Otras decisiones adelantan y sustituyen la medida esperada antes de que llegue a importar.",
+        "after": "No te llega ninguna novedad sobre la medida de la que se habló en la cena."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Más döntések megelőzik és felülírják a várt intézkedést, mielőtt igazán jelentőssé válna.",
+        "after": "Nem érkezik új hír a vacsorán emlegetett intézkedésről."
+      }
+    },
+    "upper.story.dinner.after.result.profit": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le Conseil annonce {policy}. Les prix et allocations évoluent exactement comme prévu. Votre position prise plus tôt vous rapporte {amount} jetons, tandis que ceux qui n'ont rien su absorbent le coût.",
+        "after": "Le Conseil annonce {policy}. Vous recevez {amount} jetons au total pour votre mise d’avant l’annonce. Autour de vous, on relit l’avis et on fait ses comptes."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The Council announces {policy}. Prices and allocations shift exactly as predicted. Your earlier position returns {amount} tokens, while people without warning absorb the cost.",
+        "after": "The Council announces {policy}. You receive {amount} tokens in total from the money you put up before the announcement. Others read the notice again and count their tokens."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El Consejo anuncia {policy}. Los precios y las asignaciones cambian exactamente como se esperaba. Tu posición previa devuelve {amount} fichas mientras quienes no recibieron aviso soportan el coste.",
+        "after": "El Consejo anuncia {policy}. Recibes {amount} fichas en total por lo que invertiste antes del anuncio. A tu alrededor vuelven a leer el aviso y hacen cuentas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A Tanács bejelenti: {policy}. Az árak és keretek pontosan a várakozás szerint változnak. A korábbi pozíciód {amount} zsetont hoz, miközben a figyelmeztetés nélkül maradók viselik a költséget.",
+        "after": "A Tanács most bejelenti, mit vezetnek be: {policy}. Megkapod az előre befektetett pénzedet és a hasznot: összesen {amount} zsetont. Körülötted újraolvassák a közleményt, és számolgatni kezdenek."
+      }
+    },
+    "upper.story.dinner.after.result.silent": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le Conseil annonce {policy}. Vous regardez le Bastion réagir à une nouvelle que vous connaissiez depuis plusieurs jours et que vous aviez choisi de ne pas utiliser.",
+        "after": "Le Conseil annonce {policy}. À côté de vous, quelqu’un relit l’avis à voix haute, puis jure. Vous reconnaissez la mesure évoquée au dîner, plusieurs jours plus tôt."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The Council announces {policy}. You watch the Bastion react to news you had known for days and chose not to use.",
+        "after": "The Council announces {policy}. A voice next to you reads the notice aloud, then swears. You recognise what was discussed at the dinner several days earlier."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El Consejo anuncia {policy}. Observas al Bastión reaccionar a una noticia que conocías desde hacía días y que decidiste no utilizar.",
+        "after": "El Consejo anuncia {policy}. Alguien a tu lado lee el aviso en voz alta y suelta una maldición. Reconoces la medida de la que se habló en la cena, varios días antes."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A Tanács bejelenti: {policy}. Figyeled, hogyan reagál a Bástya egy hírre, amelyet napok óta ismertél, és amelyet tudatosan nem használtál fel.",
+        "after": "A Tanács most bejelenti, mit vezetnek be: {policy}. Melletted valaki hangosan olvassa a közleményt, aztán káromkodik egyet. Erről már a vacsorán hallottál."
+      }
+    },
+    "upper.story.dinner.after.result.sold": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le Conseil annonce {policy}. Quelqu'un au Marché était visiblement trop bien préparé, et des questions discrètes commencent à circuler sur la personne qui lui a vendu l'information.",
+        "after": "Le Conseil annonce {policy}. La personne qui vous a acheté l’information avait déjà pris ses dispositions. Des questions se glissent dans les conversations : « Comment savait-on ? Qui avait parlé ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The Council announces {policy}. Someone in the market was conspicuously prepared, and quiet questions begin circulating about who sold them the warning.",
+        "after": "The Council announces {policy}. The person who bought the tip from you had already prepared. Quiet questions begin slipping into conversations. \"How did they know? Who told them?\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El Consejo anuncia {policy}. Alguien del Mercado estaba llamativamente preparado y empiezan a circular preguntas discretas sobre quién le vendió la advertencia.",
+        "after": "El Consejo anuncia {policy}. Quien te compró la información ya había hecho sus preparativos. Empiezan las preguntas en voz baja: «¿Cómo lo sabía? ¿Quién se lo contó?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A Tanács bejelenti: {policy}. Valaki a Piacon feltűnően jól felkészült, és csendes kérdések kezdenek keringeni arról, ki adta el neki az előzetes hírt.",
+        "after": "A Tanács most bejelenti, mit vezetnek be: {policy}. Aki megvette tőled a hírt, már felkészült rá. Halk kérdések vegyülnek a beszélgetésekbe. „Honnan tudta? Ki szólt neki?”"
+      }
+    },
+    "upper.story.dinner.after.result.warned": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le Conseil annonce {policy}. Assez de gens ont été prévenus pour amortir certaines pénuries et hausses, mais les Quartiers Hauts sont furieux d'avoir vu leur avantage descendre vers les pauvres.",
+        "after": "Le Conseil annonce {policy}. Dans les Bas quartiers, des familles ont eu le temps de préparer leurs achats. « On a bien fait d’écouter. » Les difficultés restent, mais l’avertissement en a amorti une partie. Dans les Quartiers Hauts, une discussion s’interrompt à votre approche."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The Council announces {policy}. Enough people were warned that some shortages and price spikes are softened, but the Upper District is furious that the advantage leaked downward.",
+        "after": "The Council announces {policy}. In the Lower District, some families had time to plan their purchases. \"Good thing we listened.\" There are still difficulties, but the warning has softened some of them. In the Upper District, a conversation stops as you approach."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El Consejo anuncia {policy}. Bastante gente fue avisada para suavizar algunas escaseces y subidas, pero los Barrios Altos están furiosos porque su ventaja bajó hacia los pobres.",
+        "after": "El Consejo anuncia {policy}. En los Barrios Bajos, algunas familias han tenido tiempo de preparar sus compras. «Menos mal que escuchamos.» Las dificultades siguen, pero el aviso ha suavizado parte de ellas. En los Barrios Altos, una conversación se interrumpe cuando te acercas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A Tanács bejelenti: {policy}. Elég embert figyelmeztettek ahhoz, hogy néhány hiányt és áremelkedést tompítsanak, de a Felső Negyed dühös, hogy az előnye lefelé szivárgott.",
+        "after": "A Tanács most bejelenti, mit vezetnek be: {policy}. Az Alsó negyedben néhány családnak volt ideje előre megtervezni a vásárlást. „Jó, hogy hallgattunk rá.” A nehézségek megmaradnak, de a figyelmeztetés enyhít rajtuk. A Felső negyedben egy beszélgetés félbeszakad, amikor közelebb lépsz."
+      }
+    }
+  }
+}

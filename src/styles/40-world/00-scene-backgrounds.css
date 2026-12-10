@@ -1,0 +1,70 @@
+/* =========================================================
+   SOUPIR: THE BASTION — FIXED SCENE BACKGROUNDS
+   ========================================================= */
+
+/* =========================================================
+   FIXED SCENE BACKGROUNDS
+   One shared renderer for the quarantine and all 13 districts.
+   The active image is supplied by interface.js through
+   --scene-background-image.
+   ========================================================= */
+
+body.scene-background {
+    background: #050607;
+}
+
+body.scene-background::before {
+    content: "";
+
+    position: fixed;
+    z-index: 0;
+    inset: -12px;
+
+    pointer-events: none;
+
+    background-image: var(--scene-background-image, none);
+    background-position: var(--scene-background-position, center);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    filter:
+        blur(var(--scene-background-blur, 0px))
+        brightness(var(--scene-background-brightness, 1.08))
+        saturate(var(--scene-background-saturation, 0.72));
+
+    transform: scale(1.035);
+}
+
+body.scene-background::after {
+    content: "";
+
+    position: fixed;
+    z-index: 1;
+    inset: 0;
+
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            circle at 62% 37%,
+            rgba(0, 0, 0, var(--scene-overlay-radial-light, 0.08)) 0%,
+            rgba(0, 0, 0, var(--scene-overlay-radial-mid, 0.24)) 58%,
+            rgba(0, 0, 0, var(--scene-overlay-radial-dark, 0.52)) 100%
+        ),
+        linear-gradient(
+            90deg,
+            rgba(3, 4, 5, var(--scene-overlay-left, 0.48)) 0%,
+            rgba(3, 4, 5, var(--scene-overlay-mid-left, 0.28)) 28%,
+            rgba(3, 4, 5, var(--scene-overlay-mid-right, 0.24)) 72%,
+            rgba(3, 4, 5, var(--scene-overlay-right, 0.42)) 100%
+        );
+}
+
+body.scene-background #story {
+    position: relative;
+    z-index: 2;
+}
+
+body.scene-background .passage {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.92);
+}

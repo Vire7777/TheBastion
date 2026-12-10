@@ -1,0 +1,77 @@
+:: BastionCouncilHouse [nobr]
+<<run setup.CouncilHouse.prepareVisit()>>
+<<set _councilDescription = setup.CouncilHouse.currentDescription()>>
+<section class="district-shell bastion-location-screen council-house-screen">
+    <h1><<i18n "bastion.map.location.11">></h1>
+    <div class="district-intro story-text-block council-house-introduction">
+        <<textlines _councilDescription>>
+    </div>
+    <<councilhallpanel>>
+</section>
+
+:: CouncilHousingOffice [nobr]
+<<run setup.CouncilHouse.prepareVisit()>>
+<section class="district-shell bastion-location-screen council-office-screen council-housing-office">
+    <h1><<i18n "council.office.housing.name">></h1>
+    <div class="story-text-block"><div><<i18n "council.office.housing.description">></div></div>
+    <<councilofficepanel "housing">>
+    <div class="passage-actions"><<i18nlink "council.returnHall" "BastionCouncilHouse">></div>
+</section>
+
+:: CouncilRegistersOffice [nobr]
+<<run setup.CouncilHouse.prepareVisit()>>
+<section class="district-shell bastion-location-screen council-office-screen council-registers-office">
+    <h1><<i18n "council.office.registers.name">></h1>
+    <div class="story-text-block"><div><<i18n "council.office.registers.description">></div></div>
+    <<councilofficepanel "registers">>
+    <div class="passage-actions"><<i18nlink "council.returnHall" "BastionCouncilHouse">></div>
+</section>
+
+:: CouncilPermitsOffice [nobr]
+<<run setup.CouncilHouse.prepareVisit()>>
+<section class="district-shell bastion-location-screen council-office-screen council-permits-office">
+    <h1><<i18n "council.office.permits.name">></h1>
+    <div class="story-text-block"><div><<i18n "council.office.permits.description">></div></div>
+    <<councilofficepanel "permits">>
+    <div class="passage-actions"><<i18nlink "council.returnHall" "BastionCouncilHouse">></div>
+</section>
+
+:: CouncilHearingRoom [nobr]
+<<run setup.CouncilHouse.prepareVisit()>>
+<section class="district-shell bastion-location-screen council-office-screen council-hearing-room">
+    <h1><<i18n "council.office.hearings.name">></h1>
+    <div class="story-text-block"><div><<i18n "council.office.hearings.description">></div></div>
+    <<councilofficepanel "hearings">>
+    <div class="passage-actions"><<i18nlink "council.returnHall" "BastionCouncilHouse">></div>
+</section>
+
+:: CouncilInvestigationsOffice [nobr]
+<<run setup.CouncilHouse.prepareVisit()>>
+<section class="district-shell bastion-location-screen council-office-screen council-investigations-office">
+    <h1><<i18n "council.office.investigations.name">></h1>
+    <div class="story-text-block"><div><<i18n "council.office.investigations.description">></div></div>
+    <<councilofficepanel "investigations">>
+    <div class="passage-actions"><<i18nlink "council.returnHall" "BastionCouncilHouse">></div>
+</section>
+
+:: CouncilLibrary [nobr]
+<<run setup.CouncilHouse.prepareVisit()>>
+<section class="district-shell bastion-location-screen council-office-screen council-library">
+    <h1><<i18n "council.office.library.name">></h1>
+    <div class="story-text-block">
+        <div><<i18n "learning.library.intro.1">></div>
+        <div><<i18n "learning.library.intro.2">></div>
+    </div>
+    <<learninglibrary>>
+    <div class="passage-actions"><<i18nlink "learning.library.return" "BastionCouncilHouse">></div>
+</section>
+
+:: CouncilArchives [nobr]
+<<run setup.CouncilHouse.prepareVisit()>>
+<section class="district-shell bastion-location-screen council-office-screen council-archives">
+    <h1><<i18n "council.office.archives.name">></h1>
+    <div class="story-text-block"><div><<i18n "council.office.archives.description">></div></div>
+    <<councilofficepanel "archives">>
+    <<assemblysabotage 11 "CouncilArchives">>
+    <div class="passage-actions"><<i18nlink "council.returnHall" "BastionCouncilHouse">></div>
+</section>

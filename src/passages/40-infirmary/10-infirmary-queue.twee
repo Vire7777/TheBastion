@@ -1,0 +1,31 @@
+:: InfirmaryQueueScene [nobr]
+<div class="story-text-block">
+    <<if $infirmaryLastEvent.type is "arrival">>
+        <div><<i18n "admission.infirmary.p1">></div>
+        <div><<i18n "admission.infirmary.p2">></div>
+        <<dialogue>>
+        <div><<i18n "admission.infirmary.q1">></div>
+        <</dialogue>>
+        <div><<i18n "admission.infirmary.p3">></div>
+    <<else>>
+        <<textlines setup.InfirmaryAdmission.currentEventParagraphs()>>
+    <</if>>
+
+    <<if $infirmaryStage is "waiting">>
+        <div class="location-map-hint"><<i18n "infirmary.queue.note">></div>
+    <</if>>
+</div>
+
+<<if $infirmaryStage is "waiting">>
+    <div class="passage-actions">
+        <<link `setup.t("ui.game.wait")`>>
+            <<run setup.InfirmaryAdmission.wait()>>
+        <</link>>
+    </div>
+<<elseif $infirmaryStage is "called">>
+    <div class="passage-actions">
+        <<link `setup.t("infirmary.action.enterExamination")`>>
+            <<run setup.InfirmaryAdmission.beginAssessment()>>
+        <</link>>
+    </div>
+<</if>>

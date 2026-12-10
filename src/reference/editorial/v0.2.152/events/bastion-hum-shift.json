@@ -1,0 +1,252 @@
+{
+  "sequence": 20,
+  "id": "bastion-hum-shift",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "hum.event.deep.reaction",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "hum.event.deep.result",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "hum.event.deep.scene",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "hum.event.pressure.reaction",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "hum.event.pressure.result",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "hum.event.pressure.scene",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "hum.event.quick.reaction",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "hum.event.quick.result",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "hum.event.quick.scene",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "hum.event.silence.reaction",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "hum.event.silence.result",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "hum.event.silence.scene",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 6,
+  "localized_changes": 23,
+  "notes": "12 blocs relus dans les quatre langues ; six conservés, dont les trois scènes déjà concrètes de pression, pulsation rapide et silence, ainsi que le résultat du silence. Six clés reprises, avec le HU déjà naturel de silence.reaction conservé. Les doutes sur le réseau et un éventuel avertissement passent dans les échanges, sans cause démontrée. Les équipes restent prudentes sans blessure certaine ni temps de travail ajouté. Le calme du mode deep se lit dans les épaules, le souffle et les voix plutôt que dans une conclusion explicative. Aucun retour immédiat au rythme normal, changement de durée des états ou effet mécanique ajouté.",
+  "entries": {
+    "hum.event.pressure.reaction": {
+      "fr": {
+        "file": "src/javascript/40-world/02-world-copy-fr.js",
+        "before": "Les ouvriers proches des pousses blanches cessent ce qu’ils font. Personne ne sait si le réseau a remarqué quelque chose ou si les gens ne font que s’effrayer eux-mêmes.",
+        "after": "Près des pousses blanches, on pose les outils. « Le réseau a senti quelque chose ? » demande quelqu'un. Une autre voix répond : « Ou alors on se fait peur pour rien. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/01-world-copy-en.js",
+        "before": "Workers near white growth stop what they are doing. Nobody agrees whether the network has noticed something or whether people are only frightening themselves.",
+        "after": "Near the white growth, people put down their tools. \"Has the network noticed something?\" someone asks. Another voice answers, \"Or maybe we're just scaring ourselves.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/03-world-copy-es.js",
+        "before": "Los trabajadores cercanos al crecimiento blanco dejan lo que están haciendo. Nadie sabe si la red ha notado algo o si la gente solo se está asustando a sí misma.",
+        "after": "Junto a los brotes blancos, dejan las herramientas. «¿La red ha notado algo?», pregunta alguien. Otra voz responde: «O quizá nos estamos asustando por nada»."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/04-world-copy-hu.js",
+        "before": "A fehér növedékek közelében dolgozók megállnak. Senki sem tudja, hogy a hálózat észrevett-e valamit, vagy az emberek csak egymást rémisztik.",
+        "after": "A fehér növedékek mellett leteszik a szerszámokat. „Észrevett valamit a hálózat?” – kérdezi valaki. „Vagy csak feleslegesen ijesztgetjük magunkat” – feleli egy másik hang."
+      }
+    },
+    "hum.event.pressure.result": {
+      "fr": {
+        "file": "src/javascript/40-world/02-world-copy-fr.js",
+        "before": "Après plusieurs minutes, la pression demeure, plus basse mais tenace. Au mycélium, un chef d’équipe fait ralentir la cadence : près des tissus vivants, c’est maintenant qu’on se blesse, et ça durera tant que le rythme ne sera pas revenu.",
+        "after": "La pression a diminué, mais vous la sentez encore dans les mâchoires. Près du mycélium vivant, une voix fait ralentir l'équipe. « Doucement. Avec cette pression, un faux mouvement peut faire mal. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/01-world-copy-en.js",
+        "before": "After several minutes the pressure remains, lower but stubborn. At the mycelium works, a crew chief slows the pace: this is when people get hurt near living tissue, and it'll stay that way until the rhythm comes back.",
+        "after": "The pressure has eased, but you can still feel it in your jaw. Near the living mycelium, someone calls for the crew to slow down. \"Easy. With this pressure, one slip could hurt you.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/03-world-copy-es.js",
+        "before": "Tras varios minutos, la presión sigue ahí, más baja pero tenaz. En el micelio, un jefe de equipo hace bajar el ritmo: cerca del tejido vivo, ahora es cuando la gente se hiere, y seguirá así hasta que el ritmo se normalice.",
+        "after": "La presión ha bajado, pero aún la notas en la mandíbula. Cerca del micelio vivo, una voz pide al equipo que vaya más despacio. «Despacio. Con esta presión, un mal movimiento puede hacer daño.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/04-world-copy-hu.js",
+        "before": "Néhány perc múlva a nyomás még mindig ott van, gyengébben, de makacsul. A micéliumnál egy csapatvezető lassításra utasítja az embereit: az élő szövet közelében most a legkönnyebb megsérülni, és ez így marad, amíg vissza nem tér a megszokott ritmus.",
+        "after": "Enyhült a nyomás, de az állkapcsodban még mindig érzed. Az élő micélium mellett valaki lassításra inti a többieket. „Lassan. Ilyenkor könnyen megsérülhet valaki.”"
+      }
+    },
+    "hum.event.quick.result": {
+      "fr": {
+        "file": "src/javascript/40-world/02-world-copy-fr.js",
+        "before": "La pulsation ralentit sans tout à fait s’éteindre. Aux Travaux du mycélium, on vérifiera les presses pendant des heures, avertissement réel ou pas.",
+        "after": "La pulsation ralentit sans retrouver son rythme habituel. Aux Travaux du mycélium, on revient vérifier les presses. « Tu crois que ça annonce quelque chose ? » — « J'en sais rien. Vérifie quand même. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/01-world-copy-en.js",
+        "before": "The fast pulse recedes but does not fully disappear. For the next few hours the mycelium works treat the change as a warning, whether or not it truly is one.",
+        "after": "The pulse slows without returning to its usual rhythm. At the mycelium works, the presses are checked again. \"Think it means something?\" \"No idea. Check anyway.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/03-world-copy-es.js",
+        "before": "El pulso rápido retrocede sin desaparecer del todo. Durante unas horas, los talleres del micelio tratarán el cambio como una advertencia, lo sea realmente o no.",
+        "after": "El pulso se hace más lento, pero no recupera su ritmo habitual. En los talleres del micelio vuelven a revisar las prensas. «¿Crees que anuncia algo?» «No lo sé. Revisa de todos modos.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/04-world-copy-hu.js",
+        "before": "A gyors lüktetés gyengül, de nem tűnik el teljesen. A következő néhány órában a micéliumműhelyek figyelmeztetésként kezelik a változást, akár valóban az, akár nem.",
+        "after": "Lassul a lüktetés, de a megszokott ritmus még nem tér vissza. A micéliumműhelyekben újra ellenőrzik a préseket. „Szerinted ez jelez valamit?” „Nem tudom. Azért nézd meg még egyszer.”"
+      }
+    },
+    "hum.event.silence.reaction": {
+      "fr": {
+        "file": "src/javascript/40-world/02-world-copy-fr.js",
+        "before": "Une main au service se fige, louche levée. Quelqu’un murmure une prière. Plus loin, un garde ordonne aux gens de continuer à avancer, beaucoup trop fort.",
+        "after": "La personne qui sert le repas s'immobilise, la louche en l'air. Quelqu'un murmure une prière. Plus loin, un garde ordonne aux gens de continuer à avancer, beaucoup trop fort."
+      },
+      "en": {
+        "file": "src/javascript/40-world/01-world-copy-en.js",
+        "before": "A serving hand freezes with a ladle raised. Someone whispers a prayer. Farther away, a guard shouts at people to keep moving, too loudly.",
+        "after": "The person serving food freezes with the ladle raised. Someone whispers a prayer. Farther away, a guard shouts at people to keep moving, too loudly."
+      },
+      "es": {
+        "file": "src/javascript/40-world/03-world-copy-es.js",
+        "before": "Una mano que sirve comida se queda inmóvil con el cucharón en alto. Alguien susurra una oración. Más lejos, un guardia grita a la gente que siga moviéndose, demasiado fuerte.",
+        "after": "Quien sirve la comida se queda inmóvil con el cucharón en alto. Alguien susurra una oración. Más lejos, un guardia grita a la gente que siga moviéndose, demasiado fuerte."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/04-world-copy-hu.js",
+        "before": "Egy felszolgáló megdermed a magasba emelt merőkanállal. Valaki imát suttog. Távolabb egy őr túl hangosan ordítja, hogy mindenki menjen tovább.",
+        "after": "Egy felszolgáló megdermed a magasba emelt merőkanállal. Valaki imát suttog. Távolabb egy őr túl hangosan ordítja, hogy mindenki menjen tovább."
+      }
+    },
+    "hum.event.deep.reaction": {
+      "fr": {
+        "file": "src/javascript/40-world/02-world-copy-fr.js",
+        "before": "Personne ne fête quoi que ce soit. Mais autour de vous, les respirations ralentissent, sans que personne s’en aperçoive.",
+        "after": "Autour de vous, les respirations ralentissent. Vous relâchez les épaules et laissez sortir un long souffle."
+      },
+      "en": {
+        "file": "src/javascript/40-world/01-world-copy-en.js",
+        "before": "Nobody celebrates anything. But all around you, breathing slows, and no one notices.",
+        "after": "Breathing slows around you. Your shoulders relax, and you let out a long breath."
+      },
+      "es": {
+        "file": "src/javascript/40-world/03-world-copy-es.js",
+        "before": "Nadie celebra nada. Pero a tu alrededor las respiraciones se hacen más lentas, sin que nadie se dé cuenta.",
+        "after": "A tu alrededor, la gente respira más despacio. Relajas los hombros y sueltas el aire lentamente."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/04-world-copy-hu.js",
+        "before": "Senki sem ünnepel. Körülötted mégis lelassul a légzés, és senki sem veszi észre.",
+        "after": "Körülötted lassabban veszik a levegőt. Ellazul a vállad, és hosszan kifújod a levegőt."
+      }
+    },
+    "hum.event.deep.result": {
+      "fr": {
+        "file": "src/javascript/40-world/02-world-copy-fr.js",
+        "before": "Le rythme grave reste sous les pieds un moment. Il ne promet rien. Pourtant les voix baissent et, pendant quelques minutes, le Bastion s’agite un peu moins.",
+        "after": "La pulsation reste sensible sous vos pieds. Les conversations reprennent à voix plus basse. Vous écoutez encore un peu, puis votre attention revient à ce que vous faisiez."
+      },
+      "en": {
+        "file": "src/javascript/40-world/01-world-copy-en.js",
+        "before": "The deeper rhythm lingers for a while. It proves nothing and promises nothing, but the Bastion feels marginally less frantic until it fades.",
+        "after": "You can still feel the slow pulse under your feet. Conversations resume more quietly. You listen a little longer, then turn your attention back to what you were doing."
+      },
+      "es": {
+        "file": "src/javascript/40-world/03-world-copy-es.js",
+        "before": "El ritmo profundo permanece un tiempo. No demuestra ni promete nada, pero el Bastión parece ligeramente menos frenético hasta que desaparece.",
+        "after": "Sigues notando el pulso lento bajo los pies. Las conversaciones se reanudan en voz más baja. Escuchas un poco más y luego vuelves a prestar atención a lo que estabas haciendo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/04-world-copy-hu.js",
+        "before": "A mélyebb ritmus egy ideig megmarad. Nem bizonyít és nem ígér semmit, de a Bastion kissé kevésbé zaklatottnak érződik, amíg el nem halványul.",
+        "after": "A lassú lüktetést még érzed a talpad alatt. Halkabban folytatódnak a beszélgetések. Még egy kicsit figyeled a ritmust, aztán újra azzal foglalkozol, amit előtte csináltál."
+      }
+    }
+  }
+}

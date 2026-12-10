@@ -1,0 +1,16 @@
+{
+  "version": "v3",
+  "createdOn": "2026-11-10",
+  "files": {
+    "profiles-v3.mjs": "0f1dace8d92e8bee4c7e61ac58af5e53de4c95934ca19ffcd50be7b0e00b90ef",
+    "career-bot-v3.mjs": "f808937a9decd400b2b82b1d3bfff2367ed97005ccf446d4a6a47b00e1049af4",
+    "matrix-v3.mjs": "d6d842da03831464ee9ec5f740e7202f6988d210594f98a875eedf4caa76988c",
+    "run-matrix-v3.sh": "26b1cf85bbb00b16cdbe13b7e7cd56103fd1c593f61c5c91307c481bf861825a",
+    "analyze-v3.mjs": "426d03da2fa6544221aad777f98e5d4d0226e590f25ed5ba1f923a4c9782d239",
+    "analyze-v3.py": "2c18e1264e30ec80bcc8e75447c7ac5bd5ae47ecb9bcae2e63f66581d9cb751c",
+    "CONTRACT-v3.json": "9336a4d7cc9ef0ebbd5f7c77d7758ec0e2ae56c338791a3389617093449c2b02",
+    "COVERAGE-v3.json": "708d0ee389efee4e6ec0eb34457d686f2b4a9c3d2e96405ef25a3c48ca869265",
+    "METHOD-v3.md": "f17fef0df017b91af40b85fbde73510540c36ffd38f510bb2fe458ad8c548c66",
+    "verify-contract.mjs": "d89b1dd85c9b431d7c7954dfc6bfa888ab2456f18c09ae31fca15663050af17a"
+  }
+}

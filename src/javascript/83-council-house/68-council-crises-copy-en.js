@@ -1,0 +1,30 @@
+"use strict";
+setup.translations = setup.translations || {};
+setup.translations.en = setup.translations.en || {};
+Object.assign(setup.translations.en, {
+  "council.affairs093.title": "Collective concerns",
+  "council.affairs093.crisis": "A matter reaches the Council: {kind}. {count} residents have been affected since {date}.",
+  "council.affairs093.none": "No collective case is currently open.",
+  "council.affairs093.kind.water": "drinking water",
+  "council.affairs093.kind.food": "food",
+  "council.affairs093.petition": "Ask the Council to consider this case (30 min)",
+  "council.affairs093.pending": "The Council will consider the petition from {date}.",
+  "council.affairs093.recent": "Latest case ({kind}): {result}. Measures carried out: {count}.",
+  "council.affairs093.result.approved": "accepted",
+  "council.affairs093.result.declined": "rejected",
+  "council.affairs093.support.title": "Named supporters: {count}",
+  "council.affairs093.support.intro": "Each day, you may ask a resident present in the Council for support. Their memory of your help and their trust in you matter more than your reputation.",
+  "council.affairs093.support.ask": "Ask {name} for public support (30 min)",
+  "council.affairs093.support.yes": "{name} agrees to have their name recorded among your supporters. ‘All right. I can say I support you. But if they ask what you'll do once you're on the Council, I'll tell them to ask you. Not me.’ The resident checks that you've understood. Their endorsement is recorded, not your election.",
+  "council.affairs093.support.no": "{name} prefers not to endorse you.",
+  "council.affairs093.support.no.service": "{name} won't put their name forward. ‘You're asking me to take your side. But what would I say if someone asked why? I'm not going to make something up.’ The resident wants to see more than words. No endorsement is recorded.",
+  "council.affairs093.support.no.confidence": "{name} lets you finish. ‘I'm not saying you've done nothing. I'm saying that putting my name on your list is another matter. I'm not ready.’ The refusal is polite, but clear: no endorsement today.",
+  "council.affairs093.support.no.no": "{name} shakes their head. ‘You listened to me, and I haven't forgotten. But you can't ask me to answer for your decisions just because we've talked.’ The resident doesn't sign. A conversation is not a public endorsement.",
+  "council.affairs093.petition.accepted": "Your request is registered. The Council will consider it from {date}.",
+  "council.affairs093.decision.approved": "The Council authorized redistribution. The record shows {count} transfers actually made; it does not say how many people left empty-handed.",
+  "council.affairs093.decision.declined": "The Council did not authorize redistribution. The request has been filed with the decision. No transfer was ordered.",
+  "council.affairs093.decision.water.approved": "The Council authorized a water redistribution. The record lists {count} transfers actually made. Beside the figure someone has written, “Canteens, not promises.”",
+  "council.affairs093.decision.water.declined": "The water petition was denied. A clerk crossed out the distribution box without filling in any names. No canteen was handed out under this decision.",
+  "council.affairs093.decision.food.approved": "The Council approved food sharing. The record lists {count} transfers actually made. The signatures take up a narrow column; the arguments before the vote are not recorded there.",
+  "council.affairs093.decision.food.declined": "The Council refused to share provisions. The number of transfers remains zero. The minutes take only a few lines; the missing meals do not disappear with them.",
+});

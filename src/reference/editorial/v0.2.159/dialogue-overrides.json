@@ -1,0 +1,236 @@
+{
+  "council.legacy101.food.0": {
+    "fr": "« Le premier hiver, je servais ce que ma grand-mère appelait de la soupe à l’eau. Un gamin m’a demandé : “De la soupe à l’eau ? Mais qu’est-ce que c’est ?” Je lui ai expliqué : “Tu fais bouillir de l’eau, tu mets une carotte dedans, ou n’importe quoi qui traîne, pour donner du goût.” Il a réfléchi : “Alors… c’est de l’eau bouillie ?” “Oui, mais avec du goût. C’est une science.” On a éclaté de rire tous les deux. »",
+    "en": "“That first winter, I served what my grandmother called water soup. A kid asked, ‘Water soup? What’s that?’ I explained: ‘Boil some water, put a carrot in it, or whatever else you can find, to give it some flavour.’ He thought about it. ‘So… boiled water?’ ‘Yes, but with flavour. It’s a science.’ We both burst out laughing.”",
+    "es": "« El primer invierno servía lo que mi abuela llamaba sopa de agua. Un crío me preguntó: “¿Sopa de agua? ¿Y eso qué es?”. Le expliqué: “Hierves agua y le echas una zanahoria, o lo que encuentres, para darle sabor”. Se quedó pensando: “O sea… ¿agua hervida?”. “Sí, pero con sabor. Es toda una ciencia”. Nos echamos a reír los dos. »",
+    "hu": "„Az első télen azt főztem, amit a nagyanyám vízlevesnek hívott. Egy gyerek megkérdezte: »Vízleves? Az meg micsoda?« Elmagyaráztam: »Vizet forralsz, beledobsz egy répát, vagy amit találsz, hogy legyen valami íze.« Elgondolkodott. »Szóval… forralt víz?« »Igen, de ízes. Ez külön tudomány.« Mindketten nevetésben törtünk ki.”"
+  },
+  "council.investigator.advanced.tributeReserve.summary": {
+    "fr": "Chaque mois, quelques caisses de tribut manquent à l’appel. Le magasinier signe les chiffres, le conseiller signe les corrections, et les Brûleurs continuent d’attendre leur dû. Rien n’indique encore si les biens ont été vendus, perdus ou mis de côté.",
+    "en": "Every month, a few tribute crates go missing. The storekeeper signs the totals, the adviser signs the corrections, and the Burners still expect their due. Nothing yet proves whether the goods were sold, lost, or set aside.",
+    "es": "Cada mes faltan unas cuantas cajas del tributo. El almacenero firma las cuentas, el consejero firma las correcciones y los Quemadores siguen esperando lo suyo. Aún no hay pruebas de si los bienes se vendieron, se perdieron o se apartaron.",
+    "hu": "Minden hónapban hiányzik néhány láda a sarcból. A raktáros aláírja az összeget, a tanácsadó a javításokat, az Égetők pedig továbbra is követelik a részüket. Egyelőre nem tudni, eladták, elvesztették vagy félretették az árut."
+  },
+  "council.investigator.advanced.tributeReserve.witness.adviser": {
+    "fr": "Le conseiller a fait apporter son propre exemplaire du registre. Certaines pages portent des marques au crayon. Il commence à vous parler du magasinier avant que vous ayez posé une question.",
+    "en": "The adviser has brought a personal copy of the ledger. Several pages have pencil marks. Before you ask anything, the storekeeper is already being blamed.",
+    "es": "El consejero ha traído su propia copia del registro. Hay páginas marcadas a lápiz. Antes de que formule la primera pregunta, ya está hablando del almacenero.",
+    "hu": "A tanácsadó elhozta a főkönyv saját példányát. Néhány oldalt ceruzával megjelölt. Már a raktárost hibáztatja, mielőtt kérdezhetne."
+  },
+  "council.investigator.advanced.tributeReserve.witness.storekeeper": {
+    "fr": "Le magasinier redresse la pile de feuilles posée devant lui. Il les aligne encore une fois. Sur chacune, il y a sa signature.",
+    "en": "The storekeeper straightens the stack of sheets in front of him, then does it again. His signature is on every one.",
+    "es": "El almacenero endereza el montón de hojas que tiene delante. Vuelve a alinearlas. Todas llevan su firma.",
+    "hu": "A raktáros eligazítja maga előtt a lapokat, aztán újra eligazítja őket. Mindegyiken ott az aláírása."
+  },
+  "council.investigator.advanced.tributeReserve.witness.guard": {
+    "fr": "Le garde a pris soin de cirer ses bottes pour l’audience. Il répond volontiers sur les rondes habituelles. Dès que vous mentionnez les charrettes nocturnes, il regarde ses bottes.",
+    "en": "The guard polished his boots for the hearing. He is happy to describe ordinary patrols. Mention the carts at night and his gaze drops to those boots.",
+    "es": "El guardia se ha lustrado las botas para la audiencia. Habla sin problema de las rondas habituales. Cuando menciona los carros nocturnos, baja la mirada hacia las botas.",
+    "hu": "Az őr kifényesítette a csizmáját a kihallgatásra. A szokásos járőrökről szívesen beszél. Az éjszakai szekerek említésére azonban a csizmáját kezdi nézni."
+  },
+  "council.investigator.advanced.tributeReserve.witness.scavenger": {
+    "fr": "Le récupérateur s’assied de travers, comme s’il comptait repartir dans une minute. Les cachettes, il connaît. Les signatures officielles l’intéressent beaucoup moins.",
+    "en": "The scavenger sits sideways, as if ready to leave at any moment. Hidden storage is familiar territory; official signatures interest him far less.",
+    "es": "El recuperador se sienta de lado, como si fuera a marcharse en un minuto. De escondites sabe mucho; las firmas oficiales le interesan bastante menos.",
+    "hu": "A guberáló féloldalasan ül le, mintha bármelyik pillanatban távozna. A rejtekhelyekhez ért; a hivatalos aláírások kevésbé érdeklik."
+  },
+  "council.investigator.advanced.tributeReserve.answer.storekeeper.shortfall": {
+    "fr": "« Vous croyez que je n’ai pas vu les manques ? Je les ai comptés. Et recomptés. » Le magasinier tapote le bord du registre. « J’ai demandé quoi faire. On m’a remis un ordre écrit. Alors j’ai obéi. C’était mon travail. »",
+    "en": "“You think I didn’t notice? I counted the missing crates. Counted them twice.” The storekeeper taps the ledger. “I asked what to do. They gave me a written order. So I obeyed. That was my job.”",
+    "es": "« ¿Cree que no vi lo que faltaba? Lo conté. Dos veces ». El almacenero golpea suavemente el registro. « Pregunté qué hacer. Me dieron una orden por escrito. Así que obedecí. Era mi trabajo ».",
+    "hu": "„Azt hiszi, nem vettem észre a hiányt? Megszámoltam. Kétszer is.” A raktáros megkocogtatja a főkönyvet. „Megkérdeztem, mit tegyek. Írásos parancsot kaptam. Engedelmeskedtem. Ez volt a dolgom.”"
+  },
+  "council.investigator.advanced.tributeReserve.answer.storekeeper.order": {
+    "fr": "Le magasinier tourne le registre pour vous montrer le contreseing. « Voilà. Je peux vous dire quel jour l’ordre est arrivé. Même qui l’a porté. Mais je ne vais pas porter seul cette signature. » Il attend que vous ayez relevé les yeux.",
+    "en": "The storekeeper turns the ledger to show you the countersignature. “There. I can tell you the day the order came. Even who delivered it. But I won’t carry that signature alone.” He waits for you to look up.",
+    "es": "El almacenero gira el registro para mostrarle la contrafirma. « Ahí está. Puedo decirle qué día llegó la orden. Hasta quién la trajo. Pero no voy a cargar yo solo con esa firma ». Espera a que levante la vista.",
+    "hu": "A raktáros maga felé fordítja a könyvet, majd megmutatja az ellenjegyzést. „Tessék. Azt is megmondom, melyik nap érkezett az utasítás. Még azt is, ki hozta. De ezt az aláírást nem viselem egyedül.” Megvárja, míg felnéz."
+  },
+  "council.investigator.advanced.tributeReserve.answer.guard.route": {
+    "fr": "« Il y avait le sceau du conseiller. Je l’ai vu. Même de nuit. » Le garde s’éclaircit la gorge. « J’ai laissé passer les charrettes. Écrivez-le. Mais n’écrivez pas que je savais ce qu’il y avait sous les bâches. »",
+    "en": "“The adviser’s seal was on it. I saw it. Even at night.” The guard clears his throat. “I let the carts through. You can write that. Just don’t write that I knew what was under the canvas.”",
+    "es": "« Llevaba el sello del consejero. Lo vi. Hasta de noche ». El guardia carraspea. « Dejé pasar los carros. Puede anotarlo. Pero no escriba que yo sabía qué había bajo las lonas ».",
+    "hu": "„Rajta volt a tanácsadó pecsétje. Láttam. Éjszaka is.” Az őr megköszörüli a torkát. „Átengedtem a szekereket. Ezt leírhatja. De azt ne írja, hogy tudtam, mi volt a ponyva alatt.”"
+  },
+  "council.investigator.advanced.tributeReserve.answer.scavenger.cache": {
+    "fr": "« Tu veux faire disparaître des caisses ? Tu trouves une pièce sèche, tu y poses des scellés, et tu fermes. » Le récupérateur hausse les épaules. « Le plus dur, c’est pas de les cacher. C’est d’expliquer pourquoi tu les gardes quand les autres ont faim. »",
+    "en": "“Want to make crates disappear? Find a dry room, seal them up, shut the door.” The scavenger shrugs. “Hiding them is easy. Explaining why you kept them while everyone else was hungry, that’s the hard part.”",
+    "es": "« ¿Quieres hacer desaparecer unas cajas? Buscas una sala seca, las sellas y cierras la puerta ». El recuperador se encoge de hombros. « Esconderlas es fácil. Lo difícil es explicar por qué las guardaste mientras los demás pasaban hambre ».",
+    "hu": "„El akar tüntetni pár ládát? Keressen egy száraz szobát, pecsételje le őket, és zárja be az ajtót.” A guberáló vállat von. „Elrejteni könnyű. Azt megmagyarázni nehéz, miért tartotta meg őket, amikor a többiek éheztek.”"
+  },
+  "council.investigator.advanced.tributeReserve.answer.adviser.shortfall": {
+    "fr": "« Qui avait la clé ? Le magasinier. Qui tenait les comptes ? Le magasinier. » Le conseiller pousse le registre vers vous. « Vous avez votre homme. » Vous demandez qui a autorisé les corrections. « C’est justement ce que vous êtes chargé de découvrir », répond-il.",
+    "en": "“Who had the key? The storekeeper. Who kept the books? The storekeeper.” The adviser pushes the ledger towards you. “You have your man.” You ask who authorised the corrections. “That’s precisely what you’re here to find out,” he says.",
+    "es": "« ¿Quién tenía la llave? El almacenero. ¿Quién llevaba las cuentas? El almacenero ». El consejero le acerca el registro. « Ya tiene a su hombre ». Usted pregunta quién autorizó las correcciones. « Eso es precisamente lo que tiene que averiguar », responde.",
+    "hu": "„Kinél volt a kulcs? A raktárosnál. Ki vezette a könyvelést? A raktáros.” A tanácsadó maga elé tolja a könyvet. „Megvan az embere.” Ön megkérdezi, ki engedélyezte a javításokat. „Pontosan ezt kell kiderítenie”, feleli."
+  },
+  "council.investigator.advanced.tributeReserve.answer.adviser.purpose": {
+    "fr": "« Oui, c’est moi. J’ai fait retenir ces caisses. » Le conseiller ne cherche plus à sourire. « Les Brûleurs peuvent doubler le tribut d’une semaine à l’autre. On aurait attendu le vote ? Et ensuite, quand les réserves auraient été vides ? » Il regarde le registre. « J’étais prêt à laisser le magasinier porter la faute. Ça non plus, je ne vous demande pas de l’approuver. »",
+    "en": "“Yes. I did it. I had those crates held back.” The adviser stops trying to smile. “The Burners could double the tribute overnight. Were we meant to wait for a vote? And what would we do once the stores were empty?” He looks at the ledger. “I was ready to let the storekeeper take the blame. I’m not asking you to approve of that.”",
+    "es": "« Sí. Fui yo. Hice apartar esas cajas ». El consejero deja de intentar sonreír. « Los Quemadores pueden duplicar el tributo de una semana a otra. ¿Había que esperar una votación? ¿Y qué hacemos cuando las reservas estén vacías? ». Mira el registro. « Estaba dispuesto a dejar que el almacenero cargara con la culpa. No le pido que apruebe eso ».",
+    "hu": "„Igen. Én voltam. Én tetettem félre azokat a ládákat.” A tanácsadó már nem próbál mosolyogni. „Az Égetők egyik hétről a másikra megduplázhatják a sarcot. Várnunk kellett volna a szavazásra? És ha közben kiürül a készlet?” A könyvre néz. „Hagytam volna, hogy a raktáros vigye el a balhét. Azt sem kérem, hogy helyeselje.”"
+  },
+  "council.investigator.advanced.workshopDebt.witness.worker": {
+    "fr": "L’ouvrier laisse sa main blessée sur la table. L’autre tient le bord de sa chaise. Il a demandé deux fois si la convocation comptait comme une absence au travail.",
+    "en": "The worker rests an injured hand on the table and grips the chair with the other. Twice already, he has asked whether this summons counts as missing a shift.",
+    "es": "El obrero apoya la mano herida sobre la mesa y se aferra a la silla con la otra. Ya ha preguntado dos veces si esta citación cuenta como ausencia en el trabajo.",
+    "hu": "A munkás sérült kezét az asztalra teszi, a másikkal a széket markolja. Már kétszer megkérdezte, hogy a kihallgatás miatt levonnak-e a béréből."
+  },
+  "council.investigator.advanced.workshopDebt.answer.worker.pressure.grateful": {
+    "fr": "« Je vous connais. Vous m’avez aidé quand je n’avais plus rien à vous offrir. » {worker} prend une longue inspiration. « Alors je vais le dire : la protection tenait avec deux attaches. Le contremaître le savait. Je l’ai vu remettre la machine en marche. »",
+    "en": "“I know you. You helped when I had nothing left to give you.” {worker} takes a breath. “So I’ll say it: the shield was held by two fasteners. The foreman knew. I saw the machine started again.”",
+    "es": "« Le conozco. Me ayudó cuando yo ya no tenía nada que ofrecerle ». {worker} respira hondo. « Así que lo diré: la protección estaba sujeta con dos fijaciones. El capataz lo sabía. Vi cómo volvieron a poner en marcha la máquina ».",
+    "hu": "„Ismerem magát. Akkor segített, amikor már semmit sem tudtam adni cserébe.” {worker} mély levegőt vesz. „Akkor elmondom: a védőlapot két rögzítő tartotta. A művezető tudta. Láttam, hogy újraindították a gépet.”"
+  },
+  "council.investigator.advanced.workshopDebt.answer.worker.pressure.coerced": {
+    "fr": "« On m’a dit que la dette avait changé de mains. Vous savez ce que ça veut dire ? Moi, je ne sais même plus à qui je dois rembourser. » {worker} s’arrête. « Et vous me demandez de donner un nom, ici, devant le greffe. »",
+    "en": "“They told me my debt had changed hands. Do you know what that means? I don’t even know who I owe now.” {worker} stops. “And you want me to name someone, here, with the clerks listening.”",
+    "es": "« Me dijeron que mi deuda había cambiado de manos. ¿Sabe qué significa eso? Ya ni siquiera sé a quién tengo que pagar ». {worker} se detiene. « Y usted quiere que dé un nombre aquí, delante del registro ».",
+    "hu": "„Azt mondták, a tartozásom más kezébe került. Tudja, ez mit jelent? Már azt sem tudom, kinek kell fizetnem.” {worker} elhallgat. „És maga azt kéri, mondjak ki egy nevet itt, a hivatalban.”"
+  },
+  "council.investigator.advanced.workshopDebt.answer.worker.pressure.abandoned": {
+    "fr": "« Le jour où j’avais besoin de vous, vous n’êtes pas resté. » {worker} regarde votre insigne, pas votre visage. « Maintenant vous êtes là, avec un registre, et vous voulez que je parle pour votre dossier. » La chaise recule. Il ne signe pas.",
+    "en": "“The day I needed you, you didn’t stay.” {worker} looks at your badge, not your face. “Now you’re here with a ledger, wanting me to talk for your case.” The chair scrapes back. No signature.",
+    "es": "« El día que lo necesitaba, usted se marchó ». {worker} mira su insignia, no su rostro. « Ahora vuelve con un registro y quiere que hable para su expediente ». La silla se arrastra hacia atrás. No firma.",
+    "hu": "„Amikor szükségem lett volna magára, elment.” {worker} nem az arcát, hanem a jelvényét nézi. „Most itt van egy aktával, és azt akarja, hogy az ügyéhez beszéljek.” Hátratolja a széket. Nem ír alá."
+  },
+  "council.investigator.advanced.workshopDebt.answer.worker.pressure.afraid": {
+    "fr": "« Écrivez que la machine a glissé. » {worker} regarde ses mains. « Écrivez ce qui vous arrange. Moi, demain, je dois être à mon poste. Si j’en ai encore un. » Il ne lève pas les yeux quand vous refermez le dossier.",
+    "en": "“Write that the machine slipped.” {worker} stares at his hands. “Write whatever suits you. I have to be at work tomorrow. If they still let me.” He does not look up when you close the file.",
+    "es": "« Escriba que la máquina resbaló ». {worker} se mira las manos. « Escriba lo que le convenga. Yo mañana tengo que volver a mi puesto. Si todavía me dejan ». No levanta la vista cuando cierra el expediente.",
+    "hu": "„Írja azt, hogy megcsúszott a gép.” {worker} a kezét nézi. „Írjon, amit jónak lát. Nekem holnap dolgoznom kell. Ha még engednek.” Az aktazáráskor sem néz fel."
+  },
+  "council.investigator.advanced.workshopDebt.answer.worker.wages": {
+    "fr": "« Six journées. » L’ouvrier compte sur les doigts de sa main valide. « J’ai demandé au bureau ce que je devais faire sans salaire. On m’a répondu d’attendre de guérir. » Il s’interrompt. « Le propriétaire, lui, n’attend pas. »",
+    "en": "“Six days.” The worker counts them on his good hand. “I asked the office how I was meant to live without pay. They told me to wait until I healed.” A pause. “My landlord isn’t waiting.”",
+    "es": "« Seis días ». El obrero los cuenta con la mano sana. « Pregunté en la oficina cómo iba a vivir sin jornal. Me dijeron que esperara a curarme ». Hace una pausa. « El casero no espera ».",
+    "hu": "„Hat nap.” A munkás az ép kezén számolja össze. „Megkérdeztem, miből éljek fizetés nélkül. Azt mondták, várjam meg, amíg meggyógyulok.” Megáll. „A háziúr viszont nem vár.”"
+  },
+  "council.investigator.advanced.workshopDebt.answer.foreman.shift": {
+    "fr": "Il manque une page dans les horaires de {foreman}. « Il faisait sombre, ce jour-là. On a beaucoup déplacé les feuilles. » Vous demandez pourquoi seule celle de l’accident a disparu. « Je n’ai pas dit que c’était la seule », répond le contremaître. Il ne vous en montre pas d’autre.",
+    "en": "A page is missing from {foreman}’s shift records. “It was dark that day. Papers got moved around.” You ask why the accident day is missing. “I didn’t say it was the only one,” the foreman replies. No other missing page is produced.",
+    "es": "Falta una hoja en los turnos de {foreman}. « Aquel día había poca luz. Se movieron muchos papeles ». Pregunta por qué ha desaparecido justo la del accidente. « No he dicho que sea la única », responde el capataz. No le muestra ninguna otra.",
+    "hu": "Hiányzik egy lap {foreman} műszaknyilvántartásából. „Aznap sötét volt. Sok papír elkeveredett.” Ön megkérdezi, miért éppen a baleset napjáé hiányzik. „Nem mondtam, hogy csak az”, feleli a művezető. Más hiányzó lapot nem mutat."
+  },
+  "council.investigator.advanced.sweetSleep.witness.server": {
+    "fr": "Le serveur vérifie une tache imaginaire sur sa manche avant de s’asseoir. Il connaît la cruche qu’on lui demande de décrire. Il sait aussi à quelle table elle devait aller.",
+    "en": "The server checks an imaginary stain on a sleeve before sitting down. He remembers the pitcher you are asking about. He also remembers the table it was meant for.",
+    "es": "El camarero se mira una mancha imaginaria en la manga antes de sentarse. Recuerda la jarra por la que pregunta. También recuerda a qué mesa iba destinada.",
+    "hu": "A felszolgáló leülés előtt egy nem létező foltot vizsgál a ruhaujján. Emlékszik a kérdéses kancsóra. Arra is, melyik asztalhoz szánták."
+  },
+  "council.investigator.advanced.sweetSleep.witness.official": {
+    "fr": "Le fonctionnaire a préparé une chronologie complète des troubles, avec les heures et les noms des agitateurs. La cruche n’y apparaît pas.",
+    "en": "The official has prepared a detailed timeline of the unrest, complete with hours and names of troublemakers. There is no pitcher in it.",
+    "es": "El funcionario ha preparado una cronología completa de los disturbios, con horas y nombres de los agitadores. La jarra no aparece por ninguna parte.",
+    "hu": "A tisztviselő részletes időrendet készített a zavargásokról, órákkal és a hangadók neveivel. A kancsóról egy szó sincs benne."
+  },
+  "council.investigator.advanced.sweetSleep.answer.preacher.sermon": {
+    "fr": "« J’ai parlé des rations, oui. J’ai dit que les gens qui les distribuent ne devraient pas toujours se servir les premiers. » Le prédicateur remue sa chaise. « Un homme au premier rang a applaudi. Trois autres lui ont dit de se taire. C’était ça, la violence, avant que les gens tombent. »",
+    "en": "“Yes, I spoke about rations. I said the people handing them out shouldn’t always serve themselves first.” The preacher shifts in his chair. “One man in the front applauded. Three others told him to be quiet. That was the violence before people started falling.”",
+    "es": "« Sí, hablé de las raciones. Dije que quienes las reparten no deberían servirse siempre primero ». El predicador se mueve en la silla. « Uno de la primera fila aplaudió. Otros tres le mandaron callar. Esa fue toda la violencia, antes de que la gente empezara a caer ».",
+    "hu": "„Igen, az adagokról beszéltem. Azt mondtam, akik osztják, ne mindig maguknak szedjenek először.” A prédikátor megmozdul a székén. „Az első sorban valaki tapsolt. Hárman rászóltak, hogy hallgasson. Ennyi volt az erőszak, mielőtt az emberek összeestek.”"
+  },
+  "council.investigator.advanced.sweetSleep.answer.official.order": {
+    "fr": "« Je n’ai jamais autorisé ça. » Le fonctionnaire vous rend l’ordre sans le lâcher tout à fait. « Regardez le sceau. Une mauvaise copie. » Vous lui demandez qui avait accès à l’original. Il repose enfin le document. « Ça ne fait pas partie de votre question. »",
+    "en": "“I never authorised it.” The official hands the order back but does not quite let go. “Look at the seal. A poor copy.” You ask who could reach the original stamp. He finally releases the paper. “That wasn’t your question.”",
+    "es": "« Yo nunca autoricé eso ». El funcionario le devuelve la orden, pero tarda en soltarla. « Mire el sello. Una copia mala ». Usted pregunta quién tenía acceso al sello auténtico. Por fin suelta el papel. « Esa no era su pregunta ».",
+    "hu": "„Ezt soha nem engedélyeztem.” A tisztviselő visszaadja a parancsot, de nem ereszti el azonnal. „Nézze a pecsétet. Rossz másolat.” Ön megkérdezi, ki férhetett hozzá az eredetihez. Végül elengedi a lapot. „Nem ezt kérdezte.”"
+  },
+  "council.investigator.advanced.sweetSleep.answer.official.unrest": {
+    "fr": "« Oui. C’est moi qui ai donné l’ordre. Un sédatif dans la boisson, avant le vote. » Le fonctionnaire se frotte le front. « Ils criaient. On s’attendait à une émeute. » Vous demandez qui a décidé que ces gens méritaient d’être drogués. « Moi », répond-il. « C’est ce que je viens de vous dire. »",
+    "en": "“Yes. I gave the order. A sedative in the drink, before the vote.” The official rubs his forehead. “They were shouting. We expected a riot.” You ask who decided those people deserved to be drugged. “I did,” he says. “That’s what I just told you.”",
+    "es": "« Sí. Yo di la orden. Un sedante en la bebida, antes de la votación ». El funcionario se frota la frente. « Estaban gritando. Esperábamos un motín ». Pregunta quién decidió que aquellas personas debían ser drogadas. « Yo », responde. « Es lo que acabo de decirle ».",
+    "hu": "„Igen. Én adtam ki a parancsot. Nyugtatót az italba, még a szavazás előtt.” A tisztviselő a homlokát dörzsöli. „Kiabáltak. Zavargásra számítottunk.” Ön megkérdezi, ki döntött arról, hogy az embereket bedrogozzák. „Én”, mondja. „Éppen ezt mondtam.”"
+  },
+  "council.account097.pending": {
+    "fr": "Deux habitants distincts ont déposé des plaintes contre des décisions prises sous la présidence de {name}. Un conseiller a accepté de porter leurs requêtes. L’audience pourra se tenir à partir du jour {day}. Au greffe, leurs récits occupent plusieurs pages ; la réponse du président, pour l’instant, aucune.",
+    "en": "Two different residents have challenged decisions made under {name}’s chairmanship. Another councillor has agreed to put their petitions forward. The hearing can take place from day {day}. Their accounts fill several pages; the chair’s response, for now, fills none.",
+    "es": "Dos habitantes distintos han impugnado decisiones tomadas bajo la presidencia de {name}. Otro consejero ha aceptado presentar sus peticiones. La audiencia podrá celebrarse a partir del día {day}. Sus relatos ocupan varias páginas; la respuesta del presidente, de momento, ninguna.",
+    "hu": "Két különböző lakos panaszt tett a {name} elnöksége alatt hozott döntések miatt. Egy másik tanácstag vállalta, hogy képviseli a kérelmüket. A meghallgatás a(z) {day}. naptól tartható meg. A panaszosok beszámolói több oldalt töltenek meg; az elnök válasza egyelőre egyet sem."
+  },
+  "council.account097.finished": {
+    "fr": "L’audience sur les décisions de {name} est close. Le résultat du vote tient sur une ligne : {result}. Les pétitions d’origine restent au dossier, quel que soit le verdict.",
+    "en": "The hearing into decisions made under {name} is closed. The vote takes just one line in the register: {result}. The original petitions remain in the file, whatever the outcome.",
+    "es": "La audiencia sobre las decisiones de {name} ha terminado. El resultado de la votación ocupa una línea del registro: {result}. Las peticiones originales siguen en el expediente, sea cual sea el desenlace.",
+    "hu": "Lezárult a {name} döntéseiről szóló meghallgatás. A szavazás eredménye egyetlen sorban áll: {result}. Az eredeti beadványok a döntéstől függetlenül az aktában maradnak."
+  },
+  "council.politics099.oldAlly.compassionate": {
+    "fr": "{name}, au sujet de {other} : « On a voté l’un contre l’autre sur {axis}. Je sais pourquoi j’ai levé la main. Je me doute que l’autre avait ses raisons aussi. » Un silence. « J’aimerais qu’on en parle un jour. Pas pour tout arranger. Pour ne pas laisser ce vote devenir toute notre histoire. »",
+    "en": "{name}, speaking about {other}: “We voted against each other on {axis}. I know why I raised my hand. I imagine the other councillor had reasons too.” A pause. “I’d like to talk about it someday. Not to fix everything. Just so that vote doesn’t become our whole story.”",
+    "es": "{name}, sobre {other}: « Votamos en contra el uno del otro en {axis}. Sé por qué levanté la mano. Supongo que la otra persona también tenía sus razones ». Hace una pausa. « Me gustaría que algún día lo habláramos. No para arreglarlo todo. Para que ese voto no sea toda nuestra historia ».",
+    "hu": "{name} {other} kapcsán: „A(z) {axis} ügyében egymás ellen szavaztunk. Tudom, én miért emeltem fel a kezem. Gondolom, a másiknak is megvolt az oka.” Szünetet tart. „Egyszer szeretnék beszélni róla. Nem azért, hogy mindent helyrehozzunk. Csak hogy ne ez az egy szavazat legyen az egész közös történetünk.”"
+  },
+  "council.politics099.oldAlly.stern": {
+    "fr": "{name}, au sujet de {other} : « On s’était entendus sur {axis}. Le jour du vote, j’ai découvert que non. » Un doigt tape deux fois sur le registre. « Je peux supporter qu’on me contredise. Ce que je ne supporte pas, c’est de le découvrir quand les mains se lèvent. »",
+    "en": "{name}, speaking about {other}: “We had agreed on {axis}. On voting day, I learned we hadn’t.” A finger taps the ledger twice. “I can take disagreement. What I won’t accept is finding out when the hands go up.”",
+    "es": "{name}, sobre {other}: « Habíamos llegado a un acuerdo sobre {axis}. El día de la votación descubrí que no ». Golpea dos veces el registro con un dedo. « Puedo aceptar que me contradigan. Lo que no acepto es enterarme cuando levantan la mano ».",
+    "hu": "{name} {other} kapcsán: „Megegyeztünk a(z) {axis} kérdésében. A szavazás napján kiderült, hogy mégsem.” Kétszer megkocogtatja a könyvet. „Az ellenvéleményt elviselem. Azt nem, ha csak a felemelt kezekből tudom meg.”"
+  },
+  "council.politics099.oldAlly.cautious": {
+    "fr": "{name}, au sujet de {other} : « Depuis notre désaccord sur {axis}, je réfléchis à ce que je pourrais dire pour reprendre la conversation. » Un petit sourire embarrassé. « Pour l’instant, tout ce que je trouve ressemble à un reproche. Alors je n’ai encore rien dit. »",
+    "en": "{name}, speaking about {other}: “Since we disagreed on {axis}, I’ve been trying to think of a way to start talking again.” An awkward little smile. “Everything I come up with sounds like a reproach. So I haven’t said anything yet.”",
+    "es": "{name}, sobre {other}: « Desde que discrepamos sobre {axis}, intento pensar cómo podríamos volver a hablar ». Esboza una sonrisa incómoda. « Todo lo que se me ocurre suena a reproche. Así que todavía no he dicho nada ».",
+    "hu": "{name} {other} kapcsán: „Amióta összevesztünk a(z) {axis} kérdésén, azon gondolkodom, hogyan kezdhetnénk újra beszélni.” Zavart félmosoly. „Akármit találnék ki, szemrehányásnak hangzana. Úgyhogy egyelőre nem szóltam.”"
+  },
+  "council.investigator.aftermath.specific.tributeReserve.chargeStorekeeper": {
+    "fr": "Votre rapport accuse le magasinier. Le nom figure en tête, bien lisible. Les autres signatures des registres ne sont pas discutées dans votre conclusion. Le dossier est classé ; les caisses, elles, ne sont pas réapparues.",
+    "en": "Your report blames the storekeeper. His name is clear at the top. The other signatures in the ledgers are not addressed in your conclusion. The case is closed; the crates have not reappeared.",
+    "es": "Su informe acusa al almacenero. Su nombre aparece bien claro al principio. La conclusión no examina las otras firmas del registro. El caso se cierra; las cajas siguen sin aparecer.",
+    "hu": "A jelentés a raktárost teszi felelőssé. A neve jól láthatóan ott áll az elején. A könyvek többi aláírását nem vizsgálja a lezárás. Az ügy lezárult; a ládák nem kerültek elő."
+  },
+  "council.investigator.aftermath.specific.tributeReserve.arrestAdviser": {
+    "fr": "Le conseiller a été mis en cause. Sur votre bureau, deux demandes attendent : l’une réclame la restitution des caisses, l’autre veut savoir qui répondra aux Brûleurs si le tribut manque. Le greffe les a reliées avec la même ficelle.",
+    "en": "The adviser has been charged. Two requests await you: one demands the crates back, the other asks who will answer to the Burners if the tribute falls short. The clerks have tied them together with the same string.",
+    "es": "El consejero ha sido acusado. Sobre su mesa esperan dos solicitudes: una exige devolver las cajas; la otra pregunta quién responderá ante los Quemadores si falta tributo. El registro las ha atado con el mismo cordel.",
+    "hu": "A tanácsadót felelősségre vonták. Két kérelem várja az asztalán: az egyik a ládák visszaadását követeli, a másik azt kérdezi, ki felel az Égetőknek, ha kevés lesz a sarc. A hivatal ugyanazzal a zsineggel kötötte össze őket."
+  },
+  "council.investigator.aftermath.specific.tributeReserve.concealReserve": {
+    "fr": "Aucune accusation n’est partie du bureau. Les caisses restent hors du registre public. Une nouvelle feuille arrive pourtant à signer : les quantités attendues par les Brûleurs, les quantités déclarées, la différence. Vous savez maintenant d’où vient cette troisième colonne.",
+    "en": "No charge has left the office. The crates remain off the public register. Yet another form arrives for signing: the quantities expected by the Burners, the quantities declared, the difference. Now you know what the third column means.",
+    "es": "No ha salido ninguna acusación de la oficina. Las cajas siguen fuera del registro público. Llega otra hoja para firmar: lo que esperan los Quemadores, lo que se declara y la diferencia. Ahora sabe qué significa esa tercera columna.",
+    "hu": "A hivatalból nem indult vád. A ládák továbbra sem szerepelnek a nyilvános nyilvántartásban. Újabb lapot kell aláírni: az Égetők által várt mennyiség, a bevallott mennyiség és a különbség. Most már tudja, mit jelent a harmadik oszlop."
+  },
+  "council.investigator.aftermath.specific.tributeReserve.legalizeReserve": {
+    "fr": "Vous avez consigné l’existence de la réserve cachée et demandé qu’elle soit soumise à des règles publiques. Rien ne dit encore qui en aura la clé, qui pourra l’ouvrir, ni comment expliquer l’attente à ceux qui avaient faim pendant qu’on remplissait ces caisses.",
+    "en": "You have recorded the hidden reserve and asked for rules governing it in public. No one has yet decided who holds the key, who can open it, or how to explain the delay to those who went hungry while the crates were filled.",
+    "es": "Ha dejado constancia de la reserva oculta y ha pedido que se someta a normas públicas. Todavía no se sabe quién guardará la llave, quién podrá abrirla ni cómo explicar la espera a quienes pasaron hambre mientras se llenaban las cajas.",
+    "hu": "Nyilvántartásba vette a titkos készletet, és nyilvános szabályokat követelt hozzá. Egyelőre nem dőlt el, kinél lesz a kulcs, ki nyithatja fel, vagy mit mondanak azoknak, akik éheztek, miközben a ládákat töltötték."
+  },
+  "council.investigator.aftermath.specific.workshopDebt.blameWorker": {
+    "fr": "Le rapport attribue l’accident à l’ouvrier. La question des journées sans salaire reste entière. La conclusion tient sur une ligne ; la dette née de l’accident, elle, ne se laisse pas rayer aussi facilement.",
+    "en": "The report blames the worker for the accident. The question of unpaid days remains unanswered. The ruling fits on one line; the debt that followed the injury is not so easily crossed out.",
+    "es": "El informe culpa al obrero del accidente. Los días sin cobrar siguen sin resolverse. La conclusión cabe en una línea; la deuda nacida de la lesión no se tacha con tanta facilidad.",
+    "hu": "A jelentés a munkást teszi felelőssé a balesetért. Az elmaradt munkabér kérdése megoldatlan marad. A döntés egy sorban elfér; a sérülésből lett adósságot nem lehet ilyen könnyen kihúzni."
+  },
+  "council.investigator.aftermath.specific.workshopDebt.chargeForeman": {
+    "fr": "Le contremaître a été mis en cause. Les machines n’ont pas disparu de l’atelier, pas plus que les dettes de l’ouvrier. Quelqu’un a ajouté au dossier une question sans réponse : qui vérifiera les protections lors du prochain service ?",
+    "en": "The foreman has been charged. The machines are still in the workshop, and the worker’s debts have not gone away. Someone has added an unanswered question to the file: who will check the shields on the next shift?",
+    "es": "El capataz ha sido acusado. Las máquinas siguen en el taller y las deudas del obrero no han desaparecido. Alguien ha añadido una pregunta sin respuesta al expediente: ¿quién revisará las protecciones en el próximo turno?",
+    "hu": "A művezetőt felelősségre vonták. A gépek tovább dolgoznak a műhelyben, a munkás adóssága pedig nem tűnt el. Valaki választalan kérdést írt az aktára: ki ellenőrzi a védőlapokat a következő műszakban?"
+  },
+  "council.investigator.aftermath.specific.workshopDebt.challengeLender": {
+    "fr": "Le créancier est mis en cause dans le rapport. On a trouvé des mots pour les intérêts et les échéances. Pour la main blessée qui a rendu cet emprunt nécessaire, le dossier n’a toujours qu’une autre rubrique.",
+    "en": "The report challenges the lender. There are precise terms for interest and repayment dates. The injured hand that made the loan necessary still belongs under a different heading in the file.",
+    "es": "El informe pone en cuestión al prestamista. Hay palabras precisas para los intereses y los plazos. La mano herida que hizo necesario el préstamo sigue archivada en otro apartado.",
+    "hu": "A jelentés felelősségre vonja a hitelezőt. A kamatra és a törlesztésre pontos szavak vannak. A sérült kéznek, amely miatt a kölcsön kellett, még mindig másik rovat jut az aktában."
+  },
+  "council.investigator.aftermath.specific.workshopDebt.recordUnsafeWork": {
+    "fr": "Votre rapport ne livre pas un coupable unique. Il relie la machine, les salaires retenus et l’emprunt contracté après l’accident. Le supérieur le relit et s’arrête à la dernière page. « Ça va nous faire trois bureaux à prévenir », dit-il. Il signe quand même.",
+    "en": "Your report names no single culprit. It connects the machine, the withheld pay, and the loan taken out after the injury. Your supervisor reaches the last page. “That’s three offices we’ll have to notify,” he says. He signs anyway.",
+    "es": "Su informe no señala a un único culpable. Relaciona la máquina, los salarios retenidos y el préstamo contraído tras el accidente. El superior llega a la última página. « Habrá que avisar a tres oficinas », dice. Firma de todos modos.",
+    "hu": "A jelentése nem nevez meg egyetlen bűnöst. Összekapcsolja a gépet, a visszatartott bért és a sérülés után felvett kölcsönt. A felettese az utolsó oldalnál megáll. „Három hivatalt kell értesítenünk”, mondja. Azért aláírja."
+  },
+  "council.investigator.aftermath.specific.sweetSleep.exposeOfficial": {
+    "fr": "Le dossier accuse un responsable du Conseil d’avoir fait droguer des participants avant un vote. Les feuilles médicales et la déposition du serveur ont été copiées séparément. Une annotation dans la marge demande : « Qui est autorisé à lire ceci ? » Personne n’a encore répondu.",
+    "en": "The file accuses a Council official of drugging attendees before a vote. The medical notes and the server’s testimony have been copied separately. In the margin, someone has written: “Who is authorised to read this?” No answer yet.",
+    "es": "El expediente acusa a un funcionario del Consejo de drogar a asistentes antes de una votación. Las notas médicas y la declaración del camarero se han copiado por separado. En el margen alguien pregunta: « ¿Quién tiene permiso para leer esto? ». Todavía no hay respuesta.",
+    "hu": "Az akta egy tanácsi tisztviselőt vádol azzal, hogy a szavazás előtt elkábíttatta a résztvevőket. Az orvosi feljegyzéseket és a felszolgáló vallomását külön másolták le. A margón ez áll: „Ki olvashatja ezt?” Még nincs válasz."
+  },
+  "council.investigator.aftermath.specific.sweetSleep.buryForOrder": {
+    "fr": "Aucun nom de responsable ne figure dans votre conclusion. Le registre mentionne la panique, le désordre, le nombre de personnes tombées. Un des feuillets de soin donne aussi la substance. Il est rangé derrière les autres, face contre le bois.",
+    "en": "Your conclusion names no official. The register lists panic, disorder, and the number of people who collapsed. One medical sheet also names the substance. It has been filed behind the others, face down.",
+    "es": "Su conclusión no señala a ningún responsable. El registro menciona pánico, desorden y el número de personas que cayeron. Una hoja médica también identifica la sustancia. Ha quedado archivada detrás de las demás, boca abajo.",
+    "hu": "A lezárásban egyetlen felelős neve sem szerepel. A nyilvántartás pánikot, zavargást és az összeesettek számát említi. Az egyik orvosi lap az anyagot is megnevezi. A többi mögé került, írással lefelé."
+  }
+}

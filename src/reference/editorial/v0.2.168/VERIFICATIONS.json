@@ -1,0 +1,57 @@
+{
+  "version": "0.2.168",
+  "base": "0.2.167",
+  "translation_keys_modified_per_language": 44,
+  "translation_values_modified": 176,
+  "translation_languages": [
+    "fr",
+    "en",
+    "es",
+    "hu"
+  ],
+  "studio_unbound_placeholder_fixed": true,
+  "code_unchanged_outside_localization_literals": true,
+  "changed_code_files": [
+    "src/javascript/45-central-square/74-art-studio-incidents-copy-141.js",
+    "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+    "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+    "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+    "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+    "src/version.json"
+  ],
+  "build_tweego_2_1_1": "pass",
+  "javascript_modules_validated": 563,
+  "compiled_html_sha256": "df611d36affee82e4bf30eeff76a98a86bddee518e0d4756652477ed54ca5111",
+  "i18n_complete": {
+    "keys_per_language": 12877,
+    "total_values": 51508,
+    "passed": true
+  },
+  "node_studio_and_serial": {
+    "passed": 54,
+    "failed": 0,
+    "total": 54
+  },
+  "node_council": {
+    "passed": 233,
+    "failed": 0,
+    "total": 233
+  },
+  "chromium_smoke": {
+    "politics099": "pass",
+    "street080": "pass"
+  },
+  "not_run": [
+    "Node complete suite 2852",
+    "All 6 new events played in Chromium",
+    "Real F5 persistence",
+    "Android device"
+  ],
+  "base_source_sha256": "51f34136487f68ec327527678c5da62c15694798d1afa8a4c0a14fc28ee867bd",
+  "checkpoint_restore": {
+    "status": "passed",
+    "base": "0.2.167",
+    "tracked_files": 12,
+    "last_checkpoint": 70
+  }
+}

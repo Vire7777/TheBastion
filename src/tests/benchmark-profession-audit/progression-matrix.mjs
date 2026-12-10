@@ -1,0 +1,64 @@
+#!/usr/bin/env node
+/** Auxiliary career-coverage probe for v0.2.118. Real career actions through V6 bot,
+ * with periodic social observation and no social story generators (not V6 compliant).
+ * Excludes survival; do not extrapolate cash to subsistence. */
+import fs from 'node:fs';
+import {performance} from 'node:perf_hooks';
+import {PERSONALITIES,CAREER_BY_ID,WORLD_SEEDS,personalityDestination} from '../benchmark-standard-v3/profiles-v3.mjs';
+import {createCareerBotV6} from '../benchmark-standard-v6/career-bot-v6.mjs';
+import {loadAndValidateManifest,createBundle} from '../../build/javascript-tools.mjs';
+import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
+import {selectAuditLanguage} from '../qa-language-052.mjs';
+import {narrativeBot} from '../benchmark-standard-v1/narrative-bot-v1.mjs';
+import {createExplorateurFidele} from '../benchmark-standard-v1/explorateur-fidele-v1.mjs';
+const get=(name,def)=>{const i=process.argv.indexOf('--'+name);return i<0?def:process.argv[i+1]};
+const world=get('world','A'),careerId=get('career','forgeron'),personalityId=get('personality','habitue');
+const days=Number(get('days','100')),dev=get('development','work-and-study'),out=get('out',null),socialEvery=Number(get('social-every','0'));
+if(!WORLD_SEEDS.includes(world)||!CAREER_BY_ID[careerId]||!['habitue','explorateur-fidele'].includes(personalityId)||!['work-only','work-and-study'].includes(dev)||days<1||days>300)throw Error('Invalid options');
+const start=performance.now();
+const {setup,State,context}=createRuntime(createBundle(loadAndValidateManifest()));
+context.document.body.appendChild=()=>{};selectAuditLanguage(setup,context,'fr');
+State.variables=baseVariables(setup,{money:24,infirmaryAssessmentComplete:true,infirmaryStage:'finished',bastionStatus:'resident',rngState:{version:1,seed:`auditv3:${world}`,counters:{},persistent:{}},day:1,hour:8,minute:0,location:'centralSquare',locationId:4,bastionMapSeen:true,npcPopulation:[]});
+State.passage='BastionCentralSquare';setup.NPC.ensurePopulation();
+const freezeHooks=get('freeze-hooks','yes')==='yes';
+if(freezeHooks)setup.WorldTimeHooks.run=()=>{}; // isolate the profession from world-time side effects
+const cacheNpc=get('npc-cache','no')==='yes';
+if(cacheNpc){const real=setup.NPC.updateAllLocations.bind(setup.NPC);let lastDay=-1;setup.NPC.updateAllLocations=(...args)=>{const d=setup.WorldState.currentDay();if(d===lastDay)return;lastDay=d;return real(...args)};}
+
+const career=CAREER_BY_ID[careerId],persona=PERSONALITIES[personalityId];
+const bot=createCareerBotV6(setup,State,{career,development:dev});
+if(!setup.Housing.ensure().assigned)setup.Housing.assign('private');
+let restDays=0;
+const explorer=personalityId==='explorateur-fidele'?createExplorateurFidele({seed:`auditv3:${world}`}):null;
+const social=socialEvery>0?narrativeBot(setup,State,context,{policy:persona.conversationPolicy,seed:world,includeYouth:true,onConversation:d=>explorer?.observe(d)}):null;
+const checks=[],errors=[];let daysCompleted=0;
+const countKind=(map,keys)=>Object.fromEntries(keys.map(k=>[k,Number(map?.[k]||0)]));
+function snapshot(day){
+ const s=bot.summary(),v=s.developmentV6||{},a=setup.Careers.active?.();
+ return {day,tokens:Number(setup.Economy.tokens()),employment:setup.WorldState.employment(),grade:s.careerStateV5?.grade??a?.grade??null,shifts:s.careerStateV5?.shifts??a?.shifts??null,promotions:s.promotionsV5?.accepted??0,standing:s.careerStateV5?.standing??null,trust:s.careerStateV5?.trust??null,
+  attempts:{...s.attempts},successes:{...s.successes},blocked:{...s.blocked},secondaryAttempts:{...s.historical?.attempts},secondarySuccesses:{...s.historical?.successes},secondaryBlocked:{...s.historical?.blocked},
+  mafia:s.mafia||null,study:{books:v.booksBought||0,reads:v.readingSessions||0,trainings:v.trainingSessions||0,completed:v.studyCompleted||0,blocked:v.studyBlocked||{},skillUpWork:v.levelUpsByWork||{},skillUpStudy:v.levelUpsByStudy||{},observedSkills:v.observedSkills||{},missing:v.missingSkillsForNextGrade||{}},
+  art:careerId==='artiste'?{created:setup.Art107.state().created,sales:setup.Art107.state().sales,revenue:setup.Art107.state().totalRevenue,works:setup.Art107.state().works?.length||0,workshopKnown:setup.LowerDistrict?.venueKnown?.('artistStudio')??null}:null,
+  socialConversations:social?.summary()?.conversations??0,restDays,fatigue:setup.PlayerState.fatigue(),health:setup.PlayerState.health()};
+}
+for(let day=1;day<=days;day++){
+ try{
+  setup.WorldState.setClock(day,[8,12,16,19][(day-1)%4],0);
+  const decision=personalityDestination(personalityId,day,explorer);
+  setup.WorldState.setLocationId(decision.destination);
+  State.passage=setup.World.location(decision.destination)?.passage||'BastionCentralSquare';
+  if(social && ((day-1)%socialEvery===0)){
+   setup.NPC.updateAllLocations();
+   const met=social.visit(persona.maxConversations,{preferPersonIds:decision.targetId?[decision.targetId]:[]});
+   if(explorer)explorer.afterVisit(decision,met);
+  }
+  if(setup.PlayerState.fatigue()>48){restDays++;setup.WorldState.setLocationId(10);State.passage='BastionHome';setup.Housing.rest(4);}
+  else bot.step(day);
+  setup.WorldState.setClock(day,21,0);setup.WorldState.setLocationId(10);State.passage='BastionHome';setup.Housing.rest(8);
+  daysCompleted++;
+  if([10,30,60,100].includes(day)||day===days)checks.push(snapshot(day));
+ }catch(e){errors.push({day,error:String(e.stack||e).slice(0,1400)});break;}
+}
+const result={protocol:'career-progression-with-legal-rest-v118 (weekly social; not survival)',gameVersion:setup.GAME_VERSION,world,career:careerId,personality:personalityId,development:dev,daysRequested:days,daysCompleted,elapsedMs:Math.round(performance.now()-start),socialEvery,freezeHooks,errors,checkpoints:checks,final:bot.summary()};
+if(out)fs.writeFileSync(out,JSON.stringify(result,null,2)+'\n');else console.log(JSON.stringify(result,null,2));
+process.exit(errors.length?2:0);

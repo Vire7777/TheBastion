@@ -1,0 +1,39 @@
+{
+  "base": "0.2.176",
+  "version": "0.2.177",
+  "distinctNarrativeKeys": 17,
+  "localizedValues": 68,
+  "jsTranslationFiles": 8,
+  "nonTranslationKeysChanged": 0,
+  "javascriptLogicChanged": false,
+  "placeholdersPreserved": true,
+  "jsModules": 563,
+  "jsSyntax": "PASS",
+  "i18nKeysPerLanguage": 12877,
+  "i18nValues": 51508,
+  "i18nAudit": "PASS",
+  "tweegoBuild": "PASS",
+  "councilTests": {
+    "passed": 254,
+    "failed": 0,
+    "selectedFrom": 2852
+  },
+  "expandedSelection": {
+    "passed": 35,
+    "failed": 1,
+    "failedCase": "v126 French numerical agreement: one jeton, never one jetons",
+    "sameFailureOnUnmodifiedBase": true
+  },
+  "browser": {
+    "politics099": "PASS",
+    "politics098": "PASS",
+    "civic088": "PASS_ON_RETRY",
+    "civic088_firstAttempt": "FAIL_FLAKY"
+  },
+  "untested": [
+    "full 2852 tests",
+    "all 17 narrative branches in real browser",
+    "native F5 save",
+    "Android physical"
+  ]
+}

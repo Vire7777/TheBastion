@@ -1,0 +1,370 @@
+/* =========================================================
+   SOUPIR: THE BASTION — BASTION MAP
+   ========================================================= */
+
+/* =========================================================
+   BASTION MAP
+   ========================================================= */
+
+body.bastion-map-page #story {
+    box-sizing: border-box;
+    width: auto;
+    max-width: none;
+    padding: 0.35rem 0.35rem 1rem;
+}
+
+/* SugarCube normally leaves a wide gutter between the sidebar and story.
+   On the map page, use that space so the image genuinely fills the whole
+   area available beside the interface bar. */
+@media screen and (min-width: 901px) {
+    /* SugarCube sets .stowed on #ui-bar, never on <body>. The map must
+       follow the actual sibling sidebar state, including after a toggle. */
+    body.bastion-map-page #ui-bar:not(.stowed) ~ #story {
+        margin-left: 17.5em;
+    }
+
+    body.bastion-map-page #ui-bar.stowed ~ #story {
+        margin-left: 4.5em;
+    }
+}
+
+body.bastion-map-page .passage {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.bastion-map-screen {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.bastion-map-header {
+    margin: 0 0 1rem;
+    text-align: center;
+}
+
+.bastion-map-header h1 {
+    margin: 0;
+    color: var(--text-light);
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: clamp(1.55rem, 2.6vw, 2.25rem);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.bastion-map-header p {
+    margin: 0.35rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.94rem;
+}
+
+.bastion-map-frame {
+    position: relative;
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 3 / 2;
+    margin: 0 auto;
+    isolation: isolate;
+}
+
+.bastion-map-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #080909;
+    border: 1px solid rgba(210, 183, 154, 0.28);
+    border-radius: 3px;
+    box-shadow:
+        0 22px 52px rgba(0, 0, 0, 0.66),
+        0 0 0 1px rgba(0, 0, 0, 0.8);
+}
+
+button.bastion-map-hotspot {
+    appearance: none;
+    -webkit-appearance: none;
+    position: absolute;
+    padding: 0;
+    border: 0;
+    border-radius: 45%;
+    background: transparent;
+    box-shadow: none;
+    cursor: pointer;
+    transition:
+        background 0.18s ease,
+        box-shadow 0.18s ease,
+        backdrop-filter 0.18s ease;
+}
+
+button.bastion-map-hotspot:hover {
+    background: radial-gradient(
+        ellipse at center,
+        rgba(255, 235, 190, 0.28) 0%,
+        rgba(230, 155, 85, 0.16) 48%,
+        rgba(230, 155, 85, 0) 78%
+    );
+
+    backdrop-filter:
+        brightness(1.55)
+        contrast(1.08)
+        saturate(1.08);
+
+    -webkit-backdrop-filter:
+        brightness(1.55)
+        contrast(1.08)
+        saturate(1.08);
+
+    box-shadow:
+        inset 0 0 38px rgba(255, 218, 165, 0.28),
+        0 0 22px rgba(222, 143, 79, 0.22);
+}
+
+button.bastion-map-hotspot:focus,
+button.bastion-map-hotspot:active {
+    outline: none;
+}
+
+button.bastion-map-hotspot:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+button.bastion-map-hotspot.is-current {
+    background: radial-gradient(
+        ellipse at center,
+        rgba(255, 235, 190, 0.28) 0%,
+        rgba(230, 155, 85, 0.16) 48%,
+        rgba(230, 155, 85, 0) 78%
+    );
+
+    backdrop-filter:
+        brightness(1.55)
+        contrast(1.08)
+        saturate(1.08);
+
+    box-shadow:
+        inset 0 0 38px rgba(255, 218, 165, 0.28),
+        0 0 22px rgba(222, 143, 79, 0.22),
+        0 0 0 1px rgba(255, 210, 150, 0.45);
+}
+
+
+.bastion-map-tooltip {
+    position: absolute;
+    z-index: 30;
+    left: 50%;
+    bottom: calc(100% + 0.35rem);
+    display: block;
+    box-sizing: border-box;
+    width: max-content;
+    max-width: 240px;
+    padding: 0.52rem 0.68rem;
+    color: #eee9df;
+    background: rgba(12, 13, 14, 0.96);
+    border: 1px solid rgba(207, 156, 111, 0.55);
+    border-radius: 2px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.62);
+    opacity: 0;
+    pointer-events: none;
+    text-align: left;
+    transform: translate(-50%, 5px);
+    transition: opacity 130ms ease, transform 130ms ease;
+}
+
+.bastion-map-tooltip strong,
+.bastion-map-tooltip small {
+    display: block;
+}
+
+.bastion-map-tooltip strong {
+    color: #f1e8dd;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.03em;
+}
+
+.bastion-map-tooltip small {
+    margin-top: 0.2rem;
+    color: #bcb4aa;
+    font-size: 0.72rem;
+    line-height: 1.25;
+}
+
+.bastion-map-hotspot:hover .bastion-map-tooltip,
+.bastion-map-hotspot:focus-visible .bastion-map-tooltip {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+/* The upper district is too close to the top edge for an upward tooltip. */
+.bastion-map-hotspot-13 .bastion-map-tooltip {
+    top: calc(100% + 0.35rem);
+    bottom: auto;
+    transform: translate(-50%, -5px);
+}
+
+.bastion-map-hotspot-13:hover .bastion-map-tooltip,
+.bastion-map-hotspot-13:focus-visible .bastion-map-tooltip {
+    transform: translate(-50%, 0);
+}
+
+/* Hotspot positions match assets/bastion-map.webp (1536 x 1024). */
+.bastion-map-hotspot-1  { left: 15%;  top: 55%; width: 12%; height: 14%; }
+.bastion-map-hotspot-2  { left: 15%;  top: 38%;   width: 14%; height: 12%; }
+.bastion-map-hotspot-3  { left: 15%;   top: 22%;   width: 15%; height: 13%; }
+.bastion-map-hotspot-4  { left: 35%; top: 38.1%; width: 16%; height: 13%; }
+.bastion-map-hotspot-5  { left: 27%;   top: 15%;   width: 13%; height: 11%; }
+.bastion-map-hotspot-6  { left: 55%; top: 7.3%;  width: 14%; height: 15%; }
+.bastion-map-hotspot-7  { left: 65%; top: 20%; width: 14%; height: 12%; }
+.bastion-map-hotspot-8  { left: 72%; top: 30%; width: 16%; height: 14%; }
+.bastion-map-hotspot-9  { left: 60%;   top: 39.9%; width: 17%; height: 13%; }
+.bastion-map-hotspot-10 { left: 45%; top: 53.5%; width: 20%; height: 16%; }
+.bastion-map-hotspot-11 { left: 43%; top: 27%; width: 16%; height: 14%; }
+.bastion-map-hotspot-12 { left: 30%; top: 51.3%; width: 13%; height: 15%; }
+.bastion-map-hotspot-13 { left: 38%; top: 7%;  width: 15%; height: 9%; }
+
+.bastion-map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.65rem 1.2rem;
+    margin: 0.9rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.78rem;
+}
+
+.bastion-map-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
+}
+
+.bastion-map-legend-item i {
+    display: inline-block;
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 50%;
+    background: rgba(110, 104, 96, 0.45);
+    border: 1px solid rgba(202, 194, 182, 0.25);
+}
+
+/* With unrestricted navigation, only the player position needs a legend.
+   Reuse the former accessible marker colour for the current position. */
+.bastion-map-legend-item i.is-current {
+    background: rgba(221, 181, 126, 0.72);
+    border-color: rgba(244, 216, 170, 0.8);
+}
+
+@media screen and (max-width: 900px) {
+    body.bastion-map-page #story {
+        padding: 1rem 0.8rem 2.5rem;
+    }
+
+    .bastion-map-tooltip {
+        max-width: 190px;
+        padding: 0.42rem 0.52rem;
+    }
+
+    .bastion-map-tooltip strong {
+        font-size: 0.78rem;
+    }
+
+    .bastion-map-tooltip small {
+        font-size: 0.66rem;
+    }
+}
+
+
+/* Text navigation remains available even when the map asset cannot load. */
+.bastion-map-load-warning {
+    margin: 0.85rem auto 0;
+    padding: 0.75rem 0.9rem;
+    max-width: 760px;
+    color: #e5c09a;
+    background: rgba(91, 47, 28, 0.3);
+    border: 1px solid rgba(212, 154, 109, 0.42);
+    text-align: center;
+}
+
+.bastion-map-screen.is-map-unavailable .bastion-map-frame {
+    display: none;
+}
+
+.bastion-map-text-navigation {
+    box-sizing: border-box;
+    width: min(100%, 1080px);
+    margin: 1.25rem auto 0;
+    padding: 1rem;
+    background: rgba(10, 11, 12, 0.68);
+    border: 1px solid rgba(210, 183, 154, 0.22);
+}
+
+.bastion-map-text-navigation h2 {
+    margin: 0;
+    color: #eee9df;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.bastion-map-text-navigation > p {
+    margin: 0.45rem 0 0.9rem;
+    color: var(--text-muted);
+    font-size: 0.84rem;
+    text-align: center;
+}
+
+.bastion-map-text-navigation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+}
+
+button.bastion-map-text-button {
+    appearance: none;
+    box-sizing: border-box;
+    min-height: 2.85rem;
+    margin: 0;
+    padding: 0.58rem 0.7rem;
+    color: #eeeae3;
+    background: rgba(184, 117, 71, 0.12);
+    border: 1px solid rgba(184, 117, 71, 0.3);
+    border-radius: 0;
+    font-family: inherit;
+    font-size: 0.73rem;
+    font-weight: 600;
+    letter-spacing: 0.045em;
+    line-height: 1.25;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+button.bastion-map-text-button:hover:not(:disabled),
+button.bastion-map-text-button:focus-visible:not(:disabled) {
+    color: #fff;
+    background: rgba(184, 117, 71, 0.3);
+    border-color: rgba(226, 166, 111, 0.65);
+}
+
+button.bastion-map-text-button.is-current {
+    color: #c9c1b7;
+    background: rgba(255, 255, 255, 0.045);
+    border-color: rgba(255, 255, 255, 0.12);
+    cursor: default;
+}
+
+@media screen and (max-width: 760px) {
+    .bastion-map-text-navigation-grid {
+        grid-template-columns: 1fr;
+    }
+}

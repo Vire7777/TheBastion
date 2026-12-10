@@ -1,0 +1,5 @@
+# SOUPIR: The Bastion v0.3.65 CANDIDAT
+
+Base: complete v0.3.64 candidate. Laboratory moved from main menu into Settings / Test tools. New field runs use calibrated trip duration, contract pay proportional to the announced duration and risk, material objective completion, delay and withdrawal. Harvest, hunt and salvage require 2/2/3/4 objective units and guarantee two resource sites; a second site can execute its own narrative chain. Rewards reflect actual collected material, and exceptional caravan compass finds are no longer guaranteed. Skill-dependent risk was revised. Active old checkpoints keep their old terms. The campaign seed now distinguishes new field layouts in distinct saves. The V9 professional benchmark plays the live field engine, respects exploration fog and logs actual pay, time, loot and crew outcomes. The 26 historical scenes, 79 choices, companion stories, assets, and no-expedition-hunger/thirst/fatigue rule are preserved.
+
+This is a calibrated candidate, not a fully validated career economy. See RELEASE_QA_v0.3.65.md.

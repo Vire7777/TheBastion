@@ -1,0 +1,647 @@
+{
+  "sequence": 53,
+  "id": "long_wrong_door",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.wrongDoor.cache.alone",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.cache.lead",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.lead",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.result.caughtAlone",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.result.confiscated",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.result.gone",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.result.guards",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.result.leftClosed",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.result.owner",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.result.paymentRefused",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.result.protected",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.result.refused",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.result.searchStopped",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.result.skimmed",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.search.failure",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.search.success",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.choice.open",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.choice.payment",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.choice.search",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.choice.guards",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.choice.refuse",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.choice.alone",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.search.choice.leave",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoor.cache.choice.owner",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    }
+  ],
+  "changed_keys": 21,
+  "localized_changes": 59,
+  "notes": "Seize textes narratifs et huit libellés réellement fautifs relus dans les quatre langues contre openWrongDoor, openWrongDoorCache et startWrongDoorThread. Les recherches infructueuses, le refus simple et le refus de paiement sont déjà naturels et conservés. Casting propriétaire/locataire sans filtre de sexe : neutralisation des accords, des pronoms et des libellés concernés, sans nouvelles macros ; macro player conservée exactement dans caughtAlone. La prétention de récupérer les biens est prononcée dès l’ouverture, puis rappelée dans la découverte commune : plus de propriétaire voyant nécessairement la cache avant la variante alone. Nature collective inférée, sans morale ni appartenance du joueur au réseau. Confiscation et appropriation montrées par les objets emportés, sans procès ou condamnation garantis. Protection conservée sur tous les accès, sans résultat futur ajouté. Quatre jetons garantis dans skimmed ; la tentative de prendre une ration reste compatible avec giveFood(1), allowPartial, dont le résultat peut être nul faute de place (mécanique et appel inchangés). Trois jetons de négociation et délais 4–8 jours non modifiés. Accents HU réparés dans cinq boutons et tournure de recherche sans személyt artificiel ; huit labels ajoutés seulement à ce périmètre de revue. Pas de nouveau gain, règle, durée ni passé du joueur.",
+  "entries": {
+    "long.wrongDoor.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Dans un couloir des Bas Quartiers, {owner} vous fait signe d'approcher, comme on hèle n'importe quelle paire de bras qui passe. C'est le propriétaire de la chambre de {tenant}, et la porte est close. « Des jours sans payer ni se montrer. On ouvre. » Rien ne dit pourtant que {tenant} ne reviendra pas. Le propriétaire vous tend déjà un outil.",
+        "after": "Dans un couloir des Bas Quartiers, {owner} vous interpelle devant une porte close. « {tenant} me doit le loyer de cette chambre. Ça fait des jours que je vois plus personne. » On vous tend un outil. « Tu m'aides à ouvrir ? Si c'est abandonné, je récupère ce qu'il y a. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "In a Lower District corridor, {owner} waves you over the way you'd flag down any passing pair of hands. They own the room {tenant} rents, and its door is shut. \"Days without paying or showing their face. We open it.\" Nothing says {tenant} won't be back, though. The owner is already holding out a tool.",
+        "after": "In a Lower District corridor, {owner} calls you over to a closed door. \"{tenant} owes me rent for this room. Haven't seen them in days.\" A tool is held out to you. \"Help me open it? If it's been abandoned, I'm taking what's inside.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "En un pasillo de los Bajos Barrios, {owner} te hace una seña, como quien llama a cualquier par de brazos que pase. Es el dueño del cuarto que alquila {tenant}, y la puerta está cerrada. «Días sin pagar ni dejarse ver. Abrimos.» Sin embargo, nada indica que {tenant} no vaya a volver. El propietario ya te tiende una herramienta.",
+        "after": "En un pasillo de los Barrios Bajos, {owner} te llama ante una puerta cerrada. «{tenant} me debe el alquiler de este cuarto. Hace días que no veo a nadie.» Te tiende una herramienta. «¿Me ayudas a abrir? Si lo han abandonado, me quedo con lo que haya.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Az Alsó Negyed egyik folyosóján {owner} odaint, ahogy bárkit leintene, akinek van két szabad keze. Ő a tulajdonosa a szobának, amelyet {tenant} bérel, és az ajtó zárva. „Napok óta se pénz, se ember. Kinyitjuk.” Semmi sem bizonyítja ugyanakkor, hogy {tenant} nem jön vissza. A tulaj már nyújtja is a szerszámot.",
+        "after": "Az Alsó Negyed egyik folyosóján {owner} odaint egy zárt ajtóhoz. „{tenant} tartozik a szoba bérével. Napok óta nem láttam itt senkit.” Egy szerszámot nyújt feléd. „Segítesz kinyitni? Ha elhagyták a szobát, ami bent van, az enyém.”"
+      }
+    },
+    "long.wrongDoor.cache.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Derrière la porte, aucun cadavre. Il y a des rations, de l'eau, des médicaments, quelques jetons et une liste manuscrite de noms. Les quantités ne ressemblent pas à la réserve privée d'une seule personne. Cela ressemble à une caisse d'urgence commune entretenue hors du contrôle officiel. {owner} parle aussitôt de biens abandonnés.",
+        "after": "Aucun corps. Dans la chambre, des rations, de l'eau et des médicaments sont rangés ensemble. Près des jetons, une liste de noms écrite à la main. Il y a de quoi partager ; peut-être la réserve de plusieurs personnes. {owner} a déjà parlé de tout reprendre."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Behind the door is no corpse. There are food rations, water, medicines, a few tokens and a handwritten list of names. The quantities make no sense as one person's private hoard. It looks like a shared emergency reserve maintained outside official control. {owner} immediately calls it abandoned property.",
+        "after": "No body. Food rations, water and medicine are stored together in the room. Beside the tokens lies a handwritten list of names. There is enough to share; perhaps several people have pooled their supplies here. {owner} has already talked about taking everything."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Detrás de la puerta no hay cadáver. Hay raciones, agua, medicinas, unas fichas y una lista de nombres escrita a mano. Las cantidades no parecen un almacén privado de una sola persona. Parece una reserva de emergencia compartida fuera del control oficial. {owner} la llama de inmediato propiedad abandonada.",
+        "after": "No hay ningún cadáver. En el cuarto hay raciones, agua y medicamentos almacenados juntos. Al lado de las fichas, una lista de nombres escrita a mano. Hay para repartir; quizá sean las reservas de varias personas. {owner} ya ha hablado de llevárselo todo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Az ajtó mögött nincs holttest. Élelem, víz, gyógyszer, néhány zseton és egy kézzel írt névlista van bent. A mennyiség nem egy ember magánkészlete. Inkább közös vészhelyzeti tartaléknak tűnik, amelyet a hivatalos ellenőrzésen kívül tartanak. {owner} azonnal elhagyott tulajdonnak nevezi.",
+        "after": "Nincs holttest. A szobában élelmet, vizet és gyógyszereket tárolnak együtt. A zsetonok mellett kézzel írt névlista hever. Ebből többeknek is jutna; talán közösen tették félre. {owner} már mondta, hogy mindent elvinne."
+      }
+    },
+    "long.wrongDoor.cache.alone": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous avez passé la porte avant le propriétaire. Pendant quelques instants, il ignore ce que contient la chambre. Vous, non.",
+        "after": "Vous avez passé la porte sans compagnie. Pendant quelques instants, vous pouvez regarder sans qu'on vous voie depuis le couloir."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You got through the door before the owner. For a few moments, he has no idea what's in the room. You do.",
+        "after": "You got through the door before the owner. For a few moments, they have no idea what's in the room. You do."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Has cruzado la puerta antes que el propietario. Durante unos instantes, él no sabe qué hay en la habitación. Tú sí.",
+        "after": "Has entrado antes de que pudieran seguirte. Durante unos instantes puedes examinar la habitación sin que te vean desde el pasillo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Előbb léptél be az ajtón, mint a tulaj. Néhány pillanatig ő nem tudja, mi van a szobában. Te igen.",
+        "after": "Előbb léptél be az ajtón, mint a tulaj. Néhány pillanatig ő nem tudja, mi van a szobában. Te igen."
+      }
+    },
+    "long.wrongDoor.result.caughtAlone": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{owner} vous attrape par l'épaule au moment où vous tentiez de passer devant. « [[player|Pressé|Pressée]] de voir ce qu'il y a dedans ? » La porte reste fermée, et vous avez l'air du voleur avant même qu'il y ait eu vol.",
+        "after": "{owner} vous attrape par l'épaule au moment où vous tentiez de passer devant. « [[player|Pressé|Pressée]] de voir ce qu'il y a dedans ? » Vous devez vous écarter. La main reste sur l'outil ; la porte, fermée."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{owner} grabs your shoulder just as you try to slip in first. \"In a hurry to see what's inside?\" The door stays shut, and you look like the thief before there's even been a theft.",
+        "after": "{owner} grabs your shoulder just as you try to slip in first. \"In a hurry to see what's inside?\" You have to step aside. Their hand stays on the tool; the door stays shut."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{owner} te agarra del hombro justo cuando intentas colarte delante. «¿Con prisa por ver lo que hay dentro?» La puerta sigue cerrada, y ya pareces el ladrón antes de que haya habido robo.",
+        "after": "{owner} te agarra del hombro justo cuando intentas colarte delante. «¿Con prisa por ver lo que hay dentro?» Debes apartarte. No suelta la herramienta, y la puerta sigue cerrada."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{owner} megragadja a válladat, épp amikor elé akarnál vágni. „Ennyire sietsz megnézni, mi van bent?” Az ajtó zárva marad, te pedig már tolvajnak látszol, mielőtt bármit elloptak volna.",
+        "after": "{owner} megragadja a válladat, épp amikor elé akarnál vágni. „Ennyire sietsz megnézni, mi van bent?” Félre kell állnod. A szerszámot nem engedi el, az ajtó pedig zárva marad."
+      }
+    },
+    "long.wrongDoor.result.confiscated": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous remettez la réserve aux autorités. Les stocks officiels y gagnent un peu. Ceux qui avaient monté leur propre filet de sécurité le perdent, et leur liste de noms finit dans un dossier, comme pièce à conviction.",
+        "after": "La réserve part vers les stocks officiels. On joint la liste de noms au rapport. Vous jetez un dernier regard à la chambre : les places qu'occupaient les paquets sont vides."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You hand the reserve over to the authorities. The official stores gain a little. The people who had built their own safety net lose it, and their list of names ends up in a file, as evidence.",
+        "after": "The reserve is carried off to the official stores. The list of names is folded into the report. You look back into the room: empty spaces mark where the supplies were."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Entregas la reserva a las autoridades. Los almacenes oficiales ganan un poco. Quienes habían montado su propia red de seguridad la pierden, y su lista de nombres acaba en un expediente, como prueba.",
+        "after": "Se llevan la reserva a los almacenes oficiales. La lista de nombres se adjunta al informe. Miras una última vez el cuarto: donde estaban los paquetes, ahora hay huecos."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Átadod a tartalékot a hatóságnak. A hivatalos készletek gyarapodnak egy kicsit. Akik saját védőhálót építettek maguknak, elveszítik, a névlistájuk pedig egy aktába kerül, bizonyítékként.",
+        "after": "A tartalékot a hivatalos raktárakba viszik, a névlistát a jelentéshez csatolják. Még egyszer visszanézel a szobába: üresen maradt a csomagok helye."
+      }
+    },
+    "long.wrongDoor.result.gone": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Quand vous repassez, ni le propriétaire ni le locataire ne sont là. La chambre redevient le problème de quelqu'un d'autre.",
+        "after": "On ne vous demande plus de forcer cette porte. Vous poursuivez votre chemin."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "When you come back by, neither the owner nor the tenant is there. The room goes back to being someone else's problem.",
+        "after": "Nobody is asking you to force this door now. You move on."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Cuando vuelves a pasar, no están ni el propietario ni el inquilino. El cuarto vuelve a ser problema de otro.",
+        "after": "Ya no te piden que fuerces esa puerta. Sigues tu camino."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Mire újra arra jársz, sem a tulaj, sem a bérlő nincs ott. A szoba megint másvalaki gondja lesz.",
+        "after": "Már nem kérik, hogy törd fel ezt az ajtót. Továbbmész."
+      }
+    },
+    "long.wrongDoor.result.guards": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Les gardes ouvrent la chambre et traitent la réserve comme un stock non enregistré. La caisse disparaît dans les mains officielles avant même que {tenant} sache que sa porte a été ouverte.",
+        "after": "Les gardes ouvrent la chambre et traitent la réserve comme un stock non enregistré. La caisse disparaît dans les mains officielles avant même que {tenant} sache que sa porte a été ouverte."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "The guards open the room and treat the cache as unregistered stock. The reserve disappears into official hands before {tenant} even knows the door was opened.",
+        "after": "The guards open the room and treat the cache as unregistered stock. The reserve disappears into official hands before {tenant} even knows the door was opened."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Los guardias abren el cuarto y tratan la reserva como existencias no registradas. Desaparece en manos oficiales antes de que {tenant} sepa siquiera que abrieron su puerta.",
+        "after": "Los guardias abren el cuarto y tratan la reserva como existencias no registradas. Desaparece en manos oficiales antes de que {tenant} sepa siquiera que abrieron su puerta."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Az őrök kinyitják a szobát, és a készletet be nem jelentett tartaléknak tekintik. Hivatalos kezekbe kerül, mielőtt {tenant} megtudna, hogy feltörték az ajtaját.",
+        "after": "Az őrök kinyitják a szobát, és a készletet be nem jelentett tartaléknak tekintik. Hivatalos kezekbe kerül, mielőtt {tenant} megtudná, hogy feltörték az ajtaját."
+      }
+    },
+    "long.wrongDoor.result.leftClosed": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous laissez la porte fermée après avoir appris que {tenant} va revenir. Le propriétaire est furieux du retard, mais la chambre et son contenu restent intacts.",
+        "after": "Vous laissez la porte fermée : d'après la voisine, {tenant} doit revenir. Derrière vous, on proteste : « Et le loyer ? Je l'attends aussi ! » Vous vous éloignez sans toucher à la serrure."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You leave the door closed after learning {tenant} is coming back. The owner is furious at the delay, but the room and whatever is inside remain untouched.",
+        "after": "You leave the door closed: according to the neighbour, {tenant} is due back. Behind you comes a protest. \"What about the rent? I'm waiting for that too!\" You walk away without touching the lock."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Dejas la puerta cerrada tras saber que {tenant} va a volver. El propietario se enfurece por el retraso, pero el cuarto y su contenido quedan intactos.",
+        "after": "Dejas la puerta cerrada: según la vecina, {tenant} debe volver. A tu espalda protestan: «¿Y el alquiler? ¡Eso también lo estoy esperando!» Te alejas sin tocar la cerradura."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Zárva hagyod az ajtót, miután megtudod, hogy {tenant} visszatér. A tulaj dühös, de a szoba és a tartalma érintetlen marad.",
+        "after": "Zárva hagyod az ajtót: a szomszédasszony szerint {tenant} hamarosan visszatér. Mögötted tiltakozás hallatszik. „És a lakbér? Arra én is várok!” Elmész, a zárhoz nem nyúlsz."
+      }
+    },
+    "long.wrongDoor.result.owner": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous laissez {owner} prendre la réserve comme bien abandonné. Une caisse d'urgence privée devient un profit privé, et les noms de la liste perdent ce qu'ils avaient mis de côté pour une mauvaise semaine.",
+        "after": "{owner} rassemble les paquets et les jetons. « Ça couvrira une partie du loyer. » La liste de noms reste sur le sol, pendant que les réserves quittent la chambre."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You let {owner} take the cache as abandoned property. A private emergency reserve becomes private profit, and the names on the list lose whatever they had set aside for a bad week.",
+        "after": "{owner} gathers up the parcels and tokens. \"This will cover some of the rent.\" The list of names stays on the floor as the supplies are carried out of the room."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Dejas que {owner} tome la reserva como propiedad abandonada. Una red privada de emergencia se convierte en beneficio privado y los nombres de la lista pierden lo que reservaron para una mala semana.",
+        "after": "{owner} reúne los paquetes y las fichas. «Esto cubrirá parte del alquiler.» La lista de nombres queda en el suelo mientras las provisiones salen del cuarto."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Hagyod, hogy {owner} elhagyott tulajdonkent vigye el a tartalékot. Egy közös vészhelyzeti hálózat magánhaszonna válik, a listán lévők pedig elvesztik, amit egy rossz hétre tettek félre.",
+        "after": "{owner} összeszedi a csomagokat és a zsetonokat. „Ez legalább a lakbér egy részét fedezi.” A névlista a padlón marad, a készletek pedig kikerülnek a szobából."
+      }
+    },
+    "long.wrongDoor.result.protected": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous recachez la réserve et dites à {owner} qu'il n'y avait rien à prendre. La caisse survit, mais vous avez maintenant menti pour protéger un réseau que vous ne connaissez pas vraiment.",
+        "after": "Vous replacez les paquets hors de vue et refermez. À {owner}, vous ne lâchez qu'une phrase : « Il n'y a rien à récupérer là-dedans. » La réserve reste dans la chambre."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You hide the reserve again and tell {owner} there was nothing worth taking. The cache survives, but you have now lied to protect a network you do not actually know.",
+        "after": "You put the parcels back out of sight and close the door. To {owner}, you say only, \"There's nothing in there for you to take.\" The reserve stays in the room."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Ocultas de nuevo la reserva y dices a {owner} que no había nada de valor. La reserva sobrevive, pero ahora has mentido para proteger una red que en realidad no conoces.",
+        "after": "Vuelves a dejar los paquetes fuera de la vista y cierras. A {owner} solo le dices: «Ahí dentro no hay nada que puedas llevarte.» La reserva sigue en el cuarto."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Visszarejted a tartalékot, és azt mondod {owner} személynek, hogy nem volt bent semmi értékes. A készlet tulel, de most már hazudtal egy olyan halozatert, amelyet valójában nem ismersz.",
+        "after": "Visszateszed a csomagokat, hogy ne legyenek szem előtt, és becsukod az ajtót. {owner} csak ennyit hall tőled: „Nincs ott semmi, amit el lehetne vinni.” A tartalék a szobában marad."
+      }
+    },
+    "long.wrongDoor.result.searchStopped": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Personne ne sait où est {tenant}, et ce n'est pas une raison pour forcer sa porte. {owner} reste planté devant la serrure, sans en savoir plus qu'avant.",
+        "after": "Vous revenez sans avoir appris où est {tenant}. « Alors ? » {owner} attend, l'outil à la main. Vous faites non de la tête et vous éloignez sans ouvrir."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Nobody knows where {tenant} is, and that's no reason to force their door. {owner} stays planted in front of the lock, no wiser than before.",
+        "after": "You return without finding out where {tenant} is. \"Well?\" {owner} waits, tool in hand. You shake your head and walk away without opening the door."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Nadie sabe dónde está {tenant}, y eso no es motivo para forzar su puerta. {owner} se queda plantado delante de la cerradura, sin saber más que antes.",
+        "after": "Vuelves sin haber averiguado dónde está {tenant}. «¿Y bien?» {owner} espera con la herramienta en la mano. Niegas con la cabeza y te alejas sin abrir."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Senki sem tudja, hol van {tenant}, és ez nem ok arra, hogy feltörjétek az ajtaját. {owner} ott áll a zár előtt, semmivel sem okosabban, mint előtte.",
+        "after": "Anélkül térsz vissza, hogy megtudtad volna, hol van {tenant}. „Na?” {owner} szerszámmal a kezében vár. Megrázod a fejed, és elmész, az ajtót zárva hagyva."
+      }
+    },
+    "long.wrongDoor.result.skimmed": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous prenez {amount} jetons et une ration avant de laisser le reste. La réserve survit, mais pas intacte. Si les gens qui la gèrent tiennent des comptes, quelqu'un remarquera tôt ou tard que les chiffres ne correspondent plus.",
+        "after": "Les {amount} jetons disparaissent dans votre poche. Vous essayez de glisser une ration parmi vos affaires, puis remettez le reste de la réserve en place."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You take {amount} tokens and one ration before leaving the rest. The reserve survives, but not intact. If the people behind it keep accounts, somebody will eventually notice that the numbers no longer close.",
+        "after": "The {amount} tokens go into your pocket. You try to fit a ration among your things, then put the rest of the reserve back in place."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Tomas {amount} fichas y una ración antes de dejar el resto. La reserva sobrevive, pero no intacta. Si quienes la administran llevan cuentas, alguien notará que los números ya no encajan.",
+        "after": "Te guardas las {amount} fichas. Intentas meter una ración entre tus cosas y luego vuelves a dejar el resto de la reserva en su sitio."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Elveszel {amount} zsetont és egy adag élelmet, majd a többit a helyen hagyod. A tartalék megmarad, de már nem érintetlen. Ha a hálózat pontos nyilvántartást vezet, valaki előbb vagy utóbb észre fogja venni, hogy a zsetonok és az élelem mennyisege már nem egyezik a korábbi szamokkal.",
+        "after": "Zsebre teszel {amount} zsetont. Megpróbálsz egy adag élelmet is eltenni a holmid közé, aztán a tartalék többi részét visszateszed a helyére."
+      }
+    },
+    "long.wrongDoor.search.success": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Une voisine finit par vous dire que {tenant} a trouvé du travail à la journée ailleurs dans le Bastion et doit rentrer d'ici quelques jours. Le propriétaire l'ignorait, ou s'en moque. « Alors ? On ouvre, oui ou non ? »",
+        "after": "Une voisine vous dit que {tenant} a trouvé du travail à la journée ailleurs dans le Bastion et doit rentrer d'ici quelques jours. Quand vous l'expliquez devant la porte, on vous répond : « Alors ? On ouvre, oui ou non ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "A neighbour finally tells you that {tenant} found day work elsewhere in the Bastion and is due back within a few days. The owner didn't know, or doesn't care. \"Well? Are we opening it or not?\"",
+        "after": "A neighbour tells you that {tenant} found day work elsewhere in the Bastion and is due back within a few days. When you explain this at the door, the answer comes back: \"Well? Are we opening it or not?\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Una vecina acaba contándote que {tenant} encontró trabajo por días en otra parte del Bastion y debe volver en unos días. El propietario no lo sabía, o le da igual. «¿Y bien? ¿Abrimos o no?»",
+        "after": "Una vecina te cuenta que {tenant} encontró trabajo por días en otra parte del Bastión y debe volver dentro de unos días. Cuando lo explicas ante la puerta, te responden: «¿Y bien? ¿Abrimos o no?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Egy szomszédasszony végül elárulja, hogy {tenant} napszámos munkát talált a Bastion egy másik részén, és pár napon belül hazajön. A tulaj ezt nem tudta, vagy nem érdekli. „Na? Kinyitjuk, vagy sem?”",
+        "after": "Egy szomszédasszony elmondja, hogy {tenant} napszámos munkát talált a Bástya egy másik részén, és pár napon belül hazajön. Amikor ezt elmagyarázod az ajtónál, ennyi a válasz: „Na? Kinyitjuk, vagy sem?”"
+      }
+    },
+    "long.wrongDoor.choice.open": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Aider à forcer la porte maintenant",
+        "after": "Aider à forcer la porte maintenant"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Help force the door now",
+        "after": "Help force the door now"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Ayudar a forzar la puerta ahora",
+        "after": "Ayudar a forzar la puerta ahora"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Segíts most feltorni az ajtót",
+        "after": "Segíts most feltörni az ajtót"
+      }
+    },
+    "long.wrongDoor.choice.payment": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Exiger trois jetons avant d'aider",
+        "after": "Exiger trois jetons avant d'aider"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Demand three tokens before helping",
+        "after": "Demand three tokens before helping"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Exigir tres fichas antes de ayudar",
+        "after": "Exigir tres fichas antes de ayudar"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Kerj három zsetont, mielőtt segítesz",
+        "after": "Kérj három zsetont, mielőtt segítesz"
+      }
+    },
+    "long.wrongDoor.choice.search": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Chercher {tenant} avant d'ouvrir quoi que ce soit",
+        "after": "Chercher {tenant} avant d'ouvrir quoi que ce soit"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Look for {tenant} before opening anything",
+        "after": "Look for {tenant} before opening anything"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Buscar a {tenant} antes de abrir nada",
+        "after": "Buscar a {tenant} antes de abrir nada"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Keresd meg {tenant} személyt, mielőtt bármit kinyitsz",
+        "after": "Kérdezősködj {tenant} után, mielőtt bármit kinyitsz"
+      }
+    },
+    "long.wrongDoor.choice.guards": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Appeler les gardes et les laisser ouvrir officiellement",
+        "after": "Appeler les gardes et les laisser ouvrir officiellement"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Call the guards and let them open it officially",
+        "after": "Call the guards and let them open it officially"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Llamar a los guardias para que la abran oficialmente",
+        "after": "Llamar a los guardias para que la abran oficialmente"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Hivd az őröket, és nyittasd ki hivatalosan",
+        "after": "Hívd az őröket, és nyittasd ki hivatalosan"
+      }
+    },
+    "long.wrongDoor.choice.refuse": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Refuser de toucher à la porte",
+        "after": "Refuser de toucher à la porte"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Refuse to touch the door",
+        "after": "Refuse to touch the door"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Negarse a tocar la puerta",
+        "after": "Negarse a tocar la puerta"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Ne nyulj az ajtóhoz",
+        "after": "Ne nyúlj az ajtóhoz"
+      }
+    },
+    "long.wrongDoor.choice.alone": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Passer la porte avant le propriétaire",
+        "after": "Passer la porte avant qu'on vous suive"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Go in before the owner does",
+        "after": "Go in before the owner does"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Entrar antes que el propietario",
+        "after": "Entrar antes de que te sigan"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Menj be a tulaj előtt",
+        "after": "Menj be a tulaj előtt"
+      }
+    },
+    "long.wrongDoor.search.choice.leave": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Laisser la chambre fermée et dire au propriétaire d'attendre",
+        "after": "Laisser la chambre fermée et demander d'attendre"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Leave the room closed and tell the owner to wait",
+        "after": "Leave the room closed and tell the owner to wait"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Dejar el cuarto cerrado y decir al propietario que espere",
+        "after": "Dejar el cuarto cerrado y pedir que espere"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Hagyd zárva a szobát, és mondd a tulajnak, hogy várjon",
+        "after": "Hagyd zárva a szobát, és mondd a tulajnak, hogy várjon"
+      }
+    },
+    "long.wrongDoor.cache.choice.owner": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Tout remettre au propriétaire",
+        "after": "Remettre toute la réserve à qui réclame le loyer"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Hand the entire reserve to the owner",
+        "after": "Hand the entire reserve to the owner"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Entregar toda la reserva al propietario",
+        "after": "Entregar toda la reserva a quien reclama el alquiler"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Add át az egész tartalékot a tulajnak",
+        "after": "Add át az egész tartalékot a tulajnak"
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "HU : le nom du lieu est resté « Bastion », alors que la localisation hongroise emploie « Bástya ». Correction terminologique limitée à ce nom, sans changement de la scène.",
+      "entries": {
+        "long.wrongDoor.search.success": {
+          "fr": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Une voisine vous dit que {tenant} a trouvé du travail à la journée ailleurs dans le Bastion et doit rentrer d'ici quelques jours. Quand vous l'expliquez devant la porte, on vous répond : « Alors ? On ouvre, oui ou non ? »",
+            "after": "Une voisine vous dit que {tenant} a trouvé du travail à la journée ailleurs dans le Bastion et doit rentrer d'ici quelques jours. Quand vous l'expliquez devant la porte, on vous répond : « Alors ? On ouvre, oui ou non ? »"
+          },
+          "en": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "A neighbour tells you that {tenant} found day work elsewhere in the Bastion and is due back within a few days. When you explain this at the door, the answer comes back: \"Well? Are we opening it or not?\"",
+            "after": "A neighbour tells you that {tenant} found day work elsewhere in the Bastion and is due back within a few days. When you explain this at the door, the answer comes back: \"Well? Are we opening it or not?\""
+          },
+          "es": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Una vecina te cuenta que {tenant} encontró trabajo por días en otra parte del Bastión y debe volver dentro de unos días. Cuando lo explicas ante la puerta, te responden: «¿Y bien? ¿Abrimos o no?»",
+            "after": "Una vecina te cuenta que {tenant} encontró trabajo por días en otra parte del Bastión y debe volver dentro de unos días. Cuando lo explicas ante la puerta, te responden: «¿Y bien? ¿Abrimos o no?»"
+          },
+          "hu": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Egy szomszédasszony elmondja, hogy {tenant} napszámos munkát talált a Bastion egy másik részén, és pár napon belül hazajön. Amikor ezt elmagyarázod az ajtónál, ennyi a válasz: „Na? Kinyitjuk, vagy sem?”",
+            "after": "Egy szomszédasszony elmondja, hogy {tenant} napszámos munkát talált a Bástya egy másik részén, és pár napon belül hazajön. Amikor ezt elmagyarázod az ajtónál, ennyi a válasz: „Na? Kinyitjuk, vagy sem?”"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": "0.2.171",
+  "baseSource": "SOUPIR_The_Bastion_src_v0.2.170.zip",
+  "baseSha256": "53fcdf6d25070de54792385c1f9d4d7dae2d4dec1fd3fadcd6f17bb0f9e7bbf2",
+  "narrativeKeysModified": 43,
+  "localizedTextsModified": 172,
+  "perGroup": {
+    "088 - Entrer dans le reseau et rendre compte": 11,
+    "089 - Epreuves de recrutement": 12,
+    "090 - Nomination et succession": 8,
+    "091 - Bar et reseau mycelien": 12
+  },
+  "verified": {
+    "tweegoBuild": true,
+    "javascriptModules": 563,
+    "i18nEntries": 51508,
+    "nodeTestsV069V072": {
+      "passed": 44,
+      "failed": 0
+    },
+    "nodeTestsV081V082": {
+      "passed": 38,
+      "failed": 0
+    },
+    "chromium": [
+      "succession081",
+      "mycelium082",
+      "street080"
+    ]
+  },
+  "notVerified": [
+    "all 2852 Node tests",
+    "F5 native reload and save continuation",
+    "Android real device",
+    "all narrative branches in browser"
+  ],
+  "largerSuiteNote": "Broad Underworld filter timed out after 99 passing tests; no complete result, not counted.",
+  "literaryCaveat": "Editorial quality is authorial judgement, not established by automated tests. Other mafia career dialogue remains to review.",
+  "modifiedSourceFiles": [
+    "version.json",
+    "javascript/81-lower-district/58-underworld-copy-es-081.js",
+    "javascript/81-lower-district/42-underworld-copy-en-069.js",
+    "javascript/81-lower-district/42-underworld-copy-es-069.js",
+    "javascript/81-lower-district/42-underworld-copy-hu-069.js",
+    "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+    "javascript/81-lower-district/62-underworld-copy-es-082.js",
+    "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+    "javascript/81-lower-district/58-underworld-copy-hu-081.js",
+    "javascript/81-lower-district/62-underworld-copy-hu-082.js",
+    "javascript/81-lower-district/48-underworld-copy-es-072.js",
+    "javascript/81-lower-district/48-underworld-copy-en-072.js",
+    "javascript/81-lower-district/62-underworld-copy-en-082.js",
+    "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+    "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+    "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+    "javascript/81-lower-district/58-underworld-copy-en-081.js"
+  ],
+  "logicChanged": false
+}

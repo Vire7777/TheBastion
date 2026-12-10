@@ -1,0 +1,1345 @@
+{
+  "base": "0.2.145",
+  "edition": "0.2.146",
+  "scope": "Literary editing only: all TEXT and RESULT of 6 previously untouched persistent stories; locale text manual; mechanics immutable.",
+  "stories": [
+    "sealed_list",
+    "price_of_silence",
+    "ronde_manifest",
+    "mycelium_offcuts",
+    "missing_bell",
+    "burner_receipt"
+  ],
+  "changed_entries": 63,
+  "locales": [
+    "fr",
+    "en",
+    "es",
+    "hu"
+  ],
+  "changes": [
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 91,
+      "story": "sealed_list",
+      "scene": "opening",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{a} garde le coude posé sur la liste des contrôles de stock du jour et vous regarde approcher d'un œil las. « Les petits lots prennent autant de temps que les gros. Pour quelques jetons, je peux en rayer un. » Sous le coude, le nom de {b} dépasse, juste assez pour être lu.",
+        "en": "{a} keeps an elbow planted on today's stock inspection list and watches you approach with a weary eye. “Small lots take as long as big ones. For a few tokens, I can strike one off.” Under the elbow, the name {b} sticks out just far enough to read.",
+        "es": "{a} tiene el codo apoyado en la lista de inspecciones del día y te mira acercarte con ojos cansados. «Los lotes pequeños llevan tanto tiempo como los grandes. Por unas fichas, puedo tachar uno». Bajo el codo asoma el nombre de {b}, lo justo para leerlo.",
+        "hu": "{a} a mai készletellenőrzési listán tartja a könyökét, és fáradt szemmel nézi, ahogy közeledsz. „A kis tételek annyi időt visznek el, mint a nagyok. Pár zsetonért kihúzhatok egyet.” A könyök alól éppen csak kilátszik a név: {b}."
+      },
+      "after": {
+        "fr": "Dans le bureau des stocks, {a} essaie de faire tenir une pile de dossiers sous un gros registre. Une feuille s'échappe et tombe à vos pieds.\n\n« Laisse, je vais la ramasser. Merci. »\n\n{a} reprend la feuille, la glisse sous son coude, puis jette un coup d'œil à la porte.\n\n« On va encore y passer la journée. Un contrôle pour chaque petit lot, les gros qui attendent derrière... Et ce soir, il faudra expliquer pourquoi rien n'est parti. »\n\nUn nom dépasse du papier : celui de {b}. {a} suit votre regard et baisse légèrement la voix.\n\n« Bon, écoute. Pour trois jetons, je peux faire disparaître une ligne. Une seule. Ça n'empêchera personne de dormir, et au moins on avancera. »\n\nLa plume attend sur le registre ouvert.",
+        "en": "In the storeroom office, {a} is trying to hold a stack of files beneath a heavy ledger. One sheet slips out and lands at your feet.\n\n“Leave it, I'll pick it up. Thanks.”\n\n{a} slides it beneath an elbow, then glances at the door.\n\n“We'll be at this all day again. A check for every tiny batch, the big ones waiting behind... And tonight someone will ask why nothing went out.”\n\nA name shows beneath the paper: {b}. {a} catches you looking and lowers their voice.\n\n“Listen. For three tokens, I could make one line disappear. Just one. No one's going to lose sleep over it, and at least the queue will move.”\n\nThe pen lies beside the open ledger.",
+        "es": "En la oficina del almacén, {a} intenta sujetar una pila de expedientes bajo un libro de registro. Una hoja se escapa y cae a tus pies.\n\n«Déjala, ya la recojo. Gracias».\n\n{a} la coloca bajo el codo y echa un vistazo a la puerta.\n\n«Otra vez vamos a pasar aquí todo el día. Un control por cada lote pequeño, los grandes esperando detrás... Y esta noche habrá que explicar por qué no ha salido nada».\n\nBajo el papel asoma un nombre: el de {b}. {a} sigue tu mirada y baja un poco la voz.\n\n«Mira. Por tres fichas puedo hacer desaparecer una línea. Solo una. Nadie perderá el sueño por eso y, al menos, la cola avanzará».\n\nLa pluma espera junto al registro abierto.",
+        "hu": "A raktári irodában {a} egy vaskos nyilvántartóval próbálja leszorítani az iratkupacot. Egy lap kicsúszik, és a lábad elé hullik.\n\n„Hagyd csak, felveszem. Köszönöm.”\n\n{a} a könyöke alá csúsztatja, aztán az ajtóra pillant.\n\n„Megint itt ülünk egész nap. Minden apró tételhez külön ellenőrzés, a nagyok meg sorban állnak mögöttük... Este pedig megkérdezik, miért nem ment ki semmi.”\n\nA papír alól kilátszik egy név: {b}. {a} észreveszi a pillantásodat, és lehalkítja a hangját.\n\n„Figyelj. Három zsetonért eltüntethetek egy sort. Csak egyet. Emiatt senki nem fog álmatlanul forgolódni, és legalább halad a sor.”\n\nA toll a nyitott nyilvántartó mellett hever."
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 94,
+      "story": "sealed_list",
+      "scene": "opening",
+      "choice": "buy",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Le coude se lève. Un nom disparaît ; celui du lot suivant remonte.",
+        "en": "The elbow lifts. One name disappears; the next lot moves up.",
+        "es": "El codo se levanta. Desaparece un nombre; sube el siguiente lote.",
+        "hu": "Felemelkedik a könyök. Eltűnik egy név; feljebb kerül a következő tétel."
+      },
+      "after": {
+        "fr": "Vous posez les trois jetons près de l'encrier. {a} ne les compte même pas.\n\n« Voilà. Celle-là, on ne l'a jamais vue. »\n\nLe coude se soulève juste assez pour laisser passer la plume. Une ligne disparaît. Le nom de {b} remonte à la place du lot suivant.\n\n« Tu vois ? On peut travailler, quand on veut. »",
+        "en": "You set three tokens beside the inkpot. {a} doesn't bother counting them.\n\n“There. We never saw that one.”\n\nThe elbow lifts just enough for the pen to pass. One line vanishes, and {b}'s name moves up beside the next batch.\n\n“See? Things can get done when people want them done.”",
+        "es": "Dejas tres fichas junto al tintero. {a} ni siquiera las cuenta.\n\n«Ya está. Esa no la hemos visto nunca».\n\nLevanta apenas el codo para dejar pasar la pluma. Una línea desaparece y el nombre de {b} sube junto al lote siguiente.\n\n«¿Ves? Cuando se quiere, las cosas salen».",
+        "hu": "Három zsetont teszel a tintatartó mellé. {a} meg sem számolja.\n\n„Na. Ezt a sort sosem láttuk.”\n\nA könyök épp annyira emelkedik fel, hogy a toll elférjen. Eltűnik egy sor, {b} neve pedig a következő tétel mellé kerül.\n\n„Látod? Ha akarjuk, halad a munka.”"
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 97,
+      "story": "sealed_list",
+      "scene": "opening",
+      "choice": "copy",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "« Très professionnel », lâche {a}. Vous n'emportez qu'une heure et un nom, pas une exemption.",
+        "en": "“Very professional,” says {a}. You take a time and a name, not an exemption.",
+        "es": "«Muy profesional», suelta {a}. Te llevas una hora y un nombre, no una exención.",
+        "hu": "„Nagyon szakszerű” – veti oda {a}. Egy nevet és egy időpontot viszel el, felmentést nem."
+      },
+      "after": {
+        "fr": "Vous demandez à recopier le nom et l'heure inscrits sur la liste.\n\n{a} vous tend le papier à contrecœur.\n\n« Très professionnel. Tu veux aussi relever la couleur de mon encre ? »\n\nVous recopiez la ligne sans payer. Quand vous rendez la feuille, {a} la replace exactement sous le même coude.\n\n« Bon. Maintenant, laisse-moi travailler. »",
+        "en": "You ask to copy the name and time from the list.\n\n{a} hands over the sheet reluctantly.\n\n“Very professional. Want to write down the colour of my ink too?”\n\nYou copy the line without paying. When you return it, {a} slips the paper beneath the same elbow.\n\n“Right. Now let me work.”",
+        "es": "Pides copiar el nombre y la hora que figuran en la lista.\n\n{a} te entrega la hoja a regañadientes.\n\n«Muy profesional. ¿También quieres apuntar el color de mi tinta?»\n\nCopias la línea sin pagar. Cuando devuelves la hoja, {a} la coloca exactamente bajo el mismo codo.\n\n«Bien. Ahora déjame trabajar».",
+        "hu": "Elkéred a listát, hogy lemásold róla a nevet és az időpontot.\n\n{a} kelletlenül átnyújtja.\n\n„Nagyon szabálykövető. A tintám színét is felírod?”\n\nFizetés nélkül lemásolod a sort. Amikor visszaadod, {a} pontosan ugyanoda csúsztatja a papírt, a könyöke alá.\n\n„Jó. Most már hadd dolgozzak.”"
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 100,
+      "story": "sealed_list",
+      "scene": "opening",
+      "choice": "leave",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Le coude retombe. Vous n'apprenez pas quel lot se trouvait à la ligne suivante.",
+        "en": "The elbow drops again. You never learn which lot came next.",
+        "es": "El codo vuelve a bajar. No descubres qué lote venía después.",
+        "hu": "Visszazárul a könyök. Nem tudod meg, melyik tétel következett."
+      },
+      "after": {
+        "fr": "« Comme tu voudras », dit {a}.\n\nLe coude retombe sur la feuille. Vous entendez la plume reprendre sa course, puis quelqu'un frappe à la porte pour demander si les premiers lots sont prêts.\n\n« Pas encore ! » crie {a} sans lever les yeux.\n\nVous repartez sans savoir quel nom se cachait sur la ligne suivante.",
+        "en": "“Suit yourself,” says {a}.\n\nThe elbow settles over the paper again. The pen scratches on until someone knocks to ask whether the first batches are ready.\n\n“Not yet!” {a} calls without looking up.\n\nYou leave without learning whose name was on the next line.",
+        "es": "«Como quieras», dice {a}.\n\nEl codo vuelve a tapar la hoja. Se oye rascar la pluma, hasta que alguien llama a la puerta para preguntar si están listos los primeros lotes.\n\n«¡Todavía no!», grita {a} sin levantar la vista.\n\nTe marchas sin saber qué nombre figuraba en la línea siguiente.",
+        "hu": "„Ahogy akarod” – mondja {a}.\n\nA könyök újra a lapra nehezedik. Serceg a toll, aztán valaki bekopog, és megkérdezi, készen vannak-e az első tételek.\n\n„Még nincsenek!” – kiáltja {a}, fel sem nézve.\n\nÚgy távozol, hogy nem tudod meg, ki állt a következő sorban."
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 103,
+      "story": "sealed_list",
+      "scene": "delivery",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{b} vous interpelle entre deux piles de paquets, un billet du bureau à la main : votre nom est dessus. « Alors c'était toi. » Le lot en question, ce sont des pansements récupérés, avec de vieilles taches sous l'emballage. « On les lave. Tu t'imaginais quoi ? »",
+        "en": "{b} calls out to you between two stacks of parcels, an office note in hand: your name is on it. “So it was you.” The lot in question is salvaged bandages, with old stains under the wrapping. “We wash them. What did you think?”",
+        "es": "{b} te llama entre dos pilas de paquetes, con una nota de la oficina en la mano: tu nombre aparece en ella. «Así que fuiste tú». El lote en cuestión son vendas recuperadas, con manchas viejas bajo el envoltorio. «Las lavamos. ¿Qué te imaginabas?».",
+        "hu": "{b} két csomagkupac között szól oda neked, kezében az iroda cetlije: rajta a neved. „Szóval te voltál.” A szóban forgó tétel használt kötszer, régi foltokkal a csomagolás alatt. „Kimossuk őket. Mit képzeltél?”"
+      },
+      "after": {
+        "fr": "{b} vous arrête entre deux piles de paquets et vous met sous le nez un billet venu du bureau.\n\n« Regarde-moi ça. »\n\nVotre nom est inscrit dessus. {b} vous laisse le lire quelques secondes, puis désigne un paquet ouvert.\n\n« Des pansements. Déjà utilisés. Et cette tache rouge, c'est pas un motif sur l'emballage. »\n\nLe billet disparaît dans sa poche.\n\n« On les lave, bien sûr. Tout le monde fait ça. Mais tu sais combien de paquets comme ça sont arrivés aujourd'hui ? Maintenant ton nom est sur la liste. Alors dis-moi : on est censés trouver ça normal ? »",
+        "en": "{b} stops you between two piles of packages and holds up a note from the office.\n\n“Look at this.”\n\nYour name is on it. {b} gives you a moment to read, then points to an opened package.\n\n“Bandages. They've been used before. That red mark isn't part of the wrapping.”\n\nThe note is folded away.\n\n“We wash them, of course. Everyone does. But do you know how many parcels like this came in today? Your name's on the list now. Tell me, are we supposed to call this all right?”",
+        "es": "{b} te detiene entre dos pilas de paquetes y te enseña una nota de la oficina.\n\n«Mira esto».\n\nLleva tu nombre. {b} te deja leerla unos segundos y después señala un paquete abierto.\n\n«Vendas. Ya se han usado. Esa mancha roja no es un adorno del envoltorio».\n\nGuarda la nota.\n\n«Las lavamos, claro. Todo el mundo lo hace. Pero ¿sabes cuántos paquetes de estos han llegado hoy? Ahora tu nombre está en la lista. Dime, ¿te parece que podemos dar esto por bueno?»",
+        "hu": "{b} két csomagkupac között állít meg, és az orrod elé tart egy irodai cédulát.\n\n„Ezt nézd meg.”\n\nA cédulán a te neved áll. {b} hagyja, hogy elolvasd, aztán egy kibontott csomagra mutat.\n\n„Kötszerek. Már használták őket. Az a piros folt nem a csomagolás mintája.”\n\nEltünteti a cédulát.\n\n„Kimossuk őket, persze. Mindenki ezt csinálja. De tudod, hány ilyen csomag jött ma? Most már a te neved is rajta van a listán. Mondd, szerinted ez így rendben van?”"
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 106,
+      "story": "sealed_list",
+      "scene": "delivery",
+      "choice": "inspect",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "La moitié repart au chiffon. {b} regarde le tas réduit, puis vous tend les liens pour refermer les paquets.",
+        "en": "Half goes to the rag pile. {b} looks at the smaller stack, then hands you string to close the parcels.",
+        "es": "La mitad acaba como trapos. {b} mira el montón reducido y te pasa los cordeles para cerrar los paquetes.",
+        "hu": "A fele rongyként végzi. {b} a kisebb kupacra néz, aztán odaadja a csomagok kötözőjét."
+      },
+      "after": {
+        "fr": "Vous ouvrez les paquets un à un. {b} apporte deux récipients : « À garder » et « À relaver ».\n\nAu bout d'un moment, le second déborde.\n\n« Je te préviens, ils vont demander pourquoi la moitié ne part pas », dit {b}.\n\n« On leur montrera », répondez-vous.\n\n{b} hausse les épaules, puis pousse le tas douteux vers la lumière. Il restera du travail pour demain, mais moins de plaies seront recouvertes à l'aveugle.",
+        "en": "You open the packages one by one. {b} brings over two containers: “Keep” and “Wash again.”\n\nAfter a while, the second one is overflowing.\n\n“They'll ask why half the batch didn't go out,” {b} warns.\n\n“We'll show them.”\n\n{b} shrugs and drags the doubtful pile into the light. There will be more work tomorrow, but fewer wounds will be dressed blindly.",
+        "es": "Abres los paquetes uno a uno. {b} trae dos recipientes: «Guardar» y «Volver a lavar».\n\nAl cabo de un rato, el segundo está desbordado.\n\n«Van a preguntar por qué no sale la mitad del lote», advierte {b}.\n\n«Se lo enseñaremos».\n\n{b} se encoge de hombros y arrastra el montón dudoso hacia la luz. Mañana habrá más trabajo, pero menos heridas se vendarán a ciegas.",
+        "hu": "Egyenként bontjátok ki a csomagokat. {b} két ládát hoz: „Maradhat” és „Újra mosni”.\n\nEgy idő után a második már túlcsordul.\n\n„Meg fogják kérdezni, miért nem ment ki a fele” – figyelmeztet {b}.\n\n„Megmutatjuk nekik.”\n\n{b} vállat von, majd a kétes csomagokat a fény felé húzza. Holnap több munka lesz, de kevesebb sebet kötöznek be találomra."
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 109,
+      "story": "sealed_list",
+      "scene": "delivery",
+      "choice": "accept",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Les paquets repartent. Vous savez d'où ils viennent, maintenant. Comment ils seront lavés, c'est une autre affaire.",
+        "en": "The parcels go on their way. You know where they come from now. How well they'll be washed is another matter.",
+        "es": "Los paquetes siguen su camino. Ahora sabes de dónde vienen. Cómo los lavarán ya es otro asunto.",
+        "hu": "A csomagok továbbindulnak. Most már tudod, honnan jönnek. Hogy mennyire mossák ki őket, az más kérdés."
+      },
+      "after": {
+        "fr": "« Bon. On referme ? » demande {b}.\n\nVous acquiescez. Les paquets reprennent leur forme régulière sous les ficelles serrées.\n\n{b} aligne le dernier sur la pile et essuie ses mains sur sa veste.\n\n« Ça ira, peut-être. On les lavera avant de s'en servir. »\n\nUn porteur emporte la première caisse. Vous entendez le bois racler le seuil, puis le bruit s'éloigne. Vous savez ce qu'il y a dedans ; vous ne saurez pas qui la recevra.",
+        "en": "“Right. Shall we tie them up?” asks {b}.\n\nYou nod. Tight string makes the packages look neat again.\n\n{b} stacks the last one and wipes their hands on a coat.\n\n“They might be fine. They'll get washed before anyone uses them.”\n\nA porter lifts the first crate. You hear it scrape across the threshold, then fade down the passage. You know what's inside; you won't know who receives it.",
+        "es": "«Bueno, ¿los cerramos?», pregunta {b}.\n\nAsientes. Las cuerdas apretadas hacen que los paquetes vuelvan a parecer impecables.\n\n{b} coloca el último en la pila y se limpia las manos en la chaqueta.\n\n«Puede que sirvan. Los lavarán antes de usarlos».\n\nUn porteador se lleva la primera caja. Oyes cómo la madera roza el umbral y luego se aleja. Sabes qué hay dentro; no sabrás a quién le toca.",
+        "hu": "„Na jó. Akkor visszakötözzük?” – kérdezi {b}.\n\nBólintasz. A szoros madzagtól a csomagok megint rendesnek látszanak.\n\n{b} a kupac tetejére teszi az utolsót, és beletörli a kezét a kabátjába.\n\n„Talán jók lesznek. Használat előtt majd kimossák.”\n\nEgy hordár elviszi az első ládát. Hallod, ahogy végigkaristolja a küszöböt, aztán eltűnik a folyosón. Tudod, mi van benne; azt nem fogod megtudni, ki kapja meg."
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 115,
+      "story": "burner_receipt",
+      "scene": "opening",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{a} vous fait signe de vous pencher sur le bureau. Deux reçus y sont posés l'un sur l'autre : celui des Brûleurs sous celui du Bastion. Même cargaison, même journée. Un ongle passe sur les deux cachets. « Un paiement protège la route. L'autre protège le paiement. » Personne ne rit, pas même l'auteur de la plaisanterie.",
+        "en": "{a} beckons you to lean over the desk. Two receipts lie one on top of the other: the Burners' under the Bastion's. Same cargo, same day. A fingernail runs over both seals. “One payment protects the road. The other protects the payment.” Nobody laughs, not even whoever made the joke.",
+        "es": "{a} te hace señas para que te inclines sobre la mesa. Hay dos recibos, uno encima del otro: el de los Quemadores debajo del del Bastión. Misma carga, mismo día. Una uña recorre los dos sellos. «Un pago protege el camino. El otro protege el pago». Nadie se ríe, ni siquiera quien ha hecho la broma.",
+        "hu": "{a} int, hogy hajolj az asztal fölé. Két nyugta fekszik egymáson: az Égetőké a Bástyáé alatt. Ugyanaz a rakomány, ugyanaz a nap. Egy köröm végigsimít a két pecséten. „Az egyik fizetség az utat védi. A másik a fizetséget.” Senki sem nevet, még a tréfa gazdája sem."
+      },
+      "after": {
+        "fr": "{a} vous fait signe d'approcher du bureau. Deux reçus sont posés côte à côte, presque identiques.\n\n« Tu vois quelque chose de drôle ? »\n\nVous lisez les dates. Même jour, même cargaison. Le premier reçu porte le cachet du Bastion, le second celui des Brûleurs.\n\n« Moi, on m'a expliqué que celui-ci protège la route. » {a} tapote le premier. « Et que celui-là protège le paiement. »\n\nUn sourire sans joie passe sur son visage.\n\n« Bientôt, il faudra payer pour protéger la protection. »\n\nDehors, un chariot cogne le mur en tournant. {a} attend que le bruit cesse, puis rapproche les deux papiers.\n\n« Les commerçants paient les deux, évidemment. Et ils ne savent même plus à qui adresser une réclamation. Tu veux les voir ? »",
+        "en": "{a} beckons you over to the desk. Two receipts lie side by side, almost identical.\n\n“See anything funny?”\n\nYou read the dates. Same day, same shipment. One receipt bears the Bastion's stamp; the other belongs to the Brûleurs.\n\n“They told me this one protects the road.” {a} taps the first. “And this one protects the payment.”\n\nA humourless smile flickers across their face.\n\n“Soon we'll be paying to protect the protection.”\n\nOutside, a cart bangs against the wall as it turns. {a} waits for the noise to stop, then pushes the receipts closer together.\n\n“The traders pay both, of course. They don't even know who to complain to anymore. Want to talk to them?”",
+        "es": "{a} te llama al escritorio. Hay dos recibos uno junto al otro, casi idénticos.\n\n«¿Ves algo gracioso?»\n\nLees las fechas. Mismo día, misma carga. Un recibo lleva el sello del Bastion; el otro, el de los Brûleurs.\n\n«A mí me explicaron que este protege la ruta». {a} golpea el primero. «Y este protege el pago».\n\nSe le escapa una sonrisa sin alegría.\n\n«Pronto habrá que pagar para proteger la protección».\n\nFuera, una carreta golpea la pared al girar. {a} espera a que cese el ruido y acerca los dos papeles.\n\n«Los comerciantes pagan los dos, claro. Y ya ni saben ante quién reclamar. ¿Quieres hablar con ellos?»",
+        "hu": "{a} az asztalhoz int. Két szinte egyforma nyugta fekszik egymás mellett.\n\n„Látsz rajtuk valami vicceset?”\n\nMegnézed a dátumokat. Ugyanaz a nap, ugyanaz a szállítmány. Az egyiken a Bastion pecsétje, a másikon a Brûleursé.\n\n„Nekem azt mondták, ez az útvonalat védi.” {a} az elsőre koppint. „Ez meg a fizetséget.”\n\nÖrömtelen mosoly jelenik meg az arcán.\n\n„Nemsokára azért fizetünk, hogy megvédjék a védelmet.”\n\nOdakint egy szekér kanyarodás közben nekikoccan a falnak. {a} megvárja, amíg elül a zaj, aztán egymás mellé tolja a két nyugtát.\n\n„A kereskedők persze mindkettőt kifizetik. Már azt sem tudják, kinél panaszkodjanak. Beszélnél velük?”"
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 118,
+      "story": "burner_receipt",
+      "scene": "opening",
+      "choice": "copy",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} écarte la lampe pour que vous voyiez mieux. « Mon nom, tu l'oublies. »",
+        "en": "{a} moves the lamp aside so you can see better. “My name, you forget it.”",
+        "es": "{a} aparta la lámpara para que veas mejor. «Mi nombre, te lo olvidas».",
+        "hu": "{a} félretolja a lámpát, hogy jobban láss. „A nevemet elfelejted.”"
+      },
+      "after": {
+        "fr": "Vous recopiez les deux dates, les montants et les cachets.\n\n{a} décale la lampe pour éclairer les caractères les plus pâles.\n\n« Attends, celui-là est presque illisible. Là. »\n\nQuand vous relevez la tête, {a} a déjà rangé les originaux.\n\n« Mon nom, tu le laisses hors de ça. J'ai assez de problèmes avec mes propres registres. »",
+        "en": "You copy both dates, amounts and stamps.\n\n{a} moves the lamp to illuminate the faintest writing.\n\n“Hang on, that one's barely legible. There.”\n\nBy the time you look up, {a} has put away the originals.\n\n“Leave my name out of it. I've got enough trouble with my own ledgers.”",
+        "es": "Copias las fechas, las cantidades y los sellos.\n\n{a} mueve la lámpara para iluminar las letras más borrosas.\n\n«Espera, este casi no se lee. Ahí».\n\nCuando levantas la vista, {a} ya ha guardado los originales.\n\n«Mi nombre fuera de esto. Bastantes problemas tengo con mis propios registros».",
+        "hu": "Lemásolod a két dátumot, az összegeket és a pecséteket.\n\n{a} odébb húzza a lámpát, hogy a halvány betűket is lásd.\n\n„Várj, ez alig olvasható. Itt.”\n\nMire felnézel, {a} már eltette az eredetiket.\n\n„A nevemet hagyd ki ebből. Elég bajom van a saját könyveimmel is.”"
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 121,
+      "story": "burner_receipt",
+      "scene": "opening",
+      "choice": "broker",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} griffonne un montant minimum sur un coin de papier. Ce que vous obtiendrez au-dessus, personne n'en parle.",
+        "en": "{a} scribbles a minimum figure on a corner of paper. Whatever you get above that, nobody mentions.",
+        "es": "{a} garabatea una cantidad mínima en una esquina de papel. De lo que consigas por encima, nadie dice nada.",
+        "hu": "{a} egy papírsarokra firkant egy minimális összeget. Arról, amit fölötte szerzel, senki sem beszél."
+      },
+      "after": {
+        "fr": "« Je pourrais peut-être arranger un tarif plus supportable », dites-vous.\n\n{a} vous regarde un instant, puis tire un bout de papier sous le registre.\n\n« Alors il faudra au moins obtenir ça. »\n\nUn montant est griffonné dans le coin.\n\n« En dessous, ils feront semblant de ne pas t'avoir entendu. Au-dessus... »\n\n{a} laisse la phrase en suspens, puis replie le papier et vous le glisse. Vous avez désormais un prix à négocier. Pas nécessairement celui que paiera le quartier.",
+        "en": "“I might be able to arrange a more bearable rate,” you say.\n\n{a} watches you for a moment, then pulls a scrap of paper from beneath the ledger.\n\n“Then you'll need to get at least this.”\n\nAn amount is scrawled in the corner.\n\n“Any less and they'll pretend they never heard you. Anything above it...”\n\n{a} leaves the sentence unfinished, folds the paper and hands it over. You now have a price to negotiate. It may not be the price the district pays.",
+        "es": "«Quizá pueda conseguir un precio más llevadero», dices.\n\n{a} te observa un momento y saca un trozo de papel de debajo del registro.\n\n«Entonces tendrás que sacar como mínimo esto».\n\nHay una cantidad garabateada en una esquina.\n\n«Si ofreces menos, fingirán que no te han oído. Si consigues más...»\n\n{a} deja la frase en el aire, dobla el papel y te lo entrega. Ya tienes un precio para negociar. No tiene por qué ser el que termine pagando el barrio.",
+        "hu": "„Talán ki tudok alkudni egy elviselhetőbb díjat” – mondod.\n\n{a} egy pillanatig néz, aztán papírfecnit húz elő a könyv alól.\n\n„Akkor legalább ennyit el kell érned.”\n\nEgy összeg áll a sarokban.\n\n„Ha kevesebb, úgy tesznek, mintha nem is hallottak volna. Ha több...”\n\n{a} nem fejezi be, összehajtja a papírt, és a kezedbe adja. Most már van egy ár, amiről tárgyalhatsz. Nem biztos, hogy ezt fizeti majd a negyed."
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 124,
+      "story": "burner_receipt",
+      "scene": "opening",
+      "choice": "leave",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Les quittances retournent dans deux chemises différentes. Sur le bureau, elles ne se contredisent plus.",
+        "en": "The receipts return to separate folders. On the desk, they no longer contradict each other.",
+        "es": "Los recibos vuelven a carpetas distintas. Sobre la mesa ya no se contradicen.",
+        "hu": "Külön dossziéba kerülnek a nyugták. Az asztalon többé nem mondanak ellent egymásnak."
+      },
+      "after": {
+        "fr": "« Je préfère ne pas m'en mêler. »\n\n{a} replace chaque reçu dans sa chemise.\n\n« Je comprends. Moi non plus, j'aimerais mieux ne pas m'en mêler. »\n\nLes chemises se referment l'une après l'autre. Sur le bureau, il n'y a plus de contradiction à voir. Les deux paiements, eux, restent dus.",
+        "en": "“I'd rather stay out of it.”\n\n{a} puts each receipt into a separate folder.\n\n“I understand. I'd rather stay out of it too.”\n\nThe folders close one after the other. There is no contradiction left to see on the desk. Both payments are still due.",
+        "es": "«Prefiero no meterme».\n\n{a} guarda cada recibo en una carpeta distinta.\n\n«Lo entiendo. A mí también me gustaría no meterme».\n\nLas carpetas se cierran una tras otra. Sobre la mesa ya no queda contradicción visible. Los dos pagos siguen pendientes.",
+        "hu": "„Inkább kimaradok ebből.”\n\n{a} külön mappába teszi a két nyugtát.\n\n„Megértem. Én is szívesebben kimaradnék.”\n\nA mappák egymás után becsukódnak. Az asztalon már nem látszik az ellentmondás. A két fizetnivaló viszont megmaradt."
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 127,
+      "story": "burner_receipt",
+      "scene": "trader",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{b} reconnaît les reçus avant que vous ayez fini de les déplier, et les replie sans surprise. « Je sais. Je paie pour ouvrir demain, pas parce que j'y crois. » Derrière l'étal, une caisse de pâtée d'insectes reste fermée : le nouveau prix n'est pas encore écrit.",
+        "en": "{b} recognises the receipts before you've finished unfolding them and folds them back up without surprise. “I know. I pay so I can open tomorrow, not because I believe in it.” Behind the stall, a crate of insect paste stays shut: the new price isn't written yet.",
+        "es": "{b} reconoce los recibos antes de que termines de desplegarlos y los vuelve a doblar sin sorpresa. «Lo sé. Pago para poder abrir mañana, no porque crea en ello». Detrás del puesto, una caja de pasta de insectos sigue cerrada: el precio nuevo aún no está escrito.",
+        "hu": "{b} felismeri a nyugtákat, mielőtt kihajtanád őket, és meglepetés nélkül összehajtja. „Tudom. Azért fizetek, hogy holnap kinyithassak, nem mert hiszek benne.” A stand mögött egy láda rovarpép zárva marad: az új ár még nincs kiírva."
+      },
+      "after": {
+        "fr": "{b} épp une caisse de pâtée d'insectes et inscrit les prix sur une planche. Le charbon du stylet casse au milieu d'un chiffre.\n\n« Encore ? »\n\nVous lui montrez les deux reçus.\n\n« Ah. Ceux-là. »\n\n{b} n'a même pas besoin de déplier entièrement le second.\n\n« Je paie les deux. Si je paie pas, la charrette reste à la porte. Et demain je n'ai rien à vendre. »\n\nUn doigt se pose sur le prix à moitié écrit.\n\n« Tu crois que j'ai envie d'augmenter ça ? Les gens râlent déjà. Mais il faut bien que je récupère quelque chose. »\n\n{b} pose le stylet cassé.\n\n« Alors, tu viens pour me dire qu'on a trouvé une solution, ou juste pour m'annoncer qu'on se fait voler ? Ça, je le sais. »",
+        "en": "{b} is opening a crate of insect paste and writing prices on a board. The charcoal snaps halfway through a number.\n\n“Again?”\n\nYou show the two receipts.\n\n“Oh. Those.”\n\n{b} doesn't even need to unfold the second one.\n\n“I pay both. If I don't, the cart stays at the gate. Then tomorrow I have nothing to sell.”\n\nA finger rests on the half-written price.\n\n“You think I want to put that up? People complain already. But I have to get something back.”\n\n{b} puts down the broken charcoal.\n\n“So, have you got a solution, or did you just come to tell me I'm being robbed? I know that much.”",
+        "es": "{b} abre una caja de pasta de insectos y escribe precios en una tabla. El carboncillo se rompe a mitad de una cifra.\n\n«¿Otra vez?»\n\nLe enseñas los dos recibos.\n\n«Ah. Esos».\n\n{b} ni siquiera necesita desplegar del todo el segundo.\n\n«Pago los dos. Si no pago, la carreta se queda en la puerta. Y mañana no tengo nada que vender».\n\nUn dedo se posa sobre el precio a medio escribir.\n\n«¿Crees que quiero subirlo? La gente ya se queja. Pero algo tendré que recuperar».\n\n{b} deja el carboncillo roto.\n\n«¿Vienes con una solución o solo a decirme que me están robando? Eso ya lo sé».",
+        "hu": "{b} épp rovarkrémet pakol ki egy ládából, és árakat ír egy táblára. A széndarab a szám közepén eltörik.\n\n„Már megint?”\n\nMegmutatod a két nyugtát.\n\n„Ja. Ezek.”\n\n{b}-nek a másodikat ki sem kell bontania teljesen.\n\n„Mindkettőt fizetem. Ha nem fizetek, a szekér a kapunál marad. Holnap meg nincs mit eladnom.”\n\nUjja a félig felírt áron pihen.\n\n„Szerinted emelni akarom? Már így is panaszkodnak. De valamit vissza kell szereznem.”\n\n{b} leteszi a törött szenet.\n\n„Szóval megoldást hoztál, vagy csak elmondani jöttél, hogy kirabolnak? Azt már tudom.”"
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 130,
+      "story": "burner_receipt",
+      "scene": "trader",
+      "choice": "publish",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "« Pas mon nom en premier. » {b} accepte seulement quand d'autres signatures sont ajoutées. Les livraisons attendent pendant la contestation.",
+        "en": "“Not my name first.” {b} agrees only after other signatures are added. Deliveries wait while the dispute continues.",
+        "es": "«Mi nombre no va primero». {b} acepta cuando se añaden otras firmas. Las entregas esperan durante la disputa.",
+        "hu": "„Ne az én nevem legyen legelöl.” {b} csak más aláírások után egyezik bele. A vita alatt várnak a szállítmányok."
+      },
+      "after": {
+        "fr": "Vous proposez d'afficher les deux montants et de demander publiquement qui a autorisé cette double collecte.\n\n{b} secoue la tête.\n\n« D'accord, mais mon nom ne sera pas tout seul en haut. J'ai déjà assez de gens qui passent me voir la nuit. »\n\nIl faut plusieurs signatures avant que {b} accepte. Le panneau attire aussitôt un petit groupe. Pendant qu'on discute des taxes, deux livraisons attendent encore derrière la porte.",
+        "en": "You suggest posting both amounts and publicly asking who authorized the double charge.\n\n{b} shakes their head.\n\n“All right, but my name isn't going up there alone. I've got enough people visiting me at night.”\n\nIt takes several signatures before {b} agrees. The notice soon draws a small crowd. While people argue about the charges, two deliveries are still waiting at the gate.",
+        "es": "Propones colgar las dos cantidades y preguntar en público quién autorizó el doble cobro.\n\n{b} niega con la cabeza.\n\n«Vale, pero mi nombre no va a estar ahí arriba solo. Ya tengo bastantes visitas por la noche».\n\nHacen falta varias firmas para que {b} acepte. El aviso atrae enseguida a un pequeño grupo. Mientras se discuten los impuestos, dos entregas siguen esperando en la puerta.",
+        "hu": "Azt javaslod, tegyék ki a két összeget, és nyilvánosan kérdezzék meg, ki engedélyezte a kettős beszedést.\n\n{b} megrázza a fejét.\n\n„Jó, de a nevem nem lesz ott egyedül. Így is elég látogatóm van éjszaka.”\n\nTöbb aláírás kell, mire {b} beleegyezik. A hirdetmény köré hamar kis tömeg gyűlik. Amíg a díjakról vitatkoznak, két szállítmány még mindig a kapunál vár."
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 133,
+      "story": "burner_receipt",
+      "scene": "trader",
+      "choice": "cut",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{b} paie moins ; vous gagnez trois jetons. Le lot voisin reste soumis aux deux taxes.",
+        "en": "{b} pays less; you gain three tokens. The neighbouring lot still pays both taxes.",
+        "es": "{b} paga menos; tú ganas tres fichas. El lote contiguo sigue pagando las dos tasas.",
+        "hu": "{b} kevesebbet fizet; te három zsetont kapsz. A szomszédos tételt továbbra is kétszer adóztatják."
+      },
+      "after": {
+        "fr": "Vous négociez un tarif réduit pour {b}, en échange d'une part de la différence.\n\n« Pour moi seulement ? » demande {b}.\n\nVous acquiescez.\n\n{b} regarde l'étal voisin, puis les caisses qu'il reste à vendre.\n\n« Bon. Je peux pas nourrir tout le marché. »\n\nVous repartez avec trois jetons. Le lot suivant paiera encore les deux protections au prix fort.",
+        "en": "You negotiate a reduced charge for {b} in return for a share of the difference.\n\n“Just for me?” asks {b}.\n\nYou nod.\n\n{b} looks at the neighbouring stall, then at the crates still to be sold.\n\n“Right. I can't feed the whole market.”\n\nYou leave with three tokens. The next batch will still pay full price for both kinds of protection.",
+        "es": "Negocias una tarifa más baja para {b} a cambio de una parte de la diferencia.\n\n«¿Solo para mí?», pregunta {b}.\n\nAsientes.\n\n{b} mira el puesto de al lado y luego las cajas que quedan por vender.\n\n«Bueno. No puedo alimentar a todo el mercado».\n\nTe vas con tres fichas. El siguiente lote seguirá pagando las dos protecciones a precio completo.",
+        "hu": "Alacsonyabb díjat alkudsz ki {b}-nek, cserébe részt kérsz a megtakarításból.\n\n„Csak nekem?” – kérdezi {b}.\n\nBólintasz.\n\n{b} a szomszéd bódéra néz, aztán az eladásra váró ládákra.\n\n„Jó. Nem tudom az egész piacot eltartani.”\n\nHárom zsetonnal távozol. A következő rakomány továbbra is mindkét védelmi díjat teljes áron fizeti."
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 136,
+      "story": "burner_receipt",
+      "scene": "trader",
+      "choice": "fold",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Les reçus retournent sous l'étal. Vous ne les déchirez pas.",
+        "en": "The receipts go back beneath the stall. You do not tear them up.",
+        "es": "Los recibos vuelven bajo el puesto. No los rompes.",
+        "hu": "Visszakerülnek a nyugták a pult alá. Nem téped szét őket."
+      },
+      "after": {
+        "fr": "« Je préfère ne pas faire d'histoire », dites-vous.\n\n{b} replie les deux reçus et les glisse sous le comptoir.\n\n« Moi aussi. C'est bien pour ça que je les paie. »\n\nQuelqu'un arrive pour demander le prix de la pâtée d'insectes. {b} reprend son morceau de charbon cassé et termine le chiffre. Il est un peu plus élevé qu'hier.",
+        "en": "“I'd rather not make a fuss,” you say.\n\n{b} folds the receipts and slides them beneath the counter.\n\n“Me too. That's why I pay them.”\n\nA customer comes to ask the price of the insect paste. {b} picks up the broken charcoal and finishes writing the number. It's a little higher than yesterday.",
+        "es": "«Prefiero no montar un escándalo», dices.\n\n{b} dobla los recibos y los mete bajo el mostrador.\n\n«Yo también. Por eso los pago».\n\nAlguien llega a preguntar por el precio de la pasta de insectos. {b} recoge el carboncillo roto y termina de escribir la cifra. Es un poco más alta que ayer.",
+        "hu": "„Inkább nem csinálok belőle ügyet” – mondod.\n\n{b} összehajtja a nyugtákat, és a pult alá csúsztatja.\n\n„Én sem. Ezért fizetem őket.”\n\nEgy vevő megkérdezi a rovarkrém árát. {b} felveszi a törött széndarabot, és befejezi a számot. Kicsit magasabb, mint tegnap."
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 139,
+      "story": "burner_receipt",
+      "scene": "after",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{b} a rouvert la caisse. « Les mêmes règles, mais on les explique plus poliment. » Un reçu neuf pend à un clou, au-dessus des prix. « Tu veux voir les chiffres, ou tu veux acheter ? »",
+        "en": "{b} has opened the till again. “Same rules, but they explain them more politely now.” A new receipt hangs from a nail above the prices. “You want to see the numbers, or do you want to buy something?”",
+        "es": "{b} ha vuelto a abrir la caja. «Las mismas reglas, pero ahora las explican con más educación». Un recibo nuevo cuelga de un clavo, encima de los precios. «¿Quieres ver las cifras o quieres comprar?».",
+        "hu": "{b} újra kinyitotta a kasszát. „Ugyanazok a szabályok, csak udvariasabban magyarázzák.” Egy új nyugta lóg egy szögön az árak fölött. „Látni akarod a számokat, vagy vásárolni akarsz?”"
+      },
+      "after": {
+        "fr": "Sur l'étal de {b}, un nouveau reçu est accroché à un clou, juste au-dessus des prix.\n\n« Ils ont changé la façon de présenter la taxe », dit {b} en vous voyant. « Maintenant, on nous l'explique avec le sourire. »\n\nUn client demande pourquoi la pâtée d'insectes coûte autant. {b} désigne le reçu sans le toucher.\n\n« Voilà pourquoi. »\n\nQuand le client s'éloigne, {b} prend un air fatigué.\n\n« Tu veux qu'on refasse les comptes ? Ou tu étais juste venu acheter quelque chose ? »",
+        "en": "A new receipt hangs from a nail on {b}'s stall, just above the prices.\n\n“They changed how they explain the tax,” {b} says when you arrive. “Now they smile while they tell us.”\n\nA customer asks why the insect paste costs so much. {b} points to the receipt without touching it.\n\n“That's why.”\n\nWhen the customer leaves, {b} looks tired.\n\n“Want to go over the figures again? Or did you just come to buy something?”",
+        "es": "En el puesto de {b} cuelga un recibo nuevo de un clavo, justo encima de los precios.\n\n«Han cambiado la manera de explicar el impuesto», dice {b} al verte. «Ahora te lo cuentan sonriendo».\n\nUn cliente pregunta por qué cuesta tanto la pasta de insectos. {b} señala el recibo sin tocarlo.\n\n«Por eso».\n\nCuando el cliente se va, {b} parece agotado.\n\n«¿Quieres que repasemos las cuentas otra vez? ¿O solo venías a comprar?»",
+        "hu": "{b} bódéján új nyugta lóg egy szögön, közvetlenül az árak fölött.\n\n„Megváltoztatták, hogyan magyarázzák a díjat” – mondja {b}, amikor meglát. „Most már mosolyognak közben.”\n\nEgy vevő megkérdezi, miért olyan drága a rovarkrém. {b} anélkül mutat a nyugtára, hogy hozzáérne.\n\n„Ezért.”\n\nAmikor a vevő elmegy, {b} fáradtnak látszik.\n\n„Átnézzük megint a számokat? Vagy csak vásárolni jöttél?”"
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 141,
+      "story": "burner_receipt",
+      "scene": "after",
+      "choice": null,
+      "variant": "@variant1",
+      "field": "TEXT",
+      "before": {
+        "fr": "{b} a obtenu une quittance unique, plus chère que chacune des anciennes. « On a gagné une feuille. » Pourtant, deux autres étals conservent vos copies pour discuter la prochaine collecte. Personne ne parle encore de victoire.",
+        "en": "{b} obtained a single receipt, dearer than either old one. “We won a sheet of paper.” Still, two other stalls keep your copies for the next collection. Nobody calls it a victory yet.",
+        "es": "{b} consiguió un recibo único, más caro que cada uno de los anteriores. «Ganamos una hoja». Aun así, otros dos puestos guardan copias para discutir la próxima recaudación. Nadie habla aún de victoria.",
+        "hu": "{b} egyetlen nyugtát kapott, drágábbat bármelyik réginél. „Nyertünk egy papírlapot.” Két másik árus mégis őrzi a másolatot a következő behajtásra. Győzelemről még senki sem beszél."
+      },
+      "after": {
+        "fr": "{b} vous accueille avec une quittance toute neuve, soigneusement épinglée au-dessus du comptoir.\n\n« Regarde. Une seule feuille. On a gagné une feuille ! »\n\n{b} la retourne pour vous montrer le montant.\n\n« Bon, elle coûte plus cher que chacune des anciennes. Mais au moins, quand les gens râlent, je sais quoi leur montrer. »\n\nDeux étals voisins ont gardé des copies de vos reçus. On entend déjà discuter de la prochaine collecte.\n\n{b} reprend son travail.\n\n« C'est pas fini. Mais on a commencé quelque chose. »",
+        "en": "{b} greets you with a brand-new receipt pinned carefully above the counter.\n\n“Look. One sheet. We won a sheet of paper!”\n\n{b} turns it over to show you the amount.\n\n“Costs more than either of the old ones, mind you. But at least I know what to show people when they complain.”\n\nTwo neighbouring stalls have kept copies of your receipts. You can already hear them arguing about the next collection.\n\n{b} goes back to work.\n\n“It's not over. But something's started.”",
+        "es": "{b} te recibe con un recibo nuevo, cuidadosamente sujeto sobre el mostrador.\n\n«Mira. Una sola hoja. ¡Hemos ganado una hoja de papel!»\n\n{b} lo gira para enseñarte la cantidad.\n\n«Eso sí, cuesta más que cualquiera de los antiguos. Pero al menos sé qué enseñar cuando la gente se queja».\n\nDos puestos vecinos han guardado copias de tus recibos. Ya se les oye discutir sobre el próximo cobro.\n\n{b} vuelve al trabajo.\n\n«No ha terminado. Pero algo hemos empezado».",
+        "hu": "{b} vadonatúj, gondosan a pult fölé tűzött nyugtával fogad.\n\n„Nézd. Egy lap. Nyertünk egy lap papírt!”\n\n{b} megfordítja, hogy megmutassa az összeget.\n\n„Drágább, mint bármelyik régi külön-külön. De legalább tudom, mit mutassak, ha panaszkodnak.”\n\nKét szomszédos bódé is megtartotta a nyugtáid másolatát. Már a következő beszedésről vitatkoznak.\n\n{b} visszatér a munkához.\n\n„Nincs vége. De valami elkezdődött.”"
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 144,
+      "story": "burner_receipt",
+      "scene": "after",
+      "choice": "account",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Vous conservez les montants exacts. {b} refuse les grandes phrases, mais vous fait une place au bout du comptoir.",
+        "en": "You keep the exact sums. {b} rejects grand speeches but makes room for you at the counter's end.",
+        "es": "Conserváis las cantidades exactas. {b} rechaza los discursos, pero te hace sitio al final del mostrador.",
+        "hu": "Megőrzitek a pontos összegeket. {b} nem kér a nagy szavakból, de helyet szorít neked a pult végén."
+      },
+      "after": {
+        "fr": "Vous passez un quart d'heure à reprendre les montants avec {b}.\n\n« Là, attends, celui-ci est pour la charrette. L'autre, pour le droit de passer. Non, ne ris pas. C'est pas la même chose, paraît-il. »\n\n{b} vous fait une place au bout du comptoir. Vous conservez les chiffres exacts, sans appeler cela une victoire.\n\nAu bout de l'étal, un client attend que vous ayez fini. {b} range le registre et reprend la vente.",
+        "en": "You spend a quarter of an hour checking the figures with {b}.\n\n“Hang on, this one is for the cart. The other is for the right to pass. No, don't laugh. Apparently they're different things.”\n\n{b} makes room for you at the end of the counter. You keep the exact amounts without calling it a victory.\n\nAt the far end of the stall, a customer is waiting for you to finish. {b} puts away the ledger and goes back to selling.",
+        "es": "Pasas un cuarto de hora repasando las cifras con {b}.\n\n«Espera, este es por la carreta. El otro, por el derecho a pasar. No, no te rías. Por lo visto son cosas distintas».\n\n{b} te hace sitio en un extremo del mostrador. Guardas las cantidades exactas sin llamarlo victoria.\n\nAl otro extremo del puesto, un cliente espera a que terminéis. {b} guarda el registro y vuelve a vender.",
+        "hu": "Negyedórán át ellenőrzitek az összegeket {b}-vel.\n\n„Várj, ez a szekérért van. A másik az áthaladás jogáért. Ne nevess. Állítólag ez két külön dolog.”\n\n{b} helyet csinál a pult végén. Megőrzöd a pontos számokat, anélkül hogy győzelemnek neveznéd.\n\nA bódé másik végén már egy vevő vár, hogy befejezzétek. {b} elteszi a könyvet, és újra árulni kezd."
+      }
+    },
+    {
+      "source": "build/narratives/04-power.txt",
+      "line": 147,
+      "story": "burner_receipt",
+      "scene": "after",
+      "choice": "pass",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Un client pose ses jetons entre vous. Le commerce reprend sa place.",
+        "en": "A customer puts tokens between you. Trade takes over again.",
+        "es": "Alguien deja fichas entre ambos. El comercio vuelve a ocupar su sitio.",
+        "hu": "Egy vásárló zsetonokat tesz közétek. Ismét az üzleté a hely."
+      },
+      "after": {
+        "fr": "« Non, merci. Je voulais juste voir où ça en était. »\n\n{b} acquiesce et se tourne vers un client.\n\n« C'est toujours le même prix pour l'instant. Si ça change, je l'écrirai. »\n\nLes jetons tintent sur le bois. Vous quittez l'étal. La collecte continuera, avec ou sans votre attention.",
+        "en": "“No, thanks. Just wanted to see how things stood.”\n\n{b} nods and turns to a customer.\n\n“Still the same price for now. If it changes, I'll write it up.”\n\nTokens clink on the wood. You leave the stall. The collection will continue whether you pay attention or not.",
+        "es": "«No, gracias. Solo quería saber cómo iba».\n\n{b} asiente y se vuelve hacia un cliente.\n\n«Por ahora sigue al mismo precio. Si cambia, lo escribiré».\n\nLas fichas tintinean sobre la madera. Te marchas del puesto. El cobro continuará, le prestes atención o no.",
+        "hu": "„Nem, köszönöm. Csak látni akartam, hogy állnak a dolgok.”\n\n{b} bólint, és egy vevőhöz fordul.\n\n„Egyelőre ugyanannyi az ára. Ha változik, kiírom.”\n\nZsetonok csörögnek a deszkán. Elmész a bódétól. A beszedés akkor is folytatódik, ha nem figyelsz rá."
+      }
+    },
+    {
+      "source": "build/narratives/07-power.txt",
+      "line": 20,
+      "story": "price_of_silence",
+      "scene": "opening",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "Dans la salle commune, un poêle ronfle pour la première fois depuis des jours. {a} vous prend à part près du mur, la voix basse. « {b} veut lire une plainte devant tout le monde. Contre celui qui paie le charbon. Parle-lui, toi. » Un regard vers le poêle. « Je ne dis pas que c'est juste. Je demande comment on chauffe ici si l'argent s'arrête. Tu as une réponse ? Parce que moi, non. »",
+        "en": "In the hall, a stove is roaring for the first time in days. {a} takes you aside by the wall, voice low. “{b} wants to read out a complaint in front of everyone. Against the one who pays for the coal. Talk to them, will you?” A glance at the stove. “I'm not saying it's fair. I'm asking how we heat this place if the money stops. Have you got an answer? Because I haven't.”",
+        "es": "En la sala, una estufa ronca por primera vez en días. {a} te lleva aparte junto a la pared y baja la voz. «{b} quiere leer una queja delante de todos. Contra quien paga el carbón. Habla tú con esa persona». Una mirada a la estufa. «No digo que sea justo. Pregunto cómo calentamos esto si se acaba el dinero. ¿Tienes una respuesta? Porque yo no.»",
+        "hu": "A teremben napok óta először duruzsol a kályha. {a} félrehív a falhoz, és halkan beszél. „{b} mindenki előtt fel akar olvasni egy panaszt. Az ellen, aki a szenet fizeti. Beszélj vele te.” Egy pillantás a kályhára. „Nem azt mondom, hogy igazságos. Azt kérdezem, miből fűtünk, ha elapad a pénz. Van válaszod? Mert nekem nincs.”"
+      },
+      "after": {
+        "fr": "La salle commune est enfin chaude. Près du poêle, quelqu'un tend les mains, tandis qu'un autre a retiré ses chaussures pour faire sécher ses chaussettes. L'odeur du charbon couvre presque celle de la soupe.\n\n{a} vous fait signe de venir contre le mur.\n\n« Regarde-les. Il y a trois jours, on se gelait ici. »\n\nUn bruit de chaise traînée traverse la pièce. {a} attend qu'il s'éloigne.\n\n« {b} veut lire une plainte ce soir. Devant tout le monde. Contre la personne qui paie le charbon. »\n\nVous regardez le poêle.\n\n« Je sais. Ça ne rend pas la plainte fausse. Mais s'il arrête de payer, qu'est-ce qu'on fait ? On remet nos manteaux pour dormir ? »\n\n{a} baisse encore la voix.\n\n« Tu pourrais parler à {b} avant. Pas pour menacer. Juste... essayer d'éviter que tout explose ce soir. »",
+        "en": "The common room is warm at last. Someone holds their hands toward the stove; someone else has taken off their shoes to dry their socks. The smell of coal nearly covers the smell of soup.\n\n{a} beckons you over to the wall.\n\n“Look at them. Three days ago we were freezing in here.”\n\nA chair scrapes across the floor. {a} waits until the noise fades.\n\n“{b} wants to read a complaint tonight. In front of everyone. Against the person paying for the coal.”\n\nYou look toward the stove.\n\n“I know. That doesn't make the complaint false. But if the money stops, then what? Back to sleeping in our coats?”\n\n{a} lowers their voice even further.\n\n“Could you talk to {b} first? Not threaten anyone. Just... see if we can get through tonight without everything blowing up.”",
+        "es": "La sala común por fin está caliente. Alguien acerca las manos a la estufa; otra persona se ha quitado los zapatos para secarse los calcetines. El olor a carbón casi tapa el de la sopa.\n\n{a} te hace una seña para que te acerques a la pared.\n\n«Míralos. Hace tres días nos congelábamos aquí».\n\nUna silla chirría sobre el suelo. {a} espera a que se calle el ruido.\n\n«{b} quiere leer una queja esta noche. Delante de todos. Contra quien paga el carbón».\n\nMiras la estufa.\n\n«Ya lo sé. Eso no significa que la queja sea falsa. Pero si deja de pagar, ¿qué hacemos? ¿Volvemos a dormir con el abrigo puesto?»\n\n{a} baja aún más la voz.\n\n«¿Podrías hablar primero con {b}? No para amenazar. Solo... para ver si pasamos la noche sin que todo estalle».",
+        "hu": "A közös helyiség végre meleg. Valaki a kályha felé tartja a kezét, másvalaki levette a cipőjét, hogy megszárítsa a zokniját. A szén szaga majdnem elnyomja a leves illatát.\n\n{a} magához int a fal mellé.\n\n„Nézd őket. Három napja még itt fagyoskodtunk.”\n\nEgy szék csikorog a padlón. {a} megvárja, amíg elhallgat.\n\n„{b} ma este fel akar olvasni egy panaszt. Mindenki előtt. Az ellen, aki fizeti a szenet.”\n\nA kályhára nézel.\n\n„Tudom. Ettől még lehet jogos a panasz. De ha elapad a pénz, akkor mi lesz? Megint kabátban alszunk?”\n\n{a} még halkabban folytatja.\n\n„Beszélnél előbb {b}-vel? Nem fenyegetni kell. Csak... próbáljuk meg úgy átvészelni az estét, hogy ne robbanjon minden.”"
+      }
+    },
+    {
+      "source": "build/narratives/07-power.txt",
+      "line": 23,
+      "story": "price_of_silence",
+      "scene": "opening",
+      "choice": "hear",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} pince les lèvres. Ce n'est pas la réponse espérée, mais vous repartez avec un nom et une heure.",
+        "en": "{a} presses their lips together. It isn't the hoped-for answer, but you leave with a name and a time.",
+        "es": "{a} aprieta los labios. No es la respuesta que esperaba, pero te vas con un nombre y una hora.",
+        "hu": "{a} összeszorítja a száját. Nem ezt a választ remélte, de egy névvel és egy időponttal távozol."
+      },
+      "after": {
+        "fr": "« Je peux aller écouter, oui. Mais je ne promets pas de faire taire qui que ce soit. »\n\n{a} pince les lèvres.\n\n« Ce n'est pas ce que je t'ai demandé... Bon. D'accord. Écoute au moins. »\n\nVous repartez avec un nom et une heure de rendez-vous. Derrière vous, quelqu'un rapproche sa chaise du poêle.",
+        "en": "“I'll go and listen. But I'm not promising to silence anyone.”\n\n{a} presses their lips together.\n\n“That's not what I asked... All right. Fine. At least hear them out.”\n\nYou leave with a name and a time to meet. Behind you, someone drags a chair closer to the stove.",
+        "es": "«Puedo ir a escuchar. Pero no prometo hacer callar a nadie».\n\n{a} aprieta los labios.\n\n«No es lo que te pedía... Bueno, está bien. Al menos escucha».\n\nTe marchas con un nombre y una hora para veros. A tu espalda, alguien acerca una silla a la estufa.",
+        "hu": "„Elmegyek meghallgatni. De azt nem ígérem, hogy bárkit elhallgattatok.”\n\n{a} összeszorítja az ajkát.\n\n„Nem ezt kértem... Jó. Rendben. Legalább hallgasd meg.”\n\nEgy névvel és egy időponttal indulsz tovább. Mögötted valaki közelebb húzza a székét a kályhához."
+      }
+    },
+    {
+      "source": "build/narratives/07-power.txt",
+      "line": 26,
+      "story": "price_of_silence",
+      "scene": "opening",
+      "choice": "promise",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} se détend aussitôt. « Je savais que je pouvais compter sur toi. » Vous n'avez pas encore entendu la plainte.",
+        "en": "{a} relaxes at once. “I knew I could count on you.” You haven't heard the complaint yet.",
+        "es": "{a} se relaja de inmediato. «Sabía que podía contar contigo». Aún no has oído la queja.",
+        "hu": "{a} rögtön megkönnyebbül. „Tudtam, hogy számíthatok rád.” A panaszt még nem hallottad."
+      },
+      "after": {
+        "fr": "Vous promettez que la plainte ne troublera pas la salle ce soir.\n\n{a} laisse échapper un souffle.\n\n« Merci. Je savais que je pouvais compter sur toi. »\n\nOn vous propose un bol de soupe en passant. Vous le refusez : vous n'avez pas encore parlé à {b}, ni même lu la plainte.",
+        "en": "You promise the complaint won't disturb the room tonight.\n\n{a} lets out a breath.\n\n“Thank you. I knew I could count on you.”\n\nSomeone offers you a bowl of soup as you pass. You turn it down: you still haven't spoken to {b}, or even read the complaint.",
+        "es": "Prometes que la queja no alterará la sala esta noche.\n\n{a} suelta el aire.\n\n«Gracias. Sabía que podía contar contigo».\n\nAl pasar, alguien te ofrece un cuenco de sopa. Lo rechazas: todavía no has hablado con {b}, ni siquiera has leído la queja.",
+        "hu": "Megígéred, hogy a panasz ma este nem zavarja meg a termet.\n\n{a} nagy levegőt fúj ki.\n\n„Köszönöm. Tudtam, hogy számíthatok rád.”\n\nValaki egy tál levest kínál, amikor elmész mellette. Nem kéred: még nem beszéltél {b}-vel, és a panaszt sem olvastad."
+      }
+    },
+    {
+      "source": "build/narratives/07-power.txt",
+      "line": 29,
+      "story": "price_of_silence",
+      "scene": "opening",
+      "choice": "refuse",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} n'insiste pas. Quand vous passez la porte, la même conversation reprend à voix basse, avec quelqu'un d'autre.",
+        "en": "{a} doesn't push. As you go out the door, the same conversation starts again in a low voice, with someone else.",
+        "es": "{a} no insiste. Cuando cruzas la puerta, la misma conversación vuelve a empezar en voz baja, con otra persona.",
+        "hu": "{a} nem erősködik. Ahogy kilépsz az ajtón, ugyanaz a beszélgetés kezdődik újra suttogva, valaki mással."
+      },
+      "after": {
+        "fr": "« Non. Je ne vais pas porter ce message. »\n\n{a} vous regarde un instant, puis hoche la tête.\n\n« D'accord. Je demanderai à quelqu'un d'autre. »\n\nPrès du poêle, deux personnes parlent déjà de la plainte en chuchotant. Vous sortez. La salle est chaude ; la discussion ne fait que commencer.",
+        "en": "“No. I'm not carrying that message.”\n\n{a} looks at you for a moment and nods.\n\n“All right. I'll ask someone else.”\n\nBy the stove, two people are already whispering about the complaint. You leave. The room is warm; the argument has barely begun.",
+        "es": "«No. No voy a llevar ese mensaje».\n\n{a} te mira un momento y asiente.\n\n«De acuerdo. Se lo pediré a otra persona».\n\nJunto a la estufa, dos personas ya cuchichean sobre la queja. Sales. La sala está caliente; la discusión acaba de empezar.",
+        "hu": "„Nem. Ezt az üzenetet nem viszem el.”\n\n{a} egy pillanatig néz, aztán bólint.\n\n„Rendben. Megkérek valaki mást.”\n\nA kályha mellett ketten már a panaszról suttognak. Kimész. A szoba meleg, a vita még csak most kezdődik."
+      }
+    },
+    {
+      "source": "build/narratives/07-power.txt",
+      "line": 32,
+      "story": "price_of_silence",
+      "scene": "complaint",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{b} relit une feuille pliée en quatre près de l'entrée, les lèvres qui bougent. Pas de grand discours dessus : les dates de six journées de travail jamais payées. Un regard vers vous, méfiant d'abord. « Qu'on me dise au moins que ma paie a acheté leur charbon. J'aimerais savoir à qui je fais des cadeaux. »",
+        "en": "{b} is rereading a sheet folded in four near the entrance, lips moving. No grand speech on it: just the dates of six working days never paid. A wary look your way at first. “At least tell me my wages bought their coal. I'd like to know who I'm giving presents to.”",
+        "es": "{b} relee una hoja doblada en cuatro junto a la entrada, moviendo los labios. Nada de grandes discursos: las fechas de seis jornadas de trabajo nunca pagadas. Primero una mirada desconfiada hacia ti. «Que al menos me digan que mi sueldo compró su carbón. Me gustaría saber a quién le hago regalos».",
+        "hu": "{b} a bejárat mellett egy négyrét hajtott lapot olvas újra, mozog a szája. Nincs rajta nagy beszéd: csak hat soha ki nem fizetett munkanap dátuma. Először gyanakvó pillantás feléd. „Legalább mondják meg, hogy a béremből vették a szenüket. Tudni szeretném, kinek osztogatok ajándékot.”"
+      },
+      "after": {
+        "fr": "{b} se tient près de l'entrée, essayant d'aplatir sur son genou une feuille pliée en quatre. Ce n'est pas un grand discours : six dates, chacune suivie du nombre d'heures travaillées.\n\n« Tu viens pour me faire changer d'avis ? »\n\nAvant que vous répondiez, {b} tape du doigt sur la feuille.\n\n« Six jours. Pas un après-midi oublié. Six jours qu'on ne m'a pas payés. »\n\nDes rires montent de la salle, puis la porte du poêle claque.\n\n« On me dit qu'au moins on a chaud. Très bien. Alors qu'on me dise en face qu'ils ont acheté le charbon avec ma paie. J'aimerais savoir ce que j'ai donné. »\n\n{b} lève enfin les yeux vers vous.\n\n« Alors ? Tu ferais quoi, toi, avec ça ? »",
+        "en": "{b} is by the entrance, trying to flatten a sheet of paper against one knee. It isn't a speech. It's six dates, each with the number of hours worked beside it.\n\n“Have you come to talk me out of it?”\n\nBefore you can answer, {b} taps the page.\n\n“Six days. Not one forgotten afternoon. Six days they never paid me for.”\n\nLaughter comes from the room, followed by the clang of the stove door.\n\n“They say at least we're warm now. Fine. Then let them tell me to my face they bought the coal with my wages. I'd like to know what I've been donating.”\n\nAt last {b} looks up at you.\n\n“So? What do you think I should do with this?”",
+        "es": "{b} está junto a la entrada, intentando alisar una hoja doblada en cuatro contra la rodilla. No es un discurso. Son seis fechas, cada una con sus horas de trabajo.\n\n«¿Vienes a convencerme de que no lo haga?»\n\nAntes de que puedas responder, {b} golpea el papel con un dedo.\n\n«Seis días. No una tarde olvidada. Seis días que no me han pagado».\n\nDesde la sala llegan unas risas y el golpe de la puerta de la estufa.\n\n«Dicen que al menos ahora tenemos calor. Muy bien. Pues que me digan a la cara que compraron el carbón con mi sueldo. Así sabré qué he estado donando».\n\nPor fin {b} te mira.\n\n«Entonces, ¿qué crees que debería hacer con esto?»",
+        "hu": "{b} az ajtó mellett áll, és egy négyrét hajtott papírt próbál kisimítani a térdén. Nem ünnepélyes beszéd van rajta, hanem hat dátum, mindegyik mellé felírva a ledolgozott órák száma.\n\n„Azért jöttél, hogy lebeszélj?”\n\nMielőtt válaszolhatnál, {b} a lapra bök.\n\n„Hat nap. Nem egy elfelejtett délután. Hat nap, amit nem fizettek ki.”\n\nA szobából nevetés hallatszik, majd valaki hangosan becsukja a kályha ajtaját.\n\n„Azt mondják, legalább melegünk van. Jó. De akkor mondják a szemembe, hogy a fizetésemből vették a szenet. Legalább tudnám, mit adományoztam.”\n\n{b} végre feléd fordul.\n\n„Na? Mit szeretnél, mit csináljak ezzel?”"
+      }
+    },
+    {
+      "source": "build/narratives/07-power.txt",
+      "line": 35,
+      "story": "price_of_silence",
+      "scene": "complaint",
+      "choice": "support",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Vous accompagnez {b} dans la salle. La plainte tient en moins d'une minute : six dates, lues sans trembler. {a} l'entend avec tout le monde. Le donateur, lui, devra répondre de ces dates.",
+        "en": "You walk {b} into the hall. The complaint takes under a minute: six dates, read without a tremor. {a} hears it with everyone else. The donor will have to answer for those dates.",
+        "es": "Acompañas a {b} a la sala. La queja dura menos de un minuto: seis fechas, leídas sin temblar. {a} la oye con todos los demás. El donante tendrá que responder por esas fechas.",
+        "hu": "Bekíséred a terembe, és {b} felolvassa a panaszt. Egy percig sem tart: hat dátum, remegés nélkül. {a} mindenki mással együtt hallja. Az adományozónak felelnie kell ezekért a dátumokért."
+      },
+      "after": {
+        "fr": "Vous accompagnez {b} dans la salle et restez près de la porte.\n\n« J'ai juste des dates à lire », annonce {b}.\n\nSix dates. Six nombres d'heures. Personne n'interrompt, mais quelques visages se tournent vers le poêle. {a} ne regarde pas la feuille.\n\nQuand {b} a fini, un long silence suit.\n\n« Bon », dit quelqu'un. « Et maintenant ? »\n\nLa question reste dans la pièce, avec la chaleur et l'odeur de charbon. Le donateur devra répondre des heures impayées.",
+        "en": "You walk into the room with {b} and stay near the door.\n\n“I only have some dates to read,” {b} says.\n\nSix dates. Six figures for hours worked. No one interrupts, but several people look toward the stove. {a} doesn't look at the paper.\n\nWhen {b} finishes, silence lingers.\n\n“Well,” someone says. “Now what?”\n\nThe question stays in the room with the warmth and the smell of coal. The donor will have to answer for the unpaid hours.",
+        "es": "Entras en la sala con {b} y te quedas junto a la puerta.\n\n«Solo tengo unas fechas que leer», anuncia {b}.\n\nSeis fechas. Seis cifras de horas trabajadas. Nadie interrumpe, pero varias miradas se dirigen a la estufa. {a} no mira el papel.\n\nCuando {b} termina, se hace un silencio largo.\n\n«Bueno», dice alguien. «¿Y ahora qué?»\n\nLa pregunta queda flotando en la sala, entre el calor y el olor a carbón. Quien hizo la donación tendrá que responder por las horas impagadas.",
+        "hu": "{b} mellett lépsz be a terembe, és az ajtónál maradsz.\n\n„Csak pár dátumot szeretnék felolvasni” – mondja {b}.\n\nHat dátum. Hat szám a ledolgozott órákról. Senki nem szakítja félbe, de többen a kályhára pillantanak. {a} nem néz a papírra.\n\nAmikor {b} végez, hosszú csend marad utána.\n\n„Jó” – szólal meg valaki. „És most?”\n\nA kérdés ott marad a melegben és a szénszagban. Az adományozónak felelnie kell a ki nem fizetett órákért."
+      }
+    },
+    {
+      "source": "build/narratives/07-power.txt",
+      "line": 38,
+      "story": "price_of_silence",
+      "scene": "complaint",
+      "choice": "buy",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{b} prend l'argent, puis annonce devant {a} que la plainte attendra. « Mais mes dates, je les garde. »",
+        "en": "{b} takes the money, then tells {a} the complaint will wait. “I'm keeping my dates.”",
+        "es": "{b} toma el dinero y anuncia ante {a} que la queja esperará. «Las fechas me las quedo».",
+        "hu": "{b} elveszi a pénzt, majd {a} előtt kijelenti, hogy várhat a panasz. „A dátumokat megtartom.”"
+      },
+      "after": {
+        "fr": "Vous posez six jetons près de la feuille.\n\n{b} les regarde longtemps avant de les prendre.\n\n« Ce n'est pas un cadeau, hein. C'est ce qu'on me doit. »\n\n« Je sais. »\n\n{b} compte les pièces, plie le papier et le remet dans sa poche.\n\nDevant {a}, la plainte est reportée. « Pour aujourd'hui », précise {b}. « Les dates, je les garde. »\n\nLa salle reste chaude. La dette, elle, n'est toujours pas réglée par la personne qui l'a créée.",
+        "en": "You put six tokens beside the paper.\n\n{b} looks at them for a long time before picking them up.\n\n“It's not a gift, you know. It's money I'm owed.”\n\n“I know.”\n\n{b} counts the pieces, folds the paper and puts it back in a pocket.\n\nIn front of {a}, the complaint is postponed. “For today,” {b} adds. “I'm keeping the dates.”\n\nThe room stays warm. The person responsible for the debt still hasn't paid it.",
+        "es": "Dejas seis fichas junto al papel.\n\n{b} las observa un buen rato antes de recogerlas.\n\n«No es un regalo, ¿eh? Es dinero que me deben».\n\n«Lo sé».\n\n{b} cuenta las fichas, dobla la hoja y la guarda en el bolsillo.\n\nDelante de {a}, aplaza la queja. «Por hoy», aclara {b}. «Las fechas me las quedo».\n\nLa sala sigue caliente. Quien creó la deuda todavía no ha pagado nada.",
+        "hu": "Hat zsetont teszel a papír mellé.\n\n{b} sokáig nézi őket, mielőtt felveszi.\n\n„Ez nem ajándék. Ezzel tartoznak nekem.”\n\n„Tudom.”\n\n{b} megszámolja a zsetonokat, összehajtja a papírt, és zsebre teszi.\n\n{a} előtt elhalasztja a panaszt. „Mára” – teszi hozzá {b}. „A dátumokat megtartom.”\n\nA terem meleg marad. Aki az adósságot felhalmozta, továbbra sem fizetett."
+      }
+    },
+    {
+      "source": "build/narratives/07-power.txt",
+      "line": 41,
+      "story": "price_of_silence",
+      "scene": "complaint",
+      "choice": "pressure",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "« Alors mon don est obligatoire. » {b} retourne dans la salle sans lire la feuille. Vous confirmez à {a} que la plainte n'aura pas lieu aujourd'hui.",
+        "en": "“Then my donation is compulsory.” {b} returns without reading the sheet. You tell {a} there will be no complaint today.",
+        "es": "«Entonces mi donativo es obligatorio». {b} vuelve sin leer la hoja. Confirmas a {a} que hoy no habrá queja.",
+        "hu": "„Akkor kötelező adományt adok.” {b} felolvasás nélkül tér vissza. Közlöd {a} felé, hogy ma nem lesz panasz."
+      },
+      "after": {
+        "fr": "Vous insistez sur les lits occupés, le froid et le charbon qui pourrait manquer demain.\n\n{b} vous laisse parler. Puis la feuille se replie lentement.\n\n« Donc je dois travailler gratis pour qu'on puisse dormir ici ? »\n\nVous ne répondez pas tout de suite.\n\n« Très bien. Aujourd'hui je la lis pas. Mais n'appelez plus ça un don. »\n\n{b} rentre dans la salle sans sortir le papier. Vous annoncez à {a} que la plainte n'aura pas lieu ce soir. Vous évitez de raconter le reste.",
+        "en": "You talk about the occupied beds, the cold and the coal that might run out tomorrow.\n\n{b} lets you finish. Then the paper is slowly folded away.\n\n“So I work for free so everyone gets to sleep in here?”\n\nYou don't answer at once.\n\n“Fine. I won't read it today. But stop calling it a donation.”\n\n{b} enters the room without taking out the paper. You tell {a} there will be no complaint tonight. You leave out the rest.",
+        "es": "Hablas de las camas ocupadas, del frío y del carbón que podría faltar mañana.\n\n{b} te deja terminar. Después dobla lentamente la hoja.\n\n«¿O sea que tengo que trabajar gratis para que todos podamos dormir aquí?»\n\nNo respondes enseguida.\n\n«Vale. Hoy no la leo. Pero dejad de llamarlo donación».\n\n{b} entra en la sala sin sacar el papel. Le dices a {a} que esta noche no habrá queja. Del resto no hablas.",
+        "hu": "Az elfoglalt ágyakról, a hidegről és a holnapra elfogyó szénről beszélsz.\n\n{b} végighallgat. Aztán lassan összehajtja a papírt.\n\n„Tehát ingyen dolgozzak, hogy itt aludhasson mindenki?”\n\nNem felelsz azonnal.\n\n„Jó. Ma nem olvasom fel. De ne hívjátok többé adománynak.”\n\n{b} a papír nélkül lép be a terembe. Közlöd {a}-val, hogy ma este nem lesz panasz. A többit nem mondod el."
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 110,
+      "story": "mycelium_offcuts",
+      "scene": "opening",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "Les grandes plaques de mycélium sèchent sur leurs cadres, et l'odeur de cave colle aux vêtements. {a} vous voit regarder et ne s'arrête pas pour autant : deux chutes épaisses glissent sous le tas des rebuts. « Trop petites pour le bon de commande. Assez grandes pour une porte. Tu ne diras rien, hein ? » Pour les faire sortir, il faudrait un sourire au guichet, ou une explication.",
+        "en": "Large mycelium sheets dry on their frames, and the cellar smell clings to your clothes. {a} sees you watching and carries on anyway: two thick offcuts slide under the waste pile. “Too small for the order. Big enough for a door. You won't say anything, will you?” Getting them out would take a smile at the counter, or an explanation.",
+        "es": "Las grandes placas de micelio se secan en sus bastidores y el olor a sótano se pega a la ropa. {a} ve que miras y sigue igual: dos recortes gruesos se deslizan bajo el montón de desechos. «Pequeños para el pedido. Grandes para una puerta. No dirás nada, ¿verdad?». Sacarlos costaría una sonrisa en la ventanilla, o una explicación.",
+        "hu": "Nagy micéliumlapok száradnak a kereteken, a pinceszag beleívódik a ruhába. {a} észreveszi, hogy figyelsz, de nem áll meg: két vastag darab csúszik a hulladékkupac alá. „A rendeléshez kicsi. Ajtóhoz elég nagy. Ugye nem szólsz senkinek?” Kivinni egy mosolyba kerülne az ablaknál, vagy egy magyarázatba."
+      },
+      "after": {
+        "fr": "Aux séchoirs, les grandes plaques de mycélium sont suspendues à des cadres de bois. L'air est humide, avec cette odeur de cave qui reste sur les vêtements longtemps après le travail.\n\n{a} détache une plaque et en vérifie le bord avec une règle ébréchée.\n\n« Trop court. Encore. »\n\nDeux chutes épaisses glissent sous la table au lieu de rejoindre le tas des rebuts. Vous les regardez.\n\n« Quoi ? C'est pas assez grand pour la commande. Mais pour boucher le bas d'une porte, c'est parfait. Tu sais combien de gens dorment avec un chiffon sous le battant ? »\n\nAu fond de la pièce, quelqu'un appelle pour faire signer les bons de sortie.\n\n{a} abaisse la voix.\n\n« Si je demande l'autorisation, ça va rester là jusqu'à la saison prochaine. Alors... On fait quoi de ces deux morceaux ? »",
+        "en": "At the drying racks, broad sheets of mycelium hang from wooden frames. The air is damp, and the cellar smell clings to your clothes long after you leave.\n\n{a} takes down a sheet and measures its edge with a chipped ruler.\n\n“Too short. Again.”\n\nTwo thick offcuts slide beneath the table instead of joining the scrap pile. You look at them.\n\n“What? They're too small for the order. But they're perfect for sealing the bottom of a door. Do you know how many people sleep with a rag stuffed under the gap?”\n\nSomeone at the back calls for the outgoing slips to be signed.\n\n{a} lowers their voice.\n\n“If I ask permission, these'll sit here till next season. So... what are we doing with the two pieces?”",
+        "es": "En los secaderos, grandes planchas de micelio cuelgan de bastidores de madera. El aire está húmedo y el olor a sótano se pega a la ropa mucho después del trabajo.\n\n{a} descuelga una plancha y mide el borde con una regla mellada.\n\n«Demasiado corta. Otra vez».\n\nDos recortes gruesos acaban bajo la mesa, en vez de ir al montón de restos. Los miras.\n\n«¿Qué? Son pequeños para el pedido, sí. Pero perfectos para tapar el hueco bajo una puerta. ¿Sabes cuánta gente duerme con un trapo metido debajo?»\n\nDesde el fondo llaman para firmar los albaranes de salida.\n\n{a} baja la voz.\n\n«Si pido permiso, esto se queda aquí hasta la temporada que viene. Así que... ¿qué hacemos con las dos piezas?»",
+        "hu": "A szárítóknál széles micéliumlapok lógnak fakereteken. Nyirkos a levegő, a pince szaga még munka után is sokáig beleragad a ruhába.\n\n{a} leemel egy lapot, és csorba vonalzóval megméri a szélét.\n\n„Megint túl rövid.”\n\nKét vastag leeső darabot a selejt helyett az asztal alá csúsztat. Rájuk nézel.\n\n„Mi van? A megrendeléshez kicsik. De egy ajtó alját pont be lehet velük tömni. Tudod, hányan alszanak egy ronggyal az ajtó alatt?”\n\nA terem végéből kiabálnak, hogy alá kell írni a kiszállítási papírokat.\n\n{a} lehalkítja a hangját.\n\n„Ha engedélyt kérek, jövő évadig itt porosodnak. Szóval... mit csináljunk a két darabbal?”"
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 113,
+      "story": "mycelium_offcuts",
+      "scene": "opening",
+      "choice": "permit",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Les plaques partent avec un bon en règle. {a} le plie en quatre. « Au prochain tri, quelqu'un risque de mesurer les rebuts au doigt près. Fais gaffe. »",
+        "en": "The sheets leave with proper paperwork. {a} folds the slip in four. “Next sorting, someone might measure the waste to the finger's width. Watch yourself.”",
+        "es": "Las placas salen con un vale en regla. {a} lo dobla en cuatro. «En la próxima clasificación puede que alguien mida los desechos al dedo. Ojo».",
+        "hu": "Szabályos papírral indulnak a lapok. {a} négyrét hajtja a cetlit. „A következő válogatásnál lehet, hogy valaki ujjnyi pontossággal méri majd a hulladékot. Vigyázz.”"
+      },
+      "after": {
+        "fr": "« On peut les noter comme chutes à donner, non ? »\n\n{a} vous regarde, puis soupire.\n\n« On peut essayer. Va chercher le bon. »\n\nVous passez une demi-heure entre le guichet et les séchoirs. Le papier revient enfin avec un cachet. {a} plie soigneusement l'autorisation.\n\n« Bon. Cette fois, ça sort sans qu'on se cache. Mais je te parie qu'au prochain tri, ils mesureront les rebuts au doigt près. »",
+        "en": "“Couldn't we put them down as scrap to be donated?”\n\n{a} looks at you, then sighs.\n\n“We can try. Go get the form.”\n\nYou spend half an hour between the counter and the drying racks. Eventually the paper comes back stamped. {a} folds the authorization carefully.\n\n“Right. This time we don't have to sneak anything out. Bet you next time they'll measure the scraps to the last finger's width.”",
+        "es": "«¿Y si los anotamos como restos para donar?»\n\n{a} te mira y suspira.\n\n«Podemos intentarlo. Ve a por el formulario».\n\nPasas media hora entre la ventanilla y los secaderos. Al final vuelve el papel sellado. {a} dobla el permiso con cuidado.\n\n«Bien. Esta vez sale todo sin escondernos. Pero apuesto a que, en el próximo recuento, van a medir los recortes al milímetro».",
+        "hu": "„Nem lehetne adományozható selejtként beírni?”\n\n{a} rád néz, aztán sóhajt.\n\n„Megpróbálhatjuk. Hozd a nyomtatványt.”\n\nFél órát járkálsz a pult és a szárítók között. Végül a papír pecséttel jön vissza. {a} gondosan összehajtja az engedélyt.\n\n„Jó. Most legalább nem kell lopva kivinni. Fogadok, a következő válogatásnál már ujjal mérik a hulladékot is.”"
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 116,
+      "story": "mycelium_offcuts",
+      "scene": "opening",
+      "choice": "smuggle",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} les glisse dans une livraison autorisée, entre deux plaques en règle. Deux portes ne laisseront plus passer la cendre. À l'inventaire, il manquera deux pièces.",
+        "en": "{a} slips them into an authorised delivery, between two sheets that are above board. Two doors will stop letting the ash in. At stocktaking, two pieces will be missing.",
+        "es": "{a} las mete en una entrega autorizada, entre dos placas en regla. Dos puertas dejarán de colar ceniza. En el inventario faltarán dos piezas.",
+        "hu": "{a} becsúsztatja őket egy engedélyezett szállítmányba, két szabályos lap közé. Két ajtón nem jön be többé a hamu. A leltárnál két darab hiányozni fog."
+      },
+      "after": {
+        "fr": "Vous surveillez le passage pendant que {a} glisse les deux chutes entre des plaques qui ont déjà leur bon de sortie.\n\n« Attends. Pas si haut, ça va se voir. »\n\nLe chargement quitte les séchoirs sans contrôle supplémentaire. {a} vous donne une petite tape sur l'épaule.\n\n« Deux portes de moins à calfeutrer avec de la vieille toile. »\n\nSur le registre, pourtant, les deux pièces manqueront. Quelqu'un devra expliquer la différence.",
+        "en": "You watch the passage while {a} slips the two offcuts between sheets that already have clearance to leave.\n\n“Wait. Not so high. They'll see them.”\n\nThe load goes out without another check. {a} taps your shoulder.\n\n“Two fewer doors stuffed with old cloth.”\n\nBut the two pieces will be missing from the ledger. Someone will have to explain the difference.",
+        "es": "Vigilas el pasillo mientras {a} esconde los dos recortes entre planchas que ya tienen permiso de salida.\n\n«Espera. No tan arriba, que se ven».\n\nLa carga sale sin otra inspección. {a} te da una palmadita en el hombro.\n\n«Dos puertas menos tapadas con trapos viejos».\n\nPero en el registro faltarán dos piezas. Alguien tendrá que explicar la diferencia.",
+        "hu": "Figyeled a folyosót, amíg {a} a két leeső darabot a már engedélyezett lapok közé csúsztatja.\n\n„Várj. Ne olyan magasra, kilátszik.”\n\nA rakomány újabb ellenőrzés nélkül távozik. {a} megveregeti a vállad.\n\n„Két ajtóval kevesebbet kell régi ronggyal kitömni.”\n\nA nyilvántartásból viszont hiányozni fog a két darab. Valakinek meg kell magyaráznia."
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 119,
+      "story": "mycelium_offcuts",
+      "scene": "opening",
+      "choice": "sell",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Trois jetons pour vous. {a} compte sa part deux fois. « Il y a une porte qui restera nue, je sais. Mais ce soir, je mange. »",
+        "en": "Three tokens for you. {a} counts their own share twice. “There's a door that'll stay bare, I know. But tonight I eat.”",
+        "es": "Tres fichas para ti. {a} cuenta su parte dos veces. «Ya sé que una puerta se quedará desnuda. Pero esta noche como».",
+        "hu": "Három zseton a tiéd. {a} kétszer is megszámolja a saját részét. „Tudom, egy ajtó csupasz marad. De ma este eszem.”"
+      },
+      "after": {
+        "fr": "Un acheteur accepte de prendre les deux chutes. Vous convenez d'un prix derrière les cadres.\n\n{a} compte les jetons, vous en donne trois, puis recompte ce qui reste.\n\n« C'est pas que j'aime vendre ça en douce. Mais ce soir, je mange. »\n\nEn sortant, vous croisez une personne occupée à caler un battant avec un chiffon roulé. Vous ne savez pas si ces chutes lui étaient destinées.",
+        "en": "A buyer agrees to take both offcuts. You settle on a price behind the frames.\n\n{a} counts the tokens, gives you three and counts the rest again.\n\n“It's not that I enjoy selling things on the sly. But tonight I eat.”\n\nOn your way out, you pass someone trying to wedge a door shut with a rolled-up rag. You don't know whether those offcuts were meant for that door.",
+        "es": "Alguien acepta comprar los dos recortes. Acordáis el precio detrás de los bastidores.\n\n{a} cuenta las fichas, te da tres y vuelve a contar las que quedan.\n\n«No es que me guste vender esto a escondidas. Pero esta noche ceno».\n\nAl salir, pasas junto a alguien que intenta tapar el hueco de una puerta con un trapo enrollado. No sabes si esos recortes estaban destinados a esa puerta.",
+        "hu": "Valaki megveszi a két leeső darabot. A keretek mögött egyeztek meg az árban.\n\n{a} megszámolja a zsetonokat, hármat neked ad, aztán újra megszámolja a maradékot.\n\n„Nem mintha szeretném titokban eladni. De ma este legalább eszem.”\n\nKifelé menet valakit látsz, aki összetekert ronggyal próbálja eltömni egy ajtó alját. Nem tudod, eredetileg oda szánták-e a darabokat."
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 122,
+      "story": "mycelium_offcuts",
+      "scene": "opening",
+      "choice": "leave",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Les cadres continuent de goutter. {a} recouvre les chutes avec les rebuts plus petits.",
+        "en": "The frames keep dripping. {a} covers the offcuts with smaller scraps.",
+        "es": "Los bastidores siguen goteando. {a} cubre los recortes con restos menores.",
+        "hu": "Tovább csöpögnek a keretek. {a} kisebb darabokkal takarja le a nagyokat."
+      },
+      "after": {
+        "fr": "« Non. Je ne veux pas être mêlé à ça. »\n\n{a} reprend la règle et la pose sur la plaque suivante.\n\n« D'accord. J'ai rien demandé. »\n\nLes deux chutes disparaissent sous les rebuts plus petits. Vous repartez tandis que {a} recommence à mesurer, sans lever les yeux.",
+        "en": "“No. I don't want a part in it.”\n\n{a} picks up the ruler and lays it across the next sheet.\n\n“All right. Didn't ask you anything.”\n\nThe two offcuts disappear beneath smaller scraps. You leave while {a} starts measuring again without looking up.",
+        "es": "«No. No quiero meterme en esto».\n\n{a} recupera la regla y la coloca sobre la siguiente plancha.\n\n«Vale. Yo no te he pedido nada».\n\nLos dos recortes desaparecen bajo restos más pequeños. Te marchas mientras {a} vuelve a medir sin levantar la vista.",
+        "hu": "„Nem. Ebben nem akarok részt venni.”\n\n{a} felveszi a vonalzót, és a következő lapra teszi.\n\n„Rendben. Nem is kérdeztem semmit.”\n\nA két darab eltűnik a kisebb selejt alatt. Te elmész, {a} pedig fel sem nézve újra mérni kezd."
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 125,
+      "story": "mycelium_offcuts",
+      "scene": "door",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "Une main vous arrête sur le seuil d'un logement. {b} vous a vu discuter de la livraison près des séchoirs à mycélium. Sous le battant, un chiffon bourré laisse encore filer la cendre. « On m'avait promis des chutes. Maintenant, il n'y en a plus. » Toutes ces promesses ne venaient pas de vous, mais c'est vous qu'on a sous la main.",
+        "en": "A hand stops you on the threshold of a home. {b} saw you discussing the delivery by the mycelium drying frames. Under the door, a stuffed rag still lets the ash seep through. “I was promised offcuts. Now there aren't any.” Not all those promises were yours, but you're the one standing here.",
+        "es": "Una mano te detiene en el umbral de una vivienda. {b} te vio hablar de la entrega junto a los secaderos de micelio. Bajo la puerta, un trapo embutido sigue dejando pasar ceniza. «Me prometieron recortes. Ahora no quedan». No todas esas promesas eran tuyas, pero eres tú quien está aquí.",
+        "hu": "Egy kéz megállít egy lakás küszöbén. {b} látta, ahogy a micéliumszárítóknál a szállításról beszéltél. Az ajtó alá tömött rongy mellett még mindig beszivárog a hamu. „Maradékot ígértek. Most meg nincs.” Nem mindet te ígérted, de most te állsz itt."
+      },
+      "after": {
+        "fr": "Une porte s'ouvre à peine sur votre passage. {b} vous appelle depuis l'entrebâillement.\n\n« Hé ! Toi, tu parlais avec les gens des séchoirs l'autre jour, non ? »\n\nSous le battant, un chiffon roulé est noir de cendre. {b} le repousse du pied, sans réussir à le coincer correctement.\n\n« On m'avait promis des chutes de mycélium pour calfeutrer ça. Et maintenant on me dit qu'il n'y en a plus. »\n\nUne rafale soulève un bord du chiffon.\n\n« Bon, je sais bien que c'est pas toi qui répares toutes les portes du quartier. Mais tu sais quelque chose, ou pas ? »\n\n{b} vous laisse une place sur le seuil, pas plus.",
+        "en": "A door opens just a crack as you pass. {b} calls from inside.\n\n“Hey! You were talking to the people at the drying racks the other day, weren't you?”\n\nA rolled-up rag beneath the door is black with ash. {b} nudges it with a foot but can't wedge it in place.\n\n“They promised me mycelium scraps to seal this gap. Now they say there's none left.”\n\nA draft lifts one end of the cloth.\n\n“Look, I know you're not responsible for every door in the district. But do you know anything about it or not?”\n\n{b} leaves you just enough room on the threshold.",
+        "es": "Una puerta se entreabre al pasar. {b} te llama desde dentro.\n\n«¡Eh! Tú hablabas con los de los secaderos el otro día, ¿no?»\n\nBajo la puerta hay un trapo enrollado, negro de ceniza. {b} lo empuja con el pie, pero no consigue encajarlo bien.\n\n«Me habían prometido recortes de micelio para tapar el hueco. Y ahora dicen que no queda nada».\n\nUna corriente levanta una punta del trapo.\n\n«Mira, ya sé que no te toca arreglar todas las puertas del barrio. Pero ¿sabes algo de esto o no?»\n\n{b} te deja un hueco en el umbral, nada más.",
+        "hu": "Ahogy elhaladsz, résnyire nyílik egy ajtó. {b} bentről szól utánad.\n\n„Hé! Te beszéltél a szárítósokkal a múltkor, nem?”\n\nAz ajtó alá tömött rongy fekete a hamutól. {b} lábbal igazgatja, de nem tudja rendesen beszorítani.\n\n„Megígérték, hogy kapok micéliumhulladékot a réshez. Most meg azt mondják, nincs több.”\n\nEgy huzat megemeli a rongy végét.\n\n„Nézd, tudom, hogy nem te felelsz a negyed minden ajtajáért. De tudsz erről valamit, vagy sem?”\n\n{b} épp annyi helyet hagy a küszöbön, hogy elférj."
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 128,
+      "story": "mycelium_offcuts",
+      "scene": "door",
+      "choice": "repair",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Le chiffon tient enfin, coincé par une latte. {b} passe la main devant la fente. « C'est pas une porte neuve. » Mais l'air passe moins.",
+        "en": "The rag finally holds, wedged in with a slat. {b} runs a hand along the gap. “It's not a new door.” But less air gets through.",
+        "es": "El trapo por fin aguanta, sujeto con un listón. {b} pasa la mano por la rendija. «No es una puerta nueva». Pero entra menos aire.",
+        "hu": "A rongy végre tart, egy léc szorítja oda. {b} végighúzza a kezét a résen. „Ez nem új ajtó.” De kevesebb levegő jön be."
+      },
+      "after": {
+        "fr": "Vous trouvez une latte qui traîne contre le mur et aidez {b} à la coincer contre le chiffon.\n\n« Plus haut. Non, attends, là ça force. »\n\nVous reprenez l'ajustement jusqu'à ce que la porte ferme sans frotter.\n\n{b} passe la main devant la fente.\n\n« C'est pas du luxe, hein. Mais on sent moins l'air. Merci. »\n\nUne demi-heure plus tard, le battant tient. La question des chutes promises, elle, n'est pas réglée.",
+        "en": "You find a strip of wood leaning against the wall and help {b} wedge it against the rag.\n\n“Higher. No, wait, that's too tight.”\n\nYou adjust it until the door closes without scraping.\n\n{b} holds a hand near the gap.\n\n“It's nothing fancy, but there's less air coming through. Thanks.”\n\nHalf an hour later, the door holds. The promised offcuts are still unaccounted for.",
+        "es": "Encuentras un listón apoyado contra la pared y ayudas a {b} a encajarlo contra el trapo.\n\n«Más arriba. No, espera, así roza».\n\nLo ajustáis hasta que la puerta cierra sin rascar.\n\n{b} pone la mano junto al hueco.\n\n«No es gran cosa, pero entra menos aire. Gracias».\n\nMedia hora después, la puerta aguanta. Lo de los recortes prometidos sigue sin resolverse.",
+        "hu": "Találsz a fal mellett egy falécet, és segítesz {b}-nek a rongyhoz szorítani.\n\n„Feljebb. Nem, várj, úgy szorul.”\n\nAddig igazítjátok, míg az ajtó súrlódás nélkül záródik.\n\n{b} a réshez tartja a kezét.\n\n„Nem valami szép, de kevesebb levegő jön be. Kösz.”\n\nFél óra múlva tart az ajtó. Az ígért leeső darabok ügye viszont továbbra sem tisztázott."
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 131,
+      "story": "mycelium_offcuts",
+      "scene": "door",
+      "choice": "explain",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{b} écoute jusqu'au bout, sans rien vous pardonner pour autant. « Bon. Au moins, je sais à qui ne plus rien demander. »",
+        "en": "{b} hears you out without forgiving you anything. “Right. At least I know who not to ask again.”",
+        "es": "{b} te escucha hasta el final, sin perdonarte nada. «Bueno. Al menos sé a quién no volver a pedirle nada».",
+        "hu": "{b} végighallgat, de semmit sem bocsát meg. „Jó. Legalább tudom, kitől ne kérjek többet.”"
+      },
+      "after": {
+        "fr": "Vous racontez à {b} ce que vous avez vu aux séchoirs, sans oublier ce que vous avez fait vous-même.\n\n{b} écoute, les doigts encore posés sur le chiffon.\n\n« D'accord. Au moins, maintenant je comprends pourquoi personne n'a rien à me donner. »\n\nUn silence.\n\n« C'est pas pareil que d'avoir une porte qui ferme. Mais merci de l'avoir dit. »\n\n{b} repousse le chiffon du pied et rentre.",
+        "en": "You tell {b} what you saw at the drying racks, including your own part in it.\n\n{b} listens with a hand still resting on the rag.\n\n“Right. At least now I know why nobody has anything for me.”\n\nA silence.\n\n“It's not the same as having a door that closes. But thanks for telling me.”\n\n{b} kicks the rag back into place and goes inside.",
+        "es": "Le cuentas a {b} lo que viste en los secaderos, sin ocultar tu propia participación.\n\n{b} escucha con los dedos aún sobre el trapo.\n\n«Vale. Al menos ahora entiendo por qué nadie tiene nada para darme».\n\nUn silencio.\n\n«No es lo mismo que tener una puerta que cierre bien. Pero gracias por decirlo».\n\n{b} vuelve a empujar el trapo con el pie y entra.",
+        "hu": "Elmondod {b}-nek, mit láttál a szárítóknál, a saját szerepedet sem kihagyva.\n\n{b} úgy hallgat, hogy a keze még a rongyon pihen.\n\n„Jó. Legalább most már értem, miért nincs senkinek semmi, amit adhatna.”\n\nCsend következik.\n\n„Attól még nem záródik az ajtó. De köszönöm, hogy elmondtad.”\n\n{b} lábbal visszatolja a rongyot, és bemegy."
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 134,
+      "story": "mycelium_offcuts",
+      "scene": "door",
+      "choice": "dismiss",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{b} renfonce le chiffon sous la porte du bout du pied et vous la ferme au nez.",
+        "en": "{b} shoves the rag back under the door with one foot and shuts it in your face.",
+        "es": "{b} vuelve a meter el trapo bajo la puerta con el pie y te la cierra en las narices.",
+        "hu": "{b} lábbal visszagyűri a rongyot az ajtó alá, és becsukja az orrod előtt."
+      },
+      "after": {
+        "fr": "« Je n'ai pas à réparer ta porte », répondez-vous.\n\n{b} garde une main sur le battant.\n\n« J'ai pas dit ça. Je t'ai demandé si tu savais quelque chose. »\n\nVous ne répondez pas. {b} renfonce le chiffon avec le pied et referme la porte. Elle coince une seconde avant de céder.",
+        "en": "“I'm not responsible for fixing your door,” you say.\n\n{b} keeps a hand on the door.\n\n“I didn't say you were. I asked whether you knew something.”\n\nYou don't answer. {b} kicks the rag into the gap and shuts the door. It sticks for a moment before giving way.",
+        "es": "«No me toca arreglarte la puerta», respondes.\n\n{b} mantiene una mano sobre el batiente.\n\n«Yo no he dicho eso. Te he preguntado si sabías algo».\n\nNo contestas. {b} encaja el trapo con el pie y cierra la puerta. Se atasca un segundo antes de ceder.",
+        "hu": "„Nem az én dolgom megjavítani az ajtódat” – mondod.\n\n{b} még az ajtón tartja a kezét.\n\n„Nem is azt mondtam. Azt kérdeztem, tudsz-e valamit.”\n\nNem felelsz. {b} berúgja a rongyot a résbe, és becsukja az ajtót. Egy pillanatra megszorul, aztán enged."
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 137,
+      "story": "mycelium_offcuts",
+      "scene": "stock",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{a} a installé près des séchoirs une caisse marquée « petites réparations ». Deux noms griffonnés dessus, six autres sur un carton à côté. « Si on continue au jugé, ce sera toujours les copains d'abord. »",
+        "en": "{a} has set up a box marked “small repairs” by the drying frames. Two names scrawled on it, six more on a scrap of card beside it. “If we keep going by feel, it'll always be our friends first.”",
+        "es": "{a} ha puesto junto a los secaderos una caja marcada «arreglos pequeños». Dos nombres garabateados encima y otros seis en un cartón al lado. «Si seguimos a ojo, siempre irán primero los amigos».",
+        "hu": "{a} „kis javítások” feliratú ládát tett a szárítók mellé. Két név van ráfirkálva, hat másik egy kartonon mellette. „Ha továbbra is érzésre megy, mindig a haverok kapják elsőnek.”"
+      },
+      "after": {
+        "fr": "Près des séchoirs, {a} a installé une caisse neuve. Sur le côté, à la craie : « Petites réparations ». Deux noms sont écrits dessus, six autres sur un carton à côté.\n\n« Regarde-moi ça. Huit personnes avant le petit déjeuner. »\n\n{a} tape sur la caisse vide.\n\n« J'ai dit qu'on garderait ici les prochaines chutes. On ferait une liste. Sauf que... »\n\nUn doigt s'arrête sur un nom.\n\n« Avec cette personne, j'ai failli me battre l'année dernière. Alors je suis censé lui donner le premier morceau parce que son nom est arrivé avant les autres ? »\n\n{a} rit, mais ne raye pas le nom. La caisse est encore vide.",
+        "en": "Beside the drying racks, {a} has set out a new crate. “Small repairs” is written on the side in chalk. There are two names on it and six more on a card beside it.\n\n“Look at that. Eight people by breakfast.”\n\n{a} knocks on the empty crate.\n\n“I said we'd save the next offcuts here. Keep a queue. Only...”\n\nA finger lands on one of the names.\n\n“I nearly got into a fight with this one last year. Am I really supposed to give them the first piece just because they got here first?”\n\n{a} laughs, but doesn't cross out the name. The crate is still empty.",
+        "es": "Junto a los secaderos, {a} ha colocado una caja nueva. En un lado pone, con tiza: «Reparaciones pequeñas». Hay dos nombres escritos y otros seis en un cartón al lado.\n\n«Mira eso. Ocho personas antes del desayuno».\n\n{a} golpea la caja vacía.\n\n«Dije que guardaríamos aquí los próximos recortes. Haríamos una lista. Solo que...»\n\nUn dedo se posa sobre uno de los nombres.\n\n«Con esta persona casi me pegué el año pasado. ¿De verdad tengo que darle la primera pieza solo porque llegó antes?»\n\n{a} se ríe, pero no tacha el nombre. La caja sigue vacía.",
+        "hu": "A szárítók mellett {a} egy új ládát állított fel. Az oldalára krétával ezt írta: „Apró javítások”. Két név van rajta, mellette egy kartonon még hat.\n\n„Na, ezt nézd. Reggelre már nyolcan jelentkeztek.”\n\n{a} megkopogtatja az üres ládát.\n\n„Azt mondtam, a következő leeső darabokat itt gyűjtjük. Mindenki sorba áll. Csak hát...”\n\nRábök az egyik névre.\n\n„Ezzel az emberrel tavaly majdnem összeverekedtem. Most tényleg neki adjam az első darabot, ha az övé a legkorábbi név?”\n\n{a} elneveti magát, de nem húzza át a nevet. A láda egyelőre üres."
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 140,
+      "story": "mycelium_offcuts",
+      "scene": "stock",
+      "choice": "queue",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} grimace devant un nom, puis le laisse à sa place. La prochaine chute n'est pas encore sèche.",
+        "en": "{a} grimaces at one name, then leaves it in place. The next offcut is not dry yet.",
+        "es": "{a} hace una mueca ante un nombre, pero lo deja donde está. El próximo recorte aún no se ha secado.",
+        "hu": "{a} egy névnél fintorog, aztán a helyén hagyja. A következő maradék még meg sem száradt."
+      },
+      "after": {
+        "fr": "« Oui. Tu as dit dans l'ordre. Alors dans l'ordre. »\n\n{a} grimace.\n\n« Tu me facilites pas la vie. »\n\nVous inscrivez les dates à côté des noms. {a} regarde encore celui qui l'ennuie, mais ne le déplace pas.\n\n« Bon. Au moins je saurai où me cacher quand il viendra réclamer la première chute. »\n\nLa caisse attend. La prochaine plaque n'est pas encore sèche.",
+        "en": "“Yes. You said first come, first served. So stick to it.”\n\n{a} grimaces.\n\n“You're not making my life easy.”\n\nYou write dates beside the names. {a} looks again at the troublesome one but leaves it where it is.\n\n“Right. At least I'll know where to hide when they come for that first piece.”\n\nThe crate waits. The next sheet isn't dry yet.",
+        "es": "«Sí. Dijiste por orden. Pues por orden».\n\n{a} hace una mueca.\n\n«No me lo pones fácil».\n\nAnotas las fechas junto a los nombres. {a} vuelve a mirar el que le molesta, pero no lo mueve.\n\n«Bueno. Al menos sabré dónde esconderme cuando venga a pedir el primer recorte».\n\nLa caja espera. La próxima plancha aún no está seca.",
+        "hu": "„Igen. Azt mondtad, érkezési sorrendben. Akkor úgy legyen.”\n\n{a} grimaszol.\n\n„Nem könnyíted meg az életem.”\n\nDátumokat írsz a nevek mellé. {a} újra a kellemetlen névre néz, de a helyén hagyja.\n\n„Jó. Legalább tudni fogom, hová bújjak, amikor eljön az első darabjáért.”\n\nA láda vár. A következő lap még nem száradt meg."
+      }
+    },
+    {
+      "source": "build/narratives/08-community.txt",
+      "line": 143,
+      "story": "mycelium_offcuts",
+      "scene": "stock",
+      "choice": "circle",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "« Au moins, on sait à qui ça sert. » {a} rapproche la caisse de son établi. « Toi, maintenant, t'es des nôtres. »",
+        "en": "“At least we know who it's for.” {a} pulls the box closer to the bench. “You're one of us now.”",
+        "es": "«Al menos sabemos a quién sirve». {a} acerca la caja a su banco. «Tú ya eres de los nuestros».",
+        "hu": "„Legalább tudjuk, kinek jut.” {a} közelebb húzza a ládát a padjához. „Te most már közénk tartozol.”"
+      },
+      "after": {
+        "fr": "« On pourrait commencer par ceux qui travaillent ici. Au moins, on sait à quoi ça sert. »\n\n{a} pousse la caisse plus près de son établi.\n\n« Voilà. Enfin quelqu'un qui comprend. »\n\nDeux noms passent en tête de liste. Les six autres ne disparaissent pas : ils se retrouvent juste plus bas.\n\n{a} vous offre une place près du cadre pour vous montrer comment choisir les bonnes chutes. Dans le quartier, d'autres continueront à attendre.",
+        "en": "“We could start with people who work here. At least we know where the scraps are going.”\n\n{a} drags the crate closer to the workbench.\n\n“Exactly. Someone understands.”\n\nTwo names move to the top of the list. The other six aren't erased; they just move further down.\n\n{a} makes room by the frame to show you how to pick good offcuts. Elsewhere in the district, people will keep waiting.",
+        "es": "«Podríamos empezar por los que trabajan aquí. Por lo menos sabemos a dónde van los recortes».\n\n{a} acerca la caja a su banco.\n\n«Eso es. Por fin alguien que lo entiende».\n\nDos nombres pasan al principio de la lista. Los otros seis no desaparecen; solo bajan unos puestos.\n\n{a} te hace sitio junto al bastidor para enseñarte a escoger los recortes buenos. En otras partes del barrio seguirán esperando.",
+        "hu": "„Kezdhetnénk az itteniekkel. Legalább tudjuk, hova kerülnek a darabok.”\n\n{a} közelebb húzza a ládát a munkaasztalhoz.\n\n„Na végre. Valaki érti.”\n\nKét név a lista elejére kerül. A másik hatot nem húzzák ki, csak lejjebb csúsznak.\n\n{a} helyet csinál a keret mellett, hogy megmutassa, melyik leeső darab jó. A negyed más részein közben tovább várnak."
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 85,
+      "story": "missing_bell",
+      "scene": "opening",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "Pendant l'essai d'alerte, la corde remue mais la cloche répond à peine. {a} regarde en haut, bouche entrouverte. « Une Ronde éclate dehors, ça attire les Crocheuses, et nous, on agite du fil. »",
+        "en": "During the alarm drill, the rope moves but the bell barely answers. {a} stares upwards, mouth half open. “A Ronde bursts out there, it draws the Crocheuses in, and we're waving a bit of string.”",
+        "es": "Durante el simulacro de alarma, la cuerda se mueve pero la campana apenas responde. {a} mira hacia arriba, con la boca entreabierta. «Estalla una Ronde ahí fuera, eso atrae a las Crocheuses, y nosotros agitando un hilo».",
+        "hu": "A riadópróba alatt a kötél mozog, de a harang alig felel. {a} felfelé néz, félig nyitott szájjal. „Kint felrobban egy Ronde, odavonzza a Crocheuse-öket, mi meg itt egy madzagot rángatunk.”"
+      },
+      "after": {
+        "fr": "La cour est pleine pour l'essai d'alerte. Deux gardes attendent près des portes ; un groupe d'habitants s'est arrêté pour regarder.\n\n{a} donne le signal. Là-haut, la corde se tend. La cloche bouge, mais ne produit qu'un bruit sourd, presque ridicule.\n\n« Encore », ordonne {a}.\n\nCette fois, on entend surtout la corde grincer.\n\nUn des gardes lance : « À ce compte-là, on ferait mieux de taper sur une casserole ! »\n\nPersonne ne rit longtemps. {a} lève les yeux vers le mécanisme.\n\n« Si une Ronde éclate dehors et attire les Crocheuses, c'est avec ça qu'on doit prévenir les quartiers. »\n\nUn silence, puis {a} se tourne vers vous.\n\n« Bon. On cherche une pièce de rechange, ou on cherche qui a laissé la cloche dans cet état ? »",
+        "en": "The courtyard is crowded for the alarm drill. Two guards wait by the gates, and a few residents have stopped to watch.\n\n{a} gives the signal. High above, the rope tightens. The bell swings but produces only a dull, almost comical thud.\n\n“Again,” says {a}.\n\nThis time you mostly hear the rope creak.\n\nOne guard calls out, “At this rate we'd do better banging a cooking pot!”\n\nNo one laughs for long. {a} looks up at the mechanism.\n\n“If a Ronde bursts outside and draws the Crocheuses, this is what we're supposed to use to warn the districts.”\n\nA silence. Then {a} turns to you.\n\n“Right. Do we look for a replacement part, or for whoever let the bell get like this?”",
+        "es": "El patio está lleno para la prueba de alarma. Dos guardias esperan junto a las puertas y algunos vecinos se han parado a mirar.\n\n{a} da la señal. Arriba, la cuerda se tensa. La campana se mueve, pero solo produce un golpe sordo, casi ridículo.\n\n«Otra vez», ordena {a}.\n\nEsta vez se oye sobre todo el chirrido de la cuerda.\n\nUn guardia suelta: «¡A este paso, mejor golpeamos una olla!».\n\nNadie se ríe mucho. {a} mira el mecanismo.\n\n«Si una Ronde estalla fuera y atrae a las Crocheuses, con esto tenemos que avisar a los barrios».\n\nUn silencio. Después {a} se vuelve hacia ti.\n\n«Bien. ¿Buscamos una pieza de repuesto o buscamos a quien ha dejado la campana así?»",
+        "hu": "Az udvar megtelt a riadópróbára. Két őr áll a kapunál, néhány lakó is megállt nézni.\n\n{a} jelt ad. Fent megfeszül a kötél. A harang megmozdul, de csak tompa, már-már nevetséges puffanás hallatszik.\n\n„Még egyszer” – mondja {a}.\n\nMost főleg a kötél nyikorgását hallani.\n\nAz egyik őr odaszól: „Ennyi erővel egy fazekat is üthetnénk!”\n\nA nevetés hamar elhal. {a} felnéz a szerkezetre.\n\n„Ha odakint felrobban egy Ronde, és odavonzza a Crocheuse-öket, ezzel kellene riasztanunk a negyedeket.”\n\nCsend, aztán {a} feléd fordul.\n\n„Jó. Alkatrészt keresünk, vagy azt, aki idáig hagyta romlani a harangot?”"
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 88,
+      "story": "missing_bell",
+      "scene": "opening",
+      "choice": "repair",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} met en place un relais de voix provisoire et vous laisse porter la pièce usée à la forge.",
+        "en": "{a} arranges a temporary voice relay and lets you take the worn part to the forge.",
+        "es": "{a} organiza avisos de voz provisionales y te deja llevar la pieza gastada a la fragua.",
+        "hu": "{a} átmeneti kiáltóláncot szervez, te pedig elviheted az elhasznált alkatrészt a műhelybe."
+      },
+      "after": {
+        "fr": "« D'abord, il faut que les gens puissent entendre quelque chose », dites-vous.\n\n{a} hoche la tête et appelle deux gardes.\n\n« Vous deux, aux postes. Si on crie ici, vous reprenez le signal jusqu'aux portes. On recommence jusqu'à ce que ça marche. »\n\nPuis {a} vous tend la petite pièce usée, retirée du mécanisme.\n\n« Porte ça à la forge. Et essaie de revenir avant le prochain essai. »",
+        "en": "“First, people need to be able to hear something,” you say.\n\n{a} nods and calls over two guards.\n\n“You two, to the posts. If we shout here, pass it on to the gates. We'll keep trying until it works.”\n\nThen {a} hands you the worn part removed from the mechanism.\n\n“Take this to the forge. Try to be back before the next drill.”",
+        "es": "«Lo primero es que la gente pueda oír algo», dices.\n\n{a} asiente y llama a dos guardias.\n\n«Vosotros, a los puestos. Si gritamos aquí, transmitís la señal hasta las puertas. Repetiremos hasta que funcione».\n\nLuego {a} te entrega la pieza gastada que han quitado del mecanismo.\n\n«Llévala a la forja. Intenta volver antes de la próxima prueba».",
+        "hu": "„Először is hallaniuk kell valamit az embereknek” – mondod.\n\n{a} bólint, és két őrt hív oda.\n\n„Ti ketten, az állomásokra. Ha innen kiáltunk, adjátok tovább a kapuig. Addig gyakoroljuk, amíg működik.”\n\nAztán {a} a kezedbe adja a szerkezetből kivett elkopott alkatrészt.\n\n„Vidd el a kovácsműhelybe. Próbálj visszaérni a következő próbáig.”"
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 91,
+      "story": "missing_bell",
+      "scene": "opening",
+      "choice": "blame",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} vous donne le dernier nom sur le carnet d'entretien. Il est plus lisible que les demandes de pièces refusées en dessous.",
+        "en": "{a} gives you the last name in the maintenance book. It is clearer than the rejected parts requests underneath.",
+        "es": "{a} te da el último nombre del mantenimiento. Se lee mejor que las solicitudes de piezas rechazadas debajo.",
+        "hu": "{a} megadja a karbantartási könyv utolsó nevét. Jobban olvasható, mint alatta az elutasított alkatrészkérések."
+      },
+      "after": {
+        "fr": "« Qui s'occupait de l'entretien ? » demandez-vous.\n\n{a} vous tend un carnet aux coins graisseux.\n\n« Le dernier nom est là. À toi de voir. »\n\nLe nom est bien lisible. Un peu plus bas, trois demandes de pièces portent toutes la même mention : « refusé ».\n\n{a} regarde par-dessus votre épaule.\n\n« Ça aussi, il faudra peut-être l'expliquer. »",
+        "en": "“Who was in charge of maintenance?” you ask.\n\n{a} hands you a greasy, dog-eared notebook.\n\n“Last name's there. See what you make of it.”\n\nThe name is clear enough. Underneath, three requests for parts all carry the same word: “denied.”\n\n{a} looks over your shoulder.\n\n“We may have to explain that too.”",
+        "es": "«¿Quién se ocupaba del mantenimiento?», preguntas.\n\n{a} te entrega una libreta grasienta y doblada en las esquinas.\n\n«Ahí tienes el último nombre. Tú verás».\n\nEl nombre se lee perfectamente. Debajo, tres solicitudes de piezas llevan la misma palabra: «denegada».\n\n{a} mira por encima de tu hombro.\n\n«Puede que eso también haya que explicarlo».",
+        "hu": "„Ki felelt a karbantartásért?” – kérdezed.\n\n{a} egy zsíros, szamárfüles füzetet ad a kezedbe.\n\n„Az utolsó név ott van. Nézd meg.”\n\nA név jól olvasható. Alatta három alkatrészigénylésen ugyanaz a szó: „elutasítva”.\n\n{a} a vállad fölött nézi.\n\n„Lehet, hogy ezt is meg kell majd magyarázni.”"
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 94,
+      "story": "missing_bell",
+      "scene": "opening",
+      "choice": "leave",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Les ordres passent de bouche en bouche. À l'autre bout de la cour, vous entendez déjà une consigne différente. Personne n'a l'air de s'en rendre compte.",
+        "en": "Orders pass from mouth to mouth. At the far end of the yard you hear a different instruction already. Nobody seems to notice.",
+        "es": "Las órdenes pasan de boca en boca. Al otro extremo del patio ya oyes una instrucción distinta. Nadie parece darse cuenta.",
+        "hu": "Szájról szájra adják a parancsot. Az udvar túlsó végén már más utasítást hallasz. Mintha senkinek sem tűnne fel."
+      },
+      "after": {
+        "fr": "Vous laissez les gardes s'organiser sans vous.\n\n« Toi, tu reprends le cri à l'angle ! » lance {a}.\n\nLe premier message traverse la cour. Au bout, un garde répond avec d'autres mots. Quelqu'un fait répéter, puis tout le monde recommence plus fort.\n\nL'alerte fonctionne à moitié, et personne n'en est vraiment sûr. Vous quittez la cour tandis qu'ils essaient encore.",
+        "en": "You leave the guards to organize the alarm on their own.\n\n“You take the shout at the corner!” {a} calls.\n\nThe first message crosses the courtyard. At the far end, a guard answers with different words. Someone asks them to repeat it, and everyone starts shouting louder.\n\nThe warning half works, and no one is quite sure. You leave while they're still trying.",
+        "es": "Dejas que los guardias organicen la alarma sin ti.\n\n«¡Tú repites el aviso en la esquina!», grita {a}.\n\nEl primer mensaje cruza el patio. Al fondo, un guardia responde con otras palabras. Alguien pide que lo repitan y todos vuelven a gritar más fuerte.\n\nLa alarma funciona a medias y nadie está seguro de nada. Sales del patio mientras siguen intentándolo.",
+        "hu": "Hagyod, hogy az őrök nélküled szervezzék meg a riadót.\n\n„Te a sarkon add tovább a kiáltást!” – szól {a}.\n\nAz első üzenet átér az udvaron. A túlsó végén egy őr már más szavakkal ismétli. Valaki visszakérdez, aztán mindenki még hangosabban kezd kiabálni.\n\nA riasztás félig működik, de ebben sem biztos senki. Elindulsz, miközben még mindig próbálkoznak."
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 97,
+      "story": "missing_bell",
+      "scene": "keeper",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{c} vous attend avec trois bons non honorés. « J'ai graissé. J'ai resserré. Je ne sais pas faire pousser du métal. » Une coupure fraîche barre la paume : le dernier essai.",
+        "en": "{c} is waiting for you with three unfilled requisitions. “I greased it. I tightened it. I can't make metal grow.” A fresh cut runs across the palm: the last attempt.",
+        "es": "{c} te espera con tres vales sin atender. «Engrasé. Apreté. No sé hacer crecer metal». Un corte reciente cruza la palma: el último intento.",
+        "hu": "{c} három teljesítetlen utalvánnyal vár. „Megzsíroztam. Meghúztam. Fémet nem tudok növeszteni.” Friss vágás szeli át a tenyerét: az utolsó próbálkozás."
+      },
+      "after": {
+        "fr": "{c} étale sur la table trois anciennes demandes de pièces. Toutes portent le même cachet : « refusé ».\n\n« Regarde les dates. La première fois, j'ai dit que c'était usé. Après, que c'était dangereux. La troisième fois, j'ai juste demandé que quelqu'un vienne voir. »\n\n{c} ouvre la main. Une entaille récente traverse la paume.\n\n« Je me suis fait ça au dernier essai. J'ai essayé de tenir la pièce à la main. »\n\nLa main se referme.\n\n« Qu'ils écrivent que j'ai pas entretenu la cloche, si ça leur chante. J'ai graissé. J'ai resserré tout ce que j'ai pu. Mais du métal neuf, je sais pas en faire pousser. »",
+        "en": "{c} lays three old requests for parts across the table. All three bear the same stamp: “denied.”\n\n“Look at the dates. First I said it was worn. Then I said it was dangerous. The third time I just asked someone to come and look.”\n\n{c} opens a palm. There's a fresh cut across it.\n\n“From the last drill. Tried to hold the thing in place by hand.”\n\nThe hand closes again.\n\n“They can write that I didn't maintain it. I greased it. Tightened what I could. I can't make new metal grow out of old.”",
+        "es": "{c} extiende sobre la mesa tres solicitudes antiguas de piezas. Las tres llevan el mismo sello: «denegada».\n\n«Mira las fechas. Primero dije que estaba gastada. Luego, que era peligrosa. La tercera vez solo pedí que viniera alguien a mirarla».\n\n{c} abre la mano. Una herida reciente le cruza la palma.\n\n«Me la hice en la última prueba. Intenté sujetar la pieza con la mano».\n\nVuelve a cerrar los dedos.\n\n«Pueden escribir que no hice el mantenimiento. La engrasé. Apreté todo lo que pude. Lo que no puedo es hacer crecer metal nuevo».",
+        "hu": "{c} három régi alkatrészigénylést terít az asztalra. Mindhármon ugyanaz a pecsét: „elutasítva”.\n\n„Nézd a dátumokat. Először azt írtam, kopott. Aztán, hogy veszélyes. Harmadszorra már csak azt kértem, jöjjön ki valaki megnézni.”\n\n{c} kinyitja a tenyerét. Friss vágás húzódik rajta.\n\n„A legutóbbi próbán szereztem. Kézzel próbáltam a helyén tartani.”\n\nVisszacsukja az ujjait.\n\n„Leírhatják, hogy nem tartottam karban. Olajoztam. Meghúztam, amit lehetett. De új fémet nem tudok növeszteni.”"
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 100,
+      "story": "missing_bell",
+      "scene": "keeper",
+      "choice": "take",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{c} conserve des copies et vous confie le reste. Ça fait beaucoup plus de papier qu'un simple nom à blâmer.",
+        "en": "{c} keeps copies and hands you the rest. It makes a lot more paper than a single name to blame.",
+        "es": "{c} se queda copias y te confía el resto. Es mucho más papel que un simple nombre al que culpar.",
+        "hu": "{c} megtartja a másolatokat, a többit rád bízza. Ez jóval több papír, mint egyetlen hibáztatható név."
+      },
+      "after": {
+        "fr": "Vous rassemblez les trois demandes et la pièce usée.\n\n« Je fais des copies », dit {c}. « Les originaux, je les garde. On sait jamais. »\n\nVous attendez pendant que {c} recopie les dates sur une feuille tachée. Puis vous prenez la direction de la forge, avec plus de papier que de métal.",
+        "en": "You gather the three requests and the worn part.\n\n“I'll make copies,” says {c}. “I'm keeping the originals. You never know.”\n\nYou wait while {c} copies the dates onto a stained sheet. Then you head for the forge, carrying more paper than metal.",
+        "es": "Recoges las tres solicitudes y la pieza gastada.\n\n«Haré copias», dice {c}. «Los originales me los quedo. Nunca se sabe».\n\nEsperas mientras {c} copia las fechas en una hoja manchada. Luego vas hacia la forja, con más papel que metal.",
+        "hu": "Összeszeded a három igénylést és az elkopott alkatrészt.\n\n„Másolatot készítek” – mondja {c}. „Az eredetik nálam maradnak. Sose lehet tudni.”\n\nMegvárod, amíg {c} átmásolja a dátumokat egy foltos lapra. Aztán a kovácsműhely felé indulsz, több papírral, mint fémmel."
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 103,
+      "story": "missing_bell",
+      "scene": "keeper",
+      "choice": "scapegoat",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Vous portez à {a} un rapport sans les bons refusés. {c} reçoit un blâme. La cloche, elle, n'a toujours pas de pièce neuve.",
+        "en": "You give {a} a report without the rejected orders. {c} receives a reprimand. The bell still lacks a new part.",
+        "es": "Entregas a {a} un informe sin los pedidos rechazados. {c} recibe una reprimenda. La campana sigue sin pieza nueva.",
+        "hu": "{a} az elutasítások nélküli jelentést kapja. {c} megrovást kap. Új alkatrésze továbbra sincs a harangnak."
+      },
+      "after": {
+        "fr": "Vous retenez le nom du responsable de l'entretien, sans mentionner les demandes refusées.\n\nQuand {a} entend votre rapport, il hoche la tête.\n\n« Bon. Au moins, on sait à qui demander des comptes. »\n\n{c} reçoit un blâme. Un garde repart essayer la corde. La cloche produit toujours le même bruit sourd.",
+        "en": "You take down the maintenance worker's name without mentioning the rejected requests.\n\nWhen {a} hears your report, they nod.\n\n“Good. At least we know who to hold responsible.”\n\n{c} gets a reprimand. A guard goes to try the rope again. The bell still makes the same dull thud.",
+        "es": "Te quedas con el nombre de quien llevaba el mantenimiento y no mencionas las solicitudes rechazadas.\n\nAl escuchar tu informe, {a} asiente.\n\n«Bien. Al menos sabemos a quién pedir responsabilidades».\n\n{c} recibe una sanción. Un guardia vuelve a probar la cuerda. La campana sigue sonando con el mismo golpe sordo.",
+        "hu": "Felírod a karbantartó nevét, de a visszautasított igénylésekről nem szólsz.\n\n{a} bólint a jelentésedre.\n\n„Jó. Legalább tudjuk, kit lehet felelősségre vonni.”\n\n{c} megrovást kap. Egy őr újra meghúzza a kötelet. A harang ugyanazt a tompa puffanást adja."
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 106,
+      "story": "missing_bell",
+      "scene": "metal",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{b} peut fabriquer la pièce, mais devra puiser dans la réserve des outils. « Je prends là, les outils attendent. Je prends rien, la cloche attend. Tu préfères qu'on me crie dessus pour quoi ? »",
+        "en": "{b} can make the part, but would have to use the metal reserved for tools. \"I use that, the tools wait. I don't, the bell waits. Which one would you rather I got shouted at for?\"",
+        "es": "{b} puede fabricar la pieza con el metal reservado para herramientas. «Si lo uso, las herramientas esperan. Si no, espera la campana. ¿Por cuál prefieres que me griten?»",
+        "hu": "{b} el tudja készíteni az alkatrészt a szerszámoknak félretett fémből. „Ha elveszem, a szerszámok várnak. Ha nem, a harang. Melyik miatt ordítsanak velem?”"
+      },
+      "after": {
+        "fr": "À la forge, {b} tourne la pièce abîmée dans la lumière du foyer.\n\n« Ça, je peux le refaire. Donne-moi juste le métal. »\n\n{b} repose la pièce à côté d'un lot d'outils qui attendent d'être réparés.\n\n« Ah, sauf que le métal, il est là. Et il est déjà prévu pour autre chose. »\n\nUn marteau tombe sur l'enclume derrière vous. {b} attend que le bruit cesse.\n\n« Si je prends dans la réserve, les outils restent en plan. Si je touche pas à la réserve, la cloche reste muette. Dis-moi juste pour quoi tu préfères qu'on me hurle dessus. »",
+        "en": "At the forge, {b} turns the damaged part in the glow of the fire.\n\n“I can make another one. Just give me the metal.”\n\n{b} sets it beside a pile of tools waiting to be repaired.\n\n“Except the metal's already spoken for. It's over there.”\n\nA hammer hits the anvil behind you. {b} waits for the noise to die down.\n\n“If I take it from the reserve, those tools wait. If I leave it alone, the bell stays silent. Just tell me which one you'd rather have people shouting at me about.”",
+        "es": "En la forja, {b} gira la pieza dañada a la luz del fuego.\n\n«Puedo hacer otra. Solo necesito metal».\n\n{b} la deja junto a un montón de herramientas pendientes de reparar.\n\n«Solo que el metal ya está reservado. Para eso de ahí».\n\nUn martillo golpea el yunque a tu espalda. {b} espera a que pase el ruido.\n\n«Si cojo de la reserva, las herramientas esperan. Si no la toco, la campana sigue muda. Dime por qué prefieres que me griten».",
+        "hu": "A kovácsműhelyben {b} a tűz fényében forgatja a sérült alkatrészt.\n\n„Meg tudom csinálni. Csak adj hozzá fémet.”\n\n{b} leteszi egy javításra váró szerszámkupac mellé.\n\n„Csakhogy a fém már másra van félretéve. Ott van.”\n\nMögötted kalapács csattan az üllőn. {b} megvárja, amíg elül a zaj.\n\n„Ha a tartalékból veszek, a szerszámok várnak. Ha nem, a harang marad néma. Csak mondd meg, melyik miatt ordítsanak velem.”"
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 109,
+      "story": "missing_bell",
+      "scene": "metal",
+      "choice": "bell",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{b} inscrit le transfert. Les outils attendront ; la pièce d'alarme passe en premier sur l'établi.",
+        "en": "{b} records the transfer. Tools wait; the alarm part goes first on the bench.",
+        "es": "{b} anota el traslado. Las herramientas esperarán; la alarma va primero al banco.",
+        "hu": "{b} feljegyzi az átcsoportosítást. A szerszámok várnak; a riasztó alkatrésze kerül először a padra."
+      },
+      "after": {
+        "fr": "« La cloche d'abord. »\n\n{b} prend une grande inspiration, puis ouvre le registre des réserves.\n\n« Bon. Je l'écris, alors. Qu'on ne dise pas que le métal s'est volatilisé. »\n\nLa pièce d'alarme passe en premier sur l'établi. Les outils attendront. Dans quatre jours, on viendra sûrement demander pourquoi ils ne sont toujours pas prêts.",
+        "en": "“The bell comes first.”\n\n{b} draws a breath and opens the reserve ledger.\n\n“All right. I'll write it down. I don't want anyone saying the metal vanished.”\n\nThe alarm part goes onto the bench first. The tools will wait. In four days someone will probably ask why they still aren't ready.",
+        "es": "«Primero la campana».\n\n{b} respira hondo y abre el libro de reservas.\n\n«Bueno. Lo apunto. No quiero que digan que el metal se esfumó».\n\nLa pieza de alarma va primero al banco. Las herramientas esperarán. En cuatro días seguramente vendrá alguien a preguntar por qué siguen sin estar listas.",
+        "hu": "„Előbb a harang.”\n\n{b} nagy levegőt vesz, és kinyitja a tartalékok könyvét.\n\n„Jó. Beírom, nehogy azt mondják, eltűnt a fém.”\n\nA riasztó alkatrésze kerül először a munkaasztalra. A szerszámok várnak. Négy nap múlva biztos megkérdezik majd, miért nincsenek készen."
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 112,
+      "story": "missing_bell",
+      "scene": "metal",
+      "choice": "relay",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Les pièces restent aux outils. Vous allez dire aux gardes qu'il faudra quelqu'un au poste en permanence, jusqu'à la pièce neuve.",
+        "en": "The parts stay with the tools. You go and tell the guards they'll need someone at the post at all times until the new part arrives.",
+        "es": "Las piezas se quedan para las herramientas. Vas a decir a los guardias que hará falta alguien en el puesto en todo momento, hasta que llegue la pieza nueva.",
+        "hu": "Az alkatrészek a szerszámoknál maradnak. Elmondod az őröknek, hogy az új alkatrészig folyamatosan kell valaki az őrhelyen."
+      },
+      "after": {
+        "fr": "Vous décidez de ne pas toucher à la réserve des outils.\n\n{b} remet la pièce usée dans votre main.\n\n« Alors il faut des gens aux relais. Tout le temps. Pas seulement quand le garde a envie de courir. »\n\nVous retournez annoncer la décision. La cloche attendra une pièce neuve ; jusqu'à ce jour, l'alerte reposera sur des voix et sur ceux qui accepteront de rester à leur poste.",
+        "en": "You decide not to draw from the tool reserve.\n\n{b} places the worn part back in your hand.\n\n“Then you need people at the relay posts. All the time. Not just when a guard feels like running.”\n\nYou go back with the decision. The bell will have to wait for a new part; until then, the warning depends on voices and on people willing to stay at their posts.",
+        "es": "Decides no tocar la reserva de herramientas.\n\n{b} te devuelve la pieza gastada.\n\n«Entonces hace falta gente en los puestos de relevo. Todo el tiempo. No solo cuando a un guardia le apetezca correr».\n\nVuelves a comunicar la decisión. La campana tendrá que esperar una pieza nueva; mientras tanto, la alarma dependerá de las voces y de quienes acepten permanecer en sus puestos.",
+        "hu": "Úgy döntesz, a szerszámtartalékhoz nem nyúltok.\n\n{b} visszaadja az elkopott alkatrészt.\n\n„Akkor emberek kellenek a továbbító állomásokra. Mindig. Nem csak amikor az őrnek kedve támad szaladni.”\n\nVisszamész a döntéssel. A harang új alkatrészre vár; addig a riadó a hangokon és azokon múlik, akik hajlandók a helyükön maradni."
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 115,
+      "story": "missing_bell",
+      "scene": "test",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{a} vous fait attendre le prochain essai. La cloche n'est pas réparée ; le premier cri part d'un poste, le second tarde. « Il faut des gens même quand il ne se passe rien. Surtout là. »",
+        "en": "{a} asks you to wait for the next test. The bell is not repaired; a first shout leaves one post, the second is late. “We need people even when nothing happens. Especially then.”",
+        "es": "{a} te hace esperar la prueba. La campana no está reparada; sale el primer grito y tarda el segundo. «Hace falta gente aunque no pase nada. Sobre todo entonces».",
+        "hu": "{a} a következő próbára várat. Nincs megjavítva a harang; az első kiáltás elindul, a második késik. „Akkor is kell ember, ha semmi sem történik. Főleg akkor.”"
+      },
+      "after": {
+        "fr": "Au prochain essai, la cloche ne sonne toujours pas. {a} donne le signal à un garde près du portail.\n\n« Alerte ! À la relève ! »\n\nLe premier cri part correctement. Le second arrive en retard, porté par quelqu'un qui sort en courant d'un couloir.\n\n« Où étais-tu ? »\n\n« Je... J'aidais à charger. On m'avait pas dit qu'il fallait rester ici. »\n\n{a} regarde les postes vides.\n\n« Voilà le problème. Il nous faut des gens même quand il ne se passe rien. Surtout quand il ne se passe rien. »",
+        "en": "At the next drill, the bell is still silent. {a} signals to a guard near the gate.\n\n“Alarm! Pass it on!”\n\nThe first shout goes out properly. The second comes late, carried by someone running from a corridor.\n\n“Where were you?”\n\n“I... I was helping load. Nobody told me I had to stay here.”\n\n{a} looks at the empty posts.\n\n“That's the problem. We need people even when nothing's happening. Especially then.”",
+        "es": "En la siguiente prueba, la campana sigue muda. {a} hace una señal a un guardia junto a la puerta.\n\n«¡Alarma! ¡Transmitid el aviso!»\n\nEl primer grito sale bien. El segundo llega tarde: alguien viene corriendo desde un pasillo.\n\n«¿Dónde estabas?»\n\n«Yo... ayudaba a cargar. Nadie me dijo que tenía que quedarme aquí».\n\n{a} mira los puestos vacíos.\n\n«Ese es el problema. Hace falta gente incluso cuando no pasa nada. Sobre todo entonces».",
+        "hu": "A következő próbán a harang még mindig néma. {a} jelt ad a kapunál álló őrnek.\n\n„Riadó! Adjátok tovább!”\n\nAz első kiáltás rendben továbbmegy. A második késik: valaki futva érkezik a folyosóról.\n\n„Hol voltál?”\n\n„Én... a rakodásnál segítettem. Senki nem mondta, hogy itt kell maradnom.”\n\n{a} az üres állomásokra néz.\n\n„Ez a baj. Akkor is kell ide ember, amikor nem történik semmi. Főleg akkor.”"
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 117,
+      "story": "missing_bell",
+      "scene": "test",
+      "choice": null,
+      "variant": "@variant1",
+      "field": "TEXT",
+      "before": {
+        "fr": "{a} tire la corde. Le premier coup fait sursauter tout le monde ; le deuxième provoque quelques insultes soulagées. « On l'entend. » C'est le seul compliment fait à la réparation.",
+        "en": "{a} pulls the rope. The first strike startles everyone; the second brings relieved swearing. “Audible.” That is the repair's only compliment.",
+        "es": "{a} tira de la cuerda. El primer golpe sobresalta; el segundo provoca insultos de alivio. «Se oye». Es el único elogio al arreglo.",
+        "hu": "{a} meghúzza a kötelet. Az első ütéstől mindenki összerezzen, a másodikat megkönnyebbült káromkodás fogadja. „Hallani.” Ennyi dicséret jut a javításnak."
+      },
+      "after": {
+        "fr": "La cour est de nouveau rassemblée pour l'essai. {a} prend la corde, la regarde un instant, puis tire.\n\nLe premier coup de cloche fait sursauter jusqu'aux gardes. Au deuxième, quelqu'un lâche un juron de soulagement.\n\n« Hé ! Doucement ! On est juste dessous ! »\n\n{a} relâche la corde, écoute la vibration se perdre dans les murs, puis sourit malgré soi.\n\n« Bon. Celle-là, on l'entend. »\n\nÀ l'autre bout de la cour, quelqu'un demande s'il faudra refaire l'exercice. Cette fois, les gardes éclatent de rire.",
+        "en": "The courtyard gathers for another drill. {a} takes the rope, looks at it a moment, then pulls.\n\nThe first peal startles even the guards. At the second, someone lets out a curse of relief.\n\n“Hey! Easy! We're right underneath!”\n\n{a} releases the rope and listens to the sound fade between the walls, then smiles despite themself.\n\n“Right. That one we can hear.”\n\nAt the far end of the courtyard, someone asks whether there'll be another drill. This time the guards laugh.",
+        "es": "El patio vuelve a llenarse para la prueba. {a} toma la cuerda, la mira un momento y tira.\n\nEl primer campanazo sobresalta hasta a los guardias. Con el segundo, alguien suelta una palabrota de alivio.\n\n«¡Eh! ¡Con cuidado! ¡Estamos justo debajo!»\n\n{a} suelta la cuerda y escucha cómo la vibración se pierde entre los muros. Acaba sonriendo sin querer.\n\n«Bueno. Esta sí que se oye».\n\nAl otro extremo del patio, alguien pregunta si habrá que repetir el ejercicio. Esta vez los guardias se ríen.",
+        "hu": "Az udvar újra megtelik a próbára. {a} megfogja a kötelet, egy pillanatig nézi, aztán meghúzza.\n\nAz első harangszó még az őröket is megijeszti. A másodiknál valaki megkönnyebbülten káromkodik.\n\n„Hé! Óvatosan! Pont alatta állunk!”\n\n{a} elengedi a kötelet, hallgatja, ahogy a rezgés elhal a falak között, aztán akarata ellenére elmosolyodik.\n\n„Na. Ezt már hallani.”\n\nAz udvar túlsó végén valaki megkérdezi, lesz-e még próba. Most már az őrök is nevetnek."
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 120,
+      "story": "missing_bell",
+      "scene": "test",
+      "choice": "record",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} vous laisse écrire autre chose que « satisfaisant ». La prochaine relève saura quoi vérifier.",
+        "en": "{a} lets you write more than “satisfactory”. The next shift will know what to check.",
+        "es": "{a} te deja escribir más que «satisfactorio». El próximo relevo sabrá qué revisar.",
+        "hu": "{a} hagyja, hogy a „megfelelő”-nél többet írj. A következő váltás tudni fogja, mit ellenőrizzen."
+      },
+      "after": {
+        "fr": "Vous notez l'heure, les postes occupés et les moments où le signal s'est perdu.\n\n{a} lit par-dessus votre épaule.\n\n« Ah, tu n'as pas mis juste « satisfaisant ». Tant mieux. »\n\nVous ajoutez ce qu'il manque encore : une pièce, ou des gardes qui restent vraiment à leur relais. À la relève suivante, personne ne pourra prétendre ne pas avoir été prévenu.",
+        "en": "You note the time, the staffed posts and the points where the signal got lost.\n\n{a} reads over your shoulder.\n\n“Oh, you didn't just write ‘satisfactory.’ Good.”\n\nYou add what's still missing: a part, or guards who actually remain at their relay posts. At the next shift, no one will be able to claim they weren't told.",
+        "es": "Anotas la hora, los puestos cubiertos y los momentos en que se perdió la señal.\n\n{a} lee por encima de tu hombro.\n\n«Ah, no te has limitado a poner «satisfactorio». Mejor».\n\nAñades lo que todavía falta: una pieza o guardias que permanezcan de verdad en los relevos. En el próximo turno, nadie podrá decir que no se le advirtió.",
+        "hu": "Felírod az időt, melyik állomáson volt ember, és hol veszett el a jelzés.\n\n{a} a vállad fölött olvassa.\n\n„Á, nem csak azt írtad, hogy »megfelelő«. Jó.”\n\nHozzáteszed, mi hiányzik még: egy alkatrész, vagy őrök, akik tényleg a továbbító állomásokon maradnak. A következő váltásnál senki nem mondhatja, hogy nem tudott róla."
+      }
+    },
+    {
+      "source": "build/narratives/09-community.txt",
+      "line": 123,
+      "story": "missing_bell",
+      "scene": "test",
+      "choice": "leave",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "Personne ne vous retient pour un discours. Le service continue.",
+        "en": "Nobody keeps you for a speech. Duty continues.",
+        "es": "Nadie te retiene para un discurso. El servicio sigue.",
+        "hu": "Senki sem tart vissza beszédet hallgatni. Folytatódik a szolgálat."
+      },
+      "after": {
+        "fr": "« Bon, ça suffit pour aujourd'hui », dit {a}.\n\nVous repartez avec les autres. Un garde reste près de la corde ; un autre vérifie qui prend la relève.\n\nDerrière vous, la cour retrouve ses bruits ordinaires. Le prochain vrai signal, lui, ne sera pas un exercice.",
+        "en": "“Right. That's enough for today,” says {a}.\n\nYou leave with the others. One guard remains by the rope; another checks who's taking the next shift.\n\nBehind you, the courtyard returns to its usual noise. The next real alarm won't be a drill.",
+        "es": "«Bueno, basta por hoy», dice {a}.\n\nTe marchas con los demás. Un guardia se queda junto a la cuerda; otro comprueba quién entra de turno.\n\nA tus espaldas, el patio recupera sus ruidos habituales. La próxima alarma de verdad no será un ejercicio.",
+        "hu": "„Jó, mára ennyi” – mondja {a}.\n\nA többiekkel együtt indulsz el. Egy őr a kötél mellett marad, egy másik ellenőrzi, ki váltja.\n\nMögötted az udvar visszatér a megszokott zajokhoz. A következő igazi riadó már nem gyakorlat lesz."
+      }
+    },
+    {
+      "source": "build/narratives/10-community.txt",
+      "line": 50,
+      "story": "ronde_manifest",
+      "scene": "opening",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "Une charrette rentre de la récolte de Rondes avec une place vide. {a} en descend, un manifeste froissé à la main, et vous le tend comme on se débarrasse de quelque chose. Il y est écrit « abandon de poste ». « Quand les Crocheuses ont tiré le fil, on a coupé la corde. Nous. Pas la personne au bout. » Le nom rayé ne vous dit rien. Son solde, lui, attend une signature au bureau.",
+        "en": "A cart comes back from the Ronde harvest with an empty place. {a} climbs down, a crumpled manifest in hand, and holds it out to you like something to be rid of. It says “desertion”. “When the Crocheuses pulled the line, we cut the rope. Us. Not the person on the end.” The crossed-out name means nothing to you. Their pay, though, is waiting for a signature at the office.",
+        "es": "Una carreta vuelve de la cosecha de Rondes con una plaza vacía. {a} baja con un manifiesto arrugado en la mano y te lo tiende como quien se quita algo de encima. Pone «abandono». «Cuando las Crocheuses tiraron del hilo, cortamos la cuerda. Nosotros. No quien estaba al otro extremo». El nombre tachado no te dice nada. Su paga, en cambio, espera una firma en la oficina.",
+        "hu": "Egy szekér üres hellyel tér vissza a Ronde-betakarításról. {a} leszáll róla, kezében egy gyűrött lista, és úgy nyújtja feléd, mintha meg akarna szabadulni tőle. Az áll rajta: „szolgálat elhagyása”. „Amikor a Crocheuse-ök meghúzták a szálat, elvágtuk a kötelet. Mi. Nem a végén lévő ember.” A kihúzott név semmit sem mond neked. A bére viszont aláírásra vár az irodában."
+      },
+      "after": {
+        "fr": "La charrette revient de la récolte de Rondes au pas. Les paniers sont empilés de travers. À l'arrière, une place est restée vide ; personne n'y a posé de charge.\n\n{a} saute à terre avec un papier froissé à la main.\n\n« Tiens. Tu sais lire les écritures du bureau, toi ? »\n\nUne ligne est barrée, puis réécrite : « abandon de poste ».\n\n« C'est pas ce qui s'est passé. Quand les Crocheuses se sont prises dans le fil, on a coupé la corde. C'était nous. La personne était encore au bout. »\n\n{a} avale sa salive. Un autre membre de l'équipe passe en regardant ailleurs.\n\n« Le chef a dit qu'on ne ramènerait personne si on s'arrêtait. Peut-être qu'il avait raison. Mais là... »\n\nUn doigt tapote le mot « abandon ».\n\n« Ils veulent que je signe ça au bureau. Et le logement de la personne attend sa paie. »",
+        "en": "The Ronde-harvest cart comes back at walking pace. Its baskets sit crooked, and there's an empty place at the rear. Nobody has put a load there.\n\n{a} jumps down with a crumpled paper in hand.\n\n“Here. You know how to read office writing, don't you?”\n\nOne line has been crossed out and rewritten: “desertion of post.”\n\n“That's not what happened. When the Crocheuses caught the line, we cut the rope. We did. That person was still on the end of it.”\n\n{a} swallows. Another crew member walks past, looking away.\n\n“The boss said we'd lose everyone if we stopped. Maybe he was right. But this...”\n\nA finger taps the word “desertion.”\n\n“They want me to sign that at the office. And the person's home is waiting for their wages.”",
+        "es": "La carreta vuelve de la cosecha de Rondes a paso lento. Las cestas están torcidas y hay un sitio vacío atrás. Nadie ha puesto allí ninguna carga.\n\n{a} salta al suelo con un papel arrugado en la mano.\n\n«Toma. Tú sabes leer la letra de la oficina, ¿no?»\n\nUna línea está tachada y escrita de nuevo: «abandono del puesto».\n\n«No fue eso lo que pasó. Cuando las Crocheuses agarraron el cabo, cortamos la cuerda. Nosotros. La persona seguía al otro extremo».\n\n{a} traga saliva. Otro miembro del equipo pasa mirando hacia otro lado.\n\n«El jefe dijo que, si parábamos, no volvía nadie. Quizá tenía razón. Pero esto...»\n\nUn dedo golpea la palabra «abandono».\n\n«Quieren que firme esto en la oficina. Y en la vivienda de esa persona están esperando su paga».",
+        "hu": "A Ronde-betakarításról érkező szekér lépésben gördül be. A kosarak ferdén állnak, hátul pedig üresen maradt egy hely. Oda senki sem rakott semmit.\n\n{a} leugrik, gyűrött papírral a kezében.\n\n„Tessék. Te ki tudod olvasni a hivatalnokok írását, nem?”\n\nEgy sort áthúztak, majd újraírtak: „szolgálati hely elhagyása”.\n\n„Nem ez történt. Amikor a Crocheuse-ök beleakadtak a kötélbe, elvágtuk. Mi vágtuk el. Az a valaki még a végén volt.”\n\n{a} nyel egyet. A csapat másik tagja elhalad mellettetek, de félrenéz.\n\n„A vezető azt mondta, ha megállunk, senki sem jut haza. Lehet, hogy igaza volt. De ez...”\n\nUjjával megkocogtatja az „elhagyása” szót.\n\n„Azt akarják, hogy írjam alá az irodában. Az otthoniak meg várják a fizetését.”"
+      }
+    },
+    {
+      "source": "build/narratives/10-community.txt",
+      "line": 53,
+      "story": "ronde_manifest",
+      "scene": "opening",
+      "choice": "record",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} s'arrête au mot « nous ». Vous le laissez sur le papier. La phrase finit par continuer.",
+        "en": "{a} stops at “we”. You leave it on the paper. Eventually the sentence continues.",
+        "es": "{a} se para en «nosotros». Dejas la palabra en el papel. La frase acaba siguiendo.",
+        "hu": "{a} a „mi”-nél megáll. A papíron hagyod. Végül folytatódik a mondat."
+      },
+      "after": {
+        "fr": "Vous vous asseyez sur le bord de la charrette et aidez {a} à reprendre les faits dans l'ordre.\n\n« Le fil s'est tendu... Là, on a crié... Après, on a coupé. »\n\nAu mot « nous », {a} s'arrête.\n\n« Tu crois qu'ils vont nous laisser écrire ça ? »\n\nVous laissez le mot sur la feuille. Le reste vient plus lentement. {a} reprend le papier avec des mains qui ne tremblent presque plus.",
+        "en": "You sit on the edge of the cart and help {a} put the facts in order.\n\n“The line went taut... That's when we shouted... Then we cut it.”\n\nAt the word “we,” {a} stops.\n\n“Do you think they'll let us write that?”\n\nYou leave the word on the page. The rest comes more slowly. {a} takes the paper back with hands that are almost steady.",
+        "es": "Te sientas en el borde de la carreta y ayudas a {a} a poner los hechos en orden.\n\n«El cabo se tensó... Ahí gritamos... Después cortamos».\n\nAl llegar a «nosotros», {a} se detiene.\n\n«¿Crees que nos dejarán escribir eso?»\n\nDejas la palabra en el papel. El resto sale más despacio. {a} recupera la hoja con unas manos que ya casi no tiemblan.",
+        "hu": "Leülsz a szekér szélére, és segítesz {a}-nak sorba tenni a történteket.\n\n„Megfeszült a kötél... Akkor kiabáltunk... Aztán elvágtuk.”\n\nA „mi” szónál {a} megáll.\n\n„Szerinted ezt hagyják leírni?”\n\nRajta hagyod a szót a lapon. A többi lassabban jön. {a} már majdnem biztos kézzel veszi vissza a papírt."
+      }
+    },
+    {
+      "source": "build/narratives/10-community.txt",
+      "line": 56,
+      "story": "ronde_manifest",
+      "scene": "opening",
+      "choice": "cover",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} ne montre aucun soulagement. Le nom rayé reste néanmoins rayé. Vous emportez le manifeste tel quel.",
+        "en": "{a} does not look relieved. The crossed-out name stays crossed out. You take the manifest as it is.",
+        "es": "{a} no parece sentir alivio. El nombre sigue tachado. Te llevas el manifiesto tal cual.",
+        "hu": "{a} nem látszik megkönnyebbültnek. A kihúzott név kihúzva marad. Változtatás nélkül viszed a listát."
+      },
+      "after": {
+        "fr": "« Garde la version du chef », conseillez-vous. « Au moins, l'équipe pourra repartir. »\n\n{a} ne répond pas. Le papier reste longtemps entre deux doigts.\n\n« Ouais. Ils auront besoin de bras demain. »\n\nLa mention « abandon » n'est pas changée. {a} range le manifeste dans une poche sans essayer de le lisser.",
+        "en": "“Keep the boss's version,” you advise. “At least the crew can go out again.”\n\n{a} doesn't answer. The paper stays between two fingers for a long while.\n\n“Yeah. They'll need people tomorrow.”\n\n“Desertion” remains on the form. {a} stuffs the manifest into a pocket without smoothing it.",
+        "es": "«Deja la versión del jefe», aconsejas. «Al menos el equipo podrá volver a salir».\n\n{a} no responde. El papel permanece mucho rato entre dos dedos.\n\n«Sí. Mañana harán falta brazos».\n\nLa palabra «abandono» no cambia. {a} guarda el manifiesto en un bolsillo sin alisarlo.",
+        "hu": "„Hagyd meg a vezető változatát” – tanácsolod. „Legalább a csapat újra kimehet.”\n\n{a} nem felel. Sokáig tartja két ujja között a papírt.\n\n„Igen. Holnap is kell ember.”\n\nAz „elhagyás” szó a lapon marad. {a} kisimítás nélkül zsebre gyűri az ívet."
+      }
+    },
+    {
+      "source": "build/narratives/10-community.txt",
+      "line": 59,
+      "story": "ronde_manifest",
+      "scene": "opening",
+      "choice": "listen",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} garde les papiers. Vous restez un moment près de la charrette. Personne ne revient sur ce qui s'est passé dehors.",
+        "en": "{a} keeps the papers. You stay by the cart for a while. Nobody goes back over what happened outside.",
+        "es": "{a} se queda los papeles. Te quedas un rato junto a la carreta. Nadie vuelve sobre lo que pasó fuera.",
+        "hu": "{a} megtartja az iratokat. Egy darabig a szekér mellett maradsz. Senki sem hozza szóba, mi történt odakint."
+      },
+      "after": {
+        "fr": "Vous dites que vous pouvez écouter, mais que vous ne signerez rien.\n\n{a} hoche la tête. « Je te demande pas de signer. Je voulais juste... »\n\nLa phrase reste en suspens. Un panier glisse de la charrette et l'un des porteurs le rattrape d'un juron.\n\nVous restez encore un moment près de la roue. Puis {a} replie le manifeste : il faudra bien que quelqu'un le porte au bureau.",
+        "en": "You say you'll listen, but you won't sign anything.\n\n{a} nods. “I'm not asking you to sign. I just wanted...”\n\nThe sentence trails off. A basket slips from the cart and a porter catches it with a curse.\n\nYou stay by the wheel a little longer. Then {a} folds the manifest: someone still has to take it to the office.",
+        "es": "Dices que puedes escuchar, pero no firmarás nada.\n\n{a} asiente. «No te estoy pidiendo que firmes. Solo quería...»\n\nLa frase queda a medias. Una cesta resbala de la carreta y un porteador la atrapa soltando una palabrota.\n\nTe quedas un rato junto a la rueda. Luego {a} dobla el manifiesto: alguien tendrá que llevarlo a la oficina.",
+        "hu": "Azt mondod, meghallgatod, de nem írsz alá semmit.\n\n{a} bólint. „Nem is azt kérem, hogy aláírd. Csak szerettem volna...”\n\nA mondat félbemarad. Egy kosár lecsúszik a szekérről, a hordár káromkodva elkapja.\n\nMég egy darabig a kerék mellett maradsz. Aztán {a} összehajtja a kimutatást: valakinek akkor is be kell vinnie az irodába."
+      }
+    },
+    {
+      "source": "build/narratives/10-community.txt",
+      "line": 62,
+      "story": "ronde_manifest",
+      "scene": "ledger",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{b} prend le manifeste du bout des doigts, le pose à côté d'un grand registre et vous montre deux colonnes. « Accident : le logement du disparu touche un paiement. Abandon : rien. Et l'équipe a moins de questions à affronter. » Un temps. « Ce n'est pas moi qui ai choisi les mots. Mais c'est moi qui les recopie. »",
+        "en": "{b} takes the manifest by its corner, lays it beside a big ledger and shows you two columns. “Accident: the missing worker's household gets a payment. Desertion: nothing. And the crew has fewer questions to face.” A pause. “I didn't choose the words. But I'm the one who copies them.”",
+        "es": "{b} coge el manifiesto con la punta de los dedos, lo deja junto a un gran registro y te enseña dos columnas. «Accidente: la vivienda de quien falta cobra un pago. Abandono: nada. Y el equipo tiene menos preguntas que contestar». Una pausa. «Yo no elegí las palabras. Pero soy quien las copia».",
+        "hu": "{b} két ujjal fogja meg a listát, egy nagy könyv mellé teszi, és két rovatot mutat. „Baleset: az eltűnt otthona kifizetést kap. Szökés: semmit. És a csapatnak kevesebb kérdésre kell felelnie.” Szünet. „Nem én választottam a szavakat. De én másolom őket.”"
+      },
+      "after": {
+        "fr": "Au bureau, {b} écarte le manifeste de quelques centimètres, comme s'il craignait de tacher le registre.\n\n« Attends. Il y a deux colonnes. Regarde. »\n\nDans l'une : « accident ». Dans l'autre : « abandon ». {b} vous montre les chiffres inscrits en dessous.\n\n« Accident, le logement peut demander le solde. Abandon, c'est zéro. Et l'équipe n'a pas à s'expliquer sur la corde. »\n\nVous demandez qui a rédigé la première version.\n\n« Pas moi. Mais c'est ma main qui va la recopier. »\n\n{b} laisse la plume en travers du livre.\n\n« Si tu as autre chose à déclarer, dis-le maintenant. Après, les gens viendront demander pourquoi le chiffre est différent. »",
+        "en": "At the office, {b} moves the manifest a little away from the ledger, as though it might stain the pages.\n\n“Wait. Two columns. Look.”\n\nOne says “accident.” The other says “desertion.” {b} points to the amounts beneath them.\n\n“Accident means the household can claim the balance. Desertion means zero. And the crew won't have to answer questions about the rope.”\n\nYou ask who wrote the first version.\n\n“Not me. But I'm the one who'll copy it.”\n\n{b} lays the pen across the book.\n\n“If you've got something else to report, say it now. After this, people will want to know why the figures don't match.”",
+        "es": "En la oficina, {b} aparta un poco el manifiesto del registro, como si pudiera mancharlo.\n\n«Espera. Hay dos columnas. Mira».\n\nEn una pone «accidente»; en la otra, «abandono». {b} te señala las cantidades de abajo.\n\n«Si es accidente, la vivienda puede reclamar lo pendiente. Si es abandono, cero. Y el equipo no tiene que responder preguntas sobre la cuerda».\n\nPreguntas quién redactó la primera versión.\n\n«Yo no. Pero me toca copiarla».\n\n{b} deja la pluma atravesada sobre el libro.\n\n«Si tienes algo más que declarar, dilo ahora. Luego vendrán a preguntar por qué las cifras no coinciden».",
+        "hu": "Az irodában {b} pár centivel arrébb húzza a kimutatást a nyilvántartótól, mintha bepiszkíthatná a lapokat.\n\n„Várj. Két oszlop van. Nézd.”\n\nAz egyikben „baleset”, a másikban „szolgálati hely elhagyása”. {b} az alattuk szereplő összegekre mutat.\n\n„Balesetnél az otthoniak kérhetik a fennmaradó bért. Elhagyásnál nulla. És a csapatot nem faggatják a kötélről.”\n\nMegkérdezed, ki írta az első változatot.\n\n„Nem én. De én fogom lemásolni.”\n\n{b} keresztbe teszi a tollat a könyvön.\n\n„Ha van más mondanivalód, most mondd el. Később mindenki azt kérdezi majd, miért nem egyeznek a számok.”"
+      }
+    },
+    {
+      "source": "build/narratives/10-community.txt",
+      "line": 65,
+      "story": "ronde_manifest",
+      "scene": "ledger",
+      "choice": "accident",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{b} annexe votre déclaration sans faire disparaître l'ancien manifeste. Le paiement pourra être demandé ; l'équipe devra expliquer la corde.",
+        "en": "{b} attaches your statement without hiding the old manifest. Payment can be requested; the crew must explain the rope.",
+        "es": "{b} adjunta tu declaración sin ocultar el manifiesto viejo. Podrá pedirse el pago; el equipo explicará la cuerda.",
+        "hu": "{b} a régi lista eltüntetése nélkül csatolja a nyilatkozatod. Kérhető a pénz; a csapatnak a kötélről kell felelnie."
+      },
+      "after": {
+        "fr": "Vous racontez la corde, le cri et la décision prise sur place. {b} vous fait reprendre deux fois l'ordre des gestes.\n\n« Je vais annexer ta déclaration. L'ancienne, je ne peux pas la jeter. »\n\nLes deux feuilles restent ensemble, attachées par un fil.\n\nLe logement du disparu pourra demander le paiement. L'équipe, elle, devra dire qui tenait le couteau et pourquoi.",
+        "en": "You describe the rope, the shout and the decision made in the moment. {b} makes you go through the order of events twice.\n\n“I'll attach your statement. I can't throw away the original.”\n\nThe two sheets stay together, tied with thread.\n\nThe missing person's household can now request the payment. The crew will have to say who held the knife, and why.",
+        "es": "Relatas lo de la cuerda, el grito y la decisión tomada allí mismo. {b} te hace repetir dos veces el orden de los hechos.\n\n«Adjuntaré tu declaración. La anterior no puedo tirarla».\n\nLas dos hojas quedan juntas, atadas con hilo.\n\nLa vivienda de la persona desaparecida podrá reclamar el pago. El equipo tendrá que decir quién llevaba el cuchillo y por qué.",
+        "hu": "Elmondod, mi történt a kötéllel, ki kiáltott, és hogyan hozták meg a döntést. {b} kétszer is végigmondatja veled a sorrendet.\n\n„Csatolom a vallomásodat. A régit nem dobhatom ki.”\n\nA két lap fonallal összekötve marad.\n\nAz eltűnt otthona kérheti a kifizetést. A csapatnak viszont el kell mondania, ki fogta a kést, és miért."
+      }
+    },
+    {
+      "source": "build/narratives/10-community.txt",
+      "line": 68,
+      "story": "ronde_manifest",
+      "scene": "ledger",
+      "choice": "unchanged",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{b} referme le registre un peu vite. « Ça, au moins, c'est simple. » Le logement du disparu ne touchera rien.",
+        "en": "{b} shuts the ledger a little too quickly. “That, at least, is simple.” The missing worker's household will get nothing.",
+        "es": "{b} cierra el registro un poco deprisa. «Esto, al menos, es sencillo». La vivienda de quien falta no cobrará nada.",
+        "hu": "{b} kicsit túl gyorsan csukja be a könyvet. „Ez legalább egyszerű.” Az eltűnt otthona nem kap semmit."
+      },
+      "after": {
+        "fr": "« On laisse comme c'est », dites-vous.\n\n{b} relit le mot « abandon ». Une plume a percé le papier juste à la fin du mot.\n\n« Alors c'est simple. »\n\nLe registre se referme plus vite que vous ne l'auriez cru. Il n'y aura pas de paiement pour le logement du disparu ; le bureau, lui, n'a plus de question.",
+        "en": "“Leave it as it is,” you say.\n\n{b} rereads the word “desertion.” The pen has punctured the paper at its final letter.\n\n“Then that's simple.”\n\nThe ledger closes sooner than you expected. There will be no payment to the missing person's household; the office has no more questions.",
+        "es": "«Déjalo como está», dices.\n\n{b} vuelve a leer «abandono». La pluma ha perforado el papel al final de la palabra.\n\n«Pues así es sencillo».\n\nEl registro se cierra antes de lo que esperabas. La vivienda de la persona desaparecida no cobrará nada; la oficina ya no tiene preguntas.",
+        "hu": "„Maradjon így” – mondod.\n\n{b} újra elolvassa az „elhagyás” szót. A toll hegye átlyukasztotta a papírt az utolsó betűnél.\n\n„Akkor egyszerű.”\n\nA könyv hamarabb csukódik be, mint várnád. Az eltűnt otthona nem kap pénzt; az irodának pedig nincs több kérdése."
+      }
+    },
+    {
+      "source": "build/narratives/10-community.txt",
+      "line": 71,
+      "story": "ronde_manifest",
+      "scene": "return",
+      "choice": null,
+      "variant": null,
+      "field": "TEXT",
+      "before": {
+        "fr": "{a} prépare une corde neuve pour une autre équipe. « J'ai eu le retour du bureau. » Un nœud est défait, puis refait. « C'est bête. Celui-là, j'arrive plus à le faire du premier coup. »",
+        "en": "{a} is preparing a new rope for another crew. \"Heard back from the office.\" A knot is undone, then tied again. \"Stupid, really. I can't get this one right first time any more.\"",
+        "es": "{a} prepara una cuerda nueva para otro equipo. «Ya contestaron de la oficina.» Deshace un nudo y vuelve a hacerlo. «Qué tontería. Este ya no me sale a la primera.»",
+        "hu": "{a} új kötelet készít egy másik csapatnak. „Megjött a válasz az irodától.” Kibont egy csomót, majd újraköti. „Hülyeség. Ez azóta nem megy elsőre.”"
+      },
+      "after": {
+        "fr": "La charrette est repartie, mais {a} se trouve encore près du hangar, occupé à refaire un nœud sur une corde neuve.\n\n« J'ai eu le retour du bureau. »\n\n{a} tire sur le nœud. Il se défait.\n\n« Ça, je le faisais les yeux fermés. »\n\nUn second essai. Le fil glisse de travers.\n\n« Demain, une autre équipe prend la route. Il faut leur donner quelque chose qui tienne. »\n\n{a} recommence, plus lentement. Le nœud finit par tenir. Aucun de vous ne le commente.",
+        "en": "The cart has gone out again, but {a} is still by the shed, trying to tie a knot in a new rope.\n\n“I heard back from the office.”\n\n{a} pulls the knot. It comes undone.\n\n“I used to do this with my eyes shut.”\n\nThe second attempt slips sideways.\n\n“Another crew goes out tomorrow. They need something that holds.”\n\n{a} starts again, more slowly. This time the knot stays. Neither of you comments.",
+        "es": "La carreta ya ha vuelto a salir, pero {a} sigue junto al cobertizo, rehaciendo un nudo en una cuerda nueva.\n\n«Ya me contestaron de la oficina».\n\n{a} tira del nudo. Se deshace.\n\n«Antes hacía esto con los ojos cerrados».\n\nAl segundo intento, el cabo se cruza mal.\n\n«Mañana sale otro equipo. Hay que darles algo que aguante».\n\n{a} vuelve a empezar, más despacio. Esta vez el nudo sujeta. Ninguno de los dos dice nada.",
+        "hu": "A szekér már újra útnak indult, de {a} még mindig a fészer mellett van, és új kötélre próbál csomót kötni.\n\n„Visszaírtak az irodából.”\n\n{a} meghúzza a csomót. Szétcsúszik.\n\n„Régen csukott szemmel is megcsináltam.”\n\nA második próbálkozásnál félrecsúszik a szál.\n\n„Holnap új csapat indul. Olyat kell nekik adni, ami tart.”\n\n{a} újrakezdi, lassabban. A csomó ezúttal tart. Egyikőtök sem szól hozzá."
+      }
+    },
+    {
+      "source": "build/narratives/10-community.txt",
+      "line": 74,
+      "story": "ronde_manifest",
+      "scene": "return",
+      "choice": "stay",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} finit par parler de la personne d'avant, pas de sa disparition : une manie de siffler faux, une voix qu'on imitait de travers, une querelle idiote pour une couverture.",
+        "en": "{a} ends up talking about the person from before, not the disappearance: a habit of whistling off-key, a voice everyone imitated badly, a stupid quarrel over a blanket.",
+        "es": "{a} acaba hablando de la persona de antes, no de su desaparición: una manía de silbar desafinado, una voz que todos imitaban mal, una pelea tonta por una manta.",
+        "hu": "{a} végül az emberről beszél, aki előtte volt, nem az eltűnéséről: hamisan fütyült, a hangját mindenki rosszul utánozta, egyszer ostobán összevesztek egy takarón."
+      },
+      "after": {
+        "fr": "Vous restez à côté de {a}. Pendant un moment, vous n'entendez que la corde frotter contre le bois.\n\nPuis {a} parle enfin de la personne disparue.\n\n« Ça sifflait toujours faux. Toujours. Même quand on connaissait la chanson, on ne reconnaissait rien. »\n\nUn rire passe, bref, aussitôt perdu.\n\n« Et cette histoire de couverture... Ah, on s'était disputés pour rien. »\n\nLe nœud tient. Vous restez encore un peu, sans chercher à donner un sens à ce qui s'est passé.",
+        "en": "You stay beside {a}. For a while there is only the sound of rope rubbing against wood.\n\nThen {a} finally talks about the missing person.\n\n“Always whistled out of tune. Always. Even when we knew the song, we couldn't make out a note.”\n\nA brief laugh escapes and is gone.\n\n“And that business with the blanket... We had such a stupid argument.”\n\nThe knot holds. You stay a little longer, without trying to make sense of what happened.",
+        "es": "Te quedas junto a {a}. Durante un rato solo se oye la cuerda rozando la madera.\n\nAl fin {a} habla de la persona desaparecida.\n\n«Siempre silbaba desafinado. Siempre. Aunque conociéramos la canción, no se reconocía nada».\n\nSe escapa una risa breve que enseguida muere.\n\n«Y lo de la manta... Qué discusión más absurda tuvimos».\n\nEl nudo aguanta. Te quedas un rato más, sin intentar dar sentido a lo sucedido.",
+        "hu": "{a} mellett maradsz. Egy darabig csak a kötél súrlódását hallani a fán.\n\nAztán {a} végre az eltűntről beszél.\n\n„Mindig hamisan fütyült. Mindig. Hiába ismertük a dalt, semmit sem lehetett felismerni belőle.”\n\nEgy rövid nevetés kiszalad, aztán elhal.\n\n„És az a takarós veszekedés... Mekkora hülyeség volt.”\n\nA csomó tart. Még maradsz egy kicsit, anélkül hogy magyarázatot keresnél a történtekre."
+      }
+    },
+    {
+      "source": "build/narratives/10-community.txt",
+      "line": 77,
+      "story": "ronde_manifest",
+      "scene": "return",
+      "choice": "work",
+      "variant": null,
+      "field": "RESULT",
+      "before": {
+        "fr": "{a} hoche la tête. La corde doit être prête avant le prochain départ.",
+        "en": "{a} nods. The rope must be ready before the next departure.",
+        "es": "{a} asiente. La cuerda debe estar lista antes de salir de nuevo.",
+        "hu": "{a} bólint. A következő indulásra készen kell lennie a kötélnek."
+      },
+      "after": {
+        "fr": "« Bon courage pour demain. »\n\n{a} hoche la tête sans lâcher la corde.\n\n« Merci. »\n\nVous êtes déjà à quelques pas lorsque vous entendez le nœud se resserrer d'un coup sec. La corde doit être prête avant le prochain départ.",
+        "en": "“Good luck tomorrow.”\n\n{a} nods without letting go of the rope.\n\n“Thanks.”\n\nYou're already a few steps away when you hear the knot tighten with a sharp pull. The rope has to be ready before the next departure.",
+        "es": "«Suerte mañana».\n\n{a} asiente sin soltar la cuerda.\n\n«Gracias».\n\nYa te has alejado unos pasos cuando oyes un tirón seco que aprieta el nudo. La cuerda tiene que estar lista antes de la próxima salida.",
+        "hu": "„Sok szerencsét holnapra.”\n\n{a} bólint, de nem engedi el a kötelet.\n\n„Köszönöm.”\n\nMár pár lépésre jársz, amikor hallod, hogy egy hirtelen rántással megszorítja a csomót. A következő indulásig készen kell lennie a kötélnek."
+      }
+    }
+  ]
+}

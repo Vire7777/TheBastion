@@ -1,0 +1,337 @@
+{
+  "source": "SOUPIR_Gameplay_Lab_Interface.zip (v0.0.18), fourni par l auteur",
+  "archiveSha256": "363a55a713fe85c0b8c73061b91a3ca2cc69e954bfc455b3af9ee9f7b4bddd41",
+  "scope": "Only visual PNG resources and mapping from item IDs to icons. No demo gameplay data. Commercial rights of supplied graphics not independently audited.",
+  "assets": [
+    {
+      "path": "ui-pilot/items/backpack.png",
+      "source": "assets/icons/items/backpack.png",
+      "sha256": "d97e43284e1f80b502d891a404d4126c597b7089271a8f1e2269ffb2825e9ed6"
+    },
+    {
+      "path": "ui-pilot/items/blanket.png",
+      "source": "assets/icons/items/blanket.png",
+      "sha256": "2bc271bf45774ce217f8a72ae4f7c19f946b61917ef6c978155b6614bd1edf65"
+    },
+    {
+      "path": "ui-pilot/items/bowl.png",
+      "source": "assets/icons/items/bowl.png",
+      "sha256": "5929f2238bd1d7923ad070684080928e7cf0c15bee9999506d978d4a115e0ce6"
+    },
+    {
+      "path": "ui-pilot/items/canteen.png",
+      "source": "assets/icons/items/canteen.png",
+      "sha256": "c6b3afeb5797cc2d84941d6b65a9875405e8a6e43ca25d814879d4a7e703d932"
+    },
+    {
+      "path": "ui-pilot/items/crate.png",
+      "source": "assets/icons/items/crate.png",
+      "sha256": "a2c1368299bfa5bf20f12620425656eef37eecdb485fecc4d271bd8fc5ad9d95"
+    },
+    {
+      "path": "ui-pilot/items/document.png",
+      "source": "assets/icons/items/document.png",
+      "sha256": "08e56a446626edf48552aba515a48163d9ce52fd3f23ab42d7a19e0c35ce8115"
+    },
+    {
+      "path": "ui-pilot/items/filter_mask.png",
+      "source": "assets/icons/items/filter_mask.png",
+      "sha256": "c75a6ee5f3190bd1233bda0cf9ed74ff68331b82371dd2a870b6aefd575ec025"
+    },
+    {
+      "path": "ui-pilot/items/gear.png",
+      "source": "assets/icons/items/gear.png",
+      "sha256": "cc09dbe3441069e906e9f9936acc0e0ebab5b2d20b6b24a34cc22385b7596e68"
+    },
+    {
+      "path": "ui-pilot/items/gloves.png",
+      "source": "assets/icons/items/gloves.png",
+      "sha256": "28b36262395d464afc9df97a9ad6ac9b2aa34a788d5ad3bb9ae2d7682647f3c6"
+    },
+    {
+      "path": "ui-pilot/items/hammer.png",
+      "source": "assets/icons/items/hammer.png",
+      "sha256": "c06917f7dbc6f799761a9838604891f0c938b3f61e7d5a99074dd4d1a36fc1be"
+    },
+    {
+      "path": "ui-pilot/items/knife.png",
+      "source": "assets/icons/items/knife.png",
+      "sha256": "3074a4ebd81e440cb972dc1156553ba6455f86b01b34f3c07e388283efd4b908"
+    },
+    {
+      "path": "ui-pilot/items/lantern.png",
+      "source": "assets/icons/items/lantern.png",
+      "sha256": "9929e947b6c03e51fa5471a94aae38b0e63232cf205ca91bee6a540a497e60b9"
+    },
+    {
+      "path": "ui-pilot/items/medkit.png",
+      "source": "assets/icons/items/medkit.png",
+      "sha256": "ac41c46792ac3ca3b8addbf04937379dff2c46e21a4fd7bb591c7ba646c38108"
+    },
+    {
+      "path": "ui-pilot/items/pass.png",
+      "source": "assets/icons/items/pass.png",
+      "sha256": "1ddbefcc2d3e6e837c8635adbc34b1cc867c9358cb98ec1887d9abd0b0b2f1f6"
+    },
+    {
+      "path": "ui-pilot/items/patched_coat.png",
+      "source": "assets/icons/items/patched_coat.png",
+      "sha256": "3cb6f1aa12274bf5ab6296e54d6368c9af1865a810b7fa285c579113ff780e5d"
+    },
+    {
+      "path": "ui-pilot/items/powder_sachet.png",
+      "source": "assets/icons/items/powder_sachet.png",
+      "sha256": "25c1185876f72fd023dd0732a319cd6045e575e1e6915825a39e5b039e1ac4e2"
+    },
+    {
+      "path": "ui-pilot/items/ration.png",
+      "source": "assets/icons/items/ration.png",
+      "sha256": "2436ee69835e43c42222a1786512af5f681d03ff2c0bd970ef00149cab61d83a"
+    },
+    {
+      "path": "ui-pilot/items/rope.png",
+      "source": "assets/icons/items/rope.png",
+      "sha256": "ae4b8fc40b4c3e1e4db9180e6c6d647cb05d94b45b14986cd73996659500ee0e"
+    },
+    {
+      "path": "ui-pilot/items/scrap.png",
+      "source": "assets/icons/items/scrap.png",
+      "sha256": "21531346c1f6eaec18741080cdd1001e4664ea5c6d561b4486803bf3544ab855"
+    },
+    {
+      "path": "ui-pilot/items/sleeves.png",
+      "source": "assets/icons/items/sleeves.png",
+      "sha256": "92072303cf87e289410c4faa5f84762b4f7605cd92ab3010c818e943610f2572"
+    },
+    {
+      "path": "ui-pilot/items/smoked_roll.png",
+      "source": "assets/icons/items/smoked_roll.png",
+      "sha256": "6fe8a7e611033ef4b68cfc0eaea298fe9a700952d8450c3a9f9992b58a623cee"
+    },
+    {
+      "path": "ui-pilot/items/tokens.png",
+      "source": "assets/icons/items/tokens.png",
+      "sha256": "0685ff34bc1cb593ef6fa3688f48db85d0c6e2cc807590e76938dd6b7c46cd15"
+    },
+    {
+      "path": "ui-pilot/items/utility_belt.png",
+      "source": "assets/icons/items/utility_belt.png",
+      "sha256": "7f7ed545f0cb8ce56caa6e243978064aeabede0a775e0feee6b19e3c9ea8be25"
+    },
+    {
+      "path": "ui-pilot/items/wrench.png",
+      "source": "assets/icons/items/wrench.png",
+      "sha256": "2dfd6ffd66a8e7d354b3558ee935f87a1250f8aa359b066ccdb5d15ee8a16370"
+    },
+    {
+      "path": "ui-pilot/profile_skills/agility.png",
+      "source": "assets/icons/profile_skills/agility.png",
+      "sha256": "fcb9f8798e7e205b3ac25f381c0eef3094aba28010a6683c85c7ac0029f22d73"
+    },
+    {
+      "path": "ui-pilot/profile_skills/appraisal.png",
+      "source": "assets/icons/profile_skills/appraisal.png",
+      "sha256": "8e208ccafa81b634caa5b3ecc117b3d3ea5efd5ea476a25077a0e8347020029d"
+    },
+    {
+      "path": "ui-pilot/profile_skills/combat.png",
+      "source": "assets/icons/profile_skills/combat.png",
+      "sha256": "f7976ac0e1ec3d44cb96155a5247fb70a7ae5b237300d88883dce981b2d6fdd5"
+    },
+    {
+      "path": "ui-pilot/profile_skills/commerce.png",
+      "source": "assets/icons/profile_skills/commerce.png",
+      "sha256": "140aa6cae9df91a0443b99600e4da8412767dd1ea0ed087208f8e8f2ba56f7ca"
+    },
+    {
+      "path": "ui-pilot/profile_skills/composure.png",
+      "source": "assets/icons/profile_skills/composure.png",
+      "sha256": "2ddfb8e80f464dd4cf4c417841649991ec2641519944d8346ca410bac011ba30"
+    },
+    {
+      "path": "ui-pilot/profile_skills/cooking.png",
+      "source": "assets/icons/profile_skills/cooking.png",
+      "sha256": "39fb667362cf94e22a8e16fd69fa11bdd0c318b6733b0673506e068cc13cc82f"
+    },
+    {
+      "path": "ui-pilot/profile_skills/crafting.png",
+      "source": "assets/icons/profile_skills/crafting.png",
+      "sha256": "53d0e50fd26b922c302183cd78e80c4f2e93fdced52d83b09a0ae1da26b7e43b"
+    },
+    {
+      "path": "ui-pilot/profile_skills/deception.png",
+      "source": "assets/icons/profile_skills/deception.png",
+      "sha256": "6859b2f6e4f8f8af6bed85cda4b190c30ef9b48354202bb54bf9457467974b21"
+    },
+    {
+      "path": "ui-pilot/profile_skills/empathy.png",
+      "source": "assets/icons/profile_skills/empathy.png",
+      "sha256": "0cf48aae5f9e1545b6c8d5cc0b963d2c53291126c83b5b4c1739eb4b92a931ed"
+    },
+    {
+      "path": "ui-pilot/profile_skills/endurance.png",
+      "source": "assets/icons/profile_skills/endurance.png",
+      "sha256": "af9df7c52122c16421f9532d333d8e76f2cf8f8659f9e06cd5ff09e7e0cc7921"
+    },
+    {
+      "path": "ui-pilot/profile_skills/fire_handling.png",
+      "source": "assets/icons/profile_skills/fire_handling.png",
+      "sha256": "cadc7117dd3a5c291d997ac7b0924253e9169b991995de6d7066ee2fa51356ed"
+    },
+    {
+      "path": "ui-pilot/profile_skills/food_preservation.png",
+      "source": "assets/icons/profile_skills/food_preservation.png",
+      "sha256": "65d73440653d83ed33d61f3ed1be7e327ac18ac78229b1c51c25183a960ca6ed"
+    },
+    {
+      "path": "ui-pilot/profile_skills/instinct.png",
+      "source": "assets/icons/profile_skills/instinct.png",
+      "sha256": "f980e315224c1a317deeb1760749f039072bea751a24cb624f0760f9c58e05b3"
+    },
+    {
+      "path": "ui-pilot/profile_skills/intimidation.png",
+      "source": "assets/icons/profile_skills/intimidation.png",
+      "sha256": "f71a57c3e50f99fa9284602fccdb0c16a78f37bd931cdb29d8155834f1976364"
+    },
+    {
+      "path": "ui-pilot/profile_skills/learning.png",
+      "source": "assets/icons/profile_skills/learning.png",
+      "sha256": "56cf7f07802284834d9cb431bf8707aa0260136b165208f0fc1fddbf00acd63b"
+    },
+    {
+      "path": "ui-pilot/profile_skills/mechanics.png",
+      "source": "assets/icons/profile_skills/mechanics.png",
+      "sha256": "1f3be8ad69593a04cd398d81930c01ddeed7d807c6293df0ade2934ac8e63571"
+    },
+    {
+      "path": "ui-pilot/profile_skills/medicine.png",
+      "source": "assets/icons/profile_skills/medicine.png",
+      "sha256": "2f40c668d40dec4a57bfea27a82b6db8694bb64bf0e97843750bfc60a62b6995"
+    },
+    {
+      "path": "ui-pilot/profile_skills/metalworking.png",
+      "source": "assets/icons/profile_skills/metalworking.png",
+      "sha256": "dc5a110c85b92d61b55fcbf0aee5354db5919c0d51a6db414589ffad79c456fb"
+    },
+    {
+      "path": "ui-pilot/profile_skills/mycology.png",
+      "source": "assets/icons/profile_skills/mycology.png",
+      "sha256": "c1092a42cde0ed8987ec791b700f07f21b49c495e3bccf6bdd7404ba3b77f0dc"
+    },
+    {
+      "path": "ui-pilot/profile_skills/navigation.png",
+      "source": "assets/icons/profile_skills/navigation.png",
+      "sha256": "32b339c93c06d8d08dd3878912b95d68accc98bf215f5eb0552e972f4644f1a8"
+    },
+    {
+      "path": "ui-pilot/profile_skills/observation.png",
+      "source": "assets/icons/profile_skills/observation.png",
+      "sha256": "fa4ab44a72e2c6cf39c4f07758357bcdaaf98af4c713d862eb60812e88dce724"
+    },
+    {
+      "path": "ui-pilot/profile_skills/oratory.png",
+      "source": "assets/icons/profile_skills/oratory.png",
+      "sha256": "cfd657caf1adbfb6eeb8a725eb24dff0be0e79238aa2d8af2811e72f50a6d656"
+    },
+    {
+      "path": "ui-pilot/profile_skills/persuasion.png",
+      "source": "assets/icons/profile_skills/persuasion.png",
+      "sha256": "427c36f1f4f62b92407e1127397209da9a1b41365599fcf2ae3e1e04e3a495c3"
+    },
+    {
+      "path": "ui-pilot/profile_skills/pharmacology.png",
+      "source": "assets/icons/profile_skills/pharmacology.png",
+      "sha256": "760261d1a71bdefa87bfbb4f297c0c4201ab67644bbd9ae266ad1191e2b19f12"
+    },
+    {
+      "path": "ui-pilot/profile_skills/reasoning.png",
+      "source": "assets/icons/profile_skills/reasoning.png",
+      "sha256": "dfb90a2521ec439830036860bc06841400a9f9a4f0be7168619dc9858e6eb0fa"
+    },
+    {
+      "path": "ui-pilot/profile_skills/scavenging.png",
+      "source": "assets/icons/profile_skills/scavenging.png",
+      "sha256": "699161fe4b8c65dc2bd5b654ad26ffee38ec107e8f0326b8e584be0a8dbd0517"
+    },
+    {
+      "path": "ui-pilot/profile_skills/stealth.png",
+      "source": "assets/icons/profile_skills/stealth.png",
+      "sha256": "7c3fc512c3d30950b0db1326a215a4b50829451e3335d8432104a967bf4716e1"
+    },
+    {
+      "path": "ui-pilot/profile_skills/streetwise.png",
+      "source": "assets/icons/profile_skills/streetwise.png",
+      "sha256": "6fa2f9d89a9d82974fc8a92e4aed971817c0acf2cda3e649688e21feab199c02"
+    },
+    {
+      "path": "ui-pilot/profile_skills/strength.png",
+      "source": "assets/icons/profile_skills/strength.png",
+      "sha256": "00c7a816783a37b9441486898c245e2942078ebe40875d235722ebabaa9b6a93"
+    },
+    {
+      "path": "ui-pilot/profile_skills/survival.png",
+      "source": "assets/icons/profile_skills/survival.png",
+      "sha256": "d481bbd157fde79872ee01171ccbfa917ac7a752e8c49cc110b97622343c7061"
+    },
+    {
+      "path": "ui-pilot/profile_skills/trapping_gathering.png",
+      "source": "assets/icons/profile_skills/trapping_gathering.png",
+      "sha256": "57703ed329be56df55fb7f86116e573f04b70f524eb3a3b9d3813a22ba3398ac"
+    },
+    {
+      "path": "ui-pilot/profile_skills/willpower.png",
+      "source": "assets/icons/profile_skills/willpower.png",
+      "sha256": "92b332371db57be415bc8e08f39273c999d36d64b71e58408301c1d01cee5fed"
+    },
+    {
+      "path": "ui-pilot/ui/bag.png",
+      "source": "assets/icons/ui/bag.png",
+      "sha256": "7a533a87bd5915d2668f818dcd83fd69bb1fa7cd75c209543f7265b95207fa69"
+    },
+    {
+      "path": "ui-pilot/ui/food.png",
+      "source": "assets/icons/ui/food.png",
+      "sha256": "98ded0fbd164aac4822fd192d47fc44efedf81d5cb8197f4ea9cba4b47ca1690"
+    },
+    {
+      "path": "ui-pilot/ui/heart.png",
+      "source": "assets/icons/ui/heart.png",
+      "sha256": "a9ef1c6385665669b9c9c22240ab9af95ed8686e693d83321f45cd894f004f90"
+    },
+    {
+      "path": "ui-pilot/ui/journal.png",
+      "source": "assets/icons/ui/journal.png",
+      "sha256": "851af3a7106beff1f0f2be391d64ac279acc32a10d1616be9f44d7873a4128e8"
+    },
+    {
+      "path": "ui-pilot/ui/paper_doll.png",
+      "source": "assets/icons/ui/paper_doll.png",
+      "sha256": "21b2203c6bdbff08a41efe6a6c937b355734358fef0bfa52353ca93b8d1b7e16"
+    },
+    {
+      "path": "ui-pilot/ui/person_blank.png",
+      "source": "assets/icons/ui/person_blank.png",
+      "sha256": "cee3bf655bbafbcd7263401e05fc5f6a01cafbf63135671496f9251f8cb9452f"
+    },
+    {
+      "path": "ui-pilot/ui/profile.png",
+      "source": "assets/icons/ui/profile.png",
+      "sha256": "cb172021268587175f16afe6776bf11ceb8ba465568b0e9963cce7317a9d2e8a"
+    },
+    {
+      "path": "ui-pilot/ui/relations.png",
+      "source": "assets/icons/ui/relations.png",
+      "sha256": "ac9357c4d89155c41f16cfeab3b942cc47d66977462846298e33655a304040d6"
+    },
+    {
+      "path": "ui-pilot/ui/water.png",
+      "source": "assets/icons/ui/water.png",
+      "sha256": "76c0e6b691880767c1bcb97447b50ecd71f6cd8040ec986a7d0222c0d958e6d9"
+    },
+    {
+      "path": "ui-pilot/ui/work.png",
+      "source": "assets/icons/ui/work.png",
+      "sha256": "3933d4406e52e4d6abe8f1c0e17550fc1f4049fc4798a1de2f977c8895d599ca"
+    }
+  ]
+}

@@ -1,0 +1,1658 @@
+{
+  "version": "0.2.165",
+  "base_version": "0.2.164",
+  "changes": [
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.lead",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "A few days after the first Ignifère attack, another worker is bitten at the Forge. Same cut: narrow, clean, deep. This time the creature slips away before anyone can corner it. The foreman wipes his hands on his apron. \"If there's a second one, there are more. We need to find where they're getting in.\"",
+      "after": "Another worker has been bitten near the Forge machinery. The first bite was no isolated accident. The injured worker insists on finishing the shift, though one arm is clutched tight against the body.\n\n\"You'll finish bleeding on the parts,\" a colleague replies. \"Sit down.\"\n\nThe foreman barely looks at them. He's tracing a line of heat along the wall with one finger.\n\n\"We can argue about who let the filthy things in, or find the entrance. I'd rather do the second.\"\n\nThe colleague stares at him.\n\n\"And I'd rather bandage that arm first. We can do both, can't we?\""
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.opening.lead",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Every attack leads you back to the same wall. It is burning hot. You ease a warped plate aside: behind it, tiny scratches run along a narrow duct and disappear into the dark. The worker beside you draws his hand back. \"Easy. In this heat, those things are quicker than you.\"",
+      "after": "The tracks lead to the same hot wall. Behind a warped plate, a narrow duct runs into the machinery. Its edges are scratched. One worker mutters that the heat makes the Ignifères react faster. He keeps both hands safely behind his back.\n\n\"Walked past that three times,\" one worker says. \"Three times.\"\n\nSomeone else answers without malice.\n\n\"And you'll walk past a fourth if you put your hand in there.\"\n\nYou lift the plate with a tool. A sharp little noise comes from the duct. Nobody volunteers to look inside."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.search_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "The trail ends. You retrace your steps and search again, until a scream makes you look up. At the far end of the workshop, workers are crowding around someone. The foreman looks at you. You still have no way in to show him.",
+      "after": "You compare tracks, cracks and the heat of the machinery. None of your leads holds up.\n\nAt the back of the workshop someone shouts. Workers abandon their stations and rush over. You arrive too late to tell what happened.\n\n\"Well? Find it?\" the foreman asks.\n\nYou shake your head.\n\n\"Right. Neither did I.\"\n\nHe doesn't blame you. That's almost worse: the Forge resumes work with everyone watching the floor."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.refused",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "\"No. Sorry.\" The foreman waits a moment, then turns away. One worker trades his tongs for a longer pair. Another checks the tops of his boots before going back to the furnace.",
+      "after": "\"No,\" you say. \"I'm not taking this on.\"\n\nThe foreman nods without asking why.\n\n\"All right. We'll manage with the people we've got.\"\n\nA worker swaps a short pair of tongs for longer ones.\n\n\"Should've done this before the first bite,\" they tell a neighbour.\n\nNobody stops you. The people who keep working here are left with the risk."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.cool_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "The machines on this side are stopped, and everyone waits. When the Ignifères finally emerge, you can follow their movements. \"There! Under the tongs!\" This time the tools catch them. The last few are trapped; you can get close enough to seal the passage.",
+      "after": "The machines on this side are shut down. They have to cool, and the workers hate waiting.\n\n\"There goes the morning,\" somebody grumbles.\n\n\"Rather lose your leg?\"\n\nWhen the Ignifères finally come out of the duct, you can track them across the cooling stone. Tongs and traps catch them.\n\n\"That one under the bench!\"\n\nOne last pair of tongs closes. You can reach and seal the opening. The machinery only starts again after the corners have been checked."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.cool_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "You wait for the wall to cool. The metal shivers, then something darts between your feet. You step back too late: the bite makes you cry out. The stone is still burning hot beneath your hand.",
+      "after": "You wait for the wall to lose its heat. A worker grows impatient and points out a strip of stone that finally seems cool.\n\n\"You can cross there. I think.\"\n\nThe moment you advance, a shadow darts between your boots. The bite makes you drop the tool.\n\n\"Shit, get back!\"\n\nSomeone pulls you away by the unhurt arm. You're bleeding, and the stone behind you is still hot. Nobody claims it was safe now."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.traps_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "You set the traps along the strip of warm stone and move everyone back. One snap, then two more almost together. The creatures all follow the same route. Long tongs lift them out. Nobody has had to put a hand in there.",
+      "after": "You set traps along the one hot strip leading to the duct. A worker approaches with tongs that are far too short.\n\n\"Get the long ones. I'm not picking up your fingers.\"\n\nThey change tools, muttering. One snap, then two more. The Ignifères follow exactly the route you expected. They're removed with the long tongs.\n\n\"See?\" the worker asks.\n\n\"Yes. Especially that you've still got your fingers.\"\n\nThe way is clear; you can deal with the opening."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.traps_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "The trap snaps shut on nothing. \"Behind you!\" You turn, but a tail is already vanishing under the bench and another creature bites you. People lift their feet, shout, strike too late. You retreat with a hand clamped over the wound.",
+      "after": "The first trap snaps shut on empty air. Someone says it needs straightening.\n\n\"Hang on, I'll...\"\n\n\"Behind you!\"\n\nYou turn too late. One creature darts under the workbench, another bites you. Everyone climbs onto something or grabs at tongs.\n\n\"I told you to wait!\" someone yells.\n\nYou retreat gripping the wound. The argument carries on behind you; the passage is still uncontrolled."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.seal_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "You work from the side, keeping clear of the hole. Someone braces the plate while you pack the cracks. \"The bottom one too.\" One last piece, one hammer blow. You check the edges in the light: nothing is getting through now.",
+      "after": "You set the plate without standing in front of the opening. Two workers hold it steady.\n\n\"Higher. No, not on my side, you'll crush my fingers.\"\n\nYou straighten the sheet metal and close the gaps one by one. The last hammer blow rings inside the duct.\n\nNobody speaks for a moment. Then someone brings a lamp close to the edges.\n\n\"It holds.\"\n\n\"For today,\" the foreman says. \"We'll check again tomorrow.\"\n\nThe opening is sealed, although the Forge hasn't forgotten what was inside."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.seal_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "The plate holds. Someone drops their hammer with a sigh of relief. Then you hear scratching, on your side of the wall. An Ignifère was already out. It bites before you can lift your foot.",
+      "after": "The plate appears to hold. A worker puts down a hammer and is already talking about the backlog.\n\nScratching cuts the sentence short. On the wrong side of the wall.\n\n\"Wait... was one of them already out?\"\n\nSomething darts past your boot. The bite is quick; your leg gives way.\n\n\"Get back!\"\n\nThe plate is still in place, but it hasn't removed what was already loose in the workshop."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.smoke_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Smoke disappears into the duct. You wait, tools raised, at the end of the cooled passage. The Ignifères burst out, slow on the slabs, and try to get back to the heat. \"Now!\" The workers strike before they can turn.",
+      "after": "Smoke runs through the duct. The workers wait behind raised tools at the end of the cooled passage.\n\n\"Think they'll come out here?\"\n\n\"Hope so. I'd hate to explain why I filled the Forge with smoke for nothing.\"\n\nThe first creatures rush out. They slow on the cold flags, then try to turn back towards the heat.\n\n\"Now!\"\n\nThe tongs come down at the right moment. One worker keeps coughing after the others have stopped.\n\n\"Next time, let's try it without cooking my lungs.\"\n\nThe Ignifères that came out no longer move."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.smoke_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "You watch the cooled passage. The first shout comes from behind you. The smoke has driven the creatures out through another gap, straight into the workshop. The workers swing their tools around; one creature reaches you before they can block its path.",
+      "after": "You watch the cooled passage. Nothing comes.\n\n\"Is it working?\" somebody asks behind you.\n\nThe first scream answers. The smoke has driven the creatures through another outlet, into the middle of the workstations.\n\nWorkers turn with their tongs. You try to turn one creature away, but the bite reaches you before you can back off.\n\n\"We should've watched the other end too!\" someone shouts.\n\nNobody has an answer that doesn't sting."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.bait_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "The bait barely moves before the first Ignifère is on it. You pull, the others follow, and the shovels come down. \"One more!\" A bar pins it against the stone. Everyone waits by the hole for a while. Nothing else. People check their legs: no bites.",
+      "after": "The bait trembles at the end of its cord.\n\n\"Not yet,\" a worker whispers. \"Wait for it to come closer.\"\n\nThe first Ignifère leaps for it. You pull and the others follow. Spades crash down, then a bar pins the last creature against the stone.\n\n\"That's all of them?\"\n\nNobody answers. You wait before the opening until your legs start to shake from fatigue.\n\nOne worker checks their boots, then a neighbour's despite the protests. No bites this time. You can approach the duct."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.bait_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "The first lizard turns too soon. The others follow it between you and the furnace, clear of the waiting shovels. You drop the bait. A bite takes your breath away before you can get back.",
+      "after": "The bait moves too soon. The first creature stops, then turns towards the machinery. The others follow.\n\n\"Bring them back!\"\n\n\"How do you expect me to do that?\"\n\nThe spades wait in the wrong place. You drop the cord to retreat, but an Ignifère bites before you find your footing.\n\nSomeone grabs you under the arm while the others try to block the exit. The attempt has failed, and the opening remains uncontrolled."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.worker_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "\"Just up front. We'll be right behind.\" You keep at it until {worker} agrees. The Ignifères come out and fall into the trap. Once it is over, {worker} looks at the spot where you stood, well out of the way. You start to speak; a raised hand stops you.",
+      "after": "You ask {worker} to go in front of the opening.\n\n\"Why me?\"\n\nYou insist. The answer comes after a glance towards the other workers.\n\n\"All right. But you move if I shout.\"\n\nThe Ignifères emerge and fall into the traps. You stay at the distance you had planned for yourself.\n\nWhen it is over, {worker} returns without looking at you.\n\n\"At least it worked,\" you say.\n\n\"Funny how easy that is to say from over there.\"\n\nThey go back to work without accepting your explanation."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.worker_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "At your signal, {worker} moves forward. The creatures come out before the trap is ready. A cry, then a body hitting stone. When {worker} gets up, blood is already soaking through the clothing. You reach out. \"Don't touch me.\"",
+      "after": "At your command, {worker} advances. Somebody mutters that the traps aren't ready. You silence them with a gesture.\n\nThe Ignifères emerge too early. A scream, a fall; the whole workshop suddenly moves.\n\nYou approach to help. Blood is staining {worker}'s clothes; they grit their teeth getting up.\n\n\"Don't touch me.\"\n\nA colleague steps between you and takes the injured arm. Nobody asks what you think should happen next."
+    },
+    {
+      "language": "en",
+      "key": "arc.ignifereFollowup.result.reported",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "You draw a chalk circle around the hole and fetch the foreman. He leans forward, keeping his distance. \"Right. At least we know where.\" You leave him to it.",
+      "after": "You mark the outline of the hole and fetch the foreman. He crouches to inspect the scratches, then gets up rather too quickly.\n\n\"Good. At least we know where to look.\"\n\n\"And now?\" a worker asks.\n\n\"Now we decide how to seal it. Without your fingers, I hope.\"\n\nTools begin moving away from the wall. You leave the Forge to prepare what happens next. Nothing has been sealed yet."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.lead",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Quelques jours après la première attaque d'Ignifère, un autre ouvrier est mordu à la Forge. Même coupure : étroite, nette, profonde. Cette fois, la bête file avant qu'on puisse la coincer. Le contremaître s'essuie les mains sur son tablier. « S'il y en a un deuxième, il y en a d'autres. Faut trouver par où ils entrent. »",
+      "after": "Un autre ouvrier vient d'être mordu près des machines de la Forge. La première morsure n'était donc pas un accident isolé. Le blessé s'obstine à dire qu'il peut finir sa tâche, bien qu'il tienne son bras contre lui.\n\n— Tu vas surtout finir de saigner sur les pièces, réplique une collègue. Assieds-toi.\n\nLe contremaître ne les regarde presque pas. Il suit du doigt une ligne de chaleur sur le mur.\n\n— On peut se disputer sur qui a laissé passer ces saletés, ou trouver l'entrée. Je préfère la deuxième option.\n\nLa collègue le fixe.\n\n— Et moi je préfère qu'on bande d'abord son bras. On peut faire les deux, non ?"
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.opening.lead",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Toutes les attaques vous ramènent au même mur. Il est brûlant. Vous écartez une plaque gondolée : derrière, un conduit étroit porte de petites griffures jusque dans l'obscurité. L'ouvrier à côté de vous retire sa main. « Doucement. Avec cette chaleur, ces saletés vont plus vite que toi. »",
+      "after": "Les traces vous ramènent au même mur brûlant. Derrière une plaque gondolée, un conduit étroit s'enfonce vers les machines. Ses bords sont griffés. Un ouvrier souffle qu’avec cette chaleur, les Ignifères deviennent encore plus rapides. Il garde prudemment ses mains derrière le dos.\n\n— J'ai passé trois fois devant ça, dit un ouvrier. Trois fois.\n\nUne autre personne lui répond sans méchanceté :\n\n— Et tu passeras une quatrième fois si tu mets la main là.\n\nVous reculez la plaque avec un outil. Un petit bruit sec monte du conduit. Personne ne se propose pour regarder à l'intérieur."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.search_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "La trace s'arrête. Vous revenez sur vos pas, cherchez encore, puis un cri vous fait relever la tête. À l'autre bout de l'atelier, les ouvriers se pressent autour de quelqu'un. Le contremaître vous regarde. Vous n'avez toujours aucun passage à lui montrer.",
+      "after": "Vous comparez les traces, les fissures et la chaleur des machines. Aucune piste ne tient jusqu'au bout.\n\nAu fond de l'atelier, quelqu'un crie. Plusieurs ouvriers abandonnent leur poste pour aller voir. Vous arrivez trop tard pour comprendre ce qui s'est passé.\n\n— Alors, t'as trouvé ? demande le contremaître.\n\nVous secouez la tête.\n\n— Bon. Moi non plus.\n\nIl ne vous reproche rien. C'est presque pire : la Forge reprend son travail en surveillant le sol."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.refused",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "« Non. Excuse-moi. » Le contremaître attend une seconde, puis se détourne. Un ouvrier échange sa pince contre une plus longue. Un autre vérifie le haut de ses bottes avant de retourner au four.",
+      "after": "— Non, vous dites. Je ne vais pas m'en charger.\n\nLe contremaître acquiesce sans vous demander pourquoi.\n\n— D'accord. On fera avec les gens qu'on a.\n\nUn ouvrier échange sa pince contre une plus longue.\n\n— Tu vois, dit-il à son voisin, j'aurais dû faire ça avant la première morsure.\n\nPersonne ne vous retient. Le risque reste à ceux qui continuent ici."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.cool_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "On arrête les machines de ce côté et on attend. Quand les Ignifères sortent enfin, vous arrivez à suivre leurs mouvements. « Là ! Sous la pince ! » Cette fois, les outils les rattrapent. Les derniers sont pris au piège ; vous pouvez approcher et fermer le passage.",
+      "after": "Les machines de ce côté s'arrêtent. Il faut attendre qu'elles refroidissent, et les ouvriers n'aiment pas attendre.\n\n— On perd la matinée, râle quelqu'un.\n\n— Tu préfères perdre une jambe ?\n\nQuand les Ignifères quittent enfin le conduit, on distingue leur course sur la pierre refroidie. Des pinces et des pièges les interceptent.\n\n— Celui sous la table !\n\nUne dernière pince se referme. Vous pouvez atteindre l'ouverture et la fermer. On remet les machines en route seulement après avoir vérifié les recoins."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.cool_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Vous attendez que le mur refroidisse. Une vibration court dans la tôle, puis quelque chose file entre vos pieds. Vous reculez trop tard : la morsure vous arrache un cri. La pierre est encore brûlante sous votre main.",
+      "after": "Vous attendez que le mur perde sa chaleur. Un ouvrier s'impatiente et vous montre une bande de pierre qui semble enfin froide.\n\n— Là, tu peux passer. Enfin, je crois.\n\nÀ peine avez-vous avancé qu'une ombre glisse entre vos bottes. La morsure vous fait lâcher l'outil.\n\n— Merde, recule !\n\nQuelqu'un vous tire par le bras indemne. Vous saignez ; la pierre derrière vous est encore brûlante. Personne ne prétend maintenant que la zone était sûre."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.traps_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Vous placez les pièges sur la bande de pierre chaude et faites reculer tout le monde. Un premier claquement, puis deux autres presque ensemble. Les bêtes suivent toutes le même trajet. On les retire avec de longues pinces. Personne n'a eu à y mettre les mains.",
+      "after": "Vous disposez les pièges sur le seul chemin de pierre chaude qui mène au conduit. Un ouvrier s'approche avec une pince trop courte.\n\n— Reprends la grande. J'ai pas envie de te ramasser les doigts.\n\nIl la change en grommelant. Un premier claquement retentit, puis deux autres. Les Ignifères suivent exactement le passage attendu. On les retire avec les pinces longues.\n\n— Tu vois ? dit l'ouvrier.\n\n— Oui. Surtout que tes doigts sont toujours là.\n\nL'accès est dégagé ; vous pouvez traiter l'ouverture."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.traps_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Le piège claque à vide. « Derrière ! » Vous vous retournez, mais une queue disparaît déjà sous l'établi et une autre bête vous mord. Tout le monde lève les pieds, crie, frappe trop tard. Vous vous repliez en serrant votre plaie.",
+      "after": "Le premier piège claque à vide. Quelqu'un dit qu'il faudrait le remettre droit.\n\n— Attends, je vais...\n\n— Derrière toi !\n\nVous vous retournez trop tard. Une bête file sous l'établi, une autre vous mord. Tout le monde monte sur quelque chose ou cherche une pince.\n\n— Je t'avais dit d'attendre ! crie une voix.\n\nVous vous retirez en serrant la plaie. La dispute continue derrière vous ; personne n'a encore maîtrisé le passage."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.seal_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Vous travaillez depuis le bord, sans passer devant le trou. On cale la plaque pendant que vous bouchez les fentes. « Celle du bas aussi. » Un dernier morceau, un coup de marteau. Vous vérifiez les bords à la lumière : cette fois, plus rien ne passe.",
+      "after": "Vous posez la plaque sans vous mettre devant l'ouverture. Deux ouvriers la maintiennent.\n\n— Plus haut. Non, pas de mon côté, tu m'écrases les doigts.\n\nVous redressez la tôle et bouchez les fentes une à une. Le dernier coup de marteau résonne dans le conduit.\n\nPersonne ne parle pendant un instant. Puis quelqu'un approche une lampe des bords.\n\n— Ça tient.\n\n— Pour aujourd'hui, répond le contremaître. On surveillera demain aussi.\n\nLe passage est fermé, même si la Forge n'a pas oublié ce qui s'y cachait."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.seal_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "La plaque tient. Quelqu'un laisse tomber son marteau avec un soupir de soulagement. Puis vous entendez gratter, de votre côté du mur. Un Ignifère était déjà sorti. Il vous mord avant que vous ayez le temps de lever le pied.",
+      "after": "La plaque semble tenir. Un ouvrier repose son marteau et commence déjà à parler du travail en retard.\n\nUn grattement le coupe. Du mauvais côté du mur.\n\n— Attends... il y en avait un dehors ?\n\nQuelque chose jaillit près de votre botte. La morsure est rapide ; votre jambe se dérobe.\n\n— Reculez !\n\nLa plaque tient encore, mais elle n'a pas réglé le danger qui était déjà dans l'atelier."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.smoke_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "La fumée disparaît dans le conduit. Vous attendez, outils levés, au bout du passage refroidi. Les Ignifères jaillissent, ralentissent sur les dalles, cherchent à revenir vers la chaleur. « Maintenant ! » Les ouvriers frappent avant qu'ils fassent demi-tour.",
+      "after": "La fumée passe dans le conduit. Les ouvriers se tiennent derrière les outils levés, au bout du passage que vous avez refroidi.\n\n— Tu crois qu'ils vont sortir par ici ?\n\n— Je l'espère. J'ai pas envie d'expliquer pourquoi j'ai enfumé toute la Forge pour rien.\n\nLes premières bêtes jaillissent. Leur course ralentit sur les dalles froides, puis elles cherchent à revenir vers la chaleur.\n\n— Maintenant !\n\nLes pinces tombent au bon moment. Un ouvrier tousse longtemps après les autres.\n\n— La prochaine fois, on essaie sans me cuire les poumons.\n\nLes Ignifères qui sont sortis ne bougent plus."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.smoke_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Vous surveillez le passage froid. Le premier cri vient de derrière vous. La fumée a poussé les bêtes vers une autre sortie, en plein atelier. Les ouvriers tournent leurs outils ; l'une vous atteint avant qu'ils puissent lui barrer le chemin.",
+      "after": "Vous surveillez le passage refroidi. Rien ne vient.\n\n— Ça marche ? demande quelqu'un derrière vous.\n\nLe premier cri répond à sa place. La fumée a poussé les bêtes vers une autre sortie, au milieu des postes de travail.\n\nLes ouvriers tournent avec leurs pinces. Vous essayez d'en écarter une du chemin, mais la morsure vous atteint avant que vous puissiez reculer.\n\n— On devait surveiller l'autre bout aussi ! hurle quelqu'un.\n\nPersonne ne trouve de réponse qui ne fasse pas mal."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.bait_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "L'appât bouge à peine que le premier Ignifère est dessus. Vous tirez, les autres suivent, et les pelles s'abattent. « Encore un ! » Une barre le bloque contre la pierre. On attend un moment devant le trou. Plus rien. Chacun vérifie ses jambes : pas de morsure.",
+      "after": "L'appât tremble au bout de son lien.\n\n— Pas encore, souffle un ouvrier. Attends qu'il avance.\n\nLe premier Ignifère se jette dessus. Vous tirez et les autres suivent. Les pelles tombent, puis une barre cloue le dernier contre la pierre.\n\n— C'est tout ?\n\nPersonne ne répond. Vous restez devant l'ouverture jusqu'à ce que vos jambes commencent à trembler de fatigue.\n\nUn ouvrier vérifie ses bottes, puis celles de son voisin malgré ses protestations. Aucune morsure cette fois. Vous pouvez approcher du passage."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.bait_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Le premier lézard tourne trop tôt. Les autres le suivent entre le four et vous, loin des pelles qui les attendaient. Vous lâchez l'appât. Une morsure vous coupe le souffle avant que vous ayez réussi à reculer.",
+      "after": "L'appât bouge trop tôt. La première bête s'arrête, puis tourne vers les machines. Les autres la suivent.\n\n— Ramène-les !\n\n— Comment tu veux que je les ramène ?\n\nLes pelles attendent au mauvais endroit. Vous lâchez le lien pour reculer, mais un Ignifère vous mord avant que vous trouviez votre appui.\n\nQuelqu'un vous saisit sous le bras pendant que les autres essaient de barrer la sortie. La tentative a échoué, et l'ouverture n'est pas maîtrisée."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.worker_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "« Juste devant. On attend derrière. » Vous insistez jusqu'à ce que {worker} accepte. Les Ignifères sortent et tombent dans le piège. Quand tout est fini, {worker} regarde l'endroit où vous étiez, bien à l'écart. Vous commencez à parler ; un geste vous arrête.",
+      "after": "Vous demandez à {worker} d'avancer devant l'ouverture.\n\n— Pourquoi moi ?\n\nVous insistez. La réponse arrive après un regard vers les autres ouvriers.\n\n— D'accord. Mais vous bougez si je crie.\n\nLes Ignifères sortent et tombent dans les pièges. Vous restez à distance, là où vous aviez prévu de vous tenir.\n\nQuand tout est terminé, {worker} revient sans vous regarder.\n\n— Au moins, ça a marché, vous dites.\n\n— C'est drôle comme c'est facile à dire depuis là-bas.\n\nIl reprend son poste sans accepter vos explications."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.worker_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "À votre signe, {worker} avance. Les bêtes sortent avant que le piège soit prêt. Vous entendez un cri, le bruit d'un corps sur la pierre. Quand {worker} se relève, le sang traverse déjà le vêtement. Vous tendez la main. « Me touche pas. »",
+      "after": "À votre demande, {worker} s'avance. Quelqu'un murmure qu'il faudrait attendre que les pièges soient prêts. Vous le faites taire d'un geste.\n\nLes Ignifères sortent trop tôt. Un cri, une chute, puis l'atelier entier bouge d'un seul coup.\n\nVous approchez pour aider. Le vêtement de {worker} est taché de sang ; la personne serre les dents en se relevant.\n\n— Ne me touche pas.\n\nUn collègue passe entre vous et prend le bras blessé. Personne ne demande votre avis sur la suite."
+    },
+    {
+      "language": "fr",
+      "key": "arc.ignifereFollowup.result.reported",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Vous entourez le trou à la craie et faites venir le contremaître. Il se penche, s'arrête à bonne distance. « Bon. Au moins, on sait où. » Vous lui laissez la place.",
+      "after": "Vous marquez le contour du trou et faites venir le contremaître. Il s'accroupit, regarde les griffures, puis se relève trop vite.\n\n— C'est bien. Au moins, on sait où regarder.\n\n— Et maintenant ? demande un ouvrier.\n\n— Maintenant, on va décider comment le fermer. Pas avec vos doigts, j'espère.\n\nOn commence à déplacer les outils autour du mur. Vous laissez la Forge préparer la suite. Rien n'a encore été bouché."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.lead",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Pocos días después del primer ataque de un Ignífero, otro trabajador recibe una mordedura en la Forja. El mismo corte: estrecho, limpio, profundo. Esta vez el bicho se escabulle antes de que puedan acorralarlo. El capataz se limpia las manos en el delantal. «Si hay un segundo, hay más. Hay que encontrar por dónde entran.»",
+      "after": "Otro obrero ha recibido una mordedura cerca de las máquinas de la Forja. La primera no fue un accidente aislado. El herido insiste en que puede terminar su turno, aunque se sujeta un brazo contra el cuerpo.\n\n— Sobre todo vas a terminar sangrando encima de las piezas —replica una compañera—. Siéntate.\n\nEl capataz apenas los mira. Sigue con el dedo una franja de calor por la pared.\n\n— Podemos discutir quién dejó entrar a esas porquerías o buscar su entrada. Prefiero lo segundo.\n\nLa compañera lo mira fijamente.\n\n— Y yo prefiero vendarle antes el brazo. Podemos hacer las dos cosas, ¿no?"
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.opening.lead",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Todos los ataques os llevan a la misma pared. Quema. Apartas una placa combada: detrás hay un conducto estrecho con pequeños arañazos que se pierden en la oscuridad. El trabajador que tienes al lado retira la mano. «Despacio. Con este calor, esos bichos son más rápidos que tú.»",
+      "after": "Las huellas te devuelven a la misma pared ardiente. Detrás de una chapa deformada, un conducto estrecho se pierde entre las máquinas. Sus bordes están arañados. Un obrero murmura que con este calor los Igníferos reaccionan aún más rápido. Mantiene ambas manos prudentemente a la espalda.\n\n— He pasado tres veces por aquí —dice un obrero—. Tres.\n\nAlguien responde sin mala intención: \n\n— Y pasarás una cuarta si metes ahí la mano.\n\nLevantas la chapa con una herramienta. Un pequeño ruido seco llega del conducto. Nadie se ofrece a mirar dentro."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.search_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "El rastro se acaba. Vuelves sobre tus pasos y sigues buscando, hasta que un grito te hace levantar la cabeza. Al otro extremo del taller, varios trabajadores se apiñan alrededor de alguien. El capataz te mira. Sigues sin poder enseñarle por dónde entran.",
+      "after": "Comparas huellas, grietas y el calor de las máquinas. Ninguna pista lleva a nada.\n\nAl fondo del taller alguien grita. Varios obreros abandonan sus puestos y acuden. Llegas demasiado tarde para saber qué ha pasado.\n\n— ¿Y bien? ¿Lo encontraste? —pregunta el capataz.\n\nNiegas con la cabeza.\n\n— Ya. Yo tampoco.\n\nNo te culpa. Casi es peor: la Forja vuelve al trabajo con todo el mundo vigilando el suelo."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.refused",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "«No. Lo siento.» El capataz espera un momento y se vuelve. Un trabajador cambia sus tenazas por otras más largas. Otro se revisa la caña de las botas antes de regresar al horno.",
+      "after": "— No —respondes—. No voy a encargarme.\n\nEl capataz asiente sin preguntar por qué.\n\n— Vale. Nos apañaremos con los que tenemos.\n\nUn obrero cambia unas tenazas cortas por otras más largas.\n\n— Tendría que haber hecho esto antes de la primera mordedura —le dice a su vecino.\n\nNadie te retiene. El riesgo queda en manos de quienes siguen trabajando allí."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.cool_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Se paran las máquinas de este lado y toca esperar. Cuando por fin salen los Igníferos, puedes seguir sus movimientos. «¡Ahí! ¡Debajo de las tenazas!» Esta vez, las herramientas los alcanzan. Los últimos caen en las trampas; ya podéis acercaros y cerrar el paso.",
+      "after": "Se paran las máquinas de este lado. Hay que esperar a que se enfríen y los obreros odian esperar.\n\n— Ya perdimos la mañana —refunfuña alguien.\n\n— ¿Prefieres perder una pierna?\n\nCuando por fin los Igníferos salen del conducto, puedes seguir sus movimientos sobre la piedra enfriada. Las tenazas y las trampas los interceptan.\n\n— ¡El de debajo del banco!\n\nSe cierra una última tenaza. Puedes alcanzar la abertura y cerrarla. No ponen las máquinas en marcha hasta haber revisado los rincones."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.cool_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Esperas a que se enfríe la pared. La chapa vibra y algo cruza entre tus pies. Retrocedes demasiado tarde: la mordedura te arranca un grito. La piedra sigue quemando bajo tu mano.",
+      "after": "Esperas a que la pared pierda calor. Un obrero se impacienta y te señala una franja de piedra que por fin parece fría.\n\n— Por ahí ya puedes pasar. Creo.\n\nEn cuanto avanzas, una sombra se desliza entre tus botas. La mordedura te hace soltar la herramienta.\n\n— ¡Mierda, atrás!\n\nAlguien te arrastra por el brazo sano. Estás sangrando y la piedra sigue ardiendo a tu espalda. Ahora nadie afirma que la zona fuera segura."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.traps_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Colocas las trampas sobre la franja de piedra caliente y haces retroceder a todo el mundo. Un chasquido, luego dos casi a la vez. Los bichos siguen todos el mismo recorrido. Los retiran con tenazas largas. Nadie ha tenido que meter la mano.",
+      "after": "Colocas las trampas en la única franja de piedra caliente que conduce al conducto. Un obrero se acerca con unas tenazas demasiado cortas.\n\n— Coge las largas. No pienso recogerte los dedos.\n\nLas cambia refunfuñando. Un chasquido, luego otros dos. Los Igníferos siguen justo la ruta prevista. Los retiran con las tenazas largas.\n\n— ¿Ves? —pregunta el obrero.\n\n— Sí. Sobre todo veo que sigues con todos los dedos.\n\nEl paso está despejado; puedes ocuparte de la abertura."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.traps_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "La trampa se cierra en vacío. «¡Detrás!» Te vuelves, pero una cola ya desaparece bajo el banco y otro bicho te muerde. Todo el mundo levanta los pies, grita, golpea tarde. Te retiras apretando la herida.",
+      "after": "La primera trampa se cierra en vacío. Alguien dice que habrá que enderezarla.\n\n— Espera, voy a...\n\n— ¡Detrás!\n\nTe vuelves demasiado tarde. Un animal se mete bajo el banco, otro te muerde. Todos se suben a lo primero que encuentran o buscan unas tenazas.\n\n— ¡Te dije que esperaras! —grita alguien.\n\nTe retiras apretándote la herida. La discusión sigue a tus espaldas; el paso continúa sin control."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.seal_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Trabajas desde un lado, sin ponerte delante del agujero. Sujetan la placa mientras tapas las grietas. «La de abajo también.» Un último trozo, un golpe de martillo. Revisas los bordes a la luz: esta vez no pasa nada.",
+      "after": "Colocas la chapa sin ponerte delante de la abertura. Dos obreros la sujetan.\n\n— Más arriba. No, por mi lado no, que me pillas los dedos.\n\nEnderezas la chapa y tapas las rendijas una por una. El último martillazo retumba en el conducto.\n\nNadie habla durante un instante. Luego alguien acerca una lámpara a los bordes.\n\n— Aguanta.\n\n— Hoy —responde el capataz—. Mañana miraremos otra vez.\n\nEl paso está cerrado, aunque la Forja no ha olvidado lo que escondía."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.seal_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "La placa aguanta. Alguien deja caer el martillo con un suspiro de alivio. Entonces oyes arañazos, de este lado de la pared. Un Ignífero ya había salido. Te muerde antes de que puedas levantar el pie.",
+      "after": "La chapa parece aguantar. Un obrero deja el martillo y ya está hablando del trabajo atrasado.\n\nUn arañazo interrumpe la frase. Del lado equivocado de la pared.\n\n— Espera... ¿había uno fuera?\n\nAlgo sale disparado junto a tu bota. La mordedura es rápida y la pierna te falla.\n\n— ¡Atrás!\n\nLa chapa sigue en su sitio, pero no ha eliminado el peligro que ya andaba suelto por el taller."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.smoke_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "El humo desaparece por el conducto. Esperáis con las herramientas en alto al final del pasillo enfriado. Los Igníferos salen disparados, se frenan sobre las losas y buscan volver al calor. «¡Ahora!» Los trabajadores golpean antes de que puedan darse la vuelta.",
+      "after": "El humo avanza por el conducto. Los obreros esperan con las herramientas alzadas al final del paso enfriado.\n\n— ¿Crees que saldrán por aquí?\n\n— Eso espero. No quiero explicar por qué he llenado la Forja de humo para nada.\n\nAparecen los primeros animales. Frenan sobre las losas frías, luego intentan volver al calor.\n\n— ¡Ahora!\n\nLas tenazas caen en el momento justo. Un obrero sigue tosiendo después de que los demás hayan parado.\n\n— La próxima vez, intentadlo sin cocerme los pulmones.\n\nLos Igníferos que salieron ya no se mueven."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.smoke_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Vigilas el pasillo frío. El primer grito viene de detrás. El humo ha empujado a los bichos hacia otra salida, en pleno taller. Los trabajadores giran las herramientas; uno de los animales te alcanza antes de que puedan cortarle el paso.",
+      "after": "Vigilas el paso enfriado. No sale nada.\n\n— ¿Funciona? —pregunta alguien detrás.\n\nEl primer grito responde. El humo ha llevado a los animales a otra salida, en medio de los puestos de trabajo.\n\nLos obreros giran con sus tenazas. Intentas apartar a uno de los bichos, pero la mordedura te alcanza antes de que puedas retroceder.\n\n— ¡Teníamos que vigilar el otro extremo también! —grita alguien.\n\nNadie encuentra una respuesta que no duela."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.bait_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "El cebo apenas se mueve y el primer Ignífero ya lo ha alcanzado. Tiras, los demás lo siguen y las palas caen. «¡Uno más!» Una barra lo inmoviliza contra la piedra. Esperáis un rato frente al agujero. Nada más. Cada cual se revisa las piernas: ni una mordedura.",
+      "after": "El cebo tiembla al final de su cuerda.\n\n— Aún no —susurra un obrero—. Espera a que se acerque.\n\nEl primer Ignífero se lanza sobre él. Tiras y los demás lo siguen. Las palas caen, luego una barra inmoviliza al último contra la piedra.\n\n— ¿Ya está?\n\nNadie contesta. Esperáis ante la abertura hasta que las piernas empiezan a temblarte de cansancio.\n\nUn obrero revisa sus botas y después las de su vecino, pese a las protestas. Ninguna mordedura esta vez. Puedes acercarte al conducto."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.bait_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "El primer lagarto gira antes de tiempo. Los demás lo siguen entre el horno y tú, lejos de las palas que los esperaban. Sueltas el cebo. Una mordedura te deja sin aliento antes de que logres retroceder.",
+      "after": "El cebo se mueve demasiado pronto. El primer animal se para y gira hacia las máquinas. Los demás lo siguen.\n\n— ¡Haz que vuelvan!\n\n— ¿Cómo quieres que lo haga?\n\nLas palas esperan en el lugar equivocado. Sueltas la cuerda para retroceder, pero un Ignífero te muerde antes de que encuentres apoyo.\n\nAlguien te agarra del brazo mientras los demás intentan cortarles el paso. El intento ha fracasado y la abertura sigue sin control."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.worker_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "«Ahí delante, nada más. Esperamos detrás.» Insistes hasta que {worker} acepta. Los Igníferos salen y caen en la trampa. Cuando todo termina, {worker} mira el sitio donde estabas, bien lejos. Empiezas a hablar; un gesto te frena.",
+      "after": "Pides a {worker} que se acerque primero a la abertura.\n\n— ¿Por qué yo?\n\nInsistes. La respuesta llega después de una mirada a los otros obreros.\n\n— Vale. Pero si grito, os movéis.\n\nLos Igníferos salen y caen en las trampas. Tú te quedas a la distancia que habías elegido.\n\nCuando termina todo, {worker} vuelve sin mirarte.\n\n— Por lo menos funcionó —dices.\n\n— Qué fácil decirlo desde allí.\n\nVuelve al trabajo sin aceptar tus explicaciones."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.worker_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "A tu señal, {worker} avanza. Los bichos salen antes de que la trampa esté lista. Oyes un grito y un cuerpo que golpea la piedra. Cuando {worker} se levanta, la sangre ya empapa la ropa. Extiendes la mano. «No me toques.»",
+      "after": "A tu orden, {worker} avanza. Alguien murmura que las trampas aún no están listas. Lo haces callar con un gesto.\n\nLos Igníferos salen demasiado pronto. Un grito, una caída y todo el taller se pone en movimiento.\n\nTe acercas para ayudar. La ropa de {worker} está manchada de sangre; aprieta los dientes al incorporarse.\n\n— No me toques.\n\nUn compañero se interpone y se hace cargo del brazo herido. Nadie te pide opinión sobre lo que viene ahora."
+    },
+    {
+      "language": "es",
+      "key": "arc.ignifereFollowup.result.reported",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Rodeas el agujero con tiza y llamas al capataz. Se inclina, sin acercarse demasiado. «Bueno. Al menos sabemos dónde.» Le dejas sitio.",
+      "after": "Marcas el contorno del agujero y haces venir al capataz. Se agacha a mirar las marcas, luego se incorpora demasiado deprisa.\n\n— Bien. Al menos sabemos dónde mirar.\n\n— ¿Y ahora? —pregunta un obrero.\n\n— Ahora decidiremos cómo cerrarlo. Espero que sin meter los dedos.\n\nEmpiezan a apartar herramientas junto a la pared. Dejas que la Forja prepare lo que sigue. Todavía no han tapado nada."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.lead",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Néhány nappal az első Ignifère-támadás után újabb munkást harapnak meg a kovácsműhelyben. Ugyanolyan seb: keskeny, tiszta, mély. Ezúttal a jószág elillan, mielőtt sarokba szoríthatnák. A művezető a kötényébe törli a kezét. „Ha van egy második, akkor van több is. Meg kell találni, hol jönnek be.”",
+      "after": "Újabb munkást harapott meg valami a Kohó gépei mellett. Az első harapás tehát nem elszigetelt baleset volt. A sérült ragaszkodik hozzá, hogy befejezze a műszakját, pedig szorosan a testéhez fogja a karját.\n\n– Legfeljebb összevérzed az alkatrészeket – feleli egy társa. – Ülj le.\n\nA művezető alig néz rájuk. Ujjával a fal egyik forró vonalát követi.\n\n– Vitatkozhatunk, ki engedte be ezeket a dögöket, vagy megkereshetjük, hol jöttek be. Én inkább az utóbbit csinálnám.\n\nA munkatárs rámered.\n\n– Én meg előbb bekötném a karját. Ugye mindkettő belefér?"
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.opening.lead",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Mindegyik támadás ugyanahhoz a falhoz vezet vissza. Szinte éget. Félrehúzol egy vetemedett lemezt: mögötte keskeny járat nyílik, apró karmolások vezetnek a sötétbe. A melletted álló munkás visszakapja a kezét. „Óvatosan. Ebben a melegben ezek a dögök gyorsabbak nálad.”",
+      "after": "A nyomok ugyanahhoz a forró falhoz vezetnek. Egy meghajlott lemez mögött szűk járat fut a gépek felé. A peremén karmolásnyomok vannak. Egy munkás azt mormolja, hogy ebben a melegben az Igniférek még gyorsabban reagálnak. A kezét óvatosan a háta mögött tartja.\n\n– Háromszor is elmentem mellette – mondja egy munkás. – Háromszor.\n\nValaki rosszindulat nélkül felel: \n\n– Negyedszer is elmész, ha most belenyúlsz.\n\nEgy szerszámmal megemeled a lemezt. Rövid, száraz nesz jön a járatból. Senki sem jelentkezik, hogy benézzen."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.search_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Itt véget ér a nyom. Visszamész, tovább keresel, aztán egy sikolyra felkapod a fejed. A műhely túlsó végén munkások gyűlnek valaki köré. A művezető rád néz. Még mindig nem tudod megmutatni neki, hol jutnak be.",
+      "after": "Összeveted a nyomokat, a repedéseket és a gépek hőjét. Egyik szál sem vezet sehova.\n\nA műhely végéből valaki felkiált. Többen otthagyják a helyüket, és odarohannak. Túl későn érsz oda, hogy megértsd, mi történt.\n\n– Na? Megtaláltad? – kérdi a művezető.\n\nMegrázod a fejed.\n\n– Értem. Én sem.\n\nNem hibáztat. Majdnem rosszabb így: a Kohóban újra dolgozni kezdenek, de mindenki a padlót figyeli."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.refused",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "„Nem. Sajnálom.” A művezető vár egy pillanatot, aztán elfordul. Az egyik munkás hosszabb fogóra cseréli a szerszámát. Egy másik megigazítja a csizmája szárát, mielőtt visszamegy a kemencéhez.",
+      "after": "– Nem – mondod. – Ezt nem vállalom.\n\nA művezető bólint, és nem kérdezi, miért.\n\n– Rendben. Megoldjuk azokkal, akik itt vannak.\n\nEgy munkás a rövid fogóját hosszabbra cseréli.\n\n– Ezt az első harapás előtt meg kellett volna tennem – mondja a szomszédjának.\n\nSenki sem tart vissza. A veszély azokra marad, akik tovább dolgoznak."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.cool_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Ezen az oldalon leállítják a gépeket, aztán vártok. Mire az Ignifère-k előbújnak, már követni tudod a mozgásukat. „Ott! A fogó alatt!” Ezúttal elérik őket a szerszámok. Az utolsók csapdába esnek; végre oda lehet menni és lezárni a járatot.",
+      "after": "Ezen az oldalon leállítják a gépeket. Meg kell várni, amíg kihűlnek; a munkások pedig utálnak várni.\n\n– Elment az egész délelőtt – morogja valaki.\n\n– A lábadat szívesebben elveszítenéd?\n\nAmikor az Ignifère-ek végre kijönnek a járatból, a hűlő kövön követni lehet a mozgásukat. Fogók és csapdák kapják el őket.\n\n– Az ott, a pad alatt!\n\nAz utolsó fogó is összezárul. Eléred és lezárod a nyílást. A gépeket csak akkor indítják újra, amikor a sarkokat is átnézték."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.cool_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Várod, hogy lehűljön a fal. Megremeg a lemez, aztán valami átsuhan a lábad között. Későn lépsz hátra: felkiáltasz a harapástól. A kő még mindig égeti a tenyeredet.",
+      "after": "Megvárod, amíg a fal veszít a hőjéből. Egy munkás türelmetlenül egy már hidegnek tűnő kőcsíkra mutat.\n\n– Ott már átmehetsz. Azt hiszem.\n\nAlighogy előrelépsz, egy árny suhan a csizmád között. A harapástól elejted a szerszámot.\n\n– A francba, hátra!\n\nValaki az ép karodnál fogva visszaránt. Vérzel, a mögötted lévő kő pedig még mindig forró. Most már senki sem állítja, hogy biztonságos volt."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.traps_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "A meleg kősávra rakod a csapdákat, aztán mindenkit hátrébb küldesz. Egy csattanás, majd még kettő, szinte egyszerre. A dögök mind ugyanarra mennek. Hosszú fogókkal emelik ki őket. Senkinek sem kellett közéjük nyúlnia.",
+      "after": "Csapdákat teszel a járathoz vezető egyetlen forró kősávra. Egy munkás túl rövid fogóval közeledik.\n\n– Hozd a hosszút. Nem akarom összeszedegetni az ujjaidat.\n\nMorgolódva szerszámot cserél. Egy csattanás, majd még kettő. Az Ignifère-ek pontosan a várt úton haladnak. A hosszú fogókkal távolítják el őket.\n\n– Látod? – kérdi a munkás.\n\n– Látom. Főleg azt, hogy minden ujjad megvan.\n\nAz út szabaddá válik; foglalkozhatsz a nyílással."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.traps_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "A csapda üresen csattan össze. „Mögötted!” Megfordulsz, de egy farok már el is tűnik a munkapad alatt, egy másik dög pedig beléd harap. Mindenki felkapkodja a lábát, kiabál, elkésik az ütéssel. A sebedre szorítod a kezed, és hátrálsz.",
+      "after": "Az első csapda üresen csattan. Valaki szerint ki kell egyenesíteni.\n\n– Várj, majd én...\n\n– Mögötted!\n\nTúl későn fordulsz. Egy lény a munkapad alá suhan, egy másik megharap. Mindenki felmászik valamire vagy fogóért kapkod.\n\n– Mondtam, hogy várj! – kiált valaki.\n\nA sebet szorítva hátrálsz. Mögötted tovább folyik a vita; az átjárót még mindig nem sikerült ellenőrzés alá vonni."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.seal_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Oldalról dolgozol, nem állsz a lyuk elé. Megtámasztják a lemezt, amíg betömöd a réseket. „Az alsót is.” Még egy darab, egy kalapácsütés. Fénynél végignézed a széleket: itt már semmi sem jut át.",
+      "after": "Úgy teszed fel a lemezt, hogy nem állsz a nyílás elé. Két munkás tartja.\n\n– Feljebb. Ne, ne az én oldalamon, összenyomod az ujjam!\n\nKiegyenesíted a lemezt, és egyenként tömíted a réseket. Az utolsó kalapácsütés visszhangzik a járatban.\n\nEgy pillanatig senki sem szól. Aztán valaki lámpát emel a szélekhez.\n\n– Tart.\n\n– Ma igen – feleli a művezető. – Holnap is megnézzük.\n\nA járat zárva van, bár a Kohóban senki sem felejtette el, mi rejtőzött mögötte."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.seal_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "A lemez tart. Valaki megkönnyebbülten leteszi a kalapácsát. Aztán kaparászást hallasz, a fal innenső oldalán. Egy Ignifère már korábban kijutott. Beléd harap, mielőtt felemelhetnéd a lábad.",
+      "after": "A lemez látszólag tart. Egy munkás leteszi a kalapácsot, és már a felhalmozódott munkáról beszél.\n\nKaparásszó vág a szavába. A fal rossz oldaláról.\n\n– Várj... egy már kint volt?\n\nValami a csizmád mellett előugrik. A harapás gyors, a lábad megbicsaklik.\n\n– Hátra!\n\nA lemez még a helyén van, de nem szüntette meg azt a veszélyt, amely már a műhelyben volt."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.smoke_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "A füst eltűnik a járatban. Felemelt szerszámokkal vártok a lehűtött szakasz végén. Az Ignifère-k kirontanak, lelassulnak a kövön, majd visszaindulnának a meleg felé. „Most!” A munkások lecsapnak, mielőtt a dögök megfordulhatnának.",
+      "after": "A füst végigfut a járaton. A munkások felemelt szerszámokkal várnak a lehűtött szakasz végén.\n\n– Szerinted itt jönnek ki?\n\n– Remélem. Nem szeretném megmagyarázni, miért füstöltem tele a Kohót a semmiért.\n\nAz első lények kirohannak. A hideg kövön lelassulnak, aztán visszafordulnának a hő felé.\n\n– Most!\n\nA fogók jókor csapnak le. Az egyik munkás még akkor is köhög, amikor a többiek már abbahagyták.\n\n– Legközelebb próbáljuk meg anélkül, hogy megfőznénk a tüdőmet.\n\nA kijött Ignifère-ek már nem mozognak."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.smoke_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "A lehűtött járatot figyeled. Az első kiáltás mögüled jön. A füst egy másik résen hajtotta ki a dögöket, egyenesen a műhelybe. A munkások odafordulnak a szerszámaikkal, de az egyik állat beléd mar, mielőtt elzárhatnák az útját.",
+      "after": "A lehűtött szakaszt figyeled. Semmi.\n\n– Működik? – kérdi valaki mögötted.\n\nAz első sikoly felel helyette. A füst másik kijárathoz terelte a lényeket, a munkaállomások közé.\n\nA munkások a fogóikkal fordulnak. Megpróbálsz egy lényt eltéríteni, de a harapása előbb ér, mint ahogy hátraléphetnél.\n\n– A másik végét is figyelni kellett volna! – ordítja valaki.\n\nSenki sem tud olyan választ adni, amely ne fájna."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.bait_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Alig mozdul a csali, már rajta is az első Ignifère. Meghúzod, a többi követi, és lecsapnak a lapátok. „Még egy!” Egy vasrúd a kőhöz szorítja. Vártok egy darabig a lyuk előtt. Nem jön több. Mindenki megnézi a lábát: senkit sem haraptak meg.",
+      "after": "A csali megremeg a zsinór végén.\n\n– Még ne – suttogja egy munkás. – Várd meg, amíg közelebb jön.\n\nAz első Ignifère ráveti magát. Húzol, a többiek követik. Lapátok csapódnak le, majd egy rúd a kőhöz szorítja az utolsót.\n\n– Ennyi volt?\n\nSenki sem felel. A nyílás előtt vársz, míg a lábad remegni kezd a fáradtságtól.\n\nAz egyik munkás megvizsgálja a saját csizmáját, aztán a szomszédjáét is, a tiltakozása ellenére. Ezúttal nincs harapás. Közelebb léphetsz a járathoz."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.bait_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Az első gyík túl korán fordul. A többi is a kemence és közéd rohan, messze az előkészített lapátoktól. Elejted a csalit. Egy harapástól elakad a lélegzeted, mielőtt hátrálhatnál.",
+      "after": "A csali túl korán mozdul meg. Az első lény megtorpan, majd a gépek felé fordul. A többiek követik.\n\n– Hozd őket vissza!\n\n– Szerinted hogyan?\n\nA lapátok rossz helyen várnak. Elengeded a zsinórt, hogy hátrálj, de egy Ignifère megharap, mielőtt megtalálnád a támaszt.\n\nValaki a karod alá nyúl, míg a többiek a kijáratot próbálják elzárni. A kísérlet kudarcot vallott, az átjáró továbbra is veszélyes."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.worker_success",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "„Csak oda előre. Mi mögötted várunk.” Addig győzködöd a társadat, míg {worker} bele nem egyezik. Az Ignifère-k előjönnek, és csapdába esnek. Amikor vége, {worker} a helyet nézi, ahol te álltál, jó messze mindentől. Megszólalnál, de egy kézmozdulattal leint.",
+      "after": "Megkéred {worker} nevű munkást, hogy menjen a nyílás elé.\n\n– Miért én?\n\nRagaszkodsz hozzá. A válasz a többi munkás felé vetett pillantás után érkezik.\n\n– Jó. De ha kiáltok, mozduljatok.\n\nAz Ignifère-ek kijönnek, és beleesnek a csapdákba. Te a magadnak választott távolságban maradsz.\n\nAmikor vége, {worker} rád sem nézve tér vissza.\n\n– Legalább sikerült – mondod.\n\n– Onnan könnyű ezt mondani.\n\nVisszamegy dolgozni, és nem fogadja el a magyarázkodásodat."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.worker_failure",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "A jelzésedre {worker} előrelép. A dögök kitörnek, mielőtt a csapda elkészülne. Egy kiáltás, aztán egy test csapódik a kőre. Mire {worker} feltápászkodik, a ruha már átázott a vértől. Felé nyúlsz. „Ne érj hozzám.”",
+      "after": "A kérésedre {worker} előrelép. Valaki azt mormolja, hogy a csapdák még nincsenek készen. Egy mozdulattal elhallgattatod.\n\nAz Ignifère-ek túl korán jönnek elő. Kiáltás, zuhanás; az egész műhely egyszerre mozdul.\n\nOdafordulsz segíteni. {worker} ruhája véres; összeszorított foggal áll fel.\n\n– Ne érj hozzám.\n\nEgy munkatárs közétek lép, és átkarolja a sérültet. Senki sem kérdezi meg, szerinted mi legyen ezután."
+    },
+    {
+      "language": "hu",
+      "key": "arc.ignifereFollowup.result.reported",
+      "path": "src/javascript/40-world/38-story-event-arcs.js",
+      "before": "Krétával körberajzolod a lyukat, és odahívod a művezetőt. Előrehajol, de nem megy túl közel. „Jó. Legalább tudjuk, hol.” Átadod neki a helyed.",
+      "after": "Körberajzolod a lyukat, és idehívod a művezetőt. Leguggol a karcolásokhoz, majd túl gyorsan feláll.\n\n– Jó. Legalább tudjuk, hol keressük.\n\n– És most? – kérdi egy munkás.\n\n– Most eldöntjük, hogyan zárjuk le. Remélem, nem az ujjaitokkal.\n\nElkezdik elhúzni a szerszámokat a fal közeléből. A Kohó készül a folytatásra. Egyelőre semmit sem zártak le."
+    },
+    {
+      "language": "en",
+      "key": "drugs.event.drug_ritual_invitation.scene",
+      "path": "src/javascript/52-drugs/00-drugs-copy-en.js",
+      "before": "In a low-ceilinged room, a few adults sit in a circle around a shallow metal cup. {name} waves you closer. The liquid is unmistakable: mycelium water, faintly sweet even in its smell. Nobody is laughing. “Some drink to disappear,” {name} says. “We drink to listen. If the Hum is a body, perhaps this lets us hear its blood.”",
+      "after": "In a low room, several adults sit around a shallow metal cup. Someone shifts a knee to make room for you.\n\n\"Mind my foot. I can't feel the other one already.\"\n\nA few smiles. {name} points to the cup. You recognise the sickly-sweet smell of mycelium water.\n\n\"Are we supposed to hear something?\" someone asks.\n\n\"We're mostly supposed to shut up for two minutes,\" their neighbour replies.\n\n{name} speaks up.\n\n\"Some drink so they don't have to think. Here we listen. The Hum, its rhythm... or nothing. That happens too.\"\n\nThe person who made room for you looks at the liquid, then at you.\n\n\"And if you don't want it, leave it. There are enough of us here to do stupid things already.\""
+    },
+    {
+      "language": "en",
+      "key": "drugs.event.drug_ritual_invitation.result.relief",
+      "path": "src/javascript/52-drugs/00-drugs-copy-en.js",
+      "before": "You set down the cup of {quality} water. The conversations seem farther away. You stay there, listening to the breathing around you.",
+      "after": "You set down the cup of {quality} water. Your breathing eases. The others' voices seem farther away.\n\n\"Can you hear it?\" somebody whispers.\n\nYou're not sure what you hear.\n\n\"Leave them alone,\" says another voice. \"We didn't ask for a report.\"\n\nThe circle resumes talking quietly. You sit with them for a while."
+    },
+    {
+      "language": "en",
+      "key": "drugs.event.drug_ritual_invitation.result.badReaction",
+      "path": "src/javascript/52-drugs/00-drugs-copy-en.js",
+      "before": "You push the cup of {quality} water away. Nausea rises while the others keep listening, as if your discomfort were merely another sound in the room.",
+      "after": "You push away the cup of {quality} water as nausea rises in your throat. Someone watching you shifts aside immediately.\n\n\"Give them some air.\"\n\n\"We're already at the back of the room...\"\n\n\"Then open the door!\"\n\nSomeone does. The ritual continues across the circle, but two residents stay near you while you struggle to recover."
+    },
+    {
+      "language": "en",
+      "key": "drugs.event.drug_ritual_invitation.result.overdose",
+      "path": "src/javascript/52-drugs/00-drugs-copy-en.js",
+      "before": "The cup was too much for you. Your breath slows, the room tears into disconnected fragments and the ritual continues somewhere beyond the pieces of your awareness.",
+      "after": "The cup was too much. Words come apart from faces; you try to count the people around you and lose track.\n\n\"Hey. Can you hear me?\"\n\nA hand supports your head. Another voice calls for people to move their legs, to make room. You want to answer, but the room slips away before you can work out how."
+    },
+    {
+      "language": "en",
+      "key": "drugs.event.drug_ritual_invitation.result.drink",
+      "path": "src/javascript/52-drugs/00-drugs-copy-en.js",
+      "before": "You empty the cup, then set it down gently in the middle of the circle.",
+      "after": "You drain the cup and set it down among the others' knees.\n\n\"Well?\" somebody asks far too quickly.\n\n\"Give them a second,\" a woman nearby answers. \"You said three minutes earlier.\"\n\nThe circle settles back into waiting, each in their own way."
+    },
+    {
+      "language": "en",
+      "key": "drugs.event.drug_ritual_invitation.result.ask",
+      "path": "src/javascript/52-drugs/00-drugs-copy-en.js",
+      "before": "\"A rhythm, sometimes. Other times, nothing,\" {name} replies. \"But we stay and listen. Come back if you want to try.\"",
+      "after": "\"What exactly do you hear?\"\n\n{name} looks for an answer.\n\n\"Sometimes a rhythm. And sometimes... nothing at all.\"\n\n\"Once I heard my stomach,\" someone says. \"It had opinions.\"\n\nAnother person laughs. The speaker doesn't, but isn't offended.\n\n\"If you want to come back and try, do. If you only want to ask questions, that's fine too. Just try not to talk while the others listen.\""
+    },
+    {
+      "language": "en",
+      "key": "drugs.event.drug_ritual_invitation.result.refuse",
+      "path": "src/javascript/52-drugs/00-drugs-copy-en.js",
+      "before": "You leave the cup untouched. Nobody mocks you. The circle closes again around the faintly sweet smell.",
+      "after": "You leave the cup where it is.\n\n\"No, thanks.\"\n\nThe person beside you shrugs.\n\n\"I said no the first time too.\"\n\n\"And the second?\" a voice asks.\n\n\"Mind your own cup.\"\n\nThe circle closes again without pressing you. You can leave without anyone following."
+    },
+    {
+      "language": "fr",
+      "key": "drugs.event.drug_ritual_invitation.scene",
+      "path": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+      "before": "Dans une pièce basse, quelques adultes sont assis en cercle autour d'une coupe métallique peu profonde. {name} vous fait signe d'approcher. Le liquide est reconnaissable : de l'eau de mycélium, légèrement sucrée jusque dans son odeur. Personne ne rit. « Certains boivent pour disparaître », dit {name}. « Nous, nous buvons pour écouter. Si le Bourdon est un corps, peut-être que cela nous permet d'entendre son sang. »",
+      "after": "Dans une pièce basse, plusieurs adultes sont assis autour d'une coupelle de métal. Une personne décale son genou pour vous faire de la place.\n\n— Attention, pas sur mon pied. Je sens déjà plus l'autre.\n\nQuelques sourires. {name} vous montre la coupelle. Vous reconnaissez l'odeur douceâtre de l'eau de mycélium.\n\n— On est censés entendre quelque chose ? demande quelqu'un.\n\n— On essaie surtout de se taire deux minutes, réplique son voisin.\n\n{name} intervient :\n\n— Certains boivent pour ne plus penser. Ici, on écoute. Le Bourdon, son rythme... ou rien. Ça arrive aussi.\n\nLa personne qui vous a fait une place regarde le liquide, puis vous.\n\n— Et si t'as pas envie, touche pas. On sera toujours assez nombreux à faire des bêtises."
+    },
+    {
+      "language": "fr",
+      "key": "drugs.event.drug_ritual_invitation.result.relief",
+      "path": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+      "before": "Vous reposez la coupe d’eau {quality}. Les conversations vous semblent plus lointaines. Vous restez là, à écouter les respirations autour de vous.",
+      "after": "Vous posez la coupelle d'eau {quality}. Votre respiration se calme. Les voix des autres vous parviennent de plus loin.\n\n— Tu entends ? souffle quelqu'un.\n\nVous n'êtes pas certain de ce que vous entendez.\n\n— Laisse, dit une autre voix. On lui a pas demandé un rapport.\n\nLe cercle reprend sa conversation à voix basse. Vous restez un moment assis avec eux."
+    },
+    {
+      "language": "fr",
+      "key": "drugs.event.drug_ritual_invitation.result.badReaction",
+      "path": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+      "before": "Vous écartez la coupe d’eau {quality}. La nausée monte pendant que les autres restent à écouter, comme si votre malaise n’était qu’un son de plus dans la pièce.",
+      "after": "Vous repoussez la coupelle d'eau {quality} lorsque la nausée vous monte à la gorge. Une personne qui vous observait se décale aussitôt.\n\n— Laissez de l'air.\n\n— Mais on est déjà au fond de la pièce...\n\n— Alors ouvre la porte !\n\nQuelqu'un obéit. Le rituel continue de l'autre côté du cercle, mais deux habitants restent près de vous pendant que vous essayez de reprendre vos esprits."
+    },
+    {
+      "language": "fr",
+      "key": "drugs.event.drug_ritual_invitation.result.overdose",
+      "path": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+      "before": "La coupe était trop forte pour vous. Votre souffle ralentit, la pièce se déchire en fragments sans lien et le rituel continue quelque part au-delà des morceaux de votre conscience.",
+      "after": "La coupelle a été de trop. Les mots se séparent des visages ; vous essayez de compter les gens autour de vous et perdez le fil.\n\n— Hé. Tu m'entends ?\n\nUne main vous soutient la tête. Une autre voix demande qu'on écarte les genoux, qu'on fasse de la place. Vous voudriez répondre, mais la pièce s'éloigne avant que vous trouviez comment."
+    },
+    {
+      "language": "fr",
+      "key": "drugs.event.drug_ritual_invitation.result.drink",
+      "path": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+      "before": "Vous videz la coupe, puis la reposez doucement au milieu du cercle.",
+      "after": "Vous buvez la coupelle et la reposez entre les genoux des autres.\n\n— Alors ? demande quelqu'un, beaucoup trop vite.\n\n— Laisse-lui une seconde, répond une voisine. T'avais dit trois minutes tout à l'heure.\n\nLe cercle se remet à attendre, chacun à sa manière."
+    },
+    {
+      "language": "fr",
+      "key": "drugs.event.drug_ritual_invitation.result.ask",
+      "path": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+      "before": "« Un rythme, parfois. D’autres fois, rien », répond {name}. « Mais on reste pour écouter. Reviens si tu veux essayer. »",
+      "after": "— Mais qu'est-ce que vous entendez, exactement ?\n\n{name} cherche sa réponse.\n\n— Parfois un rythme. Et parfois... rien du tout.\n\n— Une fois, j'ai entendu mon ventre, dit quelqu'un. Il avait des choses à dire.\n\nUne autre personne rit ; votre interlocuteur non, mais ne se fâche pas.\n\n— Si tu veux revenir pour essayer, reviens. Si tu veux juste poser des questions, ça va aussi. Seulement, évite de parler pendant que les autres écoutent."
+    },
+    {
+      "language": "fr",
+      "key": "drugs.event.drug_ritual_invitation.result.refuse",
+      "path": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+      "before": "Vous laissez la coupe intacte. Personne ne se moque de vous. Le cercle se referme autour de l'odeur légèrement sucrée.",
+      "after": "Vous laissez la coupelle où elle est.\n\n— Non, merci.\n\nLa personne assise près de vous hausse les épaules.\n\n— J'ai dit non la première fois aussi.\n\n— Et la deuxième ? demande une voix.\n\n— Occupe-toi de ta coupelle.\n\nLe cercle se referme sans insister. Vous pouvez sortir sans que personne vous suive."
+    },
+    {
+      "language": "es",
+      "key": "drugs.event.drug_ritual_invitation.scene",
+      "path": "src/javascript/52-drugs/02-drugs-copy-es.js",
+      "before": "En una sala de techo bajo, unos cuantos adultos están sentados en círculo alrededor de una copa metálica poco profunda. {name} te hace señas para que te acerques. El líquido es inconfundible: agua de micelio, ligeramente dulce hasta en el olor. Nadie se ríe. «Algunos beben para desaparecer», dice {name}. «Nosotros bebemos para escuchar. Si el Zumbido es un cuerpo, quizá esto nos deje oír su sangre.»",
+      "after": "En una sala de techo bajo, varios adultos se sientan alrededor de una copa metálica. Alguien aparta una rodilla para hacerte sitio.\n\n— Cuidado con mi pie. El otro ya ni lo siento.\n\nUnas cuantas sonrisas. {name} señala la copa. Reconoces el olor dulzón del agua de micelio.\n\n— ¿Se supone que tenemos que oír algo? —pregunta alguien.\n\n— Se supone, sobre todo, que tenemos que callarnos dos minutos —contesta la persona de al lado.\n\n{name} interviene.\n\n— Algunos beben para dejar de pensar. Aquí escuchamos. El Zumbido, su ritmo... o nada. Eso también pasa.\n\nQuien te hizo sitio mira el líquido y después te mira a ti.\n\n— Y si no te apetece, no lo toques. Ya somos suficientes haciendo tonterías."
+    },
+    {
+      "language": "es",
+      "key": "drugs.event.drug_ritual_invitation.result.relief",
+      "path": "src/javascript/52-drugs/02-drugs-copy-es.js",
+      "before": "Dejas la copa de agua {quality}. Las conversaciones te parecen más lejanas. Te quedas escuchando las respiraciones a tu alrededor.",
+      "after": "Dejas la copa de agua {quality}. La respiración se te calma. Las voces de los demás parecen venir de más lejos.\n\n— ¿Lo oyes? —susurra alguien.\n\nNo estás seguro de qué escuchas.\n\n— Déjalo en paz —dice otra voz—. Nadie le ha pedido un informe.\n\nEl círculo vuelve a conversar en voz baja. Te quedas un rato sentado con ellos."
+    },
+    {
+      "language": "es",
+      "key": "drugs.event.drug_ritual_invitation.result.badReaction",
+      "path": "src/javascript/52-drugs/02-drugs-copy-es.js",
+      "before": "Apartas la copa de agua {quality}. La náusea sube mientras los demás siguen escuchando, como si tu malestar fuera solo otro sonido de la sala.",
+      "after": "Apartas la copa de agua {quality} cuando las náuseas te suben por la garganta. Una persona que te observaba se hace a un lado de inmediato.\n\n— Dejadle respirar.\n\n— Pero si estamos al fondo de la sala...\n\n— ¡Pues abre la puerta!\n\nAlguien obedece. El rito continúa al otro lado del círculo, pero dos vecinos se quedan junto a ti mientras intentas recuperarte."
+    },
+    {
+      "language": "es",
+      "key": "drugs.event.drug_ritual_invitation.result.overdose",
+      "path": "src/javascript/52-drugs/02-drugs-copy-es.js",
+      "before": "La copa era demasiado para ti. La respiración se vuelve lenta, la habitación se rompe en fragmentos inconexos y el ritual continúa en algún lugar más allá de tu conciencia.",
+      "after": "La copa ha sido demasiado. Las palabras se separan de los rostros; intentas contar a las personas que te rodean y pierdes la cuenta.\n\n— Eh. ¿Me oyes?\n\nUna mano te sostiene la cabeza. Otra voz pide que aparten las piernas, que hagan sitio. Querrías responder, pero la habitación se aleja antes de que encuentres cómo."
+    },
+    {
+      "language": "es",
+      "key": "drugs.event.drug_ritual_invitation.result.drink",
+      "path": "src/javascript/52-drugs/02-drugs-copy-es.js",
+      "before": "Vacías la copa y la dejas con cuidado en el centro del círculo.",
+      "after": "Bebes la copa entera y la dejas entre las rodillas de los demás.\n\n— ¿Y bien? —pregunta alguien demasiado deprisa.\n\n— Dale un segundo —responde una mujer cercana—. Antes habías dicho tres minutos.\n\nEl círculo vuelve a esperar, cada uno a su manera."
+    },
+    {
+      "language": "es",
+      "key": "drugs.event.drug_ritual_invitation.result.ask",
+      "path": "src/javascript/52-drugs/02-drugs-copy-es.js",
+      "before": "«Un ritmo, a veces. Otras veces, nada», responde {name}. «Pero nos quedamos a escuchar. Vuelve si quieres probar.»",
+      "after": "— ¿Pero qué oís exactamente?\n\n{name} busca una respuesta.\n\n— A veces un ritmo. Y otras veces... nada de nada.\n\n— Una vez oí mi estómago —dice alguien—. Tenía mucho que contar.\n\nOtra persona se ríe. Quien te ha respondido no, pero tampoco se enfada.\n\n— Si quieres volver para probar, vuelve. Si solo quieres preguntar, también vale. Eso sí, procura no hablar mientras los demás escuchan."
+    },
+    {
+      "language": "es",
+      "key": "drugs.event.drug_ritual_invitation.result.refuse",
+      "path": "src/javascript/52-drugs/02-drugs-copy-es.js",
+      "before": "Dejas la copa intacta. Nadie se burla de ti. El círculo vuelve a cerrarse alrededor del olor levemente dulce.",
+      "after": "Dejas la copa donde está.\n\n— No, gracias.\n\nLa persona sentada a tu lado se encoge de hombros.\n\n— Yo también dije que no la primera vez.\n\n— ¿Y la segunda? —pregunta una voz.\n\n— Ocúpate de tu copa.\n\nEl círculo vuelve a cerrarse sin insistir. Puedes irte sin que nadie te siga."
+    },
+    {
+      "language": "hu",
+      "key": "drugs.event.drug_ritual_invitation.scene",
+      "path": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+      "before": "Egy alacsony szobában néhány felnőtt ül körben egy sekély fémtál körül. {name} int, hogy menj közelebb. A folyadék összetéveszthetetlen: micéliumvíz, még a szaga is enyhén édeskés. Senki sem nevet. „Van, aki azért iszik, hogy eltűnjön” – mondja {name}. „Mi azért iszunk, hogy halljunk. Ha a Zúgás egy test, talán így meghallhatjuk a vérét.”",
+      "after": "Egy alacsony szobában több felnőtt ül körben egy sekély fémedény körül. Valaki arrébb húzza a térdét, hogy neked is jusson hely.\n\n– Vigyázz a lábamra. A másikat már így sem érzem.\n\nNéhányan elmosolyodnak. {name} az edény felé int. Felismered a micéliumvíz émelyítően édeskés szagát.\n\n– Most hallanunk kellene valamit? – kérdezi valaki.\n\n– Elsősorban két percig csendben kellene lennünk – feleli a szomszédja.\n\n{name} közbeszól.\n\n– Van, aki azért iszik, hogy ne kelljen gondolkodnia. Mi figyelünk. A Zúgást, a ritmusát... vagy semmit. Olyan is van.\n\nAki helyet csinált neked, az italra, majd rád pillant.\n\n– Ha nincs kedved hozzá, ne nyúlj hozzá. Elég ostobaságot csinálunk mi így is."
+    },
+    {
+      "language": "hu",
+      "key": "drugs.event.drug_ritual_invitation.result.relief",
+      "path": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+      "before": "Leteszed a csészét, amelyben {quality} vizet kínáltak. A beszélgetések távolibbnak tűnnek. Ülve maradsz, és a körülötted lévők légzését hallgatod.",
+      "after": "Leteszed a {quality} vízzel teli edényt. Könnyebben lélegzel. A többiek hangja távolibbnak tűnik.\n\n– Hallod? – suttogja valaki.\n\nNem vagy biztos benne, mit hallasz.\n\n– Hagyd békén – mondja egy másik hang. – Nem kérünk beszámolót.\n\nA kör tagjai halkan folytatják a beszélgetést. Egy darabig velük ülsz."
+    },
+    {
+      "language": "hu",
+      "key": "drugs.event.drug_ritual_invitation.result.badReaction",
+      "path": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+      "before": "Elhúzod magadtól a csészét, amelyben {quality} vizet kínáltak. Hányinger tör rád, miközben a többiek csendben figyelnek, mintha a rosszulléted csak egy újabb hang lenne a szobában.",
+      "after": "Elhúzod magadtól a {quality} vízzel teli edényt, amikor a hányinger a torkodba szökik. Valaki, aki figyelt téged, azonnal félrehúzódik.\n\n– Adjatok neki levegőt.\n\n– De hát a szoba végében vagyunk...\n\n– Akkor nyisd ki az ajtót!\n\nValaki engedelmeskedik. A kör túloldalán folytatódik a szertartás, de két lakó melletted marad, amíg próbálsz magadhoz térni."
+    },
+    {
+      "language": "hu",
+      "key": "drugs.event.drug_ritual_invitation.result.overdose",
+      "path": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+      "before": "A csésze túl sok volt. A légzésed lelassul, a szoba összefüggéstelen darabokra törik, a szertartás pedig valahol a tudatod szélein túl folytatódik.",
+      "after": "Az edény tartalma túl sok volt. A szavak elválnak az arcoktól; megpróbálod megszámolni a körülötted ülőket, de elveszíted a fonalat.\n\n– Hé. Hallasz engem?\n\nEgy kéz megtámasztja a fejedet. Egy másik hang azt kéri, hogy húzódjanak arrébb, csináljanak helyet. Válaszolnál, de a szoba eltávolodik, mielőtt kitalálhatnád, hogyan."
+    },
+    {
+      "language": "hu",
+      "key": "drugs.event.drug_ritual_invitation.result.drink",
+      "path": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+      "before": "Kiiszod a csészét, majd óvatosan leteszed a kör közepére.",
+      "after": "Kiiszod az edényt, és leteszed a többiek térde közé.\n\n– Na? – kérdezi valaki túl hamar.\n\n– Adj neki egy percet – feleli egy közel ülő nő. – Az előbb három percet mondtál.\n\nA kör újra várakozni kezd, ki-ki a maga módján."
+    },
+    {
+      "language": "hu",
+      "key": "drugs.event.drug_ritual_invitation.result.ask",
+      "path": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+      "before": "„Néha egy ritmust. Máskor semmit” – feleli {name}. „De maradunk, és figyelünk. Gyere vissza, ha ki akarod próbálni.”",
+      "after": "– Pontosan mit hallotok?\n\n{name} keresi a választ.\n\n– Néha egy ritmust. Máskor meg... semmit.\n\n– Egyszer a gyomromat hallottam – szól valaki. – Volt véleménye.\n\nMásvalaki felnevet. A válaszoló nem, de nem is sértődik meg.\n\n– Ha ki akarod próbálni, gyere vissza. Ha csak kérdezni szeretnél, az is rendben van. Csak ne beszélj, amíg a többiek figyelnek."
+    },
+    {
+      "language": "hu",
+      "key": "drugs.event.drug_ritual_invitation.result.refuse",
+      "path": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+      "before": "Érintetlenül hagyod a csészét. Senki sem gúnyol ki. A kör újra bezárul az enyhén édeskés szag körül.",
+      "after": "Érintetlenül hagyod az edényt.\n\n– Nem, köszönöm.\n\nA melletted ülő vállat von.\n\n– Én is nemet mondtam először.\n\n– És másodszor? – kérdezi valaki.\n\n– Törődj a saját edényeddel.\n\nA kör újra összezár, senki sem győzköd. Elmehetsz anélkül, hogy bárki követne."
+    },
+    {
+      "language": "en",
+      "key": "lower.context.provocation.scene",
+      "path": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+      "before": "A conversation stops as you approach. Three people stand at the edge of the alley, leaning against repaired sheet metal.\n\n“Look at that walk.”\n\nSomeone laughs. {leader} takes half a step sideways, making you go around the group.\n\n“Hey. Talking to you. Didn't you hear?”\n\nBehind them, {others} wait for your answer. There is still enough room to keep walking.",
+      "after": "At the corner of an alley, three residents are arguing over an overturned crate. One insists they left it here yesterday. Another swears someone moved it this morning.\n\nYou approach. The argument stops.\n\n\"Look at the way that one walks,\" someone mutters. \"Like the stones owe them money.\"\n\n{leader} steps just far enough out to make passing awkward. Behind, {others} look from their companion to the crate and back.\n\n\"Well? Don't we greet people any more?\"\n\nThe way isn't blocked. You could keep walking. One of the other two is already biting back a laugh."
+    },
+    {
+      "language": "en",
+      "key": "lower.context.provocation.challenge",
+      "path": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+      "before": "“What did you just say?”\n\n{leader} steps away from the sheet metal. The other two move to either side, already watching closely.\n\n“Say it again.”\n\nYou hold their gaze. After a moment's hesitation, hands close into fists in front of you.\n\n“You and me, then. Fists. The others watch.”",
+      "after": "You turn back.\n\n\"Say that again?\"\n\n{leader} steps away from the sheet metal.\n\n\"What? The joke about how you walk?\"\n\n\"Yes.\"\n\nOne of the others makes an eager little \"oh\". A look from the leader shuts that down.\n\n\"Fine. Want to settle it? You and me. Fists, nothing else.\"\n\nThe other two are already stepping away. You can still refuse; nobody has thrown a punch."
+    },
+    {
+      "language": "en",
+      "key": "lower.context.provocation.result.ignore",
+      "path": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+      "before": "You walk around the group without stopping.\n\n“Oh, right. Not even going to answer.”\n\nA laugh follows you to the corner. Nobody comes after you. A little farther on, you hear their conversation starting up again in the same place.",
+      "after": "You walk around the group.\n\n\"Well! Not even an answer?\"\n\nA short laugh follows you. Then, before the corner, you hear: \n\n\"So whose crate is it, then?\"\n\n\"I told you I left it here. You never listen.\"\n\nYou keep going. Nobody follows; their argument started before you got here and will outlast your visit."
+    },
+    {
+      "language": "en",
+      "key": "lower.context.provocation.result.refuse",
+      "path": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+      "before": "“I've said what I had to say. I'm not fighting over it.”\n\nThe group laughs at your refusal.\n\n“Should've thought of that before!”\n\nYou walk away. They call something else after you, but nobody leaves the wall to follow.",
+      "after": "\"I answered you. I didn't say I wanted a fight.\"\n\nThe leader spreads both hands, as though deprived of a promised spectacle.\n\n\"Hear that? Comes looking for trouble, then won't finish it.\"\n\nOne of the others shrugs.\n\n\"You were the one who suggested fists, though.\"\n\nA filthy look comes their way. Suddenly the crate is very interesting. You leave without a fight. The laughter resumes, less confidently this time."
+    },
+    {
+      "language": "en",
+      "key": "lower.context.provocation.result.win",
+      "path": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+      "before": "{name} loses balance and goes down. You take a step back, hands still up.\n\n“All right. That's enough.”\n\nOne of the two who were laughing moves in to help your opponent up; the other watches you without speaking. You catch your breath and wait to see whether the fight is really over.",
+      "after": "You knock {name} down. Your opponent tries to get straight up, misses a handhold and has to sit for another second.\n\n\"I slipped.\"\n\n\"Right,\" someone from the group says. \"Slipped twice, you did.\"\n\nThe look that follows kills the joke. The others help your opponent up. You step back with your hands raised until it is clear no one intends to start again."
+    },
+    {
+      "language": "en",
+      "key": "lower.context.provocation.result.mercy",
+      "path": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+      "before": "{name} backs away, arms drawn up in front of their face. You could still hit them.\n\n“Enough?”\n\nA nod answers you. You lower your hands. The other two come closer without trying to restart the fight; you give them room.",
+      "after": "{name} backs away, a forearm protecting the face. You could press the attack, but lower your fists.\n\n\"That's enough,\" one of the spectators says. \"We saw.\"\n\nYour opponent struggles upright.\n\n\"Didn't ask you to stop.\"\n\nYou don't answer. No more blows follow. The others close in around their friend, without inviting you into the circle."
+    },
+    {
+      "language": "en",
+      "key": "lower.context.provocation.result.loss",
+      "path": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+      "before": "{name} knocks you down. You reach for something to brace against, but your hand slips in the dust.\n\n“Well? Finished?”\n\nThe other two laugh. You wait for them to back off before slowly getting to your feet. Nobody helps you.",
+      "after": "{name} knocks you into the dust. Your knee strikes the stone, and for a moment you can't tell which part of you hurts most.\n\n\"Well? Had enough?\"\n\nOne witness laughs. The other whispers something you can't hear; the laugh stops.\n\nYou get up unaided. The group moves just far enough aside to let you through and doesn't follow."
+    },
+    {
+      "language": "en",
+      "key": "lower.context.provocation.result.draw",
+      "path": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+      "before": "You grapple without either of you landing a decisive blow. A shoulder hits the sheet metal; the crash drowns out the shouting.\n\n“Stop! You're going to knock it all down!”\n\nThe others get between you. {name} braces against the wall. A few steps away, you recover your balance, breathing hard, and make no move to charge in again.",
+      "after": "You grapple until you collide with a sheet-metal wall. The crash carries much farther than the fight itself.\n\n\"Hey!\" a voice shouts from behind it. \"Going to repair my wall for me this time?\"\n\nThe other two pull you apart. {name} leans against the metal, catching breath; you do the same.\n\n\"Couldn't you hit each other two yards further along?\" the voice continues.\n\nNobody has won anything. Even your spectators look eager to get it over with."
+    },
+    {
+      "language": "en",
+      "key": "lower.context.provocation.result.overkill",
+      "path": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+      "before": "{name} has stopped fighting back. You keep hitting.\n\n“Hey! That's enough!”\n\nSomeone grabs your arm. You pull free, then finally stop. One of the two crouches beside your opponent; the other stays between you.\n\n“What's wrong with you?”\n\nYou step back. Nobody is laughing now.",
+      "after": "{name} can no longer defend against your blows, but you keep hitting.\n\n\"Hey! Leave it!\"\n\nSomeone catches you by the shoulder. The other crouches beside the person who's fallen.\n\n\"Stop touching them, damn you!\"\n\nAt last you step back. One witness keeps their body between you and your opponent. The alley has gone quiet. Nobody wants to congratulate you."
+    },
+    {
+      "language": "fr",
+      "key": "lower.context.provocation.scene",
+      "path": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+      "before": "Une conversation s'arrête à votre approche. Trois personnes occupent le bord de la ruelle, le dos contre des tôles réparées.\n\n« Regarde un peu cette démarche. »\n\nUn rire part. {leader} se décale d'un demi-pas pour vous obliger à contourner le groupe.\n\n« Hé, on te parle. T'as pas entendu ? »\n\nDerrière, {others} attendent votre réponse. L'espace qui reste suffit pour continuer à marcher.",
+      "after": "Au coin d'une ruelle, trois habitants se disputent pour savoir à qui appartient une caisse renversée. L'un insiste qu'il l'a posée ici hier. Un autre affirme qu'il a vu quelqu'un la déplacer ce matin.\n\nVous vous approchez. La dispute s'interrompt.\n\n— Regarde comment ça marche, souffle une voix. On dirait que les pavés lui doivent quelque chose.\n\n{leader} s'avance juste assez pour gêner le passage. Derrière, {others} regardent tantôt leur camarade, tantôt la caisse.\n\n— Alors ? On salue plus les gens ?\n\nLe passage n'est pas fermé. Vous pourriez vous en aller. L'un des deux autres se mord déjà la lèvre pour ne pas rire."
+    },
+    {
+      "language": "fr",
+      "key": "lower.context.provocation.challenge",
+      "path": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+      "before": "« Qu'est-ce que tu viens de dire ? »\n\n{leader} quitte la tôle. Les deux autres se poussent sur les côtés, déjà attentifs.\n\n« Répète, pour voir. »\n\nVous ne baissez pas les yeux. Après une hésitation, les mains se ferment devant vous.\n\n« Toi et moi, alors. Aux poings. Les autres regardent. »",
+      "after": "Vous vous retournez.\n\n— Tu peux répéter ?\n\n{leader} quitte l'abri de la tôle.\n\n— Quoi ? La blague sur ta démarche ?\n\n— Oui.\n\nUn des autres lâche un petit « oh » enthousiaste. Un regard du meneur suffit à le faire taire.\n\n— Bon. Tu veux régler ça ? Toi et moi. Les poings, rien d'autre.\n\nLes deux autres s'écartent déjà. Vous pouvez encore refuser : personne n'a commencé à frapper."
+    },
+    {
+      "language": "fr",
+      "key": "lower.context.provocation.result.ignore",
+      "path": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+      "before": "Vous contournez le groupe sans vous arrêter.\n\n« Ah, d'accord. Ça répond même pas. »\n\nUn rire vous suit jusqu'au tournant. Personne ne vient derrière vous. Un peu plus loin, vous entendez leur conversation reprendre au même endroit.",
+      "after": "Vous contournez le groupe.\n\n— Eh ben ! On a même pas droit à une réponse ?\n\nUn rire bref vous suit. Puis, avant le tournant, vous entendez :\n\n— Bon, alors la caisse, c'est à qui ?\n\n— J'ai dit que je l'avais posée ici. Tu m'écoutes jamais.\n\nVous continuez votre chemin. Personne ne vous poursuit ; leur querelle était là avant vous et vous survivra."
+    },
+    {
+      "language": "fr",
+      "key": "lower.context.provocation.result.refuse",
+      "path": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+      "before": "« J'ai dit ce que j'avais à dire. Je vais pas me battre pour ça. »\n\nLe groupe accueille votre refus en riant.\n\n« Fallait y penser avant ! »\n\nVous vous éloignez. On vous crie encore quelque chose, mais personne ne quitte la tôle pour vous suivre.",
+      "after": "— J'ai répondu. J'ai pas dit que je voulais me battre.\n\nLe meneur ouvre les mains, comme s'il avait été privé d'un spectacle promis.\n\n— Vous avez entendu ? Ça vient chercher des histoires et après ça veut plus.\n\nUn des deux autres hausse les épaules.\n\n— En même temps, c'est toi qui as proposé les poings.\n\nIl reçoit un regard noir et trouve soudain la caisse très intéressante. Vous partez sans combat. Les rires reprennent, cette fois moins assurés."
+    },
+    {
+      "language": "fr",
+      "key": "lower.context.provocation.result.win",
+      "path": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+      "before": "{name} perd l'équilibre et tombe. Vous reculez d'un pas, les mains encore levées.\n\n« Bon. C'est bon. »\n\nUne des deux personnes qui riaient s'approche pour aider votre adversaire à se relever ; l'autre vous surveille sans rien dire. Vous reprenez votre souffle en attendant de voir si le combat est vraiment terminé.",
+      "after": "Vous faites tomber {name}. La personne essaie de se relever d'un seul mouvement, rate son appui et doit s'asseoir une seconde.\n\n— J'ai glissé.\n\n— Oui, oui, répond quelqu'un du groupe. T'as glissé deux fois.\n\nLe regard qui suit suffit à couper la plaisanterie. On aide votre adversaire à se remettre debout. Vous reculez, les mains encore levées, jusqu'à ce que personne ne cherche à reprendre le combat."
+    },
+    {
+      "language": "fr",
+      "key": "lower.context.provocation.result.mercy",
+      "path": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+      "before": "{name} recule, les bras ramenés devant le visage. Vous pourriez encore frapper.\n\n« Ça suffit ? »\n\nUn signe de tête vous répond. Vous baissez les mains. Les deux autres se rapprochent sans chercher à relancer la bagarre ; vous leur laissez de la place.",
+      "after": "{name} recule, l'avant-bras devant le visage. Vous pourriez poursuivre, mais vous baissez les poings.\n\n— C'est bon, dit une des personnes qui regardent. On a vu.\n\nVotre adversaire se redresse avec difficulté.\n\n— Je t'ai pas demandé de t'arrêter.\n\nVous ne répondez pas. Il n'y a pas de nouveaux coups. Les autres referment le petit cercle autour de leur camarade, sans vous inviter à y entrer."
+    },
+    {
+      "language": "fr",
+      "key": "lower.context.provocation.result.loss",
+      "path": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+      "before": "{name} vous fait tomber. Vous cherchez un appui, mais votre main glisse dans la poussière.\n\n« Alors ? T'as fini ? »\n\nLes deux autres rient. Vous attendez qu'on recule avant de vous remettre debout, lentement. Personne ne vous aide.",
+      "after": "{name} vous fait tomber au milieu de la poussière. Un genou heurte la pierre et vous restez un instant sans savoir lequel de vos membres vous fait le plus mal.\n\n— Alors ? C'est bon ?\n\nUn des témoins rit. L'autre lui souffle quelque chose que vous n'entendez pas ; le rire s'arrête.\n\nVous vous redressez sans aide. Le groupe s'écarte juste assez pour vous laisser passer et ne vous suit pas."
+    },
+    {
+      "language": "fr",
+      "key": "lower.context.provocation.result.draw",
+      "path": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+      "before": "Vous restez aux prises sans réussir à placer un coup décisif. Une épaule heurte la tôle ; le fracas couvre les cris.\n\n« Arrêtez, vous allez tout défoncer ! »\n\nLes autres se mettent entre vous. {name} reprend appui contre le mur. Vous retrouvez votre équilibre à quelques pas, le souffle court, sans chercher à repartir à l'assaut.",
+      "after": "Vous restez accrochés l'un à l'autre jusqu'à heurter une plaque de tôle. Le bruit porte beaucoup plus loin que la bagarre.\n\n— Hé ! crie une voix derrière le mur. C'est encore ma cloison que vous réparez pas, après ?\n\nLes deux autres vous séparent. {name} recule contre la tôle en reprenant son souffle ; vous en faites autant.\n\n— Vous pouvez pas vous taper deux mètres plus loin ? reprend la voix.\n\nPersonne n'a remporté quoi que ce soit. Cette fois, même vos spectateurs ont l'air pressés d'en finir."
+    },
+    {
+      "language": "fr",
+      "key": "lower.context.provocation.result.overkill",
+      "path": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+      "before": "{name} a cessé de riposter. Vous frappez encore.\n\n« Hé ! Ça suffit ! »\n\nOn vous saisit par le bras. Vous vous dégagez, puis vous arrêtez enfin. Une des deux personnes s'accroupit près de votre adversaire ; l'autre reste entre vous.\n\n« Qu'est-ce qui te prend ? »\n\nVous reculez. Plus personne ne rit.",
+      "after": "{name} ne se défend plus et vous frappez encore.\n\n— Hé ! Laisse !\n\nUne personne vous prend par l'épaule, l'autre se met à genoux près de celui qui vient de tomber.\n\n— Arrête de le toucher, putain !\n\nVous finissez par reculer. L'un des témoins garde son corps entre vous et votre adversaire. La ruelle est devenue silencieuse ; personne n'a envie de vous féliciter."
+    },
+    {
+      "language": "es",
+      "key": "lower.context.provocation.scene",
+      "path": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+      "before": "Una conversación se corta al acercarte. Tres personas ocupan el borde del callejón, apoyadas contra unas chapas reparadas.\n\n«Mira qué forma de andar.»\n\nAlguien se ríe. {leader} da medio paso a un lado y te obliga a rodear al grupo.\n\n«Eh, te estamos hablando. ¿No has oído?»\n\nDetrás, {others} esperan tu respuesta. El espacio que queda basta para seguir andando.",
+      "after": "En una esquina de la calleja, tres vecinos discuten por una caja volcada. Uno asegura que la dejó allí ayer. Otro jura que vio a alguien moverla esta mañana.\n\nTe acercas. La discusión se interrumpe.\n\n— Mira cómo anda —murmura una voz—. Como si los adoquines le debieran dinero.\n\n{leader} se adelanta lo justo para estorbarte el paso. Detrás, {others} miran alternativamente a su compañero y a la caja.\n\n— ¿Qué? ¿Ya no se saluda a nadie?\n\nLa calle no está cerrada. Podrías seguir andando. Uno de los otros dos ya está mordiéndose los labios para no reírse."
+    },
+    {
+      "language": "es",
+      "key": "lower.context.provocation.challenge",
+      "path": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+      "before": "«¿Qué acabas de decir?»\n\n{leader} se separa de la chapa. Las otras dos personas se echan a los lados, pendientes de lo que pase.\n\n«Repítelo, a ver.»\n\nNo bajas la mirada. Tras una vacilación, las manos que tienes delante se cierran en puños.\n\n«Tú y yo, entonces. A puños. El resto mira.»",
+      "after": "Te das la vuelta.\n\n— ¿Puedes repetir eso?\n\n{leader} se aparta de la chapa.\n\n— ¿Qué? ¿La broma sobre cómo caminas?\n\n— Esa.\n\nUno de los otros suelta un «oh» entusiasmado. Una mirada del cabecilla le hace callar.\n\n— Bien. ¿Quieres arreglarlo? Tú y yo. A puñetazos, nada más.\n\nLos otros dos ya se están apartando. Todavía puedes negarte; nadie ha lanzado el primer golpe."
+    },
+    {
+      "language": "es",
+      "key": "lower.context.provocation.result.ignore",
+      "path": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+      "before": "Rodeas al grupo sin detenerte.\n\n«Ah, vale. Ni se digna contestar.»\n\nUna risa te acompaña hasta la esquina. Nadie viene detrás de ti. Un poco más lejos oyes que vuelven a conversar en el mismo sitio.",
+      "after": "Rodeas al grupo.\n\n— ¡Vaya! ¿Ni siquiera contesta?\n\nTe sigue una risa breve. Luego, antes de doblar la esquina, aún alcanzas a oír cómo siguen discutiendo.\n\n— Bueno, ¿y de quién es la caja?\n\n— Te he dicho que la dejé aquí. Es que nunca escuchas.\n\nSigues tu camino. Nadie te persigue; su discusión empezó antes de que llegaras y seguirá después."
+    },
+    {
+      "language": "es",
+      "key": "lower.context.provocation.result.refuse",
+      "path": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+      "before": "«Ya he dicho lo que tenía que decir. No voy a pelearme por esto.»\n\nEl grupo recibe tu negativa entre risas.\n\n«¡Haberlo pensado antes!»\n\nTe alejas. Te gritan algo más, pero nadie se separa de la chapa para seguirte.",
+      "after": "— Te he contestado. No he dicho que quisiera pelearme.\n\nEl cabecilla abre las manos como si le hubieran quitado un espectáculo prometido.\n\n— ¿Lo habéis oído? Viene buscando lío y luego se echa atrás.\n\nUno de los otros se encoge de hombros.\n\n— Pero si tú has propuesto lo de los puños.\n\nRecibe una mirada asesina y, de pronto, la caja parece fascinante. Te marchas sin pelear. Las risas vuelven, con menos seguridad."
+    },
+    {
+      "language": "es",
+      "key": "lower.context.provocation.result.win",
+      "path": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+      "before": "{name} pierde el equilibrio y cae. Retrocedes un paso, con las manos todavía en alto.\n\n«Vale. Ya está.»\n\nUna de las dos personas que se reían se acerca a ayudar a tu rival a levantarse; la otra te vigila en silencio. Recuperas el aliento y esperas a ver si la pelea ha terminado de verdad.",
+      "after": "Derribas a {name}. Tu adversario intenta levantarse de golpe, falla el apoyo y tiene que quedarse sentado otro momento.\n\n— Me he resbalado.\n\n— Sí, claro —dice alguien del grupo—. Dos veces.\n\nUna mirada basta para cortar la broma. Los demás ayudan a tu adversario a levantarse. Retrocedes con las manos alzadas hasta comprobar que nadie piensa reanudar el combate."
+    },
+    {
+      "language": "es",
+      "key": "lower.context.provocation.result.mercy",
+      "path": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+      "before": "{name} retrocede con los brazos delante de la cara. Todavía podrías golpear.\n\n«¿Basta?»\n\nUn gesto de cabeza te responde. Bajas las manos. Las otras dos personas se acercan sin intentar reanudar la pelea; les dejas espacio.",
+      "after": "{name} retrocede, cubriéndose la cara con el antebrazo. Podrías seguir atacando, pero bajas los puños.\n\n— Ya está —dice alguien que mira—. Lo hemos visto.\n\nTu adversario se endereza con dificultad.\n\n— No te he pedido que pares.\n\nNo contestas. No hay más golpes. Los demás se agrupan alrededor de su compañero, sin invitarte a acercarte."
+    },
+    {
+      "language": "es",
+      "key": "lower.context.provocation.result.loss",
+      "path": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+      "before": "{name} te derriba. Buscas dónde apoyarte, pero la mano resbala en el polvo.\n\n«¿Qué? ¿Has terminado?»\n\nLas otras dos personas se ríen. Esperas a que retrocedan antes de ponerte en pie, despacio. Nadie te ayuda.",
+      "after": "{name} te derriba en medio del polvo. La rodilla golpea la piedra y durante un instante no sabes qué parte del cuerpo te duele más.\n\n— ¿Qué? ¿Ya tienes bastante?\n\nUno de los testigos se ríe. El otro le susurra algo que no alcanzas a oír; la risa se corta.\n\nTe levantas sin ayuda. El grupo se aparta lo justo para dejarte pasar y no te persigue."
+    },
+    {
+      "language": "es",
+      "key": "lower.context.provocation.result.draw",
+      "path": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+      "before": "Os agarráis sin que nadie consiga dar un golpe decisivo. Un hombro choca contra la chapa; el estruendo tapa los gritos.\n\n«¡Parad, que lo vais a destrozar todo!»\n\nLas otras dos personas se interponen. {name} se apoya en la pared. A unos pasos recuperas el equilibrio, sin aliento y sin intentar lanzarte otra vez al ataque.",
+      "after": "Seguís agarrados el uno al otro hasta chocar contra una pared de chapa. El estruendo llega mucho más lejos que la pelea.\n\n— ¡Eh! —grita alguien detrás—. ¿Esta vez vais a repararme la pared?\n\nLos otros dos os separan. {name} se apoya en la chapa para recuperar el aliento; tú también.\n\n— ¿No podéis pegaros dos metros más allá? —insiste la voz.\n\nNadie ha ganado nada. Hasta vuestros espectadores parecen deseosos de acabar."
+    },
+    {
+      "language": "es",
+      "key": "lower.context.provocation.result.overkill",
+      "path": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+      "before": "{name} ha dejado de responder a los golpes. Tú sigues.\n\n«¡Eh! ¡Ya basta!»\n\nTe agarran del brazo. Te sueltas y al fin paras. Una de las otras dos personas se agacha junto a tu rival; la otra se queda en medio.\n\n«¿Qué te pasa?»\n\nRetrocedes. Ya nadie se ríe.",
+      "after": "{name} ya no puede defenderse y tú sigues golpeando.\n\n— ¡Eh! ¡Déjalo!\n\nAlguien te agarra del hombro. La otra persona se arrodilla junto a quien acaba de caer.\n\n— ¡No vuelvas a tocarlo, joder!\n\nPor fin retrocedes. Un testigo mantiene su cuerpo entre tú y tu adversario. La calleja se ha quedado en silencio. Nadie tiene ganas de felicitarte."
+    },
+    {
+      "language": "hu",
+      "key": "lower.context.provocation.scene",
+      "path": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+      "before": "Egy beszélgetés félbeszakad, amikor közelebb érsz. Hárman állnak a sikátor szélén, a javított lemezfalnak támaszkodva.\n\n„Nézd már, hogy jár.”\n\nValaki felnevet. {leader} fél lépéssel arrébb mozdul, hogy meg kelljen kerülnöd a csoportot.\n\n„Hé, hozzád beszélünk. Nem hallottad?”\n\nMögötte {others} várják a válaszodat. Marad annyi hely, hogy továbbmehess.",
+      "after": "Egy sikátor sarkán három lakó egy felborult ládán veszekszik. Az egyik állítja, hogy tegnap ő tette ide. A másik esküszik, hogy ma reggel látta, amint valaki odébb húzza.\n\nKözeledsz, a vita félbeszakad.\n\n– Nézd már, hogy jár – mormogja valaki. – Mintha a kövek tartoznának neki.\n\n{leader} épp csak annyira lép előre, hogy kerülgetned kelljen. Mögötte {others} hol a társukat, hol a ládát nézik.\n\n– Na? Már köszönni sem szokás?\n\nAz út nincs elzárva. Továbbmehetnél. A másik kettő közül az egyik már az ajkát harapdálja, hogy ne nevesse el magát."
+    },
+    {
+      "language": "hu",
+      "key": "lower.context.provocation.challenge",
+      "path": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+      "before": "„Mit mondtál?”\n\n{leader} ellép a lemezfaltól. A másik kettő kétoldalt helyezkedik el, már figyelnek.\n\n„Mondd még egyszer.”\n\nNem kapod el a tekinteted. Rövid habozás után ökölbe zárulnak előtted a kezek.\n\n„Akkor te meg én. Puszta kézzel. A többiek nézik.”",
+      "after": "Visszafordulsz.\n\n– Ezt megismételnéd?\n\n{leader} ellép a lemezfaltól.\n\n– Mit? A járásodról szóló viccet?\n\n– Azt.\n\nAz egyik társa lelkesen felnyög: „óóó”. A vezető pillantása azonnal elhallgattatja.\n\n– Jó. Akkor rendezzük? Te meg én. Ököllel. Semmi mással.\n\nA másik kettő már hátrébb húzódik. Még nemet mondhatsz: senki sem ütött."
+    },
+    {
+      "language": "hu",
+      "key": "lower.context.provocation.result.ignore",
+      "path": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+      "before": "Megállás nélkül kerülöd meg őket.\n\n„Ja, értem. Válaszra se méltat.”\n\nA nevetés a sarokig kísér. Senki sem jön utánad. Kicsit távolabbról hallod, ahogy ugyanott újra beszélgetni kezdenek.",
+      "after": "Megkerülöd a csoportot.\n\n– Na tessék! Még válaszolni sem tud?\n\nRövid nevetés kísér. A kanyar előtt még hallod: \n\n– Akkor most kié az a láda?\n\n– Mondtam, hogy tegnap én tettem ide. Soha nem figyelsz rám.\n\nMész tovább. Senki sem követ. Az ő vitájuk már érkezésed előtt elkezdődött, és utánad is folytatódik."
+    },
+    {
+      "language": "hu",
+      "key": "lower.context.provocation.result.refuse",
+      "path": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+      "before": "„Elmondtam, amit akartam. Ezért nem fogok verekedni.”\n\nA visszautasítást nevetés fogadja.\n\n„Erre előbb kellett volna gondolni!”\n\nElindulsz. Még kiáltanak valamit utánad, de senki sem mozdul el a lemezfaltól, hogy kövessen.",
+      "after": "– Válaszoltam. Nem mondtam, hogy verekedni akarok.\n\nA vezető széttárja a karját, mintha elvettek volna tőle egy ígért műsort.\n\n– Halljátok? Idejön kötekedni, aztán nem meri végigcsinálni.\n\nAz egyik társa vállat von.\n\n– Az öklözést azért te javasoltad.\n\nGyilkos pillantást kap, és egyszerre roppant érdekesnek találja a ládát. Verekedés nélkül indulsz tovább. A nevetés újra felhangzik, de már kevésbé magabiztosan."
+    },
+    {
+      "language": "hu",
+      "key": "lower.context.provocation.result.win",
+      "path": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+      "before": "{name} elveszíti az egyensúlyát és elesik. Hátralépsz egyet, a kezedet még mindig magad előtt tartva.\n\n„Jó. Elég.”\n\nAz előbb nevető kettő közül az egyik odalép, hogy felsegítse az ellenfeledet; a másik szótlanul figyel. Kifújod magad, és várod, tényleg vége van-e a verekedésnek.",
+      "after": "A földre döntöd {name} ellenfeledet. Egy mozdulattal próbál felpattanni, de félrenyúl, és egy pillanatra vissza kell ülnie.\n\n– Megcsúsztam.\n\n– Persze – feleli valaki a csoportból. – Kétszer is.\n\nEgy pillantás elég, hogy véget vessen a viccnek. A többiek felsegítik az ellenfeledet. Felemelt kézzel hátrálsz, amíg biztos nem lesz, hogy senki sem kezdi újra."
+    },
+    {
+      "language": "hu",
+      "key": "lower.context.provocation.result.mercy",
+      "path": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+      "before": "{name} hátrál, karját az arca elé húzva. Még üthetnél.\n\n„Elég?”\n\nEgy bólintás a válasz. Leengeded a kezed. A másik kettő közelebb jön, de nem próbálják újrakezdeni a verekedést; helyet hagysz nekik.",
+      "after": "{name} hátrál, alkarjával védi az arcát. Folytathatnád, de leengeded az öklöd.\n\n– Elég volt – mondja az egyik néző. – Láttuk.\n\nAz ellenfeled nehezen kiegyenesedik.\n\n– Nem kértelek, hogy állj le.\n\nNem válaszolsz. Nem csattan több ütés. A többiek köré gyűlnek, de téged nem hívnak maguk közé."
+    },
+    {
+      "language": "hu",
+      "key": "lower.context.provocation.result.loss",
+      "path": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+      "before": "{name} a földre üt. Támaszt keresel, de a tenyered megcsúszik a porban.\n\n„Na? Befejezted?”\n\nA másik kettő nevet. Megvárod, amíg hátrébb lépnek, aztán lassan feltápászkodsz. Senki sem segít.",
+      "after": "{name} a porba taszít. A térded a kőnek ütődik, és egy pillanatig azt sem tudod, hol fáj jobban.\n\n– Na? Ennyi volt?\n\nAz egyik néző felnevet. A másik súg neki valamit, amit nem hallasz; a nevetés elhallgat.\n\nSegítség nélkül feltápászkodsz. A csoport éppen csak annyira húzódik félre, hogy elférj, és nem követnek."
+    },
+    {
+      "language": "hu",
+      "key": "lower.context.provocation.result.draw",
+      "path": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+      "before": "Egymásba kapaszkodtok, de egyikőtök sem tud döntő ütést bevinni. Egy váll a lemeznek csapódik; a csattanás elnyomja a kiáltásokat.\n\n„Hagyjátok abba, mindent szétvertek!”\n\nA többiek közétek állnak. {name} a falnak támaszkodik. Néhány lépésnyire visszanyered az egyensúlyodat, kapkodod a levegőt, és nem indulsz újra támadásba.",
+      "after": "Addig kapaszkodtok egymásba, míg neki nem csapódtok a lemezfalnak. A dörrenés sokkal messzebbre hallatszik, mint maga a verekedés.\n\n– Hé! – kiáltja valaki a fal túloldaláról. – Most legalább megjavítjátok a falamat?\n\nA másik kettő szétválaszt benneteket. {name} a lemeznek támaszkodva kapkod levegőért, te is így teszel.\n\n– Nem tudnátok két méterrel arrébb püfölni egymást? – folytatja a hang.\n\nSenki sem nyert semmit. Már a nézőitek is azt szeretnék, hogy vége legyen."
+    },
+    {
+      "language": "hu",
+      "key": "lower.context.provocation.result.overkill",
+      "path": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+      "before": "{name} már nem üt vissza. Te tovább ütöd.\n\n„Hé! Elég!”\n\nValaki megragadja a karodat. Kirántod, aztán végre abbahagyod. A másik kettő közül az egyik az ellenfeled mellé guggol; a másik köztetek marad.\n\n„Mi ütött beléd?”\n\nHátralépsz. Már senki sem nevet.",
+      "after": "{name} már nem képes védekezni, te mégis tovább ütöd.\n\n– Hé! Hagyd békén!\n\nValaki vállon ragad. A másik letérdel a földre került ember mellé.\n\n– Ne nyúlj hozzá többet, a francba!\n\nVégül hátrébb lépsz. Az egyik tanú a testével áll közéd és az ellenfeled közé. A sikátor elcsendesedett. Senki sem akar gratulálni neked."
+    },
+    {
+      "language": "en",
+      "key": "council.leadership096.coalition.result.compassionate.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-en-096.js",
+      "before": "The registry records {name}’s agreement to back a shared position on {axis}. A note accompanies the signature: “We will also have to defend it to those who gain nothing.”",
+      "after": "A reply from {name} confirms support for your shared position on {axis}. Almost all of it has been copied out neatly, except for two handwritten lines: \n\n\"I'll help defend it. But I wish someone would tell me how to explain it to the people who gain nothing. Not just tell them to wait. We've told them that often enough.\"\n\nAnother note in the margin: \"If you work out how to put it, tell me. I haven't.\"\n\nThe agreement is recorded. The explanation still needs finding."
+    },
+    {
+      "language": "en",
+      "key": "council.leadership096.coalition.result.compassionate.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-en-096.js",
+      "before": "{name} agrees to oppose a position on {axis} with you. On the paper filed with the clerk: “Not to humiliate the people arguing for it. To stop us forgetting who will pay for it.”",
+      "after": "{name} agrees to oppose the proposed course on {axis} with you. The reply contains a sentence crossed out so hard the paper is nearly torn. Beneath it: \n\n\"No. I won't say the people on the other side are bastards. Some of them really think they're helping. But they should have to explain their decision to the people who will live with it. At least look them in the eye.\"\n\nThe registry records your shared opposition. Anger hasn't turned every opponent into a monster."
+    },
+    {
+      "language": "en",
+      "key": "council.leadership096.coalition.result.stern.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-en-096.js",
+      "before": "{name} agrees to support the shared line on {axis}. The slip bears a terse annotation: “Agreed on the substance. I will not sign a promise we cannot keep.”",
+      "after": "On {axis}, {name} agrees to back your joint position. The reply does not begin with any polite preliminaries: \n\n\"I'll support it. But take out the bit about guaranteed results. Having the nerve to vote for a measure doesn't mean pretending it's bound to work.\"\n\nThe word \"guaranteed\" has been crossed out twice on the returned sheet. The agreement is firm; it does not include promises nobody can keep."
+    },
+    {
+      "language": "en",
+      "key": "council.leadership096.coalition.result.stern.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-en-096.js",
+      "before": "{name} agrees to oppose this line on {axis}. The clerk receives a two-line note: “Specific objections. No insults. I want this to stand up when we read it after the vote.”",
+      "after": "{name} commits to opposing the proposed course on {axis} with you. Three versions of the reply appear in the file: the first full of reproaches, the second full of corrections, the third much shorter.\n\n\"There. That's the one we'll submit. I've written enough stupid things in anger today.\"\n\nThe final note sets out specific objections. The anger hasn't gone; it has simply stopped doing the arguments' work."
+    },
+    {
+      "language": "en",
+      "key": "council.leadership096.coalition.result.cautious.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-en-096.js",
+      "before": "{name} agrees to move closer to your position on {axis}, but crosses out the word “final” before signing. “We agree on this. We will see about the rest.”",
+      "after": "{name} agrees to support your position on {axis}, provided the document is amended. The word \"final\" has been crossed out. Then written again further down. Then crossed out a second time.\n\n\"It's not that I plan to abandon you tomorrow. But if things change, I want to be able to say they've changed, without being accused of breaking a promise I never made.\"\n\nThe shared position is recorded. It does not bind every future vote."
+    },
+    {
+      "language": "en",
+      "key": "council.leadership096.coalition.result.cautious.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-en-096.js",
+      "before": "{name} agrees to oppose this line on {axis} with you. One condition is written at the bottom: “We should also offer a way forward. Saying no will not be enough.”",
+      "after": "{name} agrees to join your opposition to the proposal on {axis}. Before confirming, someone has added a question to the bottom of the page: \"And then?\"\n\nThe reply explains: \n\n\"I'll say no with you. But don't make me claim that doing nothing will be enough. People will ask what we suggest instead, and they'll be right. I don't have an answer yet. Do you?\"\n\nYour shared refusal is on record. No alternative proposal exists yet."
+    },
+    {
+      "language": "es",
+      "key": "council.leadership096.coalition.result.compassionate.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-es-096.js",
+      "before": "El registro consigna el acuerdo de {name} para apoyar una posición común sobre {axis}. Junto a la firma hay una nota: «También habrá que defenderla ante quienes no ganen nada».",
+      "after": "La respuesta de {name} confirma su apoyo a vuestra postura común sobre {axis}. Casi todo está pasado a limpio, salvo dos líneas añadidas a mano: \n\n«Ayudaré a defenderla. Pero me gustaría que alguien me dijera cómo explicársela a quienes no ganan nada. No basta con pedirles que esperen. Ya les hemos dicho eso demasiadas veces».\n\nOtra nota en el margen: «Y si encuentras la forma de decirlo, cuéntamela. Yo no la tengo».\n\nEl acuerdo queda registrado. La explicación aún está por encontrar."
+    },
+    {
+      "language": "es",
+      "key": "council.leadership096.coalition.result.compassionate.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-es-096.js",
+      "before": "{name} acepta oponerse contigo a una orientación sobre {axis}. En la hoja entregada al registro: «No para humillar a quienes la defienden. Para que no olvidemos quién pagará el precio».",
+      "after": "{name} acepta oponerse contigo a la orientación propuesta sobre {axis}. En la respuesta hay una frase tachada con tanta fuerza que casi ha rasgado el papel. Debajo se lee: \n\n«No. No quiero decir que los del otro lado sean unos canallas. Algunos creen de verdad que ayudan. Pero que vayan ellos a explicar la decisión a quienes tendrán que soportarla. Que al menos los miren a la cara».\n\nEl registro deja constancia de vuestra oposición común. El enfado no convierte a todos los adversarios en monstruos."
+    },
+    {
+      "language": "es",
+      "key": "council.leadership096.coalition.result.stern.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-es-096.js",
+      "before": "{name} acepta apoyar la línea común sobre {axis}. En la hoja hay una anotación escueta: «De acuerdo en lo esencial. No firmaré una promesa imposible de cumplir».",
+      "after": "Sobre {axis}, {name} acepta defender vuestra postura común. La respuesta no empieza con ninguna cortesía: \n\n«La apoyo. Pero quita la frase de los resultados garantizados. Tener el valor de votar una medida no obliga a fingir que funcionará».\n\nLa palabra «garantizados» está tachada dos veces en la hoja devuelta. El acuerdo es firme, pero no incluye promesas imposibles."
+    },
+    {
+      "language": "es",
+      "key": "council.leadership096.coalition.result.stern.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-es-096.js",
+      "before": "{name} acepta combatir esa orientación sobre {axis}. El registro recibe una nota de dos líneas: «Objeciones concretas. Nada de insultos. Quiero poder releer esto después de votar».",
+      "after": "{name} se compromete a combatir contigo la orientación propuesta sobre {axis}. En el expediente aparecen tres versiones de la respuesta: la primera llena de reproches, la segunda de correcciones, la tercera mucho más breve.\n\n«Ya está. Esa es la que presentaremos. Hoy he escrito bastantes tonterías en caliente».\n\nLa nota definitiva contiene objeciones concretas. El enfado sigue ahí, pero ha dejado de sustituir a los argumentos."
+    },
+    {
+      "language": "es",
+      "key": "council.leadership096.coalition.result.cautious.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-es-096.js",
+      "before": "{name} acepta acercarse a tu postura sobre {axis}, pero tacha la palabra «definitivo» antes de firmar. «En esto estamos de acuerdo. Lo demás ya veremos».",
+      "after": "{name} acepta apoyar tu posición sobre {axis} con una corrección en el documento. La palabra «definitivo» está tachada. Luego aparece otra vez más abajo. Después, vuelve a estar tachada.\n\n«No es que piense dejarte tirado mañana. Pero si cambian las cosas, quiero poder reconocerlo sin que me acusen de traicionar una promesa que nunca hice».\n\nLa posición común queda registrada. No compromete todos los votos futuros."
+    },
+    {
+      "language": "es",
+      "key": "council.leadership096.coalition.result.cautious.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-es-096.js",
+      "before": "{name} acepta oponerse contigo a esa orientación sobre {axis}. Al pie de la hoja figura una condición: «También tendremos que proponer una salida. Decir que no será insuficiente».",
+      "after": "{name} acepta unirse a tu oposición a la propuesta sobre {axis}. Antes de confirmar, ha añadido una pregunta al pie del papel: «¿Y después?».\n\nLa respuesta aclara: \n\n«Diré que no contigo. Pero no me hagas decir que bastará con no hacer nada. La gente preguntará qué proponemos en su lugar y tendrá razón. Todavía no tengo la respuesta. ¿Tú sí?».\n\nEl rechazo común queda registrado. Aún no existe una contrapropuesta."
+    },
+    {
+      "language": "fr",
+      "key": "council.leadership096.coalition.result.compassionate.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-fr-096.js",
+      "before": "Le greffe consigne l’accord de {name} pour appuyer une position commune sur {axis}. Une remarque accompagne la signature : « Il faudra aussi la défendre devant ceux qui n’auront rien gagné. »",
+      "after": "La réponse de {name} arrive avec l'accord pour soutenir votre position sur {axis}. Le texte est presque entièrement recopié au propre, sauf deux lignes ajoutées à la main :\n\n« Je suis d'accord pour la défendre. Mais j'aimerais qu'on m'explique comment la présenter à ceux qui n'y gagneront rien. Pas leur dire de patienter. On leur a déjà beaucoup dit ça. »\n\nUne seconde note, dans la marge : « Et si tu trouves une bonne façon de le dire, donne-la-moi. Moi, je n'en ai pas. »\n\nL'accord est enregistré. L'explication, elle, reste à trouver."
+    },
+    {
+      "language": "fr",
+      "key": "council.leadership096.coalition.result.compassionate.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-fr-096.js",
+      "before": "{name} accepte de s’opposer avec vous à une orientation sur {axis}. Sur le feuillet remis au greffe : « Pas pour humilier ceux qui la défendent. Pour éviter qu’on oublie qui en paiera le prix. »",
+      "after": "{name} confirme son accord pour vous opposer à l'orientation envisagée sur {axis}. La réponse contient une phrase barrée si fort que le papier s'est presque déchiré. Dessous, on peut lire :\n\n« Non. Je ne veux pas dire que ceux d'en face sont des salauds. Certains pensent vraiment aider. Mais qu'ils viennent expliquer leur décision aux gens qui devront la supporter, eux. Qu'ils les regardent au moins. »\n\nLe greffe prend acte de votre opposition commune. La rancune ne transforme pas pour autant tous vos adversaires en monstres."
+    },
+    {
+      "language": "fr",
+      "key": "council.leadership096.coalition.result.stern.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-fr-096.js",
+      "before": "{name} accepte de soutenir la ligne commune sur {axis}. Le feuillet porte une annotation sèche : « D’accord sur le fond. Je ne signerai pas une promesse qu’on ne peut pas tenir. »",
+      "after": "Sur {axis}, {name} accepte de soutenir votre position commune. La réponse ne commence pas par une formule de politesse :\n\n« Je soutiens. En revanche, enlève la phrase sur les résultats garantis. Qu'on ait le courage de voter pour une mesure n'oblige pas à prétendre qu'elle réussira. »\n\nLe mot « garantis » est rayé deux fois sur le feuillet retourné. L'accord est net ; il n'inclut pas les promesses que personne n'est en mesure de tenir."
+    },
+    {
+      "language": "fr",
+      "key": "council.leadership096.coalition.result.stern.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-fr-096.js",
+      "before": "{name} accepte de combattre cette orientation sur {axis}. Le greffe reçoit une note en deux lignes : « Objections précises. Pas d’insultes. Je veux qu’on puisse relire ça après le vote. »",
+      "after": "{name} s'engage à combattre avec vous l'orientation proposée sur {axis}. Trois versions de la réponse se succèdent dans le dossier : la première est pleine de reproches, la deuxième de corrections, la troisième plus courte.\n\n« Voilà. C'est celle-là qu'on déposera. J'ai écrit assez de bêtises sous le coup de la colère aujourd'hui. »\n\nLa note finale énumère des objections précises. La colère n'a pas disparu ; elle a simplement cessé de faire le travail à la place des arguments."
+    },
+    {
+      "language": "fr",
+      "key": "council.leadership096.coalition.result.cautious.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-fr-096.js",
+      "before": "{name} accepte de se rapprocher de votre position sur {axis}, mais rature le mot « définitif » avant de signer. « On s’entend là-dessus. Pour le reste, on verra. »",
+      "after": "{name} accepte de soutenir votre position sur {axis}, avec une correction à apporter au document. Le mot « définitif » a été rayé. Puis réécrit plus bas. Puis rayé une seconde fois.\n\n« Ce n'est pas que je compte vous lâcher demain. Mais si les choses changent, je veux pouvoir dire qu'elles ont changé. Sans qu'on m'accuse d'avoir trahi une promesse que je n'ai jamais faite. »\n\nLa position commune est enregistrée. Rien n'indique qu'elle engage tous les votes futurs."
+    },
+    {
+      "language": "fr",
+      "key": "council.leadership096.coalition.result.cautious.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-fr-096.js",
+      "before": "{name} accepte de s’opposer avec vous à cette orientation sur {axis}. Une condition, écrite au bas de la feuille : « Qu’on propose aussi une issue. Dire non ne suffira pas. »",
+      "after": "{name} accepte de vous rejoindre dans l'opposition à la proposition sur {axis}. Avant de confirmer, une question a été ajoutée au bas du papier : « Et après ? »\n\nLa réponse précise :\n\n« Je dirai non avec vous. Mais ne me fais pas dire que ne rien faire suffira. Les gens viendront demander ce qu'on propose à la place, et ils auront raison. Je n'ai pas encore la réponse. Toi ? »\n\nLe refus commun est bien enregistré. Le contre-projet n'existe pas encore."
+    },
+    {
+      "language": "hu",
+      "key": "council.leadership096.coalition.result.compassionate.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-hu-096.js",
+      "before": "Az iktató rögzíti, hogy {name} támogat egy közös álláspontot {axis} ügyében. Az aláírás mellett megjegyzés áll: „Azok előtt is meg kell majd védenünk, akik semmit sem nyernek vele.”",
+      "after": "{name} válasza megerősíti, hogy támogatja a közös álláspontot {axis} ügyében. A lap majdnem teljesen tisztázat, csak két sort írtak hozzá kézzel: \n\n„Kiállok mellette. De mondja már meg valaki, hogyan magyarázzam el azoknak, akik semmit sem nyernek vele. Ne csak azt mondjuk, hogy várjanak. Ezt már túl sokszor mondtuk nekik.”\n\nA margón újabb megjegyzés: „Ha megtalálod a jó szavakat, szólj. Nekem nincsenek meg.”\n\nAz egyezséget rögzítik. A magyarázat még hiányzik."
+    },
+    {
+      "language": "hu",
+      "key": "council.leadership096.coalition.result.compassionate.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-hu-096.js",
+      "before": "{name} beleegyezik, hogy önnel együtt ellenezzen egy {axis} tárgyú irányvonalat. Az iktatott lapon ez áll: „Nem azért, hogy megszégyenítsük a támogatóit. Hanem hogy ne feledjük, ki fizeti meg az árát.”",
+      "after": "{name} elfogadja, hogy veled együtt ellenezze a {axis} ügyében javasolt irányt. A válaszban egy mondatot olyan erősen áthúztak, hogy majdnem kiszakadt a papír. Alatta ez olvasható: \n\n„Nem. Nem mondom, hogy a másik oldalon mindenki gazember. Van, aki tényleg segíteni akar. De menjenek oda, és magyarázzák el a döntést azoknak, akik viselni fogják. Legalább nézzenek a szemükbe.”\n\nA nyilvántartás rögzíti a közös ellenkezést. A harag nem tesz minden ellenfélből szörnyeteget."
+    },
+    {
+      "language": "hu",
+      "key": "council.leadership096.coalition.result.stern.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-hu-096.js",
+      "before": "{name} elfogadja a közös irányvonal támogatását {axis} ügyében. A lapon szűkszavú megjegyzés áll: „A lényeggel egyetértek. Betarthatatlan ígéretet nem írok alá.”",
+      "after": "{name} elfogadja a közös álláspont támogatását {axis} ügyében. A válasz nem udvariaskodással kezdődik: \n\n„Támogatom. De a biztos eredményről szóló részt húzd ki. Attól, hogy van merszünk megszavazni valamit, még nem kell úgy tennünk, mintha biztosan beválna.”\n\nA visszaküldött lapon a „biztos” szót kétszer is áthúzták. A megállapodás egyértelmű, de nem terjed ki betarthatatlan ígéretekre."
+    },
+    {
+      "language": "hu",
+      "key": "council.leadership096.coalition.result.stern.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-hu-096.js",
+      "before": "{name} beleegyezik, hogy ellenezze a {axis} ügyében javasolt irányt. Az iktatóba kétsoros megjegyzés kerül: „Pontos kifogások. Sértegetés nélkül. A szavazás után is vállalható legyen.”",
+      "after": "{name} vállalja, hogy veled együtt ellenezze a {axis} ügyében javasolt irányt. Az iratokban három változat maradt: az első szemrehányásokkal teli, a második javításokkal, a harmadik jóval rövidebb.\n\n„Na. Ezt adjuk be. Mára elég ostobaságot írtam már dühömben.”\n\nA végső feljegyzés pontos kifogásokat sorol. A harag megmaradt, de már nem az érvek helyett beszél."
+    },
+    {
+      "language": "hu",
+      "key": "council.leadership096.coalition.result.cautious.support",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-hu-096.js",
+      "before": "{name} közelebb kerül az ön álláspontjához {axis} ügyében, de aláírás előtt kihúzza a „végleges” szót. „Ebben egyetértünk. A többit majd meglátjuk.”",
+      "after": "{name} elfogadja a közös álláspont támogatását {axis} ügyében, de javítást kér a szövegben. A „végleges” szót áthúzta. Aztán lejjebb újra leírta. Majd másodszor is áthúzta.\n\n„Nem arról van szó, hogy holnap magadra hagylak. De ha megváltoznak a körülmények, hadd mondhassam ki, hogy megváltoztak, anélkül hogy olyan ígéret megszegésével vádolnának, amelyet sosem tettem.”\n\nA közös álláspontot nyilvántartásba veszik. A jövő összes szavazását nem köti."
+    },
+    {
+      "language": "hu",
+      "key": "council.leadership096.coalition.result.cautious.oppose",
+      "path": "src/javascript/83-council-house/74-council-leadership-copy-hu-096.js",
+      "before": "{name} vállalja, hogy önnel együtt ellenezze az {axis} tárgyú irányvonalat. A lap aljára egy feltételt ír: „Kiutat is javasoljunk. A nem önmagában kevés lesz.”",
+      "after": "{name} vállalja, hogy veled együtt ellenezze a {axis} ügyében tett javaslatot. Mielőtt véglegesítené, egy kérdést ír a lap aljára: „És utána?”\n\nA válasz így folytatódik: \n\n„Veled együtt nemet mondok. De ne állítsd, hogy a semmittevés elég lesz. Az emberek megkérdezik majd, mit ajánlunk helyette, és igazuk lesz. Nekem még nincs válaszom. Neked?”\n\nA közös elutasítást rögzítik. Ellenjavaslat még nem született."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.lead.1",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "Your training is over. Your arms are still heavy when you turn away from the floor and step back without looking.",
+      "after": "Training is over. You flex your stiff fingers as you step backwards towards the bench where you left your things. Someone has just pushed that bench to one side."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.lead.2",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "Your shoulder slams into someone, hard enough to knock them half a step off balance. {name} only just catches themself.",
+      "after": "You collide with a shoulder. {name} nearly drops a water flask, catches it by the neck and stares at you as if you'd done it on purpose."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.lead.3",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "“Can't you watch where you're going?” Instead of moving on, they turn round and plant themselves in front of you, shoulders squared. “Hey. I'm talking to you.” Around you, two or three heads have already turned.",
+      "after": "\"Can't you watch where you're going?\"\n\nYou open your mouth. Someone nearby snickers. The other person whirls around.\n\n\"What's funny?\"\n\nThe laughter stops. The anger turns back on you.\n\n\"You. Stay right there. I'm talking to you.\"\n\nThere's room to walk away. But several people are watching, and your opponent seems determined not to look foolish in front of them."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.apology.exceptional",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "\"Sorry. Wasn't looking. You all right?\" You stop and wait for the answer. Facing you, {name} checks their shoulder, then lets out a breath. \"Yes. Yeah, I'm fine. Mind out next time.\"",
+      "after": "\"Sorry. I stepped back without looking. Are you hurt?\"\n\n{name} checks an arm, then the flask whose cap has worked loose.\n\n\"No. Well, I don't think so. It's just...\"\n\nThe cap falls to the floor. You pick it up; it's taken from you with a grimace.\n\n\"I was already in a foul mood before you turned up, all right? Still. Watch yourself.\""
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.apology.success",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "You admit you should have looked before stepping back. A grunt answers you, then {name} moves aside. \"Yeah. Fine.\" You can go on your way.",
+      "after": "You admit you stepped backwards without looking. {name} already has an unpleasant reply ready, but it hangs in the air for a moment.\n\n\"Right. There you go. Wasn't difficult, was it?\"\n\nYou move aside. The other person retrieves the flask and mutters something, but doesn't follow you."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.apology.partial",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "\"I said I was sorry.\" Your insistence finally gets {name} moving, but they bump your shoulder on the way past. \"Watch where you're going.\" This time, it goes no further.",
+      "after": "\"I've apologised,\" you repeat. \"What else do you want?\"\n\n\"You could let me answer, for a start!\"\n\n{name} brushes against you deliberately while passing, shoulder first this time.\n\n\"There. Now neither of us looks where we're going.\"\n\nA witness smothers a laugh. No fight breaks out, but this is hardly a reconciliation."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.apology.failure",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "“Don't talk to me like I'm three.” The harder you try to smooth it over, the harder their face sets. A hand shoves you in the chest: you're getting this fight whether you want it or not.",
+      "after": "You try to explain that it was an accident.\n\n\"Oh, so I'm making a fuss about nothing?\"\n\n\"That's not what I said.\"\n\n\"Then stop telling me how I'm supposed to feel.\"\n\nYour opponent shoves you with both hands. The bench and the flask have ceased to matter. The fight begins."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.apology.disaster",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "You start to apologise. \"No. Don't talk to me.\" As you open your mouth again, {name} swings. You have not raised your hands yet.",
+      "after": "\"Sorry,\" you begin. \"I only meant to...\"\n\n\"No. You're not giving me a little speech in front of everyone.\"\n\n{name} strikes while you're still searching for the words. Your hands aren't up in time."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.pay.accepted",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "You hold out three tokens. {name} looks at them, then at you. The anger turns into a short, ugly smile. “At least you learn fast.” The tokens disappear into their hand.",
+      "after": "You offer three tokens to settle it. {name} looks astonished, then studies the coins as if checking for a trick.\n\n\"Hang on. You're actually paying?\"\n\nYou hold out your hand. The tokens vanish.\n\n\"Well, then... watch where you're going.\"\n\nThe other person heads back to training, trying to conceal a smile. You've paid three tokens for knocking someone's shoulder."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.pay.offended",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "You offer three tokens. {name} stares at your hand as if you'd just spat on them. “You think you can buy me?” The first punch comes before you've even pulled your hand back.",
+      "after": "You hold out three tokens. {name} takes half a step back.\n\n\"What's that supposed to be?\"\n\n\"So we can leave it there.\"\n\n\"You think I'm begging for scraps? In front of them?\"\n\nYour open hand hangs between you. The other person knocks it aside and lunges."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.result.win",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "You knock {name} down and step back. \"That's enough.\" A hand reaches between you to prevent another round. Around you, training starts again, though a few people are still watching you.",
+      "after": "You knock {name} to the floor. The flask rolls away again, close to the spectators' feet.\n\n\"All right,\" your opponent says, sitting up. \"All right, that's enough.\"\n\nSomeone holds out an arm to keep you apart; another picks up the flask and puts it on the bench without a word. Training resumes, but your opponent doesn't speak to you again."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.result.mercy",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "When {name} backs off, you don't push it. Fists drop without another blow being thrown.",
+      "after": "You can see that {name} can't keep up. You lower your fists before the next blow.\n\n\"What?\" the other person pants. \"You're stopping?\"\n\n\"Yes.\"\n\nA second passes. Your opponent slowly lets both arms fall. There's no handshake, no thanks; just two people deciding not to hit each other any more."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.result.loss",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "{name} gets the better of you. You end up on the floor with the taste of blood in your mouth while the room slowly goes back to training.",
+      "after": "You fall sideways and bite the inside of your cheek. {name} stands over you, panting.\n\n\"All right. Stay there a moment.\"\n\nYou're mostly waiting for your legs to work again. Someone shifts the bench to make room for you. The sound of training returns, more embarrassed than triumphant."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.result.draw",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "Hands catch your arms and pull you apart. \"Separate ways. Come on.\" You catch your breath, keeping your distance.",
+      "after": "A third person gets between you and takes an elbow for the trouble.\n\n\"Enough! Are you here to train or break my bench?\"\n\nYou're both pulled away by an arm. Your opponent tries to say something more; nobody listens. You end up at opposite ends of the room, annoyed and breathless."
+    },
+    {
+      "language": "en",
+      "key": "barracks.context.trainingBump.result.overkill",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "You keep going while {name} is already trying to back away. One more blow. \"Enough!\" This time, someone catches your arm. Training around you has stopped; nobody urges you on.",
+      "after": "Even when {name} tries to back away, you keep striking. Someone shouts your name; another person steps in and takes your shoulder straight in the chest.\n\n\"Stop! Look, it's over!\"\n\nEventually you lower your hands. On the floor, your opponent struggles for breath. Nobody resumes training. One witness goes for help while the others keep you back."
+    },
+    {
+      "language": "en",
+      "key": "barracks.daily.packageSearch.lead",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "Two guards block your way. \"Pockets. Empty them.\" You start to comply, but a finger is already pointing to where you put the parcel. \"And that?\"",
+      "after": "Two guards block your way. The younger one starts to say something, but the other cuts him off.\n\n\"Pockets. Everything on the table.\"\n\nYou empty what you can. One finger remains pointed at the pocket containing the parcel you were asked to hold.\n\n\"And that?\"\n\n\"Do we have to unwrap it as well?\" the younger guard asks.\n\n\"If you need to ask, then yes.\"\n\nThe younger man stops smiling. Both guards watch your hand."
+    },
+    {
+      "language": "en",
+      "key": "barracks.daily.packageSearch.result.cleared",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "You explain how the parcel ended up in your hands. The guards confer in low voices, then wave you through. You reach towards the parcel once more. \"That stays with us.\"",
+      "after": "You explain who handed you the parcel and how it happened. The younger guard writes on a scrap of paper.\n\n\"We can check that,\" he says to his colleague.\n\n\"Then we will.\"\n\nThey return your belongings one by one. When you reach for the parcel, the older guard draws it away.\n\n\"Not that.\"\n\n\"But you just said...\"\n\n\"I said you could go. That's different.\"\n\nThe younger guard studies his notes without speaking. You can leave; the parcel stays with the guards."
+    },
+    {
+      "language": "en",
+      "key": "barracks.daily.packageSearch.result.hidden",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "They search the pockets you offer, then make you turn around. You keep your movements steady and unhurried. \"All right. Go.\" The parcel is still there, out of sight; you wait a little longer before touching it.",
+      "after": "The first guard searches the pockets you offer. The second tells you to turn around. Beneath the cloth, the parcel slips a fraction; you hold it steady without rushing.\n\n\"What's in your sleeve?\"\n\n\"Nothing.\"\n\nThe guard feels the seam and hesitates, then lets go when his colleague calls him over to another inspection.\n\n\"All right. Move.\"\n\nYou walk at the same pace. Only around the corner do you check that the parcel is still there."
+    },
+    {
+      "language": "en",
+      "key": "barracks.daily.packageSearch.result.fined",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "The parcel is tucked under an arm. Your tokens are counted: {fine} for the fine. When you try to explain who gave you the parcel, all they ask for is your name. They write it down.",
+      "after": "The guard opens the parcel and won't let you see what is inside.\n\n\"I can tell you who gave it to me.\"\n\n\"Your name first.\"\n\nYou give it. The younger guard asks whether he should write down the other person's name too.\n\n\"We'll deal with that later,\" his colleague says.\n\nHe counts what he can take: {fine} token(s). The parcel is confiscated. The paper bearing your name remains in plain sight on the table."
+    },
+    {
+      "language": "en",
+      "key": "barracks.daily.packageSearch.result.detained",
+      "path": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "before": "The cell door closes. At first, you get up whenever footsteps approach. Later, you stay where you are. Six hours pass before they let you out, dry-throated and hungry. \"The parcel's been confiscated.\" Your name stays on the guard's list.",
+      "after": "The cell door slams. You try once more to explain that the parcel wasn't yours, but the footsteps retreat.\n\nLater, the younger guard passes the bars carrying a jug. You ask whether anyone has even looked for the person who handed you the parcel.\n\n\"I was just told to keep you here.\"\n\n\"And the parcel?\"\n\nHe puts the jug down without looking at you.\n\n\"Confiscated.\"\n\nSix hours after your arrival, they finally open the door. You come out tired and hungry. Your name is still in the guard register."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.lead.1",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Votre entraînement vient de se terminer. Vous avez encore les bras lourds lorsque vous quittez l'aire d'exercice et reculez sans regarder.",
+      "after": "Votre entraînement vient de finir. Vous essayez de dérouiller vos doigts en reculant vers le banc où vous avez laissé vos affaires. Quelqu'un vient justement de pousser ce banc de côté."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.lead.2",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Votre épaule rentre dans quelqu'un, assez fort pour lui faire perdre un demi-pas. {name} se rattrape de justesse.",
+      "after": "Vous heurtez une épaule. {name} renverse presque sa gourde, la rattrape du bout des doigts et vous dévisage comme si vous aviez fait exprès."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.lead.3",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "« Tu peux pas regarder où tu vas ? » Au lieu de passer son chemin, l'autre fait demi-tour et se plante devant vous, épaules carrées. « Hé. Je te parle. » Autour, deux ou trois têtes se sont déjà tournées.",
+      "after": "— Tu peux pas faire attention ?\n\nVous ouvrez la bouche. À deux pas, quelqu'un ricane. Votre voisin se retourne vivement.\n\n— Y a quoi de drôle ?\n\nLe rire s'arrête. C'est maintenant vers vous que la colère revient.\n\n— Toi, bouge pas. Je t'ai parlé.\n\nLe chemin reste libre. Mais plusieurs personnes regardent, et la personne semble beaucoup tenir à ne pas perdre la face."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.apology.exceptional",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "« Pardon. Je regardais pas. Ça va ? » Vous vous arrêtez vraiment pour attendre la réponse. En face, {name} vérifie son épaule, puis laisse échapper un souffle. « Oui. Oui, ça va. Fais gaffe la prochaine fois. »",
+      "after": "— Pardon. Je reculais sans regarder. Tu t'es fait mal ?\n\n{name} inspecte son bras, puis la gourde dont le bouchon s'est dévissé.\n\n— Non. Enfin, je crois pas. C'est juste...\n\nLe bouchon tombe par terre. Vous le ramassez ; on vous le prend avec une grimace.\n\n— J'étais déjà de mauvaise humeur avant que tu arrives, d'accord ? Mais regarde quand même où tu vas."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.apology.success",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Vous reconnaissez que vous auriez dû regarder avant de reculer. Un grognement vous répond, puis {name} se décale. « Ouais. Bon. » Vous pouvez reprendre votre chemin.",
+      "after": "Vous reconnaissez avoir reculé sans regarder. {name} a déjà préparé une réponse désagréable ; elle reste un instant suspendue.\n\n— Bon. Voilà. C'était pas compliqué.\n\nVous vous écartez. La personne récupère sa gourde et grommelle encore, mais ne vous suit pas."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.apology.partial",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "« Je t'ai dit pardon. » Votre insistance finit par faire bouger {name}, mais le passage vous vaut un coup d'épaule en retour. « Regarde où tu vas. » Cette fois, le ton ne monte pas davantage.",
+      "after": "— Je m'excuse, vous répétez. Qu'est-ce que tu veux de plus ?\n\n— Déjà, que tu me laisses répondre !\n\n{name} vous frôle volontairement en passant, avec l'épaule cette fois.\n\n— Voilà. Maintenant on est deux à pas regarder.\n\nUn des témoins étouffe un rire. Personne ne se bat, mais ce n'est certainement pas une réconciliation."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.apology.failure",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "« Me parle pas comme si j'avais trois ans. » Plus vous cherchez à apaiser les choses, plus son visage se ferme. Une main vous pousse en plein torse : la bagarre, vous l'aurez, que vous la vouliez ou non.",
+      "after": "Vous essayez d'expliquer que ce n'était qu'un accident.\n\n— Ah, donc c'est moi qui en fais trop ?\n\n— C'est pas ce que j'ai dit.\n\n— Alors arrête de m'expliquer ce que je dois ressentir.\n\nVotre adversaire vous repousse des deux mains. Cette fois, il n'est plus question du banc ni de la gourde. L'affrontement commence."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.apology.disaster",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Vous commencez à vous excuser. « Non. Me parle pas. » Au moment où vous ouvrez de nouveau la bouche, {name} frappe. Vous n'avez pas encore levé les mains.",
+      "after": "— Pardon, vous commencez. Je voulais juste...\n\n— Non. Tu vas pas me faire ton petit discours devant tout le monde.\n\n{name} frappe pendant que vous cherchez encore vos mots. Vos mains ne sont pas montées assez vite."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.pay.accepted",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Vous tendez trois jetons. {name} les regarde, puis vous regarde. La colère devient un petit sourire mauvais. « Au moins, tu comprends vite. » Les jetons disparaissent dans sa main.",
+      "after": "Vous proposez trois jetons pour régler l'affaire. {name} vous regarde, étonné, puis examine les pièces comme s'il fallait y chercher un piège.\n\n— Attends. Tu paies vraiment ?\n\nVous tendez la main. Les jetons disparaissent.\n\n— Bon, eh bien... fais attention, alors.\n\nLa personne retourne à son entraînement avec un sourire qu'elle essaie de cacher. Vous venez de payer trois jetons pour une épaule heurtée."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.pay.offended",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Vous proposez trois jetons. {name} fixe votre main comme si vous veniez de lui cracher dessus. « Tu crois que tu peux m'acheter ? » Le premier coup part avant que vous ayez retiré la main.",
+      "after": "Vous présentez trois jetons. {name} recule d'un demi-pas.\n\n— C'est quoi, ça ?\n\n— Pour qu'on en reste là.\n\n— Tu crois que je suis venu réclamer l'aumône ? Devant eux ?\n\nLa main que vous tendez reste ouverte entre vous. La personne la repousse d'un coup et se jette sur vous."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.result.win",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Vous faites tomber {name} et reculez d'un pas. « C'est bon. » Une main se tend entre vous pour empêcher la reprise. Autour, les exercices recommencent, mais vous sentez encore l'attention de quelques personnes.",
+      "after": "Vous mettez {name} à terre. La gourde roule encore une fois, tout près des pieds de ceux qui regardent.\n\n— Bon, dit votre adversaire en se redressant. Bon, ça suffit.\n\nUne personne tend le bras pour vous séparer ; une autre ramasse la gourde et la pose sans un mot sur le banc. Les exercices recommencent, mais votre adversaire ne vous adresse plus la parole."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.result.mercy",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Quand {name} recule, vous n'insistez pas. Les poings retombent sans qu'un autre coup soit porté.",
+      "after": "Vous voyez que {name} ne peut plus suivre. Vous baissez les poings avant le coup suivant.\n\n— Quoi ? souffle l'autre. Tu t'arrêtes ?\n\n— Oui.\n\nUne seconde passe. Votre adversaire remet lentement ses mains le long du corps. Il n'y a ni poignée de main ni merci ; seulement deux personnes qui décident de ne pas se frapper davantage."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.result.loss",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "{name} prend le dessus. Vous finissez au sol, le goût du sang dans la bouche, pendant que la salle reprend lentement l'entraînement.",
+      "after": "Vous tombez sur le côté et mordez votre joue. {name} reste debout au-dessus de vous, essoufflé.\n\n— C'est bon. Reste là deux secondes.\n\nVous attendez surtout que vos jambes répondent. Quelqu'un déplace le banc pour vous dégager un peu de place. Le bruit des exercices reprend, plus gêné que triomphal."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.result.draw",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Des mains vous saisissent les bras et vous écartent. « On se sépare. Allez. » Vous reprenez votre souffle sans vous rapprocher.",
+      "after": "Une troisième personne se glisse entre vous et reçoit un coup de coude pour sa peine.\n\n— Ça suffit ! Vous êtes là pour vous entraîner ou pour me casser le banc ?\n\nOn vous tire chacun par un bras. Votre adversaire essaie encore de répondre ; personne ne l'écoute. Vous vous retrouvez à deux extrémités de la salle, vexés et à bout de souffle."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.context.trainingBump.result.overkill",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Vous poursuivez alors que {name} cherche déjà à s'écarter. Un coup de plus. « Ça suffit ! » Cette fois, on vous retient par le bras. Les exercices autour se sont arrêtés ; personne ne vous encourage à continuer.",
+      "after": "Même lorsque {name} essaie de reculer, vous frappez encore. Une personne crie votre nom ; une autre s'interpose et reçoit votre épaule en plein torse.\n\n— Arrête ! Regarde, c'est fini !\n\nVous finissez par baisser les mains. À terre, votre adversaire cherche son souffle. Personne ne reprend l'entraînement. Un témoin part appeler de l'aide tandis que les autres vous tiennent à distance."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.daily.packageSearch.lead",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Deux gardes vous coupent le passage. « Les poches. Videz-les. » Vous commencez à obéir, mais un doigt désigne déjà l'endroit où vous avez rangé le paquet. « Et ça ? »",
+      "after": "Deux gardes vous barrent le passage. Le plus jeune commence à dire quelque chose ; l'autre l'interrompt.\n\n— Les poches. Tout sur la table.\n\nVous sortez ce que vous avez. Un doigt reste pointé vers la poche où se trouve le paquet confié plus tôt.\n\n— Et ça ?\n\n— Il faut même défaire le tissu ? demande le jeune garde.\n\n— Si tu poses la question, c'est que oui.\n\nLe jeune ne sourit plus. Vous sentez les deux regards peser sur votre main."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.daily.packageSearch.result.cleared",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Vous racontez comment le paquet s'est retrouvé dans vos mains. Les gardes se concertent à voix basse, puis vous font signe de passer. Vous tendez encore la main vers le paquet. « Ça, on le garde. »",
+      "after": "Vous expliquez qui vous a confié le paquet et dans quelles circonstances. Le plus jeune garde prend des notes sur un morceau de papier.\n\n— Ça, c'est vérifiable, dit-il à son collègue.\n\n— Alors on vérifiera.\n\nOn vous rend vos affaires, une à une. Quand vous tendez la main vers le paquet, l'autre garde le retire.\n\n— Pas celui-là.\n\n— Mais vous venez de dire...\n\n— Que tu pouvais passer. C'est pas la même chose.\n\nLe jeune garde regarde son papier sans intervenir. Vous pouvez partir ; le paquet reste aux mains de la garde."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.daily.packageSearch.result.hidden",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "On fouille les poches que vous présentez, puis on vous fait tourner. Vous gardez le même rythme, les mêmes gestes. « Bon. Allez. » Le paquet est toujours là, hors de vue ; vous attendez encore avant de le toucher.",
+      "after": "Le premier garde fouille les poches que vous présentez. Le second vous demande de vous retourner. Sous le tissu, le paquet glisse d'un travers de doigt ; vous le maintenez sans vous précipiter.\n\n— Qu'est-ce que t'as dans la manche ?\n\n— Rien.\n\nLe garde tâte la couture, hésite, puis lâche prise quand son collègue l'appelle pour un autre contrôle.\n\n— Bon. Avance.\n\nVous avancez à la même vitesse. Ce n'est qu'au tournant que vous vérifiez que le paquet est toujours là."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.daily.packageSearch.result.fined",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "Le paquet disparaît sous un bras. On compte vos jetons : {fine} pour l'amende. Quand vous essayez de parler de la personne qui vous l'a confié, on vous demande seulement votre nom, puis on le note.",
+      "after": "Le garde déplie le paquet et ne vous laisse pas regarder ce qu'il y trouve.\n\n— Je peux vous dire qui me l'a donné.\n\n— Ton nom d'abord.\n\nVous le donnez. Le plus jeune demande s'il faut écrire aussi celui de l'autre personne.\n\n— On verra plus tard, répond son collègue.\n\nIl compte ce qu'il peut prélever : {fine} jeton(s). Le paquet est confisqué. Le papier avec votre nom, lui, reste bien visible sur la table."
+    },
+    {
+      "language": "fr",
+      "key": "barracks.daily.packageSearch.result.detained",
+      "path": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "before": "La porte de la cellule se referme. Au début, vous vous levez chaque fois que des pas approchent. Puis vous restez sur place. Six heures passent avant qu'on vous fasse sortir, la gorge sèche et le ventre vide. « Pour le paquet, c'est confisqué. » Votre nom reste sur la liste de garde.",
+      "after": "La porte de la cellule claque. Vous essayez encore d'expliquer que le paquet n'était pas à vous, mais les pas s'éloignent.\n\nPlus tard, le jeune garde passe devant les barreaux avec une cruche. Vous lui demandez si quelqu'un a au moins cherché la personne qui vous a donné le paquet.\n\n— Moi, j'ai juste reçu l'ordre de te laisser là.\n\n— Et le paquet ?\n\nIl pose la cruche, sans vous regarder.\n\n— Confisqué.\n\nSix heures après votre arrivée, on ouvre enfin. Vous sortez fatigué, le ventre vide. Votre nom est toujours inscrit au registre de garde."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.lead.1",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Tu entrenamiento acaba de terminar. Aún tienes los brazos pesados cuando abandonas la zona de ejercicios y das un paso atrás sin mirar.",
+      "after": "Termina el entrenamiento. Retrocedes hacia el banco donde dejaste tus cosas mientras intentas desentumecer los dedos. Alguien acaba de apartar el banco de su sitio."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.lead.2",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Tu hombro choca contra alguien, con fuerza suficiente para hacerle perder medio paso. {name} recupera el equilibrio por los pelos.",
+      "after": "Chocas contra un hombro. {name} casi deja caer la cantimplora, consigue atraparla por el cuello y te mira como si lo hubieras hecho aposta."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.lead.3",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "«¿No puedes mirar por dónde vas?» En vez de seguir su camino, se da la vuelta y se te planta delante, con los hombros cuadrados. «Eh. Te estoy hablando.» Alrededor, dos o tres cabezas ya se han girado.",
+      "after": "— ¿No puedes mirar por dónde vas?\n\nAbres la boca. Alguien cerca se ríe por lo bajo. La otra persona se vuelve de golpe.\n\n— ¿Qué hace tanta gracia?\n\nLa risa se corta. La rabia vuelve hacia ti.\n\n— Tú, quédate ahí. Te estoy hablando.\n\nHay espacio de sobra para marcharte. Pero varias personas están mirando y parece que tu adversario no piensa quedar en ridículo delante de ellas."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.apology.exceptional",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "«Perdona. No miraba. ¿Estás bien?» Te paras de verdad a esperar la respuesta. Frente a ti, {name} se comprueba el hombro y suelta el aire. «Sí. Sí, estoy bien. Ten cuidado la próxima vez.»",
+      "after": "— Perdona. He retrocedido sin mirar. ¿Te he hecho daño?\n\n{name} se examina el brazo y después la cantimplora, cuyo tapón está suelto.\n\n— No. Bueno, creo que no. Es que...\n\nEl tapón cae al suelo. Lo recoges; te lo arrebatan con una mueca.\n\n— Ya estaba de mala leche antes de que llegaras, ¿vale? Pero mira por dónde vas."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.apology.success",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Reconoces que deberías haber mirado antes de retroceder. La respuesta es un gruñido y luego {name} se aparta. «Sí. Bueno.» Puedes seguir tu camino.",
+      "after": "Reconoces que has retrocedido sin mirar. {name} tenía preparada una respuesta desagradable, pero tarda un momento en soltarla.\n\n— Bueno. Eso. No era tan difícil, ¿no?\n\nTe haces a un lado. La otra persona recupera la cantimplora y sigue refunfuñando, pero no te persigue."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.apology.partial",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "«Te he pedido perdón.» Tu insistencia acaba haciendo que {name} se mueva, pero te devuelve el golpe de hombro al pasar. «Mira por dónde vas.» Esta vez no va más allá.",
+      "after": "— Ya te he pedido perdón —repites—. ¿Qué más quieres?\n\n— ¡Para empezar, que me dejes contestar!\n\n{name} te roza a propósito al pasar, esta vez con el hombro.\n\n— Ya está. Ahora somos dos los que no miramos.\n\nUna persona que observa contiene la risa. No hay pelea, pero tampoco reconciliación."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.apology.failure",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "«No me hables como si tuviera tres años.» Cuanto más intentas calmar las cosas, más se le cierra la cara. Una mano te empuja en pleno pecho: vas a tener pelea, la quieras o no.",
+      "after": "Intentas explicar que fue un accidente.\n\n— Ah, ¿así que yo exagero?\n\n— No he dicho eso.\n\n— Pues deja de explicarme cómo tengo que sentirme.\n\nTu adversario te empuja con las dos manos. Ya no se trata del banco ni de la cantimplora. Empieza la pelea."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.apology.disaster",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Empiezas a disculparte. «No. No me hables.» En cuanto vuelves a abrir la boca, {name} golpea. Todavía no has levantado las manos.",
+      "after": "— Perdona —empiezas—. Solo quería...\n\n— No. No me vas a dar un discursito delante de todos.\n\n{name} golpea mientras aún buscas las palabras. No llegas a levantar las manos."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.pay.accepted",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Extiendes tres fichas. {name} las mira y después te mira a ti. La rabia se convierte en una sonrisa breve y desagradable. «Al menos aprendes rápido.» Se guarda las fichas.",
+      "after": "Ofreces tres fichas para acabar con el asunto. {name} parece sorprendido y examina las monedas como si buscara una trampa.\n\n— Espera. ¿Me vas a pagar de verdad?\n\nExtiendes la mano. Las fichas desaparecen.\n\n— Bueno, pues... mira por dónde vas.\n\nLa otra persona vuelve a entrenarse intentando disimular una sonrisa. Has pagado tres fichas por un choque de hombros."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.pay.offended",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Ofreces tres fichas. {name} mira tu mano como si acabaras de escupirle. «¿Te crees que puedes comprarme?» El primer golpe llega antes de que hayas retirado la mano.",
+      "after": "Ofreces tres fichas. {name} da medio paso atrás.\n\n— ¿Y eso qué es?\n\n— Para dejarlo aquí.\n\n— ¿Te crees que estoy pidiendo limosna? ¿Delante de ellos?\n\nTu mano sigue abierta entre los dos. La otra persona la aparta de un golpe y se abalanza sobre ti."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.result.win",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Derribas a {name} y das un paso atrás. «Ya basta.» Una mano se interpone para impedir que la pelea continúe. A tu alrededor, el entrenamiento se reanuda, aunque algunas personas siguen pendientes de ti.",
+      "after": "Derribas a {name}. La cantimplora rueda otra vez, cerca de los pies de quienes miran.\n\n— Vale —dice tu adversario, incorporándose—. Vale, ya está.\n\nAlguien extiende un brazo para separaros; otra persona recoge la cantimplora y la deja en el banco sin decir nada. Vuelven los ejercicios, pero tu adversario ya no te dirige la palabra."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.result.mercy",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Cuando {name} retrocede, no insistes. Los puños bajan sin que nadie lance otro golpe.",
+      "after": "Ves que {name} ya no puede seguir. Bajas los puños antes del siguiente golpe.\n\n— ¿Qué? —jadea la otra persona—. ¿Paras?\n\n— Sí.\n\nPasa un segundo. Tu adversario deja caer lentamente los brazos. No hay apretón de manos ni agradecimiento: solo dos personas que deciden dejar de golpearse."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.result.loss",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "{name} se impone. Acabas en el suelo, con sabor a sangre en la boca, mientras la sala vuelve poco a poco al entrenamiento.",
+      "after": "Caes de lado y te muerdes la mejilla. {name} sigue de pie sobre ti, jadeando.\n\n— Bueno. Quédate ahí un momento.\n\nSobre todo esperas que tus piernas vuelvan a responder. Alguien aparta el banco para hacerte sitio. Los entrenamientos se reanudan con más vergüenza que júbilo."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.result.draw",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Unas manos os agarran de los brazos y os separan. «Cada cual por su lado. Vamos.» Recuperas el aliento sin acercarte.",
+      "after": "Una tercera persona se mete entre vosotros y recibe un codazo por las molestias.\n\n— ¡Basta! ¿Habéis venido a entrenaros o a romperme el banco?\n\nOs separan tirando de un brazo a cada uno. Tu adversario intenta replicar; nadie le hace caso. Acabáis en extremos opuestos de la sala, enfadados y sin aliento."
+    },
+    {
+      "language": "es",
+      "key": "barracks.context.trainingBump.result.overkill",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Continúas cuando {name} ya intenta apartarse. Un golpe más. «¡Basta!» Esta vez te sujetan del brazo. El entrenamiento se ha detenido alrededor; nadie te anima a seguir.",
+      "after": "Aunque {name} intenta apartarse, sigues golpeando. Alguien grita tu nombre; otra persona interviene y recibe tu hombro en pleno pecho.\n\n— ¡Para! ¡Mira, ya ha acabado!\n\nPor fin bajas las manos. En el suelo, tu adversario intenta recuperar el aliento. Nadie vuelve a entrenarse. Un testigo va a buscar ayuda mientras los demás te mantienen a distancia."
+    },
+    {
+      "language": "es",
+      "key": "barracks.daily.packageSearch.lead",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Dos guardias te cortan el paso. «Los bolsillos. Vacíalos.» Empiezas a obedecer, pero un dedo ya señala donde guardaste el paquete. «¿Y eso?»",
+      "after": "Dos guardias te cortan el paso. El más joven empieza a decir algo, pero el otro lo interrumpe.\n\n— Los bolsillos. Todo encima de la mesa.\n\nSacas tus cosas. Un dedo sigue apuntando al bolsillo donde guardas el paquete que te confiaron.\n\n— ¿Y eso?\n\n— ¿También hay que deshacer el envoltorio? —pregunta el guardia joven.\n\n— Si tienes que preguntarlo, es que sí.\n\nEl joven deja de sonreír. Ambos observan tu mano."
+    },
+    {
+      "language": "es",
+      "key": "barracks.daily.packageSearch.result.cleared",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Cuentas cómo acabó el paquete en tus manos. Los guardias hablan en voz baja y luego te hacen pasar. Vuelves a tender la mano hacia el paquete. «Eso se queda aquí.»",
+      "after": "Explicas quién te entregó el paquete y cómo ocurrió. El guardia más joven toma notas en un trozo de papel.\n\n— Eso se puede comprobar —le dice a su compañero.\n\n— Pues lo comprobaremos.\n\nTe devuelven tus cosas una a una. Cuando alargas la mano hacia el paquete, el otro guardia lo aparta.\n\n— Ese no.\n\n— Pero acabáis de decir...\n\n— Que puedes pasar. No es lo mismo.\n\nEl joven mira su papel sin intervenir. Puedes marcharte; el paquete se queda en manos de los guardias."
+    },
+    {
+      "language": "es",
+      "key": "barracks.daily.packageSearch.result.hidden",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "Registran los bolsillos que les muestras y te hacen girar. Mantienes el mismo ritmo, los mismos gestos. «Bueno. Sigue.» El paquete continúa ahí, fuera de la vista; aún esperas antes de tocarlo.",
+      "after": "El primer guardia registra los bolsillos que le enseñas. El segundo te pide que te des la vuelta. Bajo la tela, el paquete se desliza apenas un poco; lo sujetas sin hacer movimientos bruscos.\n\n— ¿Qué llevas en la manga?\n\n— Nada.\n\nEl guardia palpa la costura y duda, pero acaba soltándola cuando su compañero lo llama para otro registro.\n\n— Bueno. Sigue.\n\nCaminas sin cambiar el paso. Solo al doblar la esquina compruebas que el paquete sigue ahí."
+    },
+    {
+      "language": "es",
+      "key": "barracks.daily.packageSearch.result.fined",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "El paquete desaparece bajo un brazo. Cuentan tus fichas: {fine} para la multa. Cuando intentas hablar de la persona que te lo entregó, solo te preguntan tu nombre y lo apuntan.",
+      "after": "El guardia abre el paquete y no te deja ver lo que hay dentro.\n\n— Puedo decir quién me lo dio.\n\n— Primero, tu nombre.\n\nLo dices. El guardia joven pregunta si debería apuntar también el nombre de la otra persona.\n\n— Ya veremos —responde su compañero.\n\nCuenta lo que puede cobrarte: {fine} ficha(s). El paquete queda confiscado. El papel con tu nombre sigue bien visible sobre la mesa."
+    },
+    {
+      "language": "es",
+      "key": "barracks.daily.packageSearch.result.detained",
+      "path": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "before": "La puerta de la celda se cierra. Al principio te levantas cada vez que se acercan unos pasos. Después dejas de hacerlo. Pasan seis horas antes de que te dejen salir, con la garganta seca y el estómago vacío. «El paquete queda confiscado.» Tu nombre sigue en la lista de la guardia.",
+      "after": "La puerta de la celda se cierra de golpe. Intentas explicar una vez más que el paquete no era tuyo, pero los pasos se alejan.\n\nMás tarde, el guardia joven pasa ante los barrotes con una jarra. Le preguntas si alguien ha buscado siquiera a quien te entregó el paquete.\n\n— A mí solo me han dicho que te deje aquí.\n\n— ¿Y el paquete?\n\nDeja la jarra sin mirarte.\n\n— Confiscado.\n\nSeis horas después de entrar, por fin te abren. Sales cansado y con hambre. Tu nombre sigue en el registro de guardia."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.lead.1",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Az edzésed éppen véget ért. Még nehezek a karjaid, amikor hátralépsz anélkül, hogy körülnéznél.",
+      "after": "Véget ér az edzés. Az elgémberedett ujjaidat mozgatod, miközben hátrálsz a pad felé, ahol a holmidat hagytad. Valaki épp most tolta odébb a padot."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.lead.2",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "A vállad nekicsapódik valakinek, olyan erősen, hogy fél lépést megtántorodik. {name} épp csak visszanyeri az egyensúlyát.",
+      "after": "Nekimész valaki vállának. {name} majdnem elejti a kulacsát, az utolsó pillanatban elkapja, aztán úgy néz rád, mintha szándékosan lökted volna meg."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.lead.3",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "„Nem tudsz odanézni, hová mész?” Ahelyett, hogy továbbmenne, megfordul, és szétvetett vállal eléd áll. „Hé. Hozzád beszélek.” Körülöttetek már két-három fej felétek fordult.",
+      "after": "– Nem tudsz odafigyelni, merre mész?\n\nVálaszolnál, amikor valaki a közelben felröhög. A másik ember hirtelen odafordul.\n\n– Mi olyan vicces?\n\nA nevetés elhal. A harag megint feléd fordul.\n\n– Te meg maradj ott! Hozzád beszélek.\n\nLenne helyed továbbmenni. Csakhogy többen figyelnek, és úgy tűnik, az ellenfeled semmiképpen sem akar előttük nevetségessé válni."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.apology.exceptional",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "„Bocsánat. Nem néztem. Jól vagy?” Tényleg megállsz, és megvárod a választ. Előtted {name} megmozgatja a vállát, aztán kifújja a levegőt. „Igen. Igen, jól. Legközelebb figyelj.”",
+      "after": "– Bocsánat. Hátráltam, nem néztem oda. Megütötted magad?\n\n{name} megnézi a karját, aztán a kulacsot, amelynek meglazult a kupakja.\n\n– Nem. Vagyis, azt hiszem, nem. Csak...\n\nA kupak a földre esik. Felveszed, ő pedig egy grimasz kíséretében elveszi tőled.\n\n– Már akkor is pocsék kedvem volt, mielőtt idejöttél, jó? De azért figyelj oda."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.apology.success",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Elismered, hogy körül kellett volna nézned, mielőtt hátralépsz. Egy morgás a válasz, aztán {name} félreáll. „Jó. Rendben.” Továbbmehetsz.",
+      "after": "Elismered, hogy hátrálás közben nem figyeltél. {name} már felkészült egy sértő válasszal, de az egy pillanatra bennragad.\n\n– Na látod. Ennyi. Nem volt nehéz, igaz?\n\nFélreállsz. A másik ember felkapja a kulacsát, még morog valamit, de nem jön utánad."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.apology.partial",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "„Bocsánatot kértem.” Az ismétlésre végül {name} elindul, de elhaladtában visszaadja a vállökést. „Nézz a lábad elé.” Ezúttal ennyiben marad.",
+      "after": "– Már bocsánatot kértem – ismétled. – Mit akarsz még?\n\n– Mondjuk hagyhatnál válaszolni!\n\n{name} szándékosan neked súrolja a vállát, amikor elmegy melletted.\n\n– Tessék. Most már egyikünk sem néz oda.\n\nAz egyik néző elfojt egy nevetést. Nem lesz verekedés, de kibékülés sem."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.apology.failure",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "„Ne beszélj velem úgy, mintha hároméves lennék.” Minél jobban próbálod elsimítani, annál keményebb az arca. Egy kéz mellbe lök: verekedés lesz, akár akarod, akár nem.",
+      "after": "Elmagyaráznád, hogy baleset volt.\n\n– Ja, szóval én csinálok nagy ügyet semmiségből?\n\n– Nem ezt mondtam.\n\n– Akkor ne magyarázd meg, mit kellene éreznem.\n\nAz ellenfeled két kézzel meglök. Már senkit sem érdekel a pad vagy a kulacs. Kitör a verekedés."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.apology.disaster",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Bocsánatot kérnél. „Nem. Ne beszélj hozzám.” Amikor újra kinyitod a szádat, {name} már üt is. A kezedet még fel sem emelted.",
+      "after": "– Bocsánat – kezded. – Csak azt akartam...\n\n– Nem. Ne tarts nekem itt kiselőadást mindenki előtt.\n\n{name} üt, miközben még keresed a szavakat. Nem tudod időben felemelni a kezed."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.pay.accepted",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Három zsetont nyújtasz felé. {name} megnézi őket, majd téged. A harag rövid, csúnya mosollyá változik. „Legalább gyorsan tanulsz.” Elteszi a zsetonokat.",
+      "after": "Három zsetont ajánlasz, hogy lezárjátok az ügyet. {name} meglepődik, aztán forgatja az érméket, mintha csapdát keresne bennük.\n\n– Várj. Te tényleg fizetsz?\n\nKinyújtod a kezed. A zsetonok eltűnnek.\n\n– Hát, akkor... legközelebb figyelj oda.\n\nA másik ember visszamegy edzeni, és igyekszik elrejteni a mosolyát. Három zsetont fizettél egy vállütközésért."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.pay.offended",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Három zsetont ajánlasz. {name} úgy bámulja a kezed, mintha leköpted volna. „Azt hiszed, megvehetsz?” Az első ütés még azelőtt érkezik, hogy visszahúzhatnád a kezed.",
+      "after": "Három zsetont tartasz elé. {name} fél lépést hátrál.\n\n– Ez meg mi?\n\n– Hogy ennyiben maradjon.\n\n– Azt hiszed, alamizsnáért könyörgök? Előttük?\n\nNyitott tenyered ott marad kettőtök között. A másik ember félreüti, és neked ront."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.result.win",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Egy ütésedtől {name} földre kerül, te pedig hátralépsz. „Elég.” Egy kéz nyúlik közétek, hogy ne kezdődjön újra a verekedés. Körülötted folytatódik az edzés, de néhányan még mindig téged figyelnek.",
+      "after": "{name} a földre zuhan. A kulacs újra elgurul, egészen a bámészkodók lábáig.\n\n– Jó van – mondja az ellenfeled, miközben feltápászkodik. – Jó van, elég.\n\nValaki kinyújtja a karját, hogy távol tartson benneteket; más felveszi a kulacsot, és szó nélkül a padra teszi. Újrakezdődik az edzés, de az ellenfeled nem szól hozzád többé."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.result.mercy",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Amikor {name} hátrál, nem erőlteted tovább. Az öklök újabb ütés nélkül hullanak le.",
+      "after": "Látod, hogy {name} már nem bírja tartani a tempót. Leengeded az öklödet a következő ütés előtt.\n\n– Mi van? – lihegi a másik. – Abbahagyod?\n\n– Igen.\n\nEltelik egy másodperc. Az ellenfeled lassan leereszti a karját. Nincs kézfogás, nincs köszönet, csak két ember, akik úgy döntenek, nem ütik tovább egymást."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.result.loss",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "{name} kerekedik felül. A földön végzed, vérízzel a szádban, miközben a terem lassan visszatér az edzéshez.",
+      "after": "Oldalra zuhansz, és elharapod az arcod belsejét. {name} lihegve áll fölötted.\n\n– Jó. Maradj ott egy pillanatig.\n\nLeginkább arra vársz, hogy a lábad újra engedelmeskedjen. Valaki odébb húzza a padot, hogy legyen helyed. Az edzés zaja visszatér; több benne a zavar, mint a diadal."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.result.draw",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Kezek ragadják meg a karotokat, és szétválasztanak. „Mindenki a maga dolgára. Gyerünk.” Távolabb állva próbálsz levegőhöz jutni.",
+      "after": "Valaki közétek lép, és könyökkel kap egyet a fáradozásáért.\n\n– Elég! Edzeni jöttetek, vagy szétverni a padomat?\n\nMindkettőtöket karon ragadnak, és széthúznak. Az ellenfeled még válaszolna, de senki sem hallgatja. A terem két végében köttök ki, dühösen, levegő után kapkodva."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.context.trainingBump.result.overkill",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Továbbmész utána, pedig {name} már hátrálni próbál. Még egy ütés. „Elég!” Ezúttal megfogják a karodat. Körülötted leállt az edzés; senki sem biztat, hogy folytasd.",
+      "after": "Akkor is tovább ütsz, amikor {name} már hátrálna. Valaki a nevedet kiáltja; egy másik ember közétek lép, és vállal mellkason találod.\n\n– Állj le! Nézd már, vége van!\n\nVégül leengeded a kezed. A földön az ellenfeled levegőért kapkod. Senki sem folytatja az edzést. Egy szemtanú segítségért indul, a többiek pedig távol tartanak."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.daily.packageSearch.lead",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Két őr állja el az utadat. „A zsebeket. Ürítsd ki.” Még alig kezdtél hozzá, máris arra mutatnak, ahová a csomagot tetted. „És az?”",
+      "after": "Két őr állja el az utadat. A fiatalabbik mondana valamit, de a társa közbevág.\n\n– Zsebeket kiüríteni. Mindent az asztalra.\n\nKipakolod, amit tudsz. Az egyik ujj továbbra is arra a zsebre mutat, amelyben a rád bízott csomag lapul.\n\n– Az ott mi?\n\n– A csomagolást is szét kell szedni? – kérdezi a fiatal őr.\n\n– Ha kérdezned kell, akkor igen.\n\nA fiatalabbik már nem mosolyog. Mindketten a kezedet figyelik."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.daily.packageSearch.result.cleared",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Elmondod, hogyan került hozzád a csomag. Az őrök halkan összebeszélnek, aztán továbbintenek. Még egyszer a csomag felé nyúlsz. „Az itt marad.”",
+      "after": "Elmondod, ki adta neked a csomagot, és hogyan történt. A fiatalabb őr jegyzetel egy papírfecnire.\n\n– Ennek utána tudunk nézni – mondja a társának.\n\n– Akkor utánanézünk.\n\nEgyenként visszaadják a holmidat. Amikor a csomagért nyúlsz, az idősebb őr félrehúzza.\n\n– Azt nem.\n\n– De az előbb azt mondta...\n\n– Azt mondtam, elmehetsz. Nem ugyanaz.\n\nA fiatalabbik a jegyzeteit nézi, és nem szól közbe. Te távozhatsz; a csomag az őröknél marad."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.daily.packageSearch.result.hidden",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Átkutatják a megmutatott zsebeket, aztán megfordítanak. Ugyanolyan nyugodtan mozogsz tovább. „Jó. Mehetsz.” A csomag még megvan, nem látszik; vársz még egy kicsit, mielőtt hozzáérnél.",
+      "after": "Az első őr átkutatja a zsebeket, amelyeket megmutatsz. A másik megfordít. A szövet alatt a csomag egy kicsit megcsúszik; hirtelen mozdulat nélkül tartod a helyén.\n\n– Mi van az ingujjadban?\n\n– Semmi.\n\nAz őr végigtapogatja a varrást, elbizonytalanodik, majd elengedi, amikor a társa egy másik ellenőrzéshez hívja.\n\n– Jó. Mehetsz.\n\nUgyanolyan tempóban indulsz tovább. Csak a sarkon túl ellenőrzöd, hogy a csomag még nálad van-e."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.daily.packageSearch.result.fined",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "A csomag eltűnik egy hónalj alatt. Megszámolják a zsetonjaidat: {fine} megy a bírságra. Amikor arról beszélnél, kitől kaptad a csomagot, csak a nevedet kérdik, aztán felírják.",
+      "after": "Az őr kibontja a csomagot, de nem engedi, hogy belenézz.\n\n– Elmondhatom, kitől kaptam.\n\n– Előbb a nevedet.\n\nMegmondod. A fiatal őr megkérdezi, a másik ember nevét is fel kell-e írni.\n\n– Majd később – feleli a társa.\n\nÖsszeszámolja, mennyit tud elvenni: {fine} zsetont. A csomagot elkobozzák. A neveddel teleírt papír ott marad az asztalon, mindenki szeme előtt."
+    },
+    {
+      "language": "hu",
+      "key": "barracks.daily.packageSearch.result.detained",
+      "path": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "before": "Becsukódik a cellaajtó. Eleinte minden közeledő lépésre felállsz. Később már a helyeden maradsz. Hat óra telik el, mire kiszabadulsz, száraz torokkal, üres gyomorral. „A csomagot elkoboztuk.” A neved az őrség listáján marad.",
+      "after": "A cella ajtaja becsapódik. Újra elmagyaráznád, hogy a csomag nem a tiéd volt, de a lépések távolodnak.\n\nKésőbb a fiatal őr kancsóval a kezében elhalad a rácsok előtt. Megkérdezed, legalább keresték-e azt, akitől a csomagot kaptad.\n\n– Nekem csak annyit mondtak, hogy tartsalak itt.\n\n– És a csomag?\n\nLeteszi a kancsót, de nem néz rád.\n\n– Elkobozták.\n\nHat órával a bezárásod után végre kinyitják az ajtót. Fáradtan és éhesen lépsz ki. A neved továbbra is ott van az őrség nyilvántartásában."
+    }
+  ]
+}

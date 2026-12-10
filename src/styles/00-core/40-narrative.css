@@ -1,0 +1,36 @@
+/* =========================================================
+   SOUPIR: THE BASTION — NARRATIVE TEXT
+   ========================================================= */
+
+/* =========================================================
+   NARRATIVE TEXT BLOCK
+   All narrative passages use this structure inside <<nobr>>.
+   Spacing is therefore identical regardless of source formatting.
+   ========================================================= */
+
+.story-text-block {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+    margin: 0;
+    padding: 0;
+}
+
+.story-text-block > div {
+    margin: 0;
+    padding: 0;
+}
+
+.story-text-block + .story-text-block,
+.story-text-block + .creation-scene-note,
+.creation-scene-note + .story-text-block,
+.creation-scene-note + .passage-actions,
+.story-text-block + .passage-actions {
+    margin-top: 4rem;
+}
+
+/* Shared final-state emphasis used by world endings. */
+.burner-fall-final {
+    margin-top: 1.15rem;
+    font-weight: 700;
+}

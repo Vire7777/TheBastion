@@ -1,0 +1,164 @@
+{
+  "sequence": 44,
+  "id": "long_dead_worker_wage",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.deadWage.decision.informed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.deadWage.decision.unverified",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.deadWage.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.deadWage.result.creditor",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.deadWage.result.family",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.deadWage.result.kept",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.deadWage.result.split",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 18,
+  "notes": "Sept clés relues dans les quatre langues. Les remises de vingt, quinze/cinq et dix/dix restent inchangées ; la somme prélevée vient toujours de amount. Le salaire est confié au joueur sans lui inventer un travail ou une fin de service. La réalité du prêt médical et de son motif familial reste révélée par l’examen réussi, sans être divulguée par la remise directe au créancier. Les deux résultats déjà concrets family/split sont préservés. Le rôle creditor est de genre quelconque, formulation FR/ES neutre. Aucun calcul, dette, montant ou biographie ajouté.",
+  "entries": {
+    "long.deadWage.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "À la fin du service, le contremaître vous glisse une enveloppe : vingt jetons, le dernier salaire d'un ouvrier mort au travail, à remettre à {family}. Vous n'avez pas fait dix pas qu'on vous retient par la manche. {creditor} déplie une reconnaissance de dette. « Quinze sont à moi. Je sais que c'est pas le moment. Mais c'est signé. »",
+        "after": "Un contremaître vous arrête sur votre passage et vous tend une enveloppe : vingt jetons, le dernier salaire d’un ouvrier mort au travail, à remettre à {family}. Vous n’avez pas fait dix pas qu’on vous retient par la manche. {creditor} déplie une reconnaissance de dette. « Quinze sont à moi. Je sais que c’est pas le moment. Mais c’est signé. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "At the end of the shift, the foreman slips you an envelope: twenty tokens, the last wage of a worker killed on the job, to be handed to {family}. You haven't gone ten steps before someone catches your sleeve. {creditor} unfolds an IOU. \"Fifteen of those are mine. I know the timing's bad. But it's signed.\"",
+        "after": "A foreman stops you as you pass and hands you an envelope: twenty tokens, the last wage of a worker killed on the job, to be handed to {family}. You have not gone ten steps before someone catches your sleeve. {creditor} unfolds an IOU. “Fifteen of those are mine. I know the timing’s bad. But it’s signed.”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Al final del turno, el capataz te pasa un sobre: veinte fichas, el último salario de un obrero muerto en el trabajo, para entregar a {family}. No has dado ni diez pasos cuando alguien te agarra de la manga. {creditor} despliega un reconocimiento de deuda. «Quince son mías. Sé que no es el momento. Pero está firmado.»",
+        "after": "Un capataz te para al pasar y te entrega un sobre: veinte fichas, el último salario de un obrero muerto en el trabajo, para entregar a {family}. No has dado ni diez pasos cuando alguien te agarra de la manga. {creditor} despliega un reconocimiento de deuda. «Quince son mías. Sé que no es el momento. Pero está firmado.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Műszak végén a művezető egy borítékot csúsztat a kezedbe: húsz zseton, egy munka közben meghalt dolgozó utolsó bére. A címzett: {family}. Tíz lépést sem teszel, amikor valaki elkapja a ruhaujjadat. {creditor} egy adóslevelet hajt szét. „Tizenöt az enyém. Tudom, rosszkor jövök. De alá van írva.”",
+        "after": "Egy művezető megállít, ahogy elhaladsz mellette, és borítékot nyújt át: húsz zseton, egy munka közben meghalt dolgozó utolsó bére. A címzett: {family}. Tíz lépést sem teszel, amikor valaki elkapja a ruhaujjadat. {creditor} egy adóslevelet hajt szét. „Tizenöt az enyém. Tudom, rosszkor jövök. De alá van írva.”"
+      }
+    },
+    "long.deadWage.decision.informed": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "La signature est bien celle du mort. Il avait emprunté les quinze jetons pour acheter des médicaments, pour ce même foyer qui attend l'enveloppe aujourd'hui. Le créancier a prêté pour aider la famille ; et ces vingt jetons sont le dernier argent que le mort rapportera à la maison.",
+        "after": "La signature est bien celle du mort. Il avait emprunté les quinze jetons pour acheter des médicaments, pour ce même foyer qui attend l'enveloppe aujourd'hui. L’argent avait été prêté pour aider la famille ; et ces vingt jetons sont le dernier argent que le mort rapportera à la maison."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "The signature is the dead worker's own. The fifteen tokens were borrowed to buy medicine, for the same household now waiting on the envelope. The creditor lent the money to help the family; and these twenty tokens are the last money the dead worker will ever bring home.",
+        "after": "The signature is the dead worker's own. The fifteen tokens were borrowed to buy medicine, for the same household now waiting on the envelope. The creditor lent the money to help the family; and these twenty tokens are the last money the dead worker will ever bring home."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "La firma es del propio difunto. Pidió prestadas las quince fichas para comprar medicinas, para el mismo hogar que hoy espera el sobre. El acreedor prestó para ayudar a la familia; y estas veinte fichas son el último dinero que el muerto llevará a casa.",
+        "after": "La firma es del propio difunto. Pidió prestadas las quince fichas para comprar medicinas, para el mismo hogar que hoy espera el sobre. El dinero se prestó para ayudar a la familia; y estas veinte fichas son el último dinero que el muerto llevará a casa."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Az aláírás valóban a halotté. A tizenöt zsetont gyógyszerre kérte kölcsön, ugyanannak a háztartásnak, amely most a borítékra vár. A hitelező azért adott kölcsönt, hogy segítsen a családon; ez a húsz zseton pedig az utolsó pénz, amit a halott hazavisz.",
+        "after": "Az aláírás valóban a halotté. A tizenöt zsetont gyógyszerre kérte kölcsön, ugyanannak a háztartásnak, amely most a borítékra vár. A hitelező azért adott kölcsönt, hogy segítsen a családon; ez a húsz zseton pedig az utolsó pénz, amit a halott hazavisz."
+      }
+    },
+    "long.deadWage.decision.unverified": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{creditor} vous laisse regarder le papier, sans lâcher le bord. Vous ne savez pas si la signature est vraie. {family} attend vingt jetons. Le doute ne vous dit pas à qui remettre l'enveloppe.",
+        "after": "{creditor} vous laisse regarder le papier, sans lâcher le bord. Vous ne savez pas si la signature est vraie. {family} attend vingt jetons. Le bord du papier se froisse entre les doigts."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{creditor} lets you inspect the paper without letting go of its edge. You don't know whether the signature is genuine. {family} is expecting twenty tokens. Your uncertainty doesn't tell you who should get the envelope.",
+        "after": "{creditor} lets you inspect the paper without letting go of its edge. You do not know whether the signature is genuine. {family} is expecting twenty tokens. The edge of the paper crumples in the grip holding it."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{creditor} te deja examinar el papel sin soltar una esquina. No sabes si la firma es auténtica. {family} espera veinte fichas. La duda no decide a quién debes entregar el sobre.",
+        "after": "{creditor} te deja examinar el papel sin soltar una esquina. No sabes si la firma es auténtica. {family} espera veinte fichas. La esquina se arruga entre los dedos que la sujetan."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{creditor} hagyja, hogy megnézd az iratot, de a szélét nem engedi el. Nem tudod, valódi-e az aláírás. {family} húsz zsetont vár. A bizonytalanság nem dönti el helyetted, ki kapja a borítékot.",
+        "after": "{creditor} hagyja, hogy megnézd az iratot, de a szélét nem engedi el. Nem tudod, valódi-e az aláírás. {family} húsz zsetont vár. A papír széle meggyűrődik a szorító ujjak között."
+      }
+    },
+    "long.deadWage.result.creditor": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous honorez la dette : quinze jetons à {creditor}, cinq à {family}. Sur le papier, les comptes tombent juste. Dans la famille, quelqu'un recompte les cinq jetons deux fois, comme si le chiffre allait changer. L'emprunt avait pourtant été fait pour eux.",
+        "after": "Vous remettez quinze jetons à {creditor}, cinq à {family}. La reconnaissance de dette est repliée. Les cinq jetons sont alignés sur un coin de table, puis recomptés un à un."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You honor the debt: fifteen tokens to {creditor}, five to {family}. On paper, the accounts balance. In the family, someone counts the five tokens twice, as if the number might change. And the loan had been taken out for them in the first place.",
+        "after": "You hand fifteen tokens to {creditor}, five to {family}. The IOU is folded away. The five tokens are lined up on the corner of a table, then counted again, one by one."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Honras la deuda: quince fichas para {creditor}, cinco para {family}. Sobre el papel, las cuentas cuadran. En la familia, alguien cuenta dos veces las cinco fichas, como si la cifra fuera a cambiar. Y el préstamo se había pedido por ellos.",
+        "after": "Entregas quince fichas a {creditor} y cinco a {family}. El reconocimiento de deuda vuelve a doblarse. Las cinco fichas quedan alineadas en una esquina de la mesa y las cuentan otra vez, una a una."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Kifizeted az adósságot: tizenöt zseton {creditor} számára, öt {family} számára. Papíron stimmel a számla. A családban valaki kétszer is megszámolja az öt zsetont, mintha attól több lenne. Pedig a kölcsönt is értük vették fel.",
+        "after": "Tizenöt zsetont adsz {creditor} részére, ötöt pedig {family} kap. Összehajtják az adóslevelet. Az öt zsetont sorba rakják az asztal sarkán, aztán egyenként újraszámolják."
+      }
+    },
+    "long.deadWage.result.kept": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous prélevez {amount} jetons avant la remise, puis refermez l'enveloppe et distribuez le reste. La famille et le créancier reçoivent moins que prévu. Si quelqu'un recompte, il faudra une explication. Sinon, il suffira de vous taire.",
+        "after": "Vous prélevez {amount} jetons avant la remise. Vous refermez soigneusement le rabat, puis distribuez le reste. La famille et la personne qui réclame la dette reçoivent chacune moins que prévu."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You take out {amount} tokens before the handover, then reseal the envelope and pay out the rest. The family and the creditor both get less than expected. If anyone recounts, you'll need an explanation. If not, you just have to keep quiet.",
+        "after": "You take out {amount} tokens before the handover. You close the flap carefully, then distribute the rest. The family and the creditor each receive less than expected."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Sacas {amount} fichas antes de la entrega, vuelves a cerrar el sobre y repartes el resto. La familia y el acreedor reciben menos de lo previsto. Si alguien vuelve a contar, tendrás que dar una explicación. Si no, bastará con callar.",
+        "after": "Sacas {amount} fichas antes de la entrega. Cierras con cuidado la solapa y repartes el resto. La familia y quien reclama la deuda reciben menos de lo previsto."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Átadás előtt kiveszel {amount} zsetont, aztán visszazárod a borítékot, és szétosztod a maradékot. A család és a hitelező is kevesebbet kap a vártnál. Ha valaki újraszámolja, magyarázkodnod kell. Ha nem, elég hallgatnod.",
+        "after": "Átadás előtt kiveszel {amount} zsetont. Gondosan visszahajtod a boríték fülét, aztán szétosztod a maradékot. A család és a hitelező is kevesebbet kap a vártnál."
+      }
+    }
+  }
+}

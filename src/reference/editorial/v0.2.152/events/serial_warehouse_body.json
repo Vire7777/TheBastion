@@ -1,0 +1,214 @@
+{
+  "sequence": 67,
+  "id": "serial_warehouse_body",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "serial.warehouses.lead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.warehouses.result.inspect",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.warehouses.result.leave",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.warehouses.reveal.npc",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.warehouses.reveal.player",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.flamekeeper_knot",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.case.unknown",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 9,
+  "notes": "Six clés relues dans les quatre langues. Les deux révélations restent distinctes : le joueur ouvre ou {name} force le couvercle après son refus. Témoin choisi parmi les adultes présents sans filtre de métier ou de sexe : activité de déchargement retirée de l’ouverture, gestes immédiats et dialogues préservés. Formulations acceptent un nom ou un libellé sans article/suffixe ajouté. Nœud des gardiens de flamme harmonisé en HU, avec deux boucles, fagots et usage cérémoniel conservés. Indice acquis à recordOnOpen avant l’ouverture de la caisse, aucun objet ni conséquence ajouté. Associé manquant signalé à root : serial.case.unknown est partagé hors des six clés ; valeurs laissées intactes pour décision séparée.",
+  "entries": {
+    "serial.warehouses.lead": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Dans l'allée des entrepôts, un liquide sombre suinte sous le couvercle d'une caisse. On dirait de l'huile. {name}, qui déchargeait des sacs juste à côté, s'accroupit, y trempe un doigt et pâlit. Du sang. Un regard vers vous. « Ouvre-la. »",
+        "after": "Dans l’allée des entrepôts, un liquide sombre suinte sous le couvercle d’une caisse. On dirait de l’huile. Juste à côté, {name} s’accroupit, y trempe un doigt et pâlit. Du sang. Un regard vers vous. « Ouvre-la. »"
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "In the warehouse aisle, a dark liquid is seeping from under the lid of a crate. It looks like oil. {name}, who was unloading sacks right beside it, crouches, dips a finger in and goes pale. Blood. A look at you. \"Open it.\"",
+        "after": "In the warehouse aisle, a dark liquid is seeping from under the lid of a crate. It looks like oil. Beside it, {name} crouches, dips a finger in and goes pale. Blood. A look at you. \"Open it.\""
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "En el pasillo de los almacenes, un líquido oscuro rezuma bajo la tapa de una caja. Parece aceite. {name}, que descargaba sacos justo al lado, se agacha, moja un dedo y palidece. Sangre. Te mira. «Ábrela».",
+        "after": "En el pasillo de los almacenes, un líquido oscuro rezuma bajo la tapa de una caja. Parece aceite. Justo al lado, {name} se agacha, moja un dedo y palidece. Sangre. Te mira. «Ábrela»."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A raktárak folyosóján sötét folyadék szivárog egy láda fedele alól. Olajnak tűnik. {name}, aki épp mellette pakolt le zsákokat, leguggol, belemártja az ujját, és elsápad. Vér. Rád néz. „Nyisd ki.”",
+        "after": "A raktárak folyosóján sötét folyadék szivárog egy láda fedele alól. Olajnak tűnik. {name} leguggol mellé, belemártja az ujját, és elsápad. Vér. Rád néz. „Nyisd ki.”"
+      }
+    },
+    "serial.warehouses.result.inspect": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Un manutentionnaire se penche sur le double nœud compact. « C'est pour leurs fagots. Les braseros de cérémonie. » Il reconnaît un nœud de gardien de flamme, pas la ligature ordinaire d'une caisse de fret.",
+        "after": "Un manutentionnaire se penche sur le double nœud compact. « C'est pour leurs fagots. Les braseros de cérémonie. » Il reconnaît un nœud de gardien de flamme, pas la ligature ordinaire d'une caisse de fret."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "A porter leans over the compact double knot. \"That's for their bundles. The ceremonial braziers.\" They recognise a flamekeeper's knot, not an ordinary cargo binding.",
+        "after": "A porter leans over the compact double knot. \"That's for their bundles. The ceremonial braziers.\" They recognise a flamekeeper's knot, not an ordinary cargo binding."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Un mozo se inclina sobre el nudo doble y compacto. «Eso es para sus haces. Los braseros ceremoniales.» Reconoce un nudo de guardián de la llama, no una ligadura corriente de carga.",
+        "after": "Un mozo se inclina sobre el nudo doble y compacto. «Eso es para sus haces. Los braseros ceremoniales.» Reconoce un nudo de guardián de la llama, no una ligadura corriente de carga."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Egy rakodó a tömör kettős csomó fölé hajol. „A rőzsekötegeikhez használják. A szertartásos tűztálakhoz.” Lángőrző csomót ismer fel, nem közönséges rakománykötést.",
+        "after": "Egy rakodó a szoros kettős csomó fölé hajol. „A lángőrök kötik így a rőzsét. A szertartási parázstartókhoz.” Ráismer a csomóra; a rakományt másképp szokták megkötözni."
+      }
+    },
+    "serial.warehouses.result.leave": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Vous reculez. Quelques instants plus tard, quelqu'un reconnaît le nœud et lui donne un nom : nœud de gardien de flamme.",
+        "after": "Vous reculez. Quelques instants plus tard, quelqu'un reconnaît le nœud et lui donne un nom : nœud de gardien de flamme."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "You step back. Someone else notices the knot a few moments later and gives it a name: flamekeeper's knot.",
+        "after": "You step back. Someone else notices the knot a few moments later and gives it a name: flamekeeper's knot."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Retrocedes. Poco después otro trabajador reconoce el nudo de guardián de llama.",
+        "after": "Retrocedes. Poco después, alguien reconoce el nudo de guardián de llama."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Hátralépsz. Néhány pillanattal később valaki más is észreveszi a csomót, és nevet ad neki: lángőr csomó.",
+        "after": "Hátralépsz. Néhány pillanattal később valaki felismeri a csomót. „Ez a lángőrök csomója.”"
+      }
+    },
+    "serial.warehouses.reveal.player": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Le couvercle cède avec un bruit humide. Le corps d'un adulte a été plié parmi les tissus d'emballage, ligoté si serré que la corde a creusé de profonds sillons au cou et aux poignets.",
+        "after": "Le couvercle cède avec un bruit humide. Le corps d'un adulte a été plié parmi les tissus d'emballage, ligoté si serré que la corde a creusé de profonds sillons au cou et aux poignets."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "The lid gives with a wet scrape. An adult's body has been folded among the packing cloths, tied so tight that the cord has cut deep grooves into the throat and wrists.",
+        "after": "The lid gives with a wet scrape. An adult's body has been folded among the packing cloths, tied so tight that the cord has cut deep grooves into the throat and wrists."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "La tapa cede con un ruido húmedo. Han doblado el cuerpo de un adulto entre las telas de embalaje, atado tan fuerte que la cuerda ha abierto surcos profundos en el cuello y las muñecas.",
+        "after": "La tapa cede con un ruido húmedo. Han doblado el cuerpo de un adulto entre las telas de embalaje, atado tan fuerte que la cuerda ha abierto surcos profundos en el cuello y las muñecas."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A fedél nedves hanggal enged. Egy felnőtt testét hajtogatták a csomagolóvásznak közé, olyan szorosan megkötözve, hogy a kötél mély barázdákat vágott a nyakába és a csuklóiba.",
+        "after": "A fedél cuppanva enged. Egy felnőtt testét hajtogatták a csomagolóvásznak közé, olyan szorosan megkötözve, hogy a kötél mély barázdákat vágott a nyakába és a csuklóiba."
+      }
+    },
+    "serial.clue.flamekeeper_knot": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Entrepôts — la ligature utilise un double nœud compact que les ouvriers reconnaissent comme un nœud de gardien de flamme, utilisé pour fixer les fagots de combustible cérémoniel.",
+        "after": "Entrepôts — la ligature utilise un double nœud compact que les ouvriers reconnaissent comme un nœud de gardien de flamme, utilisé pour fixer les fagots de combustible cérémoniel."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Warehouses — the ligature uses a compact double-loop knot workers recognise as a flamekeeper's knot, taught for securing ceremonial fuel bundles.",
+        "after": "Warehouses — the ligature uses a compact double-loop knot workers recognise as a flamekeeper's knot, taught for securing ceremonial fuel bundles."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Almacenes — la ligadura usa un nudo doble compacto conocido como nudo de guardián de llama, empleado en combustible ceremonial.",
+        "after": "Almacenes — la ligadura usa un nudo doble compacto conocido como nudo de guardián de llama, empleado en combustible ceremonial."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Raktárak — a kötözés egy szoros, dupla hurkos csomót használ, amelyet a munkások lángőr-csomóként ismernek; ünnepi tüzelőcsomagok rögzítésére tanítják.",
+        "after": "Raktárak — a kötélre szoros, dupla hurkos csomót kötöttek. A munkások a lángőrök csomójaként ismerik fel; szertartási tüzelőkötegeket rögzítenek vele."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "ES : « otro trabajador » peut reprendre le témoin de l’ouverture comme un premier travailleur, alors que son métier est quelconque et qu’aucun travailleur distinct n’a encore été présenté dans le parcours reveal → leave. « alguien », comme dans les autres langues, garde la reconnaissance du nœud sans cette supposition de rôle. Relecture supplémentaire des quatre libellés serial.case.unknown et de leurs consommateurs (entrepôts, déduction, dossier identifié). Libellé partagé conservé : SK.personName fournit le nom lorsqu’il existe et ne prend ce repli qu’en absence de personne ou de nom ; aucune modification du casting ni des textes de déduction.",
+      "entries": {
+        "serial.warehouses.result.leave": {
+          "fr": {
+            "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+            "before": "Vous reculez. Quelques instants plus tard, quelqu'un reconnaît le nœud et lui donne un nom : nœud de gardien de flamme.",
+            "after": "Vous reculez. Quelques instants plus tard, quelqu'un reconnaît le nœud et lui donne un nom : nœud de gardien de flamme."
+          },
+          "en": {
+            "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+            "before": "You step back. Someone else notices the knot a few moments later and gives it a name: flamekeeper's knot.",
+            "after": "You step back. Someone else notices the knot a few moments later and gives it a name: flamekeeper's knot."
+          },
+          "es": {
+            "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+            "before": "Retrocedes. Poco después otro trabajador reconoce el nudo de guardián de llama.",
+            "after": "Retrocedes. Poco después, alguien reconoce el nudo de guardián de llama."
+          },
+          "hu": {
+            "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+            "before": "Hátralépsz. Néhány pillanattal később valaki felismeri a csomót. „Ez a lángőrök csomója.”",
+            "after": "Hátralépsz. Néhány pillanattal később valaki felismeri a csomót. „Ez a lángőrök csomója.”"
+          }
+        }
+      }
+    }
+  ]
+}

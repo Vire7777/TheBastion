@@ -1,0 +1,83 @@
+{
+  "reason": "Preserve distinctive existing dialogue, the false-lead contradiction and actual recorded workshop-debt branches. Reviewed but not counted as rewrites.",
+  "keyed": {
+    "council.investigator.advanced.voilardHunt.answer.huntingPartner.sack": {
+      "fr": "« Un chien mort. Trouvé près du mur. Je l’ai sorti avant qu’il pue. »",
+      "en": "“A dead dog. Found it near the wall. I took it out before it stank.”",
+      "es": "«Un perro muerto. Lo encontré junto al muro. Lo saqué antes de que apestara.»",
+      "hu": "„Egy döglött kutya. A falnál találtam. Kivittem, mielőtt bűzleni kezdett.”"
+    },
+    "council.investigator.advanced.voilardHunt.answer.huntingPartnerSpouse.dog": {
+      "fr": "La personne vous fixe. « Quel chien ? Il n’y avait pas de chien. »",
+      "en": "They stare at you. “What dog? There was no dog.”",
+      "es": "Te mira fijamente. «¿Qué perro? No había ningún perro.»",
+      "hu": "Rád mered. „Milyen kutya? Nem volt semmilyen kutya.”"
+    },
+    "council.investigator.advanced.workshopDebt.answer.worker.injury": {
+      "fr": "« La plaque de mycélium coupée a glissé des pinces. Je me suis ouvert le bras. Ils ont repris le travail autour de moi. » {worker} se frotte le poignet.",
+      "en": "\"The cut mycelium plate slipped from its clamp. It tore my arm open. Everyone kept working.\" {worker} rubs a wrist.",
+      "es": "«Una placa de micelio cortada se soltó. Me desgarró el brazo. Los demás siguieron trabajando». {worker} se frota la muñeca.",
+      "hu": "„A levágott micéliumlap kicsúszott a fogóból. Felszakította a karomat. A többiek dolgoztak tovább.” {worker} a csuklóját dörzsöli."
+    },
+    "council.investigator.advanced.workshopDebt.answer.worker.pressure": {
+      "fr": "{worker} regarde le greffier avant de vous répondre. « Un accident, ça n’intéresse personne. Mais les dettes, si. »",
+      "en": "{worker} glances at the clerk. \"An accident matters to nobody. A debt does.\"",
+      "es": "{worker} mira al secretario. «A nadie le importa un accidente. Una deuda sí».",
+      "hu": "{worker} a jegyzőre pillant. „Egy baleset senkit sem érdekel. Egy tartozás annál inkább.”"
+    },
+    "council.investigator.advanced.workshopDebt.answer.worker.pressure.grateful": {
+      "fr": "{worker} vous reconnaît. « J’aurais pu me taire. Mais la personne qui m’a aidé ne m’a rien demandé. Alors, oui : la pièce était dangereuse. J’ai vu le contremaître la remettre. »",
+      "en": "{worker} recognizes you. \"Someone helped me and asked nothing back. So yes, the piece was unsafe. I saw the foreman put it back.\"",
+      "es": "{worker} le reconoce. «Alguien me ayudó sin exigirme nada. Sí, la pieza era peligrosa. Vi al capataz ponerla otra vez».",
+      "hu": "{worker} felismeri önt. „Valaki segített, és nem kért érte semmit. Igen, az alkatrész veszélyes volt. Láttam, ahogy a művezető visszateszi.”"
+    },
+    "council.investigator.advanced.workshopDebt.answer.worker.pressure.coerced": {
+      "fr": "{worker} serre les mains sous la table. « J’ai déjà un autre propriétaire depuis qu’on m’a payé ma dette. Qu’est-ce que vous voulez que je dise, encore ? »",
+      "en": "{worker} folds both hands under the table. \"I got another owner when someone paid my loan. What else do you want me to say?\"",
+      "es": "{worker} esconde las manos bajo la mesa. «Cuando pagaron mi préstamo conseguí otro dueño. ¿Qué más quiere que diga?»",
+      "hu": "{worker} az asztal alatt összekulcsolja a kezét. „Új gazdám lett, amikor valaki kifizette a kölcsönömet. Mit mondjak még?”"
+    },
+    "council.investigator.advanced.workshopDebt.answer.worker.pressure.abandoned": {
+      "fr": "« Je vous ai raconté ce qui m’arrivait. Vous m’avez laissé là. Et maintenant vous voulez ma parole devant eux ? » {worker} ne signe rien.",
+      "en": "\"I told you what happened. You walked away. Now you want my word in front of them?\" {worker} signs nothing.",
+      "es": "«Le conté lo que pasó y se marchó. ¿Ahora quiere que testifique ante ellos?». {worker} no firma nada.",
+      "hu": "„Elmondtam, mi történt. Maga otthagyott. Most meg vallomást akar tőlem?” {worker} semmit sem ír alá."
+    },
+    "council.investigator.advanced.workshopDebt.answer.worker.pressure.afraid": {
+      "fr": "{worker} fixe la porte. « Vous écrivez ce que vous voulez. Moi, il faut que je retourne travailler, si on me laisse faire. »",
+      "en": "{worker} watches the door. \"Write whatever you want. I still need to go back to work, if they let me.\"",
+      "es": "{worker} mira la puerta. «Escriba lo que quiera. Yo tengo que volver a trabajar, si me dejan».",
+      "hu": "{worker} az ajtót nézi. „Írjon, amit akar. Nekem vissza kell mennem dolgozni, ha engedik.”"
+    },
+    "council.investigator.advanced.workshopDebt.answer.worker.wages": {
+      "fr": "« Six jours sans salaire. Le patron dit que ma main n’est plus bonne, mais le loyer court quand même. »",
+      "en": "\"Six days without pay. The boss says my hand is no use, but the landlord still wants rent.\"",
+      "es": "«Seis días sin paga. El jefe dice que mi mano ya no sirve, pero el alquiler sigue corriendo».",
+      "hu": "„Hat napja nem kaptam bért. A főnök szerint a kezem már semmire sem jó, de a lakbért kérik.”"
+    },
+    "council.investigator.advanced.workshopDebt.answer.lender.loan": {
+      "fr": "{lender} pose un papier gras : « On m’a demandé des jetons. Je les ai donnés. Le Conseil ne nourrit personne. »",
+      "en": "{lender} spreads a greasy slip of paper. \"They asked me for tokens. I provided them. The Council feeds nobody.\"",
+      "es": "{lender} extiende un papel grasiento. «Me pidieron fichas. Las di. El Consejo no alimenta a nadie».",
+      "hu": "{lender} egy zsíros papírt terít ki. „Zsetont kértek tőlem. Adtam. A Tanács nem etet senkit.”"
+    },
+    "council.investigator.advanced.workshopDebt.answer.lender.terms": {
+      "fr": "« Le risque, je le prends quand les autres ferment leurs portes. Les intérêts, c’est le prix de leur silence. »",
+      "en": "\"I take the risk when everyone else shuts their doors. Interest is what their silence costs.\"",
+      "es": "«Asumo el riesgo cuando los demás cierran sus puertas. Los intereses son el precio del silencio».",
+      "hu": "„Én vállalom a kockázatot, amikor mások bezárják az ajtót. A kamat a hallgatás ára.”"
+    },
+    "council.investigator.advanced.workshopDebt.answer.foreman.equipment": {
+      "fr": "{foreman} pousse une plaque de mycélium sciée du bout de l’ongle : « Ça remplace une protection. Si on arrêtait la forge pour chaque fissure, personne ne mangerait. »",
+      "en": "{foreman} prods a sawn mycelium plate. \"It counts as a guard. Stop the forge for every crack and nobody eats.\"",
+      "es": "{foreman} toca una placa de micelio aserrada. «Sirve de protección. Si paramos la fragua por cada grieta, nadie come».",
+      "hu": "{foreman} körmével bök egy fűrészelt micéliumlapra. „Ez is védelem. Ha minden repedésnél leállnánk, senki sem enne.”"
+    },
+    "council.investigator.advanced.workshopDebt.answer.foreman.shift": {
+      "fr": "Une page manque dans les registres de {foreman}. « C’était le jour du Bourdon trop fort. Les feuilles se perdent. »",
+      "en": "A sheet is missing from {foreman}’s records. \"The Hum was loud that day. Papers get lost.\"",
+      "es": "Falta una hoja en los registros de {foreman}. «El Zumbido sonaba fuerte ese día. Los papeles se pierden».",
+      "hu": "Hiányzik egy lap {foreman} nyilvántartásából. „Aznap hangos volt a Mélyzúgás. A papírok eltűnnek.”"
+    }
+  }
+}

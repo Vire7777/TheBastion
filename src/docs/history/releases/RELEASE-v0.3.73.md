@@ -1,0 +1,3 @@
+# v0.3.73 CANDIDAT — Mission card geometry
+
+Base: v0.3.72 CANDIDAT. All task cards share a fixed height and width at each viewport, across rows and across Active, Completed and Failed. Mission narrative and progress can scroll independently; the existing location, receipt, deadline and completion/failure dates are anchored at the bottom. Exceptionally long metadata can also scroll. On narrow screens the card height is increased and the existing single-column layout is retained. The story and metadata scroll regions are keyboard-focusable. No game rules, save schema, mission registry, localization or assets changed. See RELEASE_QA_v0.3.73.md.

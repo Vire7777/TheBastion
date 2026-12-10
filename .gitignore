@@ -1,0 +1,41 @@
+# --- Sorties de build (régénérées par build-game.bat) ---
+/build/
+/.cache/
+
+# --- Projet Android / Capacitor ---
+/mobile/
+
+# --- Archives et fichiers isolés ---
+/tweego-2.1.1-linux-x64.zip
+*.zip
+/9lz46D.jpeg
+
+# --- Ancien dossier d'images à la racine ---
+# Supprimé : la seule source des images et sons est src/assets.
+/assets/
+
+# --- Tweego : on garde l'exécutable et SugarCube 2 (version 2.30.0, utilisée par les
+#     sauvegardes), pas les autres formats d'histoire ---
+/tools/tweego/storyformats/*
+!/tools/tweego/storyformats/sugarcube-2/
+
+# --- Dépendances Node, si un jour il y en a ---
+node_modules/
+
+# --- Fichiers temporaires, journaux et sorties de tests ---
+*.log
+*.tmp
+*.bak
+*~
+.~lock.*
+~$*
+
+# --- Systèmes et éditeurs ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# --- Réglages locaux de Claude Code ---
+.claude/settings.local.json

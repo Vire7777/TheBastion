@@ -1,0 +1,168 @@
+{
+  "sequence": 33,
+  "id": "drug_street_offer",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.event.drug_street_offer.result.gone",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_street_offer.result.refuse",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_street_offer.result.remember",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_street_offer.scene",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.denied",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.noMoney",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.noCapacity",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.soldOut",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.success",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.caught",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 3,
+  "localized_changes": 7,
+  "notes": "Dix clés relues en quatre langues : quatre propres à l’offre et les six drugs.trade relus dans leur version courante sauvegardée au #29, tous conservés. L’ouverture garde le vendeur qui se glisse à côté du joueur, sans lui prêter une connaissance préalable de la substance ni une sensation de chaleur non touchée. Gone FR/ES ne fixe plus le sexe du PNJ ; refus ES corrigé à la deuxième personne. Remember et les langues déjà justes sont préservés. Achat, découverte, prix, inventaire et saisie inchangés.",
+  "entries": {
+    "drugs.event.drug_street_offer.scene": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "{name} se met à marcher à votre hauteur sans un bonjour, comme une vieille connaissance. Un pouce soulève juste assez le bord d'un manteau rapiécé pour laisser voir une petite fiole de liquide trouble, presque tiède. « De l'eau ? » Un murmure, à peine. Pas de l'eau à boire, évidemment. Ici, personne n'a besoin qu'on précise.",
+        "after": "{name} se met à marcher à votre hauteur sans un bonjour, comme une vieille connaissance. Un pouce soulève juste assez le bord d’un manteau rapiécé pour laisser voir une petite fiole de liquide trouble. « De l’eau ? » À peine un murmure, couvert par le bruit des pas."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "{name} falls into step beside you without a hello, like an old acquaintance. A thumb lifts the edge of a patched coat just enough to show a small flask of cloudy, almost warm liquid. “Water?” Barely a murmur. Not drinking water, obviously. Nobody around here needs that spelled out.",
+        "after": "{name} falls into step beside you without a hello, like an old acquaintance. A thumb lifts the edge of a patched coat just enough to show a small flask of cloudy liquid. \"Water?\" Barely a murmur, half lost beneath the footsteps."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "{name} se pone a caminar a tu lado sin saludar, como si os conocierais de siempre. Un pulgar levanta apenas el borde de un abrigo remendado y deja ver un frasquito de líquido turbio, casi tibio. «¿Agua?» Apenas un murmullo. No agua para beber, claro. Aquí nadie necesita que se lo expliquen.",
+        "after": "{name} se pone a caminar a tu lado sin saludar, como si os conocierais de siempre. Un pulgar levanta apenas el borde de un abrigo remendado y deja ver un frasquito de líquido turbio. «¿Agua?» Apenas un murmullo, tapado por el ruido de los pasos."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "{name} köszönés nélkül melléd szegődik, mintha régi ismerős volna. Egy hüvelykujj épp annyira emeli meg a foltozott kabát szélét, hogy meglásd a kis üveget, benne zavaros, majdnem langyos folyadékkal. „Víz?” Alig hallható suttogás. Persze nem ivóvíz. Errefelé senkinek sem kell megmagyarázni.",
+        "after": "{name} köszönés nélkül melléd szegődik, mintha régi ismerős volna. Egy hüvelykujj épp annyira emeli meg a foltozott kabát szélét, hogy meglásd a kis üveget, benne zavaros folyadékkal. „Víz?” Alig hallható suttogás, szinte elnyeli a léptek zaja."
+      }
+    },
+    "drugs.event.drug_street_offer.result.gone": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Quand vous vous décidez, le vendeur s'est déjà fondu dans la foule.",
+        "after": "Quand vous vous décidez, le manteau rapiécé n’est plus en vue."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "By the time you decide, the seller has already melted back into the crowd.",
+        "after": "By the time you decide, the seller has already melted back into the crowd."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Cuando te decides, el vendedor ya se ha fundido con la multitud.",
+        "after": "Cuando te decides, ya no ves el abrigo remendado entre la gente."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Mire döntesz, az eladó már beleolvadt a tömegbe.",
+        "after": "Mire döntesz, az eladó már beleolvadt a tömegbe."
+      }
+    },
+    "drugs.event.drug_street_offer.result.refuse": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous secouez la tête. La fiole disparaît avant que le prochain passant ne s'approche assez pour la remarquer.",
+        "after": "Vous secouez la tête. La fiole disparaît avant que le prochain passant ne s'approche assez pour la remarquer."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You shake your head. The flask disappears before the next passer-by comes close enough to notice it.",
+        "after": "You shake your head. The flask disappears before the next passer-by comes close enough to notice it."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Niega con la cabeza. El frasco desaparece antes de que el siguiente transeúnte pueda verlo.",
+        "after": "Niegas con la cabeza. El frasco desaparece antes de que el siguiente transeúnte pueda verlo."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Megrázod a fejed. Az üveg eltűnik, mielőtt a következő járókelő elég közel érne ahhoz, hogy észrevegye.",
+        "after": "Megrázod a fejed. Az üveg eltűnik, mielőtt a következő járókelő elég közel érne ahhoz, hogy észrevegye."
+      }
+    }
+  }
+}

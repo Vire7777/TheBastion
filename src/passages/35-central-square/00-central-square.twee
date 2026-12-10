@@ -1,0 +1,19 @@
+:: BastionCentralSquare [nobr]
+<<run setup.CentralSquare.prepareVisit()>>
+<<run setup.World.arrive(4)>>
+<section class="district-shell bastion-location-screen central-square-screen">
+    <h1><<i18n "bastion.map.location.4">></h1>
+    <div class="district-intro story-text-block central-square-introduction">
+        <<if setup.CentralSquare.marketIsOpen()>>
+            <<set _centralDescription = setup.CentralSquare.currentOpenDescription()>>
+            <div><<print _centralDescription[0]>></div>
+            <div><<print _centralDescription[1]>></div>
+        <<else>>
+            <div><<i18n "central.description.closed.1">></div>
+            <div><<i18n "central.description.closed.2">></div>
+            <div><<i18n "central.description.closed.3">></div>
+        <</if>>
+    </div>
+    <<centralsquarepanel>>
+    <<romancedateaction>>
+</section>

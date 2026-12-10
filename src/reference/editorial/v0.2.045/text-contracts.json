@@ -1,0 +1,10268 @@
+{
+  "council.investigator.advanced.borrowedMedicine.answer.medic.count": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.borrowedMedicine.answer.medic.parcel": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.borrowedMedicine.answer.medic.patient": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.borrowedMedicine.answer.porter.shift": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.borrowedMedicine.answer.porter.sale": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.borrowedMedicine.answer.patient.debt": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.borrowedMedicine.answer.patient.treatment": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.borrowedMedicine.answer.clerk.ledger": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.borrowedMedicine.answer.clerk.priority": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.falseRationSeal.answer.clerk.seals": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.falseRationSeal.answer.clerk.numbers": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.falseRationSeal.answer.clerk.sibling": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.falseRationSeal.answer.vendor.chits": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.falseRationSeal.answer.vendor.resale": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.falseRationSeal.answer.sibling.hunger": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.falseRationSeal.answer.sibling.source": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.falseRationSeal.answer.guard.night": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sabotageTrail.answer.worker.shift": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sabotageTrail.answer.worker.stranger": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sabotageTrail.answer.guard.access": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sabotageTrail.answer.guard.alarm": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sabotageTrail.answer.foreman.damage": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sabotageTrail.answer.foreman.maintenance": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.voilardHunt.answer.reporter.missing": {
+    "fr": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.voilardHunt.answer.reporter.relations": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.voilardHunt.answer.huntingPartner.hunt": {
+    "fr": {
+      "tokens": [
+        "{huntingPartner}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{huntingPartner}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{huntingPartner}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{huntingPartner}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.voilardHunt.answer.huntingPartner.lastSeen": {
+    "fr": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.voilardHunt.answer.huntingPartnerSpouse.mood": {
+    "fr": {
+      "tokens": [
+        "{victimPartner}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{victimPartner}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{victimPartner}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{victimPartner}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.voilardHunt.answer.victimPartner.return": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.voilardHunt.answer.victimPartner.leftAgain": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.voilardHunt.answer.victimPartner.bruises": {
+    "fr": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.voilardHunt.answer.victimPartner.truth": {
+    "fr": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.voilardHunt.answer.gateGuard.entries": {
+    "fr": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{victim}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.voilardHunt.answer.gateGuard.sack": {
+    "fr": {
+      "tokens": [
+        "{huntingPartner}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{huntingPartner}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{huntingPartner}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{huntingPartner}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.burnerLedger.answer.secretary.meetings": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.burnerLedger.answer.secretary.ledger": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.burnerLedger.answer.driver.packages": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.burnerLedger.answer.driver.girl": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.burnerLedger.answer.adviser.payments": {
+    "fr": {
+      "tokens": [
+        "{adviser}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{adviser}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{adviser}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{adviser}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.burnerLedger.answer.adviser.daughter": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.burnerLedger.answer.adviser.decisions": {
+    "fr": {
+      "tokens": [
+        "{adviser}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{adviser}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{adviser}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{adviser}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.burnerLedger.answer.guard.visits": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.spoiledPaste.answer.cook.recipe": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.spoiledPaste.answer.cook.water": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.spoiledPaste.answer.keeper.insects": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.spoiledPaste.answer.keeper.delivery": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.spoiledPaste.answer.server.pattern": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.spoiledPaste.answer.server.taste": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.spoiledPaste.answer.server.access": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.spoiledPaste.answer.orderly.symptoms": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.spoiledPaste.answer.orderly.poison": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.guard.desk": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.guard.entry": {
+    "fr": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.courier.forms": {
+    "fr": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.courier.seal": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.mechanic.purchase": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.mechanic.seller": {
+    "fr": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.clerk.serial": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.clerk.courier": {
+    "fr": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{clerk}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.silentAlarm.answer.runner.return": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.silentAlarm.answer.runner.warning": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.silentAlarm.answer.guard.trigger": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.silentAlarm.answer.guard.order": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.silentAlarm.answer.clerk.order": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.silentAlarm.answer.clerk.paper": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.silentAlarm.answer.porter.corridor": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.silentAlarm.answer.porter.satchel": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.blackenedKnife.answer.server.argument": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.blackenedKnife.answer.server.attacker": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.blackenedKnife.answer.blacksmith.knife": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.blackenedKnife.answer.blacksmith.argument": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.blackenedKnife.answer.orderly.treatment": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.blackenedKnife.answer.orderly.night": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.blackenedKnife.answer.cook.noise": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.blackenedKnife.answer.cook.cloth": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.emptyCrate.answer.porter.handover": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.emptyCrate.answer.porter.cart": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.emptyCrate.answer.storekeeper.ledger": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.emptyCrate.answer.storekeeper.seal": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.emptyCrate.answer.guard.gate": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.emptyCrate.answer.guard.shift": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.emptyCrate.answer.fence.boards": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.emptyCrate.answer.fence.debt": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.tributeReserve.answer.storekeeper.shortfall": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.tributeReserve.answer.storekeeper.order": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.tributeReserve.answer.guard.nights": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.tributeReserve.answer.guard.route": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.tributeReserve.answer.scavenger.cache": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.tributeReserve.answer.scavenger.buyers": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.tributeReserve.answer.adviser.shortfall": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.tributeReserve.answer.adviser.purpose": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sweetSleep.answer.preacher.sermon": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sweetSleep.answer.preacher.drink": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sweetSleep.answer.server.water": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sweetSleep.answer.server.collector": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sweetSleep.answer.medic.symptoms": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sweetSleep.answer.medic.dose": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sweetSleep.answer.official.order": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.sweetSleep.answer.official.unrest": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.closedWard.answer.medic.refusal": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.closedWard.answer.medic.stock": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.closedWard.answer.clerk.order": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.closedWard.answer.clerk.exception": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.closedWard.answer.storekeeper.shelves": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.closedWard.answer.storekeeper.convoy": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.closedWard.answer.partner.delay": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.closedWard.answer.partner.symptoms": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.leader.accusation": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.leader.wounded": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.leader.authority": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.leader.hope": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.derek.order": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.derek.third": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.derek.crocheuse": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.survivor.pace": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.survivor.command": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.survivor.derek": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.medic.injuries": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.fourSurvivors.answer.medic.derek": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.owner.relic": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.owner.access": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.owner.relative": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.servant.shift": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.servant.supplies": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.servant.relic": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.recipient.gifts": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.recipient.relic": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.fence.oldObject": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.fence.seller": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.relative.money": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.upperServantTheft.answer.relative.pawn": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "career.learning.description": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "career.learning.mentor.refused": {
+    "fr": {
+      "tokens": [
+        "{name}",
+        "{skill}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}",
+        "{skill}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}",
+        "{skill}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}",
+        "{skill}"
+      ],
+      "gender": []
+    }
+  },
+  "career.learning.mentor.none": {
+    "fr": {
+      "tokens": [
+        "{skill}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{skill}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{skill}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{skill}"
+      ],
+      "gender": []
+    }
+  },
+  "career.learning.mentor.resultNamed": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "career.learning.mentor.used": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "career.learning.mentor.result": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.work.supervisor": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.work.senior": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.work.coworker": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.work.subordinate": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.complain.supervisor": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.complain.supervisorHeard": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.complain.shared": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.complain.rejected": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.badmouth.safe": {
+    "fr": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.badmouth.reported": {
+    "fr": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.praise.approved": {
+    "fr": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.praise.approvedReported": {
+    "fr": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.praise.cynical": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "central.workTalk.result.praise.cynicalReported": {
+    "fr": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}",
+        "{supervisor}"
+      ],
+      "gender": []
+    }
+  },
+  "central.recruitment.doubt.general": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "central.recruitment.withdraw": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "central.result.promotionNotReady": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "central.result.promotionNoVacancy": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "workshops.result.shift.forge.exceptional": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "workshops.result.shift.forge.success": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "workshops.result.shift.forge.partial": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "workshops.result.shift.forge.failure": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "workshops.result.shift.forge.disaster": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "workshops.result.shift.repair.exceptional": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "workshops.result.shift.repair.success": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "workshops.result.shift.repair.partial": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "workshops.result.shift.repair.failure": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "workshops.result.shift.repair.disaster": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "insect.result.shift.exceptional": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "insect.result.shift.success": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "insect.result.shift.partial": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "insect.result.shift.failure": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "insect.result.shift.disaster": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "mycelium.result.shift.press.exceptional": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "mycelium.result.shift.press.success": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "mycelium.result.shift.press.partial": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "mycelium.result.shift.press.failure": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "mycelium.result.shift.press.disaster": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "mycelium.result.shift.cutter.exceptional": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    }
+  },
+  "mycelium.result.shift.cutter.success": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    }
+  },
+  "mycelium.result.shift.cutter.partial": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    }
+  },
+  "mycelium.result.shift.cutter.failure": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    }
+  },
+  "mycelium.result.shift.cutter.disaster": {
+    "fr": {
+      "tokens": [
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    }
+  },
+  "restaurant.result.shift.exceptional": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "restaurant.result.shift.success": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "restaurant.result.shift.partial": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "restaurant.result.shift.failure": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "restaurant.result.shift.disaster": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "warehouses.result.shift.exceptional": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "warehouses.result.shift.success": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "warehouses.result.shift.partial": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "warehouses.result.shift.failure": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "warehouses.result.shift.disaster": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "infirmary.district.result.shift.exceptional": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "infirmary.district.result.shift.success": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "infirmary.district.result.shift.partial": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "infirmary.district.result.shift.failure": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "infirmary.district.result.shift.disaster": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "barracks.result.shift.interrupted": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "barracks.result.shift.exceptional": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "barracks.result.shift.success": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "barracks.result.shift.partial": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "barracks.result.shift.failure": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "barracks.result.shift.disaster": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}"
+      ],
+      "gender": []
+    }
+  },
+  "restaurant.result.shift.exceptionalWithWater": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    }
+  },
+  "restaurant.result.shift.successWithWater": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    }
+  },
+  "restaurant.result.shift.partialWithWater": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    }
+  },
+  "restaurant.result.shift.failureWithWater": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    }
+  },
+  "restaurant.result.shift.disasterWithWater": {
+    "fr": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}",
+        "{ration}",
+        "{water}"
+      ],
+      "gender": []
+    }
+  },
+  "barracks.recruitment.result.perfect": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "barracks.recruitment.feedback.burnersGate": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "barracks.recruitment.feedback.closingGate": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "barracks.recruitment.feedback.crocheuseTrace": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "barracks.recruitment.feedback.alertCrowd": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "barracks.recruitment.feedback.contaminatedArrival": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "barracks.recruitment.feedback.abandonedPost": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "barracks.recruitment.feedback.nightKnock": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "barracks.recruitment.feedback.burnerExtra": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "barracks.recruitment.feedback.dangerousOrder": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "barracks.recruitment.feedback.woundedOutside": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.unavailable": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.offer.1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.offer.2": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.offer.3": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.offer.4": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.persuasion.1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.persuasion.2": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.persuasion.3": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.persuasion.4": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.accepted.1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.accepted.2": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.accepted.3": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.accepted.4": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.declined.1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.declined.2": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.declined.3": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "assembly.recruitment.declined.4": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.locked.description": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.board.description": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.resistsGeneric": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.advanced.reportFiled": {
+    "fr": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.aftermath.supervisorApprove.text": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.aftermath.supervisorRebuke.text": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.aftermath.supervisorUneasy.text": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.aftermath.politicalShock.text": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.aftermath.retaliation.text": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.aftermath.retaliation.fightIntro": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "council.investigator.aftermath.retaliation.result": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "council.investigator.aftermath.retaliation.leaveResult": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "chronicle.empty": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "chronicle.investigation.advancedFiled.text": {
+    "fr": {
+      "tokens": [
+        "{name}",
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}",
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}",
+        "{pay}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}",
+        "{pay}"
+      ],
+      "gender": []
+    }
+  },
+  "chronicle.expedition.returned.text": {
+    "fr": {
+      "tokens": [
+        "{name}",
+        "{outcome}"
+      ],
+      "gender": [
+        "[[player|revenu|revenue|revenu·e]]"
+      ]
+    },
+    "en": {
+      "tokens": [
+        "{name}",
+        "{outcome}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}",
+        "{outcome}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}",
+        "{outcome}"
+      ],
+      "gender": []
+    }
+  },
+  "chronicle.expedition.missed.text": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "chronicle.romance.completed.text": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "chronicle.romance.missed.text": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "story244.notebook.debt": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "story244.notebook.paid": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "story247.notebook.alleged": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "story248.bio.notebook.actor": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "story248.bio.notebook.target": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "arc.locker47.lead": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.locker47.result.help_success": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.locker47.result.help_failure": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.locker47.result.cut_success": {
+    "fr": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.locker47.result.cut_failure": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.locker47.result.question_success": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.locker47.result.question_failure": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.locker47.market.result.share_failure": {
+    "fr": {
+      "tokens": [
+        "{vendor}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{vendor}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{vendor}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{vendor}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.locker47.market.result.blackmail_success": {
+    "fr": {
+      "tokens": [
+        "{amount}",
+        "{vendor}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{amount}",
+        "{vendor}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{amount}",
+        "{vendor}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{amount}",
+        "{vendor}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.locker47.owner.result.name_failure": {
+    "fr": {
+      "tokens": [
+        "{owner}",
+        "{thief}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{owner}",
+        "{thief}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{owner}",
+        "{thief}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{owner}",
+        "{thief}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.lead": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.result.lent": {
+    "fr": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.result.interest_lent": {
+    "fr": {
+      "tokens": [
+        "{name}",
+        "{owed}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}",
+        "{owed}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}",
+        "{owed}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}",
+        "{owed}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.result.interest_refused": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.result.less": {
+    "fr": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.repay.lead": {
+    "fr": {
+      "tokens": [
+        "{name}",
+        "{offered}",
+        "{owed}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}",
+        "{offered}",
+        "{owed}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}",
+        "{offered}",
+        "{owed}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}",
+        "{offered}",
+        "{owed}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.repay.result.taken_full": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.repay.result.taken_partial": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.repay.result.full_success": {
+    "fr": {
+      "tokens": [
+        "{name}",
+        "{owed}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}",
+        "{owed}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}",
+        "{owed}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}",
+        "{owed}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.repay.result.full_failure": {
+    "fr": {
+      "tokens": [
+        "{offered}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{offered}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{offered}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{offered}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.repay.result.forgiven": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.shark.lead": {
+    "fr": {
+      "tokens": [
+        "{borrower}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{borrower}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{borrower}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{borrower}",
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "arc.smallDebt.shark.result.convince_success": {
+    "fr": {
+      "tokens": [
+        "{borrower}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{borrower}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{borrower}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{borrower}",
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.flour.lead": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.flour.result.accepted": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.flour.result.cut_failure": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.flour.result.refused_verified": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "long.flour.news.lead": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.flour.news.result.stopped": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.infirmaryDebt.lead": {
+    "fr": {
+      "tokens": [
+        "{dealer}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{dealer}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{dealer}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{dealer}"
+      ],
+      "gender": []
+    }
+  },
+  "long.infirmaryDebt.truth.lead": {
+    "fr": {
+      "tokens": [
+        "{colleague}",
+        "{dealer}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{colleague}",
+        "{dealer}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{colleague}",
+        "{dealer}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{colleague}",
+        "{dealer}"
+      ],
+      "gender": []
+    }
+  },
+  "long.infirmaryDebt.result.cover_cannot_pay": {
+    "fr": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    }
+  },
+  "long.infirmaryDebt.result.covered_recovered": {
+    "fr": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    }
+  },
+  "long.infirmaryDebt.result.covered_favor": {
+    "fr": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{colleague}"
+      ],
+      "gender": []
+    }
+  },
+  "long.infirmaryDebt.result.negotiation_failed": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "long.condemned.lead": {
+    "fr": {
+      "tokens": [
+        "{owner}",
+        "{resident}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{owner}",
+        "{resident}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{owner}",
+        "{resident}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{owner}",
+        "{resident}"
+      ],
+      "gender": []
+    }
+  },
+  "long.condemned.result.treatment_refused": {
+    "fr": {
+      "tokens": [
+        "{owner}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{owner}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{owner}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{owner}"
+      ],
+      "gender": []
+    }
+  },
+  "long.condemned.result.treated": {
+    "fr": {
+      "tokens": [
+        "{owner}",
+        "{resident}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{owner}",
+        "{resident}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{owner}",
+        "{resident}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{owner}",
+        "{resident}"
+      ],
+      "gender": []
+    }
+  },
+  "long.condemned.follow.result.sealed": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "long.deadWage.lead": {
+    "fr": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    }
+  },
+  "long.deadWage.decision.unverified": {
+    "fr": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    }
+  },
+  "long.deadWage.result.family": {
+    "fr": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{creditor}",
+        "{family}"
+      ],
+      "gender": []
+    }
+  },
+  "long.deadWage.result.split": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "long.deadWage.result.kept": {
+    "fr": {
+      "tokens": [
+        "{amount}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{amount}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{amount}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{amount}"
+      ],
+      "gender": []
+    }
+  },
+  "long.hardSeat.lead": {
+    "fr": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.hardSeat.reason.family": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.hardSeat.reason.illness": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.hardSeat.reason.fear": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.hardSeat.result.accepted": {
+    "fr": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{amount}",
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.hardSeat.result.more_failed": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.hardSeat.after.injured": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.hardSeat.after.safe": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.hardSeat.after.result.bonus_refused": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "long.prisoner.lead": {
+    "fr": {
+      "tokens": [
+        "{prisoner}",
+        "{sister}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{prisoner}",
+        "{sister}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{prisoner}",
+        "{sister}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{prisoner}",
+        "{sister}"
+      ],
+      "gender": []
+    }
+  },
+  "long.prisoner.result.resisted": {
+    "fr": {
+      "tokens": [
+        "{prisoner}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{prisoner}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{prisoner}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{prisoner}"
+      ],
+      "gender": []
+    }
+  },
+  "long.prisoner.result.threat_failed": {
+    "fr": {
+      "tokens": [
+        "{prisoner}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{prisoner}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{prisoner}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{prisoner}"
+      ],
+      "gender": []
+    }
+  },
+  "long.prisoner.cache.result.promise": {
+    "fr": {
+      "tokens": [
+        "{sister}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{sister}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{sister}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{sister}"
+      ],
+      "gender": []
+    }
+  },
+  "long.dying.lead": {
+    "fr": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    }
+  },
+  "long.dying.result.legal_refused": {
+    "fr": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    }
+  },
+  "long.dying.result.payment_refused": {
+    "fr": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    }
+  },
+  "long.dying.result.refused": {
+    "fr": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    }
+  },
+  "long.dying.after.clothes": {
+    "fr": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    }
+  },
+  "long.dying.after.result.family": {
+    "fr": {
+      "tokens": [
+        "{family}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{family}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{family}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{family}"
+      ],
+      "gender": []
+    }
+  },
+  "long.priceSilence.lead": {
+    "fr": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    }
+  },
+  "long.priceSilence.result.patientClosed": {
+    "fr": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{patient}"
+      ],
+      "gender": []
+    }
+  },
+  "long.priceSilence.result.leverageFailed": {
+    "fr": {
+      "tokens": [
+        "{lender}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{lender}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{lender}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{lender}"
+      ],
+      "gender": []
+    }
+  },
+  "long.wrongDoor.lead": {
+    "fr": {
+      "tokens": [
+        "{owner}",
+        "{tenant}",
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{owner}",
+        "{tenant}",
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{owner}",
+        "{tenant}",
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{owner}",
+        "{tenant}",
+        "{tenant}"
+      ],
+      "gender": []
+    }
+  },
+  "long.wrongDoor.result.paymentRefused": {
+    "fr": {
+      "tokens": [
+        "{owner}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{owner}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{owner}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{owner}"
+      ],
+      "gender": []
+    }
+  },
+  "long.wrongDoorAfter.result.protectedThanks": {
+    "fr": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    }
+  },
+  "long.wrongDoorAfter.result.protectedNoDebt": {
+    "fr": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    }
+  },
+  "long.wrongDoorAfter.result.lieFailed": {
+    "fr": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    }
+  },
+  "long.wrongDoorAfter.result.intimidationFailed": {
+    "fr": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{tenant}"
+      ],
+      "gender": []
+    }
+  },
+  "serial.case.identified": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "serial.case.closedUnknown": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.expedition.rumours": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.expedition.result.listen": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.infirmary.result.ask": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.central.result.listen": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.insectArena.rumours": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.mycelium.result.ask": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.warehouses.reveal.npc": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "serial.warehouses.result.inspect": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.workshops.result.ask": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.restaurant.result.ask": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.council.result.read": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.assembly.result.ask": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.upper.result.listen": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "serial.insectArena.result.listen": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "hum.event.silence.scene": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "hum.event.silence.result": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "everyday.gambling.result.returned": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "everyday.gambling.result.speech": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "everyday.gambling.result.fight_loss": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "everyday.contest.lead.arm": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "everyday.contest.lead.hold": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "everyday.contest.lead.slap": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "everyday.contest.result.win": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "everyday.debt.result.truth": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "everyday.debt.result.reconstructed": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "lower.context.children.parent.grateful": {
+    "fr": {
+      "tokens": [
+        "{child}",
+        "{parent}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{child}",
+        "{parent}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{child}",
+        "{parent}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{child}",
+        "{parent}"
+      ],
+      "gender": []
+    }
+  },
+  "lower.context.children.parent.angry": {
+    "fr": {
+      "tokens": [
+        "{child}",
+        "{parent}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{child}",
+        "{parent}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{child}",
+        "{parent}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{child}",
+        "{parent}"
+      ],
+      "gender": []
+    }
+  },
+  "lower.context.children.parent.result.grateful": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "lower.context.cat.result.place": {
+    "fr": {
+      "tokens": [
+        "{place}",
+        "{woman}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{place}",
+        "{woman}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{place}",
+        "{woman}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{place}",
+        "{woman}"
+      ],
+      "gender": []
+    }
+  },
+  "lower.context.cat.result.food": {
+    "fr": {
+      "tokens": [
+        "{woman}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{woman}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{woman}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{woman}"
+      ],
+      "gender": []
+    }
+  },
+  "lower.context.extortion.result.fight.disaster": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "lower.context.extortion.result.fight.disaster.loss": {
+    "fr": {
+      "tokens": [
+        "{item}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{item}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{item}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{item}"
+      ],
+      "gender": []
+    }
+  },
+  "assembly.context.youngPriest.result.perfect": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "assembly.context.youngPriest.result.mixed": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "assembly.context.youngPriest.result.failed": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "housing.event.neighbor.success": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "housing.event.neighbor.partial": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.memory.gift": {
+    "fr": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    }
+  },
+  "npc.lived.memory.gift.alt1": {
+    "fr": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    }
+  },
+  "npc.lived.memory.insult": {
+    "fr": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": [
+        "[[speaker|humilié|humiliée]]"
+      ]
+    },
+    "en": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    }
+  },
+  "npc.lived.memory.insult.alt1": {
+    "fr": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    }
+  },
+  "npc.lived.memory.threat": {
+    "fr": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": [
+        "[[speaker|menacé|menacée]]"
+      ]
+    },
+    "en": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    }
+  },
+  "npc.lived.memory.defiance": {
+    "fr": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    }
+  },
+  "npc.lived.memory.betrayal": {
+    "fr": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{day}"
+      ],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.food.warm": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.food.wary": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.food.hard": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.food.family": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.rank.warm": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.rank.wary": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.rank.hard": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.care.warm": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.care.wary": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.care.hard": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.debt.warm": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.debt.wary": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.debt.hard": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.survive.warm": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.survive.wary": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.survive.hard": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.food.warm.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.food.wary.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.food.hard.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.food.family.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.rank.warm.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.rank.wary.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.rank.hard.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.care.warm.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.care.wary.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.care.hard.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.debt.warm.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.debt.hard.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.survive.warm.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "npc.lived.bio.survive.hard.alt1": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "story248.bio.bridge.0": {
+    "fr": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    }
+  },
+  "story248.bio.bridge.1": {
+    "fr": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    }
+  },
+  "story248.bio.bridge.2": {
+    "fr": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    }
+  },
+  "story248.bio.bridge.3": {
+    "fr": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{first}",
+        "{second}"
+      ],
+      "gender": []
+    }
+  },
+  "story249.bio.episode.0": {
+    "fr": {
+      "tokens": [
+        "{detail}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{detail}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{detail}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{detail}"
+      ],
+      "gender": []
+    }
+  },
+  "story249.bio.reflection.recovery": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "story249.bio.reflection.plush": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "upper.story.wall.result.silenceDemanded": {
+    "fr": {
+      "tokens": [
+        "{amount}",
+        "{owner}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{amount}",
+        "{owner}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{amount}",
+        "{owner}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{amount}",
+        "{owner}"
+      ],
+      "gender": []
+    }
+  },
+  "upper.story.wall.follow.worse": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "upper.story.room.letters.lead": {
+    "fr": {
+      "tokens": [
+        "{landlord}",
+        "{rent}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{landlord}",
+        "{rent}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{landlord}",
+        "{rent}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{landlord}",
+        "{rent}"
+      ],
+      "gender": []
+    }
+  },
+  "upper.story.room.result.rented": {
+    "fr": {
+      "tokens": [
+        "{rent}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{rent}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{rent}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{rent}"
+      ],
+      "gender": []
+    }
+  },
+  "upper.story.room.result.formerNotFound": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "upper.story.room.return.result.lettersSold": {
+    "fr": {
+      "tokens": [
+        "{amount}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{amount}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{amount}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{amount}"
+      ],
+      "gender": []
+    }
+  },
+  "upper.story.room.return.result.dismissed": {
+    "fr": {
+      "tokens": [
+        "{former}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{former}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{former}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{former}"
+      ],
+      "gender": []
+    }
+  },
+  "upper.story.notable.result.compensated": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "upper.story.notable.result.compensationFailed": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "upper.story.notable.result.investigationUnclear": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "living.grain_of_proof.report.public.result": {
+    "fr": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    }
+  },
+  "living.price_of_silence.opening.text": {
+    "fr": {
+      "tokens": [
+        "{a}",
+        "{b}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{a}",
+        "{b}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{a}",
+        "{b}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{a}",
+        "{b}"
+      ],
+      "gender": []
+    }
+  },
+  "living.patched_window.room.laugh.result": {
+    "fr": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    }
+  },
+  "living.escaped_insects.breeding.text": {
+    "fr": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    }
+  },
+  "living.escaped_insects.breeding.stay.result": {
+    "fr": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    }
+  },
+  "living.missing_bell.opening.leave.result": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "living.missing_bell.metal.text": {
+    "fr": {
+      "tokens": [
+        "{b}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{b}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{b}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{b}"
+      ],
+      "gender": []
+    }
+  },
+  "expedition.dilemma.burnerCheckpoint.scene": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.dilemma.burnerCheckpoint.result.submit.good": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.dilemma.burnerCheckpoint.result.refuseToll.neutral": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.dilemma.burnerRequisition.scene": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.dilemma.burnerRequisition.result.falsifyManifest.neutral": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.dilemma.escapedWounded.result.keepSchedule.good": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.dilemma.escapedWounded.result.leaveAid.neutral": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.dilemma.humanTribute.result.deliver.good": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.dilemma.humanTribute.result.freeCaptives.good": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.incident.mangeDouce.report": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.incident.igniferNest.result.neutral": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.incident.igniferNest.report": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.incident.crocheuseTrap.report": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.incident.rondeAlarm.report": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.incident.mortBlancheVeil.report": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.incident.verrierGallery.result.neutral": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.incident.livingWar.report": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.incident.ashStorm.result.good": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "expedition.incident.burnerTrace.result.neutral": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "drugs.event.drug_street_offer.result.remember": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "drugs.event.drug_lower_bar_handoff.scene": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "drugs.event.drug_infirmary_leak.scene": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "drugs.event.drug_infirmary_leak.result.ignore": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "drugs.event.drug_official_resale.result.callout": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "drugs.event.drug_bad_batch.result.helpSuccess": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "drugs.event.drug_hidden_flask.result.turnedIn": {
+    "fr": {
+      "tokens": [],
+      "gender": []
+    },
+    "en": {
+      "tokens": [],
+      "gender": []
+    },
+    "es": {
+      "tokens": [],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [],
+      "gender": []
+    }
+  },
+  "barracks.daily.bucket.result.notbelieved": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "barracks.daily.bucket.result.witness": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "barracks.daily.package.result.accepted": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "barracks.daily.packageReturn.result.harmless": {
+    "fr": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{name}"
+      ],
+      "gender": []
+    }
+  },
+  "living.night_watch.official.both.result": {
+    "fr": {
+      "tokens": [
+        "{c}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{c}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{c}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{c}"
+      ],
+      "gender": []
+    }
+  },
+  "living.ronde_manifest.return.text": {
+    "fr": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    }
+  },
+  "living.lost_spoon.opening.quiet.result": {
+    "fr": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "en": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "es": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    },
+    "hu": {
+      "tokens": [
+        "{a}"
+      ],
+      "gender": []
+    }
+  }
+}

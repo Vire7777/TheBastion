@@ -1,0 +1,25 @@
+"use strict";
+setup.translations.en = setup.translations.en || {};
+Object.assign(setup.translations.en, {
+  "council.leadership096.coalition.needSupport": "To become chair, you must win the councillors’ actual votes. Good relations alone do not guarantee their support: build coalitions and defend shared proposals.",
+  "council.leadership096.title": "Council leadership and coalitions",
+  "council.leadership096.you": "you",
+  "council.leadership096.unfilled": "vacant",
+  "council.leadership096.chair": "Council chair: {name}.",
+  "council.leadership096.vote.pending": "The Council will choose its chair from {date}.",
+  "council.leadership096.vote.choice": "Vote for {name} as chair (15 min)",
+  "council.leadership096.challenge": "Ask the Council to reconsider its chair (45 min)",
+  "council.leadership096.coalition": "Talk to councillors about an issue",
+  "council.leadership096.coalition.ask": "Ask {name} to {stance} this policy (45 min)",
+  "council.leadership096.stance.support": "support",
+  "council.leadership096.stance.oppose": "oppose",
+  "council.leadership096.resign": "Resign your Council seat (30 min)",
+  "council.leadership096.impeachment": "Two councillors have reported bribe offers that they say they rejected. One statement reads: 'I thought saying no would be enough. Now I understand they'll ask why I stayed quiet as well.' The second is shorter: 'I shouldn't have to wait for someone to try again.' Their testimony is recorded, without deciding the vote in advance. A hearing can take place from {date}.",
+  "council.leadership096.defend": "Answer the accusation before the Council (45 min)",
+  "council.leadership096.coalition.result.compassionate.support": "A reply from {name} confirms support for your shared position on {axis}. Almost all of it has been copied out neatly, except for two handwritten lines: \n\n\"I'll help defend it. But I wish someone would tell me how to explain it to the people who gain nothing. Not just tell them to wait. We've told them that often enough.\"\n\nAnother note in the margin: \"If you work out how to put it, tell me. I haven't.\"\n\nThe agreement is recorded. The explanation still needs finding.",
+  "council.leadership096.coalition.result.compassionate.oppose": "{name} agrees to oppose the proposed course on {axis} with you. The reply contains a sentence crossed out so hard the paper is nearly torn. Beneath it: \n\n\"No. I won't say the people on the other side are bastards. Some of them really think they're helping. But they should have to explain their decision to the people who will live with it. At least look them in the eye.\"\n\nThe registry records your shared opposition. Anger hasn't turned every opponent into a monster.",
+  "council.leadership096.coalition.result.stern.support": "On {axis}, {name} agrees to back your joint position. The reply does not begin with any polite preliminaries: \n\n\"I'll support it. But take out the bit about guaranteed results. Having the nerve to vote for a measure doesn't mean pretending it's bound to work.\"\n\nThe word \"guaranteed\" has been crossed out twice on the returned sheet. The agreement is firm; it does not include promises nobody can keep.",
+  "council.leadership096.coalition.result.stern.oppose": "{name} commits to opposing the proposed course on {axis} with you. Three versions of the reply appear in the file: the first full of reproaches, the second full of corrections, the third much shorter.\n\n\"There. That's the one we'll submit. I've written enough stupid things in anger today.\"\n\nThe final note sets out specific objections. The anger hasn't gone; it has simply stopped doing the arguments' work.",
+  "council.leadership096.coalition.result.cautious.support": "{name} agrees to support your position on {axis}, provided the document is amended. The word \"final\" has been crossed out. Then written again further down. Then crossed out a second time.\n\n\"It's not that I plan to abandon you tomorrow. But if things change, I want to be able to say they've changed, without being accused of breaking a promise I never made.\"\n\nThe shared position is recorded. It does not bind every future vote.",
+  "council.leadership096.coalition.result.cautious.oppose": "{name} agrees to join your opposition to the proposal on {axis}. Before confirming, someone has added a question to the bottom of the page: \"And then?\"\n\nThe reply explains: \n\n\"I'll say no with you. But don't make me claim that doing nothing will be enough. People will ask what we suggest instead, and they'll be right. I don't have an answer yet. Do you?\"\n\nYour shared refusal is on record. No alternative proposal exists yet.",
+});

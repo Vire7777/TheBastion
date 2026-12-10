@@ -1,0 +1,27 @@
+:: BastionInsectWorks [nobr]
+<<run setup.InsectWorks.prepareVisit()>>
+<<run setup.World.arrive(5)>>
+<section class="district-shell bastion-location-screen insect-works-screen">
+    <h1><<i18n "bastion.map.location.5">></h1>
+    <<set _insectDescription = setup.InsectWorks.currentDescription()>>
+    <div class="district-intro story-text-block insect-works-introduction">
+        <div><<print _insectDescription[0]>></div>
+        <div><<print _insectDescription[1]>></div>
+    </div>
+    <<insectworkspanel>>
+    <<assemblysabotage 5 "BastionInsectWorks">>
+</section>
+
+:: BastionInsectFightPit [nobr]
+<<run setup.InsectWorks.enterPit()>>
+<section class="district-shell bastion-location-screen insect-fight-pit-screen">
+    <h1><<i18n "insect.pit.title">></h1>
+    <div class="district-intro story-text-block insect-pit-introduction">
+        <div><<i18n "insect.pit.description.1">></div>
+        <div><<i18n "insect.pit.description.2">></div>
+    </div>
+    <<insectfightpitpanel>>
+    <div class="passage-actions">
+        <<link setup.t("insect.pit.leave")>><<run Engine.play("BastionInsectWorks")>><</link>>
+    </div>
+</section>

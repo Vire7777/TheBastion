@@ -1,0 +1,216 @@
+{
+  "sequence": 71,
+  "id": "upper_empty_room",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "upper.story.room.lead",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.letters.lead",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.result.formerNotFound",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.result.inspectionNothing",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.result.landlordEvasive",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.result.noMoney",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.result.refused",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.result.rented",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 6,
+  "localized_changes": 22,
+  "notes": "Huit clés relues dans les quatre langues. Ouverture et lettres conservées intégralement. Issues rendues concrètes sans décès supposé, bailleur masculin imposé, réservation antérieure inventée ou location annoncée sur un échec. Paiement réussi explicitement première semaine, avec le même loyer et statut de locataire ; aucun changement de calendrier ni de fil. Le résultat refusé vaut avant ou après lettres ; noMoney reste compatible avec la transmission préalable au Conseil. Correctif d’affichage déjà appliqué par root, non réappliqué ici : upper-empty-room-evasive-landlord-name. Test ciblé réel exigé avant checkpoint : qa-environment152/empty-room-display-source.json, quatre langues, source_under_test.",
+  "entries": {
+    "upper.story.room.result.formerNotFound": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous cherchez les anciens occupants sans trouver leur trace. À votre retour, quelqu'un d'autre fait déjà le tour du logement, et le propriétaire ne se retourne même pas quand vous entrez.",
+        "after": "Vous cherchez les anciens occupants sans trouver leur trace. À votre retour, on fait déjà visiter le logement à quelqu’un d’autre, sans un regard pour vous."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You search for the former occupants without finding a trace. When you get back, someone else is already being shown round, and the landlord doesn't even turn when you walk in.",
+        "after": "You search for the former occupants without finding a trace. When you get back, someone else is already being shown round, and the landlord doesn't even turn when you walk in."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Buscas a los antiguos ocupantes sin encontrar rastro de ellos. Cuando vuelves, otra persona ya está recorriendo la vivienda, y el propietario ni siquiera se da la vuelta cuando entras.",
+        "after": "Buscas a los antiguos ocupantes sin encontrar rastro de ellos. Cuando vuelves, ya están enseñando la vivienda a otra persona. Nadie te mira al entrar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Keresed a korábbi lakókat, de nyomukat sem találod. Mire visszaérsz, már valaki más nézi a lakást, és a tulajdonos meg sem fordul, amikor belépsz.",
+        "after": "Keresed a korábbi lakókat, de nyomukat sem találod. Mire visszaérsz, már valaki más nézi a lakást, és a tulajdonos meg sem fordul, amikor belépsz."
+      }
+    },
+    "upper.story.room.result.inspectionNothing": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "La pièce est vraiment confortable. Quelques marques racontent un départ précipité, rien de plus. Pendant que vous cherchez une raison cachée, quelqu’un d’autre prend l’occasion.",
+        "after": "La pièce est confortable. Vous examinez les marques laissées par le déménagement, sans comprendre pourquoi il a fallu partir aussi vite. Vous finissez la visite et repartez sans louer."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The room is genuinely comfortable. You find signs of a hurried departure, but nothing solid enough to explain it. The opportunity passes while you hesitate.",
+        "after": "The apartment is comfortable. You find signs of a hurried departure, but nothing to explain the rush. You finish looking and step back out without renting the place."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "La vivienda es realmente cómoda. Encuentras señales de una salida apresurada, pero nada bastante sólido para explicarla. La oportunidad pasa mientras dudas.",
+        "after": "La vivienda es cómoda. Ves señales de una mudanza precipitada, pero nada que explique las prisas. Terminas la visita y te marchas sin alquilarla."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A lakás valóban kényelmes. A sietős távozás jeleit látod, de semmi elég biztosat ahhoz, hogy megmagyarázza. Mire tétovázol, a lehetőség elúszik.",
+        "after": "A lakás kényelmes. Látszanak a sietős költözés nyomai, de nem derül ki belőlük, miért kellett ilyen gyorsan távozni. Végül elmész anélkül, hogy kivennéd a lakást."
+      }
+    },
+    "upper.story.room.result.landlordEvasive": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "{landlord} vous donne des réponses polies qui n'expliquent presque rien. À la fin de la conversation, l'offre s'est refroidie et le logement ne vous est plus réservé.",
+        "after": "« Les gens vont et viennent, vous savez. » {landlord} revient au confort du logement chaque fois que vous posez une question. Vous n’obtenez rien de plus et repartez."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "{landlord} gives you polished answers that explain almost nothing. By the time the conversation ends, the offer has cooled and the room is no longer being held for you.",
+        "after": "\"People come and go, you know.\" {landlord} returns to the comforts of the apartment whenever you ask a question. You learn nothing more and leave."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "{landlord} ofrece respuestas elegantes que casi no explican nada. Al terminar la conversación, la oferta se ha enfriado y la habitación ya no queda reservada para ti.",
+        "after": "«La gente va y viene, ya sabes.» {landlord} vuelve a hablar de las comodidades del apartamento cada vez que haces una pregunta. No consigues saber más y te marchas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "{landlord} elegáns válaszokat ad, amelyek szinte semmit sem magyaráznak meg. Mire a beszélgetés véget ér, az ajánlat kihűl, és a lakást már nem tartják fenn neked.",
+        "after": "„Az emberek jönnek-mennek.” {landlord} minden kérdésed után újra a lakás kényelméről kezd beszélni. Semmi többet nem tudsz meg, így végül elmész."
+      }
+    },
+    "upper.story.room.result.noMoney": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous ne pouvez pas réunir les {rent} jetons demandés. L'occasion disparaît aussi vite qu'elle s'était présentée.",
+        "after": "Vous ne pouvez pas réunir les {rent} jetons demandés. Vous repartez sans la clé."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You cannot produce the required {rent} tokens. The offer disappears as quickly as it arrived.",
+        "after": "You cannot come up with the required {rent} tokens. You leave without the key."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "No puedes reunir las {rent} fichas exigidas. La oportunidad desaparece tan rápido como llegó.",
+        "after": "No puedes reunir las {rent} fichas exigidas. Te marchas sin la llave."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Nem tudod előteremteni a szükséges {rent} zsetont. Az ajánlat ugyanolyan gyorsan eltűnik, mint ahogy megjelent.",
+        "after": "Nem tudod előteremteni a szükséges {rent} zsetont. Kulcs nélkül távozol."
+      }
+    },
+    "upper.story.room.result.refused": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous renoncez à un logement exceptionnellement avantageux. Dans les Quartiers Hauts, une occasion aussi bon marché ne reste jamais vide longtemps.",
+        "after": "Vous déclinez l’offre et sortez sur le palier. Derrière vous, la porte reste ouverte pour les visites."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You walk away from an unusually good room. In the Upper District, opportunities this cheap do not stay empty for long.",
+        "after": "You turn the offer down and step out onto the landing. The door stays open behind you for other viewings."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Te alejas de una vivienda inusualmente buena. En los Barrios Altos, una oportunidad tan barata no permanece vacía durante mucho tiempo.",
+        "after": "Rechazas la oferta y sales al rellano. La puerta queda abierta para otras visitas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Elsétálsz egy szokatlanul jó ajánlattól. A Felső Negyedben egy ilyen olcsó lakás nem marad sokáig üresen.",
+        "after": "Visszautasítod az ajánlatot, és kilépsz a folyosóra. Az ajtót nyitva hagyják a következő érdeklődőnek."
+      }
+    },
+    "upper.story.room.result.rented": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous payez les {rent} premiers jetons. La clé tourne sans forcer ; la porte ferme. Pour ce prix-là, vous vérifiez une seconde fois.",
+        "after": "Vous payez {rent} jetons pour la première semaine. La clé tourne sans forcer ; la porte ferme. Pour ce prix-là, vous vérifiez une seconde fois."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You pay the first {rent} tokens. The key turns easily; the door closes. At that price, you check it a second time.",
+        "after": "You pay {rent} tokens for the first week. The key turns easily; the door closes. At that price, you check it a second time."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Pagas los primeros {rent} fichas. La llave gira sin atascarse; la puerta cierra. Por ese precio, lo compruebas otra vez.",
+        "after": "Pagas {rent} fichas por la primera semana. La llave gira sin atascarse; la puerta cierra. Por ese precio, lo compruebas otra vez."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Kifizeted az első {rent} zsetont. A kulcs könnyen fordul, az ajtó záródik. Ennyiért inkább még egyszer ellenőrzöd.",
+        "after": "Kifizeted az első hétre járó {rent} zsetont. A kulcs könnyen fordul, az ajtó záródik. Ennyiért inkább még egyszer ellenőrzöd."
+      }
+    }
+  }
+}

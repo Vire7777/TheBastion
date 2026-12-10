@@ -1,0 +1,382 @@
+{
+  "active": {
+    "ashFilterMask": "equipment",
+    "sealedRespirator": "equipment",
+    "patchedCoat": "equipment",
+    "reinforcedCoat": "equipment",
+    "acidSleeves": "equipment",
+    "sealedSleeves": "equipment",
+    "workGloves": "equipment",
+    "protectiveGloves": "equipment",
+    "utilityBelt": "equipment",
+    "reinforcedBelt": "equipment",
+    "sturdySatchel": "equipment",
+    "backpack": "equipment",
+    "toolRoll": "equipment",
+    "repairKit": "equipment",
+    "planks": "material",
+    "metalPlates": "material",
+    "nails": "material",
+    "pipes": "material",
+    "thickCloth": "material",
+    "cable": "material",
+    "gears": "material",
+    "charcoal": "material",
+    "lockMechanism": "material",
+    "translucentPanels": "material",
+    "tank": "material",
+    "dynamo": "material",
+    "battery": "material",
+    "regulator": "material",
+    "peddlerPocketTorch": "relic",
+    "peddlerIrritantSpray": "relic",
+    "peddlerStaticOrb": "relic",
+    "peddlerSurvivalManual": "relic",
+    "peddlerCompass": "relic",
+    "peddlerMultitool": "relic",
+    "peddlerThermometer": "relic",
+    "peddlerStormLighter": "relic",
+    "peddlerThermalBlanket": "relic",
+    "peddlerHandCrank": "relic",
+    "salvagedMetal": "object",
+    "scrapCloth": "object",
+    "dentedBowl": "object",
+    "mechanicalParts": "object",
+    "wire": "object",
+    "glassMarbles": "object",
+    "radioShell": "object",
+    "deadTelephone": "object",
+    "foodRation": "resource",
+    "rondePortion": "resource",
+    "waterFlask": "resource",
+    "myceliumWaterFlask": "object",
+    "insectBar": "resource",
+    "myceliumSkewer": "resource",
+    "rootFlatbread": "resource",
+    "mushroomBroth": "resource",
+    "cutSpiritFlask": "resource",
+    "strongSpiritFlask": "resource"
+  },
+  "retired": {
+    "foldingKnife": 2,
+    "harvestingKnife": 3,
+    "hookedKnife": 3,
+    "pryBar": 3,
+    "reinforcedBag": 3,
+    "skinningKnife": 3,
+    "smithingHammer": 4,
+    "antisepticVial": 4,
+    "bandageRoll": 3,
+    "measuringSpoon": 2,
+    "medicineVials": 1,
+    "beams": 2,
+    "bearings": 3,
+    "bolts": 1,
+    "filterMesh": 2,
+    "gravel": 1,
+    "hinges": 1,
+    "rope": 1,
+    "sand": 1,
+    "screws": 1,
+    "sealant": 1,
+    "cameraShell": 24,
+    "electricTorch": 25,
+    "keyRing": 9,
+    "metalCutlery": 10,
+    "musicBox": 30,
+    "oldWorldHandMirror": 13,
+    "oldWorldLamp": 23,
+    "perfumeBottle": 17,
+    "plasticToy": 12,
+    "pocketWatch": 28,
+    "porcelainCup": 11,
+    "printedMap": 18,
+    "sealedTin": 21,
+    "shavingRazor": 14,
+    "spectacles": 15,
+    "umbrellaFrame": 12,
+    "wallClock": 19,
+    "chalkSticks": 1,
+    "charcoalSticks": 1,
+    "clothPouch": 1,
+    "cordCoil": 1,
+    "handMirror": 2,
+    "magnifyingLens": 3,
+    "notebook": 2,
+    "prayerCord": 2,
+    "ropeCoil": 2,
+    "saltPacket": 1,
+    "sewingKit": 2,
+    "shortClub": 2,
+    "sketchbook": 3,
+    "waxedPouch": 1,
+    "wornBook": 3,
+    "writingKit": 4,
+    "fireStriker": 2,
+    "insectTongs": 2,
+    "oilFlask": 1,
+    "snareWire": 2,
+    "whetstone": 1
+  },
+  "common": [
+    "planks",
+    "metalPlates",
+    "nails",
+    "pipes",
+    "thickCloth",
+    "cable",
+    "gears",
+    "charcoal"
+  ],
+  "rare": [
+    "lockMechanism",
+    "translucentPanels",
+    "tank",
+    "dynamo",
+    "battery",
+    "regulator"
+  ],
+  "artSalvage": [
+    "salvagedMetal",
+    "scrapCloth",
+    "dentedBowl",
+    "mechanicalParts",
+    "wire",
+    "glassMarbles",
+    "radioShell",
+    "deadTelephone"
+  ],
+  "relics": [
+    "peddlerPocketTorch",
+    "peddlerIrritantSpray",
+    "peddlerStaticOrb",
+    "peddlerSurvivalManual",
+    "peddlerCompass",
+    "peddlerMultitool",
+    "peddlerThermometer",
+    "peddlerStormLighter",
+    "peddlerThermalBlanket",
+    "peddlerHandCrank"
+  ],
+  "equipment": [
+    "ashFilterMask",
+    "sealedRespirator",
+    "patchedCoat",
+    "reinforcedCoat",
+    "acidSleeves",
+    "sealedSleeves",
+    "workGloves",
+    "protectiveGloves",
+    "utilityBelt",
+    "reinforcedBelt",
+    "sturdySatchel",
+    "backpack",
+    "toolRoll",
+    "repairKit"
+  ],
+  "consumables": [
+    "foodRation",
+    "rondePortion",
+    "insectBar",
+    "myceliumSkewer",
+    "rootFlatbread",
+    "mushroomBroth",
+    "waterFlask",
+    "myceliumWaterFlask",
+    "cutSpiritFlask",
+    "strongSpiritFlask"
+  ],
+  "housingRecipes": [
+    {
+      "planks": 4,
+      "nails": 5,
+      "pipes": 1
+    },
+    {
+      "planks": 12,
+      "metalPlates": 2,
+      "nails": 6,
+      "pipes": 2
+    },
+    {
+      "planks": 8,
+      "metalPlates": 6,
+      "nails": 6,
+      "pipes": 3
+    },
+    {
+      "planks": 3,
+      "thickCloth": 2,
+      "nails": 3
+    },
+    {
+      "translucentPanels": 2,
+      "nails": 7,
+      "pipes": 2
+    },
+    {
+      "translucentPanels": 4,
+      "metalPlates": 2,
+      "nails": 4,
+      "pipes": 3
+    },
+    {
+      "planks": 4,
+      "nails": 6
+    },
+    {
+      "metalPlates": 2,
+      "nails": 7,
+      "lockMechanism": 1
+    },
+    {
+      "metalPlates": 5,
+      "nails": 8,
+      "lockMechanism": 2,
+      "cable": 2
+    },
+    {
+      "planks": 6,
+      "nails": 6,
+      "pipes": 1
+    },
+    {
+      "planks": 12,
+      "metalPlates": 3,
+      "nails": 6
+    },
+    {
+      "thickCloth": 6
+    },
+    {
+      "planks": 4,
+      "thickCloth": 8,
+      "nails": 4
+    },
+    {
+      "planks": 6,
+      "thickCloth": 12,
+      "nails": 4
+    },
+    {
+      "planks": 3,
+      "metalPlates": 1,
+      "nails": 3
+    },
+    {
+      "pipes": 2,
+      "metalPlates": 3,
+      "nails": 4,
+      "charcoal": 2
+    },
+    {
+      "metalPlates": 6,
+      "pipes": 4,
+      "charcoal": 1,
+      "gears": 2
+    },
+    {
+      "planks": 2,
+      "nails": 2
+    },
+    {
+      "planks": 5,
+      "thickCloth": 4,
+      "nails": 3
+    },
+    {
+      "planks": 8,
+      "metalPlates": 2,
+      "cable": 2
+    },
+    {
+      "planks": 4,
+      "nails": 4
+    },
+    {
+      "planks": 8,
+      "metalPlates": 2,
+      "lockMechanism": 1,
+      "nails": 4
+    },
+    {
+      "planks": 3,
+      "nails": 2
+    },
+    {
+      "metalPlates": 2,
+      "nails": 6,
+      "lockMechanism": 1
+    },
+    {
+      "metalPlates": 5,
+      "nails": 6,
+      "lockMechanism": 2
+    },
+    {
+      "metalPlates": 2,
+      "pipes": 2,
+      "nails": 3,
+      "charcoal": 2
+    },
+    {
+      "metalPlates": 5,
+      "pipes": 6,
+      "nails": 6
+    },
+    {
+      "metalPlates": 8,
+      "pipes": 8,
+      "gears": 2,
+      "nails": 9
+    },
+    {
+      "planks": 2,
+      "pipes": 4,
+      "tank": 1
+    },
+    {
+      "pipes": 6,
+      "tank": 2,
+      "charcoal": 1,
+      "nails": 5
+    },
+    {
+      "pipes": 10,
+      "tank": 3,
+      "metalPlates": 3,
+      "nails": 8
+    },
+    {
+      "thickCloth": 2,
+      "charcoal": 7
+    },
+    {
+      "pipes": 3,
+      "charcoal": 12
+    },
+    {
+      "pipes": 6,
+      "charcoal": 12,
+      "tank": 1
+    },
+    {
+      "planks": 4,
+      "metalPlates": 2,
+      "nails": 6
+    },
+    {
+      "metalPlates": 4,
+      "gears": 6
+    },
+    {
+      "dynamo": 1,
+      "cable": 10
+    },
+    {
+      "battery": 1,
+      "regulator": 1,
+      "cable": 8
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "sequence": 58,
+  "id": "serial_assembly_body",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "serial.assembly.lead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.assembly.result.ask",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.assembly.result.inspect",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.assembly.result.inspect_unclear",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.assembly.result.leave",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.missing_sermon_window",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 11,
+  "notes": "Six clés relues dans les quatre langues. Ouverture et départ conservés ; anglais déjà naturel conservé. Registre et témoignages gardent les absences, remplacements et correspondances avec les jours des meurtres, sans sexe imposé à la personne qui prêche ni culpabilité déclarée. Aucun ordre entre lieux supposé ; l’indice reste inscrit dès recordOnOpen, quel que soit le choix. Aucun effet de moteur modifié.",
+  "entries": {
+    "serial.assembly.result.ask": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "« Ce couloir, tout le monde y passe. » Les religieux se répètent, jusqu'à ce qu'une voix hésite : « Celui de la Dernière Flamme a manqué plusieurs offices. Une raison différente chaque fois. » Cette fois, on demande à regarder le registre.",
+        "after": "« Ce couloir, tout le monde y passe. » Les religieux se répètent, jusqu’à ce qu’une voix hésite : « Pour les prêches de la Dernière Flamme, il y a eu plusieurs absences. Toujours le même nom. Une raison différente chaque fois. » Cette fois, on demande à regarder le registre."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "\"Everyone uses that corridor.\" The clergy repeat themselves until one voice hesitates. \"The Last Flame preacher missed several services. A different reason each time.\" This time, someone asks to see the register.",
+        "after": "\"Everyone uses that corridor.\" The clergy repeat themselves until one voice hesitates. \"The Last Flame preacher missed several services. A different reason each time.\" This time, someone asks to see the register."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "«Por ese pasillo pasa todo el mundo.» Los religiosos se repiten hasta que una voz vacila: «El de la Última Llama faltó a varios oficios. Una razón distinta cada vez.» Esta vez piden ver el registro.",
+        "after": "«Por ese pasillo pasa todo el mundo.» Los religiosos se repiten hasta que una voz vacila: «Quien predica para la Última Llama faltó a varios oficios. Una razón distinta cada vez.» Esta vez piden ver el registro."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "„Mindenki jár azon a folyosón.” A papok ismétlik magukat, amíg egy hang meg nem torpan. „Az Utolsó Láng prédikátora több szertartásról is hiányzott. Mindig más okkal.” Most valaki elkéri a nyilvántartást.",
+        "after": "„Mindenki jár azon a folyosón.” A papok ismétlik magukat, amíg egy hang meg nem torpan. „Az Utolsó Láng prédikátora több szertartásról is hiányzott. Mindig más okkal.” Most valaki elkéri a nyilvántartást."
+      }
+    },
+    "serial.assembly.result.inspect": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Le registre public note qui prêche à chaque office. En suivant les colonnes du doigt, vous retombez plusieurs fois sur le même prêcheur de la Dernière Flamme : absent, ou remplacé. Et ces créneaux tombent sur les jours des meurtres, un peu trop bien.",
+        "after": "Le registre public note qui prêche à chaque office. En suivant les colonnes du doigt, vous retrouvez plusieurs fois le même nom parmi les prêches de la Dernière Flamme. Dans la marge : absence ou remplacement. Vous comparez les dates : plusieurs correspondent aux jours des meurtres."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "The public service ledger notes who preached at each service. Running a finger down the columns, you keep landing on the same Last Flame preacher: absent, or replaced. And those slots fall on the murder days a little too neatly.",
+        "after": "The public service ledger notes who preached at each service. Running a finger down the columns, you keep landing on the same Last Flame preacher: absent, or replaced. And those slots fall on the murder days a little too neatly."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "El registro público anota quién predica en cada oficio. Recorriendo las columnas con el dedo, das varias veces con el mismo predicador de la Última Llama: ausente, o sustituido. Y esas franjas coinciden con los días de los asesinatos demasiado bien.",
+        "after": "El registro público anota quién predica en cada oficio. Recorres las columnas con el dedo y vuelves a encontrar el mismo nombre entre los sermones de la Última Llama: varias ausencias o sustituciones. Al comparar las fechas, ves que coinciden con los días de los asesinatos."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A nyilvános szolgálati jegyzék rögzíti, ki prédikált az egyes szertartásokon. Ujjal végigkövetve az oszlopokat újra meg újra ugyanabba az Utolsó Láng prédikátorba botlasz: hiányzott, vagy helyettesítették. És ezek az időpontok kicsit túl szépen esnek egybe a gyilkosságok napjaival.",
+        "after": "A nyilvános jegyzék rögzíti, ki prédikált az egyes szertartásokon. Végighúzod az ujjad az oszlopokon. Az Utolsó Láng egyik prédikátorának neve mellett újra meg újra hiányzást vagy helyettesítést jegyeztek fel. Összeveted a dátumokat a gyilkosságok napjaival: több egyezik."
+      }
+    },
+    "serial.assembly.result.inspect_unclear": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Les registres sont un fouillis de ratures. Une chose ressort quand même : le même prêcheur de la Dernière Flamme manquait à l'appel plusieurs jours de meurtre.",
+        "after": "Les registres sont un fouillis de ratures. Un même nom revient pourtant parmi les absences aux prêches de la Dernière Flamme, plusieurs jours de meurtre."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "The records are a mess of crossings-out. One thing still stands out: the same Last Flame preacher was missing on several murder days.",
+        "after": "The records are a mess of crossings-out. One thing still stands out: the same Last Flame preacher was missing on several murder days."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Los registros son un revoltijo de tachones. Aun así, algo salta a la vista: el mismo predicador de la Última Llama faltó varios días de asesinato.",
+        "after": "Los registros están llenos de tachones. Aun así, algo se distingue: entre quienes predican para la Última Llama, la misma persona faltó varios días en que hubo asesinatos."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A nyilvántartások tele vannak áthúzásokkal. Egy dolog mégis kiugrik: ugyanaz az Utolsó Láng prédikátor több gyilkosság napján is hiányzott.",
+        "after": "A sok áthúzás között nehéz eligazodni. Egy nevet mégis többször is ki tudsz olvasni: az Utolsó Láng egyik prédikátora a gyilkosságok több napján is hiányzott."
+      }
+    },
+    "serial.clue.missing_sermon_window": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Maison des Assemblées — le registre des offices montre qu'un même prêcheur de la Dernière Flamme était absent à plusieurs créneaux correspondant aux meurtres.",
+        "after": "Maison des Assemblées — le registre des offices montre les absences d’une même personne chargée des prêches de la Dernière Flamme, à plusieurs créneaux correspondant aux meurtres."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "House of Assemblies — the service ledger shows one Last Flame preacher repeatedly absent during time windows that match several murders.",
+        "after": "House of Assemblies — the service ledger shows one Last Flame preacher repeatedly absent during time windows that match several murders."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Casa de Asambleas — el registro muestra al mismo predicador de la Última Llama ausente en varias franjas que coinciden con asesinatos.",
+        "after": "Casa de Asambleas — el registro muestra varias ausencias de quien predica para la Última Llama, en franjas que coinciden con asesinatos."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Gyűlések Háza — ugyanaz az Utolsó Láng prédikátor több, gyilkosságokkal egybeeső időpontban hiányzott.",
+        "after": "Gyűlések Háza — az Utolsó Láng egyik prédikátora több, gyilkosságokkal egybeeső időpontban hiányzott."
+      }
+    }
+  }
+}

@@ -1,0 +1,107 @@
+"use strict";
+/* Underworld career v0.2.069 — localized fiction and UI. */
+setup.translations = setup.translations || {};
+setup.translations.es = setup.translations.es || {};
+Object.assign(setup.translations.es, {
+    "underworld.rank.-1": "Sin afiliación",
+    "underworld.rank.0": "Vigía",
+    "underworld.rank.1": "Mensajero",
+    "underworld.rank.2": "Operador",
+    "underworld.rank.3": "Jefe de actividad",
+    "underworld.rank.4": "Teniente de rama",
+    "underworld.rank.5": "Jefe",
+    "underworld.bar.heading": "LA RED DE LAS SOMBRAS",
+    "underworld.bar.unknown": "En el bar de los Barrios Bajos, una discusión se apaga cuando se acerca quien sirve las bebidas. «¿Cuánto le prometiste?» pregunta alguien. «Aquí no.» Los dados vuelven a rodar. Nadie va a ofrecerte el nombre de quien decide sobre esas deudas.",
+    "underworld.bar.known": "Al llegar, el portero mira hacia la trastienda. «Me han dicho que puedes preguntar. No que deba dejarte entrar». Tras la puerta, alguien discute por un cobro. Tu nombre ya circula, pero sigue siendo el jefe quien decide si te recibe.",
+    "underworld.bar.leader": "La trastienda es tuya. Un miembro trae las cuentas y se queda de pie. «Antes arreglábamos esto entre nosotros», acaba diciendo. Luego te acerca el libro: «Bueno, ahora decides tú». No parece aliviado.",
+    "underworld.bar.exiled": "El portero bloquea la trastienda. «No me hagas repetirlo». Baja la voz: «Trabajé contigo, ya lo sé. Pero si te dejo pasar, mañana vendrán a buscarme a mí». No se aparta.",
+    "underworld.bar.resigned": "Dejaste la red por voluntad propia. En la barra, un antiguo compañero te saluda como siempre, pero se calla al acercarse un cobrador. «Nos vemos fuera», murmura. Aún puedes beber aquí; los asuntos de la trastienda ya no son tuyos.",
+    "underworld.bar.listen": "Escuchar rumores sobre el jefe (30 min)",
+    "underworld.bar.meet": "Entrar en la trastienda y conocer al jefe",
+    "underworld.bar.run": "Recibir a la gente en la trastienda",
+    "underworld.bar.wait": "Podrán presentarte a partir del {date}.",
+    "underworld.bar.status": "Puesto: {grade} · Encargos cumplidos: {jobs} · Dinero entregado: {tribute}",
+    "underworld.rumour.found": "En la mesa contigua discuten por una recaudación. «Pues llévale tú el dinero a {name}, si tanto te importa.» Un codazo interrumpe la frase. «Baja la voz.» Ya tienes un nombre y quizá la posibilidad de conseguir una reunión aquí otra noche.",
+    "underworld.rumour.refused": "En la mesa de al lado, alguien empieza a pronunciar un nombre. Su vecino le pisa el pie por debajo. «¿Qué?» «Nada. Bebe». Los dados vuelven a rodar y nadie termina la frase. Esta noche no sabrás más.",
+    "underworld.contact.ask": "Preguntar quién dirige los negocios turbios",
+    "underworld.contact.refused": "«¿Crees que voy a darte un nombre así como así?» Niega con la cabeza. «Esta noche todavía tengo una puerta a la que volver.» Mira tus manos y después recoge su vaso.",
+    "underworld.contact.found": "—{name} —acaba por decir la persona.\n—¿Perdona?\n—Me has oído perfectamente. No me hagas repetir ese nombre más alto.\nPreguntas adónde ir.\n—Al bar, después de medianoche. Luego tendrás que hablar por tu cuenta. Y no me menciones.",
+    "underworld.contact.already": "Ya sabes a quién buscar.",
+    "underworld.contact.boss": "Hablar de los negocios de la red",
+    "underworld.contact.bossMeet": "—¿Asuntos de la red? Aquí no.\nEmpiezas a explicar lo que buscas.\n—Ya te he entendido —te interrumpe el jefe—. En el bar, después de medianoche. Allí me dirás lo que tengas que decir. Aquí se acabó.",
+    "underworld.join.employed": "No puedes aceptar otra carrera permanente mientras conserves un empleo.",
+    "underworld.join.accepted": "{name} acerca una libreta, pero la retira antes de que puedas tocarla. «Un paquete, un recado, una deuda. Empieza por un solo encargo. Y si sale mal, no vayas diciendo que me conoces.» Entras en la red como vigilante.",
+    "underworld.mission.courier": "Llevar un paquete sellado a un contacto real",
+    "underworld.mission.water": "Vender una dosis real de agua de micelio",
+    "underworld.mission.pickpocket": "Robar fichas a un residente concreto",
+    "underworld.mission.burglary": "Entrar a robar en la casa de un residente",
+    "underworld.mission.anyBuyer": "un comprador adulto que pague",
+    "underworld.mission.noTarget": "El jefe repasa la lista, se detiene en un nombre y lo tacha. «No. Esta vez no». Preguntas si de verdad no hay nadie. «Gente hay de sobra. Otra cosa es tener a alguien a quien pueda enviarte». Cierra el libro. No te asigna ninguna misión.",
+    "underworld.mission.accepted": "El jefe gira una ficha hacia ti. Dice: {task}. Al margen figura el contacto: {name}. «Léelo bien antes de decir que sí». Preguntas por esa persona. «Para eso te mando. Cuéntame lo que hiciste de verdad, no una historia que quede bonita. Y guarda suficiente para la parte de la red». Sales con el encargo.",
+    "underworld.mission.cancelled": "El jefe recupera la ficha sin terminar y la deja abierta mientras te explicas. «Entonces no puedo contar contigo para esto». Lo confirmas. Se frota una marca de lápiz. «Bien. Tendré que buscar a otra persona». Abandonas el encargo, pero el trabajo sigue ahí.",
+    "underworld.mission.ready": "El trabajo está hecho. Vuelve a la trastienda con {due} fichas para la red.",
+    "underworld.mission.failed": "El intento sale mal. Una pregunta de más, un gesto mal interpretado, y la persona que tienes delante deja de confiar en ti. «No. Se acabó». No insistes. Has llamado la atención sin conseguir lo que buscabas; el encargo sigue pendiente.",
+    "underworld.mission.dailyLimit": "Ya lo intentaste hoy. Prueba otro día.",
+    "underworld.action.unavailable": "Esta entrega no corresponde a esa persona.",
+    "underworld.courier.give": "Entregar discretamente el paquete",
+    "underworld.courier.completed": "El destinatario mantiene un dedo sobre el sello. «¿Eso es todo? ¿No viene otro paquete detrás?». Le dices que no. «Mejor. Ya llevo toda la mañana mintiéndole a alguien». Guarda el paquete sin abrirlo. Recibes {money} fichas, de las que {due} corresponden a la red.",
+    "underworld.courier.failed": "La puerta se abre apenas lo justo para mostrar un rostro. «Hoy no». Recuerdas que esperan la entrega. «Y yo esperaba que me avisaran. Hay alguien en mi mesa que no debe verte». El paquete vuelve a tus manos. No lo has entregado; podrás intentarlo otro día.",
+    "underworld.burglary.action": "Intentar robar en casa de {name} (90 min)",
+    "underworld.burglary.success": "Cierras con cuidado la puerta de {name}. Procuras que no dé un portazo. Las {money} fichas que has sacado de la vivienda pesan en tu bolsillo; procuras que no tintineen entre sí. Te marchas.",
+    "underworld.burglary.failure": "Una tabla cruje bajo tu pie. Alguien se mueve en la oscuridad. Te quedas inmóvil un instante, demasiado tarde, y luego sales corriendo de la vivienda de {name}. Puede que te hayan visto. No sabes si podrían reconocerte.",
+    "underworld.report.noMoney": "El jefe deja abierto tu informe y alarga la mano. «¿Y las {due} fichas?». No tienes suficiente. Se recuesta en la silla. «No tienes que estar de acuerdo con la norma. Pero una cuenta no se salda con palabras». El informe quedará pendiente hasta que reúnas la parte de la red.",
+    "underworld.report.accepted": "Dejas {paid} fichas sobre la mesa. El jefe cuenta, se detiene y vuelve a empezar por la tercera. «Perdona. Acaban de contarme tres versiones del mismo cobro». Esta vez la suma cuadra. Anota el trabajo: {count} misiones terminadas. «Ve a comer algo. Mañana seguimos».",
+    "underworld.promotion": "El jefe anuncia tu nuevo rango: {grade}. Antes de que respondas, un veterano alza el vaso. «¿Entonces ahora te molestamos a ti?». Otro no se ríe: quiere saber si los trabajos en marcha cambian de responsable. «Esta noche no», responde el jefe. Has ascendido, pero nadie prometió ponértelo fácil.",
+    "underworld.coup.ambush": "Intentar matar al jefe y ocupar su puesto",
+    "underworld.coup.mutiny": "Volver la organización contra el jefe sin matarlo",
+    "underworld.coup.ambushWin": "{name} no volverá a levantarse. Un miembro se agacha para cerrarle los ojos; otro lo detiene por la muñeca. «Déjalo.» Te hacen sitio en la mesa. Nadie aplaude. Ahora diriges la red.",
+    "underworld.coup.mutinyWin": "{name} mira a los miembros sentados junto a la pared. Nadie sale en su defensa. «Podríais habérmelo dicho a la cara», dice quien acaba de perder el mando. «Lo intentamos», responde alguien. Sale con vida. Tú ocupas su lugar.",
+    "underworld.coup.failed": "Tu intento contra {name} fracasa. «Habría preferido que vinieras a hablar conmigo», dice el jefe. No sabes si miente. La puerta se abre a tu espalda. Ya no tienes sitio en la red.",
+    "underworld.meeting.title": "Audiencia privada con {name}",
+    "underworld.meeting.leaderTitle": "La trastienda de la red",
+    "underworld.meeting.intro": "Detrás de la cortina, alguien protesta: «Me dijiste dos días. Dos». Una silla rechina. {name} levanta la vista hacia ti. «Eso lo veremos mañana. Entra». La persona que sale tarda en encontrar su abrigo. El jefe espera a que se cierre la puerta antes de preguntarte qué quieres.",
+    "underworld.meeting.offer": "El jefe mantiene una mano sobre el libro de cuentas. «¿Quieres trabajo? Hay paquetes que entregar, gente que encontrar y pagos que cobrar». Preguntas qué pasa si alguien se niega. «Depende. Puedes insistir. Puedes volver y decirme que no has conseguido nada. Lo que no quiero es enterarme por otro de lo que hiciste en mi nombre». Solo entonces abre el libro.",
+    "underworld.meeting.join": "Pedir trabajo en la red",
+    "underworld.meeting.status": "Rango: {grade} · Trabajos: {jobs} · Fichas entregadas: {tribute} · Delitos: {crimes}",
+    "underworld.meeting.exiled": "No te dejarán volver a hablar de negocios.",
+    "underworld.meeting.resigned": "Dejaste tu puesto. Nadie te echó, pero los negocios de la red ahora siguen sin ti.",
+    "underworld.meeting.leader": "El asiento del jefe es tuyo. Un veterano de la red espera junto a la mesa sin sentarse. «El otro al menos nos escuchaba», dice, apretando después los labios. Aun así, espera tus órdenes.",
+    "underworld.meeting.current": "Encargo actual: {mission}. Persona implicada: {target}. Haz el trabajo y luego vuelve a dar cuentas.",
+    "underworld.meeting.reportReady": "Encargo «{mission}» terminado. El jefe espera {due} fichas.",
+    "underworld.meeting.report": "Entregar ingresos e informar",
+    "underworld.meeting.cancel": "Devolver el encargo sin acabar",
+    "underworld.meeting.choose": "El jefe despliega varias notas. Una está manchada de grasa; otra lleva un nombre tachado tres veces. «Yo no aceptaría esa», murmura alguien a tu espalda. El jefe no responde. Puedes elegir un encargo o ninguno.",
+    "underworld.meeting.deputy": "Eres la mano derecha. Puedes seguir haciendo girar el negocio… o arriesgarlo todo para quitarle el puesto al jefe. Nadie te obliga a ninguna de las dos cosas.",
+    "underworld.meeting.progress": "Siguiente rango: {jobs}/{goalJobs} encargos, {tribute}/{goalTribute} fichas entregadas, {crimes}/{goalCrimes} delitos.",
+    "underworld.meeting.progressNoCrime": "Para el siguiente rango: {jobs}/{goalJobs} trabajos completados y {tribute}/{goalTribute} fichas entregadas. No se exige ningún delito adicional.",
+    "underworld.meeting.promote": "Solicitar un ascenso",
+    "underworld.career.summary": "Puesto en la red: {grade} · {jobs} encargos · {tribute} fichas entregadas. Puedes visitar la trastienda del bar.",
+    "underworld102.audience.title": "Conocer al jefe",
+    "underworld102.audience.description": "Un miembro de la red ha organizado una presentación con {name}. A partir del {date}, vuelve por la noche al bar de los Barrios Bajos y pide seguir a tu contacto hasta la casa del jefe en los Barrios Altos. La tarea termina con la audiencia, sin plazo ni empleo garantizado.",
+    "underworld.task.title": "Hacerse un lugar en la red clandestina",
+    "underworld.task.description": "Ahora formas parte de la red, con sus rangos y sus jefes. Los trabajos cumplidos, el dinero entregado y las buenas relaciones te harán subir. Todo se decide en la trastienda del bar. Sin plazo."
+});
+
+Object.assign(setup.translations.es, {
+  "underworld089.contract.noFunds": "La caja de la red está vacía. El jefe no puede pagar las {reward} fichas prometidas.",
+  "underworld089.courier.noFunds": "La caja de la red no puede pagar las {reward} fichas de esta entrega."
+});
+
+Object.assign(setup.translations.es, {
+  "underworld089.unknownPerson": "una persona desconocida",
+  "upper.access.underworld074": "Pase de la red",
+  "everyday.gambling.result.leave": "Rechazas la invitación.\n\n«Tú te lo pierdes. ¡Más suerte para nosotros!»\n\nMientras te alejas, alguien protesta porque un dado ha tocado el borde de la mesa improvisada. La discusión vuelve exactamente al punto en que estaba.\n\nSigues tu camino con tus dos fichas. Nadie te sigue."
+});
+
+/* v0.2.092: former-occupation recognition and discreet colleague leads. */
+Object.assign(setup.translations.es, {
+  "people.mark.dealer092": "Reconoces a este camello por tu antiguo oficio",
+  "people.mark.fence092": "Reconoces a esta persona que reduce mercanc\u00eda robada por tu antiguo oficio",
+  "people.mark.escort092": "Reconoces a esta trabajadora sexual por tu antiguo oficio",
+  "underworld092.escort.ask": "Preguntarle discretamente qu\u00e9 sabe de los bajos fondos",
+  "underworld092.escort.unavailable": "Esta persona no puede ayudarte con eso.",
+  "underworld092.escort.cautious": "—¿Conoces a alguien de ese ambiente?\n—Conozco gente. Eso no significa que vaya repartiendo sus nombres.\nIntentas explicar mejor lo que preguntas.\n—Ya te he entendido. Pero si alguien acaba en problemas porque quise hacerte un favor, quien tendrá que vivir con eso seré yo. Así que no.",
+  "underworld092.escort.boss": "—{name}.\nLa persona espera a que te quede claro lo que has oído.\n—Sí, sé de quién hablas. No, no voy a repetirlo.\nIntentas hacer otra pregunta.\n—Te he dado un nombre. No intentes sacarme nada más. Y no lo has oído de mi boca.",
+  "underworld092.escort.contact": "—Prueba a hablar con {name}.\nPreguntas si esa persona querrá recibirte.\n—No lo sé. Te doy alguien a quien dirigirte, no hago promesas en su nombre. Si no quiere hablar, no insistas diciendo que te mando yo.",
+  "underworld092.escort.noLead": "—Para esos asuntos siempre se acaba hablando del bar de los Barrios Bajos.\n—¿Y con quién tengo que hablar?\n—Ahí es donde no puedo ayudarte. No tengo ningún nombre en el que confíe lo suficiente como para enviarte. Prefiero decírtelo a inventarme uno."
+});

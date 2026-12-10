@@ -1,0 +1,142 @@
+{
+  "sequence": 5,
+  "id": "arc_small_debt",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "arc.smallDebt.lead",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.result.lent",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.result.interest_lent",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.result.interest_refused",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.result.less",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.result.service",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.result.refused",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 16,
+  "notes": "7 blocs relus ; introduction, prêt simple et refus des intérêts conservés. Quatre issues reprises. Le prêt à intérêts ne promet plus un remboursement certain : le code peut ouvrir une autre suite. L'option service reste sans versement, conformément au code, même si cet accord est peu avantageux pour le demandeur.",
+  "entries": {
+    "arc.smallDebt.result.interest_lent": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "« Cinq maintenant, {owed} la semaine prochaine. J'ai compris. » {name} prend les jetons sans vous regarder. Vous aurez vos intérêts ; la gêne de tout à l'heure s'est changée en froid.",
+        "after": "« Cinq maintenant, {owed} la semaine prochaine. » Le calcul fait, {name} vous tend la main. « D'accord. Donne. » Vous versez les jetons ; il faut encore les recompter avant de les ranger."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "\"Five now, {owed} next week. Got it.\" {name} takes the tokens without looking at you. You'll get your interest; the awkwardness of a moment ago has turned to ice.",
+        "after": "\"Five now, {owed} next week.\" Having done the sums, {name} holds out a hand. \"All right. Give them here.\" You hand over the tokens; they get counted once more before being put away."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "«Cinco ahora, {owed} la semana que viene. Entendido.» {name} coge las fichas sin mirarte. Tendrás tus intereses; la vergüenza de antes se ha vuelto frialdad.",
+        "after": "«Cinco ahora, {owed} la semana que viene.» Hecha la cuenta, {name} tiende la mano. «Vale. Dámelas.» Entregas las fichas; las vuelve a contar antes de guardarlas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "„Most öt, jövő héten {owed}. Értem.” {name} rád se nézve elveszi a zsetonokat. Megkapod a kamatodat; az előbbi zavarból hűvösség lett.",
+        "after": "„Most öt, jövő héten {owed}.” Számol egy kicsit, aztán {name} kinyújtja a kezét. „Rendben. Add ide.” Átadod a zsetonokat; még egyszer megszámolja őket, mielőtt elteszi."
+      }
+    },
+    "arc.smallDebt.result.less": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} regarde les {amount} jetons proposés. « Ça fera déjà ça. Je te les rends, promis. » Le compte n'y est pas, et ça se voit.",
+        "after": "Vous proposez {amount} jetons. « Ah. » Le temps de refaire son compte, puis {name} les prend. « Ça fera déjà ça. Je te les rends la semaine prochaine. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} looks at the {amount} tokens on offer. \"That's a start. I'll pay you back, promise.\" It isn't enough, and it shows.",
+        "after": "You offer {amount} tokens. \"Oh.\" After a moment to work out the shortfall, {name} takes them. \"It's a start. I'll pay you back next week.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} mira las {amount} fichas que le ofreces. «Algo es algo. Te las devuelvo, prometido.» No llega, y se nota.",
+        "after": "Ofreces {amount} fichas. «Ah.» Tras rehacer sus cuentas, {name} las coge. «Algo es algo. Te las devuelvo la semana que viene.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} a felajánlott {amount} zsetonra néz. „Ez is valami. Visszaadom, megígérem.” Nem elég, és ez látszik is.",
+        "after": "Felajánlasz {amount} zsetont. „Ja.” Újraszámol magában, aztán {name} elveszi őket. „Ez is valami. Jövő héten visszaadom.”"
+      }
+    },
+    "arc.smallDebt.result.service": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous gardez vos jetons et proposez un autre marché : le jour où vous aurez besoin d'un service, {name} vous en devra un. On se tape dans la main. Pas un jeton n'a bougé, mais la dette est bien là.",
+        "after": "Vous ne prêtez rien. À la place, vous demandez un service pour le jour où vous en aurez besoin. « Là, tu me demandes de te devoir quelque chose ? » Vous confirmez. Après un moment, {name} accepte : « D'accord. Tu sauras où me trouver. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You keep your tokens and offer a different deal: the day you need a service, {name} will owe you one. You shake on it. Not a single token has moved, but the debt is real enough.",
+        "after": "You lend nothing. Instead, you ask for a favour when you need one. \"So you're asking me to owe you something?\" You confirm it. After a moment, {name} agrees. \"All right. You'll know where to find me.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Te guardas las fichas y propones otro trato: el día que necesites un favor, {name} te deberá uno. Os dais la mano. No se ha movido ni una ficha, pero la deuda está ahí.",
+        "after": "No prestas nada. En su lugar, pides un favor para cuando lo necesites. «¿Me estás pidiendo que te deba algo?» Lo confirmas. Al cabo de un momento, {name} acepta. «Vale. Sabrás dónde encontrarme.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Megtartod a zsetonjaidat, és más alkut ajánlasz: ha egyszer szükséged lesz egy szívességre, {name} tartozik eggyel. Kezet adtok rá. Egyetlen zseton sem mozdult, az adósság mégis ott van.",
+        "after": "Nem adsz kölcsön. Helyette egy szívességet kérsz arra az esetre, ha majd szükséged lesz rá. „Szóval azt kéred, hogy tartozzak neked valamivel?” Igent mondasz. Kis idő múlva {name} beleegyezik. „Rendben. Tudni fogod, hol keress.”"
+      }
+    },
+    "arc.smallDebt.result.refused": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous refusez. {name} ne discute pas : un hochement de tête, un sourire qui ne tient pas, et le Marché l'avale de nouveau. Il faudra trouver ailleurs.",
+        "after": "Vous refusez. « Oui, bon. Je demandais. » Sans insister, {name} retourne entre les étals. Vous n'avez pas eu le temps de finir votre explication."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You refuse. {name} doesn't argue: a nod, a smile that doesn't hold, and the Market swallows them up again. The money will have to come from somewhere else.",
+        "after": "You refuse. \"Right. I was only asking.\" Without pressing you, {name} heads back between the stalls. You have not finished your explanation."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Te niegas. {name} no discute: un gesto con la cabeza, una sonrisa que no aguanta, y vuelve a perderse en el Mercado. Tendrá que buscar en otra parte.",
+        "after": "Te niegas. «Bueno. Solo preguntaba.» Sin insistir, {name} vuelve entre los puestos. No has tenido tiempo de terminar tu explicación."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Elutasítod. {name} nem vitatkozik: egy biccentés, egy mosoly, ami nem tart ki, és a piac újra elnyeli. Máshol kell majd szerezni.",
+        "after": "Nemet mondasz. „Jó. Csak kérdeztem.” Nem erőlteti; {name} visszamegy a standok közé. A magyarázatodat már be sem tudod fejezni."
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+:: Intro [nobr]
+<div class="intro-page-content">
+
+    <header class="intro-hero">
+        <div class="intro-hero-overlay"></div>
+
+        <div class="intro-hero-title">
+            <span class="intro-title-main">SOUPIR</span>
+            <span class="intro-title-sub"><<i18n "intro.subtitle">></span>
+
+            <p class="intro-tagline"><<i18n "intro.tagline">></p>
+
+            <div class="language-selector" aria-label="Language selection">
+                <<langbutton "English" "English">>
+                <<langbutton "Français" "Français">>
+                <<langbutton "Español" "Español">>
+                <<langbutton "Magyar" "Magyar">>
+            </div>
+        </div>
+    </header>
+
+    <main class="intro-panel">
+
+        <section class="intro-disclaimer">
+            <p class="intro-lead"><<i18n "intro.lead">></p>
+            <p><<i18n "intro.warning.mature">></p>
+            <p><<i18n "intro.warning.adults">></p>
+            <p><<i18n "intro.warning.world">></p>
+            <p><<i18n "intro.warning.endorsement">></p>
+            <p><<i18n "intro.warning.advice">></p>
+        </section>
+
+        <section class="intro-information-grid">
+            <article class="intro-information-card">
+                <h2><<i18n "intro.card.adult.title">></h2>
+                <p><<i18n "intro.card.adult.text">></p>
+            </article>
+
+            <article class="intro-information-card">
+                <h2><<i18n "intro.card.fiction.title">></h2>
+                <p><<i18n "intro.card.fiction.text">></p>
+            </article>
+
+            <article class="intro-information-card">
+                <h2><<i18n "intro.card.saves.title">></h2>
+                <p><<i18n "intro.card.saves.text">></p>
+            </article>
+
+            <article class="intro-information-card">
+                <h2><<i18n "intro.card.discretion.title">></h2>
+                <p><<i18n "intro.card.discretion.text">></p>
+            </article>
+        </section>
+
+        <div class="intro-action">
+            <<agegate>>
+        </div>
+
+    </main>
+
+    <footer class="intro-footer"><<i18n "intro.footer">></footer>
+
+</div>
+
+
+:: AgeGateExit [nobr]
+<div class="story-text-block intro-age-exit-screen">
+    <div><<i18n "intro.age.exit">></div>
+</div>

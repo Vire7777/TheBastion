@@ -1,0 +1,1084 @@
+{
+  "baseVersion": "0.2.170",
+  "version": "0.2.171",
+  "scope": "Underworld literary pass 1",
+  "distinctKeys": 43,
+  "localizedChanges": 172,
+  "records": [
+    {
+      "key": "underworld.meeting.intro",
+      "languages": {
+        "fr": {
+          "old": "Derrière le comptoir, quelqu'un écarte un rideau. {name} attend dans l'arrière-salle. Une seconde personne se lève à votre arrivée. « Je n'avais pas terminé », proteste-t-elle. « Tu reviendras », répond le chef. La place se libère pour vous.",
+          "new": "Derrière le rideau, une voix proteste : « Deux jours, tu m'avais dit deux jours. » Une chaise racle le sol. {name} relève les yeux vers vous. « Cette affaire attendra demain. Toi, entre. » La personne qui sort cherche son manteau sans le trouver tout de suite. Le chef attend que la porte retombe avant de demander ce que vous voulez.",
+          "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js"
+        },
+        "en": {
+          "old": "Behind the counter, someone draws back a curtain. {name} is waiting in the back room. Another person gets up when you enter. 'I wasn't finished,' they protest. 'Come back later,' says the boss. The chair is yours.",
+          "new": "Beyond the curtain, someone protests: 'You said two days. Two.' A chair scrapes back. {name} looks up at you. 'That can wait until tomorrow. Come in.' The person leaving searches for a coat and takes a moment to find it. The boss waits until the door falls shut before asking what you want.",
+          "file": "javascript/81-lower-district/42-underworld-copy-en-069.js"
+        },
+        "es": {
+          "old": "Detrás de la barra, alguien aparta una cortina. {name} espera en la trastienda. Otra persona se levanta cuando entras. «No había terminado», protesta. «Vuelve luego», responde el jefe. Te dejan la silla.",
+          "new": "Detrás de la cortina, alguien protesta: «Me dijiste dos días. Dos». Una silla rechina. {name} levanta la vista hacia ti. «Eso lo veremos mañana. Entra». La persona que sale tarda en encontrar su abrigo. El jefe espera a que se cierre la puerta antes de preguntarte qué quieres.",
+          "file": "javascript/81-lower-district/42-underworld-copy-es-069.js"
+        },
+        "hu": {
+          "old": "A pult mögött valaki félrehúzza a függönyt. {name} a hátsó szobában vár. Belépésedkor egy másik ember feláll. – Még nem fejeztem be – tiltakozik. – Gyere vissza később – feleli a főnök. A szék a tiéd.",
+          "new": "A függöny mögül tiltakozó hang hallatszik: «Két napot mondtál. Kettőt.» Megcsikordul egy szék. {name} felpillant rád. «Azzal majd holnap foglalkozom. Te gyere be.» A távozó ember egy darabig a kabátját keresi. A főnök megvárja, míg becsukódik az ajtó, aztán megkérdezi, mit akarsz.",
+          "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js"
+        }
+      }
+    },
+    {
+      "key": "underworld.meeting.offer",
+      "languages": {
+        "fr": {
+          "old": "« Du travail, oui, il y en a. La question, c'est ce que tu feras quand quelqu'un te dira non. » Le chef tape deux fois sur le carnet. « Porte un paquet, trouve un acheteur, récupère une somme. Et ramène ma part. On parlera du reste après. »",
+          "new": "Le chef garde une main sur son carnet. « Tu veux travailler ? Il y a des paquets à remettre, des gens à trouver, des sommes à rentrer. » Vous demandez ce qu'il arrive quand quelqu'un refuse. « Ça dépend. Tu peux insister. Tu peux revenir me dire que tu n'as rien obtenu. Ce que je ne veux pas, c'est apprendre par quelqu'un d'autre ce que tu as fait en mon nom. » Il ouvre enfin le carnet.",
+          "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js"
+        },
+        "en": {
+          "old": "'There's work, sure. The question is what you'll do when somebody tells you no.' The boss taps the notebook twice. 'Carry a parcel, find a buyer, collect a sum. Bring me my cut. We'll talk about the rest afterwards.'",
+          "new": "The boss keeps one hand on the ledger. 'You want work? There are parcels to deliver, people to find, payments to collect.' You ask what happens when someone refuses. 'Depends. You can press them. You can come back and tell me you got nothing. What I won't have is someone else telling me what you did in my name.' Only then does the boss open the ledger.",
+          "file": "javascript/81-lower-district/42-underworld-copy-en-069.js"
+        },
+        "es": {
+          "old": "«Trabajo hay, claro. La cuestión es qué harás cuando alguien te diga que no.» El jefe golpea dos veces la libreta con un dedo. «Lleva un paquete, busca un comprador, cobra una suma. Tráeme mi parte. Luego hablaremos de lo demás.»",
+          "new": "El jefe mantiene una mano sobre el libro de cuentas. «¿Quieres trabajo? Hay paquetes que entregar, gente que encontrar y pagos que cobrar». Preguntas qué pasa si alguien se niega. «Depende. Puedes insistir. Puedes volver y decirme que no has conseguido nada. Lo que no quiero es enterarme por otro de lo que hiciste en mi nombre». Solo entonces abre el libro.",
+          "file": "javascript/81-lower-district/42-underworld-copy-es-069.js"
+        },
+        "hu": {
+          "old": "– Munka van, persze. Az a kérdés, mit teszel, ha valaki nemet mond. – A főnök kétszer megkocogtatja a füzetet. – Vigyél csomagot, találj vevőt, szedj be pénzt. Hozd el a részemet. A többiről majd utána beszélünk.",
+          "new": "A főnök a könyvelésen tartja a kezét. «Munkát akarsz? Csomagokat kell vinni, embereket megkeresni, pénzt beszedni.» Megkérdezed, mi van, ha valaki nemet mond. «Attól függ. Erősködhetsz. Visszajöhetsz azzal, hogy nem sikerült. De ne mástól tudjam meg, mit műveltél a nevemben.» Csak ezután nyitja ki a könyvet.",
+          "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js"
+        }
+      }
+    },
+    {
+      "key": "underworld.mission.noTarget",
+      "languages": {
+        "fr": {
+          "old": "Le chef vérifie deux pages du carnet, puis le ferme. « Rien à confier pour l'instant. Et ne va pas t'inventer une affaire pour me faire plaisir. »",
+          "new": "Le chef parcourt la liste, s'arrête sur un nom, puis le barre. « Non. Pas cette fois. » Vous lui demandez s'il n'y a vraiment personne. « Il y a du monde. Ce n'est pas la même chose que quelqu'un à qui je peux t'envoyer. » Il referme le carnet. Aucune mission n'est confiée.",
+          "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js"
+        },
+        "en": {
+          "old": "The boss checks two pages in the notebook, then shuts it. 'Nothing to give you right now. And don't go making up a job just to impress me.'",
+          "new": "The boss scans the list, pauses at a name and crosses it out. 'No. Not this time.' You ask if there's really nobody. 'There are plenty of people. That's different from having someone I can send you to.' The ledger closes. No job is assigned.",
+          "file": "javascript/81-lower-district/42-underworld-copy-en-069.js"
+        },
+        "es": {
+          "old": "El jefe revisa dos páginas de la libreta y la cierra. «Ahora mismo no tengo nada para ti. Y no te inventes un trabajo para impresionarme.»",
+          "new": "El jefe repasa la lista, se detiene en un nombre y lo tacha. «No. Esta vez no». Preguntas si de verdad no hay nadie. «Gente hay de sobra. Otra cosa es tener a alguien a quien pueda enviarte». Cierra el libro. No te asigna ninguna misión.",
+          "file": "javascript/81-lower-district/42-underworld-copy-es-069.js"
+        },
+        "hu": {
+          "old": "A főnök átlapoz két oldalt a füzetben, aztán becsukja. – Egyelőre nincs rád bízható ügy. Ne találj ki magadnak egyet csak azért, hogy lenyűgözz.",
+          "new": "A főnök végigfut a listán, megáll egy névnél, majd áthúzza. «Nem. Most nem.» Megkérdezed, tényleg nincs-e senki. «Ember van elég. Olyan, akihez elküldhetlek, már kevesebb.» Becsukja a könyvet. Nem kapsz megbízást.",
+          "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js"
+        }
+      }
+    },
+    {
+      "key": "underworld.mission.accepted",
+      "languages": {
+        "fr": {
+          "old": "Le chef vous donne une affaire : {task}. Contact : {name}. « Pas besoin de me raconter comment tu t'y prends. Je veux seulement savoir si c'est fait. Et je veux ma part. »",
+          "new": "Le chef tourne une fiche vers vous. On y lit : {task}. En marge figure le contact : {name}. « Lis bien avant de dire oui. » Vous posez une question sur la personne. « C'est justement pour ça que je t'envoie. Tu me rapporteras ce que tu auras fait, pas une histoire inventée pour que ça sonne mieux. Et garde de quoi payer la part du réseau. » Vous repartez avec l'affaire.",
+          "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js"
+        },
+        "en": {
+          "old": "The boss gives you a job: {task}. Contact: {name}. 'I don't need the story of how you do it. I need to know whether it's done. And I need my cut.'",
+          "new": "The boss turns a slip toward you. It reads: {task}. In the margin is the contact: {name}. 'Read it before you say yes.' You ask about the person. 'That's part of why I'm sending you. Tell me what you actually did, not a story that sounds better. And keep enough to pay the network's share.' You leave with the assignment.",
+          "file": "javascript/81-lower-district/42-underworld-copy-en-069.js"
+        },
+        "es": {
+          "old": "El jefe te encarga un asunto: {task}. Contacto: {name}. «No necesito que me cuentes cómo lo haces. Solo quiero saber si está hecho. Y quiero mi parte.»",
+          "new": "El jefe gira una ficha hacia ti. Dice: {task}. Al margen figura el contacto: {name}. «Léelo bien antes de decir que sí». Preguntas por esa persona. «Para eso te mando. Cuéntame lo que hiciste de verdad, no una historia que quede bonita. Y guarda suficiente para la parte de la red». Sales con el encargo.",
+          "file": "javascript/81-lower-district/42-underworld-copy-es-069.js"
+        },
+        "hu": {
+          "old": "A főnök megbízást ad: {task}. Kapcsolat: {name}. – Nem érdekel, hogyan intézed. Azt akarom tudni, kész van-e. És kérem a részemet.",
+          "new": "A főnök eléd tol egy lapot. Ez áll rajta: {task}. A szélén a kapcsolattartó: {name}. «Olvasd el rendesen, mielőtt igent mondasz.» Rákérdezel az emberre. «Pont ezért küldelek. Azt mondd el, amit tényleg csináltál, ne valami szebb mesét. És maradjon elég a hálózat részére.» Elvállalod az ügyet.",
+          "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js"
+        }
+      }
+    },
+    {
+      "key": "underworld.mission.cancelled",
+      "languages": {
+        "fr": {
+          "old": "Le chef reprend la fiche. « Tu pouvais dire non avant de la prendre. » Il raye votre nom au crayon, sans hausser le ton.",
+          "new": "Le chef reprend la fiche inachevée et la garde ouverte pendant que vous vous expliquez. « Donc je ne peux plus compter sur toi pour celle-là. » Vous confirmez. Il frotte la trace laissée par son crayon. « Bon. Je vais devoir trouver quelqu'un d'autre. » La mission est abandonnée ; le travail, lui, n'a pas disparu.",
+          "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js"
+        },
+        "en": {
+          "old": "The boss takes back the job slip. 'You could've said no before taking it.' He crosses out your name in pencil, without raising his voice.",
+          "new": "The boss takes back the unfinished sheet and leaves it open while you explain. 'So I can't count on you for this one.' You confirm it. The boss rubs at a pencil mark. 'All right. I'll have to find someone else.' The mission is abandoned; the work hasn't gone away.",
+          "file": "javascript/81-lower-district/42-underworld-copy-en-069.js"
+        },
+        "es": {
+          "old": "El jefe recupera la nota. «Podías haber dicho que no antes de aceptarlo.» Tacha tu nombre a lápiz sin levantar la voz.",
+          "new": "El jefe recupera la ficha sin terminar y la deja abierta mientras te explicas. «Entonces no puedo contar contigo para esto». Lo confirmas. Se frota una marca de lápiz. «Bien. Tendré que buscar a otra persona». Abandonas el encargo, pero el trabajo sigue ahí.",
+          "file": "javascript/81-lower-district/42-underworld-copy-es-069.js"
+        },
+        "hu": {
+          "old": "A főnök visszaveszi a megbízást. – Mielőtt elvállaltad, még mondhattál volna nemet. Ceruzával áthúzza a nevedet, a hangját sem emeli fel.",
+          "new": "A főnök visszaveszi a befejezetlen megbízás lapját, és nyitva hagyja, amíg magyarázkodsz. «Szóval ebben nem számíthatok rád.» Megerősíted. Megdörzsöl egy ceruzanyomot. «Rendben. Mást kell keresnem.» A megbízást feladod, de a munka nem tűnt el.",
+          "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js"
+        }
+      }
+    },
+    {
+      "key": "underworld.mission.failed",
+      "languages": {
+        "fr": {
+          "old": "La mission échoue. Quelqu'un a vu votre visage au mauvais moment ; une seconde personne a peut-être retenu votre voix. « Tu pensais vraiment que personne ne regarderait ? » vous lance-t-on avant que vous puissiez vous éloigner. Le travail reste à faire.",
+          "new": "La tentative tourne mal. Une question de trop, un geste mal interprété, et la personne en face cesse de vous faire confiance. « Non. On arrête là. » Vous n'insistez pas davantage. Vous avez attiré l'attention sans obtenir le résultat attendu ; l'affaire reste inachevée.",
+          "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js"
+        },
+        "en": {
+          "old": "The job falls through. Someone saw your face at the wrong moment; another may have remembered your voice. 'Did you really think nobody would look?' someone calls after you. The job remains unfinished.",
+          "new": "The attempt goes wrong. One question too many, one gesture taken badly, and the person facing you stops trusting you. 'No. We're done here.' You don't press any further. You've attracted attention without getting what you came for; the job remains unfinished.",
+          "file": "javascript/81-lower-district/42-underworld-copy-en-069.js"
+        },
+        "es": {
+          "old": "El encargo sale mal. Alguien te ha visto la cara en el peor momento; otra persona quizá recuerde tu voz. «¿De verdad creías que nadie miraría?», te gritan mientras te alejas. El trabajo sigue pendiente.",
+          "new": "El intento sale mal. Una pregunta de más, un gesto mal interpretado, y la persona que tienes delante deja de confiar en ti. «No. Se acabó». No insistes. Has llamado la atención sin conseguir lo que buscabas; el encargo sigue pendiente.",
+          "file": "javascript/81-lower-district/42-underworld-copy-es-069.js"
+        },
+        "hu": {
+          "old": "A megbízás kudarcba fullad. Valaki rosszkor látta az arcodat, más talán a hangodat is megjegyezte. „Tényleg azt hitted, senki sem figyel?” – kiáltják utánad. A munka elvégezetlen marad.",
+          "new": "A próbálkozás rosszul sül el. Egy kérdéssel több, egy félreértett mozdulat, és a másik ember elveszíti a bizalmát. «Nem. Ezt itt befejeztük.» Nem erőlteted tovább. Feltűnést keltettél, de nem jártál sikerrel; a feladat befejezetlen marad.",
+          "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js"
+        }
+      }
+    },
+    {
+      "key": "underworld.report.noMoney",
+      "languages": {
+        "fr": {
+          "old": "Il manque {due} jetons pour solder l'affaire. Le chef regarde la somme, puis votre visage. « Je peux comprendre un refus. Je peux même comprendre une erreur. Mais je veux savoir où est passé l'argent. » Vous ne pouvez pas encore remettre les recettes exigées.",
+          "new": "Le chef laisse votre rapport ouvert, puis tend la main. « Et les {due} jetons ? » Vous n'avez pas la somme. Il se recule contre le dossier de sa chaise. « Je ne te demande pas d'aimer la règle. Je te demande de ne pas venir solder une affaire avec des mots. » Le rapport attendra ; vous devez encore réunir la part du réseau.",
+          "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js"
+        },
+        "en": {
+          "old": "You are {due} tokens short of settling the job. The boss looks at the money, then at you. 'I can understand a refusal. I can even understand a mistake. But I want to know where the money went.' You still cannot hand over the required proceeds.",
+          "new": "The boss leaves your report open and holds out a hand. 'And the {due} tokens?' You don't have enough. The boss leans back. 'You don't have to like the rule. But you don't settle an account with words.' The report will have to wait until you can bring the network its share.",
+          "file": "javascript/81-lower-district/42-underworld-copy-en-069.js"
+        },
+        "es": {
+          "old": "Faltan {due} fichas para saldar el encargo. El jefe mira el dinero y luego tu cara. «Puedo entender un rechazo. Hasta puedo entender un error. Pero quiero saber dónde fue a parar el dinero». Aún no puedes entregar la recaudación exigida.",
+          "new": "El jefe deja abierto tu informe y alarga la mano. «¿Y las {due} fichas?». No tienes suficiente. Se recuesta en la silla. «No tienes que estar de acuerdo con la norma. Pero una cuenta no se salda con palabras». El informe quedará pendiente hasta que reúnas la parte de la red.",
+          "file": "javascript/81-lower-district/42-underworld-copy-es-069.js"
+        },
+        "hu": {
+          "old": "Még {due} zseton hiányzik az ügy elszámolásához. A főnök a pénzre, majd rád néz. „A visszautasítást megértem. A hibát is. De azt tudni akarom, hová tűnt a pénz.” Még nem tudod leadni az előírt összeget.",
+          "new": "A főnök nyitva hagyja a jelentésedet, és kinyújtja a kezét. «És a {due} zseton?» Nincs nálad elég. Hátradől. «Nem kell szeretned a szabályt. De szavakkal nem egyenlítesz ki számlát.» A jelentés vár, amíg össze nem szeded a hálózat részét.",
+          "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js"
+        }
+      }
+    },
+    {
+      "key": "underworld.report.accepted",
+      "languages": {
+        "fr": {
+          "old": "Vous posez {paid} jetons sur la table. Le chef les recompte pendant que vous attendez. « Cette fois, ça colle. » Il marque une ligne de plus dans votre dossier : {count} affaires menées à terme.",
+          "new": "Vous posez {paid} jetons devant le chef. Il compte, s'arrête, reprend à partir du troisième. « Excuse-moi. On vient de me raconter trois versions de la même collecte. » Cette fois, le total est bon. Il inscrit l'affaire au registre : {count} missions terminées. « Va manger quelque chose. Demain, on recommence. »",
+          "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js"
+        },
+        "en": {
+          "old": "You put {paid} tokens on the table. The boss counts them again while you wait. 'This time it adds up.' Another mark goes in your record: {count} jobs completed.",
+          "new": "You set {paid} tokens on the table. The boss counts, stops, and starts again at the third coin. 'Sorry. I've just heard three versions of the same collection.' This time the sum is right. The job goes into the ledger: {count} missions completed. 'Go get something to eat. We'll start again tomorrow.'",
+          "file": "javascript/81-lower-district/42-underworld-copy-en-069.js"
+        },
+        "es": {
+          "old": "Dejas {paid} fichas sobre la mesa. El jefe vuelve a contarlas mientras esperas. «Esta vez cuadra.» Añade una marca a tu expediente: {count} encargos cumplidos.",
+          "new": "Dejas {paid} fichas sobre la mesa. El jefe cuenta, se detiene y vuelve a empezar por la tercera. «Perdona. Acaban de contarme tres versiones del mismo cobro». Esta vez la suma cuadra. Anota el trabajo: {count} misiones terminadas. «Ve a comer algo. Mañana seguimos».",
+          "file": "javascript/81-lower-district/42-underworld-copy-es-069.js"
+        },
+        "hu": {
+          "old": "{paid} zsetont teszel az asztalra. A főnök újraszámolja, miközben vársz. – Ez most stimmel. Újabb vonás kerül a nyilvántartásba: {count} teljesített megbízás.",
+          "new": "{paid} zsetont teszel a főnök elé. Számolni kezd, megáll, majd a harmadiktól újrakezdi. «Bocsánat. Most meséltek el nekem háromféleképp egy beszedést.» Ezúttal stimmel az összeg. Beírja a munkát: {count} befejezett megbízás. «Menj, egyél valamit. Holnap folytatjuk.»",
+          "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js"
+        }
+      }
+    },
+    {
+      "key": "underworld.courier.completed",
+      "languages": {
+        "fr": {
+          "old": "Le destinataire prend le paquet par les coins, sans défaire le sceau. « Il a bien dit de ne pas l'ouvrir ? » demande-t-il. Vous confirmez la livraison et recevez {money} jetons. Sur cette somme, {due} sont destinés au réseau.",
+          "new": "Le destinataire garde un doigt sur le sceau. « C'est bien tout ? Pas un autre paquet qui va arriver derrière toi ? » Vous lui dites que non. « Tant mieux. J'ai déjà passé la matinée à mentir à quelqu'un. » Il rentre le paquet sans l'ouvrir. Vous recevez {money} jetons, dont {due} reviendront au réseau.",
+          "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js"
+        },
+        "en": {
+          "old": "The recipient takes the parcel by its corners without breaking the seal. 'He did say not to open it?' they ask. You complete the delivery and receive {money} tokens; {due} of those belong to the organisation.",
+          "new": "The recipient keeps a finger against the seal. 'That's all of it? There isn't another parcel coming after you?' You say there isn't. 'Good. I've spent all morning lying to someone already.' The parcel goes inside unopened. You receive {money} tokens, of which {due} belong to the network.",
+          "file": "javascript/81-lower-district/42-underworld-copy-en-069.js"
+        },
+        "es": {
+          "old": "El destinatario coge el paquete por las esquinas, sin romper el sello. «¿Dijo de verdad que no lo abriera?», pregunta. Entregas el paquete y cobras {money} fichas; {due} corresponden a la red.",
+          "new": "El destinatario mantiene un dedo sobre el sello. «¿Eso es todo? ¿No viene otro paquete detrás?». Le dices que no. «Mejor. Ya llevo toda la mañana mintiéndole a alguien». Guarda el paquete sin abrirlo. Recibes {money} fichas, de las que {due} corresponden a la red.",
+          "file": "javascript/81-lower-district/42-underworld-copy-es-069.js"
+        },
+        "hu": {
+          "old": "A címzett a sarkainál fogja meg a csomagot, és nem töri fel a pecsétet. „Biztos azt mondta, hogy ne nyissam ki?” – kérdezi. Átadod a csomagot, és {money} zsetont kapsz; ebből {due} a hálózatot illeti.",
+          "new": "A címzett a pecséten tartja az ujját. «Ennyi? Nem jön utánad még egy csomag?» Azt mondod, nem. «Jó. Egész délelőtt valakinek hazudtam.» Felbontatlanul viszi be a csomagot. {money} zsetont kapsz, ebből {due} a hálózaté.",
+          "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js"
+        }
+      }
+    },
+    {
+      "key": "underworld.courier.failed",
+      "languages": {
+        "fr": {
+          "old": "Le destinataire n'ouvre pas tout à fait la porte. « Dis-lui que j'ai dit non. Non, attends. Ne lui dis rien. » Le colis revient entre vos mains. Vous pourrez revenir un autre jour.",
+          "new": "La porte s'entrebâille juste assez pour laisser voir un visage. « Pas aujourd'hui. » Vous rappelez qu'on vous attend. « Moi aussi, j'attendais qu'on me prévienne. Maintenant, il y a quelqu'un à ma table qui ne doit pas te voir. » Le paquet revient dans vos mains. La livraison n'est pas faite ; vous pourrez réessayer un autre jour.",
+          "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js"
+        },
+        "en": {
+          "old": "The recipient leaves the door half shut. 'Tell him I said no. Wait. Don't tell him anything.' The parcel is back in your hands. You may try again another day.",
+          "new": "The door opens just wide enough for a face. 'Not today.' You say they're expecting the delivery. 'And I expected warning. I've got someone at my table who can't see you.' The parcel ends up back in your hands. The delivery has failed; you can try again another day.",
+          "file": "javascript/81-lower-district/42-underworld-copy-en-069.js"
+        },
+        "es": {
+          "old": "La persona que debía recibirlo apenas abre la puerta. «Dile que he dicho que no. Espera. Mejor no le digas nada.» El paquete vuelve a tus manos. Podrás intentarlo otro día.",
+          "new": "La puerta se abre apenas lo justo para mostrar un rostro. «Hoy no». Recuerdas que esperan la entrega. «Y yo esperaba que me avisaran. Hay alguien en mi mesa que no debe verte». El paquete vuelve a tus manos. No lo has entregado; podrás intentarlo otro día.",
+          "file": "javascript/81-lower-district/42-underworld-copy-es-069.js"
+        },
+        "hu": {
+          "old": "A címzett csak résnyire nyit ajtót. – Mondd meg neki, hogy nem. Várj, inkább ne mondj semmit. A csomag újra a kezedben van. Másnap újrapróbálhatod.",
+          "new": "Az ajtó csak résnyire nyílik. «Ma nem.» Mondod, hogy várják a küldeményt. «Én meg azt vártam, hogy szólnak. Valaki ül az asztalomnál, aki nem láthat téged.» A csomag visszakerül hozzád. Nem sikerült átadni; másik nap megpróbálhatod.",
+          "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js"
+        }
+      }
+    },
+    {
+      "key": "underworld.promotion",
+      "languages": {
+        "fr": {
+          "old": "Le chef annonce votre nouveau grade : {grade}. Près de la porte, deux membres échangent un regard. L'un vous félicite. L'autre vous demande tout de suite qui vous a recommandé.",
+          "new": "Le chef annonce votre nouveau grade : {grade}. Vous n'avez pas encore répondu qu'un ancien lève son verre. « Alors, c'est toi qu'il faut embêter, maintenant ? » Un autre ne rit pas. Il veut savoir si les affaires en cours changent de responsable. Le chef lui répond que non, pas ce soir. On vous a promu ; personne n'a promis de vous faciliter la tâche.",
+          "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js"
+        },
+        "en": {
+          "old": "The boss announces your new rank: {grade}. Two members by the door exchange a look. One congratulates you. The other immediately asks who recommended you.",
+          "new": "The boss announces your new rank: {grade}. Before you can respond, an old hand raises a glass. 'So you're the one we bother now?' Someone else isn't laughing. They want to know whether the current jobs have a new supervisor. 'Not tonight,' the boss says. You've been promoted; nobody promised to make it easy.",
+          "file": "javascript/81-lower-district/42-underworld-copy-en-069.js"
+        },
+        "es": {
+          "old": "El jefe anuncia tu nuevo rango: {grade}. Junto a la puerta, dos miembros cruzan una mirada. Uno te felicita. El otro te pregunta enseguida quién te recomendó.",
+          "new": "El jefe anuncia tu nuevo rango: {grade}. Antes de que respondas, un veterano alza el vaso. «¿Entonces ahora te molestamos a ti?». Otro no se ríe: quiere saber si los trabajos en marcha cambian de responsable. «Esta noche no», responde el jefe. Has ascendido, pero nadie prometió ponértelo fácil.",
+          "file": "javascript/81-lower-district/42-underworld-copy-es-069.js"
+        },
+        "hu": {
+          "old": "A főnök kihirdeti az új rangodat: {grade}. Az ajtónál két tag összenéz. Az egyik gratulál, a másik rögtön azt kérdezi, ki ajánlott be.",
+          "new": "A főnök kihirdeti az új rangodat: {grade}. Mielőtt válaszolnál, egy régi tag felemeli a poharát. «Akkor most téged kell nyaggatni?» Valaki más nem nevet. Azt kérdezi, máshoz kerülnek-e a futó ügyek. «Ma este nem», mondja a főnök. Előléptél, de ettől még senki nem könnyíti meg a dolgod.",
+          "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.scene.fee",
+      "languages": {
+        "fr": {
+          "old": "{name} pose son verre. « Du travail ? D'accord. Mais une présentation, ça se paie : {amount} jetons. » Vous demandez ce que couvre cette somme. « Le risque qu'on me voie te parler. »",
+          "new": "{name} écarte une place sur la table pour que vous puissiez vous asseoir. « Une présentation, ça vaut {amount} jetons. » Vous demandez à qui va l'argent. « Pas au chef. À moi, qui prends le risque de lui amener une inconnue ou un inconnu. » La personne voit votre expression et sourit : « Tu croyais que je faisais ça par gentillesse ? »",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": "{name} puts down the glass. 'Work? Fine. But an introduction costs {amount} tokens.' You ask what that buys. 'The risk of being seen talking to you.'",
+          "new": "{name} clears a space at the table for you. 'An introduction costs {amount} tokens.' You ask who gets the money. 'Not the boss. Me. I'm the one risking my neck bringing a stranger in.' The recruiter sees your face and smiles. 'You thought I did this out of kindness?'",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "{name} deja el vaso. «¿Trabajo? Vale. Pero una presentación cuesta {amount} fichas.» Preguntas qué cubre el pago. «El riesgo de que me vean hablando contigo.»",
+          "new": "{name} despeja un sitio en la mesa para que te sientes. «Una presentación cuesta {amount} fichas». Preguntas quién recibe el dinero. «No el jefe. Yo, que me arriesgo a llevarle a un desconocido». Al ver tu cara, sonríe. «¿Pensabas que lo hacía por bondad?»",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "{name} leteszi a poharát. – Munka? Rendben. De egy bemutatás {amount} zsetonba kerül. Megkérdezed, mit kapsz ezért. – A kockázatot fizeted meg, hogy veled beszélek.",
+          "new": "{name} helyet csinál neked az asztalnál. «Egy bemutatás {amount} zseton.» Megkérdezed, ki kapja a pénzt. «Nem a főnök. Én. Én kockáztatok azzal, hogy idegent viszek hozzá.» Látja az arcodat, és elmosolyodik. «Azt hitted, jóságból csinálom?»",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.scene.denial",
+      "languages": {
+        "fr": {
+          "old": "Vous payez. {name} fait disparaître les jetons dans sa poche, puis reprend son verre. « Et la présentation ? » demandez-vous. « J'ai dit que je connaissais du monde. Je n'ai pas dit que ce monde voulait te connaître. » La personne vous laisse assis à la table, sans rendez-vous.",
+          "new": "{name} fait glisser l'argent dans une poche et commande à boire. Vous rappelez le rendez-vous promis. « Je t'ai dit que je connaissais le chef. C'est vrai. » Vous attendez la suite. « Mais le connaître, ça ne l'oblige pas à te recevoir. » La personne reprend son verre, bien décidée à ne plus discuter de la différence.",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": "You pay. {name} slips the tokens into a pocket and takes another drink. 'What about the introduction?' you ask. 'I said I knew people. I didn't say those people wanted to know you.' You are left at the table without an appointment.",
+          "new": "{name} slips the money into a pocket and orders another drink. You remind the recruiter about the promised meeting. 'I said I knew the boss. That's true.' You wait. 'Knowing someone doesn't mean I can make them see you.' The recruiter retrieves the glass, determined not to discuss the distinction any further.",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "Pagas. {name} guarda las fichas en el bolsillo y vuelve a beber. «¿Y la presentación?», preguntas. «Dije que conocía a gente. No dije que esa gente quisiera conocerte». Te deja sentado a la mesa, sin ninguna cita.",
+          "new": "{name} se guarda el dinero y pide otra copa. Le recuerdas la cita prometida. «Dije que conocía al jefe. Y es verdad». Esperas. «Conocerlo no significa que pueda obligarlo a recibirte». Vuelve a tomar el vaso, sin ganas de seguir discutiendo la diferencia.",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "Fizetsz. {name} zsebre teszi a zsetonokat, majd újra iszik. „És a bemutatás?” – kérdezed. „Azt mondtam, ismerek embereket. Azt nem, hogy ők is meg akarnak ismerni téged.” Az asztalnál hagy, találkozó nélkül.",
+          "new": "{name} zsebre teszi a pénzt, és újabb italt rendel. Emlékezteted a megígért találkozóra. «Azt mondtam, ismerem a főnököt. Igaz is.» Vársz. «De attól még nem köteles fogadni téged.» Felveszi a poharát, és láthatóan nem akarja tovább magyarázni.",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.scene.debt",
+      "languages": {
+        "fr": {
+          "old": "{name} désigne {target} derrière le comptoir. « Cet employé me doit de l'argent. Va le lui réclamer. » Vous demandez un reçu. « T'as besoin d'un reçu pour reconnaître une dette ? » À travers le bar, {target} continue de servir. Aucune preuve ne vous a été montrée.",
+          "new": "{name} vous montre le comptoir. « Tu vois {target} ? Va réclamer ce qu'on me doit. » Vous demandez combien et pourquoi. « Tu vas me faire un interrogatoire pour une dette ? » {target} sert un verre, essuie une tache et reprend la file des clients. « Je n'ai pas dit que tu devais frapper qui que ce soit. Je veux voir comment tu t'y prends. » Aucun reçu n'a été montré.",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": "{name} points to {target} behind the bar. 'That worker owes me money. Go collect it.' You ask for proof. 'You need a receipt to recognise a debt?' Across the room, {target} keeps serving drinks. No proof has been shown to you.",
+          "new": "{name} points toward the bar. 'See {target}? Go collect what I'm owed.' You ask how much and what for. 'Are you going to interrogate me about a debt?' {target} serves a drink, wipes up a spill and turns to the next customer. 'I never said you had to hit anyone. I want to see how you handle it.' Nobody has shown you proof of the debt.",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "{name} señala a {target} detrás de la barra. «Ese empleado me debe dinero. Ve a cobrarlo.» Pides un comprobante. «¿Necesitas un recibo para reconocer una deuda?» Al otro lado del bar, {target} sigue sirviendo. Nadie te ha enseñado pruebas.",
+          "new": "{name} señala la barra. «¿Ves a {target}? Ve a cobrarle lo que me debe». Preguntas cuánto y por qué. «¿Vas a interrogarme por una deuda?». {target} sirve una bebida, limpia una mancha y atiende al siguiente cliente. «No te he dicho que pegues a nadie. Quiero ver cómo lo haces». No te han mostrado ninguna prueba.",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "{name} a pult mögött álló {target} felé int. – Az a dolgozó tartozik nekem. Szedd be tőle. Bizonylatot kérsz. – Neked papír kell ahhoz, hogy elhiggy egy tartozást? {target} közben tovább szolgál fel. Semmilyen bizonyítékot nem mutattak neked.",
+          "new": "{name} a pultra mutat. «Látod {target} nevű dolgozót? Szedd be tőle, amivel tartozik.» Megkérdezed, mennyit és miért. «Most kihallgatsz egy tartozás miatt?» {target} felszolgál egy italt, letöröl egy foltot, és a következő vendéghez fordul. «Nem mondtam, hogy meg kell verned. Látni akarom, hogyan intézed.» Bizonyítékot nem mutattak.",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.scene.secret",
+      "languages": {
+        "fr": {
+          "old": "{name} vous montre les clients du menton. « Il paraît que l'un d'eux parle aux gardes. Dis-moi lequel. » « Et si aucun ne leur parle ? » demandez-vous. « Ça aussi, ça me dira quelque chose sur toi. » Vous n'avez aucune preuve.",
+          "new": "{name} désigne les habitués d'un mouvement de tête. « Il paraît qu'un de ceux-là parle aux gardes. Choisis lequel. » Vous demandez d'où vient l'information. « Je te demande un nom, pas une enquête. » Une pause. « Mais si tu me donnes le premier qui te passe par la tête, je le saurai aussi. » Vous n'avez aucune preuve contre ces clients.",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": "{name} nods toward the customers. 'One of them talks to the guards, so they say. Tell me which.' 'What if none of them do?' you ask. 'That'll tell me something about you too.' You have no evidence.",
+          "new": "{name} indicates the regulars with a nod. 'They say one of them talks to the guards. Pick the one.' You ask where the story came from. 'I asked for a name, not an investigation.' A pause. 'But if you hand me the first name that comes into your head, I'll know that too.' You have no evidence against any of the customers.",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "{name} señala con la barbilla a los clientes. «Dicen que uno habla con los guardias. Dime cuál.» «¿Y si no es ninguno?», preguntas. «Eso también me dirá algo de ti.» No tienes ninguna prueba.",
+          "new": "{name} indica a los habituales con la cabeza. «Dicen que uno habla con los guardias. Elige cuál». Preguntas de dónde sale el rumor. «Te pido un nombre, no una investigación». Hace una pausa. «Pero si me das el primero que se te ocurra, también me enteraré». No tienes pruebas contra ninguno.",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "{name} az állával a vendégek felé int. – Állítólag egyikük beszél az őrökkel. Mondd meg, melyik. – És ha egyikük sem? – kérdezed. – Az is elárul valamit rólad. Nincs bizonyítékod.",
+          "new": "{name} a törzsvendégek felé biccent. «Azt beszélik, egyikük a őrökkel beszél. Mondd meg, melyik.» Megkérdezed, honnan tudja. «Ne nyomozz, egy nevet kértem.» Megáll egy pillanatra. «De ha csak ráböksz valakire, azt is látni fogom.» Semmi bizonyítékod nincs a vendégek ellen.",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.paid",
+      "languages": {
+        "fr": {
+          "old": "Vos {amount} jetons sont dans la poche de {name}. « Mais tu avais promis... » commencez-vous. « Je sais ce que j'ai dit », répond la personne en ramenant son propre verre devant elle. Personne ne se présente à vous.",
+          "new": "Vous donnez {amount} jetons à {name}. La personne compte sans se cacher, puis pousse votre verre vers vous comme si l'affaire était terminée. « Et la présentation ? » demandez-vous. « Je vais voir. » « Quand ? » « Quand j'aurai quelque chose à te dire. » L'argent est parti ; aucun rendez-vous n'a été pris.",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": "Your {amount} tokens are in {name}'s pocket. 'But you promised—' you begin. 'I know what I said,' comes the reply, as they draw their own glass closer. Nobody introduces you to anyone.",
+          "new": "You give {amount} tokens to {name}. The recruiter counts them openly, then pushes your drink toward you as though the business were finished. 'And the introduction?' you ask. 'I'll see.' 'When?' 'When I've got something to tell you.' The money is gone; no meeting has been arranged.",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "Tus {amount} fichas están en el bolsillo de {name}. «Pero prometiste...», empiezas. «Sé lo que dije», responde, acercándose su propio vaso. Nadie te presenta a nadie.",
+          "new": "Le entregas {amount} fichas a {name}. Las cuenta a la vista de todos y empuja tu vaso hacia ti, como si el asunto hubiera terminado. «¿Y la presentación?», preguntas. «Ya veré». «¿Cuándo?». «Cuando tenga algo que decirte». El dinero se ha ido y no hay ninguna cita acordada.",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "A {amount} zsetonod már {name} zsebében van. „De megígérted...” – kezded. „Tudom, mit mondtam” – feleli, és közelebb húzza a saját poharát. Senki sem mutat be senkinek.",
+          "new": "{amount} zsetont adsz {name} kezébe. Nyíltan megszámolja, majd feléd tolja a poharadat, mintha vége volna az ügynek. «És a bemutatás?» kérdezed. «Majd meglátom.» «Mikor?» «Ha lesz mit mondanom.» A pénzed eltűnt; találkozót nem beszéltetek meg.",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.debtProof",
+      "languages": {
+        "fr": {
+          "old": "« Une preuve ? Va lui demander, à {target}. » Le recruteur montre le comptoir du menton. « Mais s'il te dit non, tu feras quoi ? » Vous n'avez toujours ni reçu ni témoin de la prétendue dette.",
+          "new": "« Demande à {target}, si tu tiens tant à avoir une preuve. » Le recruteur ne cherche même pas dans ses poches. Vous lui faites remarquer qu'une dette sans montant ni témoin ne vaut pas grand-chose. « Peut-être. Mais tu n'es pas venu pour discuter de comptabilité, si ? » Rien n'établit la dette.",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": " 'Proof? Go ask {target}.' The recruiter nods towards the counter. 'And when they say no, what will you do?' You still have neither a receipt nor a witness to this supposed debt.",
+          "new": "'Ask {target}, if you need proof that badly.' The recruiter doesn't even look for a receipt. You point out that a debt without an amount or a witness isn't much of a claim. 'Maybe not. But you didn't come here to audit my books, did you?' Nothing establishes that the debt is real.",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "«¿Una prueba? Ve a preguntarle a {target}». El reclutador señala la barra con la barbilla. «Y si te dice que no, ¿qué harás?». Sigues sin tener un recibo ni un testigo de esa supuesta deuda.",
+          "new": "«Pregúntale a {target}, si tanto quieres una prueba». El reclutador ni siquiera busca un recibo. Señalas que una deuda sin cantidad ni testigos no vale mucho. «Puede ser. Pero no has venido a revisar mis cuentas, ¿verdad?». Nada demuestra que la deuda exista.",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "„Bizonyíték? Kérdezd meg {target} személyt.” A toborzó a pult felé biccent. „És ha nemet mond, mit csinálsz?” Továbbra sincs sem nyugtád, sem tanúd az állítólagos tartozásra.",
+          "new": "«Kérdezd meg {target} nevű embert, ha ennyire kell bizonyíték.» A toborzó még papírt sem keres. Megjegyzed, hogy összeg és tanú nélkül nem sokat ér a vád. «Lehet. De nem a könyvelésemet jöttél ellenőrizni, igaz?» Semmi sem igazolja a tartozást.",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.verified",
+      "languages": {
+        "fr": {
+          "old": "{name} repose brusquement son verre. « Une dette ? C'est lui qui me doit des excuses. Pourquoi il envoie quelqu'un au lieu de venir lui-même ? » La dette qu'on vous a envoyé réclamer ne tient plus debout.",
+          "new": "Quand vous parlez de la dette, {name} s'arrête d'essuyer le comptoir. « Quelle dette ? Je n'ai rien emprunté. » Vous demandez si la personne connaît au moins celui qui vous envoie. « Je sais qu'il vient ici. S'il a quelque chose à me réclamer, qu'il le fasse lui-même. » La dette annoncée n'existe pas.",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": "{name} sets the glass down hard. 'A debt? They're the one who owes me an apology. Why send you instead of coming in person?' The debt you were sent to collect no longer holds up.",
+          "new": "When you mention the debt, {name} stops wiping the counter. 'What debt? I never borrowed anything.' You ask whether the worker at least knows who sent you. 'I know they come in here. If they've got a claim, let them make it themselves.' The debt you were sent to collect does not exist.",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "{name} deja el vaso sobre la mesa de golpe. «¿Una deuda? Es esa persona la que me debe una disculpa. ¿Por qué te envía en vez de venir?» La deuda que te han mandado cobrar ya no se sostiene.",
+          "new": "Al mencionar la deuda, {name} deja de limpiar la barra. «¿Qué deuda? No he pedido nada prestado». Preguntas si al menos conoce a quien te envía. «Sé que viene aquí. Si tiene algo que reclamarme, que venga en persona». La deuda que te mandaron cobrar no existe.",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "{name} hirtelen leteszi a poharát. – Tartozás? Ő tartozik nekem egy bocsánatkéréssel. Miért téged küldött maga helyett? A behajtandó tartozásról szóló állítás már nem áll meg.",
+          "new": "Amikor szóba hozod a tartozást, {name} abbahagyja a pult törlését. «Miféle tartozás? Nem kértem kölcsön semmit.» Megkérdezed, legalább ismeri-e azt, aki küldött. «Tudom, hogy idejár. Ha követelése van, jöjjön ide maga.» A tartozás nem létezik.",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.extorted",
+      "languages": {
+        "fr": {
+          "old": "Vous exigez de {name} une dette qui n'existe pas. La personne s'essuie les mains sur un torchon. « Je travaille derrière ce comptoir. Ça ne fait pas de moi ton débiteur. » Les autres employés continuent de travailler, mais ils ont entendu. Vous quittez le comptoir avec ce regard derrière vous.",
+          "new": "Vous réclamez à {name} un paiement dont vous n'avez aucune preuve. La personne pose son torchon. « Attends. Tu viens me dire que je dois de l'argent, mais tu ne sais même pas combien ? » Vous insistez. « Alors dis-le plus fort. Que les autres entendent ce que tu me reproches. » L'employé ne paie pas ; votre menace a été entendue.",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": "You demand payment from {name} for a debt that does not exist. The worker dries their hands on a cloth. 'I work behind this counter. That doesn't make me your debtor.' The other staff keep working, but they heard. You walk away from the counter with that look following you.",
+          "new": "You demand a payment from {name} without evidence. The worker puts down a cloth. 'Wait. You say I owe money, but you don't even know how much?' You insist. 'Then say it louder. Let everyone hear what you're accusing me of.' The worker doesn't pay. Your threat has been heard.",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "Reclamas a {name} una deuda que no existe. La persona se seca las manos con un trapo. «Trabajo detrás de esta barra. Eso no significa que te deba dinero». Los demás empleados siguen trabajando, pero lo han oído. Te alejas de la barra con esa mirada a la espalda.",
+          "new": "Le exiges a {name} un pago sin tener pruebas. La persona deja el trapo sobre la barra. «Espera. Dices que debo dinero, pero ¿ni siquiera sabes cuánto?». Insistes. «Pues dilo más alto. Que todos sepan de qué me acusas». No te paga. Tu amenaza se ha oído.",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "Egy nem létező tartozást követelsz {name} személytől. Az illető egy rongyba törli a kezét. „A pult mögött dolgozom. Attól még nem tartozom neked.” A többi dolgozó folytatja a munkát, de hallották. Az a tekintet akkor is követ, amikor elindulsz a pulttól.",
+          "new": "Bizonyíték nélkül követelsz pénzt {name} nevű dolgozótól. Leteszi a rongyot. «Várj. Azt mondod, tartozom, de még azt sem tudod, mennyivel?» Kitartasz mellette. «Akkor mondd hangosabban. Hallja mindenki, mivel vádolsz.» Nem fizet. A fenyegetésedet viszont meghallották.",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.introduced",
+      "languages": {
+        "fr": {
+          "old": "{name} vous regarde reprendre votre souffle. « Bon. Tu n'as pas fait exactement ce que j'attendais. C'est peut-être mieux. » Le sourire revient. « Demain soir, demande {boss}. Une présentation, pas une place. »",
+          "new": "{name} vous fait signe de revenir à la table. « J'avais envie de voir si tu allais choisir le chemin le plus facile. » Vous demandez si c'était donc un jeu. « Pour toi ? Pas sûr. Pour les autres non plus. » La personne boit une gorgée, puis ajoute : « Demain, demande {boss}. Je peux te faire présenter. Je ne peux pas te faire accepter. »",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": "{name} watches you catch your breath. 'Well. You didn't do quite what I expected. Maybe that's better.' The smile returns. 'Tomorrow night, ask for {boss}. An introduction, not a position.'",
+          "new": "{name} beckons you back to the table. 'I wanted to see whether you'd take the easy way.' You ask if it was all a game. 'For you? Maybe not. Not for the others, either.' The recruiter takes a sip. 'Tomorrow, ask for {boss}. I can get you introduced. I can't make anyone take you in.'",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "{name} te observa recuperar el aliento. «Bueno. No has hecho exactamente lo que esperaba. Quizá sea mejor así.» Vuelve a sonreír. «Mañana por la noche pregunta por {boss}. Una presentación, no un puesto.»",
+          "new": "{name} te llama de vuelta a la mesa. «Quería ver si elegías lo más fácil». Preguntas si todo era un juego. «¿Para ti? No sé. Para los demás tampoco». Bebe un sorbo. «Mañana pregunta por {boss}. Puedo presentarte. No puedo hacer que te acepten».",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "{name} megvárja, amíg kifújod magad. – Nos. Nem egészen azt tetted, amit vártam. Talán jobb is így. Újra elmosolyodik. – Holnap este keresd {boss} személyt. Bemutatás, nem kinevezés.",
+          "new": "{name} visszaint az asztalhoz. «Arra voltam kíváncsi, a könnyebb utat választod-e.» Megkérdezed, játék volt-e az egész. «Neked? Aligha. A többieknek sem.» Kortyol egyet. «Holnap keresd {boss} nevű embert. Bemutatni tudlak. Felvetetni nem.»",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.failedChallenge",
+      "languages": {
+        "fr": {
+          "old": "Votre interlocuteur vous laisse finir, puis se tourne vers la table voisine. « Vous avez entendu ? On vient m'apprendre mon métier. » Un rire court répond. « Ce sera non pour la présentation », ajoute la personne sans vous regarder.",
+          "new": "Vous reprenez le raisonnement du recruteur point par point. La personne vous écoute, puis vous coupe sur un détail que vous ne savez pas défendre. « Voilà. Tu voulais me coincer ; tu t'es emmêlé tout seul. » Elle ne donne pas de nom. Vous n'obtenez pas la présentation ce soir.",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": "The recruiter lets you finish, then turns to the next table. 'Hear that? Someone's come to teach me my job.' A brief laugh answers. 'And that's a no to the introduction,' they add without looking at you.",
+          "new": "You pick apart the recruiter's argument, step by step. The recruiter listens, then catches you on one detail you can't defend. 'There. You came to trap me, and tied yourself in knots instead.' No name is offered. You haven't earned an introduction tonight.",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "Quien te recluta te deja terminar y se vuelve hacia la mesa vecina. «¿Habéis oído? Han venido a enseñarme mi oficio». Le responde una risa breve. «Y no habrá presentación», añade sin mirarte.",
+          "new": "Repasas los argumentos del reclutador, uno por uno. Te escucha y luego te atrapa en un detalle que no sabes defender. «Ahí lo tienes. Querías pillarme y te has liado tú solo». No te da ningún nombre. Esta noche no consigues la presentación.",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "A toborzó hagyja, hogy befejezd, majd a szomszéd asztalhoz fordul. „Hallottátok? Eljöttek megtanítani a munkámra.” Rövid nevetés a válasz. „Bemutatás pedig nem lesz” – teszi hozzá anélkül, hogy rád nézne.",
+          "new": "Sorban szétszeded a toborzó érveit. Meghallgat, aztán egy olyan részletbe köt bele, amit nem tudsz megvédeni. «Na látod. Engem akartál sarokba szorítani, magadat zavartad össze.» Nem ad nevet. Ma este nem kapsz bemutatást.",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.betrayed",
+      "languages": {
+        "fr": {
+          "old": "« Tu vendrais n’importe qui pour une place, toi. » {name} repose son verre, la bouche tordue. L’épreuve est terminée.",
+          "new": "« Tu ne sais pas si cette personne parle aux gardes. Tu sais seulement que son nom te ferait gagner une place à ma table. » {name} laisse votre accusation sans réponse, puis repousse son verre. « Je n'ai plus rien à te proposer. » La présentation est refusée.",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": "“You’d sell out anyone for a place, you would.” {name} sets down the glass, mouth twisted. The test is over.",
+          "new": "'You don't know whether that person speaks to the guards. You only know their name might buy you a place at my table.' {name} leaves your accusation hanging, then pushes away the drink. 'I've got nothing more to offer you.' The introduction is refused.",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "«Venderías a cualquiera por un puesto, tú.» {name} deja el vaso con una mueca torcida. La prueba ha terminado.",
+          "new": "«No sabes si esa persona habla con los guardias. Solo sabes que su nombre podría comprarte un sitio a mi mesa». {name} deja la acusación en el aire y aparta el vaso. «No tengo nada más que ofrecerte». Te niega la presentación.",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "„Bárkit eladnál egy helyért, mi?” {name} elfintorodva leteszi a poharát. A próbának vége.",
+          "new": "«Nem tudod, beszél-e az a vendég az őrökkel. Csak azt tudod, hogy a neve helyet vehet neked az asztalomnál.» {name} nem válaszol a vádadra, félretolja a poharat. «Nincs több ajánlatom.» A bemutatás elmarad.",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld072.harassedInnocent",
+      "languages": {
+        "fr": {
+          "old": "« Tu as menacé mon collègue sans vérifier un mot de ce qu’on t’a dit ? » Le mafieux secoue la tête. Vous avez échoué.",
+          "new": "Le recruteur vous laisse raconter comment vous avez fait pression sur l'employé. « Et tu as vérifié la dette ? » Vous ne pouvez rien montrer. « Je voulais savoir si tu comprenais ce qu'on te demandait. Pas si tu étais capable d'accuser n'importe qui avec assurance. » Il met fin à l'épreuve. Vous n'obtenez pas d'introduction.",
+          "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js"
+        },
+        "en": {
+          "old": "\"You threatened my colleague without checking?\" You have failed the test.",
+          "new": "The recruiter lets you describe how you pressured the worker. 'And you checked the debt?' You have nothing to show. 'I wanted to know whether you understood the job, not whether you could accuse anyone with confidence.' The test is over. You don't get an introduction.",
+          "file": "javascript/81-lower-district/48-underworld-copy-en-072.js"
+        },
+        "es": {
+          "old": "\"¿Amenazaste a mí colega sin comprobar nada?\" No has superado la prueba.",
+          "new": "El reclutador te deja contar cómo presionaste al empleado. «¿Y comprobaste la deuda?». No tienes nada que mostrar. «Quería saber si entendías la tarea, no si podías acusar a cualquiera con seguridad». La prueba termina aquí. No hay presentación.",
+          "file": "javascript/81-lower-district/48-underworld-copy-es-072.js"
+        },
+        "hu": {
+          "old": "\"Bizonyíték nélkül fenyegetted a kollégámat?\" Elbuktad a próbát.",
+          "new": "A toborzó végighallgatja, hogyan fenyegetted a dolgozót. «És ellenőrizted a tartozást?» Nincs mit mutatnod. «Azt akartam látni, érted-e a feladatot. Nem azt, hogy bárkit milyen magabiztosan tudsz megvádolni.» A próba véget ér. Nem kapsz bemutatást.",
+          "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js"
+        }
+      }
+    },
+    {
+      "key": "underworld081.spontaneous",
+      "languages": {
+        "fr": {
+          "old": "{sponsor} vous aborde avant l'audience. « J'ai proposé ton nom pour {post}. Oui, sans t'en parler. » Un temps. « Si tu refuses, dis-le-moi franchement. Je devrai retourner expliquer pourquoi. » Le parrain n'a encore rien décidé ; vous êtes libre d'accepter ou non.",
+          "new": "Le parrain vous rapporte une proposition de {sponsor} : vous laisser reprendre le poste de {post}. « Tu n'étais pas au courant ? » demande-t-il en voyant votre surprise. « Je lui ai demandé si c'était bien ce qu'il voulait. Maintenant, c'est à toi de répondre. » Rien n'est encore décidé ; vous pouvez accepter d'être proposé ou refuser.",
+          "file": "javascript/81-lower-district/58-underworld-copy-fr-081.js"
+        },
+        "en": {
+          "old": "{sponsor} stops you before the meeting. 'I put your name forward for {post}. Yes, without asking you.' A pause. 'If you don't want it, tell me plainly. I'll have to explain why.' The boss has not decided; you can accept or decline.",
+          "new": "The patron tells you of a proposal from {sponsor}: you could take over the post of {post}. 'You didn't know?' he asks at your surprise. 'I asked whether that was really what they wanted. Now it's your turn to answer.' Nothing has been decided. You can accept the nomination or decline it.",
+          "file": "javascript/81-lower-district/58-underworld-copy-en-081.js"
+        },
+        "es": {
+          "old": "{sponsor} te detiene antes de la reunión. «He propuesto tu nombre para {post}. Sí, sin preguntarte.» Hace una pausa. «Si no quieres, dímelo claro. Tendré que volver a dar explicaciones.» El padrino aún no ha decidido; puedes aceptar o negarte.",
+          "new": "El padrino te cuenta una propuesta de {sponsor}: podrías ocupar el puesto de {post}. «¿No lo sabías?», pregunta al ver tu sorpresa. «Le pregunté si de verdad era eso lo que quería. Ahora te toca responder a ti». Todavía no se ha decidido nada. Puedes aceptar la propuesta o rechazarla.",
+          "file": "javascript/81-lower-district/58-underworld-copy-es-081.js"
+        },
+        "hu": {
+          "old": "{sponsor} megállít az ülés előtt. – Téged ajánlottalak {post} posztjára. Igen, kérdezés nélkül. Szünetet tart. – Ha nem akarod, mondd meg egyenesen. Nekem kell majd megmagyaráznom. A keresztapa még nem döntött; elfogadhatod vagy visszautasíthatod.",
+          "new": "A keresztapa elmondja {sponsor} javaslatát: te vehetnéd át a {post} tisztségét. «Nem tudtál róla?» kérdezi a meglepetésed láttán. «Megkérdeztem, tényleg ezt akarja-e. Most rajtad a sor.» Semmi sem dőlt el; elfogadhatod vagy visszautasíthatod a jelölést.",
+          "file": "javascript/81-lower-district/58-underworld-copy-hu-081.js"
+        }
+      }
+    },
+    {
+      "key": "underworld081.denied",
+      "languages": {
+        "fr": {
+          "old": "Le parrain referme le dossier du poste de {post}. « Pas maintenant. » Quelqu'un derrière lui semble soulagé. Vous avez reçu un refus, pas une interdiction définitive.",
+          "new": "Le parrain parcourt votre demande pour le poste de {post}. Vous l'entendez revenir sur un mot, puis demander ce que vous feriez des affaires en cours. Vous répondez. « Ce n'est pas une mauvaise réponse. Mais je ne te donnerai pas ce poste aujourd'hui. » Vous cherchez ce qui manque. « Si je le savais en une phrase, je te l'aurais dite. » La demande est refusée, sans interdiction d'y revenir.",
+          "file": "javascript/81-lower-district/58-underworld-copy-fr-081.js"
+        },
+        "en": {
+          "old": "The boss closes the file for {post}. 'Not now.' Someone behind the chair seems relieved. You have been refused, not barred forever.",
+          "new": "The patron reads your request for the post of {post}, returns to a line, then asks what you would do with the outstanding business. You answer. 'Not a bad answer. But I won't give you this job today.' You ask what's missing. 'If I could put it into one sentence, I would.' The request is refused, but you may try again later.",
+          "file": "javascript/81-lower-district/58-underworld-copy-en-081.js"
+        },
+        "es": {
+          "old": "El padrino cierra la carpeta de {post}. «Ahora no.» Alguien detrás de la silla parece aliviado. Te ha rechazado, pero no para siempre.",
+          "new": "El padrino repasa tu solicitud para {post}, vuelve a una línea y pregunta qué harías con los asuntos pendientes. Respondes. «No está mal. Pero hoy no voy a darte el puesto». Preguntas qué falta. «Si pudiera resumirlo en una frase, te la diría». La petición se rechaza, sin impedirte volver a intentarlo.",
+          "file": "javascript/81-lower-district/58-underworld-copy-es-081.js"
+        },
+        "hu": {
+          "old": "A keresztapa becsukja a {post} posztjához tartozó dossziét. – Most nem. Valaki a széke mögött láthatóan megkönnyebbül. Ez elutasítás, nem végleges tiltás.",
+          "new": "A keresztapa átolvassa a {post} posztra vonatkozó kérelmedet, visszalapoz, és megkérdezi, mit kezdenél a folyamatban lévő ügyekkel. Válaszolsz. «Nem rossz. De ma nem kapod meg a posztot.» Megkérdezed, mi hiányzik. «Ha egy mondatban el tudnám mondani, elmondanám.» Elutasít, de később újra próbálkozhatsz.",
+          "file": "javascript/81-lower-district/58-underworld-copy-hu-081.js"
+        }
+      }
+    },
+    {
+      "key": "underworld081.appointed",
+      "languages": {
+        "fr": {
+          "old": "Le parrain prononce votre nom pour {post}. {former}, qui occupait la place avant vous, ne dit rien. Un membre lui tend la main ; elle reste un instant dans le vide. Le poste vous revient désormais.",
+          "new": "Le parrain vous confie le poste de {post}. Il inscrit votre nom dans le registre, à la suite de l'ancienne mention : {former}. « Tu vas trouver des gens qui te demanderont de tout changer, et d'autres qui ne voudront pas que tu touches à leurs papiers. » Vous demandez qui tranchera les conflits. « Toi, justement. C'est pour ça que je viens de signer. » Vous prenez officiellement la fonction.",
+          "file": "javascript/81-lower-district/58-underworld-copy-fr-081.js"
+        },
+        "en": {
+          "old": "The boss names you to {post}. {former}, who held the position before you, says nothing. Someone offers a hand; for a moment it hangs unanswered. The post is now yours.",
+          "new": "The patron appoints you to {post} and enters your name in the ledger after the previous entry: {former}. 'Some people will want you to change everything. Others won't even let you touch their paperwork.' You ask who will settle the disputes. 'You will. That's why I just signed.' You now hold the office.",
+          "file": "javascript/81-lower-district/58-underworld-copy-en-081.js"
+        },
+        "es": {
+          "old": "El padrino pronuncia tu nombre para {post}. {former}, que ocupaba el puesto antes, no dice nada. Alguien le tiende la mano; durante un instante queda sin respuesta. El cargo es tuyo.",
+          "new": "El padrino te confía el puesto de {post} y escribe tu nombre en el libro, después de la anotación anterior: {former}. «Unos querrán que cambies todo. Otros no dejarán que toques sus papeles». Preguntas quién resolverá los conflictos. «Tú. Para eso acabo de firmar». El puesto es tuyo.",
+          "file": "javascript/81-lower-district/58-underworld-copy-es-081.js"
+        },
+        "hu": {
+          "old": "A keresztapa kimondja a nevedet a {post} posztra. Az előző tisztségviselő, {former}, hallgat. Valaki kezet nyújt neki; a kéz egy pillanatig a levegőben marad. A poszt most a tiéd.",
+          "new": "A keresztapa kinevez a {post} posztra, és beírja a neved a korábbi bejegyzés után: {former}. «Lesz, aki mindent megváltoztatna veled. Más azt sem engedi, hogy hozzáérj a papírjaihoz.» Megkérdezed, ki dönt majd a vitákban. «Te. Ezért írtam alá.» A poszt a tiéd.",
+          "file": "javascript/81-lower-district/58-underworld-copy-hu-081.js"
+        }
+      }
+    },
+    {
+      "key": "underworld081.acceptedVoluntary",
+      "languages": {
+        "fr": {
+          "old": "{former} a recommandé votre nom pour le poste de {post}. Le parrain accepte. « Tu aurais pu garder la place », souffle quelqu'un. {former} ne se retourne pas. « J'aurais surtout pu la perdre autrement. » Vous prenez le poste ; la recommandation ne garantit pas que tout le monde vous suivra.",
+          "new": "Le parrain vous rapporte ce qu'a proposé {former} : vous laisser prendre la direction de {post}. « Je lui ai demandé s'il voulait encore réfléchir. » Vous voulez savoir pourquoi {former} a choisi de partir. « Demande-le-lui. Ce n'est pas moi qui dois inventer ses raisons. » La nomination est acceptée, mais l'appui du prédécesseur ne vaut pas celui de toute la branche.",
+          "file": "javascript/81-lower-district/58-underworld-copy-fr-081.js"
+        },
+        "en": {
+          "old": "{former} recommended you for the position of {post}, and the boss accepts. 'You could have kept the job,' someone whispers. {former} does not turn around. 'I could also have lost it another way.' The position is yours; the recommendation does not mean everyone will follow you.",
+          "new": "The patron tells you what {former} proposed: letting you take charge of {post}. 'I asked whether they wanted more time to think.' You ask why {former} chose to step down. 'Ask them. It's not my place to make up their reasons.' The appointment is approved, but the former holder's support is not the whole branch's.",
+          "file": "javascript/81-lower-district/58-underworld-copy-en-081.js"
+        },
+        "es": {
+          "old": "{former} recomendó tu nombre para el puesto de {post}, y el padrino acepta. «Podías haber conservado el puesto», murmura alguien. {former} no se vuelve. «También podía perderlo de otra manera.» El cargo es tuyo; la recomendación no garantiza que todos te sigan.",
+          "new": "El padrino te cuenta la propuesta de {former}: dejarte la dirección de {post}. «Le pregunté si quería pensarlo otra vez». Preguntas por qué {former} decidió apartarse. «Pregúntaselo. No me corresponde inventar sus razones». El nombramiento se acepta, pero el apoyo de quien deja el puesto no implica el de toda la rama.",
+          "file": "javascript/81-lower-district/58-underworld-copy-es-081.js"
+        },
+        "hu": {
+          "old": "{former} téged ajánlott a(z) {post} posztra, és a keresztapa elfogadja. „Megtarthattad volna a helyed” – suttogja valaki. {former} nem fordul meg. „El is veszíthettem volna másképp.” A poszt a tiéd, de az ajánlás nem jelenti, hogy mindenki követni fog.",
+          "new": "A keresztapa elmondja, mit ajánlott {former}: te vedd át a {post} vezetését. «Megkérdeztem, akar-e még gondolkodni rajta.» Tudni szeretnéd, {former} miért lépett vissza. «Tőle kérdezd. Nem az én dolgom kitalálni az okait.» Kineveznek, de ettől még nem áll mögéd az egész ág.",
+          "file": "javascript/81-lower-district/58-underworld-copy-hu-081.js"
+        }
+      }
+    },
+    {
+      "key": "underworld081.declined",
+      "languages": {
+        "fr": {
+          "old": "Vous refusez le poste. La personne qui vous a proposé garde la main sur le dossier quelques secondes. « J'aurais préféré l'apprendre avant d'en parler au parrain. » Vous vous expliquez sans chercher à l'humilier. Aucun poste ne change de main.",
+          "new": "Vous dites au parrain que vous ne prendrez pas le poste proposé. Il repose sa plume. « Tu me refuses le poste ou tu refuses de devoir quelque chose à la personne qui t'a recommandé ? » Vous lui donnez votre raison. Il écoute sans vous interrompre. « Bon. J'aime mieux un refus maintenant que six semaines d'excuses. » Aucun poste ne change de main.",
+          "file": "javascript/81-lower-district/58-underworld-copy-fr-081.js"
+        },
+        "en": {
+          "old": "You turn the position down. The person who proposed you keeps a hand on the file for a few seconds. 'I'd rather have known before I spoke to the boss.' You explain your decision without humiliating them. No position changes hands.",
+          "new": "You tell the patron you won't accept the proposed post. The pen goes down. 'Are you refusing the job, or refusing to owe a favour to whoever recommended you?' You give your reason. The patron listens without interrupting. 'Good. Better a no now than six weeks of excuses.' No office changes hands.",
+          "file": "javascript/81-lower-district/58-underworld-copy-en-081.js"
+        },
+        "es": {
+          "old": "Rechazas el cargo. Quien te propuso mantiene la mano sobre el expediente unos segundos. «Habría preferido saberlo antes de hablar con el padrino.» Explicas tu decisión sin humillar a nadie. No cambia ningún puesto.",
+          "new": "Dices al padrino que no aceptarás el puesto propuesto. Deja la pluma. «¿Rechazas el trabajo o tener una deuda con quien te recomendó?». Le explicas tus razones. Escucha sin interrumpirte. «Bien. Prefiero un no ahora que seis semanas de excusas». Ningún puesto cambia de manos.",
+          "file": "javascript/81-lower-district/58-underworld-copy-es-081.js"
+        },
+        "hu": {
+          "old": "Visszautasítod a posztot. Aki jelölt, néhány másodpercig még a dosszién tartja a kezét. „Jobb lett volna, ha tudom, mielőtt beszélek a keresztapával.” Megindokolod a döntésed anélkül, hogy megaláznád. Egyetlen poszt sem cserél gazdát.",
+          "new": "Azt mondod a keresztapának, hogy nem fogadod el a felajánlott posztot. Leteszi a tollat. «A munkát utasítod vissza, vagy azt, hogy tartozz annak, aki ajánlott?» Elmondod az okodat. Nem szakít félbe. «Jó. Inkább most egy nem, mint hat hét kifogás.» A posztok változatlanok maradnak.",
+          "file": "javascript/81-lower-district/58-underworld-copy-hu-081.js"
+        }
+      }
+    },
+    {
+      "key": "underworld081.steppedDown",
+      "languages": {
+        "fr": {
+          "old": "Vous abandonnez la responsabilité de {post}. « Qui signe à ta place maintenant ? » demande quelqu'un devant les registres. Personne n'a encore de nom à donner. Le poste est vacant ; les autres membres pourront le réclamer.",
+          "new": "Vous annoncez que vous renoncez à la responsabilité de {post}. Le parrain vous demande qui reprendra les dossiers en cours. Vous ne pouvez pas lui donner de nom. « D'accord. Je préfère que tu le dises avant que des gens attendent des ordres que tu n'as plus l'intention de donner. » Il raye votre fonction. Le poste devient vacant et pourra être réclamé.",
+          "file": "javascript/81-lower-district/58-underworld-copy-fr-081.js"
+        },
+        "en": {
+          "old": "You give up the post of {post}. 'Who's signing these now?' someone asks beside the ledgers. Nobody has a name to offer yet. The position is vacant; other members can seek it.",
+          "new": "You announce that you're giving up responsibility for {post}. The patron asks who will take the files already in progress. You have no name to offer. 'All right. Better you tell me now than leave people waiting for orders you no longer intend to give.' Your post is struck from the ledger. It is vacant and may be claimed by another member.",
+          "file": "javascript/81-lower-district/58-underworld-copy-en-081.js"
+        },
+        "es": {
+          "old": "Renuncias al cargo de {post}. «¿Quién firma ahora en tu lugar?», pregunta alguien junto a los registros. Nadie tiene todavía un nombre que dar. El puesto queda libre para otros miembros.",
+          "new": "Anuncias que renuncias a la responsabilidad de {post}. El padrino pregunta quién llevará los asuntos pendientes. No puedes darle un nombre. «De acuerdo. Mejor que me lo digas ahora a que dejes a la gente esperando órdenes que ya no piensas dar». Tacha tu cargo del libro. El puesto queda vacante y otro miembro podrá solicitarlo.",
+          "file": "javascript/81-lower-district/58-underworld-copy-es-081.js"
+        },
+        "hu": {
+          "old": "Lemondasz a(z) {post} tisztségről. „Most ki írja ezeket alá?” – kérdezi valaki a könyvek mellett. Egyelőre senki sem tud nevet mondani. A poszt üres, más tagok jelentkezhetnek rá.",
+          "new": "Bejelented, hogy lemondasz a {post} tisztségéről. A keresztapa azt kérdezi, ki veszi át a folyamatban lévő ügyeket. Nem tudsz nevet mondani. «Rendben. Jobb, ha most szólsz, mint ha az emberek hiába várnák a parancsaidat.» Kihúzza a neved. A poszt megüresedik; más tag is kérheti.",
+          "file": "javascript/81-lower-district/58-underworld-copy-hu-081.js"
+        }
+      }
+    },
+    {
+      "key": "underworld081.sponsorDenied",
+      "languages": {
+        "fr": {
+          "old": "Le parrain écoute votre recommandation. « Tu lui confierais ta caisse ? » Vous répondez. « Ce n'est pas ce que je t'ai demandé. » Il referme le dossier. Votre proposition est refusée ; la confiance n'est pas acquise.",
+          "new": "Le parrain relit le nom que vous recommandez, puis referme le dossier. « Tu le connais assez pour lui confier le travail, ou assez pour vouloir lui faire plaisir ? » Vous commencez à parler de sa loyauté. « Je n'ai pas dit qu'il était déloyal. Je t'ai demandé s'il saurait faire tourner le poste. » Votre recommandation est refusée pour l'instant.",
+          "file": "javascript/81-lower-district/58-underworld-copy-fr-081.js"
+        },
+        "en": {
+          "old": "The boss hears your recommendation. 'Would you leave that person in charge of your money?' You answer. 'That isn't what I asked.' The boss closes the file. Your proposal is refused; trust has not been earned.",
+          "new": "The patron rereads the name you put forward, then closes the file. 'Do you know this person well enough to trust them with the work, or just well enough to want to please them?' You begin listing their loyalties. 'I didn't say they were disloyal. I asked whether they could run the place.' Your recommendation is refused for now.",
+          "file": "javascript/81-lower-district/58-underworld-copy-en-081.js"
+        },
+        "es": {
+          "old": "El padrino escucha tu recomendación. «¿Le dejarías tu dinero a cargo?» Respondes. «No es lo que te he preguntado.» Cierra el expediente. Tu propuesta es rechazada; aún no hay confianza suficiente.",
+          "new": "El padrino relee el nombre que recomiendas y cierra el expediente. «¿Conoces a esa persona lo bastante para confiarle el trabajo, o solo para querer hacerle un favor?». Empiezas a hablar de su lealtad. «No he dicho que sea desleal. Te he preguntado si sabría dirigir el puesto». Rechaza tu propuesta por ahora.",
+          "file": "javascript/81-lower-district/58-underworld-copy-es-081.js"
+        },
+        "hu": {
+          "old": "A keresztapa meghallgatja az ajánlásodat. „Rábíznád a pénzedet?” Felelsz. „Nem ezt kérdeztem.” Becsukja a dossziét. A javaslatodat elutasítja; a bizalom még nincs meg.",
+          "new": "A keresztapa újra elolvassa az ajánlott nevet, aztán becsukja az iratot. «Annyira ismered, hogy rábíznád a munkát, vagy csak kedveskedni akarsz neki?» A hűségét kezded sorolni. «Nem mondtam, hogy hűtlen. Azt kérdeztem, vezetni tudná-e a munkát.» Egyelőre elutasítja az ajánlásodat.",
+          "file": "javascript/81-lower-district/58-underworld-copy-hu-081.js"
+        }
+      }
+    },
+    {
+      "key": "underworld081.sponsored",
+      "languages": {
+        "fr": {
+          "old": "{name} reçoit la responsabilité de {post}. « Je ne savais pas que tu pensais à moi », glisse la personne en passant près de vous. L'ancien titulaire, lui, n'a encore rien dit.",
+          "new": "La nomination est confirmée : {name} prend la responsabilité de {post}. Vous connaissez ce nom, vous l'avez proposé ; vous savez aussi que les collègues n'ont pas tous donné leur avis. Le registre change de main, mais les affaires en cours, elles, attendent encore qu'on s'en occupe.",
+          "file": "javascript/81-lower-district/58-underworld-copy-fr-081.js"
+        },
+        "en": {
+          "old": "{name} is given responsibility for {post}. 'Didn't know you had me in mind,' they say quietly as they pass you. The former holder has yet to say a word.",
+          "new": "The appointment is confirmed: {name} takes charge of {post}. You know that name; you put it forward. You also know not everyone in the crew was asked. The ledger has a new name in it, but the unfinished business is still waiting.",
+          "file": "javascript/81-lower-district/58-underworld-copy-en-081.js"
+        },
+        "es": {
+          "old": "{name} recibe la responsabilidad de {post}. «No sabía que pensabas en mí», murmura al pasar junto a ti. Quien ocupaba antes el puesto aún no ha dicho nada.",
+          "new": "El nombramiento queda confirmado: {name} asume la responsabilidad de {post}. Conoces ese nombre porque lo propusiste, pero no todos los compañeros han dado su opinión. En el registro ya figura otro responsable; los asuntos pendientes siguen esperando.",
+          "file": "javascript/81-lower-district/58-underworld-copy-es-081.js"
+        },
+        "hu": {
+          "old": "{name} kapja meg a {post} irányítását. – Nem tudtam, hogy rám gondoltál – súgja, amikor elhalad melletted. Az előző tisztségviselő még egy szót sem szólt.",
+          "new": "A kinevezést megerősítik: {name} kapja a {post} vezetését. Te ajánlottad, de azt is tudod, hogy a többieket nem mind kérdezték meg. A nyilvántartásban megváltozik a név, a függőben lévő ügyek viszont továbbra is megoldásra várnak.",
+          "file": "javascript/81-lower-district/58-underworld-copy-hu-081.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.bar.quiet",
+      "languages": {
+        "fr": {
+          "old": "Vous demandez à la direction du bar de réduire les allées et venues. « On ne peut pas faire boire les clients en leur disant de ne parler à personne », objecte un serveur. « Pas besoin de les faire taire. Juste de fermer la mauvaise porte », répond le responsable. La surveillance se relâche ; la branche de la rue perd des facilités.",
+          "new": "Vous demandez moins de passage dans les arrière-salles. Le responsable du bar sort le plan des services. « Il faudra dire à ceux de la rue de venir ailleurs. » Un serveur lève les yeux de ses verres. « Et s'ils demandent pourquoi ? » « Dis que la porte ferme. C'est vrai. » Le serveur n'a pas l'air convaincu. Le bar sera plus discret ; la branche de la rue perd une partie de ses habitudes.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "You ask the bar's management to cut back the traffic through its rooms. 'We can't sell drinks and tell customers not to speak to anyone,' a server objects. 'We don't need them silent. Just keep the wrong door shut,' the manager replies. Scrutiny eases, but the street branch loses some access.",
+          "new": "You order less traffic through the back rooms. The bar manager pulls out the shift plan. 'I'll have to tell the street crew to go somewhere else.' A server looks up from the glasses. 'And when they ask why?' 'Tell them the door's closed. That's true.' The server doesn't look convinced. The bar becomes quieter; the street branch loses an easy route in.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "Pides a la dirección del bar que reduzca el movimiento por las salas. «No podemos servir bebidas y decir a los clientes que no hablen», protesta un camarero. «No hace falta callarlos. Basta con cerrar la puerta equivocada», replica el encargado. Baja la vigilancia, pero la rama de la calle pierde facilidades.",
+          "new": "Ordenas reducir las entradas a las trastiendas. El responsable del bar saca el horario. «Tendré que decir a los de la calle que vayan a otro sitio». Un camarero levanta la vista. «¿Y si preguntan por qué?». «Diles que la puerta está cerrada. Es verdad». No parece convencido. El bar será más discreto; la rama de la calle perderá facilidades.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "Arra utasítod a bár vezetését, hogy kevesebben járjanak ki-be a hátsó szobákba. „Nem adhatunk italt úgy, hogy közben megtiltjuk a vendégeknek a beszédet” – tiltakozik egy felszolgáló. „Nem kell elhallgattatni őket. Csak a rossz ajtót kell bezárni” – feleli a vezető. Enyhül a figyelem, de az utcai ág mozgástere szűkül.",
+          "new": "Kevesebb mozgást rendelsz el a bár hátsó helyiségeiben. A vezető előveszi a beosztást. «Meg kell mondanom az utcaiaknak, hogy máshová menjenek.» Egy pincér felpillant. «És ha megkérdezik, miért?». «Mondd, hogy zárva van az ajtó. Ez igaz.» A pincér nem tűnik meggyőzöttnek. A bár diszkrétebb lesz, az utcai ágnak kevesebb lehetősége marad.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.bar.shared",
+      "languages": {
+        "fr": {
+          "old": "« Si les vendeurs passent par ici, ils passeront aussi sous les yeux de mes serveurs », prévient le responsable du bar. « Justement », répond quelqu'un de la rue. Vous ouvrez les arrière-salles à leurs affaires. Les deux branches coopèrent davantage, mais les soupçons montent.",
+          "new": "Vous autorisez les vendeurs de la rue à utiliser les arrière-salles du bar. Le responsable compte les portes du regard. « J'ai déjà du mal à expliquer pourquoi des gens entrent sans commander. » Quelqu'un de la rue propose de payer les boissons. « Ce n'est pas le prix des boissons qui m'inquiète. » Vous maintenez la décision. Les deux branches coopèrent davantage, au prix de soupçons supplémentaires.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "'If the dealers come through here, my staff will see them,' the bar manager warns. 'Exactly,' someone from the street says. You open the back rooms to their business. Cooperation grows, but so does suspicion.",
+          "new": "You let the street dealers use the bar's back rooms. The manager looks toward each door in turn. 'I already have trouble explaining why people come in without ordering.' Someone from the street offers to pay for drinks. 'It's not the drinks I'm worried about.' You keep the decision. The branches cooperate more, but attract more suspicion.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "«Si los vendedores pasan por aquí, también los verá mi personal», advierte quien dirige el bar. «Precisamente», responde alguien de la calle. Abres las trastiendas a sus negocios. Aumenta la cooperación y también las sospechas.",
+          "new": "Permites que los vendedores de la calle utilicen las trastiendas. El encargado repasa las puertas con la mirada. «Ya me cuesta explicar por qué entra gente que no pide nada». Alguien de la calle ofrece pagar las bebidas. «No me preocupa lo que cuesten las bebidas». Mantienes la decisión. Las dos ramas cooperan más, pero crecen las sospechas.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "– Ha az árusok itt járnak, a felszolgálóim is látni fogják őket – figyelmeztet a bár vezetője. – Pontosan – feleli valaki az utcai ágból. Megnyitod a hátsó szobákat az ügyeik előtt. Nő az együttműködés és a gyanú is.",
+          "new": "Engedélyezed, hogy az utcai árusok használják a bár hátsó szobáit. A vezető végignéz az ajtókon. «Már most sem tudom megmagyarázni, miért jönnek be emberek rendelés nélkül.» Valaki felajánlja, hogy fizet az italokért. «Nem az ital ára aggaszt.» Kitartasz a döntés mellett. A két ág jobban együttműködik, de nő a gyanú.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.network.quiet",
+      "languages": {
+        "fr": {
+          "old": "Vous demandez au réseau de ralentir. « Et les gens qui comptent sur nos livraisons ? » proteste un contact. « Ils compteront sur quoi si les gardes nous arrêtent ? », réplique un autre. Les échanges deviennent plus discrets et la surveillance baisse ; la discussion, elle, ne se termine pas si facilement.",
+          "new": "Vous ordonnez de ralentir les livraisons. Un contact demande s'il doit rappeler ceux qui attendent déjà. « Dis-leur qu'on passera plus tard. » « Tu sais ce que ça fait, plus tard, chez quelqu'un qui n'a plus de réserve ? » Un autre réplique : « Et si les gardes nous prennent tout, ils auront quoi ? » Personne n'est satisfait. Le réseau réduit son exposition.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "You order the network to slow down. 'What about the people counting on our deliveries?' a contact protests. 'What will they count on if the guards arrest us?' another replies. The exchanges become quieter and scrutiny eases; the argument takes longer to die down.",
+          "new": "You order deliveries slowed down. One contact asks whether to call back people who are already waiting. 'Tell them we'll come later.' 'You know what later means when someone's running out?' Another voice cuts in: 'And what will they have if the guards take everything from us?' Nobody's satisfied. The network reduces its exposure.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "Ordenas a la red que reduzca el ritmo. «¿Y la gente que depende de nuestras entregas?», protesta un contacto. «¿De qué dependerán si la guardia nos detiene?», replica otro. Los intercambios se vuelven más discretos y baja la vigilancia, pero la discusión no termina tan deprisa.",
+          "new": "Ordenas reducir el ritmo de entregas. Un contacto pregunta si debe avisar a quienes ya esperan. «Diles que iremos más tarde». «¿Sabes qué significa más tarde para quien se está quedando sin reservas?». Otro replica: «¿Y qué tendrán si los guardias nos lo quitan todo?». Nadie queda contento. La red reduce su exposición.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "Elrendeled, hogy a hálózat lassítson. „És akik a szállítmányainkra számítanak?” – tiltakozik egy kapcsolat. „Mire számítanak majd, ha az őrök elkapnak minket?” – kérdezi egy másik. Az üzletek csendesebben folynak, a figyelem enyhül, de a vita nem ér véget ilyen könnyen.",
+          "new": "Elrendeled, hogy lassítsák a szállításokat. Egy kapcsolattartó megkérdezi, szóljon-e a várakozóknak. «Mondd, hogy később megyünk.» «Tudod, mit jelent az a később annak, akinek elfogyott a tartaléka?» Egy másik visszavág: «És mit kapnak, ha az őrök mindent elvesznek tőlünk?» Senki sem boldog. A hálózat csökkenti a kockázatot.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.network.expand",
+      "languages": {
+        "fr": {
+          "old": "Vous encouragez les dealers à multiplier les contacts. « Il va falloir du monde pour livrer », dit l'un. « Et du monde pour mentir aux gardes », ajoute une autre voix. Les affaires se développent, mais la surveillance s'intensifie aussi. Personne n'a oublié la seconde remarque.",
+          "new": "Vous demandez aux dealers de chercher davantage de clients. L'un parle aussitôt des quartiers où il connaît du monde ; une autre personne compte les fioles qui restent. « Tu promets à combien de gens, avec ça ? » « On trouvera. » « On trouve toujours, jusqu'au jour où quelqu'un vient demander ce qu'on lui doit. » Les contacts se multiplient. La surveillance aussi.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "You encourage the dealers to make more contacts. 'We'll need more people to deliver,' says one. 'And more people to lie to the guards,' adds another voice. The trade grows, but surveillance increases too. No one has forgotten the second remark.",
+          "new": "You ask the dealers to find more customers. One immediately names streets where they know people; another counts the remaining vials. 'How many are you promising with that?' 'We'll find more.' 'We always do, right up until someone comes asking where their share went.' Contacts multiply. So does scrutiny.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "Animas a los vendedores a ampliar sus contactos. «Necesitaremos gente para repartir», dice uno. «Y gente para mentir a los guardias», añade otra voz. El negocio crece, pero también la vigilancia. Nadie olvida el segundo comentario.",
+          "new": "Pides a los vendedores que busquen más clientes. Uno cita calles donde conoce gente; otro cuenta los frascos que quedan. «¿Para cuántos clientes prometes con eso?». «Encontraremos más». «Siempre encontramos, hasta que alguien reclama su parte». Los contactos aumentan. También la vigilancia.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "Arra ösztönzöd az árusokat, hogy több kapcsolatot keressenek. „Több ember kell a szállításhoz” – mondja az egyik. „És több ember, aki hazudik az őröknek” – teszi hozzá egy másik hang. Nő a forgalom, de a megfigyelés is erősödik. A második megjegyzést senki sem felejti el.",
+          "new": "Több vevő felkutatását kéred a dealerektől. Valaki máris utcákat sorol, ahol ismer embereket; egy másik a maradék fiolákat számolja. «Ennyiből hány embernek ígérsz?». «Szerzünk még.». «Mindig szerzünk, egészen addig, amíg valaki a részét követeli.» A kapcsolatok szaporodnak, a megfigyelés is.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.blocked",
+      "languages": {
+        "fr": {
+          "old": "Vous interrompez les ventes de ce fournisseur pour aujourd'hui. « Tu vas vraiment bloquer tout le lot pour ça ? », proteste le dealer. Une autre personne lui répond : « Et toi, combien de temps tu as passé à vérifier le lot ? » Les fioles restent de côté jusqu'au lendemain.",
+          "new": "Vous mettez le lot de côté pour aujourd'hui. Le dealer pose une fiole trop fort sur la table. « J'ai déjà des gens qui m'attendent. Qu'est-ce que je leur dis ? » Vous lui rappelez le doute sur la qualité. « Ça, je l'ai compris. Je demande ce que je vais leur dire à eux. » Les ventes de ce fournisseur sont bloquées jusqu'au lendemain, malgré sa colère.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "You stop this supplier's sales for today. 'You’re really stopping the whole batch over this?' the dealer protests. Someone else answers: 'And how long did you spend checking the batch?' The vials are set aside until tomorrow.",
+          "new": "You set the batch aside for today. The dealer puts a vial down too hard. 'I've already got people waiting. What do I tell them?' You explain the concern about quality. 'I understood that. I asked what I'm supposed to tell them.' Sales from this supplier are blocked until tomorrow, despite the dealer's anger.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "Suspendes las ventas de este proveedor por hoy. «¿De verdad vas a bloquear todo el lote por esto?», protesta el vendedor. Otra persona replica: «¿Y cuánto pasaste tú comprobando el lote?». Los frascos quedan apartados hasta mañana.",
+          "new": "Apartas el lote por hoy. El vendedor deja un frasco sobre la mesa con demasiada fuerza. «Ya tengo gente esperando. ¿Qué les digo?». Le explicas las dudas sobre la calidad. «Eso lo he entendido. Pregunto qué voy a decirles a ellos». Las ventas del proveedor quedan bloqueadas hasta mañana, pese a su enfado.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "Mára leállítod a beszállító eladásait. „Tényleg az egész tételt leállítod emiatt?” – tiltakozik az árus. Valaki más közbevág: „És te mennyi ideig ellenőrizted a tételt?” A fiolák holnapig félrekerülnek.",
+          "new": "Mára félreteszed a szállítmányt. A dealer túl erősen tesz le egy fiolát. «Már várnak rám. Mit mondjak nekik?» Elmondod, mi a gond a minőséggel. «Azt értem. Azt kérdeztem, mit mondjak nekik.» A beszállító ma már nem árulhat, hiába dühös.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.approved",
+      "languages": {
+        "fr": {
+          "old": "Vous autorisez la vente du lot. Le dealer referme la caisse. « D'accord. Mais si les gardes posent des questions, je leur donne quel nom ? » Vous ne lui en donnez pas. Les ventes peuvent continuer, avec le risque d'attirer l'attention.",
+          "new": "Vous autorisez la vente du lot. Le dealer referme la caisse, puis rouvre le couvercle. « Je peux demander pourquoi tu as hésité ? » Vous lui expliquez ce que vous avez vérifié. « Bon. Je voulais juste savoir si, demain, tu allais me dire l'inverse. » Les fioles peuvent être vendues ; la surveillance du réseau risque de monter.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "You allow the batch to be sold. The dealer closes the crate. 'Fine. But if the guards start asking questions, whose name do I give them?' You give none. Sales can continue, with the risk of drawing attention.",
+          "new": "You approve the batch for sale. The dealer closes the crate, then opens it again. 'Can I ask why you hesitated?' You explain what you checked. 'Right. I just wanted to know if you'd tell me the opposite tomorrow.' The vials may be sold, though the network risks attracting more attention.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "Autorizas la venta del lote. El vendedor cierra la caja. «Bien. Pero si los guardias empiezan a preguntar, ¿qué nombre les doy?». No le das ninguno. Las ventas pueden continuar, con el riesgo de llamar la atención.",
+          "new": "Autorizas la venta del lote. El vendedor cierra la caja y luego vuelve a abrirla. «¿Puedo preguntar por qué dudaste?». Le explicas qué comprobaste. «Bien. Solo quería saber si mañana vas a decirme lo contrario». Los frascos pueden venderse, aunque la red arriesga atraer más atención.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "Engedélyezed a tétel árusítását. Az árus lezárja a ládát. „Rendben. De ha az őrök kérdezősködnek, kinek a nevét mondjam?” Nem adsz nevet. Az eladás folytatódhat, a lebukás kockázatával.",
+          "new": "Engedélyezed a tétel eladását. A dealer lecsukja a ládát, majd újra kinyitja. «Megkérdezhetem, miért haboztál?» Elmondod, mit ellenőriztél. «Jó. Csak tudni akartam, holnap nem mondod-e az ellenkezőjét.» A fiolák mehetnek eladásra, bár a hálózat több figyelmet vonhat magára.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.protected",
+      "languages": {
+        "fr": {
+          "old": "Vous laissez le contact tranquille. « Je peux reprendre mon travail ? » demande la personne. Vous vous écartez. Le lieutenant n'obtiendra pas la pression qu'il espérait exercer ; il pourrait vous en vouloir.",
+          "new": "Vous renoncez à faire pression sur le contact. La personne vous regarde encore un moment. « Donc je peux retourner à mes affaires ? » Vous vous écartez. « Bien. Je préfère quand on me laisse finir une journée. » Le lieutenant n'obtient pas le résultat qu'il attendait. Le contact, lui, reprend simplement son travail.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "You leave the contact alone. 'Can I get back to work?' the person asks. You step aside. The lieutenant will not get the pressure he hoped to apply; he may hold it against you.",
+          "new": "You decide not to pressure the contact. They watch you for another moment. 'So I can get back to my work?' You step aside. 'Good. I prefer being allowed to finish a day's work.' The lieutenant doesn't get the result he wanted. The contact simply goes back to the job.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "Decides dejar en paz al contacto. «¿Puedo volver a trabajar?», pregunta. Te apartas. El teniente no conseguirá ejercer la presión que esperaba; quizá te lo reproche.",
+          "new": "Decides no presionar al contacto. Te observa un momento más. «¿Entonces puedo volver a mi trabajo?». Te apartas. «Bien. Prefiero cuando me dejan acabar el día». El teniente no obtiene lo que esperaba. El contacto simplemente vuelve a trabajar.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "Békén hagyod a kapcsolatot. „Visszamehetek dolgozni?” – kérdezi. Félreállsz. A hadnagy nem érheti el a remélt nyomásgyakorlást; lehet, hogy ezt a szemedre veti.",
+          "new": "Nem gyakorolsz nyomást a kapcsolatra. Az illető még egy ideig néz. «Akkor visszamehetek dolgozni?» Félreállsz. «Jó. Szeretem, ha hagynak befejezni egy munkanapot.» A hadnagy nem kapja meg, amit várt. A kapcsolattartó egyszerűen folytatja a dolgát.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.refused",
+      "languages": {
+        "fr": {
+          "old": "Le dealer secoue la tête. « J'ai déjà quelqu'un à qui rendre des comptes. Je ne vais pas ajouter ton nom pour te faire plaisir. » La personne reprend son travail. L'accord n'est pas conclu ; vous pourrez revenir une autre fois.",
+          "new": "Le dealer écoute votre offre en tirant sur sa manche pour la remettre en place. « Tu me demandes de travailler avec vous. Moi, je voudrais déjà savoir qui viendra me demander des comptes si ça tourne mal. » Vous n'avez pas de réponse qui le convainque. « Alors pas aujourd'hui. » L'accord n'est pas conclu ; vous pourrez revenir une autre fois.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "The dealer shakes their head. 'I already have someone to answer to. I'm not adding your name just to please you.' They get back to work. No agreement is reached; you can try again another time.",
+          "new": "The dealer listens to your offer while tugging a sleeve straight. 'You're asking me to work with you. I'd like to know who comes knocking if it goes wrong.' You have no answer that convinces them. 'Then not today.' No agreement is reached; you may return another time.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "El vendedor niega con la cabeza. «Ya tengo a alguien a quien rendir cuentas. No voy a añadir tu nombre para darte el gusto.» Vuelve a su trabajo. No hay acuerdo; podrás intentarlo otro día.",
+          "new": "El vendedor escucha tu oferta mientras se arregla una manga. «Me pides que trabaje con vosotros. Yo quisiera saber quién vendrá a reclamarme si sale mal». No tienes una respuesta que le convenza. «Entonces hoy no». No hay acuerdo; podrás volver en otra ocasión.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "Az árus megrázza a fejét. „Már van, akinek elszámolok. Nem veszem fel a te nevedet is csak azért, hogy örülj.” Visszatér a munkájához. Nincs megállapodás; máskor újra próbálkozhatsz.",
+          "new": "A dealer az ingujját igazgatva hallgatja az ajánlatodat. «Azt akarod, hogy veletek dolgozzak. Én azt szeretném tudni, ki jön számon kérni, ha baj lesz.» Nincs meggyőző válaszod. «Akkor ma nem.» Nem születik egyezség; máskor visszatérhetsz.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.warned",
+      "languages": {
+        "fr": {
+          "old": "Le dealer écoute votre avertissement. « Je savais qu'ils regardaient. Je ne savais pas qu'ils avaient commencé à compter. » Une personne à proximité demande s'il faut arrêter. « Non. Faire moins de bruit. » Le contact accepte de se montrer plus discret.",
+          "new": "Vous prévenez le contact que les gardes pourraient s'intéresser à ses allées et venues. Le dealer regarde ses fioles, puis la porte. « J'ai fait exactement les mêmes tournées cette semaine. » « C'est peut-être le problème. » La personne laisse passer un silence. « D'accord. Je vais changer mes habitudes. Mais tu n'as rien à me promettre, hein ? » Le contact devient plus prudent.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "The dealer listens to your warning. 'I knew they were watching. I didn't know they'd started counting.' Someone nearby asks whether to stop. 'No. Just make less noise.' The contact agrees to be more discreet.",
+          "new": "You warn the contact that the guards may be taking an interest in their rounds. The dealer looks at the vials, then the door. 'I've made exactly the same trips all week.' 'That might be the problem.' A moment passes. 'All right. I'll change my routine. But you're not promising me anything, are you?' The contact becomes more cautious.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "El vendedor escucha tu advertencia. «Sabía que nos miraban. No sabía que ya estaban contando.» Alguien pregunta si hay que parar. «No. Solo hacer menos ruido.» El contacto acepta actuar con más discreción.",
+          "new": "Adviertes al contacto de que los guardias podrían vigilar sus recorridos. Mira los frascos y luego la puerta. «He hecho los mismos viajes toda esta semana». «Quizá sea ese el problema». Guarda silencio. «De acuerdo. Cambiaré la rutina. Pero no me prometes nada, ¿verdad?». Ahora actuará con más cuidado.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "Az árus meghallgatja a figyelmeztetésedet. „Tudtam, hogy figyelnek. Azt nem, hogy már számolnak is.” Valaki a közelben megkérdezi, le kell-e állni. „Nem. Csak csendesebben.” A kapcsolat beleegyezik, hogy óvatosabb lesz.",
+          "new": "Figyelmezteted a kapcsolatot, hogy az őrök talán figyelik a járásait. A dealer a fiolákra, majd az ajtóra néz. «Egész héten ugyanoda mentem.». «Talán pont ez a baj.». Egy ideig hallgat. «Rendben, változtatok. De ugye nem ígérsz semmit?» Óvatosabb lesz.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.negotiated",
+      "languages": {
+        "fr": {
+          "old": "{name} accepte de travailler avec vous. « D'accord. Mais si un lot est mauvais, tu viens me le dire toi-même. Je ne veux pas l'apprendre quand quelqu'un tombe. » L'accord existe ; la confiance, elle, reste à construire.",
+          "new": "{name} accepte finalement de travailler avec vous. Avant de vous laisser partir, le dealer reprend : « Attends. Si une fiole pose problème, tu m'en parles avant que quelqu'un vienne me faire une scène devant tout le monde. » Vous acceptez d'entendre les plaintes. « Je ne te demande pas de me protéger de tout. Juste de ne pas me laisser le découvrir en dernier. » L'accord est conclu ; la confiance viendra peut-être.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "{name} agrees to work with you. 'All right. But if a batch is bad, tell me yourself. I don't want to find out when someone collapses.' There is an agreement now. Trust will take longer.",
+          "new": "{name} finally agrees to work with you. Before you leave, the dealer adds: 'Wait. If a vial causes trouble, you tell me before someone makes a scene in front of my customers.' You agree to hear complaints. 'I'm not asking you to protect me from everything. Just don't leave me to find out last.' The deal is made; trust may take longer.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "{name} acepta trabajar contigo. «De acuerdo. Pero si un lote sale malo, vienes a decírmelo tú. No quiero enterarme cuando alguien se desplome.» Hay acuerdo; la confianza llevará más tiempo.",
+          "new": "{name} acaba aceptando trabajar contigo. Antes de que te vayas, añade: «Espera. Si un frasco da problemas, dímelo antes de que alguien monte un escándalo delante de mis clientes». Aceptas escuchar las quejas. «No te pido que me protejas de todo. Solo que no sea el último en enterarme». Hay acuerdo; la confianza puede tardar.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "{name} beleegyezik az együttműködésbe. – Rendben. De ha rossz egy adag, te szólsz nekem. Ne akkor tudjam meg, amikor valaki összeesik. Az egyezség megszületett; a bizalomhoz több idő kell.",
+          "new": "{name} végül beleegyezik az együttműködésbe. Mielőtt elmennél, megszólal: «Várj. Ha gond van egy fiolával, nekem szólj, mielőtt valaki botrányt csinál a vevőim előtt.» Megígéred, hogy meghallgatod a panaszokat. «Nem kell mindentől megvédened. Csak ne én tudjam meg utoljára.» Az egyezség létrejött, a bizalomhoz több idő kell.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.reported",
+      "languages": {
+        "fr": {
+          "old": "Le lieutenant vous laisse terminer, puis reprend un détail de votre rapport. « Tu en es sûr ? » Vous répondez. Il inscrit votre version dans la marge du registre, sans dire s'il vous croit.",
+          "new": "Le lieutenant vous laisse terminer votre rapport. Puis il revient sur un détail. « Là, tu étais sur place, ou tu répètes ce qu'on t'a dit ? » Vous lui expliquez ce que vous avez constaté vous-même. « D'accord. C'est ce que je vais écrire. » Il enregistre votre version, sans faire semblant de connaître ce qui s'est passé hors de votre présence.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "The lieutenant lets you finish, then repeats one detail from your report. 'You sure about that?' You answer. They write down your account in the margin without saying whether they believe you.",
+          "new": "The lieutenant lets you finish your report, then returns to a detail. 'Were you there for that, or are you repeating what somebody told you?' You explain what you saw yourself. 'All right. That's what I'll write down.' He records your account without pretending to know what happened out of your sight.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "El lugarteniente te deja terminar y repite un detalle del informe. «¿Estás seguro?» Respondes. Escribe tu versión en el margen del registro sin decir si te cree.",
+          "new": "El teniente te deja terminar el informe y luego vuelve a un detalle. «¿Eso lo viste tú o repites lo que te contaron?». Aclaras lo que comprobaste por tu cuenta. «Bien. Eso es lo que voy a escribir». Registra tu versión sin fingir que sabe lo ocurrido fuera de tu vista.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "A hadnagy végighallgat, aztán megismétli a jelentésed egyik részletét. – Biztos vagy benne? Válaszolsz. Beírja a változatodat a nyilvántartás margójára, de nem mondja meg, hisz-e neked.",
+          "new": "A hadnagy végighallgatja a jelentésedet, aztán visszatér egy részletre. «Ezt láttad, vagy mástól hallottad?» Elmondod, mit tapasztaltál magad. «Rendben. Ezt fogom leírni.» A te beszámolódat rögzíti, nem tesz úgy, mintha mindent tudna.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    },
+    {
+      "key": "underworld082.abandoned",
+      "languages": {
+        "fr": {
+          "old": "Vous rendez au lieutenant la mission inachevée. Il lit le nom du contact, puis pose le papier à plat. « Je ne te demande pas d'aimer ce travail. Je te demande de me prévenir quand tu ne le fais pas. » La branche de la rue garde la trace de votre abandon.",
+          "new": "Vous rendez la mission inachevée. Le lieutenant lit encore une fois la fiche. « Tu pouvais me le dire avant que je te demande où on en était. » Vous lui expliquez ce qui s'est passé. Il attend que vous ayez fini. « Bon. Je vais chercher quelqu'un d'autre. La prochaine fois, préviens-moi plus tôt. » Il reprend la fiche. L'abandon reste consigné.",
+          "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js"
+        },
+        "en": {
+          "old": "You return the unfinished assignment to the lieutenant. He reads the contact's name, then lays the paper flat. 'I'm not asking you to like the work. I'm asking you to tell me when you won't do it.' The street branch records your withdrawal.",
+          "new": "You hand back the unfinished assignment. The lieutenant reads the sheet once more. 'You could have told me before I came asking how it was going.' You explain. He waits for you to finish. 'Right. I'll find someone else. Next time, tell me sooner.' He takes the sheet back. The withdrawal stays on record.",
+          "file": "javascript/81-lower-district/62-underworld-copy-en-082.js"
+        },
+        "es": {
+          "old": "Devuelves al teniente la misión sin terminar. Lee el nombre del contacto y deja el papel sobre la mesa. «No te pido que te guste este trabajo. Te pido que me avises cuando no pienses hacerlo». La rama de la calle deja constancia de tu abandono.",
+          "new": "Devuelves la misión sin terminar. El teniente relee la ficha. «Podrías haber avisado antes de que yo viniera a preguntar». Le explicas lo ocurrido y te deja terminar. «Bien. Buscaré a otra persona. La próxima vez, avísame antes». Recupera la ficha. El abandono queda registrado.",
+          "file": "javascript/81-lower-district/62-underworld-copy-es-082.js"
+        },
+        "hu": {
+          "old": "Visszaadod a hadnagynak a befejezetlen megbízást. Elolvassa a kapcsolat nevét, majd kisimítja a papírt. „Nem azt kérem, hogy szeresd ezt a munkát. Azt kérem, hogy szólj, ha nem végzed el.” Az utcai ág feljegyzi a visszalépésedet.",
+          "new": "Visszaadod a befejezetlen megbízást. A hadnagy még egyszer elolvassa a lapot. «Szólhattál volna, mielőtt én kérdezek rá.» Elmondod, mi történt. Végighallgat. «Jó. Mást keresek. Legközelebb szólj hamarabb.» Visszaveszi a lapot. A visszalépés megmarad a nyilvántartásban.",
+          "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js"
+        }
+      }
+    }
+  ]
+}

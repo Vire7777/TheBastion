@@ -1,0 +1,3 @@
+# QA v0.3.62
+
+Se reporter à RELEASE-v0.3.62.md et au ZIP QA. Les preuves sont les journaux de la version finale, le JSON des traductions, le JSON des parcours Chromium et les captures. Le script `tests/regressions/expedition-narrative-362.mjs` permet de reproduire les tests autonomes. La suite intégrale 2 921 tests n'est pas certifiée sur cette version. Les 96 tests PASS du lot élargi interrompu ne constituent pas une validation complète. Les captures Chromium utilisent un environnement à stockage émulé, et les ressources hors paysages de convoi peuvent être des substitutions. Aucun nouveau contenu narratif officiel ne remplace encore l'ancien système de missions.

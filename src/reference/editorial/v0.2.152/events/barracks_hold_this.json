@@ -1,0 +1,123 @@
+{
+  "sequence": 13,
+  "id": "barracks_hold_this",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "barracks.daily.package.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.package.result.accepted",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.package.result.warning",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.package.result.evasive",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.package.result.refused",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 3,
+  "localized_changes": 12,
+  "notes": "5 blocs relus ; ouverture et acceptation déjà concrètes conservées. Trois refus/retraits rendus plus directs. La demande de deux minutes reste la promesse du personnage, pas une garantie de durée. Poser des questions n'ouvre pas le fil de garde du paquet, conformément au moteur ; aucun contenu révélé à tort.",
+  "entries": {
+    "barracks.daily.package.result.warning": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Quelque chose cloche : la réponse, le poids du paquet, la façon dont {name} surveille la caserne du coin de l'œil. Vous refusez avant que ça devienne votre problème.",
+        "after": "À votre première question, {name} serre davantage le paquet. À la deuxième, son attention repart vers la caserne. Vous retirez les mains. « Non. Trouve quelqu'un d'autre. »"
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Something's off: the answer, the weight of the bundle, the way {name} keeps an eye on the barracks. You say no before it becomes your problem.",
+        "after": "At your first question, {name} grips the parcel tighter. At the second, their attention goes back to the barracks. You pull your hands away. \"No. Find someone else.\""
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Algo no cuadra: la respuesta, el peso del paquete, cómo {name} vigila el cuartel de reojo. Te niegas antes de que se convierta en tu problema.",
+        "after": "A la primera pregunta, {name} aprieta más el paquete. A la segunda, su atención vuelve al cuartel. Apartas las manos. «No. Busca a otra persona.»"
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Valami nem stimmel: a válasz, a csomag súlya, ahogy {name} a szeme sarkából a laktanyát figyeli. Nemet mondasz, mielőtt a te gondod lenne.",
+        "after": "Az első kérdésedre {name} szorosabban fogja a csomagot. A másodiknál már megint a laktanyát figyeli. Elhúzod a kezed. „Nem. Keress mást.”"
+      }
+    },
+    "barracks.daily.package.result.evasive": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "{name} répond sans répondre. \"Un truc à moi.\" Vous ne lâchez pas son regard ; le paquet repart d'où il venait.",
+        "after": "« Qu'est-ce qu'il y a dedans ? » La réponse de {name} tient en quatre mots : « Un truc à moi. » Vous n'avancez pas les mains. Le paquet finit par repartir sous son bras."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "{name} answers without answering. \"Something of mine.\" You hold their gaze, and the bundle goes back where it came from.",
+        "after": "\"What's in it?\" The answer from {name} is brief: \"Something of mine.\" You do not reach for it. Eventually, the parcel goes back under their arm."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "{name} responde sin responder. \"Una cosa mía.\" No le apartas la mirada, y el paquete vuelve por donde ha venido.",
+        "after": "«¿Qué hay dentro?» La respuesta de {name} es breve: «Una cosa mía.» No extiendes las manos. Al final, el paquete vuelve bajo su brazo."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "{name} úgy felel, hogy közben semmit sem mond. \"Az enyém.\" Nem engeded el a tekintetét, a csomag pedig visszamegy oda, ahonnan jött.",
+        "after": "„Mi van benne?” Erre {name} csak ennyit mond: „Az én holmim.” Nem nyúlsz érte. A csomag végül visszakerül a hóna alá."
+      }
+    },
+    "barracks.daily.package.result.refused": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous gardez les mains pour vous. {name} fait la moue, puis cherche quelqu'un d'autre ou se fond simplement dans la foule.",
+        "after": "Vous refusez de prendre le paquet. « Mais c'est juste... » Vous avez déjà fait un pas de côté. Derrière vous, {name} essaie d'arrêter une autre personne."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You keep your hands to yourself. {name} pulls a face, then looks for someone else or simply melts into the crowd.",
+        "after": "You refuse the parcel. \"But it's only...\" You have already stepped aside. Behind you, {name} tries to stop someone else."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "No mueves las manos. {name} tuerce el gesto y luego busca a otra persona o simplemente se pierde entre la gente.",
+        "after": "Te niegas a coger el paquete. «Pero si solo...» Ya has dado un paso a un lado. A tu espalda, {name} intenta parar a otra persona."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Nem nyúlsz érte. {name} elhúzza a száját, aztán keres valaki mást, vagy egyszerűen beleolvad a tömegbe.",
+        "after": "Nem veszed át a csomagot. „De hát csak...” Te már félre is léptél. Mögötted {name} mást próbál megállítani."
+      }
+    }
+  }
+}

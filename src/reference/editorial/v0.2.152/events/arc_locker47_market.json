@@ -1,0 +1,164 @@
+{
+  "sequence": 3,
+  "id": "arc_locker47_market",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "arc.locker47.market.lead",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.market.result.share_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.market.result.share_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.market.result.blackmail_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.market.result.blackmail_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.market.result.denounced",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.market.result.ignored",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 20,
+  "notes": "7 blocs relus. Introduction et refus de partage conservés. Les cinq autres résultats passent de commentaires sur l'argent sale ou l'amitié à des échanges et réactions observables. Les montants variables, les relations et les conséquences de réputation restent conformes au code.",
+  "entries": {
+    "arc.locker47.market.result.share_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous rappelez à {vendor} qu'un objet volé ne devient pas propre en arrivant sur un étal. Après une négociation courte et sale, {amount} jetons passent dans votre main. Votre part, enfin.",
+        "after": "Vous posez le doigt sur un manche ébréché. « Celui-là, je sais d'où il vient. On parle de ma part ? » Le sourire de {vendor} disparaît. Vous discutez à voix basse jusqu'à ce que {amount} jetons glissent sous votre main. « Ça va, maintenant ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You remind {vendor} that stolen goods don't come clean just by landing on a stall. After a short, ugly haggle, {amount} tokens pass into your hand. Your share, at last.",
+        "after": "You tap a chipped handle. \"I know where that came from. Shall we talk about my share?\" The smile leaves {vendor}'s face. You haggle in low voices until {amount} tokens slide under your hand. \"Happy now?\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Le recuerdas a {vendor} que un objeto robado no queda limpio por llegar a un puesto. Tras un regateo corto y sucio, {amount} fichas pasan a tu mano. Tu parte, por fin.",
+        "after": "Pones un dedo sobre un mango mellado. «Sé de dónde ha salido este. ¿Hablamos de mi parte?» A {vendor} se le borra la sonrisa. Regateáis en voz baja hasta que {amount} fichas se deslizan bajo tu mano. «¿Ya está?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Emlékezteted {vendor} arra, hogy a lopott áru nem lesz tiszta attól, hogy standra kerül. Rövid és mocskos alku után {amount} zseton kerül a kezedbe. Végre megvan a részed.",
+        "after": "Ráböksz egy csorba nyélre. „Erről tudom, honnan van. Beszéljünk a részemről?” Erre {vendor} arcáról eltűnik a mosoly. Halkan alkudoztok, míg végül {amount} zseton csúszik a kezed alá. „Most már jó?”"
+      }
+    },
+    "arc.locker47.market.result.blackmail_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous énumérez les noms, le casier, les objets. {vendor} pose {amount} jetons sans vous laisser finir. « Prends. Et baisse d'un ton. » Vous obtenez l'argent, pas une amitié.",
+        "after": "Vous commencez à énumérer les objets du casier. Au deuxième, {vendor} jette un coup d'œil aux étals voisins. Au troisième, {amount} jetons sont devant vous. « Prends. Et baisse d'un ton. » Vous les ramassez sous son regard fixe."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You list the names, the locker, the objects. {vendor} sets down {amount} tokens before you finish. \"Take them. And keep your voice down.\" You get the money, not a friend.",
+        "after": "You start listing the things from the locker. At the second item, {vendor} glances at the neighbouring stalls. By the third, {amount} tokens are in front of you. \"Take them. And keep your voice down.\" You pick them up under that steady stare."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Enumeras los nombres, la taquilla, los objetos. {vendor} deja {amount} fichas sin permitirte acabar. «Toma. Y baja la voz.» Consigues el dinero, no una amistad.",
+        "after": "Empiezas a enumerar los objetos de la taquilla. Al segundo, {vendor} mira los puestos vecinos. Al tercero, hay {amount} fichas delante de ti. «Toma. Y baja la voz.» Las recoges sin que deje de mirarte."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Felsorolod a neveket, a szekrényt, a tárgyakat. {vendor} még be sem fejezted, már letesz {amount} zsetont. „Vidd. És halkabban.” Pénzt szereztél, barátot nem.",
+        "after": "Sorolni kezded a szekrényben talált holmikat. A másodiknál {vendor} a szomszédos standokra pillant. A harmadiknál már {amount} zseton fekszik előtted. „Vidd. És halkabban.” Összeszeded a pénzt; a kereskedő végig téged néz."
+      }
+    },
+    "arc.locker47.market.result.blackmail_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "La menace est trop forte ou trop faible. {vendor} ameute les voisins avant que vous puissiez rattraper le coup. « Vous entendez ça ? Ça trempe dans le vol, et ça vient racketter un honnête marchand ! » D'ici ce soir, tout le Marché aura sa version de l'histoire, avec votre nom dedans.",
+        "after": "Vous n'avez pas fini votre menace que {vendor} hausse la voix. « Vous entendez ? Ça participe au vol, et maintenant ça vient me réclamer de l'argent ! » Aux étals voisins, les conversations s'arrêtent. Quelqu'un demande votre nom ; la réponse part avant que vous puissiez ouvrir la bouche."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "The threat is too loud or too weak. {vendor} rallies the neighbours before you can recover. \"You hearing this? Mixed up in the theft, and now trying to shake down an honest trader!\" By tonight, the whole Market will have its version of the story, with your name in it.",
+        "after": "Before you finish the threat, {vendor} raises their voice. \"You hear that? Helps with the theft, then comes here demanding money from me!\" Conversations stop at the nearby stalls. Someone asks your name; the answer comes before you can open your mouth."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "La amenaza es demasiado fuerte o demasiado débil. {vendor} llama a los vecinos antes de que puedas arreglarlo. «¿Lo estáis oyendo? ¡Tiene las manos sucias del robo y encima viene a extorsionar a un comerciante honrado!» Antes de esta noche, todo el Mercado tendrá su versión de la historia, con tu nombre dentro.",
+        "after": "No has terminado la amenaza cuando {vendor} alza la voz. «¿Lo oís? ¡Participa en el robo y ahora viene a exigirme dinero!» Las conversaciones se apagan en los puestos vecinos. Alguien pregunta tu nombre; la respuesta llega antes de que puedas abrir la boca."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "A fenyegetés túl hangos vagy túl gyenge. {vendor} összecsődíti a szomszédokat, mielőtt helyrehozhatnád. „Halljátok ezt? Benne van a lopásban, és még engem, egy becsületes kereskedőt akar megzsarolni!” Estére az egész piacnak meglesz a maga változata a történetről, benne a neveddel.",
+        "after": "Még be sem fejezted a fenyegetést, amikor {vendor} felemeli a hangját. „Halljátok? Segít a lopásban, aztán idejön tőlem pénzt követelni!” A szomszédos standoknál elhallgatnak a beszélgetések. Valaki a nevedet kérdezi; még meg sem szólaltál, már megkapja a választ."
+      }
+    },
+    "arc.locker47.market.result.denounced": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous montrez les objets volés et racontez par quel chemin ils sont arrivés là. Autour de l'étal, les mains se retirent des outils. Quelque part dans le Bastion, la personne qui a ouvert le casier 47 apprendra vite que vous avez aidé d'une main et dénoncé de l'autre.",
+        "after": "Vous montrez les marques sur les outils et racontez l'ouverture du casier 47. Un acheteur repose aussitôt ce qu'il tenait. « Attends. Dis ça plus fort. » Vous recommencez. Cette fois, même les gens de l'étal voisin écoutent."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You point out the stolen goods and tell how they got here. Around the stall, hands pull back from the tools. Somewhere in the Bastion, whoever opened locker 47 will soon learn that you helped with one hand and informed with the other.",
+        "after": "You point out the marks on the tools and explain how locker 47 was opened. A buyer immediately puts down what they were holding. \"Wait. Say that louder.\" You repeat it. This time, even the people at the next stall are listening."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Señalas los objetos robados y cuentas por qué camino han llegado hasta aquí. Alrededor del puesto, las manos se apartan de las herramientas. En algún lugar del Bastion, quien abrió la taquilla 47 no tardará en saber que ayudaste con una mano y denunciaste con la otra.",
+        "after": "Señalas las marcas de las herramientas y cuentas cómo se abrió la taquilla 47. Alguien que estaba comprando suelta lo que tenía en la mano. «Espera. Dilo más alto.» Lo repites. Esta vez escucha hasta la gente del puesto de al lado."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Rámutatsz a lopott holmira, és elmondod, milyen úton került ide. A stand körül a kezek elhúzódnak a szerszámoktól. Valahol a Bastionban a 47-es szekrényt feltörő ember hamarosan megtudja, hogy az egyik kezeddel segítettél, a másikkal feljelentettél.",
+        "after": "Rámutatsz a szerszámok jelzéseire, és elmondod, hogyan nyílt ki a 47-es szekrény. Az egyik vevő rögtön leteszi, amit a kezében tartott. „Várj. Mondd hangosabban.” Elismétled. Most már a szomszédos standnál is figyelnek."
+      }
+    },
+    "arc.locker47.market.result.ignored": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous détournez les yeux. Les outils restent en vente, à un prix bien propre pour une marchandise aussi sale. Pour l'instant, votre rôle dans l'affaire du casier 47 reste enterré.",
+        "after": "Vous retournez l'outil comme si vous en regardiez le prix, puis le reposez. « Rien pour moi, merci. » Derrière vous, quelqu'un commence à marchander. Vous ne vous retournez pas."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You look away. The tools stay on sale, at a very clean price for such dirty goods. For now, your part in the locker 47 business stays buried.",
+        "after": "You turn the tool over as if checking the price, then put it down. \"Nothing for me, thanks.\" Someone starts haggling behind you. You do not turn around."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Apartas la mirada. Las herramientas siguen a la venta, a un precio muy limpio para una mercancía tan sucia. Por ahora, tu papel en el asunto de la taquilla 47 sigue enterrado.",
+        "after": "Giras la herramienta como si estuvieras mirando el precio y la dejas en su sitio. «No me interesa, gracias.» A tu espalda, alguien empieza a regatear. No te vuelves."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Elfordítod a tekinteted. A szerszámok továbbra is eladók, egészen tiszta áron, ilyen piszkos áruhoz képest. Egyelőre a szereped a 47-es szekrény ügyében el van temetve.",
+        "after": "Megfordítod a szerszámot, mintha az árát néznéd, aztán leteszed. „Most nem kérek semmit, köszönöm.” Mögötted valaki alkudozni kezd. Nem fordulsz vissza."
+      }
+    }
+  }
+}

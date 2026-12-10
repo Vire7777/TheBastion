@@ -1,0 +1,92 @@
+{
+  "sequence": 27,
+  "id": "drug_infirmary_leak",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.event.drug_infirmary_leak.result.ask",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_infirmary_leak.result.ignore",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_infirmary_leak.result.report",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_infirmary_leak.scene",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 2,
+  "localized_changes": 8,
+  "notes": "Quatre clés narratives relues en quatre langues ; choix, découverte du réseau et signalement vérifiés. Scène et refus d’intervenir conservés. Ask garde la proposition déjà présente avec une hésitation naturelle, sans calque de visage qui se ferme en EN/HU. Report montre le recomptage sans garantir une connaissance future ou une enquête. Aucun paiement, sanction ou nouveau rendez-vous enregistré.",
+  "entries": {
+    "drugs.event.drug_infirmary_leak.result.ask": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Le visage de {name} se ferme, puis se détend un peu : c'est une question, pas une accusation. « Certaines doses partent là où le registre ne les suit pas. Si tu en as besoin, viens me voir après le service. »",
+        "after": "{name} hésite, puis répond à mi-voix. « Certaines doses ne passent pas par le registre. Si tu en as besoin, viens me voir après le service. »"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "{name}'s face shuts, then eases a little: it's a question, not an accusation. “Some doses go where the register doesn't follow. If you need one, come and see me after my shift.”",
+        "after": "{name} hesitates, then answers quietly. \"Some doses never go in the register. If you need one, come and see me after my shift.\""
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "El rostro de {name} se cierra y luego se relaja un poco: es una pregunta, no una acusación. «Algunas dosis se van adonde el registro no las sigue. Si necesitas una, ven a verme después del turno.»",
+        "after": "{name} vacila y luego responde en voz baja. «Algunas dosis no pasan por el registro. Si necesitas una, ven a verme después del turno.»"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "{name} arca bezárul, aztán kicsit megenyhül: ez kérdés, nem vád. „Van, ami oda kerül, ahová a nyilvántartás nem követi. Ha kell egy adag, keress meg a műszak után.”",
+        "after": "{name} habozik, aztán halkan válaszol. „Néhány adag nem kerül be a nyilvántartásba. Ha kell egy, keress meg a műszak után.”"
+      }
+    },
+    "drugs.event.drug_infirmary_leak.result.report": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "On note votre signalement, on recompte la caisse. Personne ne parle d'enquête. Mais ceux qui font sortir ces doses sauront vite qu'on les a vus.",
+        "after": "On note votre signalement, puis on recompte les fioles. Le comptage s’arrête un instant ; on vérifie le fond de la caisse."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Your report is noted and the crate is counted again. Nobody mentions an investigation. But whoever's been slipping those doses out will soon know they were seen.",
+        "after": "Your report is written down, then the vials are counted again. The counting pauses; someone checks the bottom of the crate."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Anotan tu denuncia y vuelven a contar la caja. Nadie habla de investigar. Pero quienes sacan esas dosis sabrán pronto que alguien los ha visto.",
+        "after": "Anotan lo que has visto y vuelven a contar los frascos. El recuento se interrumpe un momento; revisan el fondo de la caja."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Felírják a jelentésedet, újra megszámolják a ládát. Vizsgálatról senki sem beszél. De akik kicsempészik ezeket az adagokat, hamar megtudják, hogy látták őket.",
+        "after": "Felírják, amit láttál, majd újraszámolják a fiolákat. Egy pillanatra megáll a számolás; megnézik a láda alját."
+      }
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "sequence": 2,
+  "id": "arc_locker47",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "arc.locker47.lead",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.result.help_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.result.help_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.result.cut_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.result.cut_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.result.question_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.result.question_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.result.reported",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.result.silent",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 6,
+  "localized_changes": 24,
+  "notes": "9 blocs narratifs relus. Introduction, échec d'ouverture et questions infructueuses conservés : ces scènes sont déjà concrètes et naturelles. Six résultats repris pour supprimer les conclusions explicatives et rendre les échanges plus immédiats. Le paiement, le butin, la dénonciation et les conditions des deux suites restent inchangés. Aucun texte des événements market/owner touché.",
+  "entries": {
+    "arc.locker47.result.help_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "La serrure cède enfin. Outils, tickets de ration, petites pièces : {name} prend tout ce qui se revend et tasse le sac contre sa poitrine. Vous surveillez l'allée. Pour le partage, rien n'a encore été dit.",
+        "after": "La serrure cède. « Surveille l'allée. » Pendant que vous faites le guet, {name} remplit un sac : outils, tickets de ration, petites pièces. Vous regardez le sac. « Quoi ? Faut pas rester là. » Rien pour vous, pour l'instant."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "The lock finally gives. Tools, ration tickets, small parts: {name} takes anything saleable and clutches the bag to their chest. You watch the aisle. Nobody has said anything about sharing yet.",
+        "after": "The lock gives. \"Watch the aisle.\" While you keep lookout, {name} fills a bag with tools, ration tickets and small parts. You look at the bag. \"What? We can't stay here.\" Nothing for you, so far."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "La cerradura cede al fin. Herramientas, vales de ración, piezas pequeñas: {name} mete en el saco todo lo que se pueda vender y lo aprieta contra el pecho. Vigilas el pasillo. Del reparto no se ha hablado.",
+        "after": "La cerradura cede. «Vigila el pasillo.» Mientras vigilas, {name} llena un saco de herramientas, vales de ración y piezas pequeñas. Miras el saco. «¿Qué? No podemos quedarnos aquí.» De momento, nada para ti."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Végre enged a zár. Szerszámok, élelmiszerjegyek, apró alkatrészek: {name} mindent bezsákol, amit el lehet adni, majd magához szorítja a zsákot. Te a folyosót figyeled. Az osztozkodásról még nem esett szó.",
+        "after": "Enged a zár. „Figyeld a folyosót.” Amíg őrt állsz, {name} szerszámokat, élelmiszerjegyeket és apró alkatrészeket töm egy zsákba. Ránézel a zsákra. „Mi van? Nem maradhatunk itt.” Neked egyelőre semmi."
+      }
+    },
+    "arc.locker47.result.cut_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} compte {amount} jetons dans votre main. « Maintenant, aide-moi. » Vous ouvrez le casier ensemble et le contenu finit dans un sac. Au moins, vous avez les jetons en poche.",
+        "after": "Vous tendez la main avant de toucher à la serrure. Un soupir, puis {name} y compte {amount} jetons. « Bon. Maintenant, aide-moi. » Vous rangez l'argent et prenez l'outil. À deux, vous ouvrez le casier ; le contenu disparaît dans un sac."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} counts {amount} tokens into your hand. \"Now help me.\" Together you open the locker and its contents go into a bag. At least the tokens are already in your pocket.",
+        "after": "You hold out your hand before touching the lock. With a sigh, {name} counts {amount} tokens into it. \"Right. Now help me.\" You pocket the money and take the tool. Together you get the locker open; its contents disappear into a bag."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} cuenta {amount} fichas en tu mano. «Ahora ayúdame.» Abrís la taquilla entre los dos y el contenido acaba en un saco. Al menos, las fichas ya están en tu bolsillo.",
+        "after": "Tiendes la mano antes de tocar la cerradura. Tras un suspiro, {name} cuenta {amount} fichas sobre tu palma. «Bueno. Ahora ayúdame.» Guardas el dinero y coges la herramienta. Con tu ayuda, la taquilla se abre y su contenido desaparece en un saco."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} {amount} zsetont számol a tenyeredbe. „Most már segíts.” Együtt nyitjátok ki a szekrényt, a tartalma zsákba kerül. A zsetonok legalább már a zsebedben vannak.",
+        "after": "Mielőtt a zárhoz nyúlnál, kinyújtod a tenyered. Egy sóhaj, aztán {name} {amount} zsetont számol bele. „Jó. Most már segíts.” Zsebre teszed a pénzt, és átveszed a szerszámot. Ketten kinyitjátok a szekrényt; a tartalma eltűnik egy zsákban."
+      }
+    },
+    "arc.locker47.result.cut_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "« Pour ce prix-là, je préfère encore perdre ma clé. » {name} range l'outil et attend que vous partiez. L'offre est retirée.",
+        "after": "« Pour ce prix-là, je préfère encore perdre ma clé. » L'outil disparaît dans une poche. Vous attendez ; {name} aussi, les bras croisés devant le casier. Il faudra partir avant que quoi que ce soit reprenne."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "\"At that price, I'd rather lose my key.\" {name} pockets the tool and waits for you to leave. The offer is off.",
+        "after": "\"At that price, I'd rather lose my key.\" The tool disappears into a pocket. You wait; so does {name}, arms folded in front of the locker. Nothing else is happening until you leave."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "«Por ese precio, prefiero perder la llave.» {name} guarda la herramienta y espera a que te vayas. Retira la oferta.",
+        "after": "«Por ese precio, prefiero perder la llave.» La herramienta desaparece en un bolsillo. Esperas; {name} también, con los brazos cruzados delante de la taquilla. No va a pasar nada más hasta que te vayas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "„Ennyiért inkább elveszítem a kulcsomat.” {name} elteszi a szerszámot, és várja, hogy elmenj. Visszavonta az ajánlatot.",
+        "after": "„Ennyiért inkább elveszítem a kulcsomat.” A szerszám eltűnik egy zsebben. Vársz; {name} is vár, karba tett kézzel a szekrény előtt. Amíg el nem mész, itt semmi sem fog történni."
+      }
+    },
+    "arc.locker47.result.question_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "« Il me l'a prêté. Enfin, pas encore, mais... » Deux questions suffisent. {name} n'a jamais eu la clé ; le casier appartient à un autre ouvrier. Vous ne prenez pas part au vol.",
+        "after": "« On me l'a prêté. Enfin, on devait... » Vous demandez depuis quand. Puis pourquoi ce numéro-là. Le silence dure. {name} finit par baisser les yeux vers l'outil. Ce n'est pas sa clé qui manque. Vous reculez du casier."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "\"They lent it to me. Well, not yet, but...\" Two questions are enough. {name} never had the key; the locker belongs to another worker. You take no part in the theft.",
+        "after": "\"It was lent to me. Well, it was going to be...\" You ask since when. Then why this number. The silence drags on. At last, {name} looks down at the tool. There was never a missing key. You step away from the locker."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "«Me la han prestado. Bueno, todavía no, pero...» Bastan dos preguntas. {name} nunca tuvo la llave; la taquilla pertenece a otra persona del taller. No participas en el robo.",
+        "after": "«Me la han prestado. Bueno, iban a...» Preguntas desde cuándo. Luego, por qué ese número. El silencio se alarga. Al final, {name} baja la vista hacia la herramienta. Nunca hubo una llave perdida. Te apartas de la taquilla."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "„Kölcsönadta. Vagyis még nem, de...” Két kérdés elég. {name} kezében sosem volt a kulcs; a szekrény egy másik dolgozóé. Nem veszel részt a lopásban.",
+        "after": "„Kölcsönkaptam. Vagyis majd kölcsönkapom...” Megkérdezed, mióta. Aztán hogy miért pont ez a szám. Elhúzódik a csend. Végül {name} a szerszámra néz. Nem elveszett kulcsról van szó. Ellépsz a szekrénytől."
+      }
+    },
+    "arc.locker47.result.reported": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous signalez la serrure forcée, et tout s'arrête avant que le casier cède. {name} part entre deux gardes, direction l'interrogatoire, et vous fixe au passage d'un regard calme : celui de quelqu'un qui retient un visage.",
+        "after": "Vous appelez les gardes avant que la serrure cède. « Pose ça. Les mains où je les vois. » Deux gardes emmènent {name} pour l'interroger. Au passage, son regard s'arrête sur vous. Vous attendez une insulte ; rien ne vient."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You report the forced lock, and it all stops before the locker gives. {name} is marched off between two guards for questioning, and gives you a calm look on the way past: the look of someone memorising a face.",
+        "after": "You call the guards before the lock gives. \"Put that down. Hands where I can see them.\" Two guards take {name} away for questioning. That gaze settles on you as they pass. You wait for an insult; none comes."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Denuncias la cerradura forzada y todo se detiene antes de que la taquilla ceda. {name} se marcha entre dos guardias camino del interrogatorio y, al pasar, te dedica una mirada tranquila: la de alguien que se está quedando con una cara.",
+        "after": "Llamas a los guardias antes de que ceda la cerradura. «Suelta eso. Las manos donde pueda verlas.» Dos guardias se llevan a {name} para un interrogatorio. Al pasar, su mirada se detiene en ti. Esperas un insulto; no llega."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Jelented a felfeszített zárat, és minden leáll, mielőtt a szekrény engedne. {name} két őr között indul a kihallgatásra, és elmenőben nyugodtan rád néz: úgy, ahogy valaki egy arcot jegyez meg.",
+        "after": "Szólsz az őröknek, mielőtt engedne a zár. „Tedd le. A kezedet hadd lássam.” Két őr kíséri el a tolvajt; {name} elhaladtában rád néz. Várod, hogy szitkozódni kezdjen, de nem szól egy szót sem."
+      }
+    },
+    "arc.locker47.result.silent": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous continuez votre chemin. Derrière vous, le métal touche de nouveau le métal. Ce qui arrivera au casier 47 arrivera sans vos mains dessus.",
+        "after": "Vous reprenez votre chemin. Le grincement s'arrête le temps de vous laisser passer, puis recommence. Vous tournez au bout de l'allée sans regarder derrière vous."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You keep walking. Behind you, metal touches metal again. Whatever happens to locker 47 will happen without your hands on it.",
+        "after": "You keep walking. The scraping stops while you pass, then starts again. You turn at the end of the aisle without looking back."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Sigues caminando. A tu espalda, el metal vuelve a tocar el metal. Lo que ocurra con la taquilla 47 ocurrirá sin tus manos sobre ella.",
+        "after": "Sigues caminando. El chirrido se detiene mientras pasas y luego vuelve a empezar. Giras al final del pasillo sin mirar atrás."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Továbbmész. Mögötted újra fém ér fémhez. Ami a 47-es szekrénnyel történik, abban a te kezed nem lesz benne.",
+        "after": "Továbbmész. A kaparás elhallgat, amíg elhaladsz, aztán újrakezdődik. A folyosó végén befordulsz, nem nézel hátra."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "Correction linguistique issue de la seconde relecture : The clause 'se llevan a {name} para interrogar' omits the object of interrogar and can read as taking this person to question someone else.",
+      "entries": {
+        "arc.locker47.result.reported": {
+          "fr": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "Vous appelez les gardes avant que la serrure cède. « Pose ça. Les mains où je les vois. » Deux gardes emmènent {name} pour l'interroger. Au passage, son regard s'arrête sur vous. Vous attendez une insulte ; rien ne vient.",
+            "after": "Vous appelez les gardes avant que la serrure cède. « Pose ça. Les mains où je les vois. » Deux gardes emmènent {name} pour l'interroger. Au passage, son regard s'arrête sur vous. Vous attendez une insulte ; rien ne vient."
+          },
+          "en": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "You call the guards before the lock gives. \"Put that down. Hands where I can see them.\" Two guards take {name} away for questioning. That gaze settles on you as they pass. You wait for an insult; none comes.",
+            "after": "You call the guards before the lock gives. \"Put that down. Hands where I can see them.\" Two guards take {name} away for questioning. That gaze settles on you as they pass. You wait for an insult; none comes."
+          },
+          "es": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "Llamas a los guardias antes de que ceda la cerradura. «Suelta eso. Las manos donde pueda verlas.» Dos guardias se llevan a {name} para interrogar. Al pasar, su mirada se detiene en ti. Esperas un insulto; no llega.",
+            "after": "Llamas a los guardias antes de que ceda la cerradura. «Suelta eso. Las manos donde pueda verlas.» Dos guardias se llevan a {name} para un interrogatorio. Al pasar, su mirada se detiene en ti. Esperas un insulto; no llega."
+          },
+          "hu": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "Szólsz az őröknek, mielőtt engedne a zár. „Tedd le. A kezedet hadd lássam.” Két őr kíséri el a tolvajt; {name} elhaladtában rád néz. Várod, hogy szitkozódni kezdjen, de nem szól egy szót sem.",
+            "after": "Szólsz az őröknek, mielőtt engedne a zár. „Tedd le. A kezedet hadd lássam.” Két őr kíséri el a tolvajt; {name} elhaladtában rád néz. Várod, hogy szitkozódni kezdjen, de nem szól egy szót sem."
+          }
+        }
+      }
+    }
+  ]
+}

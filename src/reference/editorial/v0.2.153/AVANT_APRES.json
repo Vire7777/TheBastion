@@ -1,0 +1,1439 @@
+{
+  "base_version": "0.2.152",
+  "target_version": "0.2.153",
+  "scope": "Targeted dramatic rewriting of two connected housing episodes, dead worker wage, and private dinner with its announcement outcome",
+  "changed_keys": 31,
+  "localized_changes": 124,
+  "entries": {
+    "long.condemned.lead": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Your guard duty takes you to the Lower District, to a building where one wall has turned pale, almost waxy. {owner}, who owns the place, wants it cleared. \"Mycelium. You can see it!\" {resident} doesn't budge from the doorstep. \"We can see it. We can also see the rent you'll charge once we're out.\" On the stairs behind, other tenants nod without a word.",
+        "after": "Your guard duty takes you into the Lower District. Above a doorway, the plaster has gone white and begun to crack. {owner}, the building's owner, points out the wall to the tenants gathered on the stairs.\n\n“You think I enjoy clearing a whole building? If it gets into the beams, you'll all come asking why I did nothing.”\n\n“We've asked you to fix these stairs for two years,” says a woman behind {resident}. “Two years. And suddenly you're worried about us?”\n\n“I want out,” a man calls from the landing. “My daughter's been coughing every night.”\n\n“She was coughing before the mycelium!”\n\n“So what? Am I supposed to wait until she coughs up white stuff? Until Rondes come through?”\n\n“Or Crocheuses,” someone says from higher up. “And once they get inside...”\n\nNobody finishes the sentence. {owner} lowers the pointing hand. {resident} looks back at the wall. Then everyone looks at you. You're on guard duty. They're waiting for your decision.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Votre service de garde vous mène dans les Bas Quartiers, devant un immeuble dont un mur a pris une teinte pâle, presque cireuse. {owner}, à qui appartient le bâtiment, veut le vider : « Du mycélium. Vous le voyez bien ! » {resident} ne bouge pas du seuil. « On le voit. On voit aussi le loyer que vous demanderez une fois qu'on sera dehors. » Dans l'escalier, d'autres locataires approuvent en silence.",
+        "after": "Votre service de garde vous mène dans les Bas Quartiers. Au-dessus d'une porte, le plâtre a blanchi et se fend par endroits. {owner}, propriétaire de l'immeuble, montre le mur aux habitants rassemblés dans l'escalier.\n\n« Vous croyez que ça m'amuse de vider un immeuble ? Si ça passe dans les poutres, vous viendrez tous me demander pourquoi je n'ai rien fait. »\n\n« Ça fait deux ans qu'on vous demande de réparer cet escalier », répond une femme derrière {resident}. « Deux ans. Et là, tout d'un coup, vous vous inquiétez pour nous ? »\n\n« Moi, je veux partir », lance un homme depuis le palier. « Ma fille tousse toutes les nuits. »\n\n« Elle toussait déjà avant le mycélium ! »\n\n« Et alors ? Je vais attendre qu'elle crache blanc pour te faire plaisir ? Ou que des Rondes surgissent ? »\n\n« À moins que ce soient des Crocheuses », dit quelqu'un plus haut. « Et une fois rentrées... »\n\nPersonne ne finit la phrase. {owner} a baissé la main ; {resident} regarde le mur. Puis les regards viennent vers vous. Vous êtes de garde. C'est à vous qu'on demande de trancher.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Tu servicio de guardia te lleva a los Bajos Barrios, ante un edificio con una pared que se ha vuelto pálida, casi cerosa. {owner}, a quien pertenece el inmueble, quiere desalojarlo. «Micelio. ¡Se ve perfectamente!» {resident} no se mueve del umbral. «Sí, se ve. Y también se ve el alquiler que cobrarás cuando nos eches.» En la escalera, otros inquilinos asienten en silencio.",
+        "after": "Tu guardia te lleva a los Barrios Bajos. Sobre una puerta, el yeso se ha vuelto blanco y empieza a agrietarse. {owner}, dueño del edificio, señala la pared ante los inquilinos reunidos en la escalera.\n\n«¿Creéis que me divierte vaciar un edificio? Si llega a las vigas, vendréis todos a preguntarme por qué no hice nada».\n\n«Llevamos dos años pidiéndote que arregles esta escalera», replica una mujer detrás de {resident}. «Dos años. ¿Y ahora de repente te preocupas por nosotros?»\n\n«Pues yo quiero irme», dice un hombre desde el descansillo. «Mi hija tose todas las noches».\n\n«¡Ya tosía antes del micelio!»\n\n«¿Y qué? ¿Espero a que escupa algo blanco? ¿A que aparezcan las Rondes?»\n\n«O las Crocheuses», añade alguien más arriba. «Y cuando entren...»\n\nNadie termina la frase. {owner} baja la mano. {resident} vuelve a mirar la pared. Entonces todas las miradas se vuelven hacia ti. Estás de guardia y esperan que decidas.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Őrszolgálatod az Alsó Negyedbe visz, egy házhoz, amelynek az egyik fala sápadt, szinte viaszos színt öltött. {owner}, a tulajdonos, ki akarja üríteni. „Micélium. Látja, nem?” {resident} nem mozdul a küszöbről. „Látjuk. Azt is látjuk, mennyi lakbért kérsz majd, ha kitettél minket.” A lépcsőn a többi lakó szótlanul bólogat.",
+        "after": "Őrszolgálat közben az Alsó Negyedbe érkezel. Az egyik ajtó fölött a vakolat kifehéredett és több helyen megrepedt. {owner}, az épület tulajdonosa a lépcsőn összegyűlt lakóknak mutatja a falat.\n\n„Azt hiszitek, örömömben ürítek ki egy egész házat? Ha átterjed a gerendákra, mind azt kérdezitek majd, miért nem tettem semmit.”\n\n„Két éve kérjük, hogy javítsd meg ezt a lépcsőt” – feleli egy nő {resident} mögül. „Két éve. Most meg hirtelen aggódsz értünk?”\n\n„Én menni akarok” – szól egy férfi a fordulóból. „A lányom minden éjjel köhög.”\n\n„Már a micélium előtt is köhögött!”\n\n„És akkor mi van? Várjam meg, míg fehér váladékot köhög fel? Vagy míg betörnek a Rondes-ek?”\n\n„Vagy a Crocheuses-ek” – teszi hozzá valaki fentről. „És ha egyszer bejutnak...”\n\nSenki sem fejezi be. {owner} leengedi a kezét. {resident} a falat nézi. Aztán mind feléd fordulnak. Te vagy szolgálatban. Tőled várják a döntést.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      }
+    },
+    "long.condemned.decision.informed": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "The mycelium has only taken one stretch of wall. With treatment, the building probably does not need emptying. “It has to be cleared,” {owner} insists, before returning to the rents after the repairs. {resident} points to the rest of the wall. “It’s one stretch. Why should we leave?”",
+        "after": "The filaments have taken hold in only one stretch of wall. For now, you see no reason to clear the entire building; treatment looks possible.\n\n“For now,” {owner} repeats. “Will you come back in the night if the floor gives way?”\n\n{resident} taps the sound plaster twice. “Then get it treated. Nobody here refused repairs.”\n\n“And where do we sleep while that's happening?” the father asks from the landing.\n\nThe woman on the stairs turns to him. “Leave if you want. But don't decide for the rest of our rooms.” No one agrees. The decision is yours.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Le mycélium n’a pris qu’un pan de mur. Avec un traitement, l’immeuble n’a sans doute pas besoin d’être vidé. « Il faut vider », insiste pourtant {owner}, avant de reparler des loyers après les travaux. {resident} montre le reste du mur. « C’est un seul pan. Pourquoi faudrait-il partir ? »",
+        "after": "Les filaments se sont logés dans un seul pan de mur ; vous ne voyez pas de raison de vider tout l'immeuble pour l'instant. Un traitement paraît possible.\n\n« Pour l'instant », répète {owner}. « C'est vous qui viendrez ici la nuit si le plancher lâche ? »\n\n{resident} frappe deux fois du doigt le plâtre encore sain. « Alors faites traiter. On n'a jamais refusé les travaux. »\n\n« Et pendant qu'on traite, on dort où ? » demande le père, depuis le palier.\n\nLa femme de l'escalier se retourne vers lui. « Tu peux partir si tu veux. Mais ne décide pas pour nos chambres. » Personne ne se met d'accord. La décision vous revient.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "El micelio solo ha tomado un tramo de pared. Con un tratamiento, seguramente no haga falta vaciar el edificio. «Hay que desalojarlo», insiste {owner}, antes de volver a hablar de los alquileres tras las obras. {resident} señala el resto de la pared. «Es solo un tramo. ¿Por qué tenemos que irnos?»",
+        "after": "Los filamentos solo han tomado un tramo de pared. Por ahora no ves motivo para vaciar todo el edificio; parece posible tratarlo.\n\n«Por ahora», repite {owner}. «¿Vendrás de noche si se hunde el suelo?»\n\n{resident} da dos golpecitos en el yeso intacto. «Pues que lo traten. Nunca nos negamos a las reparaciones».\n\n«¿Y dónde dormimos mientras tanto?», pregunta el padre desde el descansillo.\n\nLa mujer de la escalera se vuelve hacia él. «Vete si quieres. Pero no decidas por las habitaciones de todos». Nadie se pone de acuerdo. Te toca decidir.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "A micélium csak egy falszakaszt lepett be. Kezeléssel valószínűleg nem kell kiüríteni az egész házat. „Ki kell üríteni” – erősködik {owner}, majd megint a javítás utáni lakbérekről beszél. {resident} a fal többi részére mutat. „Ez csak egy szakasz. Miért kellene elmennünk?”",
+        "after": "A szálak egyetlen falszakaszt leptek el. Egyelőre semmi nem indokolja az egész ház kiürítését; a kezelés lehetségesnek tűnik.\n\n„Egyelőre” – ismétli {owner}. „És ha éjjel beszakad a padló, maga jön vissza?”\n\n{resident} kétszer megkocogtatja az ép vakolatot. „Akkor kezeljék le. Senki sem tiltakozott a javítás ellen.”\n\n„És addig hol alszunk?” – kérdezi az apa a fordulóból.\n\nA lépcsőn álló nő felé fordul. „Menj el, ha akarsz. De a mi szobánkról ne dönts helyettünk.” Senki sem jut dűlőre. Neked kell döntened.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      }
+    },
+    "long.condemned.decision.uncertain": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Your inspection is not enough to tell whether the wall will hold. “You’re going to let them sleep under it?” {owner} asks. {resident} answers at once. “Where are we supposed to sleep, then? In the street?” The guards wait for your decision.",
+        "after": "You scrape the edge of the stain. Plaster falls away in dust, but you cannot tell how far the filaments run behind the partition.\n\n“There,” says {owner}. “Even the guard can't promise it's safe.”\n\n“And the guard can't say it'll collapse, either,” {resident} replies. “Have you got another room for us?”\n\nAbove you, the father has already tucked a rolled blanket under one arm. His neighbour hasn't moved from her own doorway. Both wait for your answer.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Votre examen ne suffit pas à dire si le mur tiendra. « Vous allez les laisser dormir dessous ? » demande {owner}. {resident} répond aussitôt : « On va dormir où, alors ? Dans la rue ? » Les gardes attendent votre décision.",
+        "after": "Vous grattez le bord de la tache. Le plâtre vient en poussière, mais rien ne permet de savoir jusqu'où les filaments courent derrière la cloison.\n\n« Voilà », dit {owner}. « Même la garde ne peut pas vous dire que c'est sans danger. »\n\n« Et elle ne peut pas dire que ça va tomber non plus », réplique {resident}. « Vous avez une chambre à nous donner ? »\n\nAu-dessus de vous, le père a déjà roulé une couverture sous son bras. Sa voisine, elle, n'a pas quitté le seuil de son logement. Les deux attendent votre réponse.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Tu inspección no basta para saber si la pared aguantará. «¿Vas a dejar que duerman debajo?», pregunta {owner}. {resident} responde enseguida: «¿Y dónde vamos a dormir? ¿En la calle?» Los guardias esperan tu decisión.",
+        "after": "Rascan el borde de la mancha. El yeso cae hecho polvo, pero no puedes saber hasta dónde llegan los filamentos tras el tabique.\n\n«Ahí lo tenéis», dice {owner}. «Ni siquiera la guardia puede aseguraros que sea seguro».\n\n«Tampoco puede decir que vaya a caerse», replica {resident}. «¿Tienes otra habitación para nosotros?»\n\nMás arriba, el padre ya lleva una manta enrollada bajo el brazo. Su vecina no se ha movido del umbral. Ambos esperan tu respuesta.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "A vizsgálatod alapján nem tudod megmondani, kitart-e a fal. „Hagyja, hogy alatta aludjanak?” – kérdezi {owner}. {resident} rögtön válaszol. „Akkor hol aludjunk? Az utcán?” Az őrök a döntésedre várnak.",
+        "after": "Megkaparod a folt szélét. A vakolat porrá omlik, de nem derül ki, milyen messzire futnak a szálak a fal mögött.\n\n„Na tessék” – mondja {owner}. „Még az őrség sem tudja azt mondani, hogy biztonságos.”\n\n„De azt sem tudja, hogy összeomlik” – vág vissza {resident}. „Tudsz adni nekünk másik szobát?”\n\nFent az apa már egy feltekert takarót szorít a hóna alá. A szomszédja meg sem mozdult az ajtajából. Mindketten a válaszodat várják.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      }
+    },
+    "long.condemned.result.evicted": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "You enforce the eviction. Belongings come down the stairs, bundle after bundle. {resident} gathers them on the pavement. {owner} waits until the last sack is outside, then closes the door on the pale wall.",
+        "after": "The eviction begins. Sacks and chairs jam the staircase. The father of the coughing girl carries his blanket out first, but another tenant goes back for a key even after all the belongings are outside.\n\n{resident} sorts the bundles on the pavement. {owner} closes the door after the last sack. “I didn't want it to come to this,” {owner} says quietly. {resident} doesn't answer.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous faites appliquer l’expulsion. Les affaires descendent par l’escalier, paquet après paquet. {resident} les rassemble sur le trottoir. {owner} attend que le dernier sac soit dehors, puis referme la porte sur le mur pâle.",
+        "after": "Vous faites évacuer l'immeuble. Sacs et chaises s'entassent dans l'escalier. Le père de la fillette qui tousse emporte d'abord sa couverture ; une autre personne remonte chercher sa clé alors que toutes ses affaires sont déjà dehors.\n\n{resident} rassemble les paquets sur le trottoir. {owner} ferme la porte après le dernier sac. « Je ne voulais pas en arriver là », souffle {owner}. {resident} ne répond pas.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Haces cumplir el desalojo. Las pertenencias bajan por la escalera, bulto tras bulto. {resident} las reúne en la acera. {owner} espera a que salga el último saco y cierra la puerta, dejando dentro la pared pálida.",
+        "after": "Empieza el desalojo. Sacos y sillas atascan la escalera. El padre de la niña que tose sale primero con su manta, pero otro inquilino vuelve a buscar la llave incluso después de sacar todas sus cosas.\n\n{resident} ordena los bultos en la acera. {owner} cierra la puerta tras el último saco. «No quería llegar a esto», murmura {owner}. {resident} no responde.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Végrehajtatod a kilakoltatást. Csomag csomag után kerül le a lépcsőn. {resident} a járdán gyűjti össze a holmikat. {owner} megvárja, amíg az utolsó zsák is kint van, aztán rácsukja az ajtót a sápadt falra.",
+        "after": "Megkezdődik a kiürítés. Zsákok és székek torlódnak a lépcsőn. A köhögő kislány apja elsőként viszi ki a takaróját; másvalaki még a kulcsáért is visszafordul, amikor már minden holmija kint van.\n\n{resident} a járdán rendezi a csomagokat. {owner} az utolsó zsák után becsukja az ajtót. „Nem ezt akartam” – mondja halkan {owner}. {resident} nem válaszol.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      }
+    },
+    "long.condemned.result.stayed": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "You let the occupants stay. {resident} thanks you with a nod. {owner} talks about abuse of authority, loud enough for the whole street to hear. The pale growth stays in the wall with them.",
+        "after": "You allow the residents to stay. {resident} lets out a “thank you” that earns an angry look from the father on the landing.\n\n“Easy to say when it's not your daughter sleeping against that wall.”\n\n{owner} demands the name of whoever will take responsibility if the growth spreads. Nobody answers. On the stairs, a woman sets a bucket beneath the stain and starts pulling furniture away from the wall.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous laissez les occupants chez eux. {resident} vous remercie d'un signe de tête. {owner} parle d'abus d'autorité, assez fort pour que toute la rue l'entende. La pousse pâle, elle, reste dans le mur avec eux.",
+        "after": "Vous autorisez les habitants à rester. {resident} laisse échapper un « merci » que le père du palier accueille d'un regard furieux.\n\n« Facile à dire quand ce n'est pas ta fille qui dort contre ce mur. »\n\n{owner} réclame le nom de la personne qui prendra la responsabilité si la contamination s'étend. Personne ne lui répond. Dans l'escalier, une femme pose son seau sous la tache et commence à dégager les meubles du mur.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Dejas que los ocupantes se queden. {resident} te da las gracias con un gesto de cabeza. {owner} habla de abuso de autoridad, lo bastante alto para que lo oiga toda la calle. El crecimiento pálido sigue en la pared con ellos.",
+        "after": "Permites que los vecinos se queden. {resident} suelta un «gracias» que el padre del descansillo recibe con una mirada furiosa.\n\n«Es fácil decirlo cuando no es tu hija la que duerme junto a esa pared».\n\n{owner} exige saber quién se hará responsable si la contaminación avanza. Nadie responde. En la escalera, una mujer coloca un cubo bajo la mancha y empieza a apartar los muebles de la pared.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Hagyod, hogy a lakók maradjanak. {resident} egy biccentéssel megköszöni. {owner} hatalommal való visszaélésről beszél, olyan hangosan, hogy az egész utca hallja. A sápadt növedék velük marad a falban.",
+        "after": "Megengeded, hogy a lakók maradjanak. {resident} halkan megköszöni; a fordulóban álló apa dühösen néz rá.\n\n„Könnyű ezt mondani, amikor nem a te lányod alszik annál a falnál.”\n\n{owner} követeli annak a nevét, aki felel majd, ha továbbterjed a fertőzés. Senki sem válaszol. A lépcsőn egy nő vödröt tesz a folt alá, és elhúzza a bútorokat a faltól.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      }
+    },
+    "long.condemned.result.treatment_refused": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} refuses to pay. “And if the treatment fails, who’s responsible? You?” The discussion goes in circles. Work never starts; the eviction remains disputed and the wall contaminated.",
+        "after": "“I'm not paying for something you can't even promise will work,” {owner} says, then starts counting the cost of workers and materials.\n\nSomeone cuts in. “At least don't lock us out, then. We still have to sleep somewhere.” The father says nothing. No work begins; the eviction remains contested, and the wall is still contaminated.",
+        "variables_before": [
+          "owner"
+        ],
+        "variables_after": [
+          "owner"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} refuse de payer. « Si le traitement rate, qui sera responsable ? Vous ? » La discussion tourne en rond. Les travaux ne commencent pas ; l’expulsion reste contestée, le mur contaminé.",
+        "after": "« Je ne paierai pas pour un traitement dont vous ne pouvez même pas garantir l'efficacité », dit {owner}, avant de calculer tout haut le prix des ouvriers et du matériel.\n\nUne personne coupe court : « Alors au moins, ne nous fermez pas la porte. Il faut bien dormir quelque part. » Le père du palier ne dit rien. Aucun chantier ne commence ; l'expulsion reste contestée et le mur contaminé.",
+        "variables_before": [
+          "owner"
+        ],
+        "variables_after": [
+          "owner"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} se niega a pagar. «Si falla el tratamiento, ¿quién responde? ¿Tú?» La discusión no lleva a ninguna parte. Las obras no empiezan; el desalojo sigue en disputa y la pared, contaminada.",
+        "after": "«No pienso pagar un tratamiento que ni siquiera podéis garantizar», dice {owner}, y empieza a calcular el coste de los obreros y los materiales.\n\nAlguien interrumpe: «Por lo menos no nos cierres la puerta. Tenemos que dormir en algún sitio». El padre guarda silencio. No empiezan las obras; el desalojo sigue en disputa y la pared continúa contaminada.",
+        "variables_before": [
+          "owner"
+        ],
+        "variables_after": [
+          "owner"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} nem hajlandó fizetni. „Ha nem használ a kezelés, ki felel érte? Maga?” A vita nem jut előrébb. A munka nem kezdődik el; a kilakoltatás vitatott marad, a fal fertőzött.",
+        "after": "„Nem fizetek olyan kezelésért, amiről még maguk sem tudják, használ-e” – mondja {owner}, majd számolni kezdi a munkások és az anyag költségét.\n\nValaki közbevág: „Akkor legalább ne zárj ki minket. Aludnunk valahol kell.” Az apa hallgat. A munkálatok nem kezdődnek el; a kilakoltatás vitatott marad, a fal fertőzött.",
+        "variables_before": [
+          "owner"
+        ],
+        "variables_after": [
+          "owner"
+        ]
+      }
+    },
+    "long.condemned.result.treated": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} pays for treatment, protesting. The affected sections are removed and the wall is treated. {resident} can stay. “Keep checking for new growth,” someone warns while putting the tools away.",
+        "after": "{owner} finally pays for treatment. Workers remove the affected sections and treat the wall. At first, everyone on the stairs flinches at each strike of the chisel.\n\n{resident} moves a chair out of their way. “See? We didn't have to empty the whole house.”\n\n“Tell me that again if the wall's still clear next week,” {owner} answers. The tenants can stay. One neighbour is already asking who will check the wall afterwards.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} paie le traitement en protestant. Les parties atteintes sont retirées et le mur est traité. {resident} peut rester. « Regardez régulièrement si ça reprend », prévient une voix en rangeant les outils.",
+        "after": "{owner} finit par payer le traitement. Les ouvriers retirent les parties atteintes et traitent le mur. Dans l'escalier, les habitants sursautent d'abord à chaque coup de burin.\n\n{resident} écarte une chaise pour les laisser passer. « Vous voyez ? Pas besoin de vider toute la maison. »\n\n« Redites-le-moi si le mur est encore sain la semaine prochaine », répond {owner}. Les locataires peuvent rester. Une voisine demande déjà qui surveillera les nouvelles taches.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} paga el tratamiento entre protestas. Retiran las partes afectadas y tratan la pared. {resident} puede quedarse. «Vigilad de vez en cuando por si vuelve a salir», advierte una voz mientras recogen las herramientas.",
+        "after": "{owner} acaba pagando el tratamiento. Los obreros retiran las partes afectadas y tratan la pared. Al principio, los vecinos se sobresaltan con cada golpe del cincel.\n\n{resident} aparta una silla. «¿Ves? No hacía falta vaciar la casa».\n\n«Dímelo otra vez si la pared sigue limpia la semana que viene», responde {owner}. Los inquilinos pueden quedarse. Una vecina ya pregunta quién vigilará la pared después.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} tiltakozva kifizeti a kezelést. Eltávolítják az érintett részeket, és kezelik a falat. {resident} maradhat. „Időnként nézzék meg, nem kezd-e újra terjedni” – szól valaki, miközben elrakja a szerszámokat.",
+        "after": "{owner} végül kifizeti a kezelést. A munkások kivágják az érintett részeket és lekezelik a falat. A lépcsőn állók eleinte minden vésőütésnél összerezzennek.\n\n{resident} odébb visz egy széket az útból. „Látod? Nem a házat kellett kiüríteni.”\n\n„Majd akkor mondd, ha jövő héten is tiszta marad” – feleli {owner}. A lakók maradhatnak. Az egyik szomszéd már azt kérdezi, ki ellenőrzi majd a falat.",
+        "variables_before": [
+          "owner",
+          "resident"
+        ],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      }
+    },
+    "long.condemned.follow.lead": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "You're called back to the building with the pale wall. The growth has gone right through the partition and lifted part of the floor; under the bedrooms, a new split breathes out warm, damp air. If it keeps opening, it will become a mycelium breach in the middle of an inhabited district, deep enough for Rondes to settle in.",
+        "after": "You're called back to the Lower District building. This time the skirting board isn't merely stained: it has pulled away from the wall. A crack cuts through the floor beneath the bedrooms, breathing warm air in uneven bursts.\n\n{resident} has propped a chair against a door that no longer shuts. “We heard scratching under there last night. Told ourselves it was the pipes.”\n\n“I warned you,” says {owner}, but without much conviction. A tenant walks past carrying a sleeping child. “You warned us, yes. You didn't find us anywhere else to sleep.”\n\n“If that crack opens into a nest of Rondes...” someone begins.\n\n“Don't finish that,” a woman says. She takes a step back anyway. Someone has to decide what can be saved and how long people can stay.",
+        "variables_before": [],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "On vous rappelle à l'immeuble au mur pâle. La pousse a traversé la cloison et soulevé une partie du plancher ; sous les chambres, une fente neuve souffle un air chaud et humide. Si elle continue de s'ouvrir, ce sera une faille de mycélium en plein quartier habité, assez profonde pour que des Rondes s'y installent.",
+        "after": "On vous rappelle dans l'immeuble des Bas Quartiers. Cette fois, la plinthe n'est plus simplement tachée : elle a quitté le mur. Une fente traverse le plancher sous les chambres, et de l'air tiède en remonte par bouffées.\n\n{resident} a posé une chaise contre une porte qui ne ferme plus. « La nuit dernière, on a entendu quelque chose gratter dessous. On s'est dit que c'étaient les tuyaux. »\n\n« Je vous avais prévenus », dit {owner}, mais la voix manque d'assurance. Un locataire passe avec un enfant endormi dans les bras. « Prévenus, oui. Logés ailleurs, non. »\n\n« Si la fente s'ouvre sur une poche de Rondes... », commence quelqu'un.\n\n« Ne finis pas », coupe une femme. Elle recule pourtant d'un pas. Il faut décider ce qu'on sauve, et jusqu'où on laisse les gens rester.",
+        "variables_before": [],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Te llaman de nuevo al edificio de la pared pálida. El crecimiento ha atravesado el tabique y levantado parte del suelo; bajo las habitaciones, una grieta nueva exhala aire cálido y húmedo. Si sigue abriéndose, será una brecha de micelio en pleno barrio habitado, lo bastante profunda para que se instalen Rondes.",
+        "after": "Te llaman de nuevo al edificio de los Barrios Bajos. Esta vez el rodapié no está solo manchado: se ha separado de la pared. Una grieta cruza el suelo bajo los dormitorios y deja escapar bocanadas de aire tibio.\n\n{resident} ha encajado una silla contra una puerta que ya no cierra. «Anoche oímos rascar debajo. Nos dijimos que serían las tuberías».\n\n«Os lo advertí», dice {owner}, pero sin demasiada convicción. Pasa un inquilino con un niño dormido en brazos. «Advertirnos sí. Buscarnos dónde dormir, no».\n\n«Si la grieta da a un nido de Rondes...», empieza alguien.\n\n«No termines», corta una mujer. Aun así, retrocede un paso. Hay que decidir qué salvar y cuánto tiempo pueden seguir allí.",
+        "variables_before": [],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Visszahívnak a sápadt falú házhoz. A növedék átnőtt a válaszfalon, és megemelte a padló egy részét; a szobák alatt egy új hasadék meleg, nedves levegőt lehel. Ha tovább nyílik, micéliumrés lesz belőle a lakott negyed közepén, elég mély ahhoz, hogy Rondék fészkeljenek meg benne.",
+        "after": "Újra az alsó negyedi házhoz hívnak. Most már nemcsak foltos a szegélyléc: elvált a faltól. A hálószobák alatt repedés fut végig a padlón, és időnként langyos levegőt fúj fel.\n\n{resident} egy széket támasztott az ajtóhoz, amely már nem csukódik. „Éjjel kaparást hallottunk alulról. Azt mondtuk magunknak, biztos a csövek.”\n\n„Figyelmeztettem magukat” – mondja {owner}, de nem hangzik biztosnak. Egy lakó alvó gyerekkel a karjában megy el mellettük. „Figyelmeztettél, az igaz. De másik fekhelyet nem adtál.”\n\n„Ha a repedés egy Rondes-fészekbe nyílik...” – kezdi valaki.\n\n„Ne fejezd be” – vágja rá egy nő. Azért ő is hátralép. El kell dönteni, mit lehet megmenteni, és meddig maradhatnak a lakók.",
+        "variables_before": [],
+        "variables_after": [
+          "owner",
+          "resident"
+        ]
+      }
+    },
+    "long.condemned.follow.result.demolished": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "The families wait outside with their bundles while the building is emptied, then dismantled. The split is stopped. Facing the rubble, someone finally asks, “Where do we go, then?” Materials will have to be found to rebuild, too.",
+        "after": "You have the building evacuated, then dismantled. The breach is stopped. A woman asks for the cooking pot she left in the kitchen; nobody is willing to go back for it.\n\n{resident} watches the rubble with a bundle held close. “All right. We're alive.” Then, after a moment: “Where do we sleep tonight?” Materials will be needed to rebuild, too.",
+        "variables_before": [],
+        "variables_after": [
+          "resident"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Les familles attendent dehors avec leurs paquets pendant qu’on vide, puis démonte l’immeuble. La fente est stoppée. Devant les gravats, quelqu’un finit par demander : « Et nous, on va où ? » Il faudra aussi trouver de quoi reconstruire.",
+        "after": "Vous faites évacuer l'immeuble, puis démonter ce qui tient encore debout. La fente est stoppée. Une femme réclame sa marmite, restée dans la cuisine ; personne n'ose retourner la chercher.\n\n{resident} regarde les gravats avec un paquet serré contre soi. « D'accord. On est vivants. » Puis, après un moment : « On dort où ce soir ? » Il faudra aussi trouver des matériaux pour reconstruire.",
+        "variables_before": [],
+        "variables_after": [
+          "resident"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Las familias esperan fuera con sus bultos mientras vacían el edificio y lo desmontan. La grieta queda detenida. Ante los escombros, alguien acaba preguntando: «¿Y ahora adónde vamos?» También habrá que encontrar materiales para reconstruir.",
+        "after": "Ordenas evacuar el edificio y desmontar lo que queda en pie. La grieta se detiene. Una mujer reclama la olla que dejó en la cocina; nadie se atreve a volver por ella.\n\n{resident} mira los escombros con un bulto apretado contra el cuerpo. «Vale. Estamos vivos». Después de un rato añade: «¿Y dónde dormimos esta noche?». También harán falta materiales para reconstruir.",
+        "variables_before": [],
+        "variables_after": [
+          "resident"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "A családok odakint várnak a csomagjaikkal, amíg kiürítik, majd lebontják a házat. A hasadék terjedése megáll. A törmelék előtt végül megszólal valaki: „Mi meg hová menjünk?” Az újjáépítéshez is elő kell majd teremteni az anyagot.",
+        "after": "Kiürítteted, majd lebontatod az épületet. A hasadék továbbterjedését megállítják. Egy nő a konyhában maradt fazekát kéri, de senki sem mer visszamenni érte.\n\n{resident} szorosan magához fogott csomaggal nézi a romokat. „Jó. Legalább élünk.” Kis idő múlva hozzáteszi: „De ma éjjel hol alszunk?” Az újjáépítéshez anyag is kell majd.",
+        "variables_before": [],
+        "variables_after": [
+          "resident"
+        ]
+      }
+    },
+    "long.condemned.follow.result.sealed": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "One wing is cut away and sealed off. The fissure stops growing. There is less room and the partitions look awful, but the residents can still sleep here without an open route for Rondes beneath their feet.",
+        "after": "The contaminated wing is cleared, cut off and sealed. The crack stops growing. Residents carry mattresses into rooms that are already occupied, arguing quietly about who will sleep nearest the door.\n\n“Less space,” a man says, measuring the corridor with his eyes. “But at least we can close a door behind us.” Nobody pretends the partitions look good. The Rondes no longer have an open route beneath the building.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Une aile est découpée et isolée. La faille cesse de grandir. L'immeuble a perdu de la place, les cloisons sont affreuses, mais les habitants peuvent encore y dormir sans une brèche ouverte aux Rondes sous les pieds.",
+        "after": "L'aile contaminée est vidée, séparée puis scellée. La fente cesse de grandir. Des habitants portent leurs matelas dans des pièces déjà occupées ; on discute à voix basse pour savoir qui dormira près de la porte.\n\n« C'est moins de place », dit un homme en mesurant le couloir du regard. « Mais au moins on peut fermer derrière nous. » Personne ne défend l'état des cloisons. Les Rondes n'ont plus de passage ouvert sous l'immeuble.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Se corta y aísla un ala. La grieta deja de crecer. Hay menos espacio y los tabiques son horribles, pero los residentes pueden dormir sin una entrada abierta para las Rondes bajo los pies.",
+        "after": "Se vacía, aísla y sella el ala contaminada. La grieta deja de crecer. Los vecinos llevan colchones a habitaciones ya ocupadas y discuten en voz baja quién dormirá más cerca de la puerta.\n\n«Menos espacio», dice un hombre mientras mide el pasillo con la mirada. «Pero por lo menos podremos cerrar una puerta». Nadie presume del estado de los tabiques. Las Rondes ya no tienen una entrada abierta bajo el edificio.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Az egyik szárnyat leválasztják és leszigetelik. A hasadék nem nő tovább. Kevesebb a hely, csúnyák a válaszfalak, de a lakók alhatnak anélkül, hogy nyitott járat vezetne a lábuk alá a Rondéknak.",
+        "after": "Kiürítik, leválasztják és lezárják a fertőzött szárnyat. A repedés nem nő tovább. A lakók matracokat visznek a már amúgy is zsúfolt szobákba, halkan vitatkozva arról, ki alszik majd az ajtónál.\n\n„Kevesebb hely” – mondja egy férfi, végigmérve a folyosót. „De legalább ránk lehet csukni az ajtót.” Senki sem állítja, hogy szépek a válaszfalak. A Rondes-ek előtt sincs már nyitott járat a ház alatt.",
+        "variables_before": [],
+        "variables_after": []
+      }
+    },
+    "long.condemned.follow.result.seal_failure": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "The seal gives way with a crack. Behind the new partition, the split opens and wet mycelium fills the cavity. A real internal breach is forming. In the other wing, the residents are still there, only a few metres away.",
+        "after": "The seal holds for a few moments. Then a sharp crack crosses the room; the new panel buckles and a dark gap opens beneath it. A woman catches her neighbour's sleeve to stop him stepping closer.\n\nWet mycelium is already filling the space behind the partition. Residents are still in the other wing, only metres away. “Get them out,” somebody says. No one is arguing about the quality of the repair any more.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Le scellement cède avec un craquement. Derrière la nouvelle cloison, la fente s’ouvre et le mycélium humide envahit la cavité. Une vraie faille interne se forme. Dans l’autre aile, les habitants sont toujours là, à quelques mètres.",
+        "after": "Le scellement tient quelques instants. Puis un bruit sec traverse la pièce ; le nouveau panneau se bombe et une fente sombre apparaît à sa base. Une femme agrippe la manche de son voisin pour l'empêcher de s'approcher.\n\nLe mycélium humide remplit déjà le vide derrière la cloison. Dans l'autre aile, les habitants sont toujours là, à quelques mètres. « Faites-les sortir », dit quelqu'un. Personne ne demande plus si le mur est beau ou solide.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "El sellado cede con un crujido. Detrás del nuevo tabique, la grieta se abre y el micelio húmedo invade la cavidad. Se está formando una verdadera brecha interna. En la otra ala, los residentes siguen allí, a pocos metros.",
+        "after": "El sellado aguanta unos instantes. Luego suena un crujido seco; el panel nuevo se abomba y se abre una rendija oscura en su base. Una mujer tira de la manga de su vecino para impedir que se acerque.\n\nEl micelio húmedo ya llena el hueco tras el tabique. En la otra ala siguen los vecinos, a pocos metros. «Sacadlos de ahí», dice alguien. Nadie discute ya si la reparación quedó bien o mal.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "A lezárás reccsenve enged. Az új válaszfal mögött felszakad a hasadék, és nedves micélium tölti meg az üreget. Valódi belső rés alakul ki. A másik szárnyban továbbra is ott vannak a lakók, alig néhány méterre.",
+        "after": "A lezárás néhány pillanatig tart. Aztán éles reccsenés hallatszik; az új panel meghajlik, és sötét rés nyílik alatta. Egy nő elkapja szomszédja ruhaujját, nehogy közelebb menjen.\n\nA nedves micélium már kitölti a válaszfal mögötti üreget. A másik szárnyban még ott vannak a lakók, néhány méterre. „Vigyék ki őket” – szól valaki. Már senki sem vitatkozik a javítás minőségén.",
+        "variables_before": [],
+        "variables_after": []
+      }
+    },
+    "long.condemned.follow.result.treatment_success": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "The treatment reaches deeper than the visible wall and kills enough active growth to stop the split. The residents keep most of the building. Even as they put their belongings back, they keep watching for pale patches.",
+        "after": "The treatment reaches the filaments beneath the floor. After several hours, the crack stops widening. The tools are taken away carefully; a tenant crouches at once to look beneath the boards again.\n\n“It's stopped moving,” somebody whispers. “Don't say that too loudly,” a neighbour answers. The residents keep most of their building. They put their things back, still watching the wall.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Le traitement atteint plus profond que le mur visible et tue assez de croissance active pour stopper la fente. Les habitants gardent l’essentiel de l’immeuble. On guette encore les taches pâles, même en remettant les affaires en place.",
+        "after": "Le traitement atteint les filaments sous le plancher. Après plusieurs heures, la fente ne s'élargit plus. On retire les outils avec précaution ; un locataire s'accroupit aussitôt pour regarder à nouveau sous la latte.\n\n« Ça ne bouge plus », souffle quelqu'un. « Ne dis pas ça trop fort », répond une voisine. Les habitants gardent l'essentiel de leur immeuble. Ils remettent leurs affaires en place, sans cesser de surveiller le mur.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "El tratamiento llega más hondo que la pared visible y mata suficiente crecimiento activo para detener la grieta. Los residentes conservan la mayor parte del edificio. Incluso mientras vuelven a colocar sus cosas, siguen pendientes de las manchas pálidas.",
+        "after": "El tratamiento alcanza los filamentos bajo el suelo. Pasadas unas horas, la grieta deja de ensancharse. Retiran las herramientas con cuidado; un inquilino se agacha enseguida para mirar de nuevo bajo las tablas.\n\n«Ya no se mueve», susurra alguien. «No lo digas muy alto», responde una vecina. Los habitantes conservan casi todo el edificio. Vuelven a colocar sus cosas, sin dejar de vigilar la pared.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "A kezelés a látható falnál mélyebbre hat, és a burjánzó szövetből annyit elpusztít, hogy a hasadék terjedése megáll. A lakók megtarthatják az épület nagy részét. Még a holmijuk visszapakolása közben is a sápadt foltokat figyelik.",
+        "after": "A kezelés eléri a padló alatti szálakat. Néhány óra múlva a repedés már nem tágul. Óvatosan elviszik a szerszámokat; egy lakó rögtön leguggol, hogy újra benézzen a deszkák alá.\n\n„Már nem mozog” – suttogja valaki. „Ne mondd ilyen hangosan” – feleli a szomszédja. A lakók megtarthatják az épület nagy részét. Visszahordják a holmijukat, de a falat tovább figyelik.",
+        "variables_before": [],
+        "variables_after": []
+      }
+    },
+    "long.condemned.follow.result.treatment_failure": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "The treatment disturbs the growth more than it kills it. The floor caves in around a wet seam and the cavity starts breathing warm, mushroom-smelling air into the room. Nobody's talking about rent any more: a mycelium breach has just opened in the middle of the district, and the Rondes may well find it.",
+        "after": "The treatment stirs the growth instead of killing it. The floor gives way along a wet seam; warm, mushroom-scented air blows up from the cavity.\n\n“Back!” A neighbour pulls someone away from the hole. A real mycelium breach has opened where people kept their furniture. Rondes could find a way in. A tenant snatches a blanket from a bed and takes the stairs without waiting for orders.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Le traitement dérange la pousse plus qu'il ne la tue. Le plancher s'effondre autour d'une veine humide et la cavité se met à souffler dans la pièce un air chaud qui sent le champignon. On ne parle plus de loyer : une faille de mycélium vient de s'ouvrir en plein quartier, et les Rondes pourraient bien la trouver.",
+        "after": "Sous l'effet du traitement, la pousse se soulève au lieu de mourir. Le plancher cède le long d'une veine humide ; de l'air chaud, chargé d'une odeur de champignon, sort de la cavité.\n\n« Recule ! » Un voisin tire une autre personne loin du trou. Là où les habitants posaient leurs meubles, une véritable brèche de mycélium vient de s'ouvrir. Les Rondes pourraient y trouver passage. Une locataire attrape une couverture sur le lit et gagne l’escalier sans attendre un ordre.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "El tratamiento altera el crecimiento más de lo que lo mata. El suelo se hunde alrededor de una veta húmeda y la cavidad empieza a soplar en la habitación un aire cálido que huele a hongo. Ya nadie habla del alquiler: acaba de abrirse una brecha de micelio en pleno barrio, y las Rondes podrían encontrarla.",
+        "after": "El tratamiento agita el crecimiento en lugar de matarlo. El suelo cede a lo largo de una veta húmeda y de la cavidad sube aire caliente con olor a hongos.\n\n«¡Atrás!» Un vecino aparta a otra persona del agujero. Se ha abierto una auténtica brecha de micelio donde antes estaban los muebles. Las Rondes podrían encontrar paso. Una inquilina agarra una manta de la cama y baja las escaleras sin esperar órdenes.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "A kezelés inkább felbolygatja a növedéket, mint elpusztítja. A padló beszakad egy nedves ér körül, az üreg pedig meleg, gombaszagú levegőt kezd fújni a szobába. Már senki sem a lakbérről beszél: egy micéliumrés nyílt a negyed közepén, és a Rondék könnyen rátalálhatnak.",
+        "after": "A kezelés nem elpusztítja, hanem felbolygatja a növedéket. A padló egy nedves ér mentén beszakad; meleg, gombaszagú levegő áramlik fel az üregből.\n\n„Hátra!” Egy lakó elránt valakit a lyuktól. Ahol eddig bútorok álltak, valódi micéliumhasadék nyílt. A Rondes-ek utat találhatnak rajta. Egy lakó felkap egy takarót az ágyról, és szó nélkül a lépcső felé indul.",
+        "variables_before": [],
+        "variables_after": []
+      }
+    },
+    "long.condemned.follow.result.left": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "You do not have the building evacuated. A conversation resumes upstairs; a door slams. Beneath the bedrooms, the split is still breathing warm, damp air.",
+        "after": "You leave the residents where they are and do nothing to the crack. A resident still wants to discuss repairs; a woman answers that she is done discussing anything while children sleep above that hole.\n\nDoors close for the night, one after another. Warm air keeps rising beneath the floor. The breach has neither been filled nor sealed.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous ne faites pas évacuer l’immeuble. Une conversation reprend à l’étage ; une porte claque. Sous les chambres, la fente souffle toujours de l’air chaud et humide.",
+        "after": "Vous laissez les habitants en place sans toucher à la fente. Un habitant veut encore discuter des travaux ; une femme répond qu'elle ne discutera plus tant que les enfants dorment au-dessus du trou.\n\nOn ferme les portes pour la nuit, les unes après les autres. Sous le plancher, l'air tiède continue de remonter. La faille n'est ni comblée ni isolée.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "No ordenas evacuar el edificio. Arriba se reanuda una conversación y una puerta se cierra de golpe. Bajo las habitaciones, la grieta sigue expulsando aire cálido y húmedo.",
+        "after": "Dejas a los vecinos donde están y no haces nada con la grieta. Un vecino todavía quiere hablar de reparaciones; una mujer responde que no hablará de nada mientras los niños duerman sobre ese agujero.\n\nLas puertas se cierran para pasar la noche, una tras otra. Bajo el suelo sigue subiendo aire tibio. La brecha no está tapada ni aislada.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Nem ürítteted ki az épületet. Az emeleten újra beszélgetni kezdenek; becsapódik egy ajtó. A szobák alatt a hasadék továbbra is meleg, nedves levegőt fúj.",
+        "after": "A lakókat ott hagyod, a repedéshez nem nyúltok. Egy lakó még a javításokról akar beszélni; egy nő azt feleli, addig nincs miről beszélni, amíg gyerekek alszanak a lyuk fölött.\n\nÉjszakára sorra becsukják az ajtókat. A padló alól tovább áramlik a langyos levegő. A hasadék nyitva marad, nem töltötték be és nem zárták le.",
+        "variables_before": [],
+        "variables_after": []
+      }
+    },
+    "long.deadWage.lead": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "A foreman stops you as you pass and hands you an envelope: twenty tokens, the last wage of a worker killed on the job, to be handed to {family}. You have not gone ten steps before someone catches your sleeve. {creditor} unfolds an IOU. “Fifteen of those are mine. I know the timing’s bad. But it’s signed.”",
+        "after": "A foreman slips an envelope into your hand. “Twenty tokens. The last wages of the worker who died at work. Get them to {family}. And don't ask me where I'll find the next twenty.”\n\nBefore you've crossed the yard, {creditor} stops you and unfolds a signed debt note. “Fifteen tokens. There's a signature.”\n\n“Could you at least wait until the family has buried somebody?” a passing porter asks.\n\n{creditor} folds one corner of the paper with a fingernail. “I waited when I lent the money. If I forgive every debt, who'll I have anything left to lend to?”\n\nThe porter walks away shaking his head. You're holding twenty tokens meant for one household, and somebody who refuses to let you pass.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Un contremaître vous arrête sur votre passage et vous tend une enveloppe : vingt jetons, le dernier salaire d’un ouvrier mort au travail, à remettre à {family}. Vous n’avez pas fait dix pas qu’on vous retient par la manche. {creditor} déplie une reconnaissance de dette. « Quinze sont à moi. Je sais que c’est pas le moment. Mais c’est signé. »",
+        "after": "Un contremaître vous glisse une enveloppe dans la main. « Vingt jetons. C'est le dernier salaire de l'ouvrier mort au travail. Il faut les remettre à {family}. Et ne me demandez pas d'où je vais sortir le prochain. »\n\nVous n'avez pas traversé la cour que {creditor} vous arrête et déplie une reconnaissance de dette devant vous. « Quinze jetons. C'est signé. »\n\n« Vous pourriez attendre au moins que la famille ait enterré quelqu'un », lance un porteur qui passait par là.\n\n{creditor} replie un coin du papier avec l'ongle. « J'ai attendu pour prêter. Si je renonce à tout ce qu'on me doit, je ne pourrai plus prêter à personne. »\n\nLe porteur s'éloigne en secouant la tête. Vous avez vingt jetons en main, un nom à qui les donner, et quelqu'un qui refuse de vous laisser passer.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Un capataz te para al pasar y te entrega un sobre: veinte fichas, el último salario de un obrero muerto en el trabajo, para entregar a {family}. No has dado ni diez pasos cuando alguien te agarra de la manga. {creditor} despliega un reconocimiento de deuda. «Quince son mías. Sé que no es el momento. Pero está firmado.»",
+        "after": "Un capataz te deja un sobre en la mano. «Veinte fichas. El último salario del obrero muerto en el trabajo. Hay que entregárselo a {family}. Y no me preguntes de dónde voy a sacar otros veinte».\n\nAntes de cruzar el patio, {creditor} te detiene y despliega un reconocimiento de deuda. «Quince fichas. Está firmado».\n\n«¿No puedes esperar por lo menos a que la familia entierre a alguien?», pregunta un porteador al pasar.\n\n{creditor} dobla una esquina del papel con la uña. «Yo esperé cuando presté el dinero. Si perdono todas las deudas, no podré volver a prestar a nadie».\n\nEl porteador se aleja negando con la cabeza. Tienes veinte fichas destinadas a un hogar y alguien que se niega a dejarte pasar.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Egy művezető megállít, ahogy elhaladsz mellette, és borítékot nyújt át: húsz zseton, egy munka közben meghalt dolgozó utolsó bére. A címzett: {family}. Tíz lépést sem teszel, amikor valaki elkapja a ruhaujjadat. {creditor} egy adóslevelet hajt szét. „Tizenöt az enyém. Tudom, rosszkor jövök. De alá van írva.”",
+        "after": "Egy művezető borítékot nyom a kezedbe. „Húsz zseton. A préseknél meghalt munkás utolsó bére. {family} kapja meg. És ne kérdezd, honnan szerzek még húszat.”\n\nMég át sem érsz az udvaron, amikor {creditor} megállít, és eléd tár egy tartozásról szóló papírt. „Tizenöt zseton. Alá van írva.”\n\n„Legalább azt megvárhatnád, amíg eltemetik” – szól közbe egy elhaladó teherhordó.\n\n{creditor} körömmel behajtja a papír sarkát. „Én is vártam, amikor kölcsönadtam. Ha minden tartozást elengedek, miből adok kölcsönt legközelebb?”\n\nA teherhordó fejcsóválva továbbmegy. Húsz zseton van nálad, amit egy családnak szántak, és valaki nem enged tovább.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      }
+    },
+    "long.deadWage.decision.informed": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "The signature is the dead worker's own. The fifteen tokens were borrowed to buy medicine, for the same household now waiting on the envelope. The creditor lent the money to help the family; and these twenty tokens are the last money the dead worker will ever bring home.",
+        "after": "The signature is genuine. The dead worker borrowed fifteen tokens to buy medicine for the household. The paper proves a debt, but says nothing about what the family will eat tomorrow.\n\n“See?” {creditor} says quietly, then lowers the hand holding the note. “I wish he'd come to repay me himself.”\n\nAt {family}'s home, twenty tokens are expected. They're all that remains of the final wage, and you have to decide where they go.",
+        "variables_before": [],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "La signature est bien celle du mort. Il avait emprunté les quinze jetons pour acheter des médicaments, pour ce même foyer qui attend l'enveloppe aujourd'hui. L’argent avait été prêté pour aider la famille ; et ces vingt jetons sont le dernier argent que le mort rapportera à la maison.",
+        "after": "La signature est authentique. Le mort avait emprunté les quinze jetons pour acheter des médicaments à son foyer. Le papier indique une vraie dette, mais il ne dit rien de ce que la famille mangera demain.\n\n« Vous voyez ? » souffle {creditor}. Puis la main retombe. « J'aurais préféré qu'il revienne me les rendre lui-même. »\n\nChez {family}, on attend vingt jetons. C'est tout ce qu'il reste du dernier salaire, et vous devez décider comment le remettre.",
+        "variables_before": [],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "La firma es del propio difunto. Pidió prestadas las quince fichas para comprar medicinas, para el mismo hogar que hoy espera el sobre. El dinero se prestó para ayudar a la familia; y estas veinte fichas son el último dinero que el muerto llevará a casa.",
+        "after": "La firma es auténtica. El trabajador muerto pidió prestadas quince fichas para comprar medicinas para su hogar. El papel demuestra una deuda, pero no dice qué comerá la familia mañana.\n\n«¿Ves?», murmura {creditor}, y baja la mano con el documento. «Ojalá hubiera venido él mismo a devolvérmelas».\n\nEn casa de {family} esperan veinte fichas. Es todo lo que queda del último salario; debes decidir a dónde van.",
+        "variables_before": [],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Az aláírás valóban a halotté. A tizenöt zsetont gyógyszerre kérte kölcsön, ugyanannak a háztartásnak, amely most a borítékra vár. A hitelező azért adott kölcsönt, hogy segítsen a családon; ez a húsz zseton pedig az utolsó pénz, amit a halott hazavisz.",
+        "after": "Az aláírás valódi. A halott munkás tizenöt zsetont kért kölcsön, hogy gyógyszert vegyen az otthoniaknak. A papír igazolja az adósságot, de arról nem szól, mit eszik holnap a család.\n\n„Látod?” – mondja halkan {creditor}, aztán leereszti a papírt tartó kezét. „Bárcsak ő maga hozhatta volna vissza.”\n\n{family} otthonában húsz zsetont várnak. Ennyi maradt az utolsó bérből. Neked kell döntened, ki kapja meg.",
+        "variables_before": [],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      }
+    },
+    "long.deadWage.decision.unverified": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{creditor} lets you inspect the paper without letting go of its edge. You do not know whether the signature is genuine. {family} is expecting twenty tokens. The edge of the paper crumples in the grip holding it.",
+        "after": "{creditor} lets you inspect the paper, but keeps a grip on one corner. You can see the ink and the name; you cannot tell whether the dead worker truly signed it.\n\n“Not every debt is a swindle,” {creditor} says. A worker behind you snorts. “And not every debt needs collecting today.”\n\n{family} is waiting for twenty tokens. Both speakers fall silent when you look up.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{creditor} vous laisse regarder le papier, sans lâcher le bord. Vous ne savez pas si la signature est vraie. {family} attend vingt jetons. Le bord du papier se froisse entre les doigts.",
+        "after": "{creditor} vous laisse examiner le papier, sans lâcher un coin de la feuille. Vous voyez l'encre et le nom ; impossible de savoir si la signature vient vraiment du mort.\n\n« Toutes les dettes ne sont pas des escroqueries », dit {creditor}. Un ouvrier, derrière vous, ricane. « Et toutes n'ont pas besoin d'être réclamées le jour du deuil. »\n\nChez {family}, on attend vingt jetons. Les deux voix se taisent quand vous relevez la tête.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{creditor} te deja examinar el papel sin soltar una esquina. No sabes si la firma es auténtica. {family} espera veinte fichas. La esquina se arruga entre los dedos que la sujetan.",
+        "after": "{creditor} te deja examinar el papel sin soltar una esquina. Ves la tinta y el nombre, pero no puedes saber si lo firmó de verdad el trabajador muerto.\n\n«No todas las deudas son una estafa», dice {creditor}. Un obrero a tus espaldas resopla. «Y no todas hay que cobrarlas precisamente hoy».\n\n{family} espera veinte fichas. Los dos callan cuando levantas la vista.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "{creditor} hagyja, hogy megnézd az iratot, de a szélét nem engedi el. Nem tudod, valódi-e az aláírás. {family} húsz zsetont vár. A papír széle meggyűrődik a szorító ujjak között.",
+        "after": "{creditor} hagyja, hogy megnézd a papírt, de az egyik sarkát továbbra is fogja. Látod a tintát és a nevet, de nem tudod eldönteni, valóban az elhunyt írta-e alá.\n\n„Nem minden adósság csalás” – mondja {creditor}. Egy mögötted álló munkás felhorkan. „És nem mindet kell épp ma behajtani.”\n\n{family} húsz zsetont vár. Mindketten elhallgatnak, amikor felnézel.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      }
+    },
+    "long.deadWage.result.family": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "All twenty tokens go to {family}. They're counted slowly, one by one, on the corner of a table. {creditor} leaves with nothing, the IOU folded into a pocket. Not torn up.",
+        "after": "You hand all twenty tokens to {family}. Someone asks first whether anything is missing, then counts them on the corner of the table—too slowly for {creditor}, still waiting by the door.\n\n“The debt didn't die with the person,” {creditor} says, folding the paper away. Nobody answers. The note goes into a pocket, still intact.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Les vingt jetons vont à {family}. On les compte lentement, un par un, sur un coin de table. {creditor} repart sans rien, le papier plié dans une poche. Pas déchiré.",
+        "after": "Vous remettez les vingt jetons à {family}. On demande d'abord s'il ne manque rien, puis on les compte sur le coin de la table, trop lentement pour {creditor} qui attend encore à la porte.\n\n« La dette n'est pas morte avec la personne », dit {creditor} en repliant le papier. Personne ne répond. La feuille disparaît dans une poche, intacte.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Las veinte fichas van a {family}. Las cuentan despacio, una a una, en una esquina de la mesa. {creditor} se va sin nada, con el papel doblado en un bolsillo. Sin romper.",
+        "after": "Entregas las veinte fichas a {family}. Primero te preguntan si falta algo; luego las cuentan sobre una esquina de la mesa, demasiado despacio para {creditor}, que sigue esperando junto a la puerta.\n\n«La deuda no murió con quien la contrajo», dice {creditor}, doblando el papel. Nadie responde. La nota vuelve al bolsillo, intacta.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Mind a húsz zsetont {family} kapja. Lassan, egyenként számolják meg egy asztal sarkán. {creditor} üres kézzel távozik, az adóslevél összehajtva a zsebében. Nem tépte szét.",
+        "after": "Mind a húsz zsetont átadod {family} számára. Először azt kérdezik, hiányzik-e valami, aztán az asztal sarkán lassan megszámolják. {creditor} még az ajtónál vár, egyre türelmetlenebbül.\n\n„Az adósság nem halt meg vele” – mondja {creditor}, és összehajtja a papírt. Senki sem válaszol. A követelés sértetlenül visszakerül a zsebbe.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      }
+    },
+    "long.deadWage.result.creditor": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "You hand fifteen tokens to {creditor}, five to {family}. The IOU is folded away. The five tokens are lined up on the corner of a table, then counted again, one by one.",
+        "after": "You give fifteen tokens to {creditor} and five to {family}. The debt note is folded away, this time for good.\n\nAt {family}'s home, the five tokens sit on the table for a while. “That's the wages?” somebody asks. You explain the debt. Nobody argues with the numbers, but the chair opposite you scrapes sharply backwards.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous remettez quinze jetons à {creditor}, cinq à {family}. La reconnaissance de dette est repliée. Les cinq jetons sont alignés sur un coin de table, puis recomptés un à un.",
+        "after": "Vous donnez quinze jetons à {creditor} et cinq à {family}. La reconnaissance de dette se replie, cette fois pour de bon.\n\nChez {family}, les cinq jetons restent un moment sur la table. « C'est son salaire ? » demande quelqu'un. Vous expliquez la dette. On ne conteste pas les chiffres, mais la chaise en face de vous recule brusquement.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Entregas quince fichas a {creditor} y cinco a {family}. El reconocimiento de deuda vuelve a doblarse. Las cinco fichas quedan alineadas en una esquina de la mesa y las cuentan otra vez, una a una.",
+        "after": "Entregas quince fichas a {creditor} y cinco a {family}. El reconocimiento de deuda se guarda, esta vez definitivamente.\n\nEn casa de {family}, las cinco fichas quedan sobre la mesa. «¿Este es el salario?», pregunta alguien. Explicas la deuda. Nadie discute las cifras, pero la silla frente a ti se aparta bruscamente.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Tizenöt zsetont adsz {creditor} részére, ötöt pedig {family} kap. Összehajtják az adóslevelet. Az öt zsetont sorba rakják az asztal sarkán, aztán egyenként újraszámolják.",
+        "after": "Tizenöt zsetont adsz {creditor} kezébe, ötöt {family} számára. A tartozást igazoló papír most végleg visszakerül a zsebbe.\n\n{family} otthonában az öt zseton egy darabig az asztalon hever. „Ennyi volt a bére?” – kérdezi valaki. Elmagyarázod az adósságot. A számokon senki sem vitatkozik, de a veled szemben álló szék nagyot csikordul.",
+        "variables_before": [
+          "creditor",
+          "family"
+        ],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      }
+    },
+    "long.deadWage.result.split": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "You split the envelope: ten tokens each. Both shares are counted again. Neither side quite thanks you, but neither leaves empty-handed.",
+        "after": "Ten tokens for {family}, ten for {creditor}. You set down both shares; nobody reaches for them at once.\n\n“Five short,” {creditor} says, tapping the debt note. At {family}'s home, someone asks how many days the other ten can still put food on the table. The compromise has satisfied neither the paper nor the kitchen.",
+        "variables_before": [],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous partagez l'enveloppe : dix jetons de chaque côté. Les deux parts sont recomptées. Personne ne vous remercie franchement, mais personne ne repart les mains vides.",
+        "after": "Dix jetons pour {family}, dix pour {creditor}. Vous posez les deux parts sur la table ; personne ne tend la main tout de suite.\n\n« Il en manque cinq », dit {creditor} en tapotant la reconnaissance de dette. Chez {family}, on demande combien de jours les dix restants permettront encore de manger. Ce partage n'a contenté ni le papier ni la cuisine.",
+        "variables_before": [],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Repartes el sobre: diez fichas para cada parte. Vuelven a contarlas. Nadie te da las gracias de buena gana, pero nadie se va sin nada.",
+        "after": "Diez fichas para {family}, diez para {creditor}. Dejas las dos partes sobre la mesa; nadie alarga la mano enseguida.\n\n«Faltan cinco», dice {creditor}, golpeando el reconocimiento de deuda. En casa de {family} preguntan para cuántos días de comida alcanzarán las otras diez. El reparto no deja contento ni al papel ni a la cocina.",
+        "variables_before": [],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Kettéosztod az összeget: tíz zseton ide, tíz oda. Mindkét adagot újraszámolják. Őszinte köszönetet nem kapsz, de senki sem marad üres kézzel.",
+        "after": "Tíz zseton {family} számára, tíz {creditor} kezébe. Leteszed a két részt az asztalra; egy pillanatig senki sem nyúl érte.\n\n„Még öt hiányzik” – mondja {creditor}, megkopogtatva a tartozást igazoló papírt. {family} otthonában azt kérdezik, a másik tízből hány napig jut még étel. Ez a megoldás egyik felet sem nyugtatja meg.",
+        "variables_before": [],
+        "variables_after": [
+          "creditor",
+          "family"
+        ]
+      }
+    },
+    "long.deadWage.result.kept": {
+      "en": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "You take out {amount} tokens before the handover. You close the flap carefully, then distribute the rest. The family and the creditor each receive less than expected.",
+        "after": "You take {amount} tokens from the envelope before handing over the rest. The paper seems suddenly loud in your hands.\n\nAt {family}'s home, someone counts their share and looks up. {creditor} counts what's been handed over, too. You repeat the amounts you've decided to give them. Nobody has asked yet where the difference went.",
+        "variables_before": [
+          "amount"
+        ],
+        "variables_after": [
+          "amount",
+          "creditor",
+          "family"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous prélevez {amount} jetons avant la remise. Vous refermez soigneusement le rabat, puis distribuez le reste. La famille et la personne qui réclame la dette reçoivent chacune moins que prévu.",
+        "after": "Vous prenez {amount} jetons dans l'enveloppe avant de remettre le reste. Le froissement du papier paraît soudain très fort.\n\nChez {family}, quelqu'un compte sa part et lève les yeux. {creditor} compte aussi ce qu'il reçoit. Vous répétez les sommes que vous avez décidé de leur donner. Personne ne vous demande encore où est passée la différence.",
+        "variables_before": [
+          "amount"
+        ],
+        "variables_after": [
+          "amount",
+          "creditor",
+          "family"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Sacas {amount} fichas antes de la entrega. Cierras con cuidado la solapa y repartes el resto. La familia y quien reclama la deuda reciben menos de lo previsto.",
+        "after": "Te quedas con {amount} fichas del sobre antes de entregar el resto. El papel parece crujir demasiado fuerte entre tus manos.\n\nEn casa de {family}, alguien cuenta su parte y levanta la vista. {creditor} también cuenta lo recibido. Repites las cantidades que has decidido darles. Todavía nadie te pregunta dónde fue a parar la diferencia.",
+        "variables_before": [
+          "amount"
+        ],
+        "variables_after": [
+          "amount",
+          "creditor",
+          "family"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/39-long-story-arcs.js",
+        "before": "Átadás előtt kiveszel {amount} zsetont. Gondosan visszahajtod a boríték fülét, aztán szétosztod a maradékot. A család és a hitelező is kevesebbet kap a vártnál.",
+        "after": "{amount} zsetont kiveszel a borítékból, mielőtt átadnád a maradékot. A papír zizegése hirtelen túl hangosnak tűnik.\n\n{family} otthonában valaki megszámolja a részét és felnéz. {creditor} is számol. Megismétled az összegeket, amelyeket nekik szántál. Egyelőre senki sem kérdezi, hová lett a különbözet.",
+        "variables_before": [
+          "amount"
+        ],
+        "variables_after": [
+          "amount",
+          "creditor",
+          "family"
+        ]
+      }
+    },
+    "upper.story.dinner.lead": {
+      "en": {
+        "file": "javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You take a seat at a private Upper District dinner. Between courses, {host} lets slip that the Council is preparing {policy}. The official announcement is expected in a few days. The clink of cutlery continues. \"We should buy before the announcement,\" murmurs a voice to your left.",
+        "after": "At a private dinner in the Upper District, the plates have barely been cleared when {host} mentions, as though it were common knowledge, that the Council is preparing {policy}. The announcement is still days away.\n\n“We should buy ahead,” someone on your left murmurs, crushing breadcrumbs into a napkin.\n\nAcross the table, another guest puts down a glass. “My sister lives down below. She can barely put three tokens aside as it is.”\n\n“Then warn her,” comes the reply, without looking up. “Just don't warn the whole district before I've done my sums.”\n\n{host} sets down a fork. “I told you because we're dining together, not to start an argument.” The next course arrives. Conversation moves on, but the news stays with you.",
+        "variables_before": [
+          "host",
+          "policy"
+        ],
+        "variables_after": [
+          "host",
+          "policy"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous prenez place à un dîner privé des Quartiers Hauts. Entre deux plats, {host} laisse échapper que le Conseil prépare {policy}. L’annonce officielle n’est attendue que dans quelques jours. Les couverts continuent de tinter. « Il faut acheter avant l’annonce », souffle quelqu’un à votre gauche.",
+        "after": "Au dîner privé des Quartiers hauts, le service vient à peine de débarrasser les assiettes que {host} mentionne, comme une affaire déjà entendue, que le Conseil prépare {policy}. L'annonce ne doit venir que dans quelques jours.\n\n« Il faudrait acheter avant », murmure une personne à votre gauche, en étalant de la mie de pain sur la nappe.\n\nEn face, quelqu'un repose son verre. « Ma sœur vit en bas. Elle n'arrive déjà pas à mettre de côté trois jetons. »\n\n« Alors prévenez-la », répond la première voix, sans relever la tête. « Mais ne prévenez pas tout le quartier avant que j'aie fait mes comptes. »\n\n{host} pose sa fourchette. « Je vous l'ai dit parce qu'on dîne ensemble, pas pour qu'on se dispute. » Le plat suivant arrive. La conversation reprend ailleurs, mais la nouvelle reste entre vous.",
+        "variables_before": [
+          "host",
+          "policy"
+        ],
+        "variables_after": [
+          "host",
+          "policy"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Tomas asiento en una cena privada de los Barrios Altos. Entre plato y plato, {host} deja escapar que el Consejo prepara {policy}. El anuncio oficial se espera dentro de unos días. Los cubiertos siguen tintineando. «Hay que comprar antes del anuncio», susurra alguien a tu izquierda.",
+        "after": "En una cena privada de los Barrios Altos, apenas han retirado los platos cuando {host} comenta, como si todo el mundo lo supiera ya, que el Consejo prepara {policy}. El anuncio oficial tardará unos días.\n\n«Conviene comprar antes», murmura alguien a tu izquierda, deshaciendo migas de pan sobre la servilleta.\n\nEnfrente, otra persona deja la copa. «Mi hermana vive abajo. Ya le cuesta reunir tres fichas».\n\n«Pues avísala», responde la primera voz sin levantar la cabeza. «Pero no avises a todo el barrio antes de que yo haga mis cuentas».\n\n{host} deja el tenedor. «Os lo he contado porque estamos cenando juntos, no para montar una pelea». Llega el siguiente plato. La conversación cambia de tema, pero tú sigues con la noticia.",
+        "variables_before": [
+          "host",
+          "policy"
+        ],
+        "variables_after": [
+          "host",
+          "policy"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Helyet foglalsz egy zártkörű vacsorán a Felső negyedben. {host} két fogás között elárulja, mit készít elő a Tanács: {policy}. A hivatalos bejelentést néhány nap múlva várják. Az evőeszközök tovább csörögnek. „Még a bejelentés előtt kell vásárolni” – súgja valaki a bal oldaladon.",
+        "after": "Egy felső negyedi zártkörű vacsorán még alig szedték le a tányérokat, amikor {host} olyan természetességgel említi, mintha mindenki tudná, hogy a Tanács ezt készíti elő: {policy}. A bejelentés még napokig várat magára.\n\n„Előtte kellene vásárolni” – súgja valaki balról, miközben kenyérmorzsát morzsol a szalvétára.\n\nSzemben egy másik vendég leteszi a poharat. „A húgom lent lakik. Már most is alig tud félretenni három zsetont.”\n\n„Akkor szólj neki” – feleli az első, fel sem nézve. „Csak ne az egész negyednek, mielőtt számoltam volna.”\n\n{host} leteszi a villát. „Azért mondtam el, mert együtt vacsorázunk, nem azért, hogy veszekedjetek.” Érkezik a következő fogás. A beszélgetés másra terelődik, de a hír veled marad.",
+        "variables_before": [
+          "host",
+          "policy"
+        ],
+        "variables_after": [
+          "host",
+          "policy"
+        ]
+      }
+    },
+    "upper.story.dinner.result.profit": {
+      "en": {
+        "file": "javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You quietly commit {amount} tokens before the announcement. {host} gives you a slight nod. \"Let’s keep our voices down.\"",
+        "after": "You commit {amount} tokens before the announcement. A guest slides the money out of the servants' view and counts it beneath the table.\n\n{host} barely meets your eyes. “I didn't hear a thing,” somebody says softly. At the far end, the guest who mentioned a sister has stopped eating.",
+        "variables_before": [
+          "amount",
+          "host"
+        ],
+        "variables_after": [
+          "amount",
+          "host"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous engagez discrètement {amount} jetons avant l’annonce. {host} vous adresse un léger signe de tête. « Inutile d’en parler plus fort. »",
+        "after": "Vous engagez {amount} jetons avant l'annonce. Un convive glisse la somme hors de vue du service, puis la compte sous la table.\n\n{host} ne vous regarde pas longtemps. « Je n'ai rien entendu », dit-on à mi-voix. À l'autre bout de la table, la personne qui parlait de sa sœur a cessé de manger.",
+        "variables_before": [
+          "amount",
+          "host"
+        ],
+        "variables_after": [
+          "amount",
+          "host"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Inviertes discretamente {amount} fichas antes del anuncio. {host} asiente apenas. «Mejor no alzar la voz.»",
+        "after": "Pones {amount} fichas antes del anuncio. Un comensal aparta el dinero de la vista del servicio y lo cuenta bajo la mesa.\n\n{host} apenas te mira. «Yo no he oído nada», dice alguien en voz baja. Al otro extremo, la persona que habló de su hermana ha dejado de comer.",
+        "variables_before": [
+          "amount",
+          "host"
+        ],
+        "variables_after": [
+          "amount",
+          "host"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Még a bejelentés előtt csendben lekötsz {amount} zsetont. {host} alig észrevehetően bólint. „Maradjunk halkak.”",
+        "after": "Még a bejelentés előtt lekötsz {amount} zsetont. Egy vendég a felszolgálók szeme elől az asztal alá húzza a pénzt, és ott számolja meg.\n\n{host} alig néz rád. „Én semmit sem hallottam” – mondja valaki halkan. Az asztal végén a testvérét emlegető vendég abbahagyja az evést.",
+        "variables_before": [
+          "amount",
+          "host"
+        ],
+        "variables_after": [
+          "amount",
+          "host"
+        ]
+      }
+    },
+    "upper.story.dinner.result.warned": {
+      "en": {
+        "file": "javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The warning passes from shop to shop, then from door to door in the Lower District. People ask when the measure will arrive; some families start planning their purchases. {host} reproaches you. \"That was supposed to stay in the dining room.\"",
+        "after": "The news passes from shop to shop in the Lower District. “When?” people ask. “And how much?” You can't give them an exact date. Some families begin planning purchases; others have nothing to spend in advance.\n\n{host} finds you later. “I invited you to dinner. I didn't ask you to ring the alarm in every street.” The complaint is about your broken confidence more than about the policy itself.",
+        "variables_before": [
+          "host"
+        ],
+        "variables_after": [
+          "host"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "L’avertissement passe de boutique en boutique, puis de porte en porte dans les Bas quartiers. On vous demande quand la mesure arrivera ; des familles commencent à préparer leurs achats. {host} vous le reproche : « Ça devait rester à table. »",
+        "after": "La nouvelle passe de boutique en boutique dans les Bas Quartiers. « Quand ? » demandent les gens. « Et de combien ? » Vous ne pouvez pas leur donner le jour exact. Certaines familles se dépêchent de prévoir leurs achats ; d'autres n'ont rien à avancer.\n\n{host} vous retrouve plus tard. « Je vous avais invité à dîner. Je ne vous avais pas chargé de faire sonner l'alarme dans toutes les rues. » Le reproche porte moins sur la politique que sur la confiance rompue.",
+        "variables_before": [
+          "host"
+        ],
+        "variables_after": [
+          "host"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El aviso pasa de tienda en tienda y luego de puerta en puerta por los Barrios Bajos. Te preguntan cuándo llegará la medida; algunas familias empiezan a planear sus compras. {host} te lo recrimina: «Eso no tenía que salir de aquella cena».",
+        "after": "La noticia pasa de tienda en tienda por los Barrios Bajos. «¿Cuándo?», pregunta la gente. «¿Y cuánto?» No puedes darles una fecha exacta. Algunas familias preparan sus compras; otras no tienen nada que adelantar.\n\n{host} te encuentra más tarde. «Te invité a cenar. No a dar la alarma por todas las calles». Le molesta más la confianza rota que la medida en sí.",
+        "variables_before": [
+          "host"
+        ],
+        "variables_after": [
+          "host"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A figyelmeztetés boltról boltra, majd ajtóról ajtóra terjed az Alsó negyedben. Azt kérdezik, mikor vezetik be az intézkedést; néhány család már előre tervezi a vásárlást. {host} számonkéri rajtad, miért beszéltél. „Ennek köztünk kellett volna maradnia.”",
+        "after": "A hír boltról boltra terjed az Alsó Negyedben. „Mikor?” – kérdezik. „És mennyivel?” Pontos napot nem tudsz mondani. Néhány család előre tervezi a vásárlást; másoknak nincs miből előre költeniük.\n\n{host} később megkeres. „Vacsorára hívtalak. Nem arra, hogy minden utcában riadót fújj.” Inkább a megszegett bizalom fáj, mint maga az intézkedés.",
+        "variables_before": [
+          "host"
+        ],
+        "variables_after": [
+          "host"
+        ]
+      }
+    },
+    "upper.story.dinner.result.sold": {
+      "en": {
+        "file": "javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "{buyer} hands over {amount} tokens. \"You got this to me before the announcement. I owe you one.\"",
+        "after": "{buyer} pays you {amount} tokens, then closes your fingers around them.\n\n“Who else knows?” The question comes before any thanks. You get no answer about what will happen to the information. {buyer} is already thinking about whom to speak to next.",
+        "variables_before": [
+          "amount",
+          "buyer"
+        ],
+        "variables_after": [
+          "amount",
+          "buyer"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "{buyer} vous remet {amount} jetons. « Une nouvelle comme ça, avant l’annonce… Je vous en dois une. »",
+        "after": "{buyer} vous remet {amount} jetons, puis referme vos doigts sur la somme.\n\n« Qui d'autre le sait ? » La question vient avant le merci. Vous n'obtenez pas de réponse en retour sur ce que l'information va devenir. {buyer} est déjà en train de réfléchir à qui parler ensuite.",
+        "variables_before": [
+          "amount",
+          "buyer"
+        ],
+        "variables_after": [
+          "amount",
+          "buyer"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "{buyer} te entrega {amount} fichas. «Que me lo digas antes del anuncio… Te debo una.»",
+        "after": "{buyer} te entrega {amount} fichas y te cierra los dedos sobre ellas.\n\n«¿Quién más lo sabe?» La pregunta llega antes que el agradecimiento. No consigues saber qué hará con la información. {buyer} ya está pensando con quién hablar después.",
+        "variables_before": [
+          "amount",
+          "buyer"
+        ],
+        "variables_after": [
+          "amount",
+          "buyer"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "{buyer} átad {amount} zsetont. „Még a bejelentés előtt szóltál. Jövök neked eggyel.”",
+        "after": "{buyer} átad {amount} zsetont, majd ráhajtja az ujjaidat a pénzre.\n\n„Ki tud még róla?” A kérdés előbb jön, mint a köszönet. Arról nem kapsz választ, mire használják a hírt. {buyer} már azt számolgatja, kivel beszéljen utána.",
+        "variables_before": [
+          "amount",
+          "buyer"
+        ],
+        "variables_after": [
+          "amount",
+          "buyer"
+        ]
+      }
+    },
+    "upper.story.dinner.result.council": {
+      "en": {
+        "file": "javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "Your account of the dinner reaches the Council. The names and the time are noted down, and you are thanked. In the Upper District, people mostly want to know why you talked.",
+        "after": "At the Council, a clerk makes you repeat what was said over dinner. “Who sat to your right? Who spoke first?” The names and time are written down.\n\nLater, in the Upper District, nobody asks whether the policy is fair. “Did you really give them every name?” an acquaintance whispers before walking away.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "fr": {
+        "file": "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le récit du dîner remonte au Conseil. On vous remercie après avoir noté les noms et l’heure. Dans les Quartiers Hauts, on vous demande surtout pourquoi vous avez parlé.",
+        "after": "Au Conseil, un greffier vous fait répéter la phrase entendue au dîner. « Qui était assis à votre droite ? Et qui a parlé en premier ? » Les noms et l'heure sont consignés.\n\nPlus tard, dans les Quartiers hauts, on ne vous demande pas si la mesure est juste. « Vous avez vraiment donné tous les noms ? », souffle une connaissance avant de s'éloigner.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "es": {
+        "file": "javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Tu relato de la cena llega al Consejo. Anotan los nombres y la hora, y te dan las gracias. En los Barrios Altos, lo que quieren saber es por qué hablaste.",
+        "after": "En el Consejo, un escribiente te hace repetir lo que se dijo durante la cena. «¿Quién estaba a tu derecha? ¿Quién habló primero?» Anotan los nombres y la hora.\n\nMás tarde, en los Barrios Altos, nadie te pregunta si la medida es justa. «¿De verdad diste todos los nombres?», susurra alguien conocido antes de alejarse.",
+        "variables_before": [],
+        "variables_after": []
+      },
+      "hu": {
+        "file": "javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Elmondod a Tanácsnál, mi hangzott el a vacsorán. Feljegyzik a neveket és az időpontot, aztán megköszönik, hogy szóltál. A Felső negyedben inkább azt kérdezik, miért kellett beszélned.",
+        "after": "A Tanácsnál egy írnok újra elmondatja veled, mi hangzott el a vacsorán. „Ki ült a jobbján? Ki szólalt meg először?” Feljegyzik a neveket és az időpontot.\n\nKésőbb, a Felső Negyedben senki sem azt kérdezi, igazságos-e az intézkedés. „Tényleg minden nevet elmondtál?” – súgja egy ismerős, majd továbbáll.",
+        "variables_before": [],
+        "variables_after": []
+      }
+    },
+    "upper.story.dinner.result.silent": {
+      "en": {
+        "file": "javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You leave without using what you know. {host} says goodbye to you a little more warmly than to the others.",
+        "after": "You neither share nor use the news. As you leave, {host} walks you to the door.\n\n“Thank you for coming.” After a pause: “And thank you for not turning dinner into a Council hearing.” You leave with the same knowledge as the other guests, and no agreement to act on it.",
+        "variables_before": [
+          "host"
+        ],
+        "variables_after": [
+          "host"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous repartez sans vous servir de ce que vous savez. {host} vous salue un peu plus chaleureusement que les autres.",
+        "after": "Vous ne dites rien et ne faites rien de la nouvelle. Au départ, {host} vous accompagne jusqu'à la porte.\n\n« Merci d'être venu. » Après une hésitation : « Et merci de ne pas avoir transformé le repas en séance du Conseil. » Vous repartez avec la même information que les autres convives, et aucun engagement.",
+        "variables_before": [
+          "host"
+        ],
+        "variables_after": [
+          "host"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Te marchas sin aprovechar lo que sabes. {host} te despide con algo más de calidez que a los demás.",
+        "after": "No haces nada con la noticia ni la compartes. Al despedirte, {host} te acompaña a la puerta.\n\n«Gracias por venir». Tras una pausa: «Y por no convertir la cena en una sesión del Consejo». Sales con la misma información que los demás, sin compromiso alguno.",
+        "variables_before": [
+          "host"
+        ],
+        "variables_after": [
+          "host"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Úgy távozol, hogy nem használod fel, amit tudsz. {host} kicsit szívélyesebben búcsúzik tőled, mint a többi vendégtől.",
+        "after": "Nem használod fel és nem adod tovább a hírt. Távozáskor {host} elkísér az ajtóig.\n\n„Köszönöm, hogy eljöttél.” Kis szünet után hozzáteszi: „És hogy nem csináltál tanácsülést a vacsorából.” Ugyanazzal a tudással távozol, mint a többi vendég, de semmire sem kötelezted el magad.",
+        "variables_before": [
+          "host"
+        ],
+        "variables_after": [
+          "host"
+        ]
+      }
+    },
+    "upper.story.dinner.after.result.profit": {
+      "en": {
+        "file": "javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The Council announces {policy}. You receive {amount} tokens in total from the money you put up before the announcement. Others read the notice again and count their tokens.",
+        "after": "The Council announces {policy}. Your advance position pays out {amount} tokens in total, including the money you put in. At the counter you collect the sum while two residents reread the posted notice.\n\n“So it was true,” one says. The other checks a purse before asking when people will have to pay more.",
+        "variables_before": [
+          "amount",
+          "policy"
+        ],
+        "variables_after": [
+          "amount",
+          "policy"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le Conseil annonce {policy}. Vous recevez {amount} jetons au total pour votre mise d’avant l’annonce. Autour de vous, on relit l’avis et on fait ses comptes.",
+        "after": "Le Conseil annonce {policy}. Votre mise rapporte {amount} jetons au total, somme récupérée comprise. Au comptoir, on vous remet le paiement pendant que deux habitants relisent l'avis affiché.\n\n« C'était donc vrai », dit l'un. L'autre regarde sa bourse avant de demander à partir de quand il faudra payer davantage.",
+        "variables_before": [
+          "amount",
+          "policy"
+        ],
+        "variables_after": [
+          "amount",
+          "policy"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El Consejo anuncia {policy}. Recibes {amount} fichas en total por lo que invertiste antes del anuncio. A tu alrededor vuelven a leer el aviso y hacen cuentas.",
+        "after": "El Consejo anuncia {policy}. Tu operación rinde {amount} fichas en total, incluida la inversión inicial. Cobras en el mostrador mientras dos vecinos releen el aviso expuesto.\n\n«Así que era verdad», dice uno. El otro mira su bolsa antes de preguntar cuándo tendrán que pagar más.",
+        "variables_before": [
+          "amount",
+          "policy"
+        ],
+        "variables_after": [
+          "amount",
+          "policy"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A Tanács most bejelenti, mit vezetnek be: {policy}. Megkapod az előre befektetett pénzedet és a hasznot: összesen {amount} zsetont. Körülötted újraolvassák a közleményt, és számolgatni kezdenek.",
+        "after": "A Tanács bejelenti az intézkedést: {policy}. A korábbi befektetésed összesen {amount} zsetont hoz, a betett összeggel együtt. A pultnál átveszed a pénzt, miközben két lakó újraolvassa a kifüggesztett hirdetményt.\n\n„Szóval igaz volt” – mondja az egyik. A másik a pénztárcájába néz, majd megkérdezi, mikor kell majd többet fizetni.",
+        "variables_before": [
+          "amount",
+          "policy"
+        ],
+        "variables_after": [
+          "amount",
+          "policy"
+        ]
+      }
+    },
+    "upper.story.dinner.after.result.warned": {
+      "en": {
+        "file": "javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The Council announces {policy}. In the Lower District, some families had time to plan their purchases. \"Good thing we listened.\" There are still difficulties, but the warning has softened some of them. In the Upper District, a conversation stops as you approach.",
+        "after": "The Council announces {policy}. In the Lower District, some families managed to buy supplies or make plans before the rise. “We're not better off,” a woman says, lifting her basket, “but at least we knew beforehand.”\n\nIn the Upper District, talk stops when you approach a table. Word of your warning has reached it before you.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le Conseil annonce {policy}. Dans les Bas quartiers, des familles ont eu le temps de préparer leurs achats. « On a bien fait d’écouter. » Les difficultés restent, mais l’avertissement en a amorti une partie. Dans les Quartiers Hauts, une discussion s’interrompt à votre approche.",
+        "after": "Le Conseil annonce {policy}. Dans les Bas Quartiers, certaines familles ont pu acheter ou s'organiser avant la hausse. « On ne s'en sort pas mieux », dit une femme en soulevant son panier, « mais au moins on l'a su avant. »\n\nDans les Quartiers hauts, on cesse de parler lorsque vous approchez d'une table. La rumeur de votre avertissement vous a précédé.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El Consejo anuncia {policy}. En los Barrios Bajos, algunas familias han tenido tiempo de preparar sus compras. «Menos mal que escuchamos.» Las dificultades siguen, pero el aviso ha suavizado parte de ellas. En los Barrios Altos, una conversación se interrumpe cuando te acercas.",
+        "after": "El Consejo anuncia {policy}. En los Barrios Bajos, algunas familias pudieron comprar o prepararse antes de la subida. «No estamos mejor», dice una mujer levantando su cesta, «pero por lo menos nos avisaron».\n\nEn los Barrios Altos, las conversaciones se interrumpen cuando te acercas a una mesa. Allí ya han oído que diste la alerta.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A Tanács most bejelenti, mit vezetnek be: {policy}. Az Alsó negyedben néhány családnak volt ideje előre megtervezni a vásárlást. „Jó, hogy hallgattunk rá.” A nehézségek megmaradnak, de a figyelmeztetés enyhít rajtuk. A Felső negyedben egy beszélgetés félbeszakad, amikor közelebb lépsz.",
+        "after": "A Tanács bejelenti az intézkedést: {policy}. Az Alsó Negyedben néhány családnak sikerült előre vásárolnia vagy felkészülnie. „Nem lett könnyebb” – mondja egy nő, felemelve a kosarát –, „de legalább tudtunk róla.”\n\nA Felső Negyedben egy asztalnál elhallgatnak, amikor odalépsz. Híre ment, hogy figyelmeztetted az embereket.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      }
+    },
+    "upper.story.dinner.after.result.sold": {
+      "en": {
+        "file": "javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The Council announces {policy}. The person who bought the tip from you had already prepared. Quiet questions begin slipping into conversations. \"How did they know? Who told them?\"",
+        "after": "The Council announces {policy}. The person who bought your information has already made arrangements. In a queue, somebody points them out with a nod.\n\n“Funny how some people always know yesterday what the rest of us find out tomorrow.” Nobody says your name; people talk only about those who knew.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le Conseil annonce {policy}. La personne qui vous a acheté l’information avait déjà pris ses dispositions. Des questions se glissent dans les conversations : « Comment savait-on ? Qui avait parlé ? »",
+        "after": "Le Conseil annonce {policy}. La personne qui vous avait acheté la nouvelle a déjà pris ses dispositions. Dans une file d'attente, quelqu'un la montre du menton.\n\n« Curieux comme certains savent toujours la veille ce que les autres apprennent le lendemain. » Personne ne prononce votre nom ; on parle seulement de ceux qui savaient.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El Consejo anuncia {policy}. Quien te compró la información ya había hecho sus preparativos. Empiezan las preguntas en voz baja: «¿Cómo lo sabía? ¿Quién se lo contó?»",
+        "after": "El Consejo anuncia {policy}. La persona que te compró el aviso ya ha tomado sus medidas. En una cola, alguien la señala con la barbilla.\n\n«Qué curioso que algunos sepan ayer lo que los demás nos enteramos mañana». Nadie dice tu nombre; solo hablan de quienes lo sabían.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A Tanács most bejelenti, mit vezetnek be: {policy}. Aki megvette tőled a hírt, már felkészült rá. Halk kérdések vegyülnek a beszélgetésekbe. „Honnan tudta? Ki szólt neki?”",
+        "after": "A Tanács bejelenti az intézkedést: {policy}. Aki megvette tőled az információt, már megtette a lépéseit. Egy sorban valaki az állával feléje int.\n\n„Érdekes, egyesek mindig tegnap tudják meg azt, amiről mi csak holnap hallunk.” A nevedet senki sem mondja ki; csak azokról beszélnek, akik tudták.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      }
+    },
+    "upper.story.dinner.after.result.silent": {
+      "en": {
+        "file": "javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The Council announces {policy}. A voice next to you reads the notice aloud, then swears. You recognise what was discussed at the dinner several days earlier.",
+        "after": "The Council announces {policy}. Nearby, someone reads the notice aloud. One person objects; another asks whether the measure is already in force.\n\nYou recognise the words from dinner. At that table, days earlier, nobody thought to ask that question.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      },
+      "fr": {
+        "file": "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le Conseil annonce {policy}. À côté de vous, quelqu’un relit l’avis à voix haute, puis jure. Vous reconnaissez la mesure évoquée au dîner, plusieurs jours plus tôt.",
+        "after": "Le Conseil annonce {policy}. Près de vous, quelqu'un lit le texte à voix haute. Une personne proteste, une autre demande si la mesure est déjà entrée en vigueur.\n\nVous reconnaissez les mots du dîner. À cette table, plusieurs jours plus tôt, personne n'avait posé cette question.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      },
+      "es": {
+        "file": "javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El Consejo anuncia {policy}. Alguien a tu lado lee el aviso en voz alta y suelta una maldición. Reconoces la medida de la que se habló en la cena, varios días antes.",
+        "after": "El Consejo anuncia {policy}. Cerca de ti, alguien lee el aviso en voz alta. Una persona protesta; otra pregunta si la medida ya está en vigor.\n\nReconoces las palabras de la cena. En aquella mesa, días antes, a nadie se le ocurrió hacer esa pregunta.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      },
+      "hu": {
+        "file": "javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A Tanács most bejelenti, mit vezetnek be: {policy}. Melletted valaki hangosan olvassa a közleményt, aztán káromkodik egyet. Erről már a vacsorán hallottál.",
+        "after": "A Tanács bejelenti az intézkedést: {policy}. A közeledben valaki hangosan olvassa a hirdetményt. Egy ember tiltakozik; egy másik azt kérdezi, életbe lépett-e már.\n\nFelismersz néhány szót a vacsoráról. Annál az asztalnál, napokkal korábban senkinek sem jutott eszébe ezt megkérdezni.",
+        "variables_before": [
+          "policy"
+        ],
+        "variables_after": [
+          "policy"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "sequence": 46,
+  "id": "long_dying_wants_out_after",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.dying.after.clothes",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.after.message",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.after.possessions",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.after.result.council",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.after.result.family",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.after.result.kept",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 16,
+  "notes": "Six clés relues en quatre langues contre les trois issues de openDyingAfter. Clothes et remise familiale déjà naturelles préservées. Possessions confirme le corps réellement trouvé et la mort marquée par le runtime, sans en déduire un trajet volontaire précis. Message reste authentique et postérieur au départ, sans pronostic médical certain ni guérison affirmée. Résultats communs compatibles avec affaires, vêtements ou lettre ; pas de secret éternel garanti ou de censure politique inventée. Le gain de quatre jetons limité à possessions et les autres effets restent inchangés. Aucun nouveau placeholder ni mécanisme.",
+  "entries": {
+    "long.dying.after.message": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Une expédition rentre avec un court message. Il est de {patient}, l'écriture ne laisse aucun doute, et il date de bien après le moment où le malade n'aurait plus dû pouvoir marcher. Quelque part dehors, il y a eu une rencontre, et ces quelques mots ont fait tout le chemin jusqu'au Bastion.",
+        "after": "Une expédition rapporte un court message. L’écriture est bien celle de {patient}. Le texte a été rédigé après le départ et parle d’une rencontre dehors. Les porteurs attendent pendant que vous le relisez."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "An expedition comes back with a short message. It's from {patient}, no doubt about the handwriting, and it was written long after the point when the patient should no longer have been able to walk. Somewhere outside, there was a meeting, and these few words made it all the way back to the Bastion.",
+        "after": "An expedition brings back a short message. The handwriting is unmistakably {patient}’s. It was written after the departure and mentions a meeting outside. The porters wait while you read it again."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Una expedición regresa con un mensaje breve. Es de {patient}, la letra no deja lugar a dudas, y está escrito mucho después del momento en que el enfermo ya no debería haber podido caminar. En algún lugar de fuera hubo un encuentro, y estas pocas palabras han hecho todo el camino hasta el Bastión.",
+        "after": "Una expedición trae un mensaje breve. La letra es sin duda la de {patient}. El texto fue escrito después de la salida y habla de un encuentro fuera. Quienes lo trajeron esperan mientras lo vuelves a leer."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Egy expedíció rövid üzenettel tér vissza. A kézírás alapján kétségtelen, hogy a feladó {patient}, és jóval azután írta, hogy a betegnek már járni sem lett volna szabad tudnia. Valahol odakint találkozott valakivel, és ez a néhány szó egészen a Bástyáig eljutott.",
+        "after": "Egy expedíció rövid üzenettel tér vissza. A kézírás alapján a feladó kétségtelenül {patient}. A szöveg a távozás után íródott, és egy kinti találkozásról szól. A hordárok várnak, amíg újra elolvasod."
+      }
+    },
+    "long.dying.after.possessions": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Quelques jours plus tard, une expédition rapporte le petit paquet d'affaires de {patient}, ficelé avec un bout de câble. Le corps était loin, très loin pour quelqu'un dans cet état : il a fallu marcher longtemps, et le vouloir. Les porteurs posent le paquet devant vous et attendent de savoir à qui il revient.",
+        "after": "Une expédition rapporte le petit paquet d’affaires de {patient}, ficelé avec un bout de câble. « Le corps était loin. Vraiment loin », vous dit-on en le posant devant vous. Les porteurs attendent de savoir à qui remettre le paquet."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A few days later, an expedition brings back {patient}'s small bundle of belongings, tied up with a length of cable. The body was far away, very far for someone in that condition: it took a long walk, and real will. The porters set the bundle down in front of you and wait to hear who it belongs to now.",
+        "after": "An expedition brings back {patient}’s small bundle of belongings, tied with a length of cable. “The body was far out. Really far,” they tell you as they set it down. The porters wait to hear who should receive the bundle."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Unos días después, una expedición trae el pequeño hatillo de pertenencias de {patient}, atado con un trozo de cable. El cuerpo estaba lejos, muy lejos para alguien en ese estado: hizo falta caminar mucho, y quererlo de verdad. Los porteadores dejan el hatillo ante ti y esperan a saber a quién le corresponde.",
+        "after": "Una expedición trae el pequeño hatillo de pertenencias de {patient}, atado con un trozo de cable. «El cuerpo estaba lejos. Muy lejos», te dicen al dejarlo delante de ti. Esperan a saber a quién entregar el hatillo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Néhány nappal később egy expedíció visszahozza {patient} kis batyuját, egy darab kábellel összekötve. A testet messze találták, nagyon messze ahhoz képest, hogy milyen állapotban volt: sokáig kellett gyalogolni, és nagyon akarni. A hordárok eléd teszik a batyut, és várják, kinek jár.",
+        "after": "Egy expedíció visszahozza {patient} kis batyuját, egy darab kábellel összekötve. „Messze volt a test. Nagyon messze” – mondják, miközben eléd teszik. A hordárok várják, kinek adják át a batyut."
+      }
+    },
+    "long.dying.after.result.council": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous portez le tout au Conseil. Un greffier inscrit tout dans un registre, puis range ce qui est revenu dans un tiroir qui ferme à clé. Si une information se cachait là-dedans, ce sont désormais des fonctionnaires qui décideront si le Bastion a le droit de la connaître.",
+        "after": "Vous portez le tout au Conseil. Un greffier inscrit ce qui est revenu dans un registre, puis le range dans un tiroir. La clé tourne dans la serrure avant qu’on passe à la personne suivante."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You take it all to the Council. A clerk logs everything in a register, then locks what came back away in a drawer. If there was information hidden in any of it, officials will now decide whether the Bastion gets to know it.",
+        "after": "You take it all to the Council. A clerk records what came back in a register, then puts it in a drawer. The key turns in the lock before they move on to the next person."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Lo llevas todo al Consejo. Un escribano lo anota todo en un registro y luego guarda lo recuperado en un cajón con llave. Si había alguna información oculta ahí, ahora serán unos funcionarios quienes decidan si el Bastión tiene derecho a conocerla.",
+        "after": "Lo llevas todo al Consejo. Anotan en un registro lo que ha vuelto y lo guardan en un cajón. La llave gira en la cerradura antes de que atiendan a la siguiente persona."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Mindent a Tanácshoz viszel. Egy írnok mindent bevezet egy nyilvántartásba, aztán elzárja egy fiókba, ami visszajött. Ha rejtőzött benne bármilyen információ, mostantól hivatalnokok döntik el, megtudhatja-e a Bástya.",
+        "after": "Mindent a Tanácshoz viszel. Egy írnok bevezeti a nyilvántartásba, ami visszakerült, aztán fiókba teszi. Elfordul a kulcs a zárban, és már a következő emberrel foglalkoznak."
+      }
+    },
+    "long.dying.after.result.kept": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous gardez ce qui est revenu. S'il y avait là-dedans quelque chose de précieux, d'utile ou de gênant pour quelqu'un de haut placé, personne d'autre que vous ne le saura. Dans la famille, on attend encore des nouvelles.",
+        "after": "Vous gardez ce qui est revenu et le rangez dans vos affaires. Vous ne transmettez rien à la famille."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You keep what came back. If there was anything valuable, useful or awkward for someone high up in it, nobody but you will ever know. The family is still waiting for news.",
+        "after": "You keep what came back and put it among your belongings. You send none of it to the family."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Te quedas con lo que regresó. Si había ahí algo valioso, útil o incómodo para alguien de arriba, nadie más que tú lo sabrá. La familia sigue esperando noticias.",
+        "after": "Te quedas con lo que ha vuelto y lo guardas entre tus cosas. No entregas nada a la familia."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Megtartod, ami visszajött. Ha volt benne valami értékes, hasznos vagy kínos valakinek odafent, rajtad kívül senki sem fogja megtudni. A család még mindig hírekre vár.",
+        "after": "Megtartod, ami visszakerült, és elteszed a holmijaid közé. Semmit sem adsz át a családnak."
+      }
+    }
+  }
+}

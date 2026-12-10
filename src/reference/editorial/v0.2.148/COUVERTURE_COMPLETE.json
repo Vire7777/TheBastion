@@ -1,0 +1,35 @@
+{
+  "version": "0.2.148",
+  "base_version": "0.2.147",
+  "previously_fully_reviewed_stories": 35,
+  "previously_partial_stories": 15,
+  "newly_completed_stories": [
+    "bedside_turn",
+    "borrowed_coat",
+    "borrowed_name",
+    "bottle_ledger",
+    "cistern_queue",
+    "clean_apron",
+    "escaped_insects",
+    "feast_salt",
+    "friend_uniform",
+    "mercy_tax",
+    "quiet_hours",
+    "safe_machine",
+    "second_bowl",
+    "unsent_letter",
+    "witness_shoes"
+  ],
+  "remaining_unreviewed_story_records": 0,
+  "fully_reviewed_stories": 50,
+  "total_story_records": 432,
+  "newly_rewritten_records": 106,
+  "locales": [
+    "fr",
+    "en",
+    "es",
+    "hu"
+  ],
+  "newly_rewritten_localized_segments": 424,
+  "scope_note": "Persistent stories TEXT/RESULT only. Other event families, dynamic scenes and careers remain outside scope."
+}

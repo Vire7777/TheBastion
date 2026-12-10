@@ -1,0 +1,154 @@
+{
+  "sequence": 65,
+  "id": "serial_restaurant_body",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "serial.restaurant.lead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.restaurant.result.ask",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.restaurant.result.inspect",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.restaurant.result.inspect_unclear",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.restaurant.result.leave",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.salt_under_tongue",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 9,
+  "notes": "Six clés relues dans les quatre langues. Dialogue et départ conservés, ainsi que les bonnes versions de l’ouverture et de l’examen. Inspection incertaine rendue concrète sans perdre le sel intentionnellement placé ni prétendre expliquer les blessures. EN/ES/HU de l’indice alignés sur le caractère hypothétique du symbole : pas de « message récurrent » exigeant une découverte antérieure. Sel sec sous la langue, ajouté après la mort et non cause du décès, conservé. Deux mots hongrois précisés ; aucun effet, gain ou ordre entre lieux ajouté.",
+  "entries": {
+    "serial.restaurant.lead": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Un serveur peste : la porte du garde-manger est coincée depuis une demi-heure. Deux personnes finissent par la forcer, et le corps d'un adulte bascule de derrière les sacs empilés. La cuisine ne s'arrête pas. Elle devient seulement plus silencieuse.",
+        "after": "Un serveur peste : la porte du garde-manger est coincée depuis une demi-heure. Deux personnes finissent par la forcer, et le corps d'un adulte bascule de derrière les sacs empilés. La cuisine ne s'arrête pas. Elle devient seulement plus silencieuse."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "A server is grumbling that the pantry door has been jammed for half an hour. Two people finally force it, and an adult's body tips out from behind the stacked sacks. The kitchen does not stop. It just gets quieter.",
+        "after": "A server is grumbling that the pantry door has been jammed for half an hour. Two people finally force it, and an adult's body tips out from behind the stacked sacks. The kitchen does not stop. It just gets quieter."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Un camarero refunfuña: la puerta de la despensa lleva media hora atascada. Dos personas acaban forzándola, y el cuerpo de un adulto cae desde detrás de los sacos apilados. La cocina no se detiene. Solo se vuelve más silenciosa.",
+        "after": "Un camarero refunfuña: la puerta de la despensa lleva media hora atascada. Dos personas acaban forzándola, y el cuerpo de un adulto cae desde detrás de los sacos apilados. La cocina no se detiene. Solo se vuelve más silenciosa."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Egy tálaló morog, hogy a kamraajtó már fél órája beragadt. Végül ketten kifeszítik, és egy felnőtt teste dől ki az egymásra rakott zsákok mögül. A konyha nem áll le. Csak halkabb lesz.",
+        "after": "Egy felszolgáló morog, hogy a kamraajtó már fél órája beragadt. Végül ketten kifeszítik, és egy felnőtt teste dől ki az egymásra rakott zsákok mögül. A konyha nem áll le. Csak halkabb lesz."
+      }
+    },
+    "serial.restaurant.result.inspect": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Quelqu'un a tassé du gros sel sec sous la langue du mort. Ce n'est pas le sel qui a tué : on l'a ajouté après, comme une signature. Le message tient en un mot : assécher.",
+        "after": "Quelqu'un a tassé du gros sel sec sous la langue du mort. Ce n'est pas le sel qui a tué : on l'a ajouté après, comme une signature. Le message tient en un mot : assécher."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Someone has packed coarse dry salt under the victim's tongue. The salt did not kill them: it was added afterwards, like a signature. The message comes down to one word: dry.",
+        "after": "Someone has packed coarse dry salt under the victim's tongue. The salt did not kill them: it was added afterwards, like a signature. The message comes down to one word: dry."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Alguien ha embutido sal gruesa y seca bajo la lengua de la víctima. No fue la sal lo que la mató: la pusieron después, como una firma. El mensaje cabe en una palabra: secar.",
+        "after": "Alguien ha embutido sal gruesa y seca bajo la lengua de la víctima. No fue la sal lo que la mató: la pusieron después, como una firma. El mensaje cabe en una palabra: secar."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Valaki durva, száraz sót tömött az áldozat nyelve alá. Nem a só ölte meg: utólag tették oda, akár egy aláírást. Az üzenet egyetlen szó: kiszárítani.",
+        "after": "Valaki nagy szemű, száraz sót tömött az áldozat nyelve alá. Nem a só ölte meg: utólag tették oda, akár egy aláírást. Az üzenet egyetlen szó: kiszárítani."
+      }
+    },
+    "serial.restaurant.result.inspect_unclear": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Vous ne savez pas lire les blessures, mais le sel sous la langue ne peut être ni un accident ni une contamination de cuisine.",
+        "after": "Vous n’arrivez pas à comprendre les blessures. Le sel, en revanche, est tassé sous la langue. Il n’a pas pu y tomber par accident pendant le travail en cuisine."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "You cannot read the injuries, but the salt under the tongue is impossible to mistake for an accident or kitchen contamination.",
+        "after": "The injuries tell you little. But the salt is packed under the tongue. It did not get there through a spill in the kitchen."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "No sabes interpretar las heridas, pero es imposible confundir la sal bajo la lengua con un accidente o con contaminación de la cocina.",
+        "after": "Las heridas no te aclaran qué ocurrió. Pero la sal está apretada bajo la lengua. No ha podido acabar ahí por un descuido mientras trabajaban en la cocina."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A sérüléseket nem tudod biztosan értelmezni, de a nyelv alatti sót lehetetlen balesetnek vagy konyhai szennyeződésnek nézni.",
+        "after": "A sérülésekből nem tudod megállapítani, mi történt. A sót viszont a nyelv alá tömték. Nem kerülhetett oda véletlenül a konyhai munka közben."
+      }
+    },
+    "serial.clue.salt_under_tongue": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Restaurant communal — du sel sec avait été tassé sous la langue de la victime, comme si quelqu'un voulait symboliquement « assécher » le corps.",
+        "after": "Restaurant communal — du sel sec avait été tassé sous la langue de la victime, comme si quelqu'un voulait symboliquement « assécher » le corps."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Communal Restaurant — dry salt had been deliberately packed beneath the victim's tongue, a repeated idea of 'drying out' the body rather than a practical method of murder.",
+        "after": "Communal Restaurant — dry salt had been deliberately packed beneath the victim’s tongue, as if someone meant to symbolically “dry out” the body."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Comedor Comunal — habían introducido deliberadamente sal seca bajo la lengua de la víctima, una idea repetida de «secar» el cuerpo y no un método práctico para matar.",
+        "after": "Comedor Comunal — habían introducido deliberadamente sal seca bajo la lengua de la víctima, como si alguien quisiera «secar» el cuerpo de forma simbólica."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Közös Étkezde — száraz sót tömtek szándékosan az áldozat nyelve alá; a test „kiszárítása” visszatérő üzenetnek tűnik, nem valódi gyilkossági módszernek.",
+        "after": "Közös Étkezde — száraz sót tömtek szándékosan az áldozat nyelve alá, mintha valaki jelképesen ki akarta volna szárítani a testét."
+      }
+    }
+  }
+}

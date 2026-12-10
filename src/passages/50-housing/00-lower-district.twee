@@ -1,0 +1,14 @@
+:: BastionLowerDistrict
+<<run setup.World.arrive(10)>>\
+<<set _housing = setup.Housing.ensure()>>\
+<<nobr>>
+<section class="district-shell bastion-location-screen lower-district-screen">
+    <h1><<print setup.World.locationName(10)>></h1>
+
+    <div class="district-intro story-text-block lower-district-introduction">
+        <<textlines setup.LowerDistrict.currentDescription()>>
+    </div>
+
+    <<lowerdistrictpanel>>
+</section>
+<</nobr>>

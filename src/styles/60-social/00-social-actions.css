@@ -1,0 +1,54 @@
+/* =========================================================
+   SOUPIR: THE BASTION — EXTENDED SOCIAL ACTIONS
+   ========================================================= */
+
+.conversation-action-group-title {
+    width: 100%;
+    margin: 0.85rem 0 0.25rem;
+    padding: 0 0 0.3rem;
+    color: #b9afa4;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.conversation-action-group-title:first-child {
+    margin-top: 0;
+}
+
+.conversation-actions button.is-friendly {
+    color: #d7c79f;
+}
+
+.conversation-actions button.is-gift {
+    color: #d9b98e;
+}
+
+.conversation-actions button.is-romantic {
+    color: #d5a2a2;
+}
+
+.conversation-actions button.is-devious {
+    color: #b8b0d8;
+}
+
+.conversation-actions button.is-hostile {
+    color: #cf8478;
+}
+
+
+.conversation-actions button.is-hostile:hover,
+.conversation-actions button.is-hostile:focus-visible {
+    color: #ef9c8e;
+}
+
+.conversation-gift-empty {
+    margin: 0.2rem 0 0.35rem;
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    font-style: italic;
+}

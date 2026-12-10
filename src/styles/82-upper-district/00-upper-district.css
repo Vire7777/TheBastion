@@ -1,0 +1,80 @@
+.upper-district-panel,
+.upper-gaming-panel,
+.upper-home-panel {
+    margin-top: 1.4rem;
+}
+
+.upper-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.upper-gate-hint {
+    margin: 0.85rem 0 0;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+@media (max-width: 720px) {
+    .upper-summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* v0.2.085: opt-in odds explanation. Compact even with a narrow viewport. */
+.upper-gaming-odds {
+    margin: 0.7rem 0 0.9rem;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid var(--border-color, #615b56);
+    border-radius: 0.35rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+.upper-gaming-odds summary { cursor: pointer; font-weight: 600; }
+.upper-gaming-odds summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.upper-gaming-odds p { margin: 0.65rem 0 0; overflow-wrap: anywhere; }
+
+/* v0.2.090: a readable management view, especially at 390px. */
+.underworld-club-section-090 { margin: .6rem 0; padding: .55rem .7rem;
+    border: 1px solid var(--border-color, #615b56); border-radius: .4rem; }
+.underworld-club-section-090 > summary { cursor: pointer; font-weight: 650;
+    overflow-wrap: anywhere; }
+.underworld-club-section-090 > summary:focus-visible { outline: 2px solid currentColor; }
+.underworld-club-section-090 > .central-action-list { margin: .75rem 0 0; min-width: 0; }
+@media (max-width: 600px) {
+  .underworld-club-management-075 { min-width: 0; max-width: 100%; }
+  .underworld-club-section-090 { margin: .45rem 0; }
+}
+
+/* v127: collapsible real gaming tables instead of 40+ stacked stake buttons.
+   Open a single table at a time on a small screen; the status stays visible. */
+.upper-gaming-table-127 { min-width: 0; max-width: 100%; margin: .65rem 0;
+    border: 1px solid var(--border-color, #615b56); border-radius: .4rem; }
+.upper-gaming-table-127 > summary { cursor: pointer; padding: .8rem .9rem;
+    font-weight: 700; overflow-wrap: anywhere; }
+.upper-gaming-table-127 > summary:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.upper-gaming-table-127 > .central-action-group { margin: 0; padding: .65rem; min-width: 0; }
+@media (max-width: 600px) {
+    .upper-gaming-table-127 > .central-action-group .central-action-list {
+        display: grid; grid-template-columns: minmax(0,1fr); min-width:0; }
+    .upper-gaming-panel button { max-width: 100%; overflow-wrap:anywhere; white-space:normal; }
+}
+
+/* v0.3.10: the casino's bet buttons must always be below its feeling text. */
+.upper-gaming-panel .upper-gaming-feeling {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 0;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.75rem;
+}
+.upper-gaming-panel .upper-gaming-feeling strong { text-align: left; }
+.upper-gaming-panel .upper-gaming-bets {
+    display: flex;
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 0;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-top: 0.35rem;
+}

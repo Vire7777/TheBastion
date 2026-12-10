@@ -1,0 +1,9 @@
+# Tests et limites — v248
+
+- `node src/build/validate-javascript.mjs` : architecture, manifest, syntaxe et traductions dynamiques contrôlés.
+- `TWEEGO_BIN=... TWEEGO_PATH=... node src/build/build-story.mjs` : build complet Tweego 2.1.1, 57 ressources, 366 modules JavaScript.
+- Suite Node `src/tests/run-tests.mjs` : **1 162 / 1 162 scénarios réussis sur les fichiers définitifs**, exécutés en **32 lots non chevauchants** (`TEST_SHARD_COUNT=32`), zéro assertion échouée ; il ne s'agit pas d'une unique exécution continue. 11 nouveaux tests v248.
+- Tests v248 : témoignages biographiques croisés authentiques, connaissance uniquement affichée, un fil unique sans croisement, mère/peluche et autre fait, conversation sans ancien sermon, extension dix jours échos publics, file modale, garde double clic, carnet physiquement égaré, RNG séparé et reprise événement en attente.
+- Sur une passe exploratoire avant correction, 2 anciennes assertions ne correspondaient plus au comportement désormais voulu ; elles ont été corrigées et la passe définitive a réussi sur la source figée. Deux assertions héritées ont été actualisées : une réponse neutre à la place de « pas de réponse » et la conservation volontaire d'un événement déjà sélectionné derrière une fenêtre bloquante.
+- Le script officiel `browser-smoke.mjs` attend désormais réellement la transition avant le deuxième clic du parcours de cadeau. Dans cet environnement Chromium renvoie cependant un titre « 127.0.0.1 » au lieu du jeu sur son origine locale. Ce smoke HTTP et la validation de la sauvegarde/rechargement HTTP ne sont pas réussis ni revendiqués comme tels.
+- Pas de simulation validée de cinq parties réelles 45 jours / quatre mondes 60 jours dans cette livraison. Les objectifs (3 croisements parlés, 5 habitants connus dans deux histoires à plusieurs actes et 20 récits personnels) restent des critères d'audit, et non des réussites déclarées.

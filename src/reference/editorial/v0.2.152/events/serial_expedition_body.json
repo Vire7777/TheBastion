@@ -1,0 +1,132 @@
+{
+  "sequence": 61,
+  "id": "serial_expedition_body",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "serial.expedition.lead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.expedition.result.inspect",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.expedition.result.leave",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.expedition.result.listen",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.expedition.rumours",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.cedar_resin_ash",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 3,
+  "localized_changes": 7,
+  "notes": "Six clés relues dans les quatre langues. Rumeurs, écoute et départ conservés ; aucune accusation n’est présentée comme un fait. L’ouverture conserve exactement {cancelled}, avec une formulation valable pour zéro, un ou plusieurs départs annulés ; seuls les départs programmés du jour sont annulés et la cour est fermée pour ce jour. Inspection sans tirage, cendre froide et résine après la mort conservées ; comparaison rituelle reste une impression. Indice de résine de cèdre acquis à l’ouverture, sans gain, coût ni ordre entre lieux ajouté.",
+  "entries": {
+    "serial.expedition.lead": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Personne ne crie les départs dans la Cour des expéditions. Aucun équipage ne charge. Sur le convoi préparé pour les Brûleurs, quelqu'un a hissé un cadavre et l'a ligoté là-haut, bien en vue. La cour est bouclée ; {cancelled} départs prévus sont annulés.",
+        "after": "Personne ne crie les départs dans la Cour des expéditions. Aucun équipage ne charge. Sur le convoi préparé pour les Brûleurs, quelqu’un a hissé un cadavre et l’a ligoté là-haut, bien en vue. La cour est bouclée pour la journée. Nombre de départs prévus annulés : {cancelled}."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Nobody is calling departures in the Expedition Yard. No crews are loading. On top of the convoy prepared for the Burners, someone has hauled up a corpse and tied it there in plain view. The yard is sealed off; {cancelled} scheduled departures have been cancelled.",
+        "after": "Nobody is calling departures in the Expedition Yard. No crews are loading. On top of the convoy prepared for the Burners, someone has hauled up a corpse and tied it there in plain view. The yard is sealed off for the day. Scheduled departures cancelled: {cancelled}."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Nadie anuncia salidas en el Patio de Expediciones. Ninguna cuadrilla carga. Sobre el convoy preparado para los Quemadores, alguien ha subido un cadáver y lo ha atado allí arriba, bien a la vista. El patio está acordonado; se han cancelado {cancelled} salidas previstas.",
+        "after": "Nadie anuncia salidas en el Patio de Expediciones. Ninguna cuadrilla carga. Sobre el convoy preparado para los Quemadores, alguien ha subido un cadáver y lo ha atado allí arriba, bien a la vista. El patio está acordonado por hoy. Salidas previstas canceladas: {cancelled}."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Az Expedíciós udvaron senki sem kiabálja az indulásokat. Egyetlen csapat sem rakodik. Az Égetőknek előkészített konvoj tetejére valaki felhúzott egy holttestet, és jól láthatóan odakötözte. Az udvart lezárták; {cancelled} tervezett indulást töröltek.",
+        "after": "Az Expedíciós udvaron senki sem kiabálja az indulásokat. Egyetlen csapat sem rakodik. Az Égetőknek előkészített konvoj tetejére valaki felhúzott egy holttestet, és jól láthatóan odakötözte. Az udvart lezárták; {cancelled} tervezett indulást töröltek."
+      }
+    },
+    "serial.expedition.result.inspect": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "La cendre est froide et sent la résine amère. Elle a été tassée dans la bouche après la mort. Personne ne fait ça par accident.",
+        "after": "La cendre est froide et sent la résine amère. Elle a été tassée dans la bouche après la mort. Personne ne fait ça par accident."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "The ash is cold and mixed with a bitter resinous smell. It was placed in the mouth after death. The detail feels deliberate, almost ceremonial.",
+        "after": "The ash is cold and smells of bitter resin. It was packed into the mouth after death, almost as if it were part of a ceremony."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "La ceniza está fría y mezclada con un olor amargo a resina. Fue colocada en la boca después de la muerte. El detalle parece deliberado, casi ceremonial.",
+        "after": "La ceniza está fría y huele a resina amarga. La introdujeron en la boca después de la muerte, casi como si fuera parte de una ceremonia."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A hamu hideg, és keserű, gyantás szag keveredik bele. A halál után tették a szájba. A részlet szándékosnak, szinte szertartásosnak hat.",
+        "after": "A hamu hideg, és keserű gyantaszaga van. A halál után tömték a szájba, mintha valamilyen szertartás része lenne."
+      }
+    },
+    "serial.clue.cedar_resin_ash": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Cour des expéditions — de la cendre froide mêlée à une résine de cèdre amère avait été introduite dans la bouche de la victime après sa mort.",
+        "after": "Cour des expéditions — de la cendre froide mêlée à une résine de cèdre amère avait été introduite dans la bouche de la victime après sa mort."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Expedition Yard — cold ash mixed with bitter cedar resin had been forced into the victim's mouth after death.",
+        "after": "Expedition Yard — cold ash mixed with bitter cedar resin had been forced into the victim's mouth after death."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Patio de Expediciones — habían metido ceniza fría con resina amarga de cedro en la boca de la víctima después de morir.",
+        "after": "Patio de Expediciones — habían metido ceniza fría con resina amarga de cedro en la boca de la víctima después de su muerte."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Expedíciós udvar — hideg, keserű cédrusgyantával kevert hamut tömtek az áldozat szájába a halál után.",
+        "after": "Expedíciós udvar — hideg, keserű cédrusgyantával kevert hamut tömtek az áldozat szájába a halál után."
+      }
+    }
+  }
+}

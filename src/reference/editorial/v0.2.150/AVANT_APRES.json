@@ -1,0 +1,1042 @@
+{
+  "base_version": "0.2.149",
+  "target_version": "0.2.150",
+  "scope": "6 contextual event types; lead, variants, outcomes; titles, choices and engine unchanged",
+  "event_ids": [
+    "story_three_tokens",
+    "story_clear_water",
+    "story_ignifere_forge",
+    "story_hum_stops",
+    "everyday_clandestine_gambling",
+    "everyday_stupid_contest"
+  ],
+  "changed_keys": 51,
+  "locales": [
+    "fr",
+    "en",
+    "es",
+    "hu"
+  ],
+  "entries": {
+    "story.threeTokens.lead": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 77,
+      "fr": {
+        "before": "{name} se plante au milieu du passage, bras croisés, et vous barre la route. « Trois jetons. Le banc, la pompe, ce passage : tout ça appartient à ceux qui font tourner le quartier. » C’est dit avec un aplomb parfait, et sans rien qui ressemble à un règlement écrit.",
+        "after": "Le passage se resserre entre deux murs de pierre. Un homme devant vous cherche quelque chose dans sa poche ; une femme attend derrière lui, les bras chargés.\n\n« Allez, avance. »\n\n« Je peux pas. Il me manque un jeton. »\n\n{name}, appuyé contre la rambarde, compte ce qu'on vient de lui donner. En vous voyant arriver, il tend la main.\n\n« Trois jetons pour passer. Ça sert à entretenir le banc et la pompe. »\n\n« Depuis quand ? »\n\n« Depuis qu'il faut des gens pour s'en occuper. Tu veux que tout tombe en morceaux ? »\n\nLa femme derrière vous souffle du nez. Personne ne montre le moindre registre. {name} ne retire pas sa main."
+      },
+      "en": {
+        "before": "{name} plants themself in the middle of the passage, arms folded, blocking your way. “Three tokens. The bench, the pump, this passage: all of it belongs to the people who keep this place running.” It's delivered with perfect confidence, and nothing that looks like a written rule.",
+        "after": "The passage narrows between two stone walls. Ahead of you, a man digs through his pockets while a woman waits behind him with an armful of parcels.\n\n“Come on, move.”\n\n“Can't. I'm a token short.”\n\n{name}, leaning against the railing, counts what the man has handed over. Then {name} spots you and holds out a hand.\n\n“Three tokens to pass. Pays for the bench and the pump.”\n\n“Since when?”\n\n“Since somebody has to keep them working. You want the whole place falling apart?”\n\nThe woman behind you snorts. Nobody produces a rulebook. {name} keeps that hand out."
+      },
+      "es": {
+        "before": "{name} se planta en medio del pasaje, de brazos cruzados, y te corta el paso. «Tres fichas. El banco, la bomba, este pasaje: todo eso es de quienes mantienen esto funcionando.» Lo dice con un aplomo perfecto, y sin nada que se parezca a una norma escrita.",
+        "after": "El pasadizo se estrecha entre dos muros de piedra. Delante de ti, un hombre busca algo en sus bolsillos; detrás espera una mujer cargada de paquetes.\n\n«Vamos, avanza».\n\n«No puedo. Me falta una ficha».\n\n{name} cuenta lo que acaba de recibir, junto a la barandilla. Al verte llegar, extiende la mano.\n\n«Tres fichas para pasar. Son para mantener el banco y la bomba».\n\n«¿Desde cuándo?»\n\n«Desde que alguien tiene que cuidarlos. ¿O quieres que todo se venga abajo?»\n\nLa mujer que está detrás de ti resopla. Nadie enseña ningún reglamento. {name} no retira la mano."
+      },
+      "hu": {
+        "before": "{name} karba tett kézzel megáll az átjáró közepén, és elállja az utadat. „Három zseton. A pad, a kút, ez az átjáró: mind azoké, akik működtetik ezt a helyet.” Tökéletes magabiztossággal mondja, de semmi sem utal rá, hogy ezt a szabályt valaha bárhol leírták volna.",
+        "after": "Két kőfal között összeszűkül az átjáró. Előtted egy férfi a zsebeit kutatja, mögötte egy csomagokkal megpakolt nő várakozik.\n\n„Gyerünk már, haladj!”\n\n„Nem tudok. Hiányzik egy zsetonom.”\n\n{name} a korlátnál állva számolja az imént kapott pénzt. Amikor meglát, feléd nyújtja a kezét.\n\n„Három zseton az áthaladás. Ebből tartjuk rendben a padot meg a szivattyút.”\n\n„Mióta?”\n\n„Amióta valakinek gondoskodnia kell róluk. Vagy azt akarod, hogy minden széthulljon?”\n\nA mögötted álló nő felhorkan. Senki sem mutat fel szabályzatot. {name} keze továbbra is nyitva vár."
+      }
+    },
+    "story.threeTokens.result.paid": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 84,
+      "fr": {
+        "before": "Vous donnez trois jetons. {name} les empoche avec le sérieux d’un percepteur. Autour, personne ne bronche. Coutume du quartier, ou tournée offerte à un inconnu ? Vous ne le saurez jamais.",
+        "after": "Vous posez les trois jetons dans la paume de {name}.\n\n« Voilà. Tu vois, c'était pas si compliqué. »\n\nL'homme qui attendait devant vous finit par passer lui aussi. Plus loin, vous l'entendez demander à la femme si elle a jamais payé pour ce banc.\n\n« Pour ce banc ? Jamais de la vie. »\n\nVous continuez votre route. L'argent, lui, est resté dans la poche de {name}."
+      },
+      "en": {
+        "before": "You hand over three tokens. {name} pockets them with the gravity of a tax collector. Around you, nobody so much as blinks. Local custom, or a round of drinks for a stranger? You'll never know.",
+        "after": "You put three tokens in {name}'s palm.\n\n“There. Was that so hard?”\n\nThe man ahead of you finally gets through as well. Further down the passage, you hear him ask the woman whether she's ever paid to use that bench.\n\n“That bench? Not in my life.”\n\nYou carry on. Your money stays in {name}'s pocket."
+      },
+      "es": {
+        "before": "Entregas tres fichas. {name} se las guarda con la seriedad de un recaudador. Alrededor, nadie se inmuta. ¿Costumbre del barrio o una ronda pagada a un desconocido? Nunca lo sabrás.",
+        "after": "Depositas tres fichas en la palma de {name}.\n\n«¿Ves? No era tan difícil».\n\nEl hombre que esperaba delante consigue pasar también. Un poco más allá, lo oyes preguntarle a la mujer si alguna vez ha pagado por usar ese banco.\n\n«¿Ese banco? En la vida».\n\nSigues tu camino. El dinero se queda en el bolsillo de {name}."
+      },
+      "hu": {
+        "before": "Átadsz három zsetont. {name} olyan komolyan teszi zsebre, mint egy adószedő. Körülötted senki sem rezzen. Helyi szokás volt, vagy épp egy idegen italát fizetted? Sosem tudod meg.",
+        "after": "Három zsetont teszel {name} tenyerébe.\n\n„Na látod. Nem is volt olyan nehéz.”\n\nAz előtted várakozó férfi is végre átjut. Odébb hallod, amint megkérdezi a nőt, fizetett-e már valaha azért a padért.\n\n„Azért a padért? Soha életemben.”\n\nMész tovább. A pénzed {name} zsebében marad."
+      }
+    },
+    "story.threeTokens.result.exposed": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 85,
+      "fr": {
+        "before": "Une femme éclate de rire avant même que vous ayez fini votre question. « Cette règle-là ? Elle existe pas. » Un vieux le confirme, assez fort pour qu’on l’entende jusqu’au bout du passage. {name} marmonne que, dans le temps, c’était différent, puis se trouve une raison urgente d’aller se planter ailleurs.",
+        "after": "Vous prenez le temps de demander à deux habitants s'ils connaissent cette taxe.\n\n« Quelle taxe ? » La femme aux bras chargés manque de laisser tomber son paquet tant elle rit. « On paie déjà assez de choses comme ça ! »\n\nUn vieil homme confirme que personne n'a jamais demandé trois jetons pour emprunter ce passage. {name} essaie de parler d'une ancienne coutume.\n\n« Ancienne de ce matin, peut-être », répond le vieil homme.\n\n{name} récupère sa main vide et s'écarte. La file peut enfin avancer."
+      },
+      "en": {
+        "before": "A woman bursts out laughing before you've even finished asking. “That rule? Doesn't exist.” An old man backs her up, loud enough to carry down the passage. {name} mutters that things used to be different, then finds an urgent reason to go and stand somewhere else.",
+        "after": "You spend a while asking the locals whether they've heard of the charge.\n\n“What charge?” The woman with the parcels almost drops one as she laughs. “We pay enough as it is!”\n\nAn old man confirms that nobody's ever charged three tokens to use this passage. {name} starts talking about an old custom.\n\n“Old as this morning, perhaps,” the man says.\n\n{name} withdraws an empty hand and steps aside. At last, people can get through."
+      },
+      "es": {
+        "before": "Una mujer se echa a reír antes de que termines la pregunta. «¿Esa regla? No existe.» Un viejo lo confirma, tan alto que se oye hasta el final del pasaje. {name} murmura que antes las cosas eran distintas y de pronto encuentra un motivo urgente para irse a otro sitio.",
+        "after": "Dedicas un rato a preguntar a los vecinos si conocen esa tasa.\n\n«¿Qué tasa?» La mujer de los paquetes casi deja caer uno de tanto reírse. «¡Bastante pagamos ya!»\n\nUn anciano confirma que jamás se han pedido tres fichas por cruzar el pasadizo. {name} intenta hablar de una antigua costumbre.\n\n«Antigua desde esta mañana, igual», contesta el hombre.\n\n{name} retira la mano vacía y se aparta. Por fin puede avanzar la gente."
+      },
+      "hu": {
+        "before": "Egy nő felnevet, mielőtt végigmondhatnád a kérdést. „Ez a szabály? Nincs ilyen.” Egy öregember is megerősíti, olyan hangosan, hogy az átjáró végéig hallani. {name} azt morogja, hogy régen másképp volt, aztán hirtelen sürgős dolga akad valahol máshol.",
+        "after": "Rászánsz egy kis időt, hogy megkérdezd a környékbelieket erről a díjról.\n\n„Miféle díjról?” A csomagokat cipelő nő nevetésében majdnem elejti az egyiket. „Így is eleget fizetünk!”\n\nEgy öregember megerősíti, hogy soha senki nem kért három zsetont ezért az átjáróért. {name} valami régi szokással próbál előállni.\n\n„Talán ma reggel óta régi” – feleli az öreg.\n\n{name} visszahúzza az üres kezét, és félreáll. Végre elindulhat a sor."
+      }
+    },
+    "story.threeTokens.result.uncertain": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 86,
+      "fr": {
+        "before": "Les réponses ne servent à rien. Quelqu’un dit oui, un autre non, et un troisième affirme que la règle dépend de celui qui pose la question. {name} attend, main ouverte, comme si la confusion était elle-même une preuve.",
+        "after": "Vous demandez autour de vous. Une personne affirme avoir déjà payé ; une autre jure que c'est une plaisanterie.\n\n« Moi, je passe par là tous les jours », dit la femme aux paquets. « Hier, y avait personne. »\n\n« Hier, c'était hier », répond {name}.\n\nLa discussion tourne sur elle-même. Ceux qui attendent commencent à s'agacer, mais personne ne vous donne une réponse sûre. {name} laisse sa main ouverte, comme si le temps jouait pour lui."
+      },
+      "en": {
+        "before": "The answers are useless. One person says yes, another says no, and a third says the rule depends on who is asking. {name} waits with an open hand as though confusion itself were proof.",
+        "after": "You ask around. One person says they've paid before; another swears it's all a joke.\n\n“I come through here every day,” says the woman with the parcels. “Nobody was here yesterday.”\n\n“Yesterday was yesterday,” {name} replies.\n\nThe argument goes in circles. People waiting behind you are getting restless, but nobody gives you a clear answer. {name} keeps a palm open, as though time itself were on their side."
+      },
+      "es": {
+        "before": "Las respuestas no sirven. Una persona dice que sí, otra que no, y una tercera afirma que depende de quién pregunte. {name} espera con la mano abierta como si la confusión fuera una prueba.",
+        "after": "Preguntas a los que esperan. Una persona asegura haber pagado antes; otra jura que todo es una broma.\n\n«Yo paso por aquí todos los días», dice la mujer de los paquetes. «Ayer no había nadie».\n\n«Ayer fue ayer», replica {name}.\n\nLa discusión da vueltas. Los que esperan empiezan a impacientarse, pero nadie te ofrece una respuesta clara. {name} mantiene la palma abierta, como si el tiempo jugara a su favor."
+      },
+      "hu": {
+        "before": "A válaszok használhatatlanok. Egy ember igent mond, más nemet, a harmadik szerint attól függ, ki kérdezi. {name} nyitott tenyérrel vár, mintha maga a zavar volna a bizonyíték.",
+        "after": "Kérdezősködni kezdesz. Valaki állítja, hogy már fizetett, más szerint az egész csak tréfa.\n\n„Minden nap erre járok” – mondja a csomagos nő. „Tegnap még senki sem állt itt.”\n\n„Tegnap tegnap volt” – vágja rá {name}.\n\nA vita körbe-körbe jár. A várakozók egyre türelmetlenebbek, de biztos választ senkitől sem kapsz. {name} továbbra is nyújtja a markát, mintha az idő neki dolgozna."
+      }
+    },
+    "story.threeTokens.result.threat_success": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 87,
+      "fr": {
+        "before": "« Viens les chercher. » {name} vous détaille de haut en bas, pèse le pour et le contre, puis décide que trois jetons ne valent pas le risque de découvrir si vous êtes sérieux. Un pas de côté. Le passage est libre.",
+        "after": "« Si tu les veux, viens les chercher. »\n\nVous restez en face de {name}. Derrière, quelqu'un s'écarte avec son panier pour ne pas se retrouver entre vous.\n\n{name} vous regarde un long moment, puis hausse une épaule.\n\n« Oh, ça va. On peut plus rien dire. Passe, si t'es pressé. »\n\nIl vous laisse un espace tout juste suffisant. Vous passez sans payer ; personne n'applaudit, et c'est aussi bien ainsi."
+      },
+      "en": {
+        "before": "“Come and take them.” {name} looks you up and down, weighs it up, and decides three tokens aren't worth finding out whether you mean it. A step aside. The passage is clear.",
+        "after": "“If you want them, come and take them.”\n\nYou stand your ground in front of {name}. Behind you, somebody moves a basket out of the way to avoid being caught between you.\n\n{name} studies you for a long moment, then shrugs.\n\n“Fine. Can't say anything these days. Go on, if you're in such a hurry.”\n\nYou are allowed just enough space to squeeze past. Nobody cheers, and that's probably for the best."
+      },
+      "es": {
+        "before": "«Ven a por ellas.» {name} te mira de arriba abajo, lo sopesa y decide que tres fichas no valen el riesgo de averiguar si hablas en serio. Un paso al lado. El pasaje queda libre.",
+        "after": "«Si quieres esas fichas, ven a quitármelas».\n\nTe quedas frente a {name}. Detrás, alguien aparta una cesta para no acabar entre los dos.\n\n{name} te observa un buen rato y se encoge de hombros.\n\n«Bueno, vale. Ya no se puede decir nada. Pasa, si tanta prisa tienes».\n\nSe aparta lo justo para dejarte pasar. Nadie aplaude, y quizá sea mejor así."
+      },
+      "hu": {
+        "before": "„Gyere, vedd el.” {name} végigmér tetőtől talpig, mérlegel, és úgy dönt, három zseton nem ér annyit, hogy kiderüljön, komolyan gondolod-e. Egy lépés oldalra. Szabad az átjáró.",
+        "after": "„Ha kell a pénz, gyere és vedd el.”\n\n{name} előtt maradsz. Mögötted valaki félrehúzza a kosarát, nehogy kettőtök közé szoruljon.\n\n{name} hosszasan végigmér, aztán vállat von.\n\n„Jól van már. Manapság semmit sem lehet mondani. Menj, ha olyan sietős.”\n\nÉpp csak annyira húzódik félre, hogy elférj. Senki sem tapsol, és talán ez így van jól."
+      }
+    },
+    "story.threeTokens.result.threat_failure": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 88,
+      "fr": {
+        "before": "{name} ne bouge pas d’un pouce. Pire : autour, les gens ralentissent, l’œil brillant, comme devant un spectacle qui s’annonce. Une petite arnaque vient de devenir une question simple : irez-vous jusqu’au bout ?",
+        "after": "« Viens les prendre », dites-vous.\n\n{name} ne recule pas. Au contraire, il pose lentement ce qu'il tenait, comme pour avoir les mains libres.\n\n« Répète un peu ? »\n\nDeux passants cessent de discuter. La femme aux paquets s'éloigne d'un pas. Il ne s'agit plus d'une taxe douteuse : chacun attend de voir si vous allez provoquer une bagarre pour trois jetons.\n\n{name} vous fixe. Le passage est toujours barré."
+      },
+      "en": {
+        "before": "{name} doesn't move an inch. Worse, people around you slow down, eyes bright, as if a show were about to start. A petty shakedown has just turned into a simple question: will you go through with it?",
+        "after": "“Come and take them,” you say.\n\n{name} doesn't move back. Instead, {name} slowly puts down what was being held, freeing both hands.\n\n“Say that again?”\n\nTwo passersby stop talking. The woman with the parcels takes a step away. This is no longer about a dubious toll; everybody is waiting to see if you'll start a fight over three tokens.\n\n{name} stares at you. The passage remains blocked."
+      },
+      "es": {
+        "before": "{name} no se mueve ni un centímetro. Peor aún: a tu alrededor la gente aminora el paso, con los ojos brillantes, como ante un espectáculo a punto de empezar. Un timo de nada acaba de convertirse en una pregunta sencilla: ¿llegarás hasta el final?",
+        "after": "«Ven a quitármelas», dices.\n\n{name} no retrocede. Al contrario, deja despacio lo que llevaba para tener las manos libres.\n\n«¿Cómo has dicho?»\n\nDos transeúntes dejan de hablar. La mujer de los paquetes da un paso atrás. Ya no se trata de una tasa dudosa: todos esperan a ver si vas a provocar una pelea por tres fichas.\n\n{name} te mira fijamente. El paso sigue bloqueado."
+      },
+      "hu": {
+        "before": "{name} egy tapodtat sem mozdul. Ami rosszabb: a körülötted lévők lelassítanak, csillogó szemmel, mintha előadás kezdődne. Egy kis átverésből egyszerű kérdés lett: végigcsinálod-e?",
+        "after": "„Gyere, vedd el” – mondod.\n\n{name} nem hátrál. Inkább lassan leteszi, amit a kezében tartott, hogy mindkét keze szabad legyen.\n\n„Ezt még egyszer?”\n\nKét járókelő elhallgat. A csomagos nő hátralép. Már nem egy kétes útdíjról van szó: mindenki azt lesi, valóban verekedést kezdesz-e három zseton miatt.\n\n{name} meredten néz. Az út továbbra is el van állva."
+      }
+    },
+    "story.threeTokens.result.bluff_success": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 89,
+      "fr": {
+        "before": "Vous citez une exception inventée avec l’assurance de quelqu’un qui s’est déjà disputé à ce sujet. {name} hésite puis décide qu’il existe des nouveaux plus faciles à tester. Une règle imaginaire vient de vaincre une taxe imaginaire.",
+        "after": "« Sauf que cette règle ne s'applique pas aux personnes qui ont travaillé au quartier cette semaine. Tu le sais, non ? »\n\nVous dites cela comme s'il s'agissait d'une évidence. {name} entrouvre la bouche, puis regarde les habitants qui attendent.\n\n« Bon... pour cette fois. »\n\nIl se décale. Une femme vous adresse un regard surpris : elle n'avait manifestement jamais entendu parler de cette exception. À vrai dire, vous non plus."
+      },
+      "en": {
+        "before": "You quote an invented exception with the confidence of someone who has argued about it before. {name} hesitates, then decides there are easier newcomers to test. The imaginary rule defeats the imaginary fee.",
+        "after": "“Except the rule doesn't apply to anyone who's worked in this district this week. You know that, right?”\n\nYou say it as though everybody ought to know. {name} opens their mouth, then glances at the people waiting.\n\n“Well... just this once.”\n\n{name} shifts aside. A woman gives you a surprised look: clearly she's never heard of that exemption. To be fair, neither have you."
+      },
+      "es": {
+        "before": "Citas una excepción inventada con la seguridad de quien ya ha discutido sobre ella. {name} duda y decide que hay recién llegados más fáciles de probar. Una regla imaginaria derrota a una tasa imaginaria.",
+        "after": "«Pero esa norma no afecta a quienes hayan trabajado en el barrio esta semana. Lo sabes, ¿no?»\n\nLo dices como si fuera evidente. {name} abre la boca y luego mira a los que esperan.\n\n«Bueno... por esta vez».\n\n{name} se aparta. Una mujer te mira sorprendida: evidentemente nunca había oído hablar de esa excepción. A decir verdad, tú tampoco."
+      },
+      "hu": {
+        "before": "Egy kitalált kivételt idézel olyan magabiztosan, mintha már vitáztál volna róla. {name} habozik, majd úgy dönt, vannak nálad könnyebb jövevények. Egy képzelt szabály legyőzött egy képzelt díjat.",
+        "after": "„Csakhogy a szabály nem vonatkozik arra, aki ezen a héten dolgozott a negyedben. Ezt te is tudod, ugye?”\n\nÚgy mondod, mintha magától értetődne. {name} szólásra nyitja a száját, majd a várakozókra pillant.\n\n„Jó... most az egyszer.”\n\nFélreáll. Egy nő meglepetten néz rád: nyilván sosem hallott erről a kivételről. Igazából te sem."
+      }
+    },
+    "story.threeTokens.result.bluff_failure": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 90,
+      "fr": {
+        "before": "{name} flaire le bluff tout de suite et se met à corriger des détails dont vous n’aviez jamais entendu parler. Vrais ou pas, peu importe : tout le passage vient de comprendre que vous ne connaissez pas le quartier.",
+        "after": "Vous évoquez une exception que vous venez d'inventer. {name} vous écoute avec une attention nouvelle.\n\n« Ah oui ? Et c'est qui qui l'a décidée, cette exception ? »\n\nVous citez un nom au hasard. {name} secoue la tête.\n\n« Ce nom-là, personne l'a jamais porté ici. T'aurais mieux fait de dire que t'avais pas les jetons. »\n\nUn rire étouffé circule dans la file. Le passage n'est pas plus libre qu'avant, et {name} sait désormais que vous connaissez mal ses usages."
+      },
+      "en": {
+        "before": "{name} smells the bluff straight away and starts correcting details you had never heard of. True or made up, it hardly matters: the whole passage has just worked out that you don't know the neighbourhood.",
+        "after": "You mention an exemption you invented on the spot. {name} listens with sudden interest.\n\n“Oh? And who made that exemption?”\n\nYou give a name at random. {name} shakes their head.\n\n“Nobody by that name's ever been in charge here. You'd have done better just saying you didn't have the tokens.”\n\nA muffled laugh runs through the queue. The passage is still blocked, and {name} now knows how little you understand this place."
+      },
+      "es": {
+        "before": "{name} huele el farol enseguida y empieza a corregir detalles de los que nunca habías oído hablar. Verdaderos o inventados, da igual: todo el pasaje acaba de darse cuenta de que no conoces el barrio.",
+        "after": "Mencionas una excepción que acabas de inventar. {name} te escucha con renovado interés.\n\n«¿Ah, sí? ¿Y quién decidió esa excepción?»\n\nDices un nombre al azar. {name} niega con la cabeza.\n\n«Aquí nunca ha mandado nadie con ese nombre. Más te habría valido decir que no tenías las fichas».\n\nUna risa ahogada recorre la cola. El paso sigue cerrado y {name} ya sabe lo poco que conoces el barrio."
+      },
+      "hu": {
+        "before": "{name} azonnal kiszagolja a blöfföt, és olyan részleteket kezd kijavítani, amelyekről sosem hallottál. Igazak vagy kitaláltak, mindegy: az egész átjáró rájött, hogy nem ismered a környéket.",
+        "after": "Egy helyben kitalált kivételre hivatkozol. {name} hirtelen nagyon figyelni kezd.\n\n„Tényleg? És ki rendelte el ezt a kivételt?”\n\nTalálomra mondasz egy nevet. {name} megrázza a fejét.\n\n„Ilyen nevű ember itt sosem döntött semmiről. Jobban jártál volna, ha egyszerűen bevallod, hogy nincs pénzed.”\n\nA sorban elfojtott nevetés fut végig. Az átjáró továbbra is el van zárva, {name} pedig már tudja, mennyire nem ismered a helyi szokásokat."
+      }
+    },
+    "story.threeTokens.result.walked": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 91,
+      "fr": {
+        "before": "Vous contournez {name} sans payer. Une insulte vous accompagne dans le passage, mais aucune main ne se pose sur votre épaule. Pour aujourd’hui, la loi des trois jetons s’arrête là où commence votre patience.",
+        "after": "Vous ne répondez pas et vous avancez simplement sur le côté.\n\n« Eh ! Tu m'as entendu ? Trois jetons ! »\n\n{name} fait un pas pour vous suivre, puis s'arrête. Les autres se sont remis à circuler et la place lui manque pour recommencer sa démonstration.\n\n« Ouais, c'est ça. Fais comme si t'avais rien entendu ! »\n\nVous ne vous retournez pas. Au bout du passage, une vieille femme vous dépasse d'un bon pas, sans avoir payé non plus."
+      },
+      "en": {
+        "before": "You walk around {name} without paying. An insult follows you down the passage, but no hand reaches for your shoulder. For today, the three-token law ends where your patience does.",
+        "after": "You say nothing and simply walk around {name}.\n\n“Hey! You hear me? Three tokens!”\n\n{name} takes a step after you, then stops. The others have begun moving again, leaving no room for another performance.\n\n“Right, sure. Pretend you never heard!”\n\nYou don't turn around. At the end of the passage an old woman strides past you, having paid nothing either."
+      },
+      "es": {
+        "before": "Rodeas a {name} sin pagar. Un insulto te sigue por el pasaje, pero ninguna mano alcanza tu hombro. Por hoy, la ley de las tres fichas termina donde termina tu paciencia.",
+        "after": "No contestas y simplemente rodeas a {name}.\n\n«¡Eh! ¿Me has oído? ¡Tres fichas!»\n\n{name} da un paso para seguirte y luego se detiene. Los demás han vuelto a moverse y ya no queda espacio para montar otra escena.\n\n«¡Sí, claro! ¡Tú haz como si no hubieras oído nada!»\n\nNo te vuelves. Al final del pasadizo, una anciana te adelanta a buen paso sin haber pagado tampoco."
+      },
+      "hu": {
+        "before": "Fizetés nélkül megkerülöd {name}t. Egy sértés követ az átjáróban, de kéz nem nyúl a vállad után. Ma a háromzsetonos törvény ott ér véget, ahol a türelmed.",
+        "after": "Nem válaszolsz, csak elmész {name} mellett.\n\n„Hé! Hallottad? Három zseton!”\n\n{name} tesz utánad egy lépést, aztán megáll. A többiek újra megindultak, nincs hely az újabb jelenethez.\n\n„Persze, csak tégy úgy, mintha nem hallottad volna!”\n\nNem fordulsz vissza. Az átjáró végén egy idős nő siet el melletted, ő sem fizetett semmit."
+      }
+    },
+    "story.clearWater.lead": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 106,
+      "fr": {
+        "before": "{name} travaille deux places plus loin sur la chaîne de la presse. Entre deux chargements, une bouteille sort d’une poche ; l’eau de mycélium dedans est d’une clarté anormale. Une rasade, un coup de pouce sur le goulot, et la bouteille arrive sous votre nez. « Vas-y. Juste une gorgée. »",
+        "after": "À la presse, le travail s'interrompt le temps de dégager un filtre. Tout le monde s'essuie les mains sur le même chiffon déjà humide.\n\nDeux postes plus loin, {name} s'assied sur une caisse et sort une petite bouteille. L'eau de mycélium est si claire qu'on voit le fond à travers.\n\n« T'en veux ? »\n\nVous regardez la bouteille. « Elle est vraiment pure, celle-là ? »\n\n{name} boit une gorgée avant de vous la tendre.\n\n« Si je te la passe, c'est pas pour la regarder. Allez. Juste un peu. Ça aide à finir le service. »\n\nUn collègue relève la tête, puis retourne à son filtre. La bouteille reste entre vous."
+      },
+      "en": {
+        "before": "{name} works two places down the press line from you. Between loads, a bottle comes out of a pocket; the mycelium water inside is unnaturally clear. A swallow, a thumb across the neck, and the bottle is under your nose. “Go on. Just a mouthful.”",
+        "after": "At the press, work pauses while a clogged filter is cleared. Everyone wipes their hands on the same damp rag.\n\nTwo stations away, {name} sits on a crate and produces a small bottle. The mycelium water inside is clear enough for you to see straight to the bottom.\n\n“Want some?”\n\nYou look at the bottle. “Is that really pure?”\n\n{name} takes a sip before holding it out.\n\n“If I'm offering, it's not just for you to stare at. Go on. Just a little. Helps you get through the shift.”\n\nA coworker looks up, then returns to the filter. The bottle hangs between you."
+      },
+      "es": {
+        "before": "{name} trabaja dos puestos más allá en la línea de la prensa. Entre carga y carga, saca una botella del bolsillo; el agua de micelio que lleva dentro es de una claridad anormal. Un trago, el pulgar por el cuello de la botella, y te la pone delante de la nariz. «Vamos. Solo un trago.»",
+        "after": "En las prensas, el trabajo se detiene mientras desatascan un filtro. Todos se limpian las manos con el mismo trapo húmedo.\n\nDos puestos más allá, {name} se sienta en una caja y saca una botellita. El agua de micelio es tan clara que se ve el fondo a través de ella.\n\n«¿Quieres?»\n\nMiras la botella. «¿De verdad está tan pura?»\n\n{name} bebe un sorbo antes de ofrecértela.\n\n«Si te la ofrezco no es para que la mires. Anda, solo un poco. Ayuda a terminar el turno».\n\nUn compañero levanta la cabeza y vuelve al filtro. La botella sigue entre los dos."
+      },
+      "hu": {
+        "before": "{name} két hellyel arrébb dolgozik a présnél. Két adag között előkerül egy palack a zsebéből; a benne lévő micéliumvíz természetellenesen tiszta. Egy korty, egy hüvelykujjnyi törlés a palack nyakán, és már az orrod előtt is van. „Na. Csak egy korty.”",
+        "after": "A préseknél leáll a munka, amíg kitisztítanak egy eltömődött szűrőt. Mindenki ugyanabba a nyirkos rongyba törli a kezét.\n\nKét munkaállomással arrébb {name} leül egy ládára, és elővesz egy kis palackot. A benne lévő micéliumvíz olyan tiszta, hogy átlátsz rajta a palack fenekéig.\n\n„Kérsz?”\n\nA palackot nézed. „Ez tényleg ilyen tiszta?”\n\n{name} kortyol egyet, aztán feléd nyújtja.\n\n„Nem azért adom, hogy nézegesd. Na, csak egy kicsit. Segít végigcsinálni a műszakot.”\n\nEgy munkatárs felpillant, majd visszafordul a szűrőhöz. A palack ott marad kettőtök között."
+      }
+    },
+    "story.clearWater.result.tried": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 112,
+      "fr": {
+        "before": "Vous prenez une rasade. C’est doux, à peine, mais impossible à confondre. La faim, la fatigue, la tension se desserrent presque aussitôt : moins qu’avec une dose entière, assez pour que votre corps comprenne pourquoi certains y reviennent toujours. {name} vous regarde et hoche lentement la tête, l’air de se souvenir de sa première gorgée.",
+        "after": "Vous prenez une petite gorgée. La fraîcheur vous surprend d'abord, puis la détente qui gagne vos épaules, alors même que le bruit des presses continue.\n\n« Tu vois ? »\n\n{name} reprend la bouteille et referme soigneusement son bouchon.\n\n« La première fois, moi aussi j'ai cru que ça faisait rien. »\n\nVous reprenez votre poste. La fatigue n'a pas disparu, mais elle semble soudain plus facile à ignorer. Vous comprenez un peu mieux pourquoi certains reviennent toujours à cette bouteille."
+      },
+      "en": {
+        "before": "You take a mouthful. It is sweet, barely, but unmistakable. Hunger, fatigue and tension loosen almost at once: less than a full dose would do, enough for your body to understand why some people always come back. {name} watches you and nods slowly, like someone remembering their own first sip.",
+        "after": "You take a small swallow. The coolness surprises you first, then the way your shoulders loosen even as the presses keep thundering.\n\n“See?”\n\n{name} takes back the bottle and carefully replaces the cap.\n\n“First time, I thought it wasn't doing anything either.”\n\nYou go back to your station. The fatigue hasn't vanished, but suddenly it's easier to ignore. You begin to understand why some people always come back to that bottle."
+      },
+      "es": {
+        "before": "Das un trago. Es dulce, apenas, pero inconfundible. El hambre, el cansancio y la tensión se aflojan casi enseguida: menos que con una dosis entera, lo bastante para que tu cuerpo entienda por qué algunos siempre vuelven. {name} te mira y asiente despacio, como quien recuerda su primer trago.",
+        "after": "Bebes un sorbo pequeño. Primero te sorprende el frescor; luego, cómo se relajan tus hombros aunque las prensas siguen retumbando.\n\n«¿Ves?»\n\n{name} recupera la botella y enrosca el tapón con cuidado.\n\n«La primera vez yo también creí que no hacía nada».\n\nVuelves a tu puesto. El cansancio no ha desaparecido, pero de repente resulta más fácil ignorarlo. Empiezas a entender por qué algunos siempre vuelven a esa botella."
+      },
+      "hu": {
+        "before": "Iszol egy kortyot. Alig édes, de összetéveszthetetlen. Az éhség, a fáradtság és a feszültség szinte azonnal enged: kevésbé, mint egy teljes adagtól, de eléggé ahhoz, hogy a tested megértse, egyesek miért térnek mindig vissza hozzá. {name} figyel, és lassan bólint, mint aki a saját első kortyára emlékszik.",
+        "after": "Iszol egy kis kortyot. Előbb a hűvösség lep meg, aztán az, ahogy a vállaid ellazulnak, miközben a prések tovább dübörögnek.\n\n„Na ugye?”\n\n{name} visszaveszi a palackot, és gondosan rácsavarja a kupakot.\n\n„Először én is azt hittem, semmit sem érzek.”\n\nVisszamész a helyedre. A fáradtság nem múlt el, de hirtelen könnyebb nem figyelni rá. Már érted egy kicsit, miért térnek vissza egyesek újra meg újra ehhez a palackhoz."
+      }
+    },
+    "story.clearWater.result.refused": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 113,
+      "fr": {
+        "before": "Vous repoussez la bouteille. {name} hausse les épaules, boit une autre gorgée et la range dans une poche intérieure. Pas d’insistance, pas de prix annoncé. Au chargement suivant, le travail reprend comme si de rien n’était.",
+        "after": "Vous secouez la tête.\n\n« Non, merci. »\n\n« Comme tu veux. »\n\n{name} boit encore une gorgée puis glisse la bouteille dans ses vêtements. Il n'y a ni vexation ni nouvelle offre.\n\nUn contremaître réclame des bras pour remettre le filtre en place. Vous vous levez tous les deux. Le service reprend avec sa chaleur et ses gestes pénibles."
+      },
+      "en": {
+        "before": "You push the bottle away. {name} shrugs, takes another swallow and tucks it into an inside pocket. No pushing, no price. At the next load, work goes on as if nothing had happened.",
+        "after": "You shake your head.\n\n“No, thanks.”\n\n“Suit yourself.”\n\n{name} takes another sip and slips the bottle inside a shirt. There's no offense taken and no second offer.\n\nA foreman calls for more hands to lift the filter back into place. Both of you get up. The shift resumes, along with its heat and exhausting motions."
+      },
+      "es": {
+        "before": "Apartas la botella. {name} se encoge de hombros, da otro trago y la guarda en un bolsillo interior. Ni insiste ni pone precio. En la siguiente carga, todo sigue como si nada.",
+        "after": "Nieguas con la cabeza.\n\n«No, gracias».\n\n«Como quieras».\n\n{name} bebe otro sorbo y esconde la botella bajo la ropa. No se ofende ni vuelve a ofrecerte.\n\nUn capataz pide ayuda para colocar de nuevo el filtro. Los dos os levantáis. El turno continúa, con su calor y sus movimientos agotadores."
+      },
+      "hu": {
+        "before": "Eltolod magadtól a palackot. {name} vállat von, iszik még egy kortyot, és a belső zsebébe dugja. Nem erőlteti, árat sem mond. A következő adagnál folytatódik a munka, mintha mi sem történt volna.",
+        "after": "Megrázod a fejed.\n\n„Nem, köszönöm.”\n\n„Ahogy akarod.”\n\n{name} még kortyol egyet, aztán a ruhája alá rejti a palackot. Nem sértődik meg, és másodszor már nem kínál.\n\nA művezető segítséget kér a szűrő visszaemeléséhez. Mindketten felálltok. Folytatódik a munka, a hőség és az egyhangú, fárasztó mozdulatok."
+      }
+    },
+    "story.clearWater.result.source_success": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 114,
+      "fr": {
+        "before": "Vous y allez de biais, sans avoir l’air d’un mouchard. {name} finit par lâcher, à voix basse : « Avant qu’on scelle les bidons officiels, on prélève un fond de la plus claire. Pas de vendeur, pas de chef. Juste ceux qui bossent assez près des filtres. »",
+        "after": "« Elle vient d'où, celle-là ? On dirait pas l'eau distribuée ici. »\n\n{name} tourne la bouteille entre ses mains et vérifie que personne n'écoute trop près.\n\n« Quand ils remplissent les bidons, il y a toujours un fond qui reste avant le scellé. Parfois, on le récupère. »\n\n« On ? »\n\n« Ceux qui font les filtres. Ceux qui savent quand passer. »\n\n{name} remet le bouchon. « T'as pas entendu ça de moi. »\n\nDerrière vous, la presse se remet à gronder. Vous connaissez désormais une manière de détourner l'eau la plus claire."
+      },
+      "en": {
+        "before": "You come at it sideways, without sounding like an informer. {name} finally lets it slip, voice low: “Before the official drums get sealed, we skim a bit off the clearest batch. No dealer, no boss. Just whoever works close enough to the filters.”",
+        "after": "“Where'd you get that? Doesn't look like the water they issue here.”\n\n{name} turns the bottle in their hands and checks that nobody is listening too closely.\n\n“When they fill the official canisters, there's always a little left before they seal them. Sometimes we take it.”\n\n“We?”\n\n“The people on the filters. People who know when to be there.”\n\n{name} screws the cap back on. “You didn't hear that from me.”\n\nBehind you, the press begins to rumble again. You now know one route by which the clearest water goes missing."
+      },
+      "es": {
+        "before": "Te acercas al tema de lado, sin sonar a chivato. {name} acaba soltándolo en voz baja: «Antes de sellar los bidones oficiales, sacamos un poco de la más clara. Sin vendedor, sin jefe. Solo los que trabajamos bastante cerca de los filtros.»",
+        "after": "«¿De dónde has sacado esa? No se parece al agua que reparten aquí».\n\n{name} hace girar la botella entre las manos y comprueba que nadie esté escuchando demasiado cerca.\n\n«Cuando llenan los bidones oficiales, siempre queda un poco antes de precintarlos. A veces lo recogemos».\n\n«¿Lo recogéis?»\n\n«Los que trabajamos con los filtros. Los que sabemos cuándo pasar».\n\n{name} vuelve a poner el tapón. «No me has oído decir nada».\n\nDetrás de vosotros, la prensa vuelve a rugir. Ahora conoces una manera de desviar el agua más clara."
+      },
+      "hu": {
+        "before": "Kerülőúton közelítesz, nehogy besúgónak tűnj. {name} végül halkan kiböki: „Mielőtt lezárják a hivatalos hordókat, lefölözünk egy keveset a legtisztábból. Nincs díler, nincs főnök. Csak akik elég közel dolgoznak a szűrőkhöz.”",
+        "after": "„Honnan van ez? Nem olyan, mint amit itt osztanak.”\n\n{name} forgatja a palackot, és körülnéz, nincs-e valaki túl közel.\n\n„Amikor az előírt kannákat megtöltik, mindig marad egy kevés, mielőtt lezárják őket. Néha azt elvisszük.”\n\n„Kik?”\n\n„Akik a szűrőknél dolgoznak. Akik tudják, mikor kell ott lenni.”\n\n{name} visszacsavarja a kupakot. „Ezt nem tőlem hallottad.”\n\nMögöttetek újra felmorajlik a prés. Most már tudod, hogyan tűnik el néha a legtisztább víz."
+      }
+    },
+    "story.clearWater.result.source_failure": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 115,
+      "fr": {
+        "before": "La bouteille disparaît sous les vêtements de {name}. « Elle vient d’où viennent toutes les autres. Pourquoi, ça t’intéresse ? » Le ton s’est refroidi d’un coup. Vous avez posé la question trop vite, et trop franchement.",
+        "after": "« Qui te fournit une eau aussi claire ? »\n\nLe visage de {name} se ferme presque aussitôt.\n\n« Pourquoi tu demandes ça ? »\n\n« Pour savoir. »\n\n« Alors sache qu'elle vient d'une bouteille. Comme les autres. »\n\n{name} la range et retourne à son poste sans vous regarder. Le collègue qui avait levé la tête se concentre très fort sur sa tâche. La question est restée sans réponse, et votre curiosité n'a pas été oubliée."
+      },
+      "en": {
+        "before": "The bottle vanishes under {name}'s clothes. “Same place as all the rest. Why, you interested?” The tone has gone cold all at once. You asked too fast, and too bluntly.",
+        "after": "“Who's getting you water that clear?”\n\n{name}'s expression closes almost at once.\n\n“Why are you asking?”\n\n“Just curious.”\n\n“Well, it came out of a bottle. Same as everybody else's.”\n\n{name} pockets it and goes back to work without looking at you. The coworker who looked up earlier is now concentrating very hard. Your question has gone unanswered, and your curiosity hasn't been forgotten."
+      },
+      "es": {
+        "before": "La botella desaparece bajo la ropa de {name}. «Del mismo sitio que todas. ¿Por qué, te interesa?» El tono se ha enfriado de golpe. Preguntaste demasiado rápido, y demasiado claro.",
+        "after": "«¿Quién te consigue agua tan clara?»\n\nLa expresión de {name} se endurece casi al instante.\n\n«¿Por qué lo preguntas?»\n\n«Por curiosidad».\n\n«Pues salió de una botella. Como todas».\n\n{name} la guarda y vuelve al trabajo sin mirarte. El compañero que había levantado la cabeza está ahora concentradísimo en su tarea. Tu pregunta no ha tenido respuesta, pero no han olvidado tu curiosidad."
+      },
+      "hu": {
+        "before": "A palack eltűnik {name} ruhája alatt. „Onnan, ahonnan a többi. Miért, érdekel?” A hang egyszerre kihűl. Túl gyorsan és túl nyíltan kérdeztél.",
+        "after": "„Ki szerzi neked ezt az ilyen tiszta vizet?”\n\n{name} arca szinte azonnal megkeményedik.\n\n„Miért kérdezed?”\n\n„Csak kíváncsi vagyok.”\n\n„Hát palackból van. Ahonnan a többi is.”\n\n{name} elteszi, és rád sem nézve visszamegy dolgozni. A korábban felpillantó munkatárs most feltűnően nagy figyelemmel végzi a dolgát. Választ nem kaptál, de a kíváncsiságodat megjegyezték."
+      }
+    },
+    "story.clearWater.result.reported": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 116,
+      "fr": {
+        "before": "Vous signalez la bouteille et l’endroit où vous l’avez vue. On note sans grande surprise. Dans l’après-midi, deux gardes viennent parler à {name} près de la presse. Quant à l’eau détournée, rien ne dit si elle cessera de circuler ou trouvera juste un chemin plus discret.",
+        "after": "Vous signalez la bouteille et le poste où vous l'avez vue. L'employé chargé du registre finit de tracer une ligne avant de vous écouter.\n\n« De l'eau claire ? À la presse ? Bon. On va regarder. »\n\nDans l'après-midi, deux gardes viennent parler à {name}. Vous ne pouvez pas entendre leurs questions, mais {name} cherche quelqu'un du regard quand ils repartent ensemble.\n\nLe filtre tourne toujours. Rien ne vous dit si le prélèvement cessera ou si ceux qui le pratiquent deviendront seulement plus prudents."
+      },
+      "en": {
+        "before": "You report the bottle and where you saw it. Someone writes it down without much surprise. That afternoon, two guards come to have a word with {name} by the press. As for the diverted water, there is no telling whether it will stop or just find a quieter route.",
+        "after": "You report the bottle and the station where you saw it. The clerk finishes drawing a line in the ledger before listening.\n\n“Clear water? At the press? Right. We'll have a look.”\n\nThat afternoon, two guards come to speak to {name}. You can't hear the questions, but {name} looks around for someone as they leave together.\n\nThe filter keeps running. You have no way to know whether the siphoning will stop or simply become more discreet."
+      },
+      "es": {
+        "before": "Denuncias la botella y dónde la viste. Lo apuntan sin mucha sorpresa. Por la tarde, dos guardias van a hablar con {name} junto a la prensa. En cuanto al agua desviada, nada indica si dejará de circular o solo buscará un camino más discreto.",
+        "after": "Denuncias la botella y el puesto donde la viste. La persona encargada del registro termina de trazar una línea antes de escucharte.\n\n«¿Agua clara? ¿En las prensas? Bueno. Lo miraremos».\n\nPor la tarde, dos guardias vienen a hablar con {name}. No oyes las preguntas, pero {name} busca a alguien con la mirada cuando se marchan juntos.\n\nEl filtro sigue funcionando. No sabes si dejarán de desviar el agua o si simplemente aprenderán a hacerlo con más cuidado."
+      },
+      "hu": {
+        "before": "Jelented a palackot, és hogy hol láttad. Különösebb meglepetés nélkül feljegyzik. Délután két őr jelenik meg a présnél; {name} velük megy egy rövid beszélgetésre. Az eltérített vízről viszont semmi sem árulja el, hogy elapad-e, vagy csak csendesebb utat talál.",
+        "after": "Jelented a palackot, és megmondod, melyik munkaállomásnál láttad. A nyilvántartást vezető ember befejez egy sort, mielőtt rád figyelne.\n\n„Tiszta víz? A présnél? Jó. Utánanézünk.”\n\nDélután két őr beszélni megy {name} mellé. Nem hallod a kérdéseiket, de {name} körülnéz valakit keresve, amikor együtt távoznak.\n\nA szűrő tovább működik. Nem tudhatod, megszűnik-e a víz eltérítése, vagy csak óvatosabban csinálják majd."
+      }
+    },
+    "story.ignifereForge.lead": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 144,
+      "fr": {
+        "before": "Des cris éclatent dans la forge. Un petit Ignifère file entre les tables brûlantes, si vite que l’œil le perd sans arrêt. Deux ouvriers saignent déjà : des morsures étroites, nettes, qui ont tranché peau et chair comme une lame. Près des fours, la chaleur rend le petit lézard plus rapide encore.",
+        "after": "Un bruit de pinces tombées sur la pierre interrompt le travail à la forge.\n\n« Enlève ton pied ! Non, l'autre ! »\n\nUn petit Ignifère jaillit sous un établi, s'immobilise une fraction de seconde, puis file vers les fours. Un ouvrier serre son poignet contre sa poitrine. Entre ses doigts, le sang coule d'une entaille étonnamment nette.\n\n« Il m'a mordu ! Attention à vos mains ! »\n\nPrès de la chaleur, la bête se déplace par accélérations si rapides qu'on la perd aussitôt de vue. Un second ouvrier recule en trébuchant sur un seau. Ceux qui ont encore des outils les tiennent devant eux, sans savoir par où l'attaquer.\n\n« Faut l'éloigner du feu ! » crie quelqu'un. Personne n'a encore trouvé comment."
+      },
+      "en": {
+        "before": "Shouting breaks out across the forge. A small Ignifère darts between the hot worktables, so fast the eye keeps losing it. Two workers are already bleeding: narrow, clean bites that cut through skin and flesh like a blade. Near the furnaces, the heat only makes the little lizard quicker.",
+        "after": "A pair of tongs clatters onto the stone, interrupting work at the forge.\n\n“Move your foot! No, the other one!”\n\nA small Ignifère darts from under a bench, freezes for a fraction of a second, then races toward the furnaces. A worker presses one wrist against their chest. Blood runs through the fingers from a frighteningly clean cut.\n\n“It bit me! Watch your hands!”\n\nNear the heat, the creature moves in bursts so fast you lose sight of it. Another worker stumbles backwards over a bucket. Those still holding tools point them in front of themselves, unsure where to strike.\n\n“Get it away from the fire!” someone shouts. Nobody has worked out how."
+      },
+      "es": {
+        "before": "Estallan gritos en la forja. Un pequeño Ignífero corre entre las mesas ardientes, tan deprisa que la vista lo pierde una y otra vez. Dos trabajadores ya sangran: mordiscos estrechos y limpios que han cortado piel y carne como una hoja. Cerca de los hornos, el calor vuelve al pequeño lagarto aún más rápido.",
+        "after": "Unas tenazas caen con estrépito sobre la piedra y detienen el trabajo en la forja.\n\n«¡Aparta el pie! ¡No, el otro!»\n\nUn pequeño Ignífero sale disparado de debajo de un banco, se queda inmóvil una fracción de segundo y corre hacia los hornos. Un trabajador aprieta la muñeca contra el pecho. Entre los dedos le corre sangre de un corte espantosamente limpio.\n\n«¡Me ha mordido! ¡Cuidado con las manos!»\n\nCerca del calor, la criatura se mueve a impulsos tan rápidos que la pierdes de vista. Otro trabajador tropieza al retroceder sobre un cubo. Quienes aún sostienen herramientas las mantienen delante sin saber dónde golpear.\n\n«¡Hay que alejarlo del fuego!», grita alguien. Nadie sabe todavía cómo."
+      },
+      "hu": {
+        "before": "Kiabálás tör ki a kovácsműhelyben. Egy apró Ignifère cikázik a forró munkaasztalok között, olyan gyorsan, hogy a szem folyton elveszíti. Két munkás már vérzik: keskeny, tiszta harapások, amelyek pengeként vágták át a bőrt és a húst. A kemencék közelében a hőség csak még gyorsabbá teszi a kis gyíkot.",
+        "after": "Egy fogó hangos csattanással esik a kőre, és megtorpan a munka a kovácsműhelyben.\n\n„Húzd el a lábad! Nem, a másikat!”\n\nEgy apró Ignifère villan ki a munkapad alól, egy pillanatra megdermed, aztán a kemencék felé száguld. Egy munkás a mellkasához szorítja a csuklóját. Az ujjai közt vér csorog egy ijesztően tiszta vágásból.\n\n„Megharapott! Vigyázzatok a kezetekre!”\n\nA forróság közelében a lény olyan gyors rohamokban mozog, hogy szem elől téveszted. Egy másik munkás hátrálva megbotlik egy vödörben. Akiknél még van szerszám, maguk elé tartják, de nem tudják, merre üssenek.\n\n„El kell terelni a tűztől!” – kiált valaki. De még senki sem tudja, hogyan."
+      }
+    },
+    "story.ignifereForge.result.cool_success": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 150,
+      "fr": {
+        "before": "Vous cessez d’essayer de rivaliser avec la vitesse de l’Ignifère et contrôlez plutôt ses trajectoires. Repoussé loin des fours sur une pierre plus froide, ses réactions ralentissent visiblement. Les ouvriers le piègent avant qu’il puisse entailler quelqu’un d’autre.",
+        "after": "Vous cessez de suivre l'Ignifère des yeux et regardez plutôt les passages qu'il peut emprunter.\n\n« Là ! Bloquez ce côté ! »\n\nUn ouvrier pousse un bac contre l'établi. Vous guidez la bête vers le couloir de pierre, loin des fours. Sur le sol plus froid, ses départs deviennent moins brusques.\n\n« Maintenant ! »\n\nDes pinces se referment enfin. L'ouvrier blessé s'assied, les mains tremblantes, pendant que ses collègues sécurisent le couloir. Personne ne vous demande de recommencer."
+      },
+      "en": {
+        "before": "You stop trying to match the Ignifère's speed and instead control where it can run. Driven away from the furnaces and onto cooler stone, its reactions visibly slow. The workers trap it before it can cut anyone else.",
+        "after": "You stop trying to follow the Ignifère with your eyes and watch the paths it can take instead.\n\n“There! Block that side!”\n\nA worker pushes a bin against a bench. You guide the creature into a stone corridor, away from the furnaces. On the colder floor its bursts of movement grow less violent.\n\n“Now!”\n\nThe tongs finally close. The injured worker sits down, hands shaking, while the others secure the corridor. Nobody asks you to do it again."
+      },
+      "es": {
+        "before": "Dejas de intentar igualar la velocidad del Ignífero y controlas adónde puede correr. Alejado de los hornos y llevado a piedra más fría, sus reacciones se vuelven visiblemente más lentas. Los trabajadores lo atrapan antes de que corte a nadie más.",
+        "after": "Dejas de intentar seguir al Ignífero con la mirada y observas los caminos por los que puede escapar.\n\n«¡Ahí! ¡Cerrad ese lado!»\n\nUn trabajador empuja un recipiente contra el banco. Lleváis a la criatura hacia un pasillo de piedra, lejos de los hornos. Sobre el suelo frío, sus aceleraciones se vuelven menos violentas.\n\n«¡Ahora!»\n\nLas tenazas por fin se cierran. El herido se sienta, con las manos temblorosas, mientras los demás aseguran el pasillo. Nadie te pide que lo hagas otra vez."
+      },
+      "hu": {
+        "before": "Nem próbálsz versenyezni az Ignifère sebességével, inkább azt szabod meg, merre futhat. A kemencéktől távolabb, hűvösebb kövön a reakciói láthatóan lassulnak. A munkások csapdába ejtik, mielőtt újabb embert vághatna meg.",
+        "after": "Nem a lényt próbálod követni a szemeddel, inkább az útvonalakat figyeled, amerre az Ignifère menekülhet.\n\n„Ott! Zárjátok le azt az oldalt!”\n\nEgy munkás ládát tol a padhoz. A hidegebb kőfolyosó felé tereled az állatot, távol a kemencéktől. A hűvös kövön a mozdulatai már nem olyan robbanékonyak.\n\n„Most!”\n\nA fogók végre összezárulnak. A sebesült munkás remegő kézzel leül, a többiek pedig biztosítják a folyosót. Senki sem kéri, hogy megismételd."
+      }
+    },
+    "story.ignifereForge.result.cool_failure": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 151,
+      "fr": {
+        "before": "L’Ignifère change de direction plus vite que prévu. Il passe votre barrage et ses mâchoires ouvrent une ligne nette dans votre chair avant même que la douleur arrive.",
+        "after": "Vous essayez de fermer la route vers les fours, mais l'Ignifère s'immobilise juste assez longtemps pour vous faire croire qu'il hésite.\n\n« Recule ! »\n\nTrop tard. Une douleur aiguë traverse votre main. Lorsque vous la retirez, une ligne de sang s'ouvre là où ses mâchoires ont frappé.\n\nUn ouvrier vous tire derrière un établi. « Serre ça, vite ! » Il vous donne un chiffon, puis retourne surveiller la bête. Le couloir froid est encore hors d'atteinte."
+      },
+      "en": {
+        "before": "The Ignifère changes direction faster than you expect. It flashes past your attempt to block it and its jaws open a clean line in your flesh before you even feel the pain.",
+        "after": "You try to close off the route toward the furnaces, but the Ignifère goes still just long enough to make you think it's hesitating.\n\n“Back!”\n\nToo late. A sharp pain runs through your hand. As you pull it away, a line of blood opens where its jaws struck.\n\nA worker drags you behind a bench. “Hold this tight, quick!” A rag is pushed into your hand, then the worker turns back to the creature. The cool corridor is still out of reach."
+      },
+      "es": {
+        "before": "El Ignífero cambia de dirección más deprisa de lo esperado. Pasa junto a tu bloqueo y sus mandíbulas abren una línea limpia en tu carne antes de que siquiera notes el dolor.",
+        "after": "Intentas cerrar la ruta hacia los hornos, pero el Ignífero se queda quieto el tiempo justo para que creas que duda.\n\n«¡Atrás!»\n\nDemasiado tarde. Un dolor agudo te cruza la mano. Al retirarla, aparece una línea de sangre donde te alcanzaron sus mandíbulas.\n\nUn trabajador te arrastra detrás de un banco. «¡Aprieta esto, rápido!» Te entrega un trapo y vuelve a vigilar a la criatura. El pasillo frío sigue demasiado lejos."
+      },
+      "hu": {
+        "before": "Az Ignifère gyorsabban vált irányt, mint számítottál rá. Átvillan a zárásodon, és az állkapcsa tiszta vonalat nyit a húsodban, mielőtt még megéreznéd a fájdalmat.",
+        "after": "El akarod állni a kemencék felé vezető utat, de az Ignifère épp elég ideig dermed meg ahhoz, hogy azt hidd, habozik.\n\n„Hátra!”\n\nKéső. Éles fájdalom hasít a kezedbe. Amikor elrántod, vékony vércsík jelenik meg ott, ahol az állkapcsa elkapott.\n\nEgy munkás a pad mögé húz. „Szorítsd rá ezt, gyorsan!” Rongyot nyom a kezedbe, majd visszafordul figyelni a lényt. A hideg folyosó még mindig túl messze van."
+      }
+    },
+    "story.ignifereForge.result.tongs_success": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 152,
+      "fr": {
+        "before": "Vous attendez la fraction de seconde où l’Ignifère s’engage dans une direction et abattez les longues pinces. Le petit lézard se débat avec une vitesse effrayante, mais ses mâchoires ne peuvent plus vous atteindre. Les ouvriers terminent le travail.",
+        "after": "Vous prenez les longues pinces qu'un ouvrier vient de lâcher. L'Ignifère passe une fois, puis revient vers la chaleur.\n\nVous attendez qu'il s'engage entre deux pieds d'établi et abaissez les mâchoires de fer.\n\n« Tu l'as ? »\n\nLa bête se débat si vite que le métal vibre dans vos mains.\n\n« Je l'ai. Faites quelque chose ! »\n\nLes ouvriers interviennent avant qu'elle puisse se dégager. Quand les pinces s'ouvrent enfin, personne ne s'approche tout de suite du petit corps immobile."
+      },
+      "en": {
+        "before": "You wait for the fraction of a second when the Ignifère commits to a direction and bring the long tongs down. The little lizard thrashes with frightening speed, but the jaws cannot reach you. The forge crew finishes the job.",
+        "after": "You pick up the long tongs a worker dropped. The Ignifère passes once, then turns back toward the heat.\n\nYou wait for it to commit to the space between two bench legs and snap the iron jaws down.\n\n“Got it?”\n\nIt thrashes so quickly that the metal shudders in your hands.\n\n“Got it! Do something!”\n\nThe workers move in before it can break free. When the tongs finally open, nobody approaches the little motionless body straight away."
+      },
+      "es": {
+        "before": "Esperas la fracción de segundo en que el Ignífero se compromete con una dirección y bajas las pinzas largas. El pequeño lagarto se agita con una velocidad aterradora, pero sus mandíbulas ya no pueden alcanzarte. La gente de la forja termina el trabajo.",
+        "after": "Recoges las tenazas largas que ha dejado caer un trabajador. El Ignífero pasa una vez y regresa hacia el calor.\n\nEsperas a que se meta entre dos patas de un banco y cierras las mordazas de hierro.\n\n«¿Lo tienes?»\n\nSe retuerce tan deprisa que el metal vibra entre tus manos.\n\n«¡Lo tengo! ¡Haced algo!»\n\nLos trabajadores intervienen antes de que se escape. Cuando las tenazas se abren por fin, nadie se acerca enseguida al pequeño cuerpo inmóvil."
+      },
+      "hu": {
+        "before": "Kivárod azt a pillanatot, amikor az Ignifère egy irány mellett dönt, majd lecsapod a hosszú fogót. A kis gyík ijesztő gyorsasággal vergődik, de a fogai nem érnek el. A műhely emberei befejezik a dolgot.",
+        "after": "Felveszed a hosszú fogót, amelyet az egyik munkás ejtett el. Az Ignifère elrobog egyszer, majd visszafordul a hőség felé.\n\nMegvárod, amíg két padláb közé ér, és rázárod a vaskarmokat.\n\n„Megvan?”\n\nOlyan sebesen vergődik, hogy a fém is remeg a kezedben.\n\n„Megvan! Csináljatok valamit!”\n\nA munkások még azelőtt lépnek közbe, hogy kiszabadulhatna. Amikor végül szétnyílik a fogó, senki sem mer rögtön a mozdulatlan kis testhez lépni."
+      }
+    },
+    "story.ignifereForge.result.tongs_failure": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 153,
+      "fr": {
+        "before": "Les pinces claquent sur la pierre vide. L’Ignifère est déjà ailleurs. Un battement de cœur plus tard, sa morsure vous ouvre la peau, profonde et nette. Un ouvrier jure entre ses dents : « Et dehors, ils chassent en meute. »",
+        "after": "Les pinces claquent sur la pierre nue.\n\n« Merde ! Il est passé où ? »\n\nUn choc contre votre jambe, puis une morsure plus haut. Vous sentez la peau céder d'un seul coup.\n\nUn forgeron vous rattrape alors que vous reculez. « Écartez-vous du four ! »\n\nQuelqu'un regarde la plaie et détourne les yeux. « Et dehors, ils peuvent venir à plusieurs... » Vous avez du mal à entendre la fin de la phrase."
+      },
+      "en": {
+        "before": "The tongs clang on empty stone. The Ignifère is already elsewhere. A heartbeat later its bite opens your skin, deep and clean. A worker swears under their breath: “And outside, they hunt in packs.”",
+        "after": "The tongs snap shut on bare stone.\n\n“Shit! Where'd it go?”\n\nA blow against your leg, then a bite higher up. You feel the skin give in one clean tear.\n\nA smith catches you as you stagger backwards. “Away from the furnace!”\n\nSomeone looks at the wound and averts their eyes. “Out there they can come in packs...” You barely catch the end of the sentence."
+      },
+      "es": {
+        "before": "Las pinzas golpean la piedra vacía. El Ignífero ya está en otra parte. Un latido después, su mordisco te abre la piel, profundo y limpio. Un trabajador masculla: «Y ahí fuera cazan en manada.»",
+        "after": "Las tenazas chocan contra la piedra vacía.\n\n«¡Mierda! ¿Dónde se ha metido?»\n\nUn golpe contra tu pierna y luego una mordedura más arriba. Sientes cómo se abre la piel de un tirón limpio.\n\nUn herrero te sujeta cuando retrocedes tambaleándote. «¡Lejos del horno!»\n\nAlguien mira la herida y aparta los ojos. «Y fuera pueden venir en manada...» Apenas oyes el final de la frase."
+      },
+      "hu": {
+        "before": "A fogó üres kövön csattan. Az Ignifère már máshol jár. Egy szívdobbanással később a harapása felnyitja a bőrödet, mélyen és tisztán. Egy munkás a foga között káromkodik: „Odakint meg falkában vadásznak.”",
+        "after": "A fogó a csupasz kövön csattan össze.\n\n„A fenébe! Hová tűnt?”\n\nÜtés a lábadon, aztán egy harapás feljebb. Érzed, ahogy a bőr egyetlen mozdulattal felhasad.\n\nEgy kovács elkap, amikor megtántorodsz. „El a kemencétől!”\n\nValaki a sebre néz, majd elfordítja a tekintetét. „Odakint falkában is jöhetnek...” A mondat végét alig hallod."
+      }
+    },
+    "story.ignifereForge.result.worker_success": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 154,
+      "fr": {
+        "before": "Vous profitez de la cohue au lieu de courir après la bête. L’ouvrier blessé atteint un coin sûr, et quelqu’un serre un chiffon sur ses coupures nettes et affreuses pendant que les autres coincent l’Ignifère. Il vous attrape le poignet, le temps d’un merci qu’il n’arrive pas à dire.",
+        "after": "L'ouvrier blessé essaie de rester debout, mais ses genoux fléchissent dès qu'il fait un pas.\n\n« Viens. On sort de là. »\n\nVous passez son bras sur vos épaules et l'amenez derrière une cloison. Une autre personne arrive avec un chiffon qu'elle serre aussitôt contre la blessure.\n\n« Ça va ? »\n\nL'ouvrier voudrait répondre. Il vous serre seulement le poignet. Derrière la cloison, le vacarme cesse brusquement : les autres ont fini par coincer l'Ignifère."
+      },
+      "en": {
+        "before": "You use the chaos instead of chasing the animal. The wounded worker reaches a safe corner, and someone presses a rag over the clean, ugly cuts while the others corner the Ignifère. The worker grips your wrist for a moment, a thank-you they can't quite get out.",
+        "after": "The wounded worker tries to stay on their feet, but their knees give the moment they take a step.\n\n“Come on. We're getting out.”\n\nYou take an arm across your shoulders and lead them behind a partition. Somebody else arrives with a rag and presses it firmly against the wound.\n\n“You all right?”\n\nThe worker tries to answer but can only grip your wrist. Behind the partition the commotion abruptly stops: the others have finally trapped the Ignifère."
+      },
+      "es": {
+        "before": "Aprovechas el caos en lugar de perseguir al animal. El trabajador herido llega a un rincón seguro y alguien le aprieta un trapo contra los cortes limpios y horribles mientras los demás arrinconan al Ignífero. Te agarra la muñeca un instante, un gracias que no le sale.",
+        "after": "El trabajador herido intenta mantenerse de pie, pero le fallan las rodillas en cuanto da un paso.\n\n«Vamos. Te saco de aquí».\n\nLe pasas un brazo por encima de tus hombros y lo llevas detrás de un tabique. Otra persona aparece con un trapo y lo aprieta contra la herida.\n\n«¿Estás bien?»\n\nEl trabajador intenta contestar, pero solo alcanza a apretarte la muñeca. Al otro lado del tabique cesa de golpe el tumulto: los demás han conseguido atrapar al Ignífero."
+      },
+      "hu": {
+        "before": "A zűrzavart használod ki ahelyett, hogy az állatot üldöznéd. A sebesült munkás biztonságos helyre jut, valaki rongyot szorít a tiszta, csúnya vágásokra, miközben a többiek sarokba szorítják az Ignifère-t. A munkás egy pillanatra megmarkolja a csuklódat; a köszönömöt nem tudja kimondani.",
+        "after": "A sebesült munkás megpróbál talpon maradni, de amint lépne, megrogy a térde.\n\n„Gyere, kiviszlek innen.”\n\nA válladra veszed a karját, és egy válaszfal mögé segíted. Valaki ronggyal érkezik, és rögtön rányomja a sebre.\n\n„Jól vagy?”\n\nA munkás felelne, de csak a csuklódat tudja megszorítani. A fal mögött hirtelen elül a lárma: a többiek végre csapdába ejtették az Ignifère-t."
+      }
+    },
+    "story.ignifereForge.result.worker_failure": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 155,
+      "fr": {
+        "before": "Vous attrapez l’ouvrier blessé au mauvais moment. L’Ignifère jaillit dans l’ouverture et vous atteint à votre tour. La coupure est moins profonde que les siennes, mais tout aussi inquiétante par sa netteté.",
+        "after": "Vous vous penchez vers l'ouvrier blessé.\n\n« Appuie-toi sur moi. On y va. »\n\nAu moment où vous le relevez, l'Ignifère jaillit dans l'espace libre. Vous sentez une coupure à votre tour.\n\n« Lâche-moi ! Sauve-toi ! »\n\nVous parvenez tous les deux à gagner quelques pas, mais le sang traverse déjà votre manche. Il faudra une autre paire de bras pour vous sortir de la chaleur."
+      },
+      "en": {
+        "before": "You reach for the wounded worker at the wrong moment. The Ignifère darts through the gap and catches you as well. The cut is smaller than theirs, but just as unnervingly clean.",
+        "after": "You bend down beside the injured worker.\n\n“Lean on me. Come on.”\n\nAs you help them up, the Ignifère darts into the opening. You feel it cut you too.\n\n“Leave me! Get yourself out!”\n\nYou both make it a few steps, but blood is already soaking your sleeve. It will take another pair of hands to get you clear of the heat."
+      },
+      "es": {
+        "before": "Alcanzas al trabajador herido en el peor momento. El Ignífero atraviesa el hueco y también te alcanza. El corte es menor que los suyos, pero igual de inquietante por lo limpio que es.",
+        "after": "Te agachas junto al trabajador herido.\n\n«Apóyate en mí. Vamos».\n\nCuando lo ayudas a levantarse, el Ignífero se lanza por el hueco y también te corta.\n\n«¡Suéltame! ¡Sálvate tú!»\n\nConseguís dar unos pasos, pero la sangre ya te empapa la manga. Harán falta otras manos para sacaros de aquel calor."
+      },
+      "hu": {
+        "before": "Rossz pillanatban nyúlsz a sebesültért. Az Ignifère átvillan a résen és téged is elkap. A vágás kisebb az övéknél, de ugyanilyen nyugtalanítóan tiszta.",
+        "after": "Lehajolsz a sebesült munkáshoz.\n\n„Támaszkodj rám. Induljunk.”\n\nAmikor felsegíted, az Ignifère a szabad résbe villan, és téged is megvág.\n\n„Engedj el! Menekülj!”\n\nSikerül néhány lépést tennetek, de a vér már átitatja az ingujjadat. Még egy pár kéz kell, hogy kijussatok ebből a hőségből."
+      }
+    },
+    "story.ignifereForge.result.backed": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 156,
+      "fr": {
+        "before": "Vous restez hors du cercle de mouvement. Les ouvriers finissent par repousser l’Ignifère dans un passage plus froid et le tuent là-bas. Personne ne vous reproche d’avoir gardé vos mains loin de ces dents.",
+        "after": "Vous reculez jusqu'à la porte, hors de la trajectoire de la bête.\n\n« Ceux qui sont blessés, dehors ! » crie quelqu'un.\n\nLes ouvriers restés près des fours improvisent un barrage avec des plaques de métal. Ils finissent par pousser l'Ignifère vers un passage froid et l'y tuent.\n\nUne fois le danger passé, un homme s'assied contre le mur et regarde sa main ensanglantée. Personne ne vous reproche d'être resté en retrait. Chacun avait assez à faire."
+      },
+      "en": {
+        "before": "You stay outside the circle of movement. The forge workers eventually drive the Ignifère into a cooler passage and kill it there. Nobody blames you for keeping your hands away from those teeth.",
+        "after": "You retreat to the doorway, out of the creature's path.\n\n“Anyone hurt, out!” somebody shouts.\n\nThe workers still near the furnaces build a barrier from metal sheets. At last they drive the Ignifère into a cooler passage and kill it there.\n\nWhen it's over, a man sits against the wall, studying his bloody hand. Nobody reproaches you for staying back. Everybody had enough to do."
+      },
+      "es": {
+        "before": "Te quedas fuera del círculo de movimiento. Al final los trabajadores empujan al Ignífero hacia un pasaje más frío y lo matan allí. Nadie te culpa por mantener las manos lejos de esos dientes.",
+        "after": "Retrocedes hasta la puerta, fuera de la trayectoria de la criatura.\n\n«¡Los heridos, afuera!», grita alguien.\n\nLos trabajadores que siguen junto a los hornos improvisan una barrera con planchas de metal. Finalmente llevan al Ignífero a un pasillo más frío y allí lo matan.\n\nCuando termina todo, un hombre se sienta contra la pared y contempla su mano ensangrentada. Nadie te reprocha haberte quedado atrás. Cada cual tenía bastante con lo suyo."
+      },
+      "hu": {
+        "before": "Kívül maradsz a mozgás körén. A munkások végül egy hűvösebb járatba terelik az Ignifère-t, és ott végeznek vele. Senki sem hibáztat, amiért távol tartottad a kezed ezektől a fogaktól.",
+        "after": "Hátrálsz az ajtóig, elkerülve a lény útját.\n\n„A sebesültek kifelé!” – kiált valaki.\n\nA kemencéknél maradt munkások fémlapokból rögtönöznek akadályt. Végül egy hidegebb folyosóra szorítják az Ignifère-t, és ott megölik.\n\nAmikor vége, egy férfi a fal tövébe ül, és vérző kezét bámulja. Senki sem veti a szemedre, hogy távol maradtál. Mindenkinek volt elég dolga."
+      }
+    },
+    "story.humStops.lead": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 158,
+      "fr": {
+        "before": "D’un coup, le Bourdon s’arrête. Sans faiblir, sans prévenir. Le sol, les murs, jusqu’aux os du Bastion tombent dans un silence qui ne devrait pas exister. Les conversations meurent toutes en même temps. Une tasse se brise par terre. Certains lèvent les yeux vers le plafond ; d’autres se mettent à genoux, et le silence dure.",
+        "after": "Vous êtes en train de suivre une conversation lorsque les mots de la personne en face de vous deviennent soudain trop nets.\n\nLe Bourdon vient de s'interrompre. Pas de ralentissement, pas de dernière vibration : simplement cette absence sous vos pieds, dans la pierre, dans votre poitrine.\n\n« Tu sens ça ? » demande quelqu'un.\n\nUne tasse glisse d'une main et se brise. Plus loin, une femme colle sa paume contre un mur, puis retire aussitôt les doigts. Un enfant commence à pleurer. Personne ne lui dit de se taire.\n\n« Ça va reprendre », souffle un homme.\n\nMais le silence dure. Tous attendent une vibration que le Bastion ne leur rend pas."
+      },
+      "en": {
+        "before": "All at once, the Hum stops. No fading, no warning. The ground, the walls, the Bastion’s very bones fall into a silence that should not exist. Every conversation dies in the same instant. A cup shatters on the floor. Some people look up at the ceiling; others go down on their knees, and the silence goes on.",
+        "after": "You're in the middle of listening to someone when their words suddenly sound far too clear.\n\nThe Hum has stopped. No slowing, no final vibration: simply its absence beneath your feet, inside the stone, in your chest.\n\n“Can you feel that?” somebody asks.\n\nA cup slips from a hand and shatters. Further away, a woman places her palm against a wall, then quickly pulls back. A child begins to cry. Nobody tells the child to be quiet.\n\n“It'll start again,” a man whispers.\n\nBut the silence lasts. Everyone waits for a vibration the Bastion isn't giving back."
+      },
+      "es": {
+        "before": "De golpe, el Zumbido se detiene. Sin apagarse, sin avisar. El suelo, los muros, hasta los huesos del Bastión caen en un silencio que no debería existir. Todas las conversaciones mueren a la vez. Una taza se rompe contra el suelo. Algunos miran al techo; otros se arrodillan, y el silencio sigue.",
+        "after": "Estás escuchando a alguien cuando, de pronto, sus palabras suenan demasiado claras.\n\nEl Zumbido acaba de interrumpirse. Sin disminuir ni dar una última vibración: simplemente deja un vacío bajo tus pies, dentro de la piedra y en tu pecho.\n\n«¿Lo notas?», pregunta alguien.\n\nUna taza cae de una mano y se rompe. Más allá, una mujer apoya la palma en la pared y la retira enseguida. Un niño empieza a llorar. Nadie le ordena callarse.\n\n«Volverá», susurra un hombre.\n\nPero el silencio dura. Todos esperan una vibración que el Bastión no les devuelve."
+      },
+      "hu": {
+        "before": "A Zúgás egyszerre megszűnik. Nem halkul el, nem jelez előre. A talaj, a falak, a Bástya csontjai is olyan csendbe zuhannak, aminek nem volna szabad léteznie. Minden beszélgetés ugyanabban a pillanatban hal el. Egy csésze a földön törik szét. Van, aki a mennyezetre néz; mások térdre rogynak, és a csend csak tart.",
+        "after": "Épp valakit hallgatsz, amikor a szavai hirtelen túlságosan élesen csengenek.\n\nMegszűnt a Zúgás. Nem halkult, nem volt utolsó rezdülés: egyszerűen nincs többé a talpad alatt, a kőben, a mellkasodban.\n\n„Te is érzed?” – kérdezi valaki.\n\nEgy csésze kiesik egy kézből, és széttörik. Távolabb egy nő a falra teszi a tenyerét, majd gyorsan elhúzza. Egy gyerek sírni kezd. Senki sem inti csendre.\n\n„Visszajön majd” – suttogja egy férfi.\n\nDe a csend marad. Mindenki arra vár, hogy a Bástya újra rezegni kezdjen."
+      }
+    },
+    "story.humStops.result.observe_success": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 164,
+      "fr": {
+        "before": "Vous regardez les gens plutôt que le plafond. Il y a de la peur, bien sûr, mais aussi de l’habitude, et du rituel : des doigts posés à plat contre les murs, des lèvres qui récitent des mots appris, un homme qui compte les secondes à voix basse. Certains ici redoutaient ce silence précis bien avant aujourd’hui.",
+        "after": "Vous regardez les visages autour de vous. Un homme compte les secondes à mi-voix. Une femme pose trois fois la main sur la pierre, toujours au même endroit.\n\n« Pourquoi vous faites ça ? » demande son voisin.\n\n« Ma mère le faisait. »\n\nLa peur n'est pas la seule chose que vous voyez. Certains connaissent déjà des gestes à accomplir quand le Bourdon manque ; ils les répètent sans savoir s'ils servent encore. Le silence, lui, ne cède pas."
+      },
+      "en": {
+        "before": "You watch the people rather than the ceiling. There is fear, of course, but also habit, and ritual: fingers pressed flat against the walls, lips reciting memorised words, a man counting the seconds under his breath. Some people here dreaded this exact silence long before today.",
+        "after": "You watch the faces around you. A man counts seconds under his breath. A woman lays her palm on the stone three times, always in the same place.\n\n“Why are you doing that?” her neighbor asks.\n\n“My mother used to.”\n\nFear isn't all you can see. Some already know little rituals for when the Hum goes missing; they repeat them without knowing whether they still help. The silence doesn't lift."
+      },
+      "es": {
+        "before": "Miras a la gente en vez del techo. Hay miedo, claro, pero también costumbre, y rito: dedos apoyados contra los muros, labios que recitan palabras aprendidas, un hombre que cuenta los segundos en voz baja. Algunos aquí temían este silencio concreto desde mucho antes de hoy.",
+        "after": "Observas los rostros a tu alrededor. Un hombre cuenta los segundos en voz baja. Una mujer apoya tres veces la palma en la piedra, siempre en el mismo lugar.\n\n«¿Por qué haces eso?», pregunta su vecino.\n\n«Mi madre lo hacía».\n\nNo solo hay miedo. Algunos conocen pequeños rituales para cuando falta el Zumbido; los repiten sin saber si todavía sirven. El silencio no cede."
+      },
+      "hu": {
+        "before": "Az embereket figyeled a mennyezet helyett. Van félelem, persze, de megszokás is, és rituálé: falhoz simított ujjak, betanult szavakat mormoló ajkak, egy férfi, aki halkan számolja a másodperceket. Néhányan itt már jóval ma előtt rettegtek pontosan ettől a csendtől.",
+        "after": "A körülötted állók arcát figyeled. Egy férfi félhangosan számolja a másodperceket. Egy nő háromszor teszi a tenyerét a kőre, mindig ugyanoda.\n\n„Miért csinálod?” – kérdi a szomszédja.\n\n„Anyám is így csinálta.”\n\nNem csak félelmet látsz. Egyesek ismernek bizonyos mozdulatokat arra az esetre, ha elnémulna a Zúgás; most is ismétlik őket, bár nem tudják, segítenek-e. A csend nem múlik."
+      }
+    },
+    "story.humStops.result.observe_failure": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 165,
+      "fr": {
+        "before": "Le silence est trop déroutant pour lire clairement les réactions. Certains prétendent déjà ne pas avoir peur, mais leurs gestes les trahissent. Le Bourdon ne revient toujours pas.",
+        "after": "Vous essayez de comprendre ce qui se passe en regardant les autres. Mais les signes se contredisent.\n\nUn homme rit trop fort. « Vous êtes tous devenus fous ou quoi ? »\n\nSa main cherche pourtant le mur derrière lui. Une femme fixe son bol renversé sans se baisser pour le ramasser.\n\nVous regardez de nouveau le sol. Rien n'y vibre. Vous ne savez pas à qui demander une explication."
+      },
+      "en": {
+        "before": "The silence is too unsettling to read the reactions clearly. Some already pretend they are not afraid, but their gestures betray them. The Hum still has not returned.",
+        "after": "You try to make sense of what is happening by watching the others. But every sign seems to contradict the next.\n\nOne man laughs too loudly. “What, have you all lost your minds?”\n\nHis hand is searching for the wall behind him. A woman stares at a spilled bowl without bending to pick it up.\n\nYou look down at the floor again. Nothing vibrates. You don't know whom to ask for an explanation."
+      },
+      "es": {
+        "before": "El silencio es demasiado extraño para entender bien las reacciones. Algunos ya fingen no tener miedo, pero sus gestos los delatan. El Zumbido sigue sin volver.",
+        "after": "Intentas comprender lo que ocurre observando a los demás, pero las señales se contradicen.\n\nUn hombre se ríe demasiado alto. «¿Os habéis vuelto todos locos o qué?»\n\nSin embargo, su mano busca la pared a su espalda. Una mujer contempla un cuenco derramado sin agacharse a recogerlo.\n\nVuelves a mirar el suelo. Nada vibra. No sabes a quién pedir explicaciones."
+      },
+      "hu": {
+        "before": "A csend túl idegen ahhoz, hogy tisztán olvass a reakciókból. Néhányan már úgy tesznek, mintha nem félnének, de a mozdulataik elárulják őket. A Zúgás továbbra sem tér vissza.",
+        "after": "A többieket figyelve próbálod megérteni, mi történt, de minden jel ellentmond a másiknak.\n\nEgy férfi túl hangosan nevet. „Mi van, mind megbolondultatok?”\n\nKözben mégis a háta mögötti falat tapogatja. Egy nő a kiömlött ételt bámulja, de nem hajol le érte.\n\nÚjra a padlóra nézel. Semmi sem rezeg. Azt sem tudod, kitől kérhetnél magyarázatot."
+      }
+    },
+    "story.humStops.result.ask_success": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 166,
+      "fr": {
+        "before": "Les explications se contredisent : pression dans le mycélium profond, avertissement, bénédiction, panne quelque part sous le Bastion. Mais personne ne dit que c’est impossible. « Ma grand-mère l’a entendu s’arrêter deux fois », glisse un porteur. C’est déjà arrivé, assez rarement pour qu’on en ait fait une doctrine.",
+        "after": "« C'est déjà arrivé ? » demandez-vous.\n\n« Une fois, quand j'étais petit », répond un porteur. « Mon père avait interdit qu'on ouvre les portes. »\n\n« C'est les conduits, ça », dit quelqu'un d'autre. « La pression change au fond. »\n\nUne vieille femme secoue la tête. « Vous en savez rien. »\n\nPersonne ne s'accorde sur la cause, mais plusieurs habitants évoquent des silences anciens. Rares, assez longs pour être racontés pendant des années. À présent vous savez au moins que ce n'est pas la première fois."
+      },
+      "en": {
+        "before": "The explanations contradict each other: pressure in the deep mycelium, a warning, a blessing, a breakdown somewhere beneath the Bastion. But nobody calls it impossible. “My grandmother heard it stop twice,” a porter mutters. It has happened before, rarely enough to have become doctrine.",
+        "after": "“Has this happened before?” you ask.\n\n“Once, when I was little,” a porter says. “My father wouldn't let us open the doors.”\n\n“It's the conduits,” someone else says. “Pressure changes down below.”\n\nAn old woman shakes her head. “You don't know that.”\n\nNobody agrees on a cause, but several people remember earlier silences. Rare ones, long enough to be talked about for years. At least you know this isn't the first."
+      },
+      "es": {
+        "before": "Las explicaciones se contradicen: presión en el micelio profundo, una advertencia, una bendición, una avería en algún lugar bajo el Bastión. Pero nadie dice que sea imposible. «Mi abuela lo oyó pararse dos veces», murmura un cargador. Ya ha pasado antes, lo bastante poco como para haberse vuelto doctrina.",
+        "after": "«¿Había pasado antes?», preguntas.\n\n«Una vez, cuando yo era pequeño», responde un porteador. «Mi padre no nos dejó abrir las puertas».\n\n«Son los conductos», dice otra persona. «La presión cambia en el fondo».\n\nUna anciana niega con la cabeza. «No sabéis nada».\n\nNadie se pone de acuerdo sobre la causa, pero varios vecinos recuerdan silencios anteriores. Raros, tan largos que se contaron durante años. Al menos sabes que no es la primera vez."
+      },
+      "hu": {
+        "before": "A magyarázatok ellentmondanak egymásnak: nyomás a mély micéliumban, figyelmeztetés, áldás, üzemzavar valahol a Bástya alatt. Azt viszont senki sem mondja, hogy lehetetlen. „A nagyanyám kétszer hallotta elhallgatni” – morogja egy hordár. Történt már ilyen, elég ritkán ahhoz, hogy tanítás legyen belőle.",
+        "after": "„Volt már ilyen?” – kérdezed.\n\n„Egyszer gyerekkoromban” – feleli egy teherhordó. „Apám megtiltotta, hogy kinyissuk az ajtókat.”\n\n„A vezetékek miatt van” – mondja más. „Lent változik a nyomás.”\n\nEgy öregasszony megrázza a fejét. „Ezt ti nem tudhatjátok.”\n\nAz okban senki sem ért egyet, de többen emlékeznek régebbi csendekre. Ritkák voltak, és évekig beszéltek róluk. Annyit már biztosan tudsz, hogy nem most fordult elő először."
+      }
+    },
+    "story.humStops.result.ask_failure": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 167,
+      "fr": {
+        "before": "Personne ne veut expliquer. Des haussements d’épaules, des doigts croisés contre le mauvais sort, et une vieille qui vous siffle : « Tais-toi. Ce genre de question, ça s’entend de loin. »",
+        "after": "« Qu'est-ce qui se passe ? »\n\nLa question semble mettre les gens plus mal à l'aise que le silence lui-même.\n\n« Pas maintenant », murmure une femme.\n\nVous insistez du regard, mais elle se détourne. Une vieille personne finit par s'approcher.\n\n« Chut. Les murs ont des oreilles, même quand on ne les sent plus. »\n\nOn ne vous donne aucune explication. Vous restez parmi les autres, avec votre question et le silence."
+      },
+      "en": {
+        "before": "Nobody wants to explain. Shrugs, fingers crossed against bad luck, and an old woman who hisses at you: “Hush. Questions like that carry.”",
+        "after": "“What's happening?”\n\nThe question seems to unsettle people more than the silence itself.\n\n“Not now,” a woman murmurs.\n\nYou look to her for more, but she turns away. At last an elderly person comes closer.\n\n“Shh. Walls have ears, even when you can't feel them.”\n\nNobody explains anything. You remain among the others, with your question and the silence."
+      },
+      "es": {
+        "before": "Nadie quiere explicarlo. Encogimientos de hombros, dedos cruzados contra la mala suerte y una vieja que te sisea: «Calla. Esas preguntas se oyen de lejos.»",
+        "after": "«¿Qué está pasando?»\n\nLa pregunta parece incomodar más que el propio silencio.\n\n«Ahora no», murmura una mujer.\n\nEsperas alguna explicación, pero se da la vuelta. Al final se acerca una persona mayor.\n\n«Chist. Las paredes tienen oídos, incluso cuando ya no las notas».\n\nNadie explica nada. Te quedas entre los demás, con tu pregunta y el silencio."
+      },
+      "hu": {
+        "before": "Senki sem akar magyarázkodni. Vállvonogatás, balszerencse ellen keresztbe tett ujjak, és egy öregasszony, aki rád sziszeg: „Hallgass. Az ilyen kérdés messzire hallatszik.”",
+        "after": "„Mi történik?”\n\nA kérdés mintha jobban zavarná az embereket, mint maga a csend.\n\n„Most ne” – suttogja egy nő.\n\nVárnád a magyarázatot, de elfordul. Végül egy idős ember lép közelebb.\n\n„Csitt. A falaknak akkor is van fülük, ha már nem érzed őket.”\n\nSenki sem magyaráz semmit. Ott maradsz a többiek között, a kérdéseddel és a csenddel."
+      }
+    },
+    "story.humStops.result.listened": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 168,
+      "fr": {
+        "before": "Vous restez immobile. Les minutes passent et rien ne revient sous vos pieds. Sans le Bourdon, le Bastion sonne creux, comme une maison qu’on viendrait de vider. Personne ne sait quand il reprendra.",
+        "after": "Vous ne bougez pas. Sans le Bourdon, les bruits ordinaires prennent une place démesurée : une semelle qui racle, un souffle retenu, des gouttes tombant d'une canalisation.\n\nQuelqu'un s'assied près de vous sans parler. Au bout d'un moment, vos deux respirations ne suivent plus le même rythme.\n\nLe temps passe. Le Bourdon ne revient pas. Vous comprenez alors à quel point vous comptiez sur lui sans jamais y penser."
+      },
+      "en": {
+        "before": "You stay still. Minutes pass and nothing returns beneath your feet. Without the Hum, the Bastion sounds hollow, like a house just emptied. Nobody knows when it will start again.",
+        "after": "You stay still. Without the Hum, ordinary sounds take up an enormous amount of space: a sole scraping stone, a held breath, drops falling from a pipe.\n\nSomeone sits beside you without speaking. After a while your breaths no longer fall into the same rhythm.\n\nTime passes. The Hum does not return. Only now do you realise how much you relied on it without ever noticing."
+      },
+      "es": {
+        "before": "Te quedas inmóvil. Pasan los minutos y nada vuelve bajo tus pies. Sin el Zumbido, el Bastión suena hueco, como una casa recién vaciada. Nadie sabe cuándo volverá.",
+        "after": "Te quedas inmóvil. Sin el Zumbido, los ruidos corrientes llenan todo el espacio: una suela que raspa la piedra, una respiración contenida, gotas que caen de una tubería.\n\nAlguien se sienta a tu lado sin hablar. Al cabo de un rato vuestras respiraciones ya no llevan el mismo ritmo.\n\nPasa el tiempo. El Zumbido no vuelve. Solo entonces comprendes cuánto dependías de él sin darte cuenta."
+      },
+      "hu": {
+        "before": "Mozdulatlan maradsz. Telnek a percek, és semmi sem tér vissza a talpad alá. A Zúgás nélkül a Bástya kong, mint egy frissen kiürített ház. Senki sem tudja, mikor indul újra.",
+        "after": "Mozdulatlanul maradsz. A Zúgás nélkül a megszokott apró zajok is betöltik a teret: egy cipőtalp súrlódása, egy visszatartott lélegzet, egy csőből csöpögő víz.\n\nValaki melléd ül, de nem szól. Egy idő után már nem egy ütemre lélegeztek.\n\nTelik az idő. A Zúgás nem tér vissza. Csak most érted meg, mennyire támaszkodtál rá anélkül, hogy gondoltál volna rá."
+      }
+    },
+    "story.humStops.result.ignored": {
+      "file": "javascript/00-languages/02-i18n-fr.js",
+      "line": 169,
+      "fr": {
+        "before": "Vous reprenez ce que vous faisiez, malgré le silence qui dure. Autour de vous, quelques personnes essaient de faire pareil ; d’autres restent figées, à attendre un Bourdon qui ne revient toujours pas.",
+        "after": "Vous reprenez la tâche interrompue, simplement.\n\n« Tu continues ? » demande quelqu'un, surpris.\n\n« Il faut bien. »\n\nDeux autres personnes se remettent au travail à leur tour. Un homme, lui, reste immobile, la paume collée à la pierre.\n\nLe silence ne disparaît pas parce que vous avez choisi de l'ignorer. Mais vos mains retrouvent au moins leurs gestes."
+      },
+      "en": {
+        "before": "You go back to what you were doing despite the continuing silence. Around you, some try to do the same; others stand motionless, waiting for a Hum that still has not returned.",
+        "after": "You get back to the task you were doing.\n\n“You're carrying on?” somebody asks, surprised.\n\n“Someone has to.”\n\nTwo others go back to work as well. One man remains motionless with his palm pressed to the stone.\n\nThe silence doesn't vanish because you've decided to ignore it. But at least your hands remember what to do."
+      },
+      "es": {
+        "before": "Retomas lo que hacías pese al silencio que continúa. A tu alrededor, unos intentan hacer lo mismo; otros permanecen quietos, esperando un Zumbido que todavía no regresa.",
+        "after": "Retomas la tarea que habías interrumpido.\n\n«¿Vas a seguir?», pregunta alguien, sorprendido.\n\n«Habrá que hacerlo».\n\nOtras dos personas también vuelven al trabajo. Un hombre permanece quieto, con la palma pegada a la piedra.\n\nEl silencio no desaparece porque decidas ignorarlo. Pero al menos tus manos recuperan sus gestos."
+      },
+      "hu": {
+        "before": "Folytatod, amit csináltál, bár a csend tovább tart. Körülötted néhányan megpróbálnak ugyanígy tenni; mások mozdulatlanul várják a vissza nem térő Zúgást.",
+        "after": "Visszatérsz az előbb félbehagyott munkádhoz.\n\n„Te tényleg folytatod?” – kérdezi valaki meglepetten.\n\n„Valakinek dolgoznia is kell.”\n\nMásik két ember is visszatér a feladatához. Egy férfi viszont még mindig mozdulatlanul áll, tenyerét a kőre szorítva.\n\nA csend nem múlik el attól, hogy figyelmen kívül hagyod. De a kezed legalább újra tudja, mit kell tennie."
+      }
+    },
+    "everyday.gambling.lead": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 288,
+      "fr": {
+        "before": "{count} adultes ont fabriqué une table avec une caisse et une porte posée sur deux seaux. Jetons de métal tordus, bouts marqués et deux dés en os changent de mains. Les mises sont assez faibles pour être stupides et assez fortes pour faire mal.",
+        "after": "Au fond d'un passage, une vieille porte est posée sur deux seaux pour servir de table. Autour, {count} adultes échangent des jetons et font rouler deux dés en os.\n\n« Non, non, tu peux pas relancer celui-là. Il a déjà touché le bord ! »\n\n« Depuis quand le bord compte ? »\n\n« Depuis que t'as commencé à perdre. »\n\nQuelqu'un éclate de rire. Une place se libère. Le joueur qui s'en lève n'a pas l'air de trouver la plaisanterie drôle.\n\nUn dé glisse jusqu'à vos chaussures. Une main se tend pour le récupérer.\n\n« Tu joues ou tu regardes ? Deux jetons pour entrer. »"
+      },
+      "en": {
+        "before": "{count} adults have made a table out of a crate and a door laid across two buckets. Bent metal counters, marked scraps and a pair of bone dice change hands. The stakes are small enough to be stupid and large enough to hurt.",
+        "after": "At the back of a passage, an old door rests across two buckets as a makeshift table. Around it, {count} adults pass tokens back and forth and roll bone dice.\n\n“No, no, you can't throw that one again. It touched the edge!”\n\n“Since when does the edge count?”\n\n“Since you started losing.”\n\nSomeone bursts out laughing. A seat opens up; the player who left it doesn't seem amused.\n\nA die rolls to your feet. A hand reaches out to retrieve it.\n\n“You playing or watching? Two tokens to get in.”"
+      },
+      "es": {
+        "before": "{count} adultos han improvisado una mesa con una caja y una puerta apoyada sobre dos cubos. Fichas de metal doblado, trozos marcados y dos dados de hueso pasan de mano en mano. Las apuestas son lo bastante pequeñas para parecer estúpidas y lo bastante grandes para doler.",
+        "after": "Al fondo de un pasadizo, una puerta vieja descansa sobre dos cubos y hace de mesa. Alrededor, {count} adultos intercambian fichas y tiran dados de hueso.\n\n«No, no, ese no lo puedes tirar otra vez. ¡Ha tocado el borde!»\n\n«¿Desde cuándo cuenta el borde?»\n\n«Desde que has empezado a perder».\n\nAlguien suelta una carcajada. Queda un sitio libre; quien lo acaba de dejar no parece encontrarle la gracia.\n\nUn dado rueda hasta tus zapatos. Una mano se estira para recogerlo.\n\n«¿Juegas o miras? Dos fichas para entrar»."
+      },
+      "hu": {
+        "before": "{count} felnőtt egy ládából és két vödörre fektetett ajtóból csinált asztalt. Görbe fémzsetonok, megjelölt darabok és két csontkocka jár kézről kézre. A tét elég kicsi ahhoz, hogy ostobaság legyen, és elég nagy ahhoz, hogy fájjon.",
+        "after": "Egy átjáró végében két vödörre fektetett régi ajtó szolgál asztalként. Körülötte {count} felnőtt adogatja a zsetonokat és csontkockákkal dobál.\n\n„Nem, nem dobhatod újra! Már hozzáért a széléhez!”\n\n„Mióta számít a széle?”\n\n„Amióta vesztésre állsz.”\n\nValaki hangosan felnevet. Felszabadul egy hely; aki felállt onnan, láthatóan nem találja viccesnek.\n\nAz egyik kocka a cipőd elé gurul. Egy kéz nyúl érte.\n\n„Játszol, vagy csak nézed? Két zseton a beszálló.”"
+      }
+    },
+    "everyday.gambling.accused.lead": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 293,
+      "fr": {
+        "before": "Vous avez déjà empoché {winnings} jetons quand une paume se referme sur les dés. « Personne n’a autant de chance. » Une chaise racle. Puis une autre. {count} personnes vous regardent debout.",
+        "after": "Vous avez déjà gagné {winnings} jetons lorsque la main d'un joueur se referme brusquement sur les dés.\n\n« Attends. On va les regarder, ceux-là. »\n\n« Pourquoi ? »\n\n« Parce que ça fait beaucoup de chance pour une seule personne. »\n\nUne chaise recule. Une autre tombe sur le côté. {count} personnes se rapprochent, assez près pour vous empêcher de partir tranquillement.\n\n« On peut régler ça gentiment », dit quelqu'un. « Tu rends ce que t'as gagné, et on oublie. »\n\nPersonne ne semble pressé de vérifier si les dés sont réellement truqués."
+      },
+      "en": {
+        "before": "You are up {winnings} tokens when the mood changes. One player stops the dice with their palm. \"Nobody gets that lucky.\" {count} of them are now standing rather than sitting.",
+        "after": "You've already won {winnings} tokens when a player's hand suddenly closes over the dice.\n\n“Hold on. Let's have a look at those.”\n\n“Why?”\n\n“Because that's a lot of luck for one person.”\n\nOne chair scrapes back. Another falls on its side. {count} people draw closer, near enough to make walking away difficult.\n\n“We can settle this nicely,” someone says. “You put the winnings back, and we forget it.”\n\nNobody seems in a hurry to check whether the dice were actually fixed."
+      },
+      "es": {
+        "before": "Llevas {winnings} fichas de ganancia cuando cambia el ambiente. Un jugador detiene los dados con la palma. \"Nadie tiene tanta suerte.\" {count} de ellos están ahora de pie.",
+        "after": "Ya has ganado {winnings} fichas cuando una mano se cierra de golpe sobre los dados.\n\n«Espera. Vamos a mirar esto».\n\n«¿Por qué?»\n\n«Porque nadie tiene tanta suerte».\n\nUna silla se arrastra y otra cae de lado. {count} personas se acercan lo suficiente para impedirte irte tranquilamente.\n\n«Podemos arreglarlo por las buenas», dice alguien. «Devuelves lo que has ganado y nos olvidamos».\n\nNadie parece tener prisa por comprobar si los dados están realmente trucados."
+      },
+      "hu": {
+        "before": "Már {winnings} zsetonnal vezetsz, amikor megváltozik a hangulat. Az egyik játékos tenyérrel lefogja a kockákat. \"Senki sem ilyen szerencsés.\" {count} ember már áll, nem ül.",
+        "after": "Már {winnings} zsetont nyertél, amikor az egyik játékos hirtelen ráborítja a tenyerét a kockákra.\n\n„Várjunk csak. Nézzük meg ezeket.”\n\n„Miért?”\n\n„Mert ennyi szerencséje senkinek sincs.”\n\nEgy szék hátracsikordul, egy másik feldől. {count} ember lép közelebb, elég közel ahhoz, hogy ne tudj egyszerűen elsétálni.\n\n„Ezt szépen is elintézhetjük” – mondja valaki. „Visszateszed a nyereményt, és elfelejtjük.”\n\nSenki sem siet megnézni, valóban cinkelték-e a kockákat."
+      }
+    },
+    "everyday.gambling.result.lose": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 298,
+      "fr": {
+        "before": "Les dés et la table prennent votre mise. Personne ne remet votre honnêteté en question tant que vous perdez.",
+        "after": "Les dés s'arrêtent sur une combinaison qui ne vous rapporte rien.\n\n« Perdu. Allez, pousse la mise. »\n\nUn joueur ramasse vos deux jetons. La partie continue si vite qu'on a déjà oublié votre visage. Au moins, personne n'a trouvé votre honnêteté suspecte tant que vous perdiez."
+      },
+      "en": {
+        "before": "The dice and the table take your stake. Nobody objects to your honesty when you are losing.",
+        "after": "The dice stop on a combination that wins you nothing.\n\n“Lost. Come on, put up the next stake.”\n\nA player scoops up your two tokens. The game moves so fast that your face is already forgotten. At least nobody finds honesty suspicious while you're losing."
+      },
+      "es": {
+        "before": "Los dados y la mesa se quedan con tu apuesta. Nadie cuestiona tu honradez mientras pierdes.",
+        "after": "Los dados se detienen en una combinación que no te da nada.\n\n«Perdiste. Venga, que siga la apuesta».\n\nUn jugador recoge tus dos fichas. La partida continúa tan deprisa que ya han olvidado tu cara. Al menos nadie sospecha de tu honradez mientras pierdes."
+      },
+      "hu": {
+        "before": "A kocka és az asztal elviszi a tétedet. Senki sem kételkedik a becsületességedben, amíg veszítesz.",
+        "after": "A kockák megállnak, de a dobásoddal semmit sem nyersz.\n\n„Vesztettél. Na, jöhet a következő tét.”\n\nEgy játékos besöpri a két zsetonodat. Olyan gyorsan megy tovább a játék, hogy az arcodra már senki sem emlékszik. Amíg veszítesz, legalább senkinek sem gyanús a becsületességed."
+      }
+    },
+    "everyday.gambling.result.lose_cheat": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 299,
+      "fr": {
+        "before": "Vous trichez, et vous perdez quand même. Personne n’a vu la manœuvre. C’est probablement la seule faveur que cette partie vous accorde.",
+        "after": "Vous glissez le dé comme vous l'aviez prévu. Il roule mal, tape le bord de la porte et s'arrête sur le pire résultat possible.\n\n« Ah ! Ça, c'est de la malchance ! »\n\nVous perdez votre mise. Personne n'a aperçu la tricherie. Au vu des regards compatissants, c'est presque vexant."
+      },
+      "en": {
+        "before": "You try to cheat and still lose. The only mercy is that nobody seems to have noticed how embarrassing that is.",
+        "after": "You slip the die just as you planned. It rolls badly, clips the edge of the door and stops on the worst possible result.\n\n“Ha! Now that's rotten luck!”\n\nYou lose the stake. Nobody noticed the cheat. Judging by their sympathetic looks, that's almost insulting."
+      },
+      "es": {
+        "before": "Intentas hacer trampas y aun así pierdes. El único consuelo es que nadie parece haber notado lo humillante que resulta.",
+        "after": "Deslizas el dado tal como lo habías planeado. Rueda mal, golpea el borde de la puerta y se detiene con el peor resultado posible.\n\n«¡Ja! ¡Eso sí que es mala suerte!»\n\nPierdes la apuesta. Nadie ha visto la trampa. Por sus miradas compasivas, casi resulta ofensivo."
+      },
+      "hu": {
+        "before": "Csalni próbálsz, és még így is veszítesz. Az egyetlen kegyelem, hogy senki sem látta, mennyire kínos volt.",
+        "after": "Úgy indítod meg a kockát, ahogy eltervezted. Rosszul gurul, nekikoccan az ajtó szélének, és a lehető legrosszabb eredménynél áll meg.\n\n„Há! Na, ez aztán balszerencse!”\n\nElveszted a tétet. Senki sem vette észre a csalást. A sajnálkozó pillantásoktól ez már szinte sértő."
+      }
+    },
+    "everyday.gambling.result.win": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 300,
+      "fr": {
+        "before": "Vous quittez la table avec {winnings} jetons de plus. Quelques regards vous suivent, mais personne ne juge le résultat assez important pour verser du sang.",
+        "after": "Les jetons gagnés passent dans votre main : {winnings} de plus qu'avant.\n\n« T'as de la veine », dit votre voisin, en récupérant les dés.\n\n« Ou alors on a mal joué », répond une femme, ce qui fait rire deux personnes.\n\nVous quittez la table. Quelques regards suivent votre poche, mais personne ne vous arrête. La partie a déjà repris sans vous."
+      },
+      "en": {
+        "before": "You leave the table {winnings} tokens richer. A few eyes follow you, but nobody decides the result is worth blood.",
+        "after": "The winnings land in your hand: {winnings} tokens more than you had before.\n\n“Lucky one, aren't you?” your neighbor says, gathering the dice.\n\n“Or we played badly,” a woman replies, making two people laugh.\n\nYou leave the table. A few eyes follow your pocket, but no one stops you. The game has already started again."
+      },
+      "es": {
+        "before": "Te alejas con {winnings} fichas de más. Algunas miradas te siguen, pero nadie decide que el resultado valga sangre.",
+        "after": "Las ganancias terminan en tu mano: {winnings} fichas más que antes.\n\n«Qué suerte tienes», dice tu vecino mientras recoge los dados.\n\n«O quizá hemos jugado mal», responde una mujer, y dos personas se echan a reír.\n\nTe alejas de la mesa. Unas miradas siguen tu bolsillo, pero nadie te detiene. La partida ya ha empezado de nuevo."
+      },
+      "hu": {
+        "before": "{winnings} zsetonnal gazdagabban távozol. Néhány szem követ, de senki sem gondolja úgy, hogy az eredmény vért ér.",
+        "after": "A nyeremény a markodba kerül: {winnings} zsetonnal van több nálad, mint korábban.\n\n„Jó napod van” – mondja a szomszédod, miközben összeszedi a kockákat.\n\n„Vagy mi játszottunk rosszul” – feleli egy nő, mire ketten felnevetnek.\n\nOtthagyod az asztalt. Néhány tekintet a zsebedet követi, de senki sem állít meg. A játék már nélküled folytatódik."
+      }
+    },
+    "everyday.gambling.result.returned": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 301,
+      "fr": {
+        "before": "Les gains sont à peine reposés que les mains lâchent les dés. « Bon. On n'en parle plus. » Quelqu'un redresse une chaise, et les mises reprennent comme si de rien n'était.",
+        "after": "Vous déposez les gains sur la porte retournée.\n\n« Voilà. Vous êtes contents ? »\n\nUne main prend les jetons avant même que vous ayez fini votre phrase.\n\n« Bon. On n'en parle plus. »\n\nQuelqu'un redresse la chaise renversée. Les dés recommencent à rouler. Vous partez sans vos gains, et personne ne propose de vous rendre votre mise."
+      },
+      "en": {
+        "before": "The winnings have barely touched the table when the hands let go of the dice. \"Right. Forget it.\" Someone sets a chair upright, and the betting starts again as if nothing had happened.",
+        "after": "You put the winnings back on the makeshift table.\n\n“There. Happy now?”\n\nA hand takes the tokens before you've finished speaking.\n\n“Right. We won't mention it again.”\n\nSomebody sets the overturned chair upright. The dice begin rolling again. You leave without the winnings, and nobody offers to refund your stake."
+      },
+      "es": {
+        "before": "Apenas dejas las ganancias en la mesa, sueltan los dados. «Bien. No se hable más.» Alguien endereza una silla y las apuestas vuelven a empezar como si nada.",
+        "after": "Dejas las ganancias sobre la puerta que sirve de mesa.\n\n«Ya está. ¿Contentos?»\n\nUna mano se lleva las fichas antes de que acabes la frase.\n\n«Bueno. Aquí no ha pasado nada».\n\nAlguien endereza la silla caída. Los dados vuelven a rodar. Te marchas sin las ganancias y nadie propone devolverte la apuesta inicial."
+      },
+      "hu": {
+        "before": "Alighogy visszateszed a nyereményt, elengedik a kockákat. „Jó. Felejtsük el.” Valaki felállít egy széket, és a fogadás folytatódik, mintha mi sem történt volna.",
+        "after": "Visszateszed a nyereményt az ajtóra, amely asztalként szolgál.\n\n„Tessék. Most már elégedettek vagytok?”\n\nEgy kéz elkapja a zsetonokat, mielőtt befejeznéd a mondatot.\n\n„Na jó. Erről többet nem beszélünk.”\n\nValaki felállítja a feldőlt széket. A kockák újra gurulnak. Nyeremény nélkül távozol, és a beszállódat sem ajánlja fel senki visszaadni."
+      }
+    },
+    "everyday.gambling.result.speech": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 302,
+      "fr": {
+        "before": "Vous reprenez chaque accusation sans vous laisser couvrir par les cris. « On peut pas gagner tout le temps », finit par lâcher quelqu'un. Une chaise est remise droite, puis une autre. Vous gardez vos gains.",
+        "after": "Vous leur demandez de vérifier les dés plutôt que de vous accuser.\n\n« Si vous trouvez quelque chose, je rends l'argent. Sinon, j'ai gagné. »\n\nLes joueurs se regardent. L'un finit par lâcher : « Il a pas tort. »\n\nOn inspecte les dés ; personne n'y trouve de preuve. Les mains s'écartent assez pour vous laisser passer. Vous repartez avec vos gains, sous des regards qui ne sont pas tous amicaux."
+      },
+      "en": {
+        "before": "You answer each accusation without letting the shouting drown you out. \"Can't win every time,\" someone finally mutters. One chair is set upright, then another. You keep your winnings.",
+        "after": "You ask them to inspect the dice instead of accusing you.\n\n“If you find something, I'll hand over the money. If you don't, I won it.”\n\nThe players exchange looks. One finally says, “Well, they're not wrong.”\n\nThey examine the dice; nobody finds proof of cheating. Hands move aside enough for you to leave. You keep the winnings, though not everyone wishes you well."
+      },
+      "es": {
+        "before": "Respondes a cada acusación sin dejarte tapar por los gritos. «No se puede ganar siempre», acaba murmurando alguien. Enderezan una silla, luego otra. Conservas las ganancias.",
+        "after": "Les pides que examinen los dados en vez de acusarte.\n\n«Si encontráis algo, devuelvo el dinero. Si no, he ganado».\n\nLos jugadores se miran. Uno acaba diciendo: «Pues razón no le falta».\n\nRevisan los dados, pero nadie encuentra pruebas de trampa. Se apartan lo suficiente para que pases. Conservas las ganancias, aunque no todos te desean buena suerte."
+      },
+      "hu": {
+        "before": "Minden vádra válaszolsz, nem hagyod, hogy túlkiabáljanak. „Nem lehet mindig nyerni”, morogja végül valaki. Egy széket felállítanak, aztán még egyet. Megtartod a nyereményedet.",
+        "after": "Azt kéred, vizsgálják meg a kockákat, ne téged vádoljanak.\n\n„Ha találtok valamit, visszaadom a pénzt. Ha nem, nyertem.”\n\nA játékosok egymásra néznek. Egyikük végül megszólal: „Ebben azért van valami.”\n\nÁtnézik a kockákat, de senki sem talál bizonyítékot csalásra. Annyira félreállnak, hogy elférj. Megtartod a nyereményt, bár nem mindenki kíván neked szerencsét."
+      }
+    },
+    "everyday.gambling.result.fight_win": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 303,
+      "fr": {
+        "before": "Vous gardez vos gains parce que ceux qui voulaient vous les prendre ne sont plus en état de discuter.",
+        "after": "Le dernier adversaire recule en tenant sa mâchoire. Derrière, la porte qui servait de table s'est renversée, éparpillant les dés et les mises.\n\n« Ça suffit ! » crie quelqu'un.\n\nPersonne ne vient reprendre vos jetons. Vous les gardez, mais il faut contourner deux corps assis à terre pour sortir du passage."
+      },
+      "en": {
+        "before": "You keep the winnings because the people trying to take them are no longer in a position to argue.",
+        "after": "The last opponent steps back, clutching their jaw. Behind them, the door used as a table has overturned, scattering dice and stakes.\n\n“Enough!” somebody shouts.\n\nNo one comes to take your tokens. You keep them, though you have to step around two people sitting on the ground to leave the passage."
+      },
+      "es": {
+        "before": "Conservas las ganancias porque quienes querían quitártelas ya no están en condiciones de discutir.",
+        "after": "El último rival retrocede agarrándose la mandíbula. Detrás, la puerta que servía de mesa se ha volcado, esparciendo dados y apuestas.\n\n«¡Ya basta!», grita alguien.\n\nNadie viene a quitarte las fichas. Te las quedas, aunque tienes que esquivar a dos personas sentadas en el suelo para salir del pasadizo."
+      },
+      "hu": {
+        "before": "Megtartod a nyereményt, mert akik el akarták venni, már nincsenek olyan állapotban, hogy vitatkozzanak.",
+        "after": "Az utolsó ellenfél az állkapcsát fogva hátrál. Mögötte felborult az asztalként szolgáló ajtó, a kockák és a tétek szanaszét gurultak.\n\n„Elég!” – kiált valaki.\n\nSenki sem jön elvenni a zsetonjaidat. Megtartod őket, bár két, földön ülő embert meg kell kerülnöd, hogy kijuss az átjáróból."
+      }
+    },
+    "everyday.gambling.result.fight_mercy": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 304,
+      "fr": {
+        "before": "Ils décident que l'argent ne vaut pas une dent cassée de plus. Vous gardez les jetons et les laissez reculer.",
+        "after": "Vous avez encore la force de frapper. Ceux qui voulaient vous dépouiller le voient aussi.\n\n« Arrête. C'est bon. Garde ton argent. »\n\nVous baissez les mains. Les autres ramassent leurs compagnons et reculent. La partie est terminée ; personne ne propose une revanche."
+      },
+      "en": {
+        "before": "They decide the money is not worth another broken tooth. You keep it and let them back away.",
+        "after": "You still have the strength to keep hitting. Those who tried to rob you can see that too.\n\n“Stop. All right. Keep the money.”\n\nYou lower your hands. The others help their friends up and back away. The game is over; nobody proposes a rematch."
+      },
+      "es": {
+        "before": "Deciden que el dinero no vale otro diente roto. Te quedas con él y los dejas retroceder.",
+        "after": "Todavía tienes fuerzas para seguir golpeando. Quienes querían quitarte el dinero también lo ven.\n\n«Para. Está bien. Quédate con las fichas».\n\nBajas las manos. Los demás ayudan a levantarse a sus compañeros y se retiran. La partida se ha terminado; nadie propone la revancha."
+      },
+      "hu": {
+        "before": "Úgy döntenek, a pénz nem ér még egy kitört fogat. Megtartod, és hagyod őket hátrálni.",
+        "after": "Még van erőd tovább ütni. Akik ki akartak fosztani, ezt is látják.\n\n„Állj. Rendben van. Tartsd meg a pénzt.”\n\nLeereszted a kezedet. A többiek felsegítik a társaikat, és hátrálnak. A játéknak vége; senki sem kér visszavágót."
+      }
+    },
+    "everyday.gambling.result.fight_loss": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 305,
+      "fr": {
+        "before": "Vous parez un coup et en recevez un autre, venu du côté. À plusieurs, ils finissent par vous mettre à terre et reprendre les gains. Les voix s'éloignent avant que vous puissiez vous relever.",
+        "after": "Un coup vous atteint de côté alors que vous parez celui qui arrive devant. Vous perdez l'équilibre et heurtez la porte retournée.\n\n« Prends les jetons ! »\n\nDes mains fouillent votre poche. Lorsque vous parvenez à vous relever, les autres se sont déjà dispersés. Vous entendez encore quelqu'un rire au bout du passage."
+      },
+      "en": {
+        "before": "You block one blow and take another from the side. There are too many of them; they put you down and take back the winnings. The voices move away before you can get up.",
+        "after": "A blow catches you from the side while you're blocking one from the front. You lose your balance and slam into the makeshift table.\n\n“Get the tokens!”\n\nHands search your pockets. By the time you manage to get up, the others have scattered. You can still hear someone laughing at the end of the passage."
+      },
+      "es": {
+        "before": "Paras un golpe y recibes otro de lado. Son demasiados; acaban derribándote y recuperando las ganancias. Las voces se alejan antes de que puedas levantarte.",
+        "after": "Un golpe te alcanza de lado mientras paras otro de frente. Pierdes el equilibrio y chocas contra la mesa improvisada.\n\n«¡Coged las fichas!»\n\nVarias manos rebuscan en tus bolsillos. Cuando consigues levantarte, los demás ya se han dispersado. Aún oyes risas al fondo del pasadizo."
+      },
+      "hu": {
+        "before": "Kivédesz egy ütést, oldalról kapsz egy másikat. Túl sokan vannak; földre visznek, és visszaveszik a nyereményt. A hangok távolodnak, mire fel tudnál állni.",
+        "after": "Oldalról kapsz egy ütést, miközben az előtted állóét véded ki. Megbillensz, és nekicsapódsz a rögtönzött asztalnak.\n\n„Szedjétek el a zsetonokat!”\n\nKezeikkel átkutatják a zsebeidet. Mire sikerül felállnod, a többiek szétszéledtek. Az átjáró végéből még hallod valaki nevetését."
+      }
+    },
+    "everyday.gambling.result.fight_draw": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 306,
+      "fr": {
+        "before": "La bagarre se défait sans vainqueur. L'argent est dispersé, les nerfs restent tendus et plus personne ne sait même à qui appartient quoi.",
+        "after": "On se bouscule, on se frappe, puis plus personne ne sait très bien qui est contre qui.\n\n« Arrêtez ! Vous avez cassé la table ! »\n\nLa porte tombe de ses seaux ; les jetons roulent entre les pierres. Une fois les coups arrêtés, chacun cherche son argent en accusant les autres de l'avoir pris. Vous repartez sans victoire, avec l'odeur de poussière dans la bouche."
+      },
+      "en": {
+        "before": "The fight breaks apart without a winner. The money is scattered, tempers remain, and nobody can even agree who still owns what.",
+        "after": "People shove and swing, and after a while nobody seems certain who is fighting whom.\n\n“Stop! You've broken the table!”\n\nThe door falls off its buckets; tokens roll between the stones. When the blows finally stop, everyone starts hunting for money and accusing everybody else of taking it. You leave without a victory, dust in your mouth."
+      },
+      "es": {
+        "before": "La pelea se deshace sin ganador. El dinero queda esparcido, los ánimos siguen calientes y nadie sabe ya de quién es qué.",
+        "after": "La gente empuja y pega, y al cabo de un rato nadie sabe muy bien quién pelea contra quién.\n\n«¡Parad! ¡Os habéis cargado la mesa!»\n\nLa puerta cae de los cubos y las fichas ruedan entre las piedras. Cuando cesan los golpes, todos buscan dinero y acusan a los demás de habérselo llevado. Te marchas sin victoria, con polvo en la boca."
+      },
+      "hu": {
+        "before": "A verekedés győztes nélkül szakad szét. A pénz szétszóródik, a kedélyek forrók maradnak, és már senki sem tudja, mi kié.",
+        "after": "Lökdösődnek, csapkodnak, egy idő után már senki sem tudja, ki kivel verekszik.\n\n„Hagyjátok abba! Összetörtétek az asztalt!”\n\nAz ajtó leesik a vödrökről; zsetonok gurulnak szét a köveken. Amikor végül abbahagyják az ütlegelést, mindenki a pénzét keresi, és egymást vádolja a lopással. Győzelem nélkül, poros szájjal távozol."
+      }
+    },
+    "everyday.gambling.result.fight_overkill": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 307,
+      "fr": {
+        "before": "Ils ne se battent plus. Vous continuez de frapper. Autour de la table, plus personne ne parle de triche ; on regarde vos mains.",
+        "after": "L'autre ne se relève plus, mais vous frappez encore.\n\n« Hé ! Arrête ! »\n\nQuelqu'un tente de vous tirer par le bras et renonce. Autour de la table brisée, les voix se taisent une à une. Même les personnes qui vous accusaient de tricher ne parlent plus des jetons. Elles regardent vos mains."
+      },
+      "en": {
+        "before": "They've stopped fighting. You keep hitting. Around the table, nobody mentions cheating any more; they're all looking at your hands.",
+        "after": "The other person is no longer getting up, but you keep hitting.\n\n“Hey! Stop!”\n\nSomebody tries to pull your arm back, then gives up. Around the broken table, voices fall silent one by one. Even those who accused you of cheating have stopped talking about tokens. They're looking at your hands."
+      },
+      "es": {
+        "before": "Ya no se defienden. Tú sigues golpeando. Alrededor de la mesa ya nadie habla de trampas; todos te miran las manos.",
+        "after": "La otra persona ya no se levanta, pero sigues golpeando.\n\n«¡Eh! ¡Para!»\n\nAlguien intenta sujetarte del brazo y termina desistiendo. Alrededor de la mesa rota, las voces se apagan una tras otra. Incluso quienes te acusaban de hacer trampas han dejado de hablar de las fichas. Miran tus manos."
+      },
+      "hu": {
+        "before": "Már nem harcolnak. Te tovább ütsz. Az asztal körül senki sem beszél többé csalásról; mindenki a kezedet nézi.",
+        "after": "A másik ember már fel sem kel, te mégis tovább ütsz.\n\n„Hé! Elég!”\n\nValaki megpróbálja visszahúzni a karodat, de végül elengedi. A törött asztal körül sorra elhallgatnak. Még azok sem beszélnek többé a zsetonokról, akik csalással vádoltak. A kezedet figyelik."
+      }
+    },
+    "everyday.contest.lead.arm": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 309,
+      "fr": {
+        "before": "Un attroupement s'est formé autour d'une caisse retournée. {name} y tient les paris ; deux bras tremblent, un coude glisse, la foule hurle. Puis un doigt se pointe sur vous. « Le prochain, c'est toi ! » Personne ne vous a demandé si vous vouliez faire un bras de fer.",
+        "after": "Un cercle s'est formé autour d'une caisse retournée. Deux personnes y ont posé leurs coudes et se défient au bras de fer.\n\n« Il a bougé le coude ! »\n\n« J'ai pas bougé ! C'est la caisse qui glisse ! »\n\n{name} retient la caisse du pied pendant que la foule hurle. Le bras le plus mince finit par céder ; quelqu'un réclame aussitôt une revanche.\n\n{name} vous repère près du cercle. « Eh, toi ! Un tour ? Il nous manque quelqu'un qui sache perdre avec le sourire. »"
+      },
+      "en": {
+        "before": "A small crowd has gathered around an upturned crate. {name} is taking bets; two arms shake, an elbow slips, the crowd roars. Then a finger points at you. \"You're next!\" Nobody asked whether you wanted an arm-wrestling match.",
+        "after": "A circle has formed around an overturned crate. Two people have planted their elbows on it and are arm-wrestling.\n\n“That elbow moved!”\n\n“Did not! The crate's sliding!”\n\n{name} holds the crate down with one foot while the crowd roars. The thinner arm finally gives way; someone immediately demands a rematch.\n\n{name} spots you at the edge. “Hey, you! Want a go? We're short of someone who knows how to lose gracefully.”"
+      },
+      "es": {
+        "before": "Se ha formado un corrillo alrededor de una caja volcada. {name} recoge las apuestas; dos brazos tiemblan, resbala un codo, la gente grita. Entonces un dedo te señala. «¡Te toca!» Nadie te ha preguntado si querías echar un pulso.",
+        "after": "Se ha formado un corro alrededor de una caja volcada. Dos personas apoyan los codos sobre ella y echan un pulso.\n\n«¡Has movido el codo!»\n\n«¡No lo he movido! ¡La caja resbala!»\n\n{name} sujeta la caja con el pie mientras la gente grita. Por fin cede el brazo más delgado y alguien exige enseguida la revancha.\n\n{name} te ve junto al corro. «¡Eh, tú! ¿Una ronda? Nos falta alguien que sepa perder con una sonrisa»."
+      },
+      "hu": {
+        "before": "Egy felborított láda körül kisebb tömeg gyűlt össze. {name} gyűjti a fogadásokat; két kar remeg, egy könyök megcsúszik, a nézők üvöltenek. Aztán egy ujj rád mutat. „Te jössz!” Senki sem kérdezte meg, akarsz-e szkanderezni.",
+        "after": "Felborított láda körül kisebb tömeg gyűlt össze. Ketten a könyöküket a ládára támasztva szkandereznek.\n\n„Megmozdult a könyököd!”\n\n„Nem mozdult! A láda csúszik!”\n\n{name} lábbal tartja a ládát, miközben a nézők kiabálnak. Végül az egyik kar lecsuklik, és valaki máris visszavágót követel.\n\n{name} észrevesz a kör szélén. „Hé, te! Egy menet? Hiányzik valaki, aki mosolyogva tud veszíteni.”"
+      }
+    },
+    "everyday.contest.lead.hold": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 310,
+      "fr": {
+        "before": "{name} soulève une lourde barre de ferraille à bout de bras, puis vous la tend. « Facile. Faut juste pas la lâcher. » Le dernier à l'avoir tenue se masse encore les épaules. À vous de tenir plus longtemps.",
+        "after": "{name} tient une longue barre de ferraille, les bras tendus à l'horizontale. Les muscles tremblent.\n\n« C'est rien, ça ! » crie quelqu'un.\n\n« Alors viens la tenir ! »\n\nLa barre retombe enfin sur un chiffon posé au sol. {name} secoue ses doigts et vous la désigne.\n\n« Deux jetons pour celui qui tient plus longtemps que moi. On compte à voix haute, comme ça personne triche. »"
+      },
+      "en": {
+        "before": "{name} lifts a heavy scrap-metal bar at arm's length, then hands it to you. \"Easy. Just don't drop it.\" The last one to hold it is still rubbing their shoulders. You have to last longer.",
+        "after": "{name} is holding a long scrap-metal bar out horizontally. Both arms are trembling.\n\n“That's nothing!” someone shouts.\n\n“Come and hold it yourself, then!”\n\nThe bar finally drops onto a cloth on the floor. {name} shakes aching fingers and points at it.\n\n“Two tokens to anyone who holds it longer than me. We'll count out loud so nobody can cheat.”"
+      },
+      "es": {
+        "before": "{name} levanta a pulso una pesada barra de chatarra y te la pasa. «Fácil. Basta con no soltarla.» Quien la sostuvo antes todavía se frota los hombros. Te toca aguantar más.",
+        "after": "{name} sostiene una larga barra de chatarra con los brazos estirados. Le tiemblan los músculos.\n\n«¡Eso no es nada!», grita alguien.\n\n«¡Pues ven y sujétala tú!»\n\nLa barra cae por fin sobre un paño en el suelo. {name} sacude los dedos y te la señala.\n\n«Dos fichas para quien aguante más que yo. Contaremos en voz alta, para que nadie haga trampas»."
+      },
+      "hu": {
+        "before": "{name} kinyújtott karral felemel egy nehéz vasrudat, aztán a kezedbe adja. „Könnyű. Csak ne ejtsd le.” Az előző versenyző még mindig a vállát masszírozza. Neked tovább kell bírnod.",
+        "after": "{name} kinyújtott karokkal tart egy hosszú vasrudat. Az izmok már remegnek.\n\n„Ugyan, ez semmi!” – kiáltja valaki.\n\n„Akkor gyere, tartsd te!”\n\nA rúd végre egy földre tett rongyra esik. {name} megrázza sajgó ujjait, és a vasra mutat.\n\n„Két zseton annak, aki tovább bírja nálam. Hangosan számolunk, így senki sem csalhat.”"
+      }
+    },
+    "everyday.contest.lead.throw": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 311,
+      "fr": {
+        "before": "Quelqu'un a gravé une cible sur un mur. {name} offre deux jetons à celui qui lancera son morceau de ferraille le plus près du centre.",
+        "after": "Quelqu'un a tracé un cercle au charbon sur un mur, à une distance qui semble raisonnable tant qu'on ne tient pas le projectile.\n\n« Pas les gros morceaux ! Tu vas abîmer le mur ! »\n\n{name} distribue des bouts de ferraille et les regarde rebondir loin du centre. Un lancer touche presque la cible ; il est accueilli comme un exploit.\n\n« Allez ! Deux jetons à celui qui fait mieux. Tu veux essayer ? »"
+      },
+      "en": {
+        "before": "Someone has scratched a target onto a wall. {name} offers two tokens to anyone who can land a piece of scrap closest to the centre.",
+        "after": "Someone has drawn a charcoal circle on a wall, at a distance that seems reasonable until you're the one holding the projectile.\n\n“Not the big pieces! You'll wreck the wall!”\n\n{name} hands out scraps of metal and watches them bounce nowhere near the middle. One throw lands close to the target and is greeted as if it were a miracle.\n\n“Come on! Two tokens to anyone who does better. Want a try?”"
+      },
+      "es": {
+        "before": "Alguien ha rayado una diana en la pared. {name} ofrece dos fichas a quien lance un trozo de metal más cerca del centro.",
+        "after": "Alguien ha dibujado con carbón un círculo en una pared, a una distancia que parece razonable hasta que te toca sostener el proyectil.\n\n«¡No uséis los trozos grandes! ¡Vais a romper el muro!»\n\n{name} reparte pedazos de chatarra y los ve rebotar lejos del centro. Uno cae cerca de la diana y recibe una ovación como si fuera un milagro.\n\n«¡Vamos! Dos fichas para quien lo haga mejor. ¿Quieres probar?»"
+      },
+      "hu": {
+        "before": "Valaki célt karcolt a falra. {name} két zsetont ígér annak, aki a fémdarabját a legközelebb dobja a közepéhez.",
+        "after": "Valaki krétával kört rajzolt a falra. A távolság egészen könnyűnek tűnik, amíg nem te tartod a hajítandó vasdarabot.\n\n„Ne a nagyokat! Tönkreteszitek a falat!”\n\n{name} rozsdás fémdarabokat oszt, amelyek jó messze pattannak a céltól. Egy dobás majdnem a kör közepébe ér, amit mindenki csodaként ünnepel.\n\n„Na! Két zseton annak, aki ezt felülmúlja. Megpróbálod?”"
+      }
+    },
+    "everyday.contest.lead.drink": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 312,
+      "fr": {
+        "before": "{name} brandit un gobelet de liquide trouble au milieu d'un petit cercle de curieux. Ça sent le fond de cuve. « On te demande pas d'aimer. Tu bois tout, d'une traite, et tu le gardes. »",
+        "after": "Au milieu d'un petit groupe, {name} lève un gobelet rempli d'un liquide trouble.\n\n« C'est quoi, exactement ? » demande une femme.\n\n« Moins t'en sais, plus ça descend facilement. »\n\nUn homme renifle le bord et recule. Tout le monde rit, sauf celui qui a préparé la boisson.\n\n{name} vous tend le gobelet. « Deux jetons si tu le bois d'un coup sans le recracher. Je t'ai pas promis que c'était bon. »"
+      },
+      "en": {
+        "before": "{name} holds up a cup of cloudy liquid in the middle of a small ring of onlookers. It smells like the bottom of a vat. \"Nobody's asking you to like it. You drink the lot, in one go, and you keep it down.\"",
+        "after": "In the middle of a small crowd, {name} lifts a cup of cloudy liquid.\n\n“What is it, exactly?” a woman asks.\n\n“The less you know, the easier it goes down.”\n\nA man sniffs the rim and steps back. Everyone laughs except whoever made the drink.\n\n{name} holds the cup out to you. “Two tokens if you down it in one go and keep it down. I never said it'd taste good.”"
+      },
+      "es": {
+        "before": "{name} levanta un vaso de líquido turbio en medio de un corrillo de curiosos. Huele a fondo de cuba. «Nadie te pide que te guste. Te lo bebes entero, de un trago, y no lo echas.»",
+        "after": "En medio de un grupito, {name} levanta un vaso lleno de líquido turbio.\n\n«¿Qué es exactamente?», pregunta una mujer.\n\n«Cuanto menos sepas, mejor te entrará».\n\nUn hombre huele el borde y retrocede. Todos se ríen menos quien preparó la bebida.\n\n{name} te ofrece el vaso. «Dos fichas si te lo bebes de un trago y no lo devuelves. No he dicho que esté rico»."
+      },
+      "hu": {
+        "before": "{name} egy pohár zavaros löttyöt emel a magasba, körülötte néhány bámészkodó. Olyan szaga van, mint egy kád aljának. „Senki nem kéri, hogy ízlelgesd. Egy húzásra megiszod az egészet, és bent is tartod.”",
+        "after": "Egy kisebb társaság közepén {name} magasba emel egy zavaros folyadékkal teli poharat.\n\n„Mi ez pontosan?” – kérdi egy nő.\n\n„Minél kevesebbet tudsz, annál könnyebben lecsúszik.”\n\nEgy férfi megszagolja a pohár peremét, aztán hátralép. Mindenki nevet, kivéve azt, aki készítette az italt.\n\n{name} feléd nyújtja. „Két zseton, ha egy húzásra megiszod, és bent is marad. Azt nem ígértem, hogy finom.”"
+      }
+    },
+    "everyday.contest.lead.slap": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 313,
+      "fr": {
+        "before": "Deux adultes se giflent à tour de rôle. L'un rit trop fort ; l'autre dit que ça ne fait même pas mal. {name} vous désigne. « À toi. » Voilà donc à quoi sert le temps libre.",
+        "after": "Deux adultes se donnent des gifles au milieu d'un cercle. Après chaque coup, ils jurent que ça ne fait pas mal.\n\n« Tu viens de fermer les yeux ! »\n\n« Parce que t'avais de la poussière sur la main ! »\n\n{name} fait mine de les séparer, puis vous aperçoit.\n\n« Tiens, quelqu'un de neuf ! Tu veux tenter ? Deux jetons si tu tiens mieux qu'eux. »\n\nL'un des deux participants masse discrètement sa joue."
+      },
+      "en": {
+        "before": "Two adults take turns slapping each other. One laughs too loudly; the other says it doesn't even hurt. {name} points at you. \"Your turn.\" So this is what free time is for.",
+        "after": "Two adults are taking turns slapping each other in the middle of a circle. After each blow they swear it didn't hurt.\n\n“You closed your eyes!”\n\n“Because your hand was covered in dust!”\n\n{name} pretends to separate them, then notices you.\n\n“Look, someone new! Want a turn? Two tokens if you last longer than they do.”\n\nOne participant discreetly rubs a sore cheek."
+      },
+      "es": {
+        "before": "Dos adultos se abofetean por turnos. Uno se ríe demasiado fuerte; el otro dice que ni duele. {name} te señala. «Te toca.» Para esto sirve el tiempo libre, al parecer.",
+        "after": "Dos adultos se turnan para darse bofetadas en medio de un corro. Después de cada golpe juran que no les ha dolido.\n\n«¡Has cerrado los ojos!»\n\n«¡Porque tenías polvo en la mano!»\n\n{name} hace como que los separa y luego te ve.\n\n«¡Mira, alguien nuevo! ¿Quieres probar? Dos fichas si aguantas más que ellos».\n\nUno de los participantes se frota la mejilla a escondidas."
+      },
+      "hu": {
+        "before": "Két felnőtt felváltva pofozza egymást. Az egyik túl hangosan nevet, a másik szerint nem is fáj. {name} rád mutat. „Te jössz.” Hát erre való a szabadidő.",
+        "after": "Két felnőtt felváltva pofon vágja egymást a kör közepén. Minden ütés után azt bizonygatják, hogy nem fájt.\n\n„Becsuktad a szemed!”\n\n„Mert poros volt a kezed!”\n\n{name} úgy tesz, mintha szétválasztaná őket, aztán meglát téged.\n\n„Nézzétek, valaki új! Kipróbálod? Két zseton, ha tovább bírod náluk.”\n\nAz egyik résztvevő titokban az arcát dörzsöli."
+      }
+    },
+    "everyday.contest.result.win": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 317,
+      "fr": {
+        "before": "« Bon, d'accord. » Les deux jetons vous sont remis sous quelques protestations de mauvaise foi. Pendant un moment, les gens vous reconnaissent et vous font signe.",
+        "after": "Vous tenez bon jusqu'au bout. Une seconde de silence, puis quelqu'un éclate de rire.\n\n« Bon. On lui doit deux jetons, alors. »\n\nOn vous les remet avec une mauvaise grâce manifestement jouée. Quelques personnes vous tapent l'épaule ; on retient surtout votre visage, cette fois pour une bonne raison."
+      },
+      "en": {
+        "before": "\"All right, fair enough.\" The two tokens are handed over with a few unconvincing protests. For a while, people recognise you and wave.",
+        "after": "You hold your own until the end. A second of silence, then somebody bursts out laughing.\n\n“Right. We owe you two tokens, then.”\n\nThe tokens are handed over with a show of bad grace. A few people clap you on the shoulder; for once they'll remember your face for a good reason."
+      },
+      "es": {
+        "before": "«Vale, de acuerdo.» Te entregan las dos fichas entre protestas poco convincentes. Durante un rato, la gente te reconoce y te saluda.",
+        "after": "Aguantas hasta el final. Un segundo de silencio y alguien se echa a reír.\n\n«Bueno. Le debemos dos fichas».\n\nTe las entregan fingiendo mala gana. Unos cuantos te dan palmadas en el hombro; por una vez recordarán tu cara por algo bueno."
+      },
+      "hu": {
+        "before": "„Jó, rendben.” Néhány nem túl meggyőző kifogás kíséretében átadják a két zsetont. Egy ideig felismernek és integetnek neked.",
+        "after": "A végéig kitartasz. Egy pillanatig csönd van, aztán valaki felnevet.\n\n„Na jó. Jár a két zseton.”\n\nLátványos kelletlenséggel átadják. Páran vállon veregetnek; ezúttal valami jó miatt jegyzik meg az arcodat."
+      }
+    },
+    "everyday.contest.result.lose": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 318,
+      "fr": {
+        "before": "Vous échouez devant tout le monde, et vos jambes ne vous portent plus qu'à moitié. Quelques rires, une tape sur l'épaule pas très gentille, et le volontaire suivant s'avance déjà.",
+        "after": "Vous essayez, puis vous comprenez pourquoi les autres avaient l'air si sûrs d'eux.\n\n« Ça va ? » demande quelqu'un qui rit encore.\n\nVotre corps proteste plus que votre orgueil. On vous laisse reprendre votre souffle, mais le cercle se referme déjà autour du candidat suivant."
+      },
+      "en": {
+        "before": "You fail in front of everyone, and your legs are only half holding you up. A few laughs, a not-very-kind pat on the shoulder, and the next volunteer is already stepping up.",
+        "after": "You have a go, and then you understand why the others looked so confident.\n\n“You all right?” asks someone who's still laughing.\n\nYour body objects more than your pride. You get a moment to catch your breath, but the circle is already closing around the next volunteer."
+      },
+      "es": {
+        "before": "Fallas delante de todos y las piernas apenas te sostienen. Unas risas, una palmada en el hombro no muy amable, y el siguiente voluntario ya se adelanta.",
+        "after": "Lo intentas y entonces comprendes por qué los demás parecían tan seguros de sí mismos.\n\n«¿Estás bien?», pregunta alguien que todavía se ríe.\n\nTu cuerpo protesta más que tu orgullo. Te dejan recuperar el aliento, pero el corro ya se cierra alrededor del siguiente voluntario."
+      },
+      "hu": {
+        "before": "Mindenki szeme láttára vallasz kudarcot, a lábad is alig tart. Néhány nevetés, egy nem túl barátságos vállveregetés, és a következő önkéntes már előre is lép.",
+        "after": "Megpróbálod, és hamar megérted, miért voltak a többiek olyan magabiztosak.\n\n„Jól vagy?” – kérdi valaki, aki még mindig nevet.\n\nA tested jobban tiltakozik, mint a büszkeséged. Hagynak időt, hogy kifújd magad, de a kör már a következő jelentkező körül zárul össze."
+      }
+    },
+    "everyday.contest.result.leave": {
+      "file": "javascript/40-world/02-world-copy-fr.js",
+      "line": 319,
+      "fr": {
+        "before": "Vous refusez. Le concours continue très bien sans vous.",
+        "after": "Vous refusez d'un signe de tête.\n\n« T'as bien raison », glisse un ancien participant en frottant son coude.\n\nOn a déjà trouvé quelqu'un d'autre. Les encouragements et les protestations reprennent derrière vous ; le concours n'avait pas besoin de votre présence pour continuer."
+      },
+      "en": {
+        "before": "You decline. The contest continues without needing you at all.",
+        "after": "You decline with a shake of your head.\n\n“Wise choice,” an earlier contestant mutters, rubbing an elbow.\n\nSomeone has already found another contestant. Cheers and complaints resume behind you; the contest never needed you to keep going."
+      },
+      "es": {
+        "before": "Rechazas participar. El concurso sigue perfectamente sin ti.",
+        "after": "Rechazas la invitación con un gesto de cabeza.\n\n«Buena elección», murmura uno de los participantes anteriores mientras se frota el codo.\n\nYa han encontrado a otra persona. Detrás de ti vuelven los ánimos y las protestas; el concurso no te necesitaba para continuar."
+      },
+      "hu": {
+        "before": "Nem kérsz belőle. A verseny nélküled is remekül folytatódik.",
+        "after": "Fejrázással visszautasítod a meghívást.\n\n„Bölcs döntés” – dünnyögi egy korábbi résztvevő, miközben a könyökét dörzsöli.\n\nMáris találnak valaki mást. Mögötted újra kezdődnek a biztatások és a reklamálások; a verseny nélküled is remekül megy tovább."
+      }
+    },
+    "everyday.gambling.result.leave": {
+      "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "line": 93,
+      "fr": {
+        "before": "Vous vous éloignez des tables.",
+        "after": "Vous refusez l'invitation.\n\n« Tant pis. Plus de chance pour nous ! »\n\nAu moment où vous vous éloignez, quelqu'un proteste contre un dé qui aurait touché le bord de la table. La dispute reprend exactement là où elle s'était arrêtée.\n\nVous continuez votre route avec vos deux jetons. Personne ne vous suit."
+      },
+      "en": {
+        "before": "You step away from the tables.",
+        "after": "You decline the invitation.\n\n“Suit yourself. Better odds for us!”\n\nAs you walk away, someone complains that a die hit the edge of the makeshift table. The argument picks up exactly where it left off.\n\nYou carry on with your two tokens. Nobody follows."
+      },
+      "es": {
+        "before": "Se aleja de las mesas.",
+        "after": "Rechazas la invitación.\n\n«Tú te lo pierdes. ¡Más suerte para nosotros!»\n\nMientras te alejas, alguien protesta porque un dado ha tocado el borde de la mesa improvisada. La discusión vuelve exactamente al punto en que estaba.\n\nSigues tu camino con tus dos fichas. Nadie te sigue."
+      },
+      "hu": {
+        "before": "Eltávolodik az asztaloktól.",
+        "after": "Visszautasítod a meghívást.\n\n„Ahogy akarod. Annál több szerencse jut nekünk!”\n\nAmikor távolodni kezdesz, valaki tiltakozik, hogy egy kocka az asztal széléhez ért. A vita pontosan ott folytatódik, ahol abbamaradt.\n\nA két zsetonoddal mész tovább. Senki sem követ."
+      }
+    }
+  }
+}

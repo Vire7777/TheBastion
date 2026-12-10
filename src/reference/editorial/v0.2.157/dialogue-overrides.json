@@ -1,0 +1,224 @@
+{
+  "council.legacy101.shelter.0": {
+    "fr": "« Mon premier abri penchait tellement que les gens entraient en se baissant. Je jurais que c'était voulu, pour couper le vent. Personne n'était dupe. Mais ils ont dormi dedans. »",
+    "en": "'My first shelter leaned so badly that people had to duck to get in. I swore it was deliberate, to break the wind. Nobody believed me. But they slept in it.'",
+    "es": "«Mi primer refugio estaba tan torcido que la gente tenía que agacharse para entrar. Yo juraba que era a propósito, para cortar el viento. Nadie me creía. Pero durmieron dentro».",
+    "hu": "„Az első menedékem annyira ferde volt, hogy mindenkinek le kellett hajolnia, ha be akart menni. Esküdöztem, hogy szándékosan építettem így, a szél ellen. Senki sem hitte el. De aludtak benne.”"
+  },
+  "council.legacy101.shelter.1": {
+    "fr": "« Cette nuit-là, il n'y avait pas assez de place. J'ai demandé à ceux qui tenaient encore debout de rester dehors. L'un d'eux a toussé jusqu'au matin. Je l'entendais très bien. Je n'ai pas rouvert. »",
+    "en": "'That night there wasn't room for everyone. I asked those who could still stand to stay outside. One of them coughed until morning. I heard every bit of it. I didn't open the door.'",
+    "es": "«Aquella noche no había sitio para todos. Pedí a quienes aún podían mantenerse en pie que se quedaran fuera. Uno de ellos tosió hasta la mañana. Lo oía perfectamente. No abrí la puerta».",
+    "hu": "„Azon az éjszakán nem jutott mindenkinek hely. Akik még bírták állva, azokat arra kértem, maradjanak kint. Egyikük reggelig köhögött. Minden köhintését hallottam. Nem nyitottam ki az ajtót.”"
+  },
+  "council.legacy101.shelter.2": {
+    "fr": "« Aujourd'hui on me présente des tableaux de logements. Je demande combien de personnes dorment réellement dans chaque pièce. Le greffier soupire ; il sait que je ne signerai pas avant d'avoir la réponse. »",
+    "en": "'These days they bring me housing tables. I ask how many people actually sleep in each room. The clerk sighs; he knows I won't sign until he answers.'",
+    "es": "«Ahora me traen tablas de viviendas. Pregunto cuántas personas duermen de verdad en cada habitación. El escribiente suspira; sabe que no firmaré hasta que me responda».",
+    "hu": "„Mostanában lakáskimutatásokat tesznek elém. Megkérdezem, valójában hányan alszanak egy-egy szobában. Az írnok sóhajt; tudja, hogy addig nem írok alá semmit, amíg nem válaszol.”"
+  },
+  "council.legacy101.defense.0": {
+    "fr": "« Pour la première garde, j'avais donné des consignes très précises. Puis ma main s'est mise à trembler contre la grille. Quelqu'un a posé la sienne dessus pour arrêter le bruit. On n'en a jamais reparlé. »",
+    "en": "'I gave very precise orders for the first watch. Then my hand started shaking against the gate. Someone put their hand over mine to stop the noise. We never spoke of it again.'",
+    "es": "«Para la primera guardia di órdenes muy precisas. Luego mi mano empezó a temblar contra la verja. Alguien puso la suya encima para detener el ruido. Nunca volvimos a hablar de ello».",
+    "hu": "„Az első őrségre nagyon pontos utasításokat adtam. Aztán remegni kezdett a kezem a rácsnak támasztva. Valaki rátette a sajátját, hogy elhallgattassa a zajt. Soha többé nem beszéltünk róla.”"
+  },
+  "council.legacy101.defense.1": {
+    "fr": "« Des gens manquaient à l'appel. Je suis resté à la porte. J'aurais pu dire que j'obéissais à un ordre, mais c'était moi qui l'avais donné. »",
+    "en": "'Some people hadn't come back. I stayed at the gate. I could say I was following orders, except I was the one who'd given them.'",
+    "es": "«Faltaba gente al pasar lista. Yo me quedé en la puerta. Podría decir que obedecía órdenes, pero quien las había dado era yo».",
+    "hu": "„Néhányan hiányoztak a névsorolvasásnál. Én a kapunál maradtam. Mondhatnám, hogy parancsot teljesítettem, csakhogy én adtam ki azt a parancsot.”"
+  },
+  "council.legacy101.defense.2": {
+    "fr": "« On me demande encore d'être ferme. Très bien. Mais avant chaque ordre, je veux savoir qui sera dehors quand la porte se fermera. Ça ralentit les séances. Tant pis. »",
+    "en": "'They still ask me to be firm. Fine. But before I give an order, I want to know who'll be outside when the gate shuts. It slows the meetings down. So be it.'",
+    "es": "«Todavía me piden firmeza. Bien. Pero antes de dar una orden quiero saber quién quedará fuera cuando se cierre la puerta. Eso alarga las sesiones. Qué se le va a hacer».",
+    "hu": "„Ma is azt várják tőlem, hogy legyek határozott. Rendben. De minden parancs előtt tudni akarom, ki marad odakint, amikor becsukódik a kapu. Ettől lassabbak az ülések. Hát legyenek.”"
+  },
+  "council.legacy101.supplies.0": {
+    "fr": "« Je traçais des traits au charbon sur les caisses. Un trait par caisse, c'était simple. Puis une caisse s'est retrouvée vide et tout le monde a juré n'y avoir pas touché. Voilà comment je suis devenu responsable des comptes. »",
+    "en": "'I made charcoal marks on the crates. One mark per crate. Simple. Then a crate turned up empty and everybody swore they hadn't touched it. That's how I ended up in charge of the accounts.'",
+    "es": "«Marcaba las cajas con carbón. Una raya por caja. Sencillo. Hasta que apareció una caja vacía y todos juraron no haberla tocado. Así fue como acabé llevando las cuentas».",
+    "hu": "„Szénnel húztam vonásokat a ládákra. Egy vonás, egy láda. Egyszerű volt. Aztán az egyik ládát üresen találtuk, és mindenki esküdött, hogy hozzá sem nyúlt. Így lett belőlem a készletek felelőse.”"
+  },
+  "council.legacy101.supplies.1": {
+    "fr": "« J'ai refusé une ration supplémentaire à un ami. Il n'a pas crié. Il m'a seulement dit : 'Toi, au moins, tu sais compter.' J'aurais préféré qu'il se mette en colère. »",
+    "en": "'I refused an extra ration to a friend. He didn't shout. He just said, \"Well, at least you know how to count.\" I'd rather he'd been angry.'",
+    "es": "«Le negué una ración extra a un amigo. No gritó. Solo dijo: 'Tú, por lo menos, sabes contar'. Habría preferido que se enfadara».",
+    "hu": "„Egyszer megtagadtam egy barátomtól a plusz fejadagot. Nem kiabált. Csak ennyit mondott: »Te legalább számolni tudsz.« Jobban örültem volna, ha dühös lesz.”"
+  },
+  "council.legacy101.supplies.2": {
+    "fr": "« Quand quelqu'un promet dix caisses, je lui demande où elles sont. Je passe pour désagréable. Mais une promesse ne tient pas sur une étagère, et elle ne nourrit personne. »",
+    "en": "'When someone promises ten crates, I ask where they are. They call me difficult. But a promise won't sit on a shelf, and nobody can eat it.'",
+    "es": "«Cuando alguien promete diez cajas, pregunto dónde están. Dicen que soy insoportable. Pero una promesa no se guarda en una estantería ni da de comer a nadie».",
+    "hu": "„Ha valaki tíz ládát ígér, megkérdezem, hol vannak. Azt mondják, nehéz velem. Csakhogy az ígéretet nem lehet a polcra tenni, és enni sem lehet belőle.”"
+  },
+  "council.legacy101.food.0": {
+    "fr": "« On rallongeait tellement la soupe qu'un enfant m'a demandé s'il ne serait pas plus simple de la boire directement à la gourde. J'ai éclaté de rire. Lui, il attendait vraiment une réponse. »",
+    "en": "'We watered the soup down so much a child asked if it wouldn't be easier to drink it straight from a flask. I burst out laughing. The child was actually waiting for an answer.'",
+    "es": "«Aguábamos tanto la sopa que un niño me preguntó si no sería más fácil beberla directamente de una cantimplora. Me eché a reír. Él esperaba de verdad una respuesta».",
+    "hu": "„Annyira felvizeztük a levest, hogy egy gyerek megkérdezte, nem lenne-e egyszerűbb kulacsból meginni. Felnevettem. Ő tényleg választ várt.”"
+  },
+  "council.legacy101.food.1": {
+    "fr": "« Un soir, il a fallu garder de quoi préparer le repas du lendemain. J'ai posé le couvercle sur la marmite. De l'autre côté, on continuait de réclamer. Je suis resté près du feu jusqu'à ce que les voix cessent. »",
+    "en": "'One evening we had to keep enough for the next day's meal. I put the lid on the pot. People were still asking for food on the other side of the door. I stayed by the fire until their voices stopped.'",
+    "es": "«Una noche tuvimos que guardar comida para el día siguiente. Tapé la olla. Al otro lado de la puerta seguían pidiendo algo de comer. Me quedé junto al fuego hasta que dejaron de oírse sus voces».",
+    "hu": "„Egy este félre kellett tenni annyit, hogy másnap is legyen mit enni. Rátettem a fedőt a fazékra. Az ajtó túloldalán még mindig ennivalót kértek. Ott maradtam a tűznél, amíg el nem hallgattak.”"
+  },
+  "council.legacy101.food.2": {
+    "fr": "« Les autres aiment les chiffres de réserve. Moi aussi, quand ils sont bons. Mais après les séances, je vais voir ce qu'il reste dans les marmites. Les deux comptes ne racontent pas toujours la même chose. »",
+    "en": "'The others like stock figures. So do I, when they're good. But after meetings I go and look at what's left in the cooking pots. Those two counts don't always tell the same story.'",
+    "es": "«A los demás les gustan las cifras de las reservas. A mí también, cuando son buenas. Pero después de las reuniones voy a ver qué queda en las ollas. Las dos cuentas no siempre cuentan lo mismo».",
+    "hu": "„A többiek szeretik a készletkimutatásokat. Én is, ha jók a számok. De az ülések után megnézem, mi maradt a fazekakban. A kétféle számolás nem mindig ugyanazt mutatja.”"
+  },
+  "council.legacy101.negotiation.0": {
+    "fr": "« On disait que je parlais bien. Pas du tout. J'étais seulement capable de me taire plus longtemps que ceux d'en face. Parfois, ça nous a évité de signer trop vite. »",
+    "en": "'People said I was a fine speaker. Nonsense. I could simply stay silent longer than the people across the table. Sometimes that kept us from signing too soon.'",
+    "es": "«Decían que yo hablaba muy bien. Tonterías. Lo único que hacía era aguantar callado más tiempo que los de enfrente. A veces eso nos salvó de firmar demasiado pronto».",
+    "hu": "„Azt mondták, jól tudok beszélni. Ugyan már. Csak tovább bírtam csendben ülni, mint a tárgyalópartnereink. Néha ez mentett meg attól, hogy túl hamar aláírjunk valamit.”"
+  },
+  "council.legacy101.negotiation.1": {
+    "fr": "« Une fois, j'ai accepté des conditions qui me donnaient envie de quitter la table. Au retour, quelqu'un m'a demandé si j'étais fier de moi. J'ai répondu que j'étais fatigué. On a pris ça pour de la modestie. »",
+    "en": "'Once I accepted terms that made me want to walk away from the table. When I came back, someone asked if I was proud. I said I was tired. They mistook it for modesty.'",
+    "es": "«Una vez acepté unas condiciones que me daban ganas de levantarme y marcharme. Al volver, alguien preguntó si estaba orgulloso. Dije que estaba cansado. Lo tomaron por modestia».",
+    "hu": "„Egyszer olyan feltételeket fogadtam el, hogy legszívesebben felálltam volna az asztaltól. Hazatérve megkérdezték, büszke vagyok-e magamra. Azt mondtam, fáradt vagyok. Szerénységnek hitték.”"
+  },
+  "council.legacy101.negotiation.2": {
+    "fr": "« On peut parler aux Brûleurs sans les aimer. Ce qui me fait peur, ce n'est pas la conversation. C'est le jour où nous commencerons à employer leurs mots pour parler de nos propres voisins. »",
+    "en": "'You can talk to the Burners without liking them. The conversation isn't what frightens me. It's the day we start using their words to describe our own neighbours.'",
+    "es": "«Se puede hablar con los Quemadores sin quererlos. Lo que me da miedo no es la conversación, sino el día en que empecemos a usar sus palabras para hablar de nuestros propios vecinos».",
+    "hu": "„Lehet beszélni az Égetőkkel anélkül, hogy kedvelnénk őket. Nem maga a tárgyalás ijeszt meg. Hanem az a nap, amikor az ő szavaikkal kezdünk beszélni a saját szomszédainkról.”"
+  },
+  "council.legacy101.care.0": {
+    "fr": "« On nous amenait des malades en attendant un miracle. Il nous manquait parfois jusqu'au linge propre. Je disais exactement ce qu'on pouvait faire. Les gens revenaient quand même. »",
+    "en": "'They brought us sick people hoping for a miracle. Sometimes we didn't even have clean cloth. I told them exactly what we could do. They kept coming anyway.'",
+    "es": "«Nos traían enfermos esperando un milagro. A veces ni siquiera teníamos telas limpias. Yo decía exactamente qué podíamos hacer. Aun así, volvían».",
+    "hu": "„Betegeket hoztak hozzánk, csodát vártak. Néha még tiszta rongyunk sem volt. Pontosan elmondtam, mit tudunk tenni. Ennek ellenére újra meg újra jöttek.”"
+  },
+  "council.legacy101.care.1": {
+    "fr": "« Un jour, j'ai fait attendre quelqu'un parce qu'un autre respirait moins bien. Le lendemain, la première personne m'a remercié. J'ai cru qu'elle s'était trompée de soignant. »",
+    "en": "'One day I kept someone waiting because another patient could barely breathe. The next day the first one thanked me. I thought they'd mistaken me for somebody else.'",
+    "es": "«Un día hice esperar a alguien porque otro paciente apenas respiraba. Al día siguiente, el primero me dio las gracias. Pensé que me confundía con otra persona».",
+    "hu": "„Egyszer várakoztattam valakit, mert egy másik beteg alig kapott levegőt. Másnap az első megköszönte. Azt hittem, összetéveszt valaki mással.”"
+  },
+  "council.legacy101.care.2": {
+    "fr": "« Pendant les votes, je regarde ceux qui viennent parler. Ils ont au moins la force de se déplacer. Les autres, personne ne les voit depuis cette salle. Il faut aller jusqu'à eux. »",
+    "en": "'During votes I watch the people who come to speak. At least they have the strength to get here. The others can't be seen from this room. You have to go to them.'",
+    "es": "«Durante las votaciones observo a quienes vienen a hablar. Por lo menos tienen fuerzas para llegar hasta aquí. A los otros no se los ve desde esta sala. Hay que ir a buscarlos».",
+    "hu": "„Szavazáskor azokat figyelem, akik idejönnek felszólalni. Nekik legalább van erejük eljutni idáig. A többieket ebből a teremből nem látni. El kell menni hozzájuk.”"
+  },
+  "council.concord100.concern.defense": {
+    "fr": "{name} : « À propos de {axis} : dites-moi qui tiendra la porte si notre décision tourne mal. Et ne me répondez pas 'les gardes'. Je veux savoir qui prendra la responsabilité. »",
+    "en": "{name}: 'About {axis}: tell me who'll hold the gate if our decision goes wrong. And don't just say \"the guards\". I want to know who'll take responsibility.'",
+    "es": "{name}: «Sobre {axis}: díganme quién defenderá la puerta si nuestra decisión sale mal. Y no me respondan 'los guardias'. Quiero saber quién asumirá la responsabilidad».",
+    "hu": "{name}: „A(z) {axis} ügyében mondják meg, ki fogja tartani a kaput, ha rosszul sül el a döntésünk. És ne azt feleljék, hogy »az őrök«. Azt akarom tudni, ki vállalja a felelősséget.”"
+  },
+  "council.concord100.concern.supplies": {
+    "fr": "{name} : « Sur {axis}, avant les grandes phrases, je veux trois choses : qui tient les comptes, qui garde la clé et qui vérifiera demain. Après, on pourra s'enthousiasmer. »",
+    "en": "{name}: 'On {axis}, before the grand speeches, I want three things: who keeps the accounts, who has the key, and who checks tomorrow. Then we can get excited.'",
+    "es": "{name}: «Sobre {axis}, antes de los grandes discursos quiero tres cosas: quién lleva las cuentas, quién guarda la llave y quién lo comprobará mañana. Luego ya podremos entusiasmarnos».",
+    "hu": "{name}: „A(z) {axis} ügyében, mielőtt nagy szavakba kezdenénk, három dolgot akarok tudni: ki vezeti a számadást, kinél van a kulcs, és ki ellenőrzi holnap. Aztán lehet lelkesedni.”"
+  },
+  "council.concord100.concern.food": {
+    "fr": "{name} : « {axis}, très bien. Mais à la fin de la réunion, quelqu'un ira-t-il voir les marmites ? Ou est-ce qu'on appellera encore ça un problème de chiffres ? »",
+    "en": "{name}: '{axis}, fine. But when the meeting ends, will somebody go and look in the cooking pots? Or are we going to call this a problem with the figures again?'",
+    "es": "{name}: «{axis}, muy bien. Pero al terminar la reunión, ¿irá alguien a mirar las ollas? ¿O volveremos a llamarlo un problema de cifras?».",
+    "hu": "{name}: „{axis}, rendben. De az ülés végén valaki belenéz majd a fazekakba? Vagy ezt is csak a számok problémájának nevezzük?”"
+  },
+  "council.concord100.concern.negotiation": {
+    "fr": "{name} : « Je vous entends sur {axis}. Il manque seulement la partie où l'autre camp demande quelque chose en échange. Vous croyez qu'il va l'oublier ? »",
+    "en": "{name}: 'I hear what you're saying about {axis}. You're leaving out the part where the other side asks for something in return. Do you think they'll forget?'",
+    "es": "{name}: «Les escucho hablar de {axis}. Solo falta la parte en la que los del otro lado piden algo a cambio. ¿Creen que se les va a olvidar?».",
+    "hu": "{name}: „Hallom, mit mondanak a(z) {axis} ügyében. Csak az a rész hiányzik, amikor a másik fél kér valamit cserébe. Azt hiszik, majd elfelejtik?”"
+  },
+  "council.concord100.concern.care": {
+    "fr": "{name} : « Sur {axis}, nous pouvons discuter jusqu'à demain. Ceux qui attendent des soins n'ont pas tous cette possibilité. Est-ce qu'on peut au moins parler d'eux avant de voter ? »",
+    "en": "{name}: 'We could talk about {axis} until tomorrow. Not everyone waiting for care has that luxury. Can we at least talk about them before we vote?'",
+    "es": "{name}: «Podemos discutir sobre {axis} hasta mañana. No todos los que esperan atención pueden permitirse ese lujo. ¿Podríamos hablar al menos de ellos antes de votar?».",
+    "hu": "{name}: „A(z) {axis} ügyéről akár holnapig is vitatkozhatunk. Akik ellátásra várnak, azoknak nincs mind idejük erre. Beszélhetnénk róluk is, mielőtt szavazunk?”"
+  },
+  "council.concord100.concern.shelter": {
+    "fr": "{name} : « On me dit que {axis} est une question de principe. D'accord. Mais le soir, les principes ne retiennent pas le toit. Je voudrais savoir ce qui change vraiment pour les gens qui dorment dessous. »",
+    "en": "{name}: 'They tell me {axis} is a matter of principle. All right. But principles don't hold a roof up at night. I'd like to know what actually changes for those sleeping underneath.'",
+    "es": "{name}: «Me dicen que {axis} es una cuestión de principios. De acuerdo. Pero los principios no sostienen un techo por la noche. Quiero saber qué cambia realmente para quienes duermen debajo».",
+    "hu": "{name}: „Azt mondják, a(z) {axis} elvi kérdés. Rendben. Csakhogy az elvek éjszaka nem tartják meg a tetőt. Tudni szeretném, mi változik valójában azok számára, akik alatta alszanak.”"
+  },
+  "council.campaign097.record.order.agree.private": {
+    "fr": "{name} vous écoute parler d'ordre public, puis aligne machinalement deux feuilles devant soi. « Une règle qu'on n'applique pas, c'est pire que pas de règle du tout. » Vous demandez ce qu'il advient d'une règle injuste. Les feuilles cessent de bouger.",
+    "en": "{name} listens as you discuss public order, absent-mindedly lining up two sheets of paper. 'A rule nobody enforces is worse than no rule at all.' You ask what happens when the rule is unjust. The papers stop moving.",
+    "es": "{name} escucha mientras hablas del orden público y alinea distraídamente dos hojas. «Una norma que no se aplica es peor que no tener ninguna». Preguntas qué ocurre cuando la norma es injusta. Las hojas dejan de moverse.",
+    "hu": "{name} hallgatja, ahogy a közrendről beszélsz, közben szórakozottan egymás mellé igazít két lapot. „A be nem tartatott szabály rosszabb, mint ha nem volna szabály.” Megkérdezed, mi van, ha a szabály igazságtalan. A papírok megállnak a kezében."
+  },
+  "council.campaign097.record.order.agree.witnessed": {
+    "fr": "Devant les conseillers présents, {name} réclame des règles plus nettes. « Et pour nous ? » demandez-vous. « Les mêmes », répond votre rival sans hésiter. Quelqu'un au fond de la table toussote. Cette fois, c'est {name} qui se retourne pour demander s'il y a une objection.",
+    "en": "With councillors present, {name} calls for clearer rules. 'And for us?' you ask. 'The same ones,' your rival answers without hesitation. Someone farther down the table coughs. This time {name} turns to ask whether there's an objection.",
+    "es": "Ante los consejeros presentes, {name} exige reglas más claras. «¿Y para nosotros?», preguntas. «Las mismas», responde tu rival sin vacilar. Alguien al otro extremo de la mesa carraspea. Esta vez es {name} quien se vuelve para preguntar si hay alguna objeción.",
+    "hu": "A jelen lévő tanácstagok előtt {name} világosabb szabályokat követel. „És ránk?” – kérdezed. „Ránk is ugyanazok vonatkoznak” – feleli habozás nélkül. Az asztal túlsó végén valaki megköszörüli a torkát. Ezúttal {name} fordul felé, hogy van-e ellenvetése."
+  },
+  "council.campaign097.record.order.disagree.private": {
+    "fr": "À l'évocation de l'ordre public, {name} se penche vers vous. « Vous avez déjà vu un garde appliquer une mauvaise consigne ? Moi, oui. » Votre rival se redresse. « On a des règlements pour protéger les gens, pas pour éviter de leur parler. » Vous ne trouvez pas d'accord.",
+    "en": "When you mention public order, {name} leans toward you. 'Ever seen a guard carry out a bad order? I have.' Your rival sits back. 'Rules are meant to protect people, not spare us from having to talk to them.' You find no common ground.",
+    "es": "Al hablar del orden público, {name} se inclina hacia ti. «¿Has visto alguna vez a un guardia cumplir una orden equivocada? Yo sí». Tu rival se echa hacia atrás. «Las normas son para proteger a la gente, no para ahorrarnos hablar con ella». No llegáis a un acuerdo.",
+    "hu": "Amikor a közrend kerül szóba, {name} közelebb hajol. „Láttál már őrt rossz parancsot végrehajtani? Én igen.” Hátradől. „A szabályoknak az embereket kell védeniük, nem attól megkímélni minket, hogy beszélnünk kelljen velük.” Nem jutottok dűlőre."
+  },
+  "council.campaign097.record.order.disagree.witnessed": {
+    "fr": "« De l'ordre, toujours de l'ordre », répète {name} devant les conseillers présents. Votre rival désigne la porte. « Et ceux qui attendent dehors, ils ont le droit de dire qu'une consigne est absurde ? » Personne ne répond tout de suite. Le débat ne s'arrête pas, mais son ton a changé.",
+    "en": "'Order. Always order,' {name} repeats before the councillors present. Your rival points toward the door. 'And the people waiting outside—are they allowed to say an order makes no sense?' No one answers straightaway. The debate goes on, but its tone has changed.",
+    "es": "«Orden, siempre orden», repite {name} ante los consejeros presentes. Tu rival señala la puerta. «¿Y quienes esperan fuera tienen derecho a decir que una orden es absurda?». Nadie responde de inmediato. El debate continúa, pero ha cambiado de tono.",
+    "hu": "„Rend, mindig csak rend” – ismétli {name} a jelen lévő tanácstagok előtt, majd az ajtóra mutat. „És akik odakint várnak, azok mondhatják, hogy egy utasítás ostobaság?” Senki sem válaszol azonnal. A vita folytatódik, de megváltozik a hangulata."
+  },
+  "council.campaign097.record.solidarity.agree.private": {
+    "fr": "Vous reparlez d'entraide avec {name}. « Aider, oui », lâche enfin votre rival. « Mais qui décide de ce qu'on retire aux autres pour le faire ? » La discussion reprend sur cette question. Cette fois, personne ne vous interrompt.",
+    "en": "You return to the question of mutual aid with {name}. 'Helping people, yes,' your rival finally says. 'But who decides what we take from others to do it?' The argument starts again there. This time, nobody interrupts.",
+    "es": "Vuelves a hablar de ayuda mutua con {name}. «Ayudar, sí», acaba diciendo tu rival. «¿Pero quién decide qué quitamos a otros para hacerlo?». La discusión vuelve a empezar por ahí. Esta vez nadie interrumpe.",
+    "hu": "{name} személlyel ismét a kölcsönös segítségről vitáztok. „Segíteni kell, persze” – mondja végül az ellenfeled. „De ki dönti el, kitől veszünk el hozzá?” Innen folytatjátok a vitát. Most senki sem vág közbe."
+  },
+  "council.campaign097.record.solidarity.agree.witnessed": {
+    "fr": "Devant les conseillers présents, {name} laisse passer votre argument sur l'entraide sans répliquer. Puis votre rival tapote le bord de la table. « Il faudra regarder en face ceux à qui on demandera de partager. Ça aussi, c'est notre travail. » Un conseiller cesse de prendre des notes. Le débat, lui, continue.",
+    "en": "With councillors present, {name} lets your argument about mutual aid stand. Then your rival taps the table. 'We'll have to look the people we're asking to share straight in the eye. That's part of our job too.' One councillor stops writing. The debate carries on.",
+    "es": "Ante los consejeros presentes, {name} deja pasar tu argumento sobre la ayuda mutua sin responder. Luego tu rival golpea suavemente la mesa. «Tendremos que mirar a la cara a quienes pedimos que compartan. Eso también es nuestro trabajo». Un consejero deja de escribir. El debate sigue.",
+    "hu": "A jelen lévő tanácstagok előtt {name} válasz nélkül hagyja a kölcsönös segítségről szóló érvedet. Aztán az asztal szélét kopogtatja. „Azok szemébe is bele kell néznünk, akiktől azt kérjük, hogy osszák meg, amijük van. Ez is a dolgunk.” Az egyik tanácstag abbahagyja a jegyzetelést. A vita folytatódik."
+  },
+  "council.campaign097.record.solidarity.disagree.private": {
+    "fr": "« Vous appelez ça de l'entraide ? » demande {name}. Votre rival compte les réserves sur ses doigts, une à une, puis relève la tête. « Si on vide tout aujourd'hui, qui aidera demain ? » Vous revenez sur cette question sans parvenir à la trancher.",
+    "en": "'You call that mutual aid?' asks {name}. Your rival counts the reserves off on their fingers, one by one, then looks up. 'If we empty everything today, who helps tomorrow?' You circle back to that question without settling it.",
+    "es": "«¿A eso lo llamas ayuda mutua?», pregunta {name}. Tu rival cuenta las reservas con los dedos, una a una, y luego levanta la cabeza. «Si hoy lo vaciamos todo, ¿quién ayudará mañana?». Volvéis sobre esa pregunta sin llegar a resolverla.",
+    "hu": "„Ezt nevezed kölcsönös segítségnek?” – kérdezi {name}. Az ellenfeled sorra veszi az ujjain a készleteket, majd felnéz. „Ha ma mindent szétosztunk, holnap ki segít?” Újra meg újra visszatértek erre a kérdésre, de nem jutottok dűlőre."
+  },
+  "council.campaign097.record.solidarity.disagree.witnessed": {
+    "fr": "Vous abordez l'entraide. {name} vous coupe : « Ça se distribue facilement, la générosité des autres. » Un conseiller présent relève les yeux de son registre. Vous demandez à votre rival de préciser ce qu'il accepterait, lui, de donner. La réponse vient moins vite.",
+    "en": "You raise the question of mutual aid. {name} cuts in: 'Other people's generosity is easy to hand out.' A councillor looks up from the ledger. You ask your rival what they would personally be willing to give. The answer takes longer.",
+    "es": "Planteas la cuestión de la ayuda mutua. {name} te corta: «Qué fácil es repartir la generosidad ajena». Un consejero levanta la vista de su registro. Le preguntas a tu rival qué estaría dispuesto a dar personalmente. La respuesta tarda más en llegar.",
+    "hu": "Szóba hozod a kölcsönös segítséget. {name} közbevág: „Mások nagylelkűségét könnyű osztogatni.” Az egyik tanácstag felnéz a jegyzékéből. Megkérdezed az ellenfeledet, ő személy szerint mit lenne hajlandó odaadni. A válaszra várni kell."
+  },
+  "council.legacy101.removed": {
+    "fr": "Le greffier n'efface pas votre nom : il tire un trait qui laisse les lettres visibles. Votre siège au Conseil est perdu. Vous restez à la tête du réseau clandestin ; ce pouvoir-là n'a pas été mis aux voix.",
+    "en": "The clerk does not erase your name. He draws a line through it, leaving the letters visible. You have lost your Council seat. You still lead the clandestine network; that power was never put to a vote.",
+    "es": "El escribiente no borra tu nombre: lo tacha con una línea que deja ver las letras. Has perdido tu asiento en el Consejo. Sigues al frente de la red clandestina; ese poder no se sometió a votación.",
+    "hu": "Az írnok nem törli ki a nevedet: úgy húzza át, hogy a betűk még látszanak. Elvesztetted a tanácsi székedet. A titkos hálózatot továbbra is te vezeted; arról a hatalomról senki sem szavazott."
+  },
+  "council.legacy101.retained": {
+    "fr": "L'audience se termine sans destitution. Votre nom figure toujours parmi les sept. Le procès-verbal garde la trace du conflit ; il ne dit rien de l'accueil que vous réserveront vos collègues à la prochaine séance.",
+    "en": "The hearing ends without your removal. Your name remains among the seven. The minutes record the conflict; they say nothing about how your colleagues will receive you at the next meeting.",
+    "es": "La audiencia termina sin destitución. Tu nombre sigue entre los siete. El acta recoge el conflicto; no dice cómo te recibirán tus colegas en la próxima sesión.",
+    "hu": "A meghallgatás nem végződik leváltással. A neved továbbra is a hét között szerepel. A jegyzőkönyv rögzíti az összeférhetetlenséget; arról nem szól, hogyan fogadnak majd a társaid a következő ülésen."
+  },
+  "council.legacy101.volunteer.promised": {
+    "fr": "Sur la liste du convoi, une correction à l'encre : {name} à la place de {other}. Dans la marge, quelqu'un a écrit « volontaire » et souligné deux fois le mot. Le convoi n'est pas encore parti.",
+    "en": "The convoy list has an ink correction: {name} in place of {other}. Someone has written 'voluntary' in the margin and underlined it twice. The convoy has not left yet.",
+    "es": "En la lista del convoy hay una corrección a tinta: {name} en lugar de {other}. Alguien ha escrito «voluntario» en el margen y lo ha subrayado dos veces. El convoy todavía no ha partido.",
+    "hu": "A konvoj névsorán tintás javítás látható: {other} helyére {name} került. Valaki a margóra írta, hogy „önkéntes”, és kétszer aláhúzta. A konvoj még nem indult el."
+  },
+  "council.legacy101.volunteer.taken": {
+    "fr": "Sur la liste définitive, le nom de {other} est barré. Celui de {name} y figure à sa place. {name} est parti avec les Brûleurs. Son siège au Conseil s'est libéré.",
+    "en": "On the final list, {other}'s name has been crossed out. {name}'s stands in its place. {name} left with the Burners. Their Council seat became vacant.",
+    "es": "En la lista definitiva, el nombre de {other} está tachado. En su lugar figura {name}. {name} se fue con los Quemadores. Su asiento en el Consejo quedó vacante.",
+    "hu": "A végleges névsoron {other} nevét áthúzták. A helyén {name} szerepel. {name} elment az Égetőkkel. A tanácsi széke megüresedett."
+  },
+  "council.legacy101.volunteer.cancelled": {
+    "fr": "La substitution annoncée n'a pas été menée à son terme. L'ancien avis garde les noms de {name} et de {other}, l'un ajouté au-dessus de l'autre. Sur le nouveau, une simple mention : « non effectué ». Le départ promis n'a pas eu lieu.",
+    "en": "The announced substitution did not go through. The old notice still carries the names of {name} and {other}, one written above the other. The new notice bears only two words: 'not carried out'. The promised departure never happened.",
+    "es": "La sustitución anunciada no llegó a realizarse. El aviso antiguo conserva los nombres de {name} y {other}, uno escrito encima del otro. En el nuevo solo hay una nota: «no efectuado». La partida prometida no se produjo.",
+    "hu": "A bejelentett csere végül nem valósult meg. A régi hirdetményen még ott van {name} és {other} neve, egymás fölé írva. Az újon már csak ennyi áll: „nem teljesült”. A megígért indulás elmaradt."
+  }
+}

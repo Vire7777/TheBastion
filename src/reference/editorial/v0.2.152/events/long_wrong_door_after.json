@@ -1,0 +1,507 @@
+{
+  "sequence": 54,
+  "id": "long_wrong_door_after",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.wrongDoorAfter.lead.cacheConfiscated",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.lead.cacheProtected",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.lead.ownerTookCache",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.lead.playerSkimmed",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.result.cannotPay",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.result.compensated",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.result.gone",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.result.intimidated",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.result.intimidationFailed",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.result.lieFailed",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.result.lieHeld",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.result.protectedNoDebt",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.result.protectedThanks",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.result.truth",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.choice.truth",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.choice.intimidate",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.title",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.result.title",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.wrongDoorAfter.choice.compensate",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    }
+  ],
+  "changed_keys": 15,
+  "localized_changes": 47,
+  "notes": "Quatorze narratifs et quatre titres/libellés fautifs relus dans les quatre langues contre LSA2.openWrongDoorAfter. Les ouvertures réserve protégée/prise par le propriétaire, le refus de dette et l’échec de menace sont déjà naturels et conservés. Quatre issues initiales distinctes : seuls les deux remerciements sont proposés après protection, les autres réponses suivent les trois pertes. Dans playerSkimmed, seuls les jetons manquent avec certitude, giveFood(1) ayant pu être nul faute de place ; aucune nourriture absente imposée. Compensation, intimidation et mensonges ne supposent plus toute la réserve disparue ni des médicaments volés dans la branche du prélèvement. Huit jetons restent le paiement prévu ; fallback cannotPay ne garantit aucun remboursement du prélèvement partiel possible de LSA.take. Vérité racontée sans morale sur la valeur de l’aveu, mensonge réussi sans poursuite promise du propriétaire. Faveur unique acceptée/refusée inchangée ; aucune règle de secret absolu ajoutée après protection. Titres FR/ES neutralisés pour le sexe variable ; ES lo qué corrigé et deux boutons HU débarrassés de személynek artificiel. Aucun changement de moteur, règle, montant ni délai. Dernier événement de ce lot avant arrêt convenu, Marek non rédigé.",
+  "entries": {
+    "long.wrongDoorAfter.lead.cacheConfiscated": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} est de retour : la chambre ouverte, la réserve confisquée. Derrière, plusieurs des gens inscrits sur la liste demandent ce que les autorités vont en faire. « Pourquoi t'as filé ça aux autorités ? C'était à nous. »",
+        "after": "{tenant} est de retour : la chambre ouverte, la réserve confisquée. Derrière, plusieurs des gens inscrits sur la liste demandent ce que les autorités vont en faire. « Pourquoi t'as filé ça aux autorités ? C'était à nous. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} is back to find the room open and the reserve confiscated. Behind them, several of the people on the list want to know what the authorities will do with it. \"Why'd you hand that over to them? It was ours.\"",
+        "after": "{tenant} is back to find the room open and the reserve confiscated. Behind them, several of the people on the list want to know what the authorities will do with it. \"Why'd you hand that over to them? It was ours.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} ha vuelto y se ha encontrado el cuarto abierto y la reserva confiscada. Detrás, varias de las personas de la lista preguntan qué harán las autoridades con ella. «¿Por qué se lo diste a las autoridades? Era nuestro.»",
+        "after": "{tenant} ha vuelto y se ha encontrado el cuarto abierto y la reserva confiscada. Detrás, varias de las personas de la lista preguntan qué harán las autoridades con ella. «¿Por qué se lo diste a las autoridades? Era nuestra.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} hazaért, és nyitva találta a szobát, a tartalékot lefoglalva. Mögötte többen a listán szereplők közül azt kérdezik, mit kezd vele a hatóság. „Miért adtad oda nekik? A miénk volt.”",
+        "after": "{tenant} hazaért, és nyitva találta a szobát, a tartalékot lefoglalva. Mögötte többen a listán szereplők közül azt kérdezik, mit kezd vele a hatóság. „Miért adtad oda nekik? A miénk volt.”"
+      }
+    },
+    "long.wrongDoorAfter.lead.playerSkimmed": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} revient, fait l'inventaire de la réserve et s'arrête net : il manque des jetons et de la nourriture. Très peu de gens connaissaient cette chambre. Vous faites partie de ceux qui y sont entrés avant que le trou soit découvert.",
+        "after": "{tenant} recompte les jetons, puis recommence. « Il en manque. Tu étais là quand la porte a été ouverte. Qui a touché à la réserve ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} comes back, goes through the reserve and stops dead: tokens and food are missing. Very few people knew about that room. You're one of those who went in before the gap was found.",
+        "after": "{tenant} counts the tokens, then starts over. \"Some are missing. You were there when the door was opened. Who touched the reserve?\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} vuelve, hace inventario de la reserva y se detiene en seco: faltan fichas y comida. Muy poca gente conocía ese cuarto. Tú eres de los que entraron antes de que se descubriera el hueco.",
+        "after": "{tenant} cuenta las fichas y vuelve a empezar. «Faltan algunas. Tú estabas cuando abrieron la puerta. ¿Quién tocó la reserva?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} hazatér, átnézi a tartalékot, és megdermed: zseton és élelem hiányzik. Nagyon kevesen tudtak erről a szobáról. Te azok közé tartozol, akik bent jártak, mielőtt a hiány kiderült.",
+        "after": "{tenant} megszámolja a zsetonokat, majd újrakezdi. „Hiányzik belőlük. Ott voltál, amikor kinyitották az ajtót. Ki nyúlt a tartalékhoz?”"
+      }
+    },
+    "long.wrongDoorAfter.result.cannotPay": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous n'avez pas {amount} jetons. L'offre meurt avant d'avoir quitté votre bouche.",
+        "after": "Vous recomptez les jetons. Vous n'arrivez pas aux {amount} nécessaires."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You don't have {amount} tokens. The offer dies before it leaves your mouth.",
+        "after": "You count the tokens again. You still can't make up the required {amount}."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "No tienes {amount} fichas. La oferta muere antes de salir de tu boca.",
+        "after": "Vuelves a contar las fichas. No alcanzas las {amount} necesarias."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Nincs {amount} zsetonod. Az ajánlat elhal, mielőtt kimondanád.",
+        "after": "Újraszámolod a zsetonokat. Nincs meg a szükséges {amount}."
+      }
+    },
+    "long.wrongDoorAfter.result.compensated": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous payez {amount} jetons pour couvrir une partie de la perte. Ça ne remplace ni les médicaments, ni la nourriture, ni la confiance. {tenant} les prend quand même, et compte chaque pièce.",
+        "after": "Vous versez {amount} jetons en compensation. {tenant} les prend et les compte, sans répondre."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You pay {amount} tokens to cover part of the loss. It doesn't replace the medicine, the food or the trust. {tenant} takes them anyway, and counts every coin.",
+        "after": "You pay {amount} tokens towards what was lost. {tenant} takes them and counts them without answering."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Pagas {amount} fichas para cubrir parte de la pérdida. No sustituye las medicinas, ni la comida, ni la confianza. {tenant} las acepta igualmente, y cuenta cada moneda.",
+        "after": "Entregas {amount} fichas como compensación. {tenant} las toma y las cuenta sin responder."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{amount} zsetont fizetsz, hogy fedezd a veszteség egy részét. Nem pótolja a gyógyszert, az élelmet, sem a bizalmat. {tenant} azért elfogadja, és minden érmét megszámol.",
+        "after": "{amount} zsetont fizetsz kárpótlásul. {tenant} szó nélkül elveszi és megszámolja őket."
+      }
+    },
+    "long.wrongDoorAfter.result.gone": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Le locataire ne vient jamais vous demander de comptes. Ce qui est arrivé à la réserve se perd dans les mille versions des Bas Quartiers.",
+        "after": "Cette fois, personne ne vous arrête pour parler de la chambre. Vous poursuivez votre chemin."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "The tenant never comes to hold you to account. Whatever happened to the reserve gets lost among the Lower District's thousand versions.",
+        "after": "This time, nobody stops you to talk about the room. You keep walking."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "El inquilino nunca viene a pedirte cuentas. Lo que pasó con la reserva se pierde entre las mil versiones de los Barrios Bajos.",
+        "after": "Esta vez nadie te detiene para hablar del cuarto. Sigues tu camino."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "A bérlő sosem jön el, hogy számon kérjen. Hogy mi lett a tartalékkal, az elvész az Alsó Negyed ezerféle változata között.",
+        "after": "Ezúttal senki sem állít meg, hogy a szobáról beszéljen. Mész tovább."
+      }
+    },
+    "long.wrongDoorAfter.result.intimidated": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "La menace fonctionne. {tenant} cesse de vous poser des questions. La peur ferme la conversation sans rendre la réserve moins disparue.",
+        "after": "À votre menace, {tenant} recule d'un pas et se tait. Vous attendez encore une question ; elle ne vient pas."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "The threat works. {tenant} stops asking you questions. Fear closes the conversation without making the missing reserve any less missing.",
+        "after": "At your threat, {tenant} takes a step back and falls silent. You wait for another question. None comes."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "La amenaza funciona. {tenant} deja de preguntarte. El miedo cierra la conversación sin hacer menos real la reserva perdida.",
+        "after": "Ante tu amenaza, {tenant} retrocede un paso y se calla. Esperas otra pregunta. No llega."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "A fenyegetés működik. {tenant} nem kérdez tovább. A félelem lezárja a beszélgetést anélkül, hogy a tartalék visszakerulne.",
+        "after": "A fenyegetésedre {tenant} hátralép, és elhallgat. Várod, jön-e még egy kérdés. Nem jön."
+      }
+    },
+    "long.wrongDoorAfter.result.lieFailed": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} vous arrête sur un détail. Vous corrigez, trop tard. « Pourquoi tu changes de version ? » La réserve manque toujours, et votre explication ne tient plus.",
+        "after": "{tenant} vous arrête sur un détail. Vous corrigez, trop tard. « Pourquoi tu changes de version ? » Votre explication ne tient plus."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} stops you over a detail. You correct yourself, too late. \"Why are you changing your story?\" The reserve is still missing, and your explanation no longer holds.",
+        "after": "{tenant} stops you over a detail. You correct yourself, too late. \"Why are you changing your story?\" Your explanation no longer holds."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} te detiene en un detalle. Rectificas demasiado tarde. «¿Por qué cambias de versión?» La reserva sigue faltando y tu explicación ya no se sostiene.",
+        "after": "{tenant} te detiene en un detalle. Rectificas demasiado tarde. «¿Por qué cambias de versión?» Tu explicación ya no se sostiene."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} egy részletnél megállít. Kijavítod magad, túl későn. „Miért változtatod meg a történetet?” A készlet továbbra is hiányzik, a magyarázatod pedig összeomlott.",
+        "after": "{tenant} egy részletnél megállít. Kijavítod magad, túl későn. „Miért változtatod meg a történetet?” A magyarázatod összeomlott."
+      }
+    },
+    "long.wrongDoorAfter.result.lieHeld": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Votre version tient. {tenant} dirige sa colère vers {owner}, et vous quittez la confrontation avec un mensonge qui peut survivre plus longtemps que la réserve disparue.",
+        "after": "Votre version semble passer. {tenant} parle maintenant de demander des comptes à {owner}. Vous ne corrigez rien et prenez congé dès que vous le pouvez."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Your version holds. {tenant} turns the anger toward {owner}, and you leave the confrontation carrying a lie that may survive longer than the missing reserve.",
+        "after": "Your version seems to hold. {tenant} is now talking about confronting {owner}. You correct nothing and leave as soon as you can."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Tu versión se sostiene. {tenant} dirige su ira hacia {owner}, y sales de la confrontación llevando una mentira que puede durar más que la reserva perdida.",
+        "after": "Tu versión parece convencer. {tenant} habla ahora de pedir cuentas a {owner}. No corriges nada y te marchas en cuanto puedes."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "A történeted megáll. {tenant} {owner} ellen fordul, te pedig egy olyan hazugsággal távozol, amely tovább élhet, mint a hiányzó tartalék.",
+        "after": "A történeted megállja a helyét. {tenant} most már arról beszél, hogy {owner} adjon magyarázatot a történtekre. Nem javítasz ki semmit, és amint lehet, elköszönsz."
+      }
+    },
+    "long.wrongDoorAfter.result.protectedThanks": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} vous remercie et insiste : « Si t'as besoin de quelque chose, tu viens me voir. Sérieusement. » Vous acceptez cette faveur future. La réserve reste secrète.",
+        "after": "{tenant} vous remercie et insiste : « Si t'as besoin de quelque chose, tu viens me voir. Sérieusement. » Vous hochez la tête. « D'accord. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} thanks you and insists: \"If you need something, come to me. Seriously.\" You accept the future favour. The reserve stays secret.",
+        "after": "{tenant} thanks you and insists: \"If you need something, come to me. Seriously.\" You nod. \"All right.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} te da las gracias e insiste: «Si necesitas algo, ven a verme. En serio.» Aceptas el favor futuro. La reserva sigue siendo secreta.",
+        "after": "{tenant} te da las gracias e insiste: «Si necesitas algo, ven a verme. En serio.» Asientes. «De acuerdo.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{tenant} köszönetet mond, és ragaszkodik hozzá: „Ha kell valami, keress meg. Komolyan.” Elfogadod a későbbi szívességet. A készlet titokban marad.",
+        "after": "{tenant} köszönetet mond, és ragaszkodik hozzá: „Ha kell valami, keress meg. Komolyan.” Bólintasz. „Rendben.”"
+      }
+    },
+    "long.wrongDoorAfter.result.truth": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous racontez tout à {tenant}, dans l'ordre, sans arranger. La réserve ne revient pas pour autant. Mais quand la colère arrive, elle vise ce que vous avez fait, et non une rumeur de couloir.",
+        "after": "Vous racontez tout à {tenant}, dans l'ordre, sans arranger. « Attends. Et toi, t'as fait quoi à ce moment-là ? » Vous reprenez depuis l'ouverture de la porte, en précisant votre rôle."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You tell {tenant} everything, in order, without dressing it up. It doesn't bring the reserve back. But when the anger comes, it's aimed at what you did, not at some corridor rumour.",
+        "after": "You tell {tenant} everything, in order, without dressing it up. \"Wait. What did you do at that point?\" You go back to when the door was opened, making your part clear."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Le cuentas todo a {tenant}, en orden, sin adornarlo. La reserva no vuelve por eso. Pero cuando llega la ira, apunta a lo que hiciste, no a un rumor de pasillo.",
+        "after": "Le cuentas todo a {tenant}, en orden, sin adornarlo. «Espera. ¿Y tú qué hiciste en ese momento?» Vuelves al momento en que abrieron la puerta y aclaras cuál fue tu papel."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Mindent elmondasz, sorban, szépítés nélkül; {tenant} végighallgat. A tartalék ettől nem kerül elő. De amikor jön a harag, arra irányul, amit tettél, nem valami folyosói pletykára.",
+        "after": "Mindent elmondasz, sorban, szépítés nélkül. {tenant} közbevág: „Várj. És te mit csináltál akkor?” Visszatérsz ahhoz, amikor kinyílt az ajtó, és pontosan elmondod, te mit tettél."
+      }
+    },
+    "long.wrongDoorAfter.choice.truth": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Dire exactement à {tenant} ce que vous avez fait",
+        "after": "Dire exactement à {tenant} ce que vous avez fait"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Tell {tenant} exactly what you did",
+        "after": "Tell {tenant} exactly what you did"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Contar a {tenant} exactamente lo qué hiciste",
+        "after": "Contar a {tenant} exactamente lo que hiciste"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Mondd el pontosan {tenant} személynek, mit tettél",
+        "after": "Válaszolj őszintén {tenant} kérdéseire"
+      }
+    },
+    "long.wrongDoorAfter.choice.intimidate": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Dire à {tenant} d'arrêter de poser des questions",
+        "after": "Dire à {tenant} d'arrêter de poser des questions"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Tell {tenant} to stop asking questions",
+        "after": "Tell {tenant} to stop asking questions"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Decir a {tenant} que deje de hacer preguntas",
+        "after": "Decir a {tenant} que deje de hacer preguntas"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Mondd {tenant} személynek, hogy ne kerdezzen tovább",
+        "after": "Fenyegetéssel vess véget {tenant} kérdéseinek"
+      }
+    },
+    "long.wrongDoorAfter.title": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "LE LOCATAIRE REVIENT",
+        "after": "LE RETOUR"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "THE TENANT COMES BACK",
+        "after": "THE TENANT COMES BACK"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "EL INQUILINO REGRESA",
+        "after": "EL REGRESO"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "A BÉRLŐ VISSZATÉR",
+        "after": "A BÉRLŐ VISSZATÉR"
+      }
+    },
+    "long.wrongDoorAfter.result.title": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "LE LOCATAIRE REVIENT",
+        "after": "LE RETOUR"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "THE TENANT COMES BACK",
+        "after": "THE TENANT COMES BACK"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "EL INQUILINO REGRESA",
+        "after": "EL REGRESO"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "A BÉRLŐ VISSZATÉR",
+        "after": "A BÉRLŐ VISSZATÉR"
+      }
+    },
+    "long.wrongDoorAfter.choice.compensate": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Payer huit jetons pour compenser une partie de la perte",
+        "after": "Payer huit jetons en compensation"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Pay eight tokens toward what was lost",
+        "after": "Pay eight tokens toward what was lost"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Pagar ocho fichas por parte de lo perdido",
+        "after": "Pagar ocho fichas como compensación"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Fizess nyolc zsetont a veszteség egy részéért",
+        "after": "Fizess nyolc zsetont kárpótlásul"
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "FR/ES/HU : le paiement de huit jetons est présenté comme ne couvrant qu’une partie de la perte. Or cette réponse est aussi disponible après playerSkimmed, où seuls quatre jetons peuvent avoir disparu si giveFood(1) a rendu zéro. Ne pas quantifier la part remboursée ; le montant et la réaction restent inchangés. La formulation EN « towards what was lost » reste compatible. Le libellé du choix présente aussi les huit jetons comme une partie de la perte en FR/ES/HU. Même correction de neutralité que le résultat : le prélèvement initial peut se limiter à quatre jetons. EN compatible, montant inchangé.",
+      "entries": {
+        "long.wrongDoorAfter.result.compensated": {
+          "fr": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Vous payez {amount} jetons pour couvrir une partie de la perte. {tenant} les prend et les compte, sans répondre.",
+            "after": "Vous versez {amount} jetons en compensation. {tenant} les prend et les compte, sans répondre."
+          },
+          "en": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "You pay {amount} tokens towards what was lost. {tenant} takes them and counts them without answering.",
+            "after": "You pay {amount} tokens towards what was lost. {tenant} takes them and counts them without answering."
+          },
+          "es": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Pagas {amount} fichas para cubrir parte de la pérdida. {tenant} las toma y las cuenta sin responder.",
+            "after": "Entregas {amount} fichas como compensación. {tenant} las toma y las cuenta sin responder."
+          },
+          "hu": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "{amount} zsetont fizetsz, hogy fedezd a veszteség egy részét. {tenant} szó nélkül elveszi és megszámolja őket.",
+            "after": "{amount} zsetont fizetsz kárpótlásul. {tenant} szó nélkül elveszi és megszámolja őket."
+          }
+        },
+        "long.wrongDoorAfter.choice.compensate": {
+          "fr": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Payer huit jetons pour compenser une partie de la perte",
+            "after": "Payer huit jetons en compensation"
+          },
+          "en": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Pay eight tokens toward what was lost",
+            "after": "Pay eight tokens toward what was lost"
+          },
+          "es": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Pagar ocho fichas por parte de lo perdido",
+            "after": "Pagar ocho fichas como compensación"
+          },
+          "hu": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Fizess nyolc zsetont a veszteség egy részéért",
+            "after": "Fizess nyolc zsetont kárpótlásul"
+          }
+        }
+      }
+    }
+  ]
+}

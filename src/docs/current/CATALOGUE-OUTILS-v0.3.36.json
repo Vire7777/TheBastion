@@ -1,0 +1,594 @@
+{
+  "version": "0.3.36",
+  "base": "0.3.35 candidate",
+  "categoryTotals": {
+    "equipment": 37,
+    "material": 14,
+    "object": 9,
+    "relic": 10,
+    "resource": 9
+  },
+  "totalObjects": 79,
+  "regularActiveToolCount": 25,
+  "oldWorldCompass": {
+    "id": "peddlerCompass",
+    "category": "relic",
+    "skillBonuses": {
+      "navigation": 2
+    },
+    "excludedFromQuota": true
+  },
+  "allSkillsCovered": true,
+  "regularToolCoverage": {
+    "strength": [
+      "ropeCoil"
+    ],
+    "endurance": [
+      "ropeCoil"
+    ],
+    "agility": [
+      "hookedKnife",
+      "pryBar"
+    ],
+    "combat": [
+      "shortClub",
+      "foldingKnife"
+    ],
+    "survival": [
+      "fireStriker",
+      "foldingKnife"
+    ],
+    "navigation": [],
+    "stealth": [
+      "pryBar"
+    ],
+    "scavenging": [
+      "scavengerProbe"
+    ],
+    "trapping": [
+      "snareKit",
+      "hookedKnife"
+    ],
+    "fireHandling": [
+      "fireStriker"
+    ],
+    "cooking": [
+      "skinningKnife"
+    ],
+    "preservation": [
+      "skinningKnife",
+      "waxedPouch"
+    ],
+    "medicine": [
+      "carePouch"
+    ],
+    "mycology": [
+      "patientRootTreatise"
+    ],
+    "metalworking": [
+      "smithingHammer"
+    ],
+    "crafting": [
+      "toolRoll",
+      "sketchbook"
+    ],
+    "mechanics": [
+      "toolRoll"
+    ],
+    "learning": [
+      "learningSlate"
+    ],
+    "reasoning": [
+      "notebook"
+    ],
+    "observation": [
+      "notebook"
+    ],
+    "instinct": [
+      "listeningCone"
+    ],
+    "persuasion": [
+      "speechNotes"
+    ],
+    "empathy": [
+      "carePouch"
+    ],
+    "intimidation": [
+      "debtLedger"
+    ],
+    "deception": [
+      "forgedPasses"
+    ],
+    "willpower": [
+      "escortBadge"
+    ],
+    "composure": [
+      "escortBadge"
+    ],
+    "oratory": [
+      "speechNotes"
+    ],
+    "streetwise": [
+      "debtLedger",
+      "markedDice"
+    ],
+    "appraisal": [
+      "magnifyingLens",
+      "sketchbook"
+    ],
+    "commerce": [
+      "magnifyingLens",
+      "markedDice"
+    ],
+    "pharmacology": [
+      "herbalismBook"
+    ]
+  },
+  "regularTools": [
+    {
+      "id": "toolRoll",
+      "skillBonuses": {
+        "mechanics": 1,
+        "crafting": 1
+      },
+      "markets": [
+        "workshopOrders"
+      ],
+      "name_fr": "une trousse compacte d’outils",
+      "hint_fr": "Sous les plis de l’étui, il y a de quoi remettre un mécanisme en marche ou sauver une réparation mal engagée."
+    },
+    {
+      "id": "magnifyingLens",
+      "skillBonuses": {
+        "appraisal": 1,
+        "commerce": 1
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "une loupe rayée",
+      "hint_fr": "Une rayure sur le métal ou une signature dissimulée : de pareils détails décident parfois du juste prix."
+    },
+    {
+      "id": "smithingHammer",
+      "skillBonuses": {
+        "metalworking": 2
+      },
+      "markets": [
+        "workshopOrders"
+      ],
+      "name_fr": "un marteau de forge compact",
+      "hint_fr": "Le fer résiste moins longtemps lorsqu’on sait où porter le coup, et cette tête a déjà connu bien des enclumes."
+    },
+    {
+      "id": "snareKit",
+      "skillBonuses": {
+        "trapping": 2
+      },
+      "markets": [
+        "workshopOrders"
+      ],
+      "name_fr": "un jeu de collets et de petits pièges pour les terres mortes",
+      "hint_fr": "Quelques boucles de fil, des attaches et les bons nœuds : au-delà des murs, les rongeurs trouvent parfois le chemin d’un piège avant celui des provisions."
+    },
+    {
+      "id": "patientRootTreatise",
+      "skillBonuses": {
+        "mycology": 2
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "un petit traité manuscrit d’un ancien membre de la Racine Patiente",
+      "hint_fr": "Un ancien de la Racine Patiente y a consigné les secrets du mycélium : champignons, Mort Blanche, Crocheuses et Rondes. Certaines marges semblent écrites à la hâte."
+    },
+    {
+      "id": "hookedKnife",
+      "skillBonuses": {
+        "trapping": 1,
+        "agility": 1
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "un couteau de coupe recourbé",
+      "hint_fr": "Sa lame recourbée tranche les fibres d’une Ronde ; prise dans le bon mécanisme, elle peut aussi refermer un piège sur un rongeur."
+    },
+    {
+      "id": "skinningKnife",
+      "skillBonuses": {
+        "cooking": 1,
+        "preservation": 1
+      },
+      "markets": [
+        "workshopOrders"
+      ],
+      "name_fr": "un couteau à dépecer usé",
+      "hint_fr": "La viande se conserve ou se gâte dès la première entaille ; cette lame connaît les bons tendons."
+    },
+    {
+      "id": "waxedPouch",
+      "skillBonuses": {
+        "preservation": 2
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "une petite pochette cirée",
+      "hint_fr": "Même lorsque l’humidité ronge les réserves, la cire et les coutures tiennent les précieuses portions à l’abri."
+    },
+    {
+      "id": "ropeCoil",
+      "skillBonuses": {
+        "strength": 1,
+        "endurance": 1
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "Rouleau de corde",
+      "hint_fr": "Bien nouée autour d’une charge, elle épargne aux épaules des efforts inutiles sur les longues distances."
+    },
+    {
+      "id": "carePouch",
+      "skillBonuses": {
+        "medicine": 1,
+        "empathy": 1
+      },
+      "markets": [
+        "workshopOrders"
+      ],
+      "name_fr": "une trousse de soins au cuir craquelé",
+      "hint_fr": "Devant ses linges propres, même une main tremblante peut consentir à se laisser soigner."
+    },
+    {
+      "id": "herbalismBook",
+      "skillBonuses": {
+        "pharmacology": 2
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "un vieux livre d’herboristerie aux pages tachées de sève",
+      "hint_fr": "Des feuilles séchées marquent les pages où plantes, infusions et mélanges se répondent ; les recettes qui soignent y voisinent avec celles qui empoisonnent."
+    },
+    {
+      "id": "shortClub",
+      "skillBonuses": {
+        "combat": 2
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "une courte matraque d’acier",
+      "hint_fr": "L’acier pèse dans la paume. Sa garde usée rappelle les heures passées à tenir une porte contre une foule en colère."
+    },
+    {
+      "id": "notebook",
+      "skillBonuses": {
+        "observation": 1,
+        "reasoning": 1
+      },
+      "markets": [
+        "workshopOrders"
+      ],
+      "name_fr": "un mince carnet scellé",
+      "hint_fr": "Les traces et les contradictions tiennent parfois sur une même page, pour qui prend le temps de les rapprocher."
+    },
+    {
+      "id": "sketchbook",
+      "skillBonuses": {
+        "crafting": 1,
+        "appraisal": 1
+      },
+      "markets": [
+        "workshopOrders"
+      ],
+      "name_fr": "un carnet de croquis relié de tissu",
+      "hint_fr": "Dans ses pages, on apprend à reconnaître ce qu’un débris vaut encore et la forme qu’il pourrait prendre."
+    },
+    {
+      "id": "fireStriker",
+      "skillBonuses": {
+        "survival": 1,
+        "fireHandling": 1
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "un briquet à silex",
+      "hint_fr": "Une étincelle patiente pour qui part au-delà des murs encore chauds."
+    },
+    {
+      "id": "debtLedger",
+      "skillBonuses": {
+        "streetwise": 1,
+        "intimidation": 1
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "un registre de dettes marqué d’encoches",
+      "hint_fr": "Chaque trait rappelle un débiteur, chaque page une visite qui pourrait mal finir."
+    },
+    {
+      "id": "foldingKnife",
+      "skillBonuses": {
+        "combat": 1,
+        "survival": 1
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "un couteau pliant",
+      "hint_fr": "Dans les ruelles comme au-delà des murs, une lame de poche peut éviter de finir les mains vides face au danger."
+    },
+    {
+      "id": "escortBadge",
+      "skillBonuses": {
+        "willpower": 1,
+        "composure": 1
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "un insigne d’escorte usé à force d’être serré dans la main",
+      "hint_fr": "Quand les voix montent et que la foule se rapproche, son métal usé rappelle de tenir bon sans laisser voir la peur."
+    },
+    {
+      "id": "speechNotes",
+      "skillBonuses": {
+        "oratory": 1,
+        "persuasion": 1
+      },
+      "markets": [
+        "workshopOrders"
+      ],
+      "name_fr": "un porte-notes couvert d’arguments repris à la marge",
+      "hint_fr": "Les discours les plus assurés commencent parfois par des phrases raturées."
+    },
+    {
+      "id": "markedDice",
+      "skillBonuses": {
+        "commerce": 1,
+        "streetwise": 1
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "deux dés aux angles discrètement retravaillés",
+      "hint_fr": "Leur poids légèrement faussé rappelle que la valeur d’une mise se négocie autant dans les ruelles qu’autour d’une table."
+    },
+    {
+      "id": "pryBar",
+      "skillBonuses": {
+        "stealth": 1,
+        "agility": 1
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "un petit pied-de-biche",
+      "hint_fr": "Glissé au bon endroit et manié sans précipitation, il ouvre ce qui résistait sans réveiller toute la rue."
+    },
+    {
+      "id": "scavengerProbe",
+      "skillBonuses": {
+        "scavenging": 2
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "une longue sonde de fouille terminée par un crochet",
+      "hint_fr": "Sous les gravats, elle rencontre les vides et les objets enfouis bien avant que les doigts s’y risquent."
+    },
+    {
+      "id": "learningSlate",
+      "skillBonuses": {
+        "learning": 2
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "une ardoise d’étude aux bords ébréchés",
+      "hint_fr": "On y recommence cent fois le même signe, jusqu’au jour où la main le retrouve sans hésiter."
+    },
+    {
+      "id": "listeningCone",
+      "skillBonuses": {
+        "instinct": 2
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "un cornet d’écoute façonné dans une tôle mince",
+      "hint_fr": "Une vibration, un froissement derrière un mur : parfois le danger s’annonce à ceux qui savent écouter."
+    },
+    {
+      "id": "forgedPasses",
+      "skillBonuses": {
+        "deception": 2
+      },
+      "markets": [
+        "central"
+      ],
+      "name_fr": "une liasse de laissez-passer aux cachets imités",
+      "hint_fr": "Les cachets sont imparfaits ; leur force vient surtout de l’assurance avec laquelle on tend ces papiers."
+    }
+  ],
+  "careers": {
+    "marchand": "magnifyingLens",
+    "coursier": "peddlerCompass",
+    "forgeron": "smithingHammer",
+    "reparateur": "toolRoll",
+    "eleveur-insectes": "notebook",
+    "presse-myc": "patientRootTreatise",
+    "coupe-ronde": "hookedKnife",
+    "cuisinier": "skinningKnife",
+    "reserve-restaurant": "waxedPouch",
+    "manutentionnaire": "ropeCoil",
+    "magasinier": "notebook",
+    "soignant": "carePouch",
+    "pharmacien": "herbalismBook",
+    "garde": "shortClub",
+    "inspecteur": "notebook",
+    "artiste": "sketchbook",
+    "marchand-independant": "magnifyingLens",
+    "expeditionnaire": "snareKit",
+    "mafieux-livraison": "ropeCoil",
+    "mafieux-recouvrement": "debtLedger",
+    "mafieux-protection": "foldingKnife",
+    "mafieux-escort": "escortBadge",
+    "mafieux-eau": "herbalismBook",
+    "conseiller": "speechNotes",
+    "jeux-pegre": "markedDice",
+    "fosse-insectes": "markedDice"
+  },
+  "changedItems": {
+    "snareKit": {
+      "id": "snareKit",
+      "skillBonuses": {
+        "trapping": 2
+      },
+      "localized": {
+        "fr": {
+          "name": "un jeu de collets et de petits pièges pour les terres mortes",
+          "hint": "Quelques boucles de fil, des attaches et les bons nœuds : au-delà des murs, les rongeurs trouvent parfois le chemin d’un piège avant celui des provisions."
+        },
+        "en": {
+          "name": "a set of snares and small traps for the dead lands",
+          "hint": "A few wire loops, fastenings and the right knots: beyond the walls, a rat may find the snare before it finds your rations."
+        },
+        "es": {
+          "name": "un juego de lazos y pequeñas trampas para las tierras muertas",
+          "hint": "Unos lazos de alambre, ataduras y nudos bien hechos: más allá de los muros, un roedor puede encontrar la trampa antes que las raciones."
+        },
+        "hu": {
+          "name": "egy készlet hurokcsapda és apró csapda a holt vidékre",
+          "hint": "Néhány dróthurok, kapocs és jó csomó: a falakon túl a patkány hamarabb találhat a csapdára, mint az elemózsiára."
+        }
+      }
+    },
+    "patientRootTreatise": {
+      "id": "patientRootTreatise",
+      "skillBonuses": {
+        "mycology": 2
+      },
+      "localized": {
+        "fr": {
+          "name": "un petit traité manuscrit d’un ancien membre de la Racine Patiente",
+          "hint": "Un ancien de la Racine Patiente y a consigné les secrets du mycélium : champignons, Mort Blanche, Crocheuses et Rondes. Certaines marges semblent écrites à la hâte."
+        },
+        "en": {
+          "name": "a small handwritten treatise by a former member of the Patient Root",
+          "hint": "A former member of the Patient Root wrote down what they knew of the mycelium: fungi, the White Death, the Crocheuses and Rondes. Some notes in the margins look hurried."
+        },
+        "es": {
+          "name": "un breve tratado manuscrito de un antiguo miembro de la Raíz Paciente",
+          "hint": "Un antiguo miembro de la Raíz Paciente anotó cuanto sabía del micelio: hongos, la Muerte Blanca, las Crocheuses y las Rondes. Algunas notas parecen escritas con prisa."
+        },
+        "hu": {
+          "name": "egy kis kézzel írt értekezés a Türelmes Gyökér egykori tagjától",
+          "hint": "A Türelmes Gyökér egykori tagja leírta, amit a micéliumról tudott: gombák, Fehér Halál, Crocheuses és Rondék. A margóra néhol sietve írtak."
+        }
+      }
+    },
+    "herbalismBook": {
+      "id": "herbalismBook",
+      "skillBonuses": {
+        "pharmacology": 2
+      },
+      "localized": {
+        "fr": {
+          "name": "un vieux livre d’herboristerie aux pages tachées de sève",
+          "hint": "Des feuilles séchées marquent les pages où plantes, infusions et mélanges se répondent ; les recettes qui soignent y voisinent avec celles qui empoisonnent."
+        },
+        "en": {
+          "name": "an old herbalist's book with sap-stained pages",
+          "hint": "Dried leaves mark pages of plants, infusions and mixtures; the remedies that heal lie uncomfortably close to the ones that poison."
+        },
+        "es": {
+          "name": "un viejo libro de herboristería con páginas manchadas de savia",
+          "hint": "Hojas secas marcan las páginas de plantas, infusiones y mezclas; los remedios que curan están demasiado cerca de los que envenenan."
+        },
+        "hu": {
+          "name": "egy régi, növényi nedvvel foltos füveskönyv",
+          "hint": "Szárított levelek jelölik a növények, főzetek és keverékek oldalait; a gyógyító receptek közelében mérgezők is akadnak."
+        }
+      }
+    },
+    "hookedKnife": {
+      "id": "hookedKnife",
+      "skillBonuses": {
+        "trapping": 1,
+        "agility": 1
+      },
+      "localized": {
+        "fr": {
+          "name": "un couteau de coupe recourbé",
+          "hint": "Sa lame recourbée tranche les fibres d’une Ronde ; prise dans le bon mécanisme, elle peut aussi refermer un piège sur un rongeur."
+        },
+        "en": {
+          "name": "a hooked cutting knife",
+          "hint": "Its curved blade cuts Ronde fibres; set into the right mechanism, it can also spring a trap on a rat."
+        },
+        "es": {
+          "name": "un cuchillo de corte con gancho",
+          "hint": "Su hoja curva corta las fibras de una Ronde; colocada en el mecanismo adecuado, también puede cerrar una trampa sobre un roedor."
+        },
+        "hu": {
+          "name": "egy kampós vágókés",
+          "hint": "Görbe pengéje elvágja a Rondék rostjait; megfelelő szerkezetbe fogva rágcsálócsapdát is zárhat."
+        }
+      }
+    },
+    "shortClub": {
+      "id": "shortClub",
+      "skillBonuses": {
+        "combat": 2
+      },
+      "localized": {
+        "fr": {
+          "name": "une courte matraque d’acier",
+          "hint": "L’acier pèse dans la paume. Sa garde usée rappelle les heures passées à tenir une porte contre une foule en colère."
+        },
+        "en": {
+          "name": "a short steel baton",
+          "hint": "Steel weighs heavily in the palm. Its worn grip remembers long hours holding a door against an angry crowd."
+        },
+        "es": {
+          "name": "una porra corta de acero",
+          "hint": "El acero pesa en la mano. La empuñadura gastada recuerda las horas de contener a una multitud furiosa ante una puerta."
+        },
+        "hu": {
+          "name": "egy rövid acélbot",
+          "hint": "Az acél súlyosan nehezedik a tenyérbe. Kopott markolata dühös tömeg előtt őrzött ajtókra emlékeztet."
+        }
+      }
+    },
+    "peddlerCompass": {
+      "id": "peddlerCompass",
+      "skillBonuses": {
+        "navigation": 2
+      },
+      "localized": {
+        "fr": {
+          "name": "Boussole de poche",
+          "hint": "Même lorsque tous les chemins ont disparu sous la cendre, elle continue de pointer le nord."
+        },
+        "en": {
+          "name": "Pocket compass",
+          "hint": "Even when every path has vanished beneath the ash, it still points north."
+        },
+        "es": {
+          "name": "Brújula de bolsillo",
+          "hint": "Incluso cuando todos los caminos han desaparecido bajo la ceniza, sigue señalando el norte."
+        },
+        "hu": {
+          "name": "Zsebiránytű",
+          "hint": "Még amikor minden út eltűnik a hamu alatt, akkor is észak felé mutat."
+        }
+      }
+    }
+  }
+}

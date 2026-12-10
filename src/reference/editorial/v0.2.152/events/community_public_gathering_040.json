@@ -1,0 +1,2400 @@
+{
+  "sequence": 22,
+  "id": "community_public_gathering_040",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "public040.departed.text",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.petition.gazette",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.petition.notice",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.petition.result.join_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.petition.result.join_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.petition.result.left",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.petition.result.oppose_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.petition.result.oppose_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.petition.result.witnessed",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.petition.scene",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.reactions.mixed",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.satire.gazette",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.satire.notice",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.satire.recap",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.satire.result.join_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.satire.result.join_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.satire.result.left",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.satire.result.oppose_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.satire.result.oppose_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.satire.result.witnessed",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.satire.scene",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.task.description",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.tradition.gazette",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.tradition.notice",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.tradition.result.join_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.tradition.result.join_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.tradition.result.left",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.tradition.result.oppose_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.tradition.result.oppose_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.tradition.result.witnessed",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.tradition.scene",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public041.petition.decision.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.petition.decision.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.petition.decision.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.petition.followup.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.petition.followup.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.petition.followup.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.satire.decision.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.satire.decision.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.satire.decision.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.satire.followup.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.satire.followup.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.satire.followup.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.tradition.decision.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.tradition.decision.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.tradition.decision.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.tradition.followup.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.tradition.followup.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.tradition.followup.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public040.expedition.gazette",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.expedition.notice",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.expedition.result.join_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.expedition.result.join_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.expedition.result.left",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.expedition.result.oppose_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.expedition.result.oppose_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.expedition.result.witnessed",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.expedition.scene",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.insects.gazette",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.insects.notice",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.insects.result.join_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.insects.result.join_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.insects.result.left",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.insects.result.oppose_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.insects.result.oppose_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.insects.result.witnessed",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.insects.scene",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.worksite.gazette",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.worksite.notice",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.worksite.result.join_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.worksite.result.join_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.worksite.result.left",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.worksite.result.oppose_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.worksite.result.oppose_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.worksite.result.witnessed",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.worksite.scene",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public041.expedition.decision.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.expedition.decision.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.expedition.decision.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.expedition.followup.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.expedition.followup.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.expedition.followup.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.insects.decision.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.insects.decision.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.insects.decision.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.insects.followup.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.insects.followup.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.insects.followup.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.worksite.decision.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.worksite.decision.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.worksite.decision.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.worksite.followup.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.worksite.followup.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.worksite.followup.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public040.belief.gazette",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.belief.notice",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.belief.result.join_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.belief.result.join_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.belief.result.left",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.belief.result.oppose_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.belief.result.oppose_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.belief.result.witnessed",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.belief.scene",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.fauna.gazette",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.fauna.notice",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.fauna.result.join_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.fauna.result.join_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.fauna.result.left",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.fauna.result.oppose_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.fauna.result.oppose_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.fauna.result.witnessed",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.fauna.scene",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.humSilence.gazette",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.humSilence.notice",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.humSilence.recap",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.humSilence.result.join_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.humSilence.result.join_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.humSilence.result.left",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.humSilence.result.oppose_failure",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.humSilence.result.oppose_success",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.humSilence.result.witnessed",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public040.humSilence.scene",
+      "files": [
+        "javascript/40-world/43-public-community-copy-040.js"
+      ]
+    },
+    {
+      "key": "public041.belief.decision.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.belief.decision.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.belief.decision.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.belief.followup.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.belief.followup.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.belief.followup.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.fauna.decision.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.fauna.decision.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.fauna.decision.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.fauna.followup.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.fauna.followup.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.fauna.followup.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.humSilence.decision.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.humSilence.decision.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.humSilence.decision.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.humSilence.followup.closer",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.humSilence.followup.distant",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    },
+    {
+      "key": "public041.humSilence.followup.gazette",
+      "files": [
+        "javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "javascript/40-world/45-public-afterlife-copy-hu-041.js"
+      ]
+    }
+  ],
+  "changed_keys": 63,
+  "localized_changes": 206,
+  "notes": "Périmètre a : 49 clés relues en FR/EN/ES/HU, textes communs et variantes satire/tradition/pétition, annonces et suites public041 comprises. Les 14 labels simples du périmètre sont conservés, ainsi que les notices déjà claires et les scènes/résultats/dialogues déjà naturels. Retouches ciblées : le repli ne prétend plus connaître la cause de l’indisponibilité ; la soirée ne se termine plus automatiquement après trente minutes ; les signatures et la présentation au Conseil restent en cours sans décret ni réponse acquis. Les phrases de contrôle sur la loi ou une sanction sont remplacées par des faits de scène ou un bref compte rendu. Les trois gazettes de décision restent compatibles avec chaque issue sans inventer simultanément rapprochement et rupture. Accords FR/ES neutralisés dans les suites, syntaxe/idiome HU corrigés et article évité devant le nombre variable des scènes. Le souvenir raconté est autorisé par le choix tradition.join, sans contenu de passé inventé. Les phases de suite restent indépendantes. Aucun effet, placeholder, macro, label, source runtime ou état du jeu modifié.\nPérimètre b : 45 clés insects/worksite/expedition relues dans les quatre langues, scènes, résultats, annonces et suites public041 inclus. Les six annonces initiales et les dialogues déjà naturels sont conservés ; plusieurs entrées ne changent que les langues concernées par un accord de genre. Les scènes montrent des gestes et échanges sans commentaire sur les possibilités du jeu ni unanimité. L'échec de démonstration ne requiert plus trois éleveurs ni une interdiction future. Les résultats de participation ne terminent pas automatiquement la réunion et ne garantissent pas une réparation durable. La critique du croquis produit une annotation à vérifier, sans prochaine expédition imposée ni route sûre. Les deux phases public041 restent indépendantes : l'abandon du chantier ne nie plus ce qui a pu être réparé auparavant. Les six Gazette de suite restent générales, compatibles avec rapprochement ou désaccord ; celles des insectes et expéditions restent dormantes dans ce runtime. Aucun gain de compétence, objet, paiement, stock ou modification de monde ajouté. Brouillon uniquement, à fusionner avec a et c ; aucune source modifiée.\nPérimètre C exclusivement : fauna, belief et humSilence, avec leurs prolongements public041. Les 46 clés et leurs quatre langues ont été relues ; les textes déjà naturels sont conservés.\nLe silence initial reste une interruption en cours : aucune localisation imposée à la place centrale, aucun retour du Bourdon garanti par les 30 minutes du choix observer. La recap ultérieure reste inchangée.\nLe débat des cultes pose maintenant une interruption durable comme hypothèse, sans présumer que le Bourdon soit actuellement silencieux. Les noms hongrois contenant déjà un article ne reçoivent plus un second article.\nLes suites du débat évoquent bien un débat, sans attribuer nécessairement des religions différentes aux deux résidents. Chaque phase public041 reste compréhensible quelle que soit la conclusion de la phase précédente.\nAucune capture du Voilard, révélation religieuse, règle, récompense ou modification de système ajoutée. Titres et boutons courts conservés. Les Gazettes fauna/belief public041 restent de simples textes relus, sans activation de leur publication.\nRelecture croisée des trois périmètres terminée. Six corrections localisées de grammaire FR/ES/HU intégrées avant sauvegarde. Tous les textes restent compatibles avec leurs branches et leurs suites indépendantes.",
+  "entries": {
+    "public040.departed.text": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous arrivez trop tard : le rassemblement est terminé.",
+        "after": "Vous cherchez le groupe, sans le trouver."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You arrive too late: the gathering is already over.",
+        "after": "You look for the group, but can't find it."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Llegas demasiado tarde: la reunión ya ha terminado.",
+        "after": "Buscas al grupo, pero no lo encuentras."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Túl későn érkezel: az összejövetel már véget ért.",
+        "after": "Keresed a csoportot, de nem találod."
+      }
+    },
+    "public040.satire.recap": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Après la satire du Conseil du {date}, les spectateurs continuent de s’opposer sur la représentation. Aucune sanction officielle n’est confirmée.",
+        "after": "La satire du Conseil jouée le {date} fait encore discuter : les mêmes répliques font rire les uns et protester les autres."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "After the Council satire on {date}, spectators continue to disagree about the performance. No official sanction has been confirmed.",
+        "after": "The Council satire performed on {date} is still being argued over: the same lines make some people laugh and others object."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Tras la sátira del Consejo del {date}, los espectadores siguen discrepando sobre la función. No se ha confirmado ninguna sanción oficial.",
+        "after": "La sátira del Consejo representada el {date} sigue dando que hablar: las mismas frases hacen reír a algunas personas y protestar a otras."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A Tanácsot kifigurázó {date} napi előadás után a nézők továbbra is vitatkoznak a műsorról. Hivatalos büntetést nem erősítettek meg.",
+        "after": "Még mindig vitatkoznak a Tanácsot kifigurázó előadásról ({date}): ugyanazokon a mondatokon van, aki nevet, mások tiltakoznak."
+      }
+    },
+    "public040.satire.scene": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Entre des tôles tordues, une petite troupe imite la façon dont le Conseil lit les noms sur les Listes. Sur les {count} spectateurs, l'un éclate de rire, puis se couvre la bouche quand quelqu'un se retourne. Un autre crie que ce n'est pas drôle. Les acteurs flottent une seconde avant de continuer. Personne ne sait si cette plaisanterie leur coûtera quelque chose.",
+        "after": "Entre des tôles tordues, une petite troupe imite la façon dont le Conseil lit les noms sur les Listes. Sur les {count} spectateurs, l'un éclate de rire, puis se couvre la bouche quand quelqu'un se retourne. Un autre crie que ce n'est pas drôle. Les comédiens hésitent un instant, puis reprennent."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Between bent sheets of metal, a small troupe mimics the way the Council reads names from the Lists. Of the {count} spectators, one bursts out laughing, then covers their mouth when someone turns round. Another shouts that it isn't funny. The players falter for a second before carrying on. Nobody knows whether the joke will cost them.",
+        "after": "Between bent sheets of metal, a small troupe mimics the way the Council reads names from the Lists. Of the {count} spectators, one bursts out laughing, then covers their mouth when someone turns round. Another shouts that it isn't funny. The players falter for a second before carrying on."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Entre chapas torcidas, una pequeña compañía imita cómo el Consejo lee los nombres de las Listas. De las {count} personas presentes, una estalla en carcajadas y se tapa la boca cuando alguien se da la vuelta. Otra grita que no tiene ninguna gracia. Los actores titubean un segundo antes de seguir. Nadie sabe si la broma les costará algo.",
+        "after": "Entre chapas torcidas, una pequeña compañía imita cómo el Consejo lee los nombres de las Listas. De las {count} personas presentes, una estalla en carcajadas y se tapa la boca cuando alguien se da la vuelta. Otra grita que no tiene ninguna gracia. Los actores titubean un segundo antes de seguir."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Meghajlott fémlapok között egy kis társulat azt utánozza, ahogy a Tanács felolvassa a neveket a Listákról. A {count} néző közül az egyik hangosan felnevet, aztán a szája elé kapja a kezét, amikor valaki megfordul. Egy másik azt kiáltja, hogy ez nem vicces. A színészek egy pillanatra megtorpannak, aztán folytatják. Senki sem tudja, kerül-e majd nekik valamibe a tréfa.",
+        "after": "Meghajlott fémlapok között egy kis társulat azt utánozza, ahogy a Tanács felolvassa a neveket a Listákról. A műsort {count} néző figyeli. Egyikük hangosan felnevet, aztán a szája elé kapja a kezét, amikor valaki megfordul. Másvalaki azt kiáltja, hogy ez nem vicces. A színészek egy pillanatra megtorpannak, aztán folytatják."
+      }
+    },
+    "public040.satire.result.join_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous prenez la défense des comédiens. Autour de vous, des visages se ferment, et quelqu’un semble retenir le vôtre pour plus tard.",
+        "after": "Vous prenez la défense des comédiens. Autour de vous, des visages se ferment, et quelqu’un semble retenir le vôtre pour plus tard."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You stand up for the players. Around you, faces close over, and someone seems to be memorising yours for later.",
+        "after": "You stand up for the players. Around you, expressions harden, and someone seems to be memorising your face for later."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Sales en defensa de los cómicos. A tu alrededor, las caras se cierran, y alguien parece estar memorizando la tuya para más adelante.",
+        "after": "Sales en defensa de los cómicos. A tu alrededor, los gestos se endurecen, y alguien parece estar memorizando tu cara para más adelante."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Kiállsz a színészek mellett. Körülötted elkomorulnak az arcok, és valaki mintha megjegyezné a tiédet későbbre.",
+        "after": "Kiállsz a színészek mellett. Körülötted elkomorulnak az arcok, és valaki mintha megjegyezné a tiédet későbbre."
+      }
+    },
+    "public040.tradition.scene": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Une famille arrivée récemment a apporté des morceaux de tissu et un rythme que les voisins essaient de suivre. Parmi les {count} personnes présentes, certains tapent des mains avec un peu de retard. D'autres demandent qu'on baisse le ton. Quelqu'un rit de son propre faux pas ; à côté, un vieil homme ne rit pas du tout.",
+        "after": "Une famille arrivée récemment a apporté des morceaux de tissu et un rythme que les voisins essaient de suivre. Parmi les {count} personnes présentes, certains tapent des mains avec un peu de retard. D'autres demandent qu'on baisse le ton. Quelqu'un rit de son propre faux pas ; à côté, un vieil homme ne rit pas du tout."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A recently arrived family has brought bits of cloth and a rhythm the neighbours struggle to follow. Among the {count} people watching, a few clap a beat late. Others ask for less noise. Someone laughs at their own clumsy step; next to them, an old man doesn't laugh at all.",
+        "after": "A recently arrived family has brought bits of cloth and a rhythm the neighbours struggle to follow. Among the {count} people watching, a few clap a beat late. Others ask for less noise. Someone laughs at their own clumsy step; next to them, an old man doesn't laugh at all."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Una familia llegada hace poco ha traído retales y un ritmo que los vecinos intentan seguir. Entre los {count} presentes, unos dan palmas a destiempo; otros piden menos ruido. Alguien se ríe de su propio traspié; a su lado, un anciano no se ríe nada.",
+        "after": "Una familia llegada hace poco ha traído retales y un ritmo que los vecinos intentan seguir. Entre los {count} presentes, unos dan palmas a destiempo; otros piden menos ruido. Alguien se ríe de su propio traspié; a su lado, un anciano no se ríe nada."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Egy nemrég érkezett család rongyokat és egy ritmust hozott, amit a szomszédok próbálnak követni. A {count} jelenlévő közül néhányan elkésve tapsolnak, mások halkabb ünnepet kérnek. Valaki elneveti magát a saját ügyetlen lépésén; mellette egy öregember egyáltalán nem nevet.",
+        "after": "Egy nemrég érkezett család szövetdarabokat hozott, és olyan ütemet tapsol, amit a szomszédok próbálnak követni. Összesen {count} ember gyűlt össze: néhányan elkésve tapsolnak, mások kevesebb zajt szeretnének. Valaki elneveti magát a saját ügyetlen lépésén; mellette egy öregember egyáltalán nem nevet."
+      }
+    },
+    "public040.tradition.result.witnessed": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "La soirée s’achève sur des souvenirs et quelques désaccords. Quelqu’un propose de recommencer la semaine prochaine. Personne ne dit oui, personne ne dit non.",
+        "after": "« On refait ça la semaine prochaine ? » La question se perd entre deux histoires. Les mains continuent de battre la mesure."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "The evening ends on memories and a few disagreements. Someone suggests doing it again next week. Nobody says yes, nobody says no.",
+        "after": "\"Same again next week?\" The question gets lost between two stories. Hands keep clapping the beat."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "La velada termina entre recuerdos y algún desacuerdo. Alguien propone repetir la semana que viene. Nadie dice que sí, nadie dice que no.",
+        "after": "«¿Repetimos la semana que viene?» La pregunta se pierde entre dos historias. Las palmas siguen marcando el ritmo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Az este emlékekkel és néhány nézeteltéréssel ér véget. Valaki felveti, hogy jövő héten csinálják meg újra. Senki sem mond igent, és nemet sem.",
+        "after": "„Jövő héten megismételjük?” A kérdés elsikkad a történetek között. A többiek tovább tapsolják az ütemet."
+      }
+    },
+    "public040.tradition.result.join_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous tapez à contretemps, une fois, puis deux. Quelques habitants se détournent pour ne plus vous entendre.",
+        "after": "Vous tapez à contretemps, une fois, puis deux. Le rythme se poursuit sans vous, et vous baissez les mains."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You clap off the beat, once, then twice. A few residents turn away so they don't have to hear you.",
+        "after": "Once, then again, your claps miss the beat. The rhythm carries on without you, and you lower your hands."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Das palmas a destiempo, una vez y luego otra. Algunos vecinos se dan la vuelta para no oírte.",
+        "after": "Das palmas a destiempo, una vez y luego otra. El ritmo sigue sin ti, y bajas las manos."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Egyszer, aztán még egyszer elvéted az ütemet. Néhány lakó elfordul, hogy ne kelljen hallania.",
+        "after": "Egyszer, aztán még egyszer elvéted az ütemet. A többiek folytatják, te pedig leengeded a kezed."
+      }
+    },
+    "public040.tradition.result.join_success": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous trouvez le rythme sans couvrir les voix des hôtes. Quand vient votre souvenir, plusieurs habitants hochent la tête et vous font une place sur le banc.",
+        "after": "Vous trouvez le rythme sans couvrir les voix des hôtes. Quand vous racontez votre souvenir, plusieurs habitants hochent la tête et vous font une place sur le banc."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You find the rhythm without drowning out your hosts. When your turn comes to share a memory, several residents nod and make room for you on the bench.",
+        "after": "You find the rhythm without drowning out your hosts. When your turn comes to share a memory, several residents nod and make room for you on the bench."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Encuentras el ritmo sin tapar las voces de los anfitriones. Cuando llega tu recuerdo, varios vecinos asienten y te hacen sitio en el banco.",
+        "after": "Encuentras el ritmo sin tapar las voces de los anfitriones. Cuando compartes un recuerdo, varios vecinos asienten y te hacen sitio en el banco."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Megtalálod a ritmust anélkül, hogy elnyomnád a vendéglátók hangját. Amikor rád kerül a sor egy emlékkel, többen bólintanak, és helyet szorítanak neked a padon.",
+        "after": "Megtalálod a ritmust anélkül, hogy elnyomnád a vendéglátók hangját. Amikor te mesélsz el egy emléket, többen bólintanak, és helyet szorítanak neked a padon."
+      }
+    },
+    "public040.petition.scene": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Le texte de la pétition circule de main en main. On parle des tours de travail et des files de ration. Parmi les {count} habitants, une voix réclame qu'on signe tout de suite ; une autre demande de relire la troisième ligne. Personne n'a changé la loi, et certains hésitent déjà à écrire leur nom sous la demande.",
+        "after": "Le texte de la pétition circule de main en main. On parle des tours de travail et des files de ration. Parmi les {count} habitants, une voix réclame qu'on signe tout de suite ; une autre demande de relire la troisième ligne. La feuille reste un moment immobile, en attendant qu'on se décide à écrire un nom."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "The petition passes from hand to hand. People argue about work shifts and ration queues. Among the {count} residents, one voice calls for signatures now; another asks to reread the third line. No law has changed, and some already hesitate to put their names to the demand.",
+        "after": "The petition passes from hand to hand. People argue about work shifts and ration queues. Among the {count} residents, one voice calls for signatures now; another asks to reread the third line. The sheet lies still for a moment while someone hesitates over adding their name."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "La petición pasa de mano en mano. Hablan de turnos y colas para las raciones. Entre los {count} vecinos, una voz exige firmar ya; otra pide releer la tercera línea. Ninguna norma ha cambiado, y algunos dudan antes de escribir su nombre.",
+        "after": "La petición pasa de mano en mano. Hablan de turnos y colas para las raciones. Entre los {count} vecinos, una voz exige firmar ya; otra pide releer la tercera línea. La hoja se queda quieta un momento, mientras alguien duda si escribir su nombre."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A kérvény kézről kézre jár. A műszakokról és az élelmiszerosztási sorokról beszélnek. A {count} lakó közül valaki már aláírná, más még egyszer elolvasná a harmadik sort. Egyetlen szabály sem változott, és néhányan már attól is félnek, hogy a nevüket ráírják.",
+        "after": "A kérvény kézről kézre jár. A műszakokról és az élelmiszerosztási sorokról beszélnek. Összesen {count} lakó gyűlt össze: valaki már sürgeti az aláírásokat, más még egyszer elolvasná a harmadik sort. A lap egy pillanatra megáll; valaki még habozik, ráírja-e a nevét."
+      }
+    },
+    "public040.petition.result.left": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous partez avant les dernières signatures ; aucune règle n’a changé.",
+        "after": "Vous vous éloignez. Derrière vous, on demande encore à relire la feuille avant de signer."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You leave before the final signatures; no rule has changed.",
+        "after": "You walk away. Behind you, someone is still asking to read the sheet again before signing."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Te marchas antes de las últimas firmas; no ha cambiado ninguna norma.",
+        "after": "Te alejas. A tu espalda, alguien sigue pidiendo releer la hoja antes de firmar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Távozol az utolsó aláírások előtt; egyetlen szabály sem változott.",
+        "after": "Elsétálsz. Mögötted valaki még egyszer el akarja olvasni a lapot, mielőtt aláírná."
+      }
+    },
+    "public040.petition.result.witnessed": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Les dernières signatures s’ajoutent, certaines d’une main qui tremble. La feuille partira au Conseil ; personne ne parie sur la réponse.",
+        "after": "Des signatures s'ajoutent, certaines d'une main qui tremble. « Et qui la porte au Conseil ? » La feuille continue de passer de main en main."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "The last signatures go on, some in a shaky hand. The sheet will go to the Council; nobody's betting on the answer.",
+        "after": "More names go on the sheet, some in a shaky hand. \"So who's taking it to the Council?\" The paper keeps passing from one person to the next."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Se añaden las últimas firmas, algunas con mano temblorosa. La hoja irá al Consejo; nadie apuesta por la respuesta.",
+        "after": "Se añaden firmas, algunas con mano temblorosa. «¿Y quién la lleva al Consejo?» La hoja sigue pasando de mano en mano."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Felkerülnek az utolsó aláírások, némelyik remegő kézzel. A lap a Tanács elé kerül; a válaszra senki sem fogadna.",
+        "after": "Újabb aláírások kerülnek a lapra, némelyik remegő kézzel. „És ki viszi el a Tanácshoz?” A kérvény tovább jár kézről kézre."
+      }
+    },
+    "public041.petition.followup.closer": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« Avec {other}, on a repris la pétition mot par mot. On s'est disputés sur une phrase, puis on l'a relue. Je crois que ça valait le coup. »",
+        "after": "« Avec {other}, on a repris la pétition mot par mot. On n'était pas d'accord sur une phrase, alors on l'a relue. Je crois que ça valait le coup. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"{other} and I went through the petition word by word. Argued over one sentence, then read it again. I think that mattered.\"",
+        "after": "\"{other} and I went through the petition word by word. Argued over one sentence, then read it again. I think that mattered.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«{other} y yo repasamos la petición palabra por palabra. Nos peleamos por una frase y luego la leímos otra vez. Valió la pena.»",
+        "after": "«{other} y yo repasamos la petición palabra por palabra. Nos peleamos por una frase y luego la leímos otra vez. Valió la pena.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„{other} és én szóról szóra átnéztük a kérvényt. Egyetlen mondaton vitáztunk, aztán újra elolvastuk. Szerintem megérte.”",
+        "after": "„{other} és én szóról szóra átnéztük a kérvényt. Egyetlen mondaton vitáztunk, aztán újra elolvastuk. Szerintem megérte.”"
+      }
+    },
+    "public041.petition.decision.distant": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« La pétition nous a divisés. {other} dit que j'ai reculé. Peut-être. C'est plus facile d'être brave tant qu'on n'a pas posé son nom. »",
+        "after": "« On se dispute à cause de la pétition. {other} dit que j'ai reculé. Peut-être. C'est plus facile d'être brave tant qu'on n'a pas posé son nom. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"The petition split us. {other} says I backed down. Maybe I did. It's easier to be brave before your name goes on the paper.\"",
+        "after": "\"The petition split us. {other} says I backed down. Maybe I did. It's easier to be brave before your name goes on the paper.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«La petición nos dividió. {other} dice que me eché atrás. Puede ser. Es fácil ser valiente antes de firmar con tu nombre.»",
+        "after": "«La petición nos dividió. {other} dice que me eché atrás. Puede ser. Es fácil ser valiente antes de firmar con tu nombre.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„A kérvény kettéosztott minket. {other} szerint meghátráltam. Lehet. Könnyebb bátornak lenni, amíg nincs ott a neved a papíron.”",
+        "after": "„A kérvény kettéosztott minket. {other} szerint meghátráltam. Lehet. Könnyebb bátornak lenni, amíg nincs ott a neved a papíron.”"
+      }
+    },
+    "public041.petition.decision.closer": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« On est d'accord sur ce qu'on demande, {other} et moi. Ça ne veut pas dire que le Conseil nous écoutera. Tu crois qu'ils liront seulement le papier ? »",
+        "after": "« On est d'accord sur ce qu'on demande, {other} et moi. Ça ne veut pas dire que le Conseil nous écoutera. Tu crois qu'ils liront seulement le papier ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"{other} and I agree about what we're asking for. Doesn't mean the Council will listen. Do you think they'll even read it?\"",
+        "after": "\"{other} and I agree about what we're asking for. Doesn't mean the Council will listen. Do you think they'll even read it?\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«{other} y yo estamos de acuerdo en lo que pedimos. Eso no significa que el Consejo escuche. ¿Crees que al menos lo leerán?»",
+        "after": "«{other} y yo estamos de acuerdo en lo que pedimos. Eso no significa que el Consejo escuche. ¿Crees que al menos lo leerán?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„{other} és én egyetértünk, mit kérünk. Ettől még a Tanács nem biztos, hogy figyel. Szerinted egyáltalán elolvassák?”",
+        "after": "„{other} és én egyetértünk abban, hogy mit kérünk. Ettől még a Tanács nem biztos, hogy figyel. Szerinted egyáltalán elolvassák?”"
+      }
+    },
+    "public041.petition.followup.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "La pétition du {date} revient dans toutes les conversations. Qui a signé, qui a hésité : chacun tient ses comptes.",
+        "after": "Qui a signé la pétition du {date}, qui a hésité : les discussions se poursuivent."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "The petition of {date} keeps coming up in every conversation. Who signed, who hesitated: everyone's keeping count.",
+        "after": "Who signed the petition of {date}, and who hesitated: people are still talking about it."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "La petición del {date} sale en todas las conversaciones. Quién firmó, quién dudó: cada cual lleva la cuenta.",
+        "after": "Quién firmó la petición del {date} y quién dudó: las conversaciones continúan."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A {date} napján indított kérvény minden beszélgetésben előkerül. Ki írta alá, ki habozott: mindenki számon tartja.",
+        "after": "Ki írta alá a kérvényt ({date}), és ki habozott? Még mindig erről beszélnek."
+      }
+    },
+    "public041.petition.decision.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "La pétition du {date} a rapproché des voisins qui ne se parlaient pas, et en a fâché d'autres qui se parlaient très bien.",
+        "after": "Des voisins ont reparlé de la pétition du {date} et de ce qu'ils souhaitent demander au Conseil."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "The petition of {date} brought together neighbours who never used to talk, and set others at odds who used to get on fine.",
+        "after": "Neighbours have been discussing the petition of {date} again, and what they want to ask of the Council."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "La petición del {date} unió a vecinos que no se hablaban y enemistó a otros que se llevaban de maravilla.",
+        "after": "Se ha vuelto a hablar entre vecinos de la petición del {date} y de lo que quieren pedirle al Consejo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A {date} napján indított kérvény összehozott szomszédokat, akik addig nem beszéltek, és összevesztett másokat, akik jól megvoltak.",
+        "after": "Újra szóba került a szomszédok között a korábbi kérvény ({date}) és az, hogy mit kérnének a Tanácstól."
+      }
+    },
+    "public041.satire.decision.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "La satire du Conseil du {date} laisse des traces : des amitiés se sont nouées en coulisses, d'autres se sont refroidies.",
+        "after": "Des habitants ont de nouveau échangé au sujet de la satire du Conseil jouée le {date}."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "The Council satire of {date} has left its mark: friendships were made backstage, and others have cooled.",
+        "after": "Residents have been talking again about the Council satire performed on {date}."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "La sátira del Consejo del {date} ha dejado huella: entre bastidores nacieron amistades, y otras se enfriaron.",
+        "after": "Se ha vuelto a hablar de la sátira del Consejo representada el {date}."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A {date} napján bemutatott tanácsi szatíra nyomot hagyott: a kulisszák mögött barátságok születtek, mások kihűltek.",
+        "after": "Újra szóba került a lakók között a Tanácsot kifigurázó előadás ({date})."
+      }
+    },
+    "public041.tradition.decision.closer": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« On s'est revus avec {other}. Pas de grande fête, pas de discours. Ce soir-là, personne n'en demandait. »",
+        "after": "« On a passé une autre soirée avec {other}. Pas de grande fête, pas de discours. Ce soir-là, personne n'en demandait. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"{other} and I met up again. No big party, no speeches. That night, nobody wanted any.\"",
+        "after": "\"{other} and I met up again. No big party, no speeches. That night, nobody wanted any.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«Volvimos a vernos, {other} y yo. Sin gran fiesta ni discursos. Aquella noche nadie los echaba de menos.»",
+        "after": "«Volvimos a vernos, {other} y yo. Sin gran fiesta ni discursos. Aquella noche nadie los echaba de menos.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„Újra találkoztunk, {other} és én. Se nagy ünnep, se beszéd. Azon az estén senki sem hiányolta.”",
+        "after": "„Újra találkoztunk, {other} és én. Se nagy ünnep, se beszéd. Azon az estén senki sem hiányolta.”"
+      }
+    },
+    "public041.tradition.followup.closer": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« {other} m'a proposé qu'on recommence quelque chose de la fête. Pas une grande cérémonie. Juste un soir où on se retrouve. Ça m'a fait plaisir. »",
+        "after": "« {other} m'a proposé qu'on recommence quelque chose de la fête. Pas une grande cérémonie. Juste un soir où on se retrouve. Ça m'a fait plaisir. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"{other} suggested we do a little part of the celebration again. Not some great ceremony. Just an evening together. That made me happy.\"",
+        "after": "\"{other} suggested we do a little part of the celebration again. Not some great ceremony. Just an evening together. That made me happy.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«{other} propuso repetir una parte de la fiesta. Nada de grandes ceremonias. Solo pasar una tarde juntos. Me hizo ilusión.»",
+        "after": "«{other} propuso repetir una parte de la fiesta. Nada de grandes ceremonias. Solo una tarde para reunirnos. Me hizo ilusión.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„{other} javasolta, hogy ismételjünk meg valamit az ünnepből. Semmi nagy szertartás. Csak egy közös este. Jól esett.”",
+        "after": "„{other} javasolta, hogy ismételjünk meg valamit az ünnepből. Semmi nagy szertartás. Csak egy közös este. Jólesett.”"
+      }
+    },
+    "public041.tradition.followup.distant": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« {other} voulait inviter tout le monde. Moi, je pensais à ceux qu'on avait déjà. On s'est fâchés pour une histoire de places. C'est idiot, non ? »",
+        "after": "« {other} voulait inviter tout le monde. Moi, je comptais les places. On a fini par se disputer pour ça. C'est idiot, non ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"{other} wanted to invite everyone. I was thinking of those already coming. We fell out over places to sit. Ridiculous, isn't it?\"",
+        "after": "\"{other} wanted to invite everyone. I was thinking of those already coming. We fell out over places to sit. Ridiculous, isn't it?\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«{other} quería invitar a todo el mundo. Yo pensaba en los que ya venían. Nos enfadamos por dónde sentarnos. Absurdo, ¿verdad?»",
+        "after": "«{other} quería invitar a todo el mundo. Yo pensaba en los que ya venían. Nos enfadamos por dónde sentarnos. Absurdo, ¿verdad?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„{other} mindenkit meg akart hívni. Én azokra gondoltam, akik már jöttek volna. Az ülőhelyeken vesztünk össze. Nevetséges, nem?”",
+        "after": "„{other} mindenkit meg akart hívni. Én azokra gondoltam, akik már jöttek volna. Az ülőhelyeken vesztünk össze. Nevetséges, nem?”"
+      }
+    },
+    "public041.tradition.decision.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "La soirée de traditions du {date} n'a pas fini de faire son effet : certains se retrouvent depuis, d'autres s'évitent.",
+        "after": "Dans les Bas Quartiers, on reparle de la soirée de traditions du {date} et de l'accueil des nouveaux habitants."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "The evening of traditions on {date} is still having its effect: some have kept meeting up since, others avoid each other.",
+        "after": "In the Lower Districts, people are still talking about the evening of traditions on {date} and how the newcomers were welcomed."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "La velada de tradiciones del {date} todavía hace efecto: algunos se siguen reuniendo desde entonces y otros se evitan.",
+        "after": "En los Barrios Bajos se sigue hablando de la velada de tradiciones del {date} y de cómo se recibió a las familias recién llegadas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A {date} napján tartott hagyományőrző est hatása még tart: van, aki azóta is összejár, mások kerülik egymást.",
+        "after": "Az Alsó Negyedekben még mindig szóba kerül a hagyományőrző est ({date}) és az újonnan érkezők fogadtatása."
+      }
+    },
+    "public040.insects.scene": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Devant les couveuses, les éleveurs alignent les cages et comparent l'état des couvées. Parmi les {count} personnes réunies, on se penche pour mieux voir, on contredit un calcul, on défend sa méthode comme si sa vie en dépendait. « Montre donc comment tu fais », lance une voix. Personne ne découvrira d'espèce nouvelle aujourd'hui, mais à voir les visages, on jurerait le contraire.",
+        "after": "Devant les couveuses, les cages occupent toute une table. Parmi les {count} personnes réunies, quelqu'un rapproche deux couvées pour les comparer. « Regarde la taille de celles-là. » Une autre voix demande ce qu'elles ont mangé. On compte, on recompte ; la démonstration tourne à la discussion."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "By the incubators, keepers arrange cages and compare the condition of their broods. Among the {count} gathered, people lean in, challenge a calculation and defend their methods as if their lives depend on them. \"Show us how you do it, then,\" someone calls. Nobody's discovering a new species today, but from the look on their faces you'd swear they were.",
+        "after": "By the incubators, cages fill a whole table. Among the {count} people gathered, someone brings two broods closer to compare them. \"Look at the size of those.\" Another voice asks what they have been fed. Specimens are counted and recounted; the demonstration turns into a discussion."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Junto a las incubadoras, los criadores alinean jaulas y comparan la salud de las crías. Entre las {count} personas reunidas, unos se inclinan para ver mejor, otros discuten un cálculo y todos defienden su método como si les fuera la vida en ello. «Pues enséñanos cómo lo haces», dice una voz. Hoy nadie va a descubrir una especie nueva, pero viendo las caras, cualquiera lo diría.",
+        "after": "Junto a las incubadoras, las jaulas ocupan toda una mesa. Entre las {count} personas reunidas, alguien acerca dos grupos de crías para compararlos. «Mira qué tamaño tienen esas.» Otra voz pregunta qué han comido. Cuentan, vuelven a contar; la demostración se convierte en una discusión."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A keltetők mellett a tenyésztők ketreceket sorakoztatnak fel, és a költések állapotát hasonlítják össze. A {count} jelenlévő közelebb hajol, számításokon vitázik, és úgy védi a módszerét, mintha az élete múlna rajta. „Akkor mutasd meg, hogy csinálod!” – kiáltja valaki. Ma senki sem fedez fel új fajt, de az arcokat nézve az ember mást hinne.",
+        "after": "A keltetők mellett egy egész asztalt elfoglalnak a ketrecek. Összesen {count} ember gyűlt össze. Valaki közelebb tesz egymáshoz két tenyészetet, hogy összehasonlítsák őket. „Nézd, mekkorák ezek!” Másvalaki megkérdezi, mivel etették őket. Számolnak, újraszámolnak; a bemutatóból beszélgetés lesz."
+      }
+    },
+    "public040.insects.result.join_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Le plateau penche, deux larves roulent, et trois éleveurs vous l’arrachent des mains en même temps. Plus personne ne vous laissera toucher à rien.",
+        "after": "Le plateau penche et deux larves roulent vers le bord. Des mains le rattrapent et vous le reprennent. « Laisse, je vais le tenir. » La démonstration continue sans qu'on vous rende le plateau."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "The tray tips, two larvae roll, and three keepers snatch it from your hands at once. Nobody’s letting you touch anything now.",
+        "after": "The tray tilts and two larvae roll towards the edge. Hands catch it and take it from you. \"Leave it. I'll hold it.\" The demonstration continues, but the tray is not handed back to you."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "La bandeja se inclina, ruedan dos larvas y tres criadores te la arrancan de las manos a la vez. Ya nadie te va a dejar tocar nada.",
+        "after": "La bandeja se inclina y dos larvas ruedan hacia el borde. Unas manos la sujetan y te la quitan. «Deja, ya la sostengo yo.» La demostración sigue, pero no te devuelven la bandeja."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A tálca megbillen, két lárva elgurul, és három tenyésztő egyszerre kapja ki a kezedből. Most már senki sem hagy hozzányúlni semmihez.",
+        "after": "A tálca megbillen, két lárva a széle felé gurul. Kezek kapnak utána, és elveszik tőled. „Hagyd, majd én tartom.” A bemutató folytatódik, de a tálcát nem adják vissza neked."
+      }
+    },
+    "public040.insects.result.oppose_success": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous démontrez qu’une affirmation sur un spécimen n’est pas fiable ; son propriétaire ne vous remercie pas.",
+        "after": "Vous demandez sur quoi repose l'affirmation, puis montrez un détail du spécimen qui la rend douteuse. On se penche pour regarder. « Ça ne prouve pas tout », vous répond-on. L'affirmation n'est pourtant plus répétée avec autant d'assurance."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You expose an unreliable claim about one specimen; its owner refuses to thank you.",
+        "after": "You ask what supports the claim, then point out a detail on the specimen that casts doubt on it. People lean closer to look. \"That doesn't prove everything,\" comes the reply. Yet the claim is no longer repeated with the same confidence."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Demuestras que una afirmación sobre un ejemplar es poco fiable; su dueño no te da las gracias.",
+        "after": "Preguntas en qué se basa la afirmación y señalas un detalle del ejemplar que la pone en duda. Se acercan para mirar. «Eso no lo demuestra todo», te responden. Aun así, ya no repiten la afirmación con la misma seguridad."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Kimutatod, hogy egy példányról szóló állítás megbízhatatlan; gazdája nem hálás.",
+        "after": "Megkérdezed, mire alapozzák az állítást, aztán megmutatsz egy részletet a példányon, amely kétségessé teszi. Közelebb hajolnak. „Ez még nem bizonyít mindent” – felelik. Az állítást már nem ismétlik ugyanolyan magabiztosan."
+      }
+    },
+    "public040.worksite.scene": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Une toile de récupération, des attaches tordues et quelques outils encombrent le devant de l'atelier. Parmi les {count} volontaires, quelqu'un tient l'auvent pendant qu'un autre proteste qu'on le fixe de travers. Ça rit un peu, ça râle beaucoup, et tout le monde lève les yeux vers la toile avec la même question : est-ce que ça va tenir ?",
+        "after": "Une toile de récupération, des attaches tordues et quelques outils encombrent le devant de l'atelier. Parmi les {count} personnes réunies, quelqu'un tient l'auvent pendant qu'une autre voix proteste : « De travers. Tu le mets de travers. » La toile redescend un peu. « Alors viens tenir ce côté. » On se décale pour laisser passer."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Salvaged canvas, bent fixings and a few tools clutter the front of the workshop. Among the {count} volunteers, someone holds the awning up while another complains it's going on crooked. A little laughing, a lot of grumbling, and everyone looking up at the canvas with the same question: is it going to hold?",
+        "after": "Salvaged canvas, bent fixings and a few tools clutter the front of the workshop. Among the {count} people gathered, someone holds up the awning while another voice protests, \"Crooked. You're putting it up crooked.\" The canvas sags a little. \"Then come and hold this side.\" People move to make room."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Una lona recuperada, ganchos doblados y algunas herramientas ocupan la entrada del taller. Entre los {count} voluntarios, alguien sostiene el toldo mientras otro protesta porque lo están montando torcido. Se ríe un poco, se refunfuña mucho, y todos miran la lona con la misma pregunta: ¿aguantará?",
+        "after": "Una lona recuperada, ganchos doblados y algunas herramientas ocupan la entrada del taller. Entre las {count} personas reunidas, alguien sostiene el toldo mientras otra voz protesta: «Torcido. Lo estás poniendo torcido». La lona baja un poco. «Pues ven a sujetar este lado.» Se apartan para dejar paso."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Régi ponyva, meghajlott rögzítők és néhány szerszám hever a műhely előtt. A {count} önkéntes közül az egyik tartja az előtetőt, a másik azon mérgelődik, hogy ferdén rögzítik. Egy kis nevetés, sok morgás, és mindenki ugyanazzal a kérdéssel néz fel a ponyvára: kitart-e?",
+        "after": "Régi ponyva, meghajlott rögzítők és néhány szerszám hever a műhely előtt. Összesen {count} ember gyűlt össze. Valaki tartja az előtetőt, miközben egy másik hang tiltakozik: „Ferde. Ferdén teszed fel.” A ponyva kissé megereszkedik. „Akkor gyere, tartsd ezt az oldalát.” Félrehúzódnak, hogy legyen hely."
+      }
+    },
+    "public040.worksite.result.witnessed": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "À la fin, l’auvent tient. Pour combien de temps, personne ne s’avance.",
+        "after": "La toile reste en place quand on retire les mains. « Attends, faut voir si ça tire de l'autre côté. » Quelqu'un retourne vérifier les attaches."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "In the end, the awning holds. For how long, nobody will say.",
+        "after": "When they let go, the canvas stays in place. \"Wait. We need to see if it's pulling on the other side.\" Someone goes back to check the fixings."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Al final, el toldo aguanta. Cuánto tiempo, nadie se atreve a decirlo.",
+        "after": "La lona se queda en su sitio al retirar las manos. «Espera. Hay que ver si tira del otro lado.» Alguien vuelve a comprobar los ganchos."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A végén az előtető megáll. Hogy meddig, azt senki sem meri megmondani.",
+        "after": "A ponyva a helyén marad, amikor elengedik. „Várj. Meg kell nézni, nem húzza-e a másik oldalt.” Valaki visszamegy ellenőrizni a rögzítőket."
+      }
+    },
+    "public040.worksite.result.left": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous laissez les bénévoles terminer ou abandonner le travail.",
+        "after": "Vous vous éloignez en contournant les outils. Derrière vous, on cherche encore comment faire tenir la toile."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You leave the volunteers to finish or abandon the work.",
+        "after": "You step around the tools and walk away. Behind you, they are still working out how to secure the canvas."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Dejas a los voluntarios terminar o abandonar el trabajo.",
+        "after": "Te alejas esquivando las herramientas. A tu espalda, siguen buscando cómo sujetar la lona."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Hagyod, hogy a többiek befejezzék vagy félbehagyják a munkát.",
+        "after": "A szerszámokat kerülgetve távozol. Mögötted még mindig azt próbálják kitalálni, hogyan rögzítsék a ponyvát."
+      }
+    },
+    "public040.worksite.result.join_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous serrez la mauvaise attache et tout est à refaire. Un ouvrier vous prend l’outil des mains, sans méchanceté, mais sans attendre.",
+        "after": "Vous serrez la mauvaise attache et tout est à refaire. Quelqu'un vous reprend l'outil, sans méchanceté, mais sans attendre."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You tighten the wrong fixing and it all has to be redone. A worker takes the tool out of your hands, not unkindly, but without waiting.",
+        "after": "You tighten the wrong fixing and it all has to be redone. Someone takes the tool out of your hands, not unkindly, but without waiting."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Aprietas el gancho equivocado y hay que rehacerlo todo. Un trabajador te quita la herramienta de las manos, sin malas formas, pero sin esperar.",
+        "after": "Aprietas el gancho equivocado y hay que rehacerlo todo. Alguien te quita la herramienta de las manos, sin malas formas, pero sin esperar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Rossz rögzítőt húzol meg, és mindent újra kell csinálni. Egy munkás kiveszi a kezedből a szerszámot, nem gorombán, de várni sem vár.",
+        "after": "Rossz rögzítőt húzol meg, és mindent újra kell csinálni. Valaki kiveszi a kezedből a szerszámot. Nem goromba, csak nem vár tovább."
+      }
+    },
+    "public040.worksite.result.oppose_success": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Votre idée épargne des efforts, même si plusieurs ouvriers supportent mal d’être corrigés.",
+        "after": "Vous proposez de fixer un côté avant de tirer sur l'autre. On essaie ; la toile cesse d'échapper aux mains. « On allait le faire », marmonne quelqu'un."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Your revised plan saves some effort, although several workers resent being corrected.",
+        "after": "You suggest fastening one side before pulling on the other. They try it; the canvas stops slipping out of their hands. \"We were going to do that,\" someone mutters."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Tu propuesta ahorra esfuerzo, aunque algunos trabajadores se molestan por la corrección.",
+        "after": "Propones sujetar un lado antes de tirar del otro. Lo prueban; la lona deja de escaparse de las manos. «Ya íbamos a hacerlo», murmura alguien."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Terved munkát takarít meg, bár több munkás rossz néven veszi a kioktatást.",
+        "after": "Azt javaslod, előbb rögzítsék az egyik oldalt, és csak utána húzzák meg a másikat. Kipróbálják; a ponyva már nem csúszik ki a kezükből. „Mi is ezt akartuk” – morogja valaki."
+      }
+    },
+    "public040.expedition.result.witnessed": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "On replie les croquis sans s’être mis d’accord sur grand-chose. Dehors, rien n’a changé : les mêmes ruines, les mêmes dangers.",
+        "after": "Une distance est corrigée au bord d'un croquis, puis quelqu'un la conteste à nouveau. Vous vous écartez de la table pendant que la discussion continue."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "The sketches get folded away with little agreed. Outside, nothing has changed: the same ruins, the same dangers.",
+        "after": "A distance is corrected in the margin of a sketch, then someone challenges it again. You step away from the table while the discussion continues."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Se doblan los croquis sin haberse puesto de acuerdo en casi nada. Fuera, nada ha cambiado: las mismas ruinas, los mismos peligros.",
+        "after": "Corrigen una distancia en el margen de un croquis y alguien vuelve a discutirla. Te apartas de la mesa mientras la conversación continúa."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Összehajtják a vázlatokat, szinte semmiben sem jutottak dűlőre. Kint semmi sem változott: ugyanazok a romok, ugyanazok a veszélyek.",
+        "after": "Az egyik vázlat szélén kijavítanak egy távolságot, aztán valaki újra vitatja. Ellépsz az asztaltól, miközben folytatódik a beszélgetés."
+      }
+    },
+    "public040.expedition.result.oppose_success": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous pointez deux distances qui ne peuvent pas être justes toutes les deux. Silence autour de la table. Quelqu’un note que la prochaine expédition devra aller voir.",
+        "after": "Vous pointez deux distances qui ne peuvent pas être justes toutes les deux. Quelqu'un les entoure sur le papier. « À vérifier dehors. » Le croquis reste ouvert sur la table."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You point to two distances that can't both be right. Silence around the table. Someone makes a note: the next expedition will have to go and look.",
+        "after": "You point out two distances that cannot both be right. Someone circles them on the paper. \"Needs checking outside.\" The sketch stays open on the table."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Señalas dos distancias que no pueden ser correctas a la vez. Silencio alrededor de la mesa. Alguien apunta que la próxima expedición tendrá que ir a verlo.",
+        "after": "Señalas dos distancias que no pueden ser correctas a la vez. Alguien las rodea en el papel. «Hay que comprobarlo fuera.» El croquis sigue abierto sobre la mesa."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Rámutatsz két távolságra, amelyek nem lehetnek egyszerre helyesek. Csend az asztal körül. Valaki feljegyzi, hogy a következő expedíciónak meg kell néznie.",
+        "after": "Rámutatsz két távolságra, amelyek nem lehetnek egyszerre helyesek. Valaki bekarikázza őket a papíron. „Odakint ellenőrizni kell.” A vázlat az asztalon marad, nem hajtják össze."
+      }
+    },
+    "public041.insects.decision.distant": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« On a cessé de comparer nos insectes. C'était censé être amusant. J'arrive pas à croire qu'on se soit fâchés pour ça. »",
+        "after": "« On a cessé de comparer nos insectes. C'était censé être amusant. J'arrive pas à croire qu'on ait fini par se disputer pour ça. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"We stopped comparing our insects. It was supposed to be fun. Can't believe we fell out over that.\"",
+        "after": "\"We stopped comparing our insects. It was supposed to be fun. Can't believe we fell out over that.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«Dejamos de comparar los insectos. Se suponía que era divertido. No me creo que acabáramos peleados por eso.»",
+        "after": "«Dejamos de comparar los insectos. Se suponía que era divertido. No me creo que hayamos acabado discutiendo por eso.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„Abbahagytuk a rovarok összehasonlítását. Szórakozásnak indult. Hihetetlen, hogy ezen sikerült összevesznünk.”",
+        "after": "„Abbahagytuk a rovarok összehasonlítását. Szórakozásnak indult. Hihetetlen, hogy ezen sikerült összevesznünk.”"
+      }
+    },
+    "public041.worksite.followup.closer": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« {other} voulait revoir la réparation, alors on a fait le détour ensemble. L'auvent tient. Pour l'instant. On n'a pas crié victoire. »",
+        "after": "« {other} voulait revoir la réparation, alors on a fait le détour ensemble. L'auvent tient. Pour l'instant. On n'a pas crié victoire. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"{other} wanted to look at the repair again, so we went round together. The awning's holding. For now. We didn't celebrate.\"",
+        "after": "\"{other} wanted to look at the repair again, so we went round together. The awning's holding. For now. We didn't celebrate.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«{other} quería volver a ver el arreglo, así que dimos el rodeo juntos. El toldo aguanta. De momento. No hemos cantado victoria.»",
+        "after": "«{other} quería volver a ver el arreglo, así que fuimos a verlo. El toldo aguanta. De momento. No hemos cantado victoria.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„{other} újra meg akarta nézni a javítást, így együtt kerültünk arra. A ponyvatető tart. Egyelőre. Nem vertük nagydobra.”",
+        "after": "„{other} újra meg akarta nézni a javítást, így együtt kerültünk arra. A ponyvatető tart. Egyelőre. Nem vertük nagydobra.”"
+      }
+    },
+    "public041.worksite.decision.closer": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« On a fait ce qu'on pouvait avec {other}. Ça ne durera peut-être pas. Mais quand il pleut des cendres, on est content d'avoir un bout de toile au-dessus de la tête. »",
+        "after": "« On a fait ce qu'on pouvait avec {other}. Ça ne durera peut-être pas. Mais quand il pleut des cendres, ça fait du bien d'avoir un bout de toile au-dessus de la tête. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"{other} and I did what we could. Might not last. Still, when ash falls, even a bit of canvas overhead is worth something.\"",
+        "after": "\"{other} and I did what we could. Might not last. Still, when ash falls, even a bit of canvas overhead is worth something.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«{other} y yo hicimos lo que pudimos. Tal vez no dure. Pero cuando cae ceniza, se agradece tener un trozo de tela sobre la cabeza.»",
+        "after": "«{other} y yo hicimos lo que pudimos. Tal vez no dure. Pero cuando cae ceniza, se agradece tener un trozo de tela sobre la cabeza.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„{other} és én megtettük, amit tudtunk. Lehet, hogy nem tart soká. De ha hullik a hamu, egy darab ponyva is sokat ér.”",
+        "after": "„{other} és én megtettük, amit tudtunk. Lehet, hogy nem tart soká. De ha hullik a hamu, egy darab ponyva is sokat ér.”"
+      }
+    },
+    "public041.worksite.decision.distant": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« On n'a pas fini le chantier. {other} ne me reproche rien à voix haute. Mais quand on se croise, on trouve tous les deux quelque chose à regarder par terre. »",
+        "after": "« Avec {other}, on a laissé le chantier de côté. Dès qu'on en parle, ça tourne mal. Quand on se croise, on regarde ailleurs. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"We never finished the work. {other} hasn't blamed me out loud. But when we pass each other, we both find something to look at on the ground.\"",
+        "after": "\"We have put the work aside, {other} and I. Whenever we discuss it, it turns into an argument. When we pass each other now, we look away.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«No terminamos la obra. {other} no me echa la culpa en voz alta. Pero cuando nos cruzamos, los dos encontramos algo que mirar en el suelo.»",
+        "after": "«{other} y yo hemos dejado la obra de lado. Cada vez que hablamos de ella acabamos discutiendo. Ahora, cuando nos cruzamos, miramos hacia otra parte.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„Nem fejeztük be a munkát. {other} hangosan nem hibáztat. De ha összefutunk, mindketten találunk valamit, amit a földön nézhetünk.”",
+        "after": "„{other} és én félretettük a munkát. Ha szóba kerül, mindig vita lesz belőle. Most már félrenézünk, ha összefutunk.”"
+      }
+    },
+    "public041.expedition.decision.closer": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« On a annoté le croquis ensemble. Rien n'est confirmé dehors, je sais. Mais {other} m'a écouté, cette fois. »",
+        "after": "« On a ajouté des notes au croquis ensemble. Ça reste à vérifier dehors. Avec {other}, on a pu discuter des repères sans se couper la parole. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"We marked up the sketch together. Nothing's been confirmed outside, I know. But {other} listened this time.\"",
+        "after": "\"We added notes to the sketch together. It still needs checking outside. {other} and I managed to discuss the landmarks without talking over each other.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«Anotamos el croquis juntos. Ya sé que fuera no se ha confirmado nada. Pero esta vez {other} me escuchó.»",
+        "after": "«Hemos añadido notas al croquis. Aún hay que comprobarlo fuera. {other} y yo hemos podido hablar de los puntos de referencia sin interrumpirnos.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„Közösen írtunk megjegyzéseket a vázlatra. Tudom, kint még semmi sincs igazolva. De {other} most legalább meghallgatott.”",
+        "after": "„Közösen jegyzeteltünk a vázlatra. Odakint még ellenőrizni kell. {other} és én úgy tudtunk beszélni a támpontokról, hogy nem vágtunk egymás szavába.”"
+      }
+    },
+    "public041.insects.followup.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "Chez les éleveurs, la démonstration d’insectes du {date} ne passe toujours pas : on compare encore les méthodes, et pas toujours calmement.",
+        "after": "Depuis la démonstration du {date}, les méthodes d'élevage restent un sujet de conversation entre participants."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "Among the keepers, the insect demonstration of {date} still rankles: methods are still being compared, not always calmly.",
+        "after": "Since the demonstration of {date}, the participants have kept talking about their breeding methods."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "Entre los criadores, la muestra de insectos del {date} todavía escuece: siguen comparando métodos, y no siempre con calma.",
+        "after": "Desde la demostración del {date}, quienes participaron siguen hablando de sus métodos de cría."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A tenyésztők még nem emésztették meg a {date} napján tartott rovarbemutatót: most is a módszereket hasonlítgatják, nem mindig higgadtan.",
+        "after": "A {date} napján tartott bemutató résztvevői azóta is beszélgetnek a tenyésztési módszereikről."
+      }
+    },
+    "public041.insects.decision.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "Depuis la démonstration d’insectes du {date}, certains éleveurs partagent leurs méthodes ; d’autres ne se saluent plus.",
+        "after": "Le concours du {date} reste dans les conversations des éleveurs, avec les noms et les méthodes des personnes qui y ont pris part."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "Since the insect demonstration of {date}, some keepers share their methods; others no longer say hello.",
+        "after": "The keepers still talk about the contest of {date}, recalling the participants and their methods."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "Desde la muestra de insectos del {date}, algunos criadores comparten sus métodos; otros ya ni se saludan.",
+        "after": "Quienes crían insectos aún hablan del concurso del {date}, de sus participantes y de los métodos que presentaron."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A {date} napján tartott rovarbemutató óta néhány tenyésztő megosztja a módszereit, mások már nem is köszönnek egymásnak.",
+        "after": "A tenyésztők még beszélnek a {date} napján tartott versenyről, a résztvevőkről és a bemutatott módszerekről."
+      }
+    },
+    "public041.worksite.followup.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "Le chantier collectif du {date} fait encore discuter : sur la façon de faire, sur le matériel, et sur ceux qui ne sont pas venus.",
+        "after": "Le chantier collectif du {date} reste dans les conversations : on reparle des attaches, de la toile et de la manière de travailler ensemble."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "The shared worksite of {date} is still being argued over: how it was done, the materials, and who didn't turn up.",
+        "after": "The communal work of {date} is still being discussed: the fixings, the canvas and how people worked together."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "La obra colectiva del {date} sigue dando que hablar: cómo se hizo, el material y quién no apareció.",
+        "after": "La obra colectiva del {date} sigue dando que hablar: los ganchos, la lona y la manera de trabajar en común."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A {date} napján tartott közös munkáról még mindig vitáznak: hogyan csinálták, mi lett az anyaggal, és ki nem jött el.",
+        "after": "Még szóba kerül a {date} napján végzett közös munka: a rögzítők, a ponyva és az, hogyan dolgoztak együtt."
+      }
+    },
+    "public041.worksite.decision.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "Après le chantier collectif du {date}, certains ont pris l'habitude de travailler ensemble ; d'autres ne se pardonnent pas la façon dont tout a été mené.",
+        "after": "Les personnes réunies pour le chantier du {date} reparlent maintenant de leur façon de travailler ensemble."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "Since the shared worksite of {date}, some have got into the habit of working together; others still can't forgive how it was handled.",
+        "after": "Those who joined the work on {date} are now talking about how they worked together."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "Tras la obra colectiva del {date}, algunos se han acostumbrado a trabajar juntos; otros no se perdonan cómo se llevó todo.",
+        "after": "Quienes participaron en la obra del {date} vuelven a hablar de cómo trabajaron en común."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A {date} napján tartott közös munka óta néhányan rászoktak, hogy együtt dolgozzanak, mások nem bocsátják meg, ahogyan az egészet intézték.",
+        "after": "A {date} napján végzett munka résztvevői most arról beszélnek, hogyan dolgoztak együtt."
+      }
+    },
+    "public041.expedition.followup.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "Depuis la présentation des cartes du {date}, on se dispute encore sur les distances et sur un ou deux repères.",
+        "after": "Les croquis présentés le {date} font encore l'objet de comparaisons. Les distances et certains repères restent à vérifier."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "Since the map presentation on {date}, people are still arguing over distances and a landmark or two.",
+        "after": "The sketches presented on {date} are still being compared. Distances and some landmarks remain uncertain."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "Desde la presentación de los mapas del {date}, se sigue discutiendo por las distancias y por un par de referencias.",
+        "after": "Los croquis presentados el {date} se siguen comparando. Quedan distancias y algunos puntos de referencia por comprobar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A {date} napján tartott térképbemutató óta még mindig vitáznak a távolságokról és egy-két tájékozódási pontról.",
+        "after": "Még összehasonlítják a {date} napján bemutatott vázlatokat. A távolságokat és néhány támpontot továbbra is ellenőrizni kell."
+      }
+    },
+    "public041.expedition.decision.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "La présentation des cartes du {date} a laissé deux camps : ceux qui annotent désormais ensemble, et ceux qui ne veulent plus rien comparer.",
+        "after": "Les repères des croquis discutés le {date} restent à vérifier sur le terrain. Les échanges portent aussi sur la manière de noter les incertitudes."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "The map presentation on {date} has left two camps: those who now mark up maps together, and those who won't compare anything any more.",
+        "after": "The landmarks on the sketches discussed on {date} still need checking in the field. The discussions also concern how to mark uncertain details."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "La presentación de los mapas del {date} ha dejado dos bandos: los que ahora anotan juntos y los que ya no quieren comparar nada.",
+        "after": "Los puntos de referencia de los croquis debatidos el {date} siguen pendientes de comprobarse sobre el terreno. También se habla de cómo señalar los detalles inciertos."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A {date} napján tartott térképbemutató után két tábor maradt: akik azóta együtt jegyzetelnek, és akik már semmit sem hajlandók összevetni.",
+        "after": "A {date} napján megvitatott vázlatok támpontjait még a terepen is ellenőrizni kell. Arról is beszélnek, hogyan jelöljék a bizonytalan részleteket."
+      }
+    },
+    "public040.belief.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Débat public de plusieurs cultes sur le Bourdon {atPlace} le {date}, à {time}.",
+        "after": "Débat public de plusieurs cultes sur le Bourdon {atPlace} le {date}, à {time}."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A public discussion of the Hum by rival cults is scheduled for {date}, {time}, at {atPlace}.",
+        "after": "A public discussion of the Hum by rival cults is scheduled for {date}, {time}, at {atPlace}."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "La Gaceta anuncia un debate público entre cultos rivales acerca del significado del Zumbido, el {date} a las {time}, en {atPlace}.",
+        "after": "La Gaceta anuncia un debate público entre cultos rivales acerca del significado del Zumbido, el {date} a las {time}, en {atPlace}."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A Hírlap nyilvános vitát hirdet a Zúgás jelentéséről az egymással vitázó vallási közösségek között itt: {atPlace}, ekkor {date}, {time}.",
+        "after": "Nyilvános vita a Zúgás jelentéséről, rivális kultuszok részvételével. Helyszín: {atPlace}. Időpont: {date}, {time}."
+      }
+    },
+    "public040.belief.result.join_success": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Pendant quelques minutes, les prédicateurs se laissent finir leurs phrases. C’est déjà beaucoup. Sur le sens du Bourdon, personne ne cède d’un pouce.",
+        "after": "« Attendez, laissez finir. » Vous devez le répéter deux fois. Les prédicateurs s’écoutent enfin jusqu’au bout d’une phrase, puis l’un reprend : « Ça ne prouve toujours rien. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "For a few minutes, the preachers let each other finish their sentences. That's already something. On the meaning of the Hum, nobody gives an inch.",
+        "after": "“Wait. Let them finish.” You have to say it twice. At last, the preachers hear a whole sentence out. Then one of them says, “That still proves nothing.”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Durante unos minutos, los predicadores se dejan terminar las frases. Ya es mucho. Sobre el sentido del Zumbido, nadie cede ni un palmo.",
+        "after": "«Espera, deja que termine.» Tienes que repetirlo dos veces. Por fin los predicadores escuchan una frase hasta el final. Entonces uno dice: «Eso sigue sin demostrar nada»."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Néhány percig a prédikátorok hagyják, hogy a másik befejezze a mondatát. Ez is valami. A Zúgás értelméről viszont senki sem enged egy jottányit sem.",
+        "after": "„Várjatok, hadd fejezze be.” Kétszer is el kell mondanod. A prédikátorok végre végighallgatnak egy egész mondatot. Aztán egyikük megszólal: „Ez még mindig nem bizonyít semmit.”"
+      }
+    },
+    "public040.belief.result.left": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous quittez l’Assemblée sans savoir quelle interprétation l’emportera.",
+        "after": "Vous passez la porte. Derrière vous, quelqu’un recommence : « Ce que j’essaie de dire… »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You leave the House without knowing which interpretation will prevail.",
+        "after": "You step through the door. Behind you, someone starts again: “What I’m trying to say…”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Abandonas la Asamblea sin saber qué interpretación prevalecerá.",
+        "after": "Cruzas la puerta. A tu espalda alguien vuelve a empezar: «Lo que intento decir…»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Elhagyod a gyűlést anélkül, hogy tudnád, melyik értelmezés győz.",
+        "after": "Kilépsz az ajtón. Mögötted valaki megint belekezd: „Én csak azt próbálom mondani…”"
+      }
+    },
+    "public040.belief.result.oppose_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Le prédicateur vous écoute jusqu’au bout, sourit, puis reprend exactement là où il s’était arrêté. Dans la salle, on doute toujours autant.",
+        "after": "Le prédicateur vous écoute jusqu’au bout, sourit, puis reprend exactement là où il s’était arrêté. Dans la salle, on doute toujours autant."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "The preacher hears you out, smiles, then picks up exactly where he left off. Around the room, the doubt hasn't budged.",
+        "after": "The preacher hears you out, smiles, then picks up exactly where they left off. Around the room, the doubt hasn’t budged."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "El predicador te escucha hasta el final, sonríe y retoma exactamente donde lo había dejado. En la sala, las dudas siguen igual.",
+        "after": "El predicador te escucha hasta el final, sonríe y retoma exactamente donde lo había dejado. En la sala, las dudas siguen igual."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A prédikátor végighallgat, elmosolyodik, aztán pontosan ott folytatja, ahol abbahagyta. A teremben ugyanúgy kételkednek, mint eddig.",
+        "after": "A prédikátor végighallgat, elmosolyodik, aztán pontosan ott folytatja, ahol abbahagyta. A teremben ugyanúgy kételkednek, mint eddig."
+      }
+    },
+    "public040.belief.result.oppose_success": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Sous vos questions, un prédicateur finit par concéder un « peut-être ». Ses rivaux y voient aussitôt une dérobade.",
+        "after": "Sous vos questions, un prédicateur finit par concéder un « peut-être ». Ses rivaux y voient aussitôt une dérobade."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Under your questions, a preacher finally concedes a \"maybe\". His rivals immediately call it a dodge.",
+        "after": "Under your questions, a preacher finally concedes a “maybe”. The other preachers immediately call it a dodge."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Ante tus preguntas, un predicador acaba concediendo un «quizá». Sus rivales lo toman enseguida por una evasiva.",
+        "after": "Ante tus preguntas, un predicador acaba concediendo un «quizá». Sus rivales lo toman enseguida por una evasiva."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A kérdéseid hatására egy prédikátor végül kimond egy „talán”-t. Riválisai azonnal kibúvónak nevezik.",
+        "after": "A kérdéseid hatására egy prédikátor végül azt mondja: „Talán.” A többiek azonnal kibúvónak nevezik."
+      }
+    },
+    "public040.belief.result.witnessed": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "On sort de la salle avec plus de réponses qu’en entrant, et aucune ne s’accorde avec les autres. Sur le seuil, quelqu’un demande à voix basse : « Et si personne ne savait ? »",
+        "after": "Au bout d’un moment, vous gagnez la porte. Sur le seuil, une voix vous retient : « Vous avez compris, vous ? » Derrière, les autres discutent encore."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "People leave the hall with more answers than they came in with, and none of them agree. On the threshold, someone asks under their breath, \"What if nobody knows?\"",
+        "after": "After a while, you make for the door. A voice stops you on the threshold: “Did you understand any of that?” Behind you, the others are still arguing."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "La gente sale de la sala con más respuestas que al entrar, y ninguna encaja con las demás. En el umbral, alguien pregunta en voz baja: «¿Y si nadie lo sabe?»",
+        "after": "Al cabo de un rato te diriges a la puerta. En el umbral, una voz te detiene: «¿Tú has entendido algo?». Detrás, los demás siguen discutiendo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Az emberek több válasszal jönnek ki a teremből, mint amennyivel bementek, és egyik sem egyezik a másikkal. A küszöbön valaki halkan megkérdezi: „És ha senki sem tudja?”",
+        "after": "Egy idő után az ajtó felé indulsz. A küszöbön valaki utánad szól: „Te értettél ebből valamit?” Mögötted a többiek még vitatkoznak."
+      }
+    },
+    "public040.belief.scene": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Des fidèles de « {humCult} », d'autres de « {ashCult} » et de cultes plus discrets se serrent sur les bancs pour entendre le débat. Parmi les {count} présents, certains approuvent d'un signe de tête, d'autres lèvent les yeux au ciel. Un prédicateur s'arrête net quand une voix lui demande ce qu'il ferait si le Bourdon ne revenait pas. Personne n'a de preuve, et la salle attend quand même sa réponse.",
+        "after": "Sur les bancs se serrent des fidèles de « {humCult} » et de « {ashCult} ». Parmi les {count} personnes présentes, certaines acquiescent, d’autres lèvent les yeux au ciel. « Et si le Bourdon s’arrêtait un jour pour de bon ? » lance une voix au fond. Le prédicateur reste un instant la bouche ouverte. « Laissez-moi finir. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Followers of the {humCult}, of the {ashCult} and of quieter faiths squeeze onto the benches to hear the debate. Among the {count} present, some nod and others roll their eyes. A preacher stops dead when a voice asks what they'd do if the Hum never came back. Nobody has proof, and the room waits for the answer anyway.",
+        "after": "Followers of the {humCult} and the {ashCult} crowd onto the benches. Among the {count} people present, some nod; others roll their eyes. “What if the Hum stopped for good one day?” someone calls from the back. The preacher’s mouth hangs open for a moment. “Let me finish.”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Fieles de los {humCult}, de los {ashCult} y de cultos más discretos se apretujan en los bancos para escuchar el debate. Entre los {count} presentes, algunos asienten y otros ponen los ojos en blanco. Un predicador se calla en seco cuando una voz le pregunta qué haría si el Zumbido no volviera. Nadie tiene pruebas, y aun así la sala espera su respuesta.",
+        "after": "Los fieles de los {humCult} y de los {ashCult} se apretujan en los bancos. Entre las {count} personas presentes, algunas asienten y otras ponen los ojos en blanco. «¿Y si un día el Zumbido se apagara para siempre?», pregunta alguien al fondo. El predicador se queda un momento con la boca abierta. «Dejadme terminar.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A „{humCult}” és a „{ashCult}” hívei, meg néhány csendesebb vallás követői szorongnak a padokon, hogy hallják a vitát. A {count} jelenlévő közül egyesek bólogatnak, mások a szemüket forgatják. Egy prédikátor megakad, amikor valaki megkérdezi, mit tenne, ha a Zúgás nem térne vissza. Senkinek sincs bizonyítéka, a terem mégis a válaszát várja.",
+        "after": "{humCult} hívei és {ashCult} követői szoronganak a padokon. Az összegyűlt {count} ember közül néhányan bólogatnak, mások a szemüket forgatják. „És ha a Zúgás egyszer végleg elhallgatna?” – kiáltja valaki hátulról. A prédikátor egy pillanatig tátott szájjal áll. „Hadd mondjam végig.”"
+      }
+    },
+    "public040.fauna.scene": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Un Voilard gris de cendre s'est agrippé à une poutre ; sa membrane reste serrée contre son corps. Parmi les {count} curieux, quelqu'un suggère une cage, un autre lui dit de laisser l'animal tranquille. Un bruit trop fort fait lever toutes les têtes, y compris celle de la bête. Nul ne sait encore ce qu'elle fera.",
+        "after": "Un Voilard gris de cendre s’agrippe à une poutre, sa membrane serrée contre le corps. Parmi les {count} curieux, quelqu’un demande : « On a une cage ? » Une voix répond : « Pourquoi faire ? Laisse-le là. » Le Voilard tourne la tête vers eux sans desserrer sa prise."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "An ash-grey Voilard clings to a beam, its gliding membrane folded tight. Among the {count} onlookers, someone suggests a cage; someone else tells them to leave it alone. A sharp noise makes every head turn, including the animal's. Nobody knows what it will do next.",
+        "after": "An ash-grey Voilard clings to a beam, its gliding membrane folded against its body. Among the {count} onlookers, someone asks, “Have we got a cage?” Another voice answers, “What for? Leave it there.” The Voilard turns its head towards them without loosening its grip."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Un Voilard gris ceniza se agarra a una viga con la membrana plegada. Entre los {count} curiosos, alguien propone atraparlo; otro pide que lo dejen en paz. Un ruido seco hace que todos vuelvan la cabeza, incluido el animal. Nadie sabe qué hará.",
+        "after": "Un Voilard gris ceniza se agarra a una viga, con la membrana pegada al cuerpo. Entre los {count} curiosos, alguien pregunta: «¿Tenemos una jaula?». Otra voz responde: «¿Para qué? Déjalo ahí». El Voilard vuelve la cabeza hacia ellos sin soltar la viga."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Egy hamuszürke Voilard kapaszkodik a gerendába, siklóhártyáját összehajtva. A {count} szemlélő közül valaki ketrecet javasol, más azt kéri, hagyják békén. Egy csattanásra mindenki odafordul, az állat is. Senki sem tudja, mit fog tenni.",
+        "after": "Egy hamuszürke Voilard kapaszkodik a gerendába, siklóhártyáját a testéhez szorítva. Az összegyűlt {count} bámészkodó közül valaki megkérdezi: „Van ketrecünk?” Egy másik hang felel: „Minek? Hagyd ott.” A Voilard feléjük fordítja a fejét, de nem engedi el a gerendát."
+      }
+    },
+    "public040.humSilence.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Pendant un court moment, le Bourdon a cessé dans le Bastion. Prêtres et ouvriers ne s’accordent pas sur sa signification.",
+        "after": "Le Bourdon s’est tu dans le Bastion. Les explications circulent déjà parmi les prêtres et les ouvriers ; aucune n’est confirmée."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "For a short time the Hum stopped throughout the Bastion. Priests and workers disagree about what it means.",
+        "after": "The Hum has fallen silent throughout the Bastion. Priests and workers are already offering explanations; none has been confirmed."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Durante un breve periodo, el Zumbido cesó en todo el Bastión. Sacerdotes y trabajadores discrepan sobre su significado.",
+        "after": "El Zumbido ha enmudecido en todo el Bastión. Sacerdotes y trabajadores ya ofrecen explicaciones; ninguna está confirmada."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A Zúgás rövid időre megszűnt az egész Bástyában. Papok és munkások nem értenek egyet a jelentésében.",
+        "after": "A Zúgás elhallgatott az egész Bástyában. Papok és munkások máris magyarázatokat keresnek; egyelőre egyikre sincs bizonyíték."
+      }
+    },
+    "public040.humSilence.result.join_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous parlez doucement ; autour de vous, on parle de plus en plus fort. La peur va plus vite que vos mots.",
+        "after": "« Respirez. Attendez… » Vous devez reprendre plus fort. Une question en couvre une autre ; personne n’écoute assez longtemps pour entendre votre réponse."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You speak softly; around you, voices keep getting louder. The fear moves faster than your words.",
+        "after": "“Breathe. Wait…” You have to raise your voice and try again. One question drowns out the next; nobody listens long enough to hear your answer."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Hablas con calma; a tu alrededor, las voces suben cada vez más. El miedo corre más que tus palabras.",
+        "after": "«Respirad. Esperad…» Tienes que alzar la voz y repetirlo. Una pregunta tapa la siguiente; nadie escucha el tiempo suficiente para oír tu respuesta."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Halkan beszélsz; körülötted egyre hangosabbak a hangok. A félelem gyorsabb a szavaidnál.",
+        "after": "„Vegyetek levegőt. Várjatok…” Hangosabban kell megismételned. Az egyik kérdés elnyomja a másikat; senki sem marad csendben elég sokáig ahhoz, hogy meghallja a válaszodat."
+      }
+    },
+    "public040.humSilence.result.left": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Vous vous éloignez. Vos pas sonnent bizarrement, sans le Bourdon dessous.",
+        "after": "Vous vous éloignez. Vos pas sonnent bizarrement, sans le Bourdon dessous."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "You walk away. Your footsteps sound strange without the Hum beneath them.",
+        "after": "You walk away. Your footsteps sound strange without the Hum beneath them."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Te alejas. Tus pasos suenan raros sin el Zumbido debajo.",
+        "after": "Te alejas. Tus pasos suenan raros sin el Zumbido debajo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Elsétálsz. A lépteid furcsán kopognak, hogy nincs alattuk a Zúgás.",
+        "after": "Elsétálsz. Furcsán kopognak a lépteid a Zúgás nélkül."
+      }
+    },
+    "public040.humSilence.result.oppose_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "« T’en sais rien non plus ! » On vous tourne le dos. Chacun garde l’explication qui lui fait le moins peur, ou le plus.",
+        "after": "« T’en sais rien non plus ! » La personne qui vous écoutait vous tourne le dos. Vous essayez de reprendre, mais elle demande déjà au prédicateur ce qu’il faut faire."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "\"You don't know either!\" People turn their backs on you. Everyone keeps the explanation that scares them least, or most.",
+        "after": "“You don’t know either!” The person who was listening turns away. You try to speak again, but they’re already asking the preacher what they should do."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "«¡Tú tampoco sabes nada!» Te dan la espalda. Cada cual se queda con la explicación que menos miedo le da, o la que más.",
+        "after": "«¡Tú tampoco sabes nada!» La persona que te escuchaba te da la espalda. Intentas volver a hablar, pero ya le está preguntando al predicador qué debe hacer."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "„Te sem tudsz semmit!” Hátat fordítanak neked. Mindenki azt a magyarázatot tartja meg, amelyiktől a legkevésbé fél, vagy a legjobban.",
+        "after": "„Te sem tudsz semmit!” Aki eddig hallgatott rád, hátat fordít. Újra megszólalnál, de már a prédikátort kérdezi, mit kellene tennie."
+      }
+    },
+    "public040.humSilence.result.oppose_success": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "« C’est le Bourdon qui vous l’a dit, peut-être ? » Le prédicateur bafouille, et la moitié de la place l’a vu. On n’en sait pas plus pour autant.",
+        "after": "« C’est le Bourdon qui vous l’a dit, peut-être ? » Le prédicateur ouvre la bouche, la referme. À côté de vous, quelqu’un insiste : « Oui. Comment vous le savez ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "\"Did the Hum tell you that itself?\" The preacher stammers, and half the square sees it. Nobody knows any more for it.",
+        "after": "“Did the Hum tell you that itself?” The preacher opens their mouth, then closes it. Beside you, someone presses the point: “Yes. How do you know?”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "«¿Se lo ha dicho el Zumbido en persona?» El predicador balbucea, y media plaza lo ve. No por eso se sabe más.",
+        "after": "«¿Se lo ha dicho el Zumbido en persona?» El predicador abre la boca y la vuelve a cerrar. A tu lado, alguien insiste: «Eso. ¿Cómo lo sabe?»."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "„Talán maga a Zúgás mondta meg önnek?” A prédikátor dadogni kezd, és a fél tér látja. Attól persze senki sem tud többet.",
+        "after": "„Talán maga a Zúgás mondta meg önnek?” A prédikátor kinyitja a száját, aztán becsukja. Melletted valaki ráerősít: „Igen. Honnan tudja?”"
+      }
+    },
+    "public040.humSilence.result.witnessed": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "La vibration revient sous les semelles, faible d’abord, puis comme avant. Des gens rient trop fort. Les prédicateurs, eux, ont déjà chacun leur explication.",
+        "after": "Vous restez à écouter. Un raclement de semelle vous fait relever la tête, puis une porte claque. Chaque bruit attire les regards. Autour de vous, on essaie de parler d’autre chose ; la même question revient pourtant : « Vous avez senti quelque chose ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "The vibration returns under people's soles, faint at first, then as before. Some laugh too loudly. The preachers each already have their explanation.",
+        "after": "You stay and listen. A scraping shoe makes you look up, then a door slams. Every sound turns heads. People try to talk about something else, but the same question keeps returning: “Did you feel anything?”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "La vibración vuelve bajo las suelas, débil al principio y luego como siempre. Hay quien se ríe demasiado fuerte. Los predicadores ya tienen cada uno su explicación.",
+        "after": "Te quedas a escuchar. El roce de una suela te hace levantar la cabeza; luego se oye un portazo. Cada ruido atrae las miradas. A tu alrededor intentan hablar de otra cosa, pero siempre vuelve la misma pregunta: «¿Habéis sentido algo?»."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A rezgés visszatér a talpak alatt, előbb halkan, aztán a régi módon. Néhányan túl hangosan nevetnek. A prédikátoroknak már mind megvan a maguk magyarázata.",
+        "after": "Ott maradsz és figyelsz. Egy cipőtalp súrlódására felkapod a fejed, aztán becsapódik egy ajtó. Minden zajra odafordulnak az emberek. Próbálnak másról beszélni, de újra meg újra ugyanaz a kérdés hangzik el: „Éreztetek valamit?”"
+      }
+    },
+    "public040.humSilence.scene": {
+      "fr": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Sous vos pieds, plus rien. La place n'a pas cessé de vivre, pourtant les paroles paraissent soudain trop fortes. Des fidèles du culte « {humCult} » murmurent qu'il s'agit d'un signe ; d'autres, du culte « {ashCult} », parlent d'une épreuve. Quelqu'un lâche un rire nerveux, puis se tait. Personne ne peut dire pourquoi le Bourdon s'est interrompu, ni quand il reprendra.",
+        "after": "Sous vos pieds, plus rien. Autour de vous, les gestes continuent, mais les paroles paraissent soudain trop fortes. Des fidèles du culte « {humCult} » murmurent qu’il s’agit d’un signe ; d’autres, du culte « {ashCult} », parlent d’une épreuve. Quelqu’un lâche un rire nerveux, puis se tait. « Ça va reprendre, non ? » Personne ne répond."
+      },
+      "en": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Nothing beneath your feet. The square hasn't stopped moving, yet every spoken word suddenly seems too loud. People of the {humCult} whisper of a sign; followers of the {ashCult} call it a trial. Someone gives a nervous laugh, then falls quiet. No one knows why the Hum stopped, or when it will return.",
+        "after": "Nothing beneath your feet. People around you carry on moving, but every word suddenly seems too loud. Followers of the {humCult} whisper of a sign; those of the {ashCult} call it a trial. Someone gives a nervous laugh, then falls quiet. “It’ll come back, won’t it?” Nobody answers."
+      },
+      "es": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "Bajo tus pies, nada. La plaza sigue viva, pero de pronto cada palabra suena demasiado fuerte. Seguidores del culto «{humCult}» murmuran que es una señal; los del culto «{ashCult}» hablan de una prueba. Alguien suelta una risa nerviosa y luego calla. Nadie sabe por qué se detuvo el Zumbido ni cuándo volverá.",
+        "after": "Bajo tus pies, nada. A tu alrededor la gente sigue moviéndose, pero de pronto cada palabra suena demasiado fuerte. Los fieles del culto «{humCult}» murmuran que es una señal; los del culto «{ashCult}» hablan de una prueba. Alguien suelta una risa nerviosa y luego calla. «Volverá, ¿no?» Nadie responde."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/43-public-community-copy-040.js",
+        "before": "A talpad alatt semmi. A tér nem állt meg, mégis minden szó túl hangosnak tűnik. A „{humCult}” hívei jelet emlegetnek, a „{ashCult}” követői próbatételt. Valaki idegesen felnevet, aztán elhallgat. Senki sem tudja, miért szűnt meg a Zúgás, és mikor tér vissza.",
+        "after": "A talpad alatt semmi. Körülötted tovább jönnek-mennek az emberek, de hirtelen minden szó túl hangosnak tűnik. {humCult} hívei jelet emlegetnek, {ashCult} követői próbatételt. Valaki idegesen felnevet, aztán elhallgat. „Ugye visszatér?” Senki sem válaszol."
+      }
+    },
+    "public041.belief.decision.distant": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« On évite le sujet maintenant. Je ne veux pas perdre {other} pour une histoire qu'aucun de nous ne peut prouver. »",
+        "after": "« On évite le sujet maintenant. Je ne veux pas perdre {other} pour une histoire qu'aucun de nous ne peut prouver. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"We avoid it now. I don't want to lose {other} over something neither of us can prove.\"",
+        "after": "\"We avoid it now. I don't want to lose {other} over something neither of us can prove.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«Ahora evitamos el tema. No quiero perder a {other} por algo que ninguno puede demostrar.»",
+        "after": "«Ahora evitamos el tema. No quiero perder a {other} por algo que no podemos demostrar.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„Most kerüljük ezt a témát. Nem akarom elveszíteni {other} társaságát olyasmi miatt, amit egyikünk sem tud bizonyítani.”",
+        "after": "„Most inkább kerüljük a témát. {other} fontos nekem. Nem akarom, hogy olyasmin vesszünk össze, amit egyikünk sem tud bizonyítani.”"
+      }
+    },
+    "public041.belief.decision.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "Depuis le prêche du {date}, des voisins de cultes différents ont commencé à se parler. D'autres, du même culte, ont arrêté.",
+        "after": "Depuis le débat du {date}, des voisins ont repris la discussion entre eux. D’autres évitent désormais le sujet."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "Since the sermon of {date}, some neighbours of different faiths have started talking to each other. Others, of the same faith, have stopped.",
+        "after": "Since the debate on {date}, some neighbours have carried on the discussion between themselves. Others now avoid the subject."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "Desde el sermón del {date}, algunos vecinos de cultos distintos han empezado a hablarse. Otros, del mismo culto, han dejado de hacerlo.",
+        "after": "Desde el debate del {date}, algunos vecinos han seguido hablando entre ellos. Otros prefieren evitar el tema."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A {date} napján elhangzott prédikáció óta néhány különböző hitű szomszéd szóba állt egymással. Mások, ugyanabból a gyülekezetből, elhallgattak.",
+        "after": "A {date} napján tartott vita óta néhány szomszéd egymás között folytatja a beszélgetést. Mások inkább kerülik a témát."
+      }
+    },
+    "public041.belief.followup.closer": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« {other} et moi n'avons pas la même foi. Pourtant, après le prêche, on a réussi à parler sans se couper la parole. Je n'aurais pas parié là-dessus. »",
+        "after": "« Avec {other}, on n’est pas d’accord sur grand-chose. Mais après ce débat, on a réussi à finir nos phrases sans se couper. Je n’aurais pas parié là-dessus. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"{other} and I don't share a faith. After that sermon, though, we managed to talk without interrupting. I wouldn't have bet on it.\"",
+        "after": "“{other} and I don’t agree on much. After that debate, though, we managed to finish our sentences without interrupting each other. I wouldn’t have bet on it.”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«{other} y yo no tenemos la misma fe. Y aun así, después del sermón, hablamos sin interrumpirnos. No lo habría apostado.»",
+        "after": "«{other} y yo no estamos de acuerdo en casi nada. Pero después de aquel debate conseguimos terminar las frases sin interrumpirnos. No habría apostado por ello.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„{other} és én nem ugyanabban hiszünk. A prédikáció után mégis tudtunk úgy beszélni, hogy nem vágtunk egymás szavába. Erre nem fogadtam volna.”",
+        "after": "„{other} és én kevés dologban értünk egyet. A vita után mégis tudtunk úgy beszélgetni, hogy nem vágtunk egymás szavába. Erre nem fogadtam volna.”"
+      }
+    },
+    "public041.belief.followup.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "Le prêche du {date} alimente encore les discussions, jusque dans les cuisines.",
+        "after": "Le débat du {date} alimente encore les discussions, jusque dans les cuisines."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "The sermon of {date} is still fuelling discussion, right down to people's kitchens.",
+        "after": "People are still discussing the debate of {date}, even in their kitchens."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "El sermón del {date} sigue alimentando discusiones, hasta en las cocinas.",
+        "after": "El debate del {date} sigue dando que hablar, hasta en las cocinas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A {date} napján elhangzott prédikáció még mindig vitákat szít, a konyhákban is.",
+        "after": "A {date} napján tartott vitáról még mindig beszélnek, a konyhákban is."
+      }
+    },
+    "public041.humSilence.followup.closer": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "« {other} dit avoir eu peur quand le Bourdon s'est tu. J'avais surtout l'impression de mieux respirer. Et pourtant, à son retour, on était tous les deux soulagés. »",
+        "after": "« {other} dit avoir eu peur quand le Bourdon s’est tu. J’avais surtout l’impression de mieux respirer. Et pourtant, quand il est revenu, on a poussé le même soupir de soulagement. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "\"{other} says the silence frightened them. I mostly felt I could breathe. And yet we were both relieved when the Hum returned.\"",
+        "after": "\"{other} says the silence frightened them. I mostly felt I could breathe. And yet we were both relieved when the Hum returned.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "«{other} dice que el silencio le dio miedo. A mí me pareció que respiraba mejor. Y, sin embargo, los dos nos alegramos cuando volvió el Zumbido.»",
+        "after": "«{other} dice que el silencio le dio miedo. A mí me pareció que respiraba mejor. Y, sin embargo, cuando volvió el Zumbido suspiramos de alivio a la vez.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "„{other} azt mondta, megijedt a csendtől. Nekem először inkább könnyebb volt lélegezni. Mégis mindketten megkönnyebbültünk, amikor visszatért a Zúgás.”",
+        "after": "„{other} azt mondta, megijedt a csendtől. Nekem először inkább könnyebb volt lélegezni. Mégis mindketten megkönnyebbültünk, amikor visszatért a Zúgás.”"
+      }
+    },
+    "public041.humSilence.followup.gazette": {
+      "fr": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-fr-041.js",
+        "before": "Le silence du Bourdon du {date} reste sur toutes les lèvres. Personne ne s'accorde sur ce qu'il faut en penser.",
+        "after": "On reparle encore du silence du Bourdon du {date}. Les récits se ressemblent ; les explications se contredisent."
+      },
+      "en": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-en-041.js",
+        "before": "The Hum's silence on {date} is still on everyone's lips. No one agrees on what to make of it.",
+        "after": "People are still talking about the Hum’s silence on {date}. The accounts sound familiar; the explanations contradict each other."
+      },
+      "es": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-es-041.js",
+        "before": "El silencio del Zumbido del {date} sigue en boca de todos. Nadie se pone de acuerdo sobre qué pensar.",
+        "after": "Se sigue hablando del silencio del Zumbido del {date}. Los relatos se parecen; las explicaciones se contradicen."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-public-afterlife-copy-hu-041.js",
+        "before": "A Zúgás {date} napján beállt csendje továbbra is mindenki száján van. Senki sem tud megegyezni, mit gondoljon róla.",
+        "after": "Még mindig a Zúgás {date} napján beállt csendjéről beszélnek. A beszámolók hasonlóak, a magyarázatok viszont ellentmondanak egymásnak."
+      }
+    }
+  }
+}

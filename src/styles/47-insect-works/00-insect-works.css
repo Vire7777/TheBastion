@@ -1,0 +1,59 @@
+.insect-pit-arena {
+    padding: 1rem;
+    border: 1px solid rgba(143, 112, 73, 0.5);
+    background: linear-gradient(180deg, rgba(36, 31, 24, 0.94), rgba(20, 18, 15, 0.96));
+}
+
+.insect-pit-arena > h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.insect-fighter-grid,
+.insect-betting-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.insect-fighter-card {
+    padding: 1rem;
+    border: 1px solid rgba(196, 166, 118, 0.35);
+    background: rgba(0, 0, 0, 0.22);
+    text-align: center;
+}
+
+.insect-fighter-card h3 {
+    margin: 0 0 0.35rem;
+}
+
+.insect-fighter-card p {
+    margin: 0 0 0.6rem;
+    opacity: 0.8;
+}
+
+.insect-rigging-warning {
+    border-left-color: #9b693f;
+    background: rgba(92, 54, 30, 0.22);
+}
+
+.insect-betting-grid {
+    margin-top: 1rem;
+}
+
+.insect-betting-grid section {
+    padding: 0.8rem;
+    border-top: 1px solid rgba(196, 166, 118, 0.25);
+}
+
+.insect-betting-grid h3 {
+    margin-top: 0;
+    font-size: 1rem;
+}
+
+@media (max-width: 720px) {
+    .insect-fighter-grid,
+    .insect-betting-grid {
+        grid-template-columns: 1fr;
+    }
+}

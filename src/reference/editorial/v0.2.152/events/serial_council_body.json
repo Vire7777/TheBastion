@@ -1,0 +1,132 @@
+{
+  "sequence": 60,
+  "id": "serial_council_body",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "serial.council.lead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.council.result.inspect",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.council.result.inspect_unclear",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.council.result.leave",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.council.result.read",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.annotated_confiscation_list",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 3,
+  "localized_changes": 6,
+  "notes": "Six clés relues dans les quatre langues. Ouverture, inspection réussie et lecture du sermon déjà naturelles conservées. La lecture incertaine montre concrètement la page signalée parmi les papiers, sans faire échouer l’acquisition de l’indice. Deux formulations hongroises clarifiées : comparaison des documents au départ et identité de l’écriture, et non identité des phrases, dans le carnet. Liste, accusations et association avec la Dernière Flamme conservées ; aucune identité de meurtrier ni chronologie imposée. Aucun effet ajouté.",
+  "entries": {
+    "serial.council.result.inspect_unclear": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Vous ne pouvez pas reconstruire les archives éparpillées, mais un employé vous montre la page qui l'inquiète : une liste de saisies d'eau de mycélium couverte de notes accusatrices manuscrites.",
+        "after": "Vous n’arrivez pas à remettre les feuilles dans l’ordre. Une voix vous arrête : « Regardez les notes… » On vous tend une liste de saisies d’eau de mycélium, couverte d’accusations manuscrites."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "You cannot reconstruct the scattered archive, but a clerk shows you the page that worries them: a mycelium-water confiscation list covered in condemnatory handwritten notes.",
+        "after": "You cannot put the scattered papers in order. A clerk holds out a page. \"Look at what they wrote here.\" It is a list of mycelium-water seizures, covered in handwritten accusations."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "No puedes reconstruir el archivo disperso, pero un empleado te muestra la página que les preocupa: una lista de confiscaciones de agua de micelio cubierta de notas manuscritas condenatorias.",
+        "after": "No consigues poner en orden los papeles esparcidos. Alguien del archivo te tiende una hoja: «Mira lo que han escrito aquí». Es una lista de incautaciones de agua de micelio, cubierta de acusaciones manuscritas."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A szétszóródott iratokat nem tudod összerakni, de egy hivatalnok megmutatja azt az oldalt, amely aggasztja őket: micéliumvíz-lefoglalási lista, tele elítélő, kézzel írt megjegyzésekkel.",
+        "after": "Nem sikerül rendbe szedned a szétszórt iratokat. Egy hivatalnok eléd tart egy lapot. „Nézd, mit írtak ide.” A micéliumvíz-lefoglalások listáját kézzel írt vádak borítják."
+      }
+    },
+    "serial.council.result.leave": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Vous vous éloignez. Derrière vous, les employés comparent déjà les notes manuscrites de la liste avec des affiches de la Maison des Assemblées.",
+        "after": "Vous vous éloignez. Derrière vous, les employés comparent déjà les notes manuscrites de la liste avec des affiches de la Maison des Assemblées."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "You step away. Behind you, the clerks compare the handwritten notes on the confiscation list with public notices from the House of Assemblies.",
+        "after": "You step away. Behind you, the clerks compare the handwritten notes on the confiscation list with public notices from the House of Assemblies."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Te apartas. A tu espalda, los empleados comparan las notas manuscritas de la lista de confiscaciones con avisos públicos de la Casa de Asambleas.",
+        "after": "Te apartas. A tu espalda, los empleados comparan las notas manuscritas de la lista de confiscaciones con avisos públicos de la Casa de Asambleas."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Eltávolodsz. Mögötted a hivatalnokok a lefoglalási listára írt kézzel készült megjegyzéseket a Gyűlések Háza nyilvános hirdetményeivel hasonlítják össze.",
+        "after": "Odébb lépsz. Mögötted a hivatalnokok a lefoglalási lista megjegyzéseit vetik össze a Gyűlések Háza hirdetményeivel."
+      }
+    },
+    "serial.clue.annotated_confiscation_list": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Maison du Conseil — une copie d'une liste de personnes arrêtées avec de l'eau de mycélium est couverte de notes accusatrices rédigées de la même main qu'une feuille de sermon de la Dernière Flamme.",
+        "after": "Maison du Conseil — une copie d'une liste de personnes arrêtées avec de l'eau de mycélium est couverte de notes accusatrices rédigées de la même main qu'une feuille de sermon de la Dernière Flamme."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Council House — a copied list of people caught with mycelium water is covered in condemnatory notes written in the same hand as a Last Flame sermon sheet.",
+        "after": "Council House — a copied list of people caught with mycelium water is covered in condemnatory notes written in the same hand as a Last Flame sermon sheet."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Casa del Consejo — una lista de personas sorprendidas con agua de micelio lleva notas condenatorias con la misma letra que un sermón de la Última Llama.",
+        "after": "Casa del Consejo — una lista de personas sorprendidas con agua de micelio lleva notas condenatorias con la misma letra que un sermón de la Última Llama."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Tanácsház — a micéliumvízzel elfogott emberek listáján ugyanaz a kézírású ítélkező megjegyzés szerepel, mint egy Utolsó Láng prédikációs lapon.",
+        "after": "Tanácsház — a micéliumvízzel elfogott emberek listáján vádló megjegyzések sorakoznak, ugyanazzal a kézírással, mint az Utolsó Láng egyik prédikációs lapján."
+      }
+    }
+  }
+}

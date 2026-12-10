@@ -1,0 +1,4177 @@
+{
+  "version": "0.2.156",
+  "definition": "All localized entries of the dedicated mafia, casino and insect-pit modules; FR source of all four-language sets",
+  "totals": {
+    "preserved_ui_or_concise": 451,
+    "preserved_editorial": 62,
+    "deepened_155": 46,
+    "deepened_154": 64,
+    "deepened_156": 71
+  },
+  "keys": [
+    {
+      "key": "insect078.title",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 31
+    },
+    {
+      "key": "insect078.revealed",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "preserved_editorial",
+      "chars": 185
+    },
+    {
+      "key": "insect078.unknown",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "deepened_155",
+      "chars": 302
+    },
+    {
+      "key": "insect078.observe",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 41
+    },
+    {
+      "key": "insect078.observed",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "deepened_155",
+      "chars": 301
+    },
+    {
+      "key": "insect078.unseen",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "deepened_155",
+      "chars": 229
+    },
+    {
+      "key": "insect078.debt",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 75
+    },
+    {
+      "key": "insect078.claim",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 32
+    },
+    {
+      "key": "insect078.repaid",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "deepened_155",
+      "chars": 244
+    },
+    {
+      "key": "insect078.accounts",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "preserved_editorial",
+      "chars": 103
+    },
+    {
+      "key": "insect078.audit",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 40
+    },
+    {
+      "key": "insect078.auditGood",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "deepened_155",
+      "chars": 271
+    },
+    {
+      "key": "insect078.auditBad",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "deepened_155",
+      "chars": 217
+    },
+    {
+      "key": "insect078.insolvent",
+      "source": "javascript/47-insect-works/66-insect-pit-copy-fr-078.js",
+      "status": "deepened_155",
+      "chars": 278
+    },
+    {
+      "key": "insect079.title",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "insect079.npcRuns",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 305
+    },
+    {
+      "key": "insect079.offer",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 262
+    },
+    {
+      "key": "insect079.request",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 31
+    },
+    {
+      "key": "insect079.accepted",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 312
+    },
+    {
+      "key": "insect079.refused",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 338
+    },
+    {
+      "key": "insect079.summary",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_editorial",
+      "chars": 163
+    },
+    {
+      "key": "insect079.employees",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 70
+    },
+    {
+      "key": "insect079.policy.discreet",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 10
+    },
+    {
+      "key": "insect079.policy.balanced",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 9
+    },
+    {
+      "key": "insect079.policy.spectacle",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 15
+    },
+    {
+      "key": "insect079.select.discreet",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "insect079.select.balanced",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 31
+    },
+    {
+      "key": "insect079.select.spectacle",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 37
+    },
+    {
+      "key": "insect079.policyResult",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 43
+    },
+    {
+      "key": "insect079.hire.caretaker",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 49
+    },
+    {
+      "key": "insect079.hire.guard",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 54
+    },
+    {
+      "key": "insect079.dismiss.caretaker",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 20
+    },
+    {
+      "key": "insect079.dismiss.guard",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 24
+    },
+    {
+      "key": "insect079.hired",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 241
+    },
+    {
+      "key": "insect079.dismissed",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 306
+    },
+    {
+      "key": "insect079.upgrade.benches",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 16
+    },
+    {
+      "key": "insect079.upgrade.cages",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 20
+    },
+    {
+      "key": "insect079.upgrade.curtains",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 26
+    },
+    {
+      "key": "insect079.upgrade.care",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 23
+    },
+    {
+      "key": "insect079.upgradeRow",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 70
+    },
+    {
+      "key": "insect079.improve",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 22
+    },
+    {
+      "key": "insect079.improved",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 72
+    },
+    {
+      "key": "insect079.stocks",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 30
+    },
+    {
+      "key": "insect079.deliver",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 37
+    },
+    {
+      "key": "insect079.delivered",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 58
+    },
+    {
+      "key": "insect079.order",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 40
+    },
+    {
+      "key": "insect079.ordered",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 66
+    },
+    {
+      "key": "insect079.orderItem",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 63
+    },
+    {
+      "key": "insect079.outstanding",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_editorial",
+      "chars": 96
+    },
+    {
+      "key": "insect079.fixLeft",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 63
+    },
+    {
+      "key": "insect079.fixRight",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 63
+    },
+    {
+      "key": "insect079.fixed",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 336
+    },
+    {
+      "key": "insect079.incident.brawl",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 343
+    },
+    {
+      "key": "insect079.incident.escape",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 302
+    },
+    {
+      "key": "insect079.incident.missing",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 317
+    },
+    {
+      "key": "insect079.incident.inspection",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 299
+    },
+    {
+      "key": "insect079.action.appease",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 28
+    },
+    {
+      "key": "insect079.action.compensate",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 33
+    },
+    {
+      "key": "insect079.action.discipline",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 20
+    },
+    {
+      "key": "insect079.action.ignore",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 14
+    },
+    {
+      "key": "insect079.decision",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 77
+    },
+    {
+      "key": "insect079.raidClosed",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "deepened_155",
+      "chars": 270
+    },
+    {
+      "key": "insect079.shopTitle",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 38
+    },
+    {
+      "key": "insect079.shopWallet",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_editorial",
+      "chars": 101
+    },
+    {
+      "key": "insect079.shopItem",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 53
+    },
+    {
+      "key": "insect079.buy",
+      "source": "javascript/47-insect-works/68-insect-pit-copy-fr-079.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 21
+    },
+    {
+      "key": "underworld.rank.-1",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 11
+    },
+    {
+      "key": "underworld.rank.0",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 8
+    },
+    {
+      "key": "underworld.rank.1",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 7
+    },
+    {
+      "key": "underworld.rank.2",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 9
+    },
+    {
+      "key": "underworld.rank.3",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 15
+    },
+    {
+      "key": "underworld.rank.4",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 21
+    },
+    {
+      "key": "underworld.rank.5",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 6
+    },
+    {
+      "key": "underworld.bar.heading",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 20
+    },
+    {
+      "key": "underworld.bar.unknown",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 224
+    },
+    {
+      "key": "underworld.bar.known",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_156",
+      "chars": 255
+    },
+    {
+      "key": "underworld.bar.leader",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_156",
+      "chars": 240
+    },
+    {
+      "key": "underworld.bar.exiled",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_156",
+      "chars": 233
+    },
+    {
+      "key": "underworld.bar.resigned",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_156",
+      "chars": 272
+    },
+    {
+      "key": "underworld.bar.listen",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 53
+    },
+    {
+      "key": "underworld.bar.meet",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 49
+    },
+    {
+      "key": "underworld.bar.run",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 41
+    },
+    {
+      "key": "underworld.bar.wait",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 58
+    },
+    {
+      "key": "underworld.bar.status",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 81
+    },
+    {
+      "key": "underworld.rumour.found",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 237
+    },
+    {
+      "key": "underworld.rumour.refused",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_156",
+      "chars": 214
+    },
+    {
+      "key": "underworld.contact.ask",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 45
+    },
+    {
+      "key": "underworld.contact.refused",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 200
+    },
+    {
+      "key": "underworld.contact.found",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 110
+    },
+    {
+      "key": "underworld.contact.already",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 29
+    },
+    {
+      "key": "underworld.contact.boss",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 30
+    },
+    {
+      "key": "underworld.contact.bossMeet",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 78
+    },
+    {
+      "key": "underworld.join.employed",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 94
+    },
+    {
+      "key": "underworld.join.accepted",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 264
+    },
+    {
+      "key": "underworld.mission.courier",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 53
+    },
+    {
+      "key": "underworld.mission.water",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 33
+    },
+    {
+      "key": "underworld.mission.pickpocket",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 38
+    },
+    {
+      "key": "underworld.mission.burglary",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 44
+    },
+    {
+      "key": "underworld.mission.anyBuyer",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 27
+    },
+    {
+      "key": "underworld.mission.noTarget",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 146
+    },
+    {
+      "key": "underworld.mission.accepted",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 171
+    },
+    {
+      "key": "underworld.mission.cancelled",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 120
+    },
+    {
+      "key": "underworld.mission.ready",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 97
+    },
+    {
+      "key": "underworld.mission.failed",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_156",
+      "chars": 253
+    },
+    {
+      "key": "underworld.mission.dailyLimit",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 72
+    },
+    {
+      "key": "underworld.action.unavailable",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 74
+    },
+    {
+      "key": "underworld.courier.give",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 38
+    },
+    {
+      "key": "underworld.courier.completed",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_156",
+      "chars": 225
+    },
+    {
+      "key": "underworld.courier.failed",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 180
+    },
+    {
+      "key": "underworld.burglary.action",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 51
+    },
+    {
+      "key": "underworld.burglary.success",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 106
+    },
+    {
+      "key": "underworld.burglary.failure",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 166
+    },
+    {
+      "key": "underworld.report.noMoney",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_156",
+      "chars": 259
+    },
+    {
+      "key": "underworld.report.accepted",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 194
+    },
+    {
+      "key": "underworld.promotion",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 176
+    },
+    {
+      "key": "underworld.coup.ambush",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 46
+    },
+    {
+      "key": "underworld.coup.mutiny",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 48
+    },
+    {
+      "key": "underworld.coup.ambushWin",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 209
+    },
+    {
+      "key": "underworld.coup.mutinyWin",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 227
+    },
+    {
+      "key": "underworld.coup.failed",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 211
+    },
+    {
+      "key": "underworld.meeting.title",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 27
+    },
+    {
+      "key": "underworld.meeting.leaderTitle",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 25
+    },
+    {
+      "key": "underworld.meeting.intro",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 241
+    },
+    {
+      "key": "underworld.meeting.offer",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 240
+    },
+    {
+      "key": "underworld.meeting.join",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 36
+    },
+    {
+      "key": "underworld.meeting.status",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 107
+    },
+    {
+      "key": "underworld.meeting.exiled",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 54
+    },
+    {
+      "key": "underworld.meeting.resigned",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 116
+    },
+    {
+      "key": "underworld.meeting.leader",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 192
+    },
+    {
+      "key": "underworld.meeting.current",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 115
+    },
+    {
+      "key": "underworld.meeting.reportReady",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 65
+    },
+    {
+      "key": "underworld.meeting.report",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "underworld.meeting.cancel",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 27
+    },
+    {
+      "key": "underworld.meeting.choose",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "deepened_154",
+      "chars": 241
+    },
+    {
+      "key": "underworld.meeting.deputy",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 150
+    },
+    {
+      "key": "underworld.meeting.progress",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 145
+    },
+    {
+      "key": "underworld.meeting.progressNoCrime",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 152
+    },
+    {
+      "key": "underworld.meeting.promote",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 22
+    },
+    {
+      "key": "underworld.career.summary",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 159
+    },
+    {
+      "key": "underworld102.audience.title",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 21
+    },
+    {
+      "key": "underworld102.audience.description",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 289
+    },
+    {
+      "key": "underworld.task.title",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 44
+    },
+    {
+      "key": "underworld.task.description",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 198
+    },
+    {
+      "key": "underworld089.contract.noFunds",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 86
+    },
+    {
+      "key": "underworld089.courier.noFunds",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 86
+    },
+    {
+      "key": "underworld089.unknownPerson",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 12
+    },
+    {
+      "key": "upper.access.underworld074",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 24
+    },
+    {
+      "key": "everyday.gambling.result.leave",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 304
+    },
+    {
+      "key": "people.mark.dealer092",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "people.mark.fence092",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 44
+    },
+    {
+      "key": "people.mark.escort092",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 57
+    },
+    {
+      "key": "underworld092.escort.ask",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 53
+    },
+    {
+      "key": "underworld092.escort.unavailable",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 54
+    },
+    {
+      "key": "underworld092.escort.cautious",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 80
+    },
+    {
+      "key": "underworld092.escort.boss",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 69
+    },
+    {
+      "key": "underworld092.escort.contact",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 63
+    },
+    {
+      "key": "underworld092.escort.noLead",
+      "source": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "status": "preserved_editorial",
+      "chars": 100
+    },
+    {
+      "key": "underworld.mission.levy",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 52
+    },
+    {
+      "key": "underworld.mission.protection",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 54
+    },
+    {
+      "key": "underworld.mission.escortLevy",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 66
+    },
+    {
+      "key": "underworld.mission.hit",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 44
+    },
+    {
+      "key": "underworld070.meeting.more",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_editorial",
+      "chars": 136
+    },
+    {
+      "key": "underworld070.mission.details",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "deepened_154",
+      "chars": 269
+    },
+    {
+      "key": "underworld070.mission.hitDetails",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "deepened_156",
+      "chars": 290
+    },
+    {
+      "key": "underworld070.choice.cover",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 49
+    },
+    {
+      "key": "underworld070.choice.press",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 48
+    },
+    {
+      "key": "underworld070.choice.postpone",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 41
+    },
+    {
+      "key": "underworld070.choice.report",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "underworld070.choice.kill",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 41
+    },
+    {
+      "key": "underworld070.choice.spare",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 30
+    },
+    {
+      "key": "underworld070.unavailable",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 76
+    },
+    {
+      "key": "underworld070.cannotCover",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 58
+    },
+    {
+      "key": "underworld070.postponed",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "deepened_154",
+      "chars": 187
+    },
+    {
+      "key": "underworld070.coveredPromise",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_editorial",
+      "chars": 131
+    },
+    {
+      "key": "underworld070.reported",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_editorial",
+      "chars": 151
+    },
+    {
+      "key": "underworld070.resisted",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "deepened_156",
+      "chars": 254
+    },
+    {
+      "key": "underworld070.pressed",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "deepened_154",
+      "chars": 205
+    },
+    {
+      "key": "underworld070.empty",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "deepened_154",
+      "chars": 218
+    },
+    {
+      "key": "underworld070.spared",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "deepened_156",
+      "chars": 246
+    },
+    {
+      "key": "underworld070.hitFailed",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "deepened_156",
+      "chars": 199
+    },
+    {
+      "key": "underworld070.hitDone",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "deepened_156",
+      "chars": 215
+    },
+    {
+      "key": "underworld070.reportNoPay",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "deepened_154",
+      "chars": 247
+    },
+    {
+      "key": "underworld070.hitPaid",
+      "source": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "status": "preserved_editorial",
+      "chars": 89
+    },
+    {
+      "key": "underworld071.member.mark",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 24
+    },
+    {
+      "key": "underworld071.contact.askBar",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 43
+    },
+    {
+      "key": "underworld071.contact.ask",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "underworld071.contact.notHere",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 67
+    },
+    {
+      "key": "underworld071.contact.refused",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_155",
+      "chars": 223
+    },
+    {
+      "key": "underworld071.contact.revealed",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_156",
+      "chars": 202
+    },
+    {
+      "key": "underworld071.contact.already",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 47
+    },
+    {
+      "key": "underworld071.contact.success",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 62
+    },
+    {
+      "key": "underworld071.contact.tryAgain",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 59
+    },
+    {
+      "key": "underworld071.gossip.ask",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 64
+    },
+    {
+      "key": "underworld071.gossip.found",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_155",
+      "chars": 301
+    },
+    {
+      "key": "underworld071.gossip.missed",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_156",
+      "chars": 213
+    },
+    {
+      "key": "underworld071.choice.inquire",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 50
+    },
+    {
+      "key": "underworld071.choice.gentle",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 45
+    },
+    {
+      "key": "underworld071.choice.goods",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 60
+    },
+    {
+      "key": "underworld071.choice.labor",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 63
+    },
+    {
+      "key": "underworld071.choice.strike",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 38
+    },
+    {
+      "key": "underworld071.inquiry.unclear",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 83
+    },
+    {
+      "key": "underworld071.inquiry.hiding",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_154",
+      "chars": 212
+    },
+    {
+      "key": "underworld071.inquiry.canPay",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_154",
+      "chars": 176
+    },
+    {
+      "key": "underworld071.inquiry.short",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_156",
+      "chars": 229
+    },
+    {
+      "key": "underworld071.gentle.refused",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_154",
+      "chars": 164
+    },
+    {
+      "key": "underworld071.gentle.paid",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_155",
+      "chars": 254
+    },
+    {
+      "key": "underworld071.goods.empty",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 55
+    },
+    {
+      "key": "underworld071.goods.food",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_155",
+      "chars": 206
+    },
+    {
+      "key": "underworld071.goods.water",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_155",
+      "chars": 274
+    },
+    {
+      "key": "underworld071.labor.already",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_editorial",
+      "chars": 97
+    },
+    {
+      "key": "underworld071.labor.forced",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_154",
+      "chars": 151
+    },
+    {
+      "key": "underworld071.strike.resisted",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_156",
+      "chars": 203
+    },
+    {
+      "key": "underworld071.strike.other",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_154",
+      "chars": 171
+    },
+    {
+      "key": "underworld071.strike.beloved",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_156",
+      "chars": 257
+    },
+    {
+      "key": "underworld071.boss.grateful",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_editorial",
+      "chars": 147
+    },
+    {
+      "key": "underworld071.bar.banned",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_156",
+      "chars": 229
+    },
+    {
+      "key": "underworld071.revenge.street",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 54
+    },
+    {
+      "key": "underworld071.revenge.title",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 21
+    },
+    {
+      "key": "underworld071.revenge.intro",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_154",
+      "chars": 230
+    },
+    {
+      "key": "underworld071.revenge.pay",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 51
+    },
+    {
+      "key": "underworld071.revenge.flee",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 50
+    },
+    {
+      "key": "underworld071.revenge.fight",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 23
+    },
+    {
+      "key": "underworld071.revenge.endure",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 28
+    },
+    {
+      "key": "underworld071.revenge.paid",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_155",
+      "chars": 222
+    },
+    {
+      "key": "underworld071.revenge.maimed",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_156",
+      "chars": 242
+    },
+    {
+      "key": "underworld071.revenge.escaped",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_156",
+      "chars": 223
+    },
+    {
+      "key": "underworld071.pardon.ask",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 56
+    },
+    {
+      "key": "underworld071.pardon.tooSoon",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_155",
+      "chars": 234
+    },
+    {
+      "key": "underworld071.pardon.needMoney",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 64
+    },
+    {
+      "key": "underworld071.pardon.refused",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_154",
+      "chars": 200
+    },
+    {
+      "key": "underworld071.pardon.accepted",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_154",
+      "chars": 189
+    },
+    {
+      "key": "underworld071.track.search",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 57
+    },
+    {
+      "key": "underworld071.track.attack",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 49
+    },
+    {
+      "key": "underworld071.track.found",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 66
+    },
+    {
+      "key": "underworld071.track.outOfSight",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_editorial",
+      "chars": 115
+    },
+    {
+      "key": "underworld071.track.missed",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 65
+    },
+    {
+      "key": "underworld071.track.failed",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_156",
+      "chars": 265
+    },
+    {
+      "key": "underworld071.track.killed",
+      "source": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "status": "deepened_156",
+      "chars": 244
+    },
+    {
+      "key": "underworld072.someone",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 9
+    },
+    {
+      "key": "underworld072.notHere",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 71
+    },
+    {
+      "key": "underworld072.already",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 76
+    },
+    {
+      "key": "underworld072.learnWork",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_editorial",
+      "chars": 103
+    },
+    {
+      "key": "underworld072.ordinary",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 85
+    },
+    {
+      "key": "underworld072.anotherNight",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_editorial",
+      "chars": 109
+    },
+    {
+      "key": "underworld072.patrons.title",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 18
+    },
+    {
+      "key": "underworld072.patrons.intro",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_154",
+      "chars": 288
+    },
+    {
+      "key": "underworld072.patrons.talk",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 18
+    },
+    {
+      "key": "underworld072.work.ask",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 36
+    },
+    {
+      "key": "underworld072.work.verify",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 43
+    },
+    {
+      "key": "underworld072.work.extort",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 31
+    },
+    {
+      "key": "underworld072.scene.heading",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 29
+    },
+    {
+      "key": "underworld072.scene.fee",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_154",
+      "chars": 182
+    },
+    {
+      "key": "underworld072.scene.denial",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_156",
+      "chars": 278
+    },
+    {
+      "key": "underworld072.scene.denial2",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_156",
+      "chars": 192
+    },
+    {
+      "key": "underworld072.scene.counter",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_156",
+      "chars": 245
+    },
+    {
+      "key": "underworld072.scene.debt",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_154",
+      "chars": 264
+    },
+    {
+      "key": "underworld072.scene.debtCollect",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_156",
+      "chars": 251
+    },
+    {
+      "key": "underworld072.scene.secret",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_154",
+      "chars": 226
+    },
+    {
+      "key": "underworld072.choice.pay",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "underworld072.choice.reject",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 31
+    },
+    {
+      "key": "underworld072.choice.question",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 37
+    },
+    {
+      "key": "underworld072.choice.leave",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 30
+    },
+    {
+      "key": "underworld072.choice.where",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "underworld072.choice.challenge",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 47
+    },
+    {
+      "key": "underworld072.choice.fight",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "underworld072.choice.askProof",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 32
+    },
+    {
+      "key": "underworld072.choice.refuseDebt",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 40
+    },
+    {
+      "key": "underworld072.choice.acceptDebt",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 41
+    },
+    {
+      "key": "underworld072.choice.cancelDebt",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 34
+    },
+    {
+      "key": "underworld072.choice.keepSecret",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 51
+    },
+    {
+      "key": "underworld072.choice.betray",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 37
+    },
+    {
+      "key": "underworld072.paid",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_156",
+      "chars": 215
+    },
+    {
+      "key": "underworld072.counter",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_editorial",
+      "chars": 123
+    },
+    {
+      "key": "underworld072.fightStart",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_156",
+      "chars": 189
+    },
+    {
+      "key": "underworld072.debtProof",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_156",
+      "chars": 192
+    },
+    {
+      "key": "underworld072.debtCollect",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_editorial",
+      "chars": 104
+    },
+    {
+      "key": "underworld072.secretUnknown",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 45
+    },
+    {
+      "key": "underworld072.emptyWallet",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 72
+    },
+    {
+      "key": "underworld072.alreadyVerified",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 54
+    },
+    {
+      "key": "underworld072.verified",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_154",
+      "chars": 204
+    },
+    {
+      "key": "underworld072.extorted",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_156",
+      "chars": 294
+    },
+    {
+      "key": "underworld072.introduced",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_154",
+      "chars": 210
+    },
+    {
+      "key": "underworld072.introducedFight",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_156",
+      "chars": 288
+    },
+    {
+      "key": "underworld072.walked",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_editorial",
+      "chars": 101
+    },
+    {
+      "key": "underworld072.failedChallenge",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_156",
+      "chars": 232
+    },
+    {
+      "key": "underworld072.lostFight",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "deepened_156",
+      "chars": 232
+    },
+    {
+      "key": "underworld072.betrayed",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_editorial",
+      "chars": 117
+    },
+    {
+      "key": "underworld072.harassedInnocent",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_editorial",
+      "chars": 117
+    },
+    {
+      "key": "underworld072.unavailable",
+      "source": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 58
+    },
+    {
+      "key": "underworld073.whisperLeader",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_editorial",
+      "chars": 87
+    },
+    {
+      "key": "underworld073.askLoyalty",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 46
+    },
+    {
+      "key": "underworld073.askRumour",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 47
+    },
+    {
+      "key": "underworld073.askProof",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 40
+    },
+    {
+      "key": "underworld073.unknown",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 53
+    },
+    {
+      "key": "underworld073.tomorrow",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 67
+    },
+    {
+      "key": "underworld073.evasions",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "deepened_155",
+      "chars": 208
+    },
+    {
+      "key": "underworld073.whisperDanger",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "deepened_154",
+      "chars": 237
+    },
+    {
+      "key": "underworld073.whisperCalm",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "deepened_155",
+      "chars": 259
+    },
+    {
+      "key": "underworld073.noRumour",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 75
+    },
+    {
+      "key": "underworld073.rumourTheft",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "deepened_155",
+      "chars": 271
+    },
+    {
+      "key": "underworld073.rumourCollection",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "deepened_154",
+      "chars": 178
+    },
+    {
+      "key": "underworld073.rumourHelp",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "deepened_154",
+      "chars": 163
+    },
+    {
+      "key": "underworld073.rumourDispute",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "deepened_155",
+      "chars": 218
+    },
+    {
+      "key": "underworld073.contractRevealed",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "deepened_154",
+      "chars": 267
+    },
+    {
+      "key": "underworld073.contractUnclear",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "deepened_155",
+      "chars": 292
+    },
+    {
+      "key": "underworld073.leaderOverview",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_editorial",
+      "chars": 162
+    },
+    {
+      "key": "underworld073.memberOverview",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_editorial",
+      "chars": 124
+    },
+    {
+      "key": "underworld073.resign",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 47
+    },
+    {
+      "key": "underworld073.order.relief",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 40
+    },
+    {
+      "key": "underworld073.order.collect",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 37
+    },
+    {
+      "key": "underworld073.order.bribe",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 33
+    },
+    {
+      "key": "underworld073.order.peace",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "underworld073.order.deputy",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 21
+    },
+    {
+      "key": "underworld073.shieldActive",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_editorial",
+      "chars": 93
+    },
+    {
+      "key": "underworld073.shieldExpired",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_editorial",
+      "chars": 90
+    },
+    {
+      "key": "underworld073.askAid",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 36
+    },
+    {
+      "key": "underworld073.protectionGranted",
+      "source": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "status": "deepened_156",
+      "chars": 251
+    },
+    {
+      "key": "underworld074.bar.escort",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 72
+    },
+    {
+      "key": "underworld074.bar.brief",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 59
+    },
+    {
+      "key": "underworld074.barBriefTitle",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 28
+    },
+    {
+      "key": "underworld074.barBriefIntro",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_156",
+      "chars": 253
+    },
+    {
+      "key": "underworld074.homeTitle",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 28
+    },
+    {
+      "key": "underworld074.homeDescription",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_editorial",
+      "chars": 218
+    },
+    {
+      "key": "underworld074.homeEnter",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 43
+    },
+    {
+      "key": "underworld074.bossAway",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 58
+    },
+    {
+      "key": "underworld074.ownerTip",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_editorial",
+      "chars": 142
+    },
+    {
+      "key": "underworld074.workerTip",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_editorial",
+      "chars": 102
+    },
+    {
+      "key": "underworld074.ownerEvasive",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 79
+    },
+    {
+      "key": "underworld074.workerEvasive",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 83
+    },
+    {
+      "key": "underworld074.tipAsk",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 54
+    },
+    {
+      "key": "underworld074.tipUnavailable",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 75
+    },
+    {
+      "key": "underworld074.clubTitle",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 45
+    },
+    {
+      "key": "underworld074.clubQuiet",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 81
+    },
+    {
+      "key": "underworld074.clubUnavailable",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 51
+    },
+    {
+      "key": "underworld074.club.cheat",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_154",
+      "chars": 230
+    },
+    {
+      "key": "underworld074.club.ruin",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_154",
+      "chars": 247
+    },
+    {
+      "key": "underworld074.club.complaint",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_154",
+      "chars": 272
+    },
+    {
+      "key": "underworld074.club.missingReceipt",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_154",
+      "chars": 264
+    },
+    {
+      "key": "underworld074.choice.inspect",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 52
+    },
+    {
+      "key": "underworld074.choice.warn",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 36
+    },
+    {
+      "key": "underworld074.choice.expel",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 25
+    },
+    {
+      "key": "underworld074.choice.acceptBribe",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 32
+    },
+    {
+      "key": "underworld074.choice.help",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 39
+    },
+    {
+      "key": "underworld074.choice.refuse",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "underworld074.choice.collect",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "underworld074.choice.apologize",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 27
+    },
+    {
+      "key": "underworld074.choice.compensate",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 32
+    },
+    {
+      "key": "underworld074.choice.intimidate",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 27
+    },
+    {
+      "key": "underworld074.choice.audit",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 36
+    },
+    {
+      "key": "underworld074.choice.ignore",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 40
+    },
+    {
+      "key": "underworld074.choice.accuse",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 19
+    },
+    {
+      "key": "underworld074.clubProof",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_156",
+      "chars": 246
+    },
+    {
+      "key": "underworld074.clubNoProof",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_editorial",
+      "chars": 87
+    },
+    {
+      "key": "underworld074.clubWarn",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 83
+    },
+    {
+      "key": "underworld074.clubExpelProof",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_156",
+      "chars": 238
+    },
+    {
+      "key": "underworld074.clubExpelUnproven",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_154",
+      "chars": 217
+    },
+    {
+      "key": "underworld074.clubBribe",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_154",
+      "chars": 178
+    },
+    {
+      "key": "underworld074.clubNoMoney",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 48
+    },
+    {
+      "key": "underworld074.clubNoTreasury",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 46
+    },
+    {
+      "key": "underworld074.clubHelp",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_154",
+      "chars": 216
+    },
+    {
+      "key": "underworld074.clubCollect",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_156",
+      "chars": 232
+    },
+    {
+      "key": "underworld074.clubRefuse",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_156",
+      "chars": 247
+    },
+    {
+      "key": "underworld074.clubApologyGood",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_156",
+      "chars": 280
+    },
+    {
+      "key": "underworld074.clubApologyBad",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_156",
+      "chars": 280
+    },
+    {
+      "key": "underworld074.clubCompensated",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_156",
+      "chars": 260
+    },
+    {
+      "key": "underworld074.clubThreat",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_154",
+      "chars": 228
+    },
+    {
+      "key": "underworld074.clubAuditGood",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_154",
+      "chars": 220
+    },
+    {
+      "key": "underworld074.clubAuditBad",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 64
+    },
+    {
+      "key": "underworld074.clubIgnored",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_156",
+      "chars": 222
+    },
+    {
+      "key": "underworld074.clubAccused",
+      "source": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "status": "deepened_156",
+      "chars": 231
+    },
+    {
+      "key": "underworld075.title",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 33
+    },
+    {
+      "key": "underworld075.summary",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_editorial",
+      "chars": 178
+    },
+    {
+      "key": "underworld075.layout",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 185
+    },
+    {
+      "key": "underworld075.policy.cautious",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 8
+    },
+    {
+      "key": "underworld075.policy.balanced",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 10
+    },
+    {
+      "key": "underworld075.policy.aggressive",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 23
+    },
+    {
+      "key": "underworld075.invest.roulette",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 53
+    },
+    {
+      "key": "underworld075.invest.cards",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 45
+    },
+    {
+      "key": "underworld075.invest.bones",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 46
+    },
+    {
+      "key": "underworld075.invest.lounge",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 44
+    },
+    {
+      "key": "underworld075.invest.oversight",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 70
+    },
+    {
+      "key": "underworld075.open.roulette",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 28
+    },
+    {
+      "key": "underworld075.close.roulette",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 28
+    },
+    {
+      "key": "underworld075.open.cards",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 26
+    },
+    {
+      "key": "underworld075.close.cards",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 26
+    },
+    {
+      "key": "underworld075.open.bones",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 27
+    },
+    {
+      "key": "underworld075.close.bones",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 27
+    },
+    {
+      "key": "underworld075.hire",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 64
+    },
+    {
+      "key": "underworld075.dismiss",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 34
+    },
+    {
+      "key": "underworld075.setPolicy.cautious",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 25
+    },
+    {
+      "key": "underworld075.setPolicy.balanced",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 32
+    },
+    {
+      "key": "underworld075.setPolicy.aggressive",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 32
+    },
+    {
+      "key": "underworld075.report",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 133
+    },
+    {
+      "key": "underworld075.rouletteTitle",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 22
+    },
+    {
+      "key": "underworld075.rouletteDescription",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_editorial",
+      "chars": 166
+    },
+    {
+      "key": "underworld075.rouletteBet",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 32
+    },
+    {
+      "key": "underworld075.roulette.jackpot",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "deepened_156",
+      "chars": 226
+    },
+    {
+      "key": "underworld075.roulette.win",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 69
+    },
+    {
+      "key": "underworld075.roulette.loss",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 54
+    },
+    {
+      "key": "underworld075.bossVisit",
+      "source": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "status": "deepened_156",
+      "chars": 244
+    },
+    {
+      "key": "underworld076.projectsTitle",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 25
+    },
+    {
+      "key": "underworld076.suppliesTitle",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 28
+    },
+    {
+      "key": "underworld076.title",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 44
+    },
+    {
+      "key": "underworld076.metrics",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 202
+    },
+    {
+      "key": "underworld076.logistics",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_editorial",
+      "chars": 99
+    },
+    {
+      "key": "underworld076.empty",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 4
+    },
+    {
+      "key": "underworld076.deliver",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 55
+    },
+    {
+      "key": "underworld076.level",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 22
+    },
+    {
+      "key": "underworld076.effect.finish",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_editorial",
+      "chars": 99
+    },
+    {
+      "key": "underworld076.effect.lighting",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_editorial",
+      "chars": 91
+    },
+    {
+      "key": "underworld076.effect.backroom",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_editorial",
+      "chars": 108
+    },
+    {
+      "key": "underworld076.effect.service",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_editorial",
+      "chars": 101
+    },
+    {
+      "key": "underworld076.effect.audit",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_editorial",
+      "chars": 89
+    },
+    {
+      "key": "underworld076.upgrade.finish",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 51
+    },
+    {
+      "key": "underworld076.upgrade.lighting",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 52
+    },
+    {
+      "key": "underworld076.upgrade.backroom",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 57
+    },
+    {
+      "key": "underworld076.upgrade.service",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 50
+    },
+    {
+      "key": "underworld076.upgrade.audit",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 54
+    },
+    {
+      "key": "underworld076.supplyLead",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_editorial",
+      "chars": 110
+    },
+    {
+      "key": "underworld076.delegate",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 86
+    },
+    {
+      "key": "underworld076.shopHint",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_editorial",
+      "chars": 178
+    },
+    {
+      "key": "underworld076.shopTitle",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 34
+    },
+    {
+      "key": "underworld076.shopLead",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 112
+    },
+    {
+      "key": "underworld076.buy",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 62
+    },
+    {
+      "key": "underworld076.event.Purchased",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_editorial",
+      "chars": 102
+    },
+    {
+      "key": "underworld076.event.Ordered",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 60
+    },
+    {
+      "key": "underworld076.event.Delivered",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 54
+    },
+    {
+      "key": "underworld076.event.Construction",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 49
+    },
+    {
+      "key": "underworld076.event.Improvement",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 60
+    },
+    {
+      "key": "underworld076.event.ShipmentLost",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "deepened_154",
+      "chars": 238
+    },
+    {
+      "key": "underworld076.event.BackroomExposed",
+      "source": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "status": "deepened_156",
+      "chars": 252
+    },
+    {
+      "key": "underworld080.branches",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_154",
+      "chars": 358
+    },
+    {
+      "key": "underworld080.situation",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 59
+    },
+    {
+      "key": "underworld080.side.none",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 15
+    },
+    {
+      "key": "underworld080.side.business",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 20
+    },
+    {
+      "key": "underworld080.side.street",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 17
+    },
+    {
+      "key": "underworld080.pledge.none",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 47
+    },
+    {
+      "key": "underworld080.pledge.business",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 44
+    },
+    {
+      "key": "underworld080.pledge.street",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 38
+    },
+    {
+      "key": "underworld080.sideChosen",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 239
+    },
+    {
+      "key": "underworld080.order.mediate",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 60
+    },
+    {
+      "key": "underworld080.order.backBusiness",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 53
+    },
+    {
+      "key": "underworld080.order.backStreet",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 49
+    },
+    {
+      "key": "underworld080.order.confront",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 50
+    },
+    {
+      "key": "underworld080.decision.mediate",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_154",
+      "chars": 251
+    },
+    {
+      "key": "underworld080.decision.backBusiness",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 295
+    },
+    {
+      "key": "underworld080.decision.backStreet",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 285
+    },
+    {
+      "key": "underworld080.decision.confront",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_154",
+      "chars": 247
+    },
+    {
+      "key": "underworld080.succession",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 237
+    },
+    {
+      "key": "underworld080.successionResolved",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_editorial",
+      "chars": 115
+    },
+    {
+      "key": "underworld080.resolution.truce",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 19
+    },
+    {
+      "key": "underworld080.resolution.business",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 38
+    },
+    {
+      "key": "underworld080.resolution.street",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "underworld080.street.type.track",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 22
+    },
+    {
+      "key": "underworld080.street.type.investigate",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 27
+    },
+    {
+      "key": "underworld080.street.type.assault",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "underworld080.street.type.racket",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 37
+    },
+    {
+      "key": "underworld080.street.type.collect",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 28
+    },
+    {
+      "key": "underworld080.street.offer.track",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "underworld080.street.offer.investigate",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 31
+    },
+    {
+      "key": "underworld080.street.offer.assault",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 38
+    },
+    {
+      "key": "underworld080.street.offer.racket",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 36
+    },
+    {
+      "key": "underworld080.street.offer.collect",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "underworld080.street.issued",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_154",
+      "chars": 215
+    },
+    {
+      "key": "underworld080.street.accepted",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 74
+    },
+    {
+      "key": "underworld080.street.unavailable",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 71
+    },
+    {
+      "key": "underworld080.street.ask",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 36
+    },
+    {
+      "key": "underworld080.street.noClue",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 76
+    },
+    {
+      "key": "underworld080.street.lead",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 56
+    },
+    {
+      "key": "underworld080.street.spot",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 34
+    },
+    {
+      "key": "underworld080.street.alreadySpotted",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 38
+    },
+    {
+      "key": "underworld080.street.located",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 256
+    },
+    {
+      "key": "underworld080.street.contact",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_editorial",
+      "chars": 94
+    },
+    {
+      "key": "underworld080.street.question",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 37
+    },
+    {
+      "key": "underworld080.street.evasive",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 256
+    },
+    {
+      "key": "underworld080.street.investigated",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 258
+    },
+    {
+      "key": "underworld080.street.negotiate",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 29
+    },
+    {
+      "key": "underworld080.street.pressure",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 33
+    },
+    {
+      "key": "underworld080.street.spare",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 53
+    },
+    {
+      "key": "underworld080.street.cover",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 60
+    },
+    {
+      "key": "underworld080.street.covered",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 260
+    },
+    {
+      "key": "underworld080.street.spared",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 218
+    },
+    {
+      "key": "underworld080.street.denied",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_154",
+      "chars": 172
+    },
+    {
+      "key": "underworld080.street.empty",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_154",
+      "chars": 167
+    },
+    {
+      "key": "underworld080.street.collected",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 190
+    },
+    {
+      "key": "underworld080.street.fight",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 17
+    },
+    {
+      "key": "underworld080.street.refuse",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 33
+    },
+    {
+      "key": "underworld080.street.refused",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 238
+    },
+    {
+      "key": "underworld080.street.fightStart",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 83
+    },
+    {
+      "key": "underworld080.street.fightLost",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 80
+    },
+    {
+      "key": "underworld080.street.resolved",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_editorial",
+      "chars": 107
+    },
+    {
+      "key": "underworld080.street.outcome.located",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 18
+    },
+    {
+      "key": "underworld080.street.outcome.questioned",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 18
+    },
+    {
+      "key": "underworld080.street.outcome.beaten",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 15
+    },
+    {
+      "key": "underworld080.street.outcome.paid",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 15
+    },
+    {
+      "key": "underworld080.street.outcome.spared",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 18
+    },
+    {
+      "key": "underworld080.street.outcome.refused",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 16
+    },
+    {
+      "key": "underworld080.street.outcome.covered",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 23
+    },
+    {
+      "key": "underworld080.street.current",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 57
+    },
+    {
+      "key": "underworld080.street.phase.assigned",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 11
+    },
+    {
+      "key": "underworld080.street.phase.contact",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 29
+    },
+    {
+      "key": "underworld080.street.phase.fightPending",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 13
+    },
+    {
+      "key": "underworld080.street.phase.done",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 8
+    },
+    {
+      "key": "underworld080.street.guidance",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_editorial",
+      "chars": 108
+    },
+    {
+      "key": "underworld080.street.ready",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_editorial",
+      "chars": 87
+    },
+    {
+      "key": "underworld080.street.report",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 38
+    },
+    {
+      "key": "underworld080.street.reportOK",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_154",
+      "chars": 210
+    },
+    {
+      "key": "underworld080.street.reported",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 115
+    },
+    {
+      "key": "underworld080.street.cancel",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "underworld080.street.cancelOK",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 221
+    },
+    {
+      "key": "underworld080.street.abandoned",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 76
+    },
+    {
+      "key": "underworld080.fence.panel",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 19
+    },
+    {
+      "key": "underworld080.fence.panelIntro",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 100
+    },
+    {
+      "key": "underworld080.fence.schedule",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_editorial",
+      "chars": 98
+    },
+    {
+      "key": "underworld080.fence.open",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 40
+    },
+    {
+      "key": "underworld080.fence.title",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 39
+    },
+    {
+      "key": "underworld080.fence.intro",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "deepened_156",
+      "chars": 308
+    },
+    {
+      "key": "underworld080.fence.empty",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "underworld080.fence.sell",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 32
+    },
+    {
+      "key": "underworld080.fence.stock",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 39
+    },
+    {
+      "key": "underworld080.fence.buyBack",
+      "source": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 36
+    },
+    {
+      "key": "underworld081.player",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 4
+    },
+    {
+      "key": "underworld081.vacant",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 12
+    },
+    {
+      "key": "underworld081.noPost",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 27
+    },
+    {
+      "key": "underworld081.office.business",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 23
+    },
+    {
+      "key": "underworld081.office.street",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 20
+    },
+    {
+      "key": "underworld081.office.casino",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 14
+    },
+    {
+      "key": "underworld081.office.pit",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 16
+    },
+    {
+      "key": "underworld081.office.fence",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 13
+    },
+    {
+      "key": "underworld081.office.collections",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 20
+    },
+    {
+      "key": "underworld081.office.routes",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 29
+    },
+    {
+      "key": "underworld081.office.mycelium",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 23
+    },
+    {
+      "key": "underworld081.hierarchyTitle",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 20
+    },
+    {
+      "key": "underworld081.hierarchyIntro",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_editorial",
+      "chars": 128
+    },
+    {
+      "key": "underworld081.seat",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 15
+    },
+    {
+      "key": "underworld081.spontaneous",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "deepened_154",
+      "chars": 264
+    },
+    {
+      "key": "underworld081.accept",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 46
+    },
+    {
+      "key": "underworld081.decline",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 39
+    },
+    {
+      "key": "underworld081.request.business",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 57
+    },
+    {
+      "key": "underworld081.request.street",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 54
+    },
+    {
+      "key": "underworld081.request.casino",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 40
+    },
+    {
+      "key": "underworld081.request.pit",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "underworld081.request.fence",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 39
+    },
+    {
+      "key": "underworld081.request.collections",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 46
+    },
+    {
+      "key": "underworld081.request.routes",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 55
+    },
+    {
+      "key": "underworld081.request.mycelium",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 49
+    },
+    {
+      "key": "underworld081.candidate",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_editorial",
+      "chars": 106
+    },
+    {
+      "key": "underworld081.denied",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "deepened_154",
+      "chars": 166
+    },
+    {
+      "key": "underworld081.appointed",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "deepened_154",
+      "chars": 197
+    },
+    {
+      "key": "underworld081.acceptedVoluntary",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "deepened_155",
+      "chars": 291
+    },
+    {
+      "key": "underworld081.declined",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "deepened_155",
+      "chars": 243
+    },
+    {
+      "key": "underworld081.stepDown",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 51
+    },
+    {
+      "key": "underworld081.steppedDown",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "deepened_156",
+      "chars": 222
+    },
+    {
+      "key": "underworld081.sponsorNamed",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 48
+    },
+    {
+      "key": "underworld081.sponsor",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 56
+    },
+    {
+      "key": "underworld081.sponsorDenied",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "deepened_155",
+      "chars": 216
+    },
+    {
+      "key": "underworld081.sponsored",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "deepened_154",
+      "chars": 175
+    },
+    {
+      "key": "underworld081.delegate",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 49
+    },
+    {
+      "key": "underworld081.teamIssued",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "deepened_156",
+      "chars": 237
+    },
+    {
+      "key": "underworld081.delegation",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 70
+    },
+    {
+      "key": "underworld081.ongoing",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 23
+    },
+    {
+      "key": "underworld081.outcome.observed",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 16
+    },
+    {
+      "key": "underworld081.outcome.lost",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 12
+    },
+    {
+      "key": "underworld081.outcome.interrupted",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 19
+    },
+    {
+      "key": "underworld081.report",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 31
+    },
+    {
+      "key": "underworld081.teamResult",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "deepened_155",
+      "chars": 225
+    },
+    {
+      "key": "underworld081.fenceTitle",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 16
+    },
+    {
+      "key": "underworld081.fenceIntro",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_editorial",
+      "chars": 128
+    },
+    {
+      "key": "underworld081.auditFence",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 37
+    },
+    {
+      "key": "underworld081.fenceReviewed",
+      "source": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "status": "preserved_editorial",
+      "chars": 103
+    },
+    {
+      "key": "underworld082.barTitle",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 40
+    },
+    {
+      "key": "underworld082.barIntro",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 132
+    },
+    {
+      "key": "underworld082.vacant",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 12
+    },
+    {
+      "key": "underworld082.barChoice.quiet",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 36
+    },
+    {
+      "key": "underworld082.barChoice.shared",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 60
+    },
+    {
+      "key": "underworld082.bar.quiet",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_156",
+      "chars": 334
+    },
+    {
+      "key": "underworld082.bar.shared",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_154",
+      "chars": 277
+    },
+    {
+      "key": "underworld082.networkTitle",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 37
+    },
+    {
+      "key": "underworld082.networkStatus",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 80
+    },
+    {
+      "key": "underworld082.networkChoice.quiet",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 38
+    },
+    {
+      "key": "underworld082.networkChoice.expand",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 43
+    },
+    {
+      "key": "underworld082.network.quiet",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_155",
+      "chars": 305
+    },
+    {
+      "key": "underworld082.network.expand",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_155",
+      "chars": 278
+    },
+    {
+      "key": "underworld082.mission.liaison",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 30
+    },
+    {
+      "key": "underworld082.mission.delivery",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 40
+    },
+    {
+      "key": "underworld082.mission.quality",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 29
+    },
+    {
+      "key": "underworld082.offer.liaison",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 40
+    },
+    {
+      "key": "underworld082.offer.delivery",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 41
+    },
+    {
+      "key": "underworld082.offer.quality",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 48
+    },
+    {
+      "key": "underworld082.current",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 65
+    },
+    {
+      "key": "underworld082.guidance",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 84
+    },
+    {
+      "key": "underworld082.phase.assigned",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 19
+    },
+    {
+      "key": "underworld082.phase.decision",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "underworld082.phase.done",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 32
+    },
+    {
+      "key": "underworld082.started",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_156",
+      "chars": 208
+    },
+    {
+      "key": "underworld082.resolved",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 59
+    },
+    {
+      "key": "underworld082.outcome.delivered",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 15
+    },
+    {
+      "key": "underworld082.outcome.blocked",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 34
+    },
+    {
+      "key": "underworld082.outcome.approved",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 15
+    },
+    {
+      "key": "underworld082.outcome.protected",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 25
+    },
+    {
+      "key": "underworld082.outcome.warned",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 14
+    },
+    {
+      "key": "underworld082.outcome.allied",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 13
+    },
+    {
+      "key": "underworld082.unavailable",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 64
+    },
+    {
+      "key": "underworld082.daily",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 48
+    },
+    {
+      "key": "underworld082.stockFull",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 62
+    },
+    {
+      "key": "underworld082.noDose",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 41
+    },
+    {
+      "key": "underworld082.delivered",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_156",
+      "chars": 242
+    },
+    {
+      "key": "underworld082.inspected",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_156",
+      "chars": 265
+    },
+    {
+      "key": "underworld082.blocked",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_156",
+      "chars": 274
+    },
+    {
+      "key": "underworld082.approved",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_156",
+      "chars": 235
+    },
+    {
+      "key": "underworld082.protected",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_156",
+      "chars": 207
+    },
+    {
+      "key": "underworld082.refused",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_155",
+      "chars": 227
+    },
+    {
+      "key": "underworld082.warned",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_155",
+      "chars": 253
+    },
+    {
+      "key": "underworld082.negotiated",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_154",
+      "chars": 219
+    },
+    {
+      "key": "underworld082.report",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "underworld082.reported",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_154",
+      "chars": 189
+    },
+    {
+      "key": "underworld082.cancel",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 45
+    },
+    {
+      "key": "underworld082.abandoned",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "deepened_156",
+      "chars": 254
+    },
+    {
+      "key": "underworld082.deliver",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 30
+    },
+    {
+      "key": "underworld082.choice.negotiate",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 23
+    },
+    {
+      "key": "underworld082.choice.warn",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 30
+    },
+    {
+      "key": "underworld082.choice.withdraw",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 22
+    },
+    {
+      "key": "underworld082.choice.inspect",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 33
+    },
+    {
+      "key": "underworld082.choice.block",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "underworld082.choice.approve",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 35
+    },
+    {
+      "key": "underworld081.office.bar",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 22
+    },
+    {
+      "key": "underworld081.request.bar",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 48
+    },
+    {
+      "key": "underworld.mission.mycelium082",
+      "source": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 26
+    },
+    {
+      "key": "underworld077.title",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 34
+    },
+    {
+      "key": "underworld077.summary",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 205
+    },
+    {
+      "key": "underworld077.none",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 5
+    },
+    {
+      "key": "underworld077.staffHeading",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 28
+    },
+    {
+      "key": "underworld077.staffLine",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 68
+    },
+    {
+      "key": "underworld077.role.dealer",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 8
+    },
+    {
+      "key": "underworld077.role.accountant",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 9
+    },
+    {
+      "key": "underworld077.role.host",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 7
+    },
+    {
+      "key": "underworld077.hire",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "underworld077.dismiss",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 15
+    },
+    {
+      "key": "underworld077.orientation.mixed",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 9
+    },
+    {
+      "key": "underworld077.orientation.popular",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 9
+    },
+    {
+      "key": "underworld077.orientation.exclusive",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 7
+    },
+    {
+      "key": "underworld077.orientation.discreet",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 7
+    },
+    {
+      "key": "underworld077.setOrientation",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 26
+    },
+    {
+      "key": "underworld077.table.roulette",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 8
+    },
+    {
+      "key": "underworld077.table.cards",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 6
+    },
+    {
+      "key": "underworld077.table.bones",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 3
+    },
+    {
+      "key": "underworld077.repair",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 65
+    },
+    {
+      "key": "underworld077.special.tournament",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 7
+    },
+    {
+      "key": "underworld077.special.private",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 15
+    },
+    {
+      "key": "underworld077.special.community",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 16
+    },
+    {
+      "key": "underworld077.special",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 32
+    },
+    {
+      "key": "underworld077.debtHeading",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 19
+    },
+    {
+      "key": "underworld077.debtLine",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 73
+    },
+    {
+      "key": "underworld077.debt.collect",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 27
+    },
+    {
+      "key": "underworld077.debt.defer",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 26
+    },
+    {
+      "key": "underworld077.debt.forgive",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 26
+    },
+    {
+      "key": "underworld077.fraudHeading",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 42
+    },
+    {
+      "key": "underworld077.fraudInfo",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 123
+    },
+    {
+      "key": "underworld077.skim",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 46
+    },
+    {
+      "key": "underworld077.falsify",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 49
+    },
+    {
+      "key": "underworld077.incident.brawl",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "deepened_155",
+      "chars": 309
+    },
+    {
+      "key": "underworld077.incident.cheating",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "deepened_155",
+      "chars": 261
+    },
+    {
+      "key": "underworld077.incident.ruined",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "deepened_155",
+      "chars": 295
+    },
+    {
+      "key": "underworld077.incident.vip",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "deepened_155",
+      "chars": 335
+    },
+    {
+      "key": "underworld077.incident.missing",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "deepened_155",
+      "chars": 327
+    },
+    {
+      "key": "underworld077.incident.rumour",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "deepened_155",
+      "chars": 304
+    },
+    {
+      "key": "underworld077.incidentAction.separate",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 44
+    },
+    {
+      "key": "underworld077.incidentAction.expel",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 20
+    },
+    {
+      "key": "underworld077.incidentAction.compensate",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 20
+    },
+    {
+      "key": "underworld077.incidentAction.ignore",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 13
+    },
+    {
+      "key": "underworld077.incidentAction.investigate",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 24
+    },
+    {
+      "key": "underworld077.incidentAction.warn",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 22
+    },
+    {
+      "key": "underworld077.incidentAction.credit",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 29
+    },
+    {
+      "key": "underworld077.incidentAction.help",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 20
+    },
+    {
+      "key": "underworld077.incidentAction.ban",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 36
+    },
+    {
+      "key": "underworld077.incidentAction.apologize",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 21
+    },
+    {
+      "key": "underworld077.incidentAction.refuse",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 18
+    },
+    {
+      "key": "underworld077.incidentAction.listen",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 24
+    },
+    {
+      "key": "underworld077.incidentAction.audit",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 22
+    },
+    {
+      "key": "underworld077.incidentAction.accuse",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 28
+    },
+    {
+      "key": "underworld077.bossReview",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "deepened_155",
+      "chars": 328
+    },
+    {
+      "key": "underworld077.review.apologize",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 22
+    },
+    {
+      "key": "underworld077.review.repay",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 39
+    },
+    {
+      "key": "underworld077.review.argue",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 28
+    },
+    {
+      "key": "underworld077.review.defy",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 23
+    },
+    {
+      "key": "underworld077.closed",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_editorial",
+      "chars": 104
+    },
+    {
+      "key": "underworld077.lastResult",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 37
+    },
+    {
+      "key": "underworld077.incidentType.raid",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 17
+    },
+    {
+      "key": "underworld077.incidentType.brawl",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 4
+    },
+    {
+      "key": "underworld077.incidentType.ruined",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 12
+    },
+    {
+      "key": "underworld077.incidentType.cheating",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 6
+    },
+    {
+      "key": "underworld077.incidentType.vip",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 11
+    },
+    {
+      "key": "underworld077.incidentType.missing",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 16
+    },
+    {
+      "key": "underworld077.incidentType.rumour",
+      "source": "javascript/82-upper-district/58-gaming-copy-fr-077.js",
+      "status": "preserved_ui_or_concise",
+      "chars": 10
+    }
+  ]
+}

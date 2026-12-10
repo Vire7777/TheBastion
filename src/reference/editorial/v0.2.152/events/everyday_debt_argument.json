@@ -1,0 +1,199 @@
+{
+  "sequence": 35,
+  "id": "everyday_debt_argument",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "everyday.debt.title",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "everyday.debt.lead",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "everyday.debt.choice.truth",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "everyday.debt.choice.sideA",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "everyday.debt.choice.reconstruct",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "everyday.debt.result.title",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "everyday.debt.result.truth",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "everyday.debt.result.side",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "everyday.debt.result.caught",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "everyday.debt.result.reconstructed",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    },
+    {
+      "key": "everyday.debt.result.mess",
+      "files": [
+        "javascript/40-world/01-world-copy-en.js",
+        "javascript/40-world/02-world-copy-fr.js",
+        "javascript/40-world/03-world-copy-es.js",
+        "javascript/40-world/04-world-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 6,
+  "notes": "Les six textes narratifs déjà approuvés en v142 sont conservés intégralement dans leurs quatre langues. Les quatre libellés du titre et des choix reçoivent seulement les accents manquants en espagnol et hongrois (six valeurs). Les quatre sites de résultat fournissent maintenant les noms a/b déjà connus : everyday-debt-truth-names, everyday-debt-side-caught-names, everyday-debt-reconstructed-names, everyday-debt-mess-names. Le paramètre name préexistant est conservé. Aucun montant, jet, réputation, relation, branche ou prose approuvée modifié. Correctifs explicités dans DISPLAY_FIXES.json.",
+  "entries": {
+    "everyday.debt.title": {
+      "fr": {
+        "file": "src/javascript/40-world/02-world-copy-fr.js",
+        "before": "Quatre jetons ou six",
+        "after": "Quatre jetons ou six"
+      },
+      "en": {
+        "file": "src/javascript/40-world/01-world-copy-en.js",
+        "before": "Four tokens or six",
+        "after": "Four tokens or six"
+      },
+      "es": {
+        "file": "src/javascript/40-world/03-world-copy-es.js",
+        "before": "Cuatro fichas o seis",
+        "after": "Cuatro fichas o seis"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/04-world-copy-hu.js",
+        "before": "Negy zseton vagy hat",
+        "after": "Négy zseton vagy hat"
+      }
+    },
+    "everyday.debt.choice.truth": {
+      "fr": {
+        "file": "src/javascript/40-world/02-world-copy-fr.js",
+        "before": "Dire que vous n'étiez pas là et ne savez rien",
+        "after": "Dire que vous n'étiez pas là et ne savez rien"
+      },
+      "en": {
+        "file": "src/javascript/40-world/01-world-copy-en.js",
+        "before": "Say you were not there and know nothing",
+        "after": "Say you were not there and know nothing"
+      },
+      "es": {
+        "file": "src/javascript/40-world/03-world-copy-es.js",
+        "before": "Decir que no estabas alli y no sabes nada",
+        "after": "Decir que no estabas allí y no sabes nada"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/04-world-copy-hu.js",
+        "before": "Mondd meg, hogy nem voltal ott es nem tudsz semmit",
+        "after": "Mondd meg, hogy nem voltál ott, és nem tudsz semmit"
+      }
+    },
+    "everyday.debt.choice.sideA": {
+      "fr": {
+        "file": "src/javascript/40-world/02-world-copy-fr.js",
+        "before": "Prétendre que {a} a raison",
+        "after": "Prétendre que {a} a raison"
+      },
+      "en": {
+        "file": "src/javascript/40-world/01-world-copy-en.js",
+        "before": "Claim that {a} is right",
+        "after": "Claim that {a} is right"
+      },
+      "es": {
+        "file": "src/javascript/40-world/03-world-copy-es.js",
+        "before": "Afirmar que {a} tiene razon",
+        "after": "Afirmar que {a} tiene razón"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/04-world-copy-hu.js",
+        "before": "Allitsd, hogy {a} mond igazat",
+        "after": "Állítsd, hogy {a} mond igazat"
+      }
+    },
+    "everyday.debt.choice.reconstruct": {
+      "fr": {
+        "file": "src/javascript/40-world/02-world-copy-fr.js",
+        "before": "Reconstituer un montant équitable à partir de l'échange",
+        "after": "Reconstituer un montant équitable à partir de l'échange"
+      },
+      "en": {
+        "file": "src/javascript/40-world/01-world-copy-en.js",
+        "before": "Ask what was exchanged and reconstruct a fair amount",
+        "after": "Ask what was exchanged and reconstruct a fair amount"
+      },
+      "es": {
+        "file": "src/javascript/40-world/03-world-copy-es.js",
+        "before": "Reconstruir una cantidad justa a partir del intercambio",
+        "after": "Reconstruir una cantidad justa a partir del intercambio"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/04-world-copy-hu.js",
+        "before": "Szamold ujra, mi lenne a tisztesseges osszeg",
+        "after": "Számold újra, mi lenne a tisztességes összeg"
+      }
+    }
+  }
+}

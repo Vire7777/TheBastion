@@ -1,0 +1,250 @@
+{
+  "sequence": 30,
+  "id": "drug_player_withdrawal_wave",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.withdrawal.crisis.devil",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.withdrawal.crisis.result.endure",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.withdrawal.crisis.result.relapse",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.withdrawal.profile.confusion",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.withdrawal.profile.nausea",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.withdrawal.profile.panic",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.withdrawal.profile.tremor",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.withdrawal.profile.vision",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.withdrawal.profile.weakness",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.withdrawal.crisis.penalties",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.withdrawal.crisis.result.title",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 20,
+  "notes": "Onze clés relues dans quatre langues : six profils, envie insistante, deux résultats, récapitulatif technique et titre partagé. Cinq profils déjà expressifs et toutes les pénalités/variables sont conservés. Confusion ne prête plus des années de pratique au joueur. L’envie reste impérieuse, sans annoncer comme fait une aggravation inévitable. Endure convient aux six profils sans imposer tremblements et faiblesse simultanés. Relapse ne garantit pas un soulagement : consumeMyceliumWater peut aussi produire badReaction/overdose, même si le cours de manque est réinitialisé. Titre neutre pour les deux choix. Aucun traitement, effet ou temps ajouté.",
+  "entries": {
+    "drugs.withdrawal.crisis.devil": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Votre corps n’a plus qu’un mot à la bouche : EAU. Une dose, une seule, et tout s’arrêterait. Si vous n’en trouvez pas vite, ça ne fera qu’empirer ; vous le sentez jusque dans vos dents.",
+        "after": "Une seule idée tourne en boucle : de l’EAU. Une dose, rien qu’une. Vous essayez de penser à autre chose, et vous voilà déjà à chercher où en trouver."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Your body has only one word left: WATER. One dose, just one, and all of this would stop. If you don't find some soon, it will only get worse; you can feel it in your teeth.",
+        "after": "One thought keeps circling: WATER. One dose, just one. You try to think about something else, and already you are working out where to find some."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Tu cuerpo ya solo sabe decir una palabra: AGUA. Una dosis, solo una, y todo esto pararía. Si no la encuentras pronto, irá a peor; lo notas hasta en los dientes.",
+        "after": "Una sola idea vuelve una y otra vez: AGUA. Una dosis, solo una. Intentas pensar en otra cosa, y ya estás buscando dónde conseguirla."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "A tested már csak egy szót ismer: VÍZ. Egy adag, csak egy, és mindez abbamaradna. Ha nem szerzel hamar, csak rosszabb lesz; a fogaidban is érzed.",
+        "after": "Egyetlen gondolat jár körbe-körbe: VÍZ. Egy adag, csak egy. Próbálsz másra gondolni, de már megint azon jár az eszed, hol szerezhetnél."
+      }
+    },
+    "drugs.withdrawal.profile.confusion": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vos pensées ne tiennent pas en place. Un mot vous échappe au milieu d'une phrase, un geste que vous faites depuis des années vous demande soudain réflexion, et votre concentration lâche sans cesse : {skills}.",
+        "after": "Un mot vous échappe au milieu d’une phrase. Vous commencez un geste, puis oubliez ce que vous vouliez faire. Votre attention se disperse chaque fois que vous essayez de la rassembler : {skills}."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Your thoughts will not stay put. A word slips away mid-sentence, a movement you have made for years suddenly needs thinking about, and your concentration keeps giving way: {skills}.",
+        "after": "A word slips away in the middle of a sentence. You start a movement, then forget what you meant to do. Each time you try to focus, your attention scatters again: {skills}."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Tus pensamientos no se quedan quietos. Una palabra se te escapa a mitad de frase, un gesto que haces desde hace años de pronto exige pensarlo, y la concentración se te rompe una y otra vez: {skills}.",
+        "after": "Se te escapa una palabra a mitad de frase. Empiezas un gesto y olvidas lo que querías hacer. Cada vez que intentas concentrarte, la atención se te vuelve a dispersar: {skills}."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "A gondolataid nem maradnak a helyükön. Egy szó mondat közben kicsúszik, egy évek óta begyakorolt mozdulaton hirtelen gondolkodnod kell, a figyelmed pedig újra és újra szétesik: {skills}.",
+        "after": "Mondat közben nem jut eszedbe egy szó. Elkezdesz egy mozdulatot, aztán elfelejted, mit is akartál. Ahányszor összpontosítani próbálsz, újra szétesik a figyelmed: {skills}."
+      }
+    },
+    "drugs.withdrawal.crisis.result.endure": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous ne prenez pas de dose. Aucun miracle pour autant : les tremblements restent, la faiblesse aussi, et chaque muscle vous répète que refuser l’eau était une erreur.",
+        "after": "Vous ne prenez pas de dose. Vous essayez de reprendre ce que vous faisiez, mais l’envie d’eau coupe sans cesse le fil. Il faut ralentir et recommencer."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You do not take a dose. No miracle comes of it: the shaking stays, so does the weakness, and every muscle keeps telling you that refusing the water was a mistake.",
+        "after": "You take no dose. You try to get back to what you were doing, but the thought of water keeps cutting in. You have to slow down and start again."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "No tomas ninguna dosis. Tampoco hay milagro: el temblor sigue, la debilidad también, y cada músculo te repite que rechazar el agua fue un error.",
+        "after": "No tomas ninguna dosis. Intentas retomar lo que hacías, pero el deseo de agua te interrumpe una y otra vez. Tienes que ir más despacio y empezar de nuevo."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Nem veszel be adagot. Csoda sem történik: a remegés marad, a gyengeség is, és minden izmod azt ismételgeti, hogy hiba volt visszautasítani a vizet.",
+        "after": "Nem veszel be adagot. Próbálod folytatni, amit csináltál, de a víz utáni vágy újra meg újra kizökkent. Lassítanod kell, és újra kell kezdened."
+      }
+    },
+    "drugs.withdrawal.crisis.result.relapse": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "La première gorgée donne raison à votre corps. Vos mains se calment presque aussitôt, la panique desserre son étau, et ce besoin atroce recule comme s’il n’avait jamais existé.",
+        "after": "Vous buvez jusqu’à ce qu’il ne reste plus rien dans la fiole. Votre attention reste fixée sur ce qui se passe dans votre corps."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "The first swallow proves your body right. Your hands settle almost at once, the panic loosens its grip, and that terrible need draws back as if it had never been there.",
+        "after": "You drink until there is nothing left in the flask. Your attention stays fixed on what is happening inside your body."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "El primer trago le da la razón a tu cuerpo. Las manos se calman casi al instante, el pánico afloja la presión y esa necesidad atroz retrocede como si nunca hubiera existido.",
+        "after": "Bebes hasta que no queda nada en el frasco. Toda tu atención sigue puesta en lo que ocurre en tu cuerpo."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Az első korty igazat ad a testednek. A kezed szinte azonnal megnyugszik, a pánik enged a szorításából, és az a szörnyű sóvárgás úgy húzódik vissza, mintha sosem lett volna.",
+        "after": "Addig iszol, amíg ki nem ürül az üveg. Minden figyelmed arra irányul, mi történik a testedben."
+      }
+    },
+    "drugs.withdrawal.crisis.result.title": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Toujours sans eau",
+        "after": "La crise de manque"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Still without water",
+        "after": "The withdrawal crisis"
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Todavía sin agua",
+        "after": "La crisis de abstinencia"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Még mindig víz nélkül",
+        "after": "Elvonási roham"
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "HU : la dernière phrase coordonne l’infinitif personnel « Lassítanod » avec l’infinitif non personnel « újrakezdeni ». Reprendre le même sujet avec « újra kell kezdened » corrige cette rupture grammaticale.",
+      "entries": {
+        "drugs.withdrawal.crisis.result.endure": {
+          "fr": {
+            "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+            "before": "Vous ne prenez pas de dose. Vous essayez de reprendre ce que vous faisiez, mais l’envie d’eau coupe sans cesse le fil. Il faut ralentir et recommencer.",
+            "after": "Vous ne prenez pas de dose. Vous essayez de reprendre ce que vous faisiez, mais l’envie d’eau coupe sans cesse le fil. Il faut ralentir et recommencer."
+          },
+          "en": {
+            "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+            "before": "You take no dose. You try to get back to what you were doing, but the thought of water keeps cutting in. You have to slow down and start again.",
+            "after": "You take no dose. You try to get back to what you were doing, but the thought of water keeps cutting in. You have to slow down and start again."
+          },
+          "es": {
+            "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+            "before": "No tomas ninguna dosis. Intentas retomar lo que hacías, pero el deseo de agua te interrumpe una y otra vez. Tienes que ir más despacio y empezar de nuevo.",
+            "after": "No tomas ninguna dosis. Intentas retomar lo que hacías, pero el deseo de agua te interrumpe una y otra vez. Tienes que ir más despacio y empezar de nuevo."
+          },
+          "hu": {
+            "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+            "before": "Nem veszel be adagot. Próbálod folytatni, amit csináltál, de a víz utáni vágy újra meg újra kizökkent. Lassítanod kell, és újrakezdeni.",
+            "after": "Nem veszel be adagot. Próbálod folytatni, amit csináltál, de a víz utáni vágy újra meg újra kizökkent. Lassítanod kell, és újra kell kezdened."
+          }
+        }
+      }
+    }
+  ]
+}

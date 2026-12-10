@@ -1,0 +1,5612 @@
+{
+  "manifestVersion": 1,
+  "project": "SOUPIR: The Bastion",
+  "sourceRoot": "../javascript",
+  "bundleOutput": "../../build/the-bastion.js",
+  "districtArchitecture": {
+    "languages": [
+      "en",
+      "fr",
+      "es",
+      "hu"
+    ],
+    "categories": [
+      "data",
+      "state",
+      "economy",
+      "career",
+      "events",
+      "interface"
+    ],
+    "districts": [
+      {
+        "id": "central-square",
+        "folder": "45-central-square",
+        "extensions": [
+          {
+            "id": "interface-commerce",
+            "path": "45-central-square/61-central-square-interface-commerce.js"
+          },
+          {
+            "id": "interface-social",
+            "path": "45-central-square/62-central-square-interface-social.js"
+          },
+          {
+            "id": "art-copy",
+            "path": "45-central-square/63-art-copy.js"
+          },
+          {
+            "id": "art-career",
+            "path": "45-central-square/64-art-career.js"
+          },
+          {
+            "id": "art-voices",
+            "path": "45-central-square/65-art-voices.js"
+          },
+          {
+            "id": "art-ui",
+            "path": "45-central-square/66-art-ui.js"
+          },
+          {
+            "id": "expedition-art",
+            "path": "45-central-square/67-expedition-art.js"
+          },
+          {
+            "id": "art-arrivals-copy",
+            "path": "45-central-square/68-art-arrivals-copy.js"
+          },
+          {
+            "id": "market-stalls",
+            "path": "45-central-square/69-market-stalls.js"
+          },
+          {
+            "id": "market-assortment",
+            "path": "45-central-square/70-market-assortment.js"
+          },
+          {
+            "id": "artist-studio-copy",
+            "path": "45-central-square/71-art-studio-copy.js"
+          },
+          {
+            "id": "artist-studio-social",
+            "path": "45-central-square/72-art-studio-social.js"
+          },
+          {
+            "id": "artist-incidents",
+            "path": "45-central-square/73-art-studio-incidents.js"
+          },
+          {
+            "id": "artist-incidents-copy",
+            "path": "45-central-square/74-art-studio-incidents-copy.js"
+          }
+        ]
+      },
+      {
+        "id": "workshops",
+        "folder": "46-workshops"
+      },
+      {
+        "id": "insect-works",
+        "folder": "47-insect-works",
+        "extensions": [
+          {
+            "id": "underworld-pit",
+            "path": "47-insect-works/65-insect-pit-underworld.js"
+          },
+          {
+            "id": "underworld-pit-copy-en",
+            "path": "47-insect-works/66-insect-pit-copy-en.js"
+          },
+          {
+            "id": "underworld-pit-copy-fr",
+            "path": "47-insect-works/66-insect-pit-copy-fr.js"
+          },
+          {
+            "id": "underworld-pit-copy-es",
+            "path": "47-insect-works/66-insect-pit-copy-es.js"
+          },
+          {
+            "id": "underworld-pit-copy-hu",
+            "path": "47-insect-works/66-insect-pit-copy-hu.js"
+          },
+          {
+            "id": "management",
+            "path": "47-insect-works/67-insect-pit-management.js"
+          },
+          {
+            "id": "management-copy-en",
+            "path": "47-insect-works/68-insect-pit-copy-en.js"
+          },
+          {
+            "id": "management-copy-fr",
+            "path": "47-insect-works/68-insect-pit-copy-fr.js"
+          },
+          {
+            "id": "management-copy-es",
+            "path": "47-insect-works/68-insect-pit-copy-es.js"
+          },
+          {
+            "id": "management-copy-hu",
+            "path": "47-insect-works/68-insect-pit-copy-hu.js"
+          }
+        ]
+      },
+      {
+        "id": "mycelium-works",
+        "folder": "48-mycelium-works"
+      },
+      {
+        "id": "communal-restaurant",
+        "folder": "49-communal-restaurant"
+      },
+      {
+        "id": "warehouses",
+        "folder": "49-warehouses"
+      },
+      {
+        "id": "infirmary",
+        "folder": "70-infirmary"
+      },
+      {
+        "id": "lower-district",
+        "folder": "81-lower-district",
+        "extensions": [
+          {
+            "id": "sex-work",
+            "path": "81-lower-district/55-lower-district-sex-work.js"
+          },
+          {
+            "id": "underworld-career",
+            "path": "81-lower-district/41-underworld-career.js"
+          },
+          {
+            "id": "underworld-career-copy-en",
+            "path": "81-lower-district/42-underworld-career-copy-en.js"
+          },
+          {
+            "id": "underworld-career-copy-fr",
+            "path": "81-lower-district/42-underworld-career-copy-fr.js"
+          },
+          {
+            "id": "underworld-career-copy-es",
+            "path": "81-lower-district/42-underworld-career-copy-es.js"
+          },
+          {
+            "id": "underworld-career-copy-hu",
+            "path": "81-lower-district/42-underworld-career-copy-hu.js"
+          },
+          {
+            "id": "underworld-consequences",
+            "path": "81-lower-district/43-underworld-consequences.js"
+          },
+          {
+            "id": "underworld-copy",
+            "path": "81-lower-district/44-underworld-copy.js"
+          },
+          {
+            "id": "underworld-ethos",
+            "path": "81-lower-district/45-underworld-ethos.js"
+          },
+          {
+            "id": "underworld-ethos-copy-en",
+            "path": "81-lower-district/46-underworld-ethos-copy-en.js"
+          },
+          {
+            "id": "underworld-ethos-copy-fr",
+            "path": "81-lower-district/46-underworld-ethos-copy-fr.js"
+          },
+          {
+            "id": "underworld-ethos-copy-es",
+            "path": "81-lower-district/46-underworld-ethos-copy-es.js"
+          },
+          {
+            "id": "underworld-ethos-copy-hu",
+            "path": "81-lower-district/46-underworld-ethos-copy-hu.js"
+          },
+          {
+            "id": "underworld-recruitment",
+            "path": "81-lower-district/47-underworld-recruitment.js"
+          },
+          {
+            "id": "underworld-recruitment-copy-en",
+            "path": "81-lower-district/48-underworld-recruitment-copy-en.js"
+          },
+          {
+            "id": "underworld-recruitment-copy-fr",
+            "path": "81-lower-district/48-underworld-recruitment-copy-fr.js"
+          },
+          {
+            "id": "underworld-recruitment-copy-es",
+            "path": "81-lower-district/48-underworld-recruitment-copy-es.js"
+          },
+          {
+            "id": "underworld-recruitment-copy-hu",
+            "path": "81-lower-district/48-underworld-recruitment-copy-hu.js"
+          },
+          {
+            "id": "underworld-society",
+            "path": "81-lower-district/49-underworld-society.js"
+          },
+          {
+            "id": "underworld-society-copy-en",
+            "path": "81-lower-district/49-underworld-society-copy-en.js"
+          },
+          {
+            "id": "underworld-society-copy-fr",
+            "path": "81-lower-district/49-underworld-society-copy-fr.js"
+          },
+          {
+            "id": "underworld-society-copy-es",
+            "path": "81-lower-district/49-underworld-society-copy-es.js"
+          },
+          {
+            "id": "underworld-society-copy-hu",
+            "path": "81-lower-district/49-underworld-society-copy-hu.js"
+          },
+          {
+            "id": "underworld-venues-copy-en",
+            "path": "81-lower-district/50-underworld-venues-copy-en.js"
+          },
+          {
+            "id": "underworld-venues-copy-fr",
+            "path": "81-lower-district/50-underworld-venues-copy-fr.js"
+          },
+          {
+            "id": "underworld-venues-copy-es",
+            "path": "81-lower-district/50-underworld-venues-copy-es.js"
+          },
+          {
+            "id": "underworld-venues-copy-hu",
+            "path": "81-lower-district/50-underworld-venues-copy-hu.js"
+          },
+          {
+            "id": "gaming-management-copy-en",
+            "path": "81-lower-district/51-gaming-management-copy-en.js"
+          },
+          {
+            "id": "gaming-management-copy-fr",
+            "path": "81-lower-district/51-gaming-management-copy-fr.js"
+          },
+          {
+            "id": "gaming-management-copy-es",
+            "path": "81-lower-district/51-gaming-management-copy-es.js"
+          },
+          {
+            "id": "gaming-management-copy-hu",
+            "path": "81-lower-district/51-gaming-management-copy-hu.js"
+          },
+          {
+            "id": "gaming-supplies-copy-en",
+            "path": "81-lower-district/52-gaming-supplies-copy-en.js"
+          },
+          {
+            "id": "gaming-supplies-copy-fr",
+            "path": "81-lower-district/52-gaming-supplies-copy-fr.js"
+          },
+          {
+            "id": "gaming-supplies-copy-es",
+            "path": "81-lower-district/52-gaming-supplies-copy-es.js"
+          },
+          {
+            "id": "gaming-supplies-copy-hu",
+            "path": "81-lower-district/52-gaming-supplies-copy-hu.js"
+          },
+          {
+            "id": "underworld-branches",
+            "path": "81-lower-district/53-underworld-branches.js"
+          },
+          {
+            "id": "underworld-street",
+            "path": "81-lower-district/54-underworld-street.js"
+          },
+          {
+            "id": "underworld-fence",
+            "path": "81-lower-district/55-underworld-fence.js"
+          },
+          {
+            "id": "underworld-branches-copy-en",
+            "path": "81-lower-district/56-underworld-branches-copy-en.js"
+          },
+          {
+            "id": "underworld-branches-copy-fr",
+            "path": "81-lower-district/56-underworld-branches-copy-fr.js"
+          },
+          {
+            "id": "underworld-branches-copy-es",
+            "path": "81-lower-district/56-underworld-branches-copy-es.js"
+          },
+          {
+            "id": "underworld-branches-copy-hu",
+            "path": "81-lower-district/56-underworld-branches-copy-hu.js"
+          },
+          {
+            "id": "underworld-succession",
+            "path": "81-lower-district/57-underworld-succession.js"
+          },
+          {
+            "id": "underworld-succession-copy-en",
+            "path": "81-lower-district/58-underworld-succession-copy-en.js"
+          },
+          {
+            "id": "underworld-succession-copy-fr",
+            "path": "81-lower-district/58-underworld-succession-copy-fr.js"
+          },
+          {
+            "id": "underworld-succession-copy-es",
+            "path": "81-lower-district/58-underworld-succession-copy-es.js"
+          },
+          {
+            "id": "underworld-succession-copy-hu",
+            "path": "81-lower-district/58-underworld-succession-copy-hu.js"
+          },
+          {
+            "id": "underworld-business-street",
+            "path": "81-lower-district/61-underworld-business-street.js"
+          },
+          {
+            "id": "underworld-business-street-copy-en",
+            "path": "81-lower-district/62-underworld-business-street-copy-en.js"
+          },
+          {
+            "id": "underworld-business-street-copy-fr",
+            "path": "81-lower-district/62-underworld-business-street-copy-fr.js"
+          },
+          {
+            "id": "underworld-business-street-copy-es",
+            "path": "81-lower-district/62-underworld-business-street-copy-es.js"
+          },
+          {
+            "id": "underworld-business-street-copy-hu",
+            "path": "81-lower-district/62-underworld-business-street-copy-hu.js"
+          }
+        ]
+      },
+      {
+        "id": "upper-district",
+        "folder": "82-upper-district",
+        "extensions": [
+          {
+            "id": "underworld-venues",
+            "path": "82-upper-district/55-underworld-venues.js"
+          },
+          {
+            "id": "gaming-management",
+            "path": "82-upper-district/56-gaming-management.js"
+          },
+          {
+            "id": "gaming-supplies",
+            "path": "82-upper-district/57-gaming-supplies.js"
+          },
+          {
+            "id": "gaming-society",
+            "path": "82-upper-district/58-gaming-society.js"
+          },
+          {
+            "id": "gaming-incidents",
+            "path": "82-upper-district/59-gaming-incidents.js"
+          },
+          {
+            "id": "gaming-copy-en",
+            "path": "82-upper-district/58-gaming-copy-en.js"
+          },
+          {
+            "id": "gaming-copy-fr",
+            "path": "82-upper-district/58-gaming-copy-fr.js"
+          },
+          {
+            "id": "gaming-copy-es",
+            "path": "82-upper-district/58-gaming-copy-es.js"
+          },
+          {
+            "id": "gaming-copy-hu",
+            "path": "82-upper-district/58-gaming-copy-hu.js"
+          }
+        ]
+      },
+      {
+        "id": "council-house",
+        "folder": "83-council-house",
+        "extensions": [
+          {
+            "id": "investigation-system",
+            "path": "83-council-house/55-council-house-investigation-system.js"
+          },
+          {
+            "id": "memory-investigation",
+            "path": "83-council-house/56-council-memory-investigation.js"
+          },
+          {
+            "id": "investigation-interface",
+            "path": "83-council-house/65-council-house-investigation-interface.js"
+          },
+          {
+            "id": "scapegoat-system",
+            "path": "83-council-house/57-scapegoat-system.js"
+          },
+          {
+            "id": "scapegoat-texts",
+            "path": "83-council-house/58-scapegoat-texts.js"
+          },
+          {
+            "id": "scapegoat-aftereffects",
+            "path": "83-council-house/59-scapegoat-aftereffects.js"
+          },
+          {
+            "id": "scapegoat-casting-texts",
+            "path": "83-council-house/59-scapegoat-casting-texts.js"
+          },
+          {
+            "id": "scapegoat-interface",
+            "path": "83-council-house/67-scapegoat-interface.js"
+          },
+          {
+            "id": "civic-career",
+            "path": "83-council-house/51-council-civic-career.js"
+          },
+          {
+            "id": "civic-copy-en",
+            "path": "83-council-house/52-council-civic-copy-en.js"
+          },
+          {
+            "id": "civic-copy-fr",
+            "path": "83-council-house/52-council-civic-copy-fr.js"
+          },
+          {
+            "id": "civic-copy-es",
+            "path": "83-council-house/52-council-civic-copy-es.js"
+          },
+          {
+            "id": "civic-copy-hu",
+            "path": "83-council-house/52-council-civic-copy-hu.js"
+          },
+          {
+            "id": "civic-interface",
+            "path": "83-council-house/61-council-civic-interface.js"
+          },
+          {
+            "id": "crisis",
+            "path": "83-council-house/68-council-crises.js"
+          },
+          {
+            "id": "crisis-copy-en",
+            "path": "83-council-house/68-council-crises-copy-en.js"
+          },
+          {
+            "id": "crisis-copy-fr",
+            "path": "83-council-house/68-council-crises-copy-fr.js"
+          },
+          {
+            "id": "crisis-copy-es",
+            "path": "83-council-house/68-council-crises-copy-es.js"
+          },
+          {
+            "id": "crisis-copy-hu",
+            "path": "83-council-house/68-council-crises-copy-hu.js"
+          },
+          {
+            "id": "crisis-interface",
+            "path": "83-council-house/69-council-affairs-interface.js"
+          },
+          {
+            "id": "succession",
+            "path": "83-council-house/70-council-succession.js"
+          },
+          {
+            "id": "succession-copy-en",
+            "path": "83-council-house/70-council-succession-copy-en.js"
+          },
+          {
+            "id": "succession-copy-fr",
+            "path": "83-council-house/70-council-succession-copy-fr.js"
+          },
+          {
+            "id": "succession-copy-es",
+            "path": "83-council-house/70-council-succession-copy-es.js"
+          },
+          {
+            "id": "succession-copy-hu",
+            "path": "83-council-house/70-council-succession-copy-hu.js"
+          },
+          {
+            "id": "mandate",
+            "path": "83-council-house/72-council-mandate.js"
+          },
+          {
+            "id": "mandate-copy-en",
+            "path": "83-council-house/72-council-mandate-copy-en.js"
+          },
+          {
+            "id": "mandate-copy-fr",
+            "path": "83-council-house/72-council-mandate-copy-fr.js"
+          },
+          {
+            "id": "mandate-copy-es",
+            "path": "83-council-house/72-council-mandate-copy-es.js"
+          },
+          {
+            "id": "mandate-copy-hu",
+            "path": "83-council-house/72-council-mandate-copy-hu.js"
+          },
+          {
+            "id": "leadership",
+            "path": "83-council-house/74-council-leadership.js"
+          },
+          {
+            "id": "leadership-copy-en",
+            "path": "83-council-house/74-council-leadership-copy-en.js"
+          },
+          {
+            "id": "leadership-copy-fr",
+            "path": "83-council-house/74-council-leadership-copy-fr.js"
+          },
+          {
+            "id": "leadership-copy-es",
+            "path": "83-council-house/74-council-leadership-copy-es.js"
+          },
+          {
+            "id": "leadership-copy-hu",
+            "path": "83-council-house/74-council-leadership-copy-hu.js"
+          },
+          {
+            "id": "hardship",
+            "path": "83-council-house/75-council-hardship.js"
+          },
+          {
+            "id": "accountability",
+            "path": "83-council-house/76-council-accountability.js"
+          },
+          {
+            "id": "diplomacy",
+            "path": "83-council-house/77-council-diplomacy.js"
+          },
+          {
+            "id": "campaigns",
+            "path": "83-council-house/78-council-campaigns.js"
+          },
+          {
+            "id": "council-hardship-campaigns-copy-en",
+            "path": "83-council-house/79-council-hardship-campaigns-copy-en.js"
+          },
+          {
+            "id": "council-hardship-campaigns-copy-fr",
+            "path": "83-council-house/79-council-hardship-campaigns-copy-fr.js"
+          },
+          {
+            "id": "council-hardship-campaigns-copy-es",
+            "path": "83-council-house/79-council-hardship-campaigns-copy-es.js"
+          },
+          {
+            "id": "council-hardship-campaigns-copy-hu",
+            "path": "83-council-house/79-council-hardship-campaigns-copy-hu.js"
+          },
+          {
+            "id": "autonomy",
+            "path": "83-council-house/80-council-autonomy.js"
+          },
+          {
+            "id": "council-autonomy-copy-en",
+            "path": "83-council-house/81-council-autonomy-copy-en.js"
+          },
+          {
+            "id": "council-autonomy-copy-fr",
+            "path": "83-council-house/81-council-autonomy-copy-fr.js"
+          },
+          {
+            "id": "council-autonomy-copy-es",
+            "path": "83-council-house/81-council-autonomy-copy-es.js"
+          },
+          {
+            "id": "council-autonomy-copy-hu",
+            "path": "83-council-house/81-council-autonomy-copy-hu.js"
+          },
+          {
+            "id": "public-politics",
+            "path": "83-council-house/82-council-public-politics.js"
+          },
+          {
+            "id": "council-public-politics-copy-en",
+            "path": "83-council-house/83-council-public-politics-copy-en.js"
+          },
+          {
+            "id": "council-public-politics-copy-fr",
+            "path": "83-council-house/83-council-public-politics-copy-fr.js"
+          },
+          {
+            "id": "council-public-politics-copy-es",
+            "path": "83-council-house/83-council-public-politics-copy-es.js"
+          },
+          {
+            "id": "council-public-politics-copy-hu",
+            "path": "83-council-house/83-council-public-politics-copy-hu.js"
+          },
+          {
+            "id": "concordance",
+            "path": "83-council-house/84-council-concordance.js"
+          },
+          {
+            "id": "concordance-copy-en",
+            "path": "83-council-house/85-council-concordance-copy-en.js"
+          },
+          {
+            "id": "concordance-copy-fr",
+            "path": "83-council-house/85-council-concordance-copy-fr.js"
+          },
+          {
+            "id": "concordance-copy-es",
+            "path": "83-council-house/85-council-concordance-copy-es.js"
+          },
+          {
+            "id": "concordance-copy-hu",
+            "path": "83-council-house/85-council-concordance-copy-hu.js"
+          },
+          {
+            "id": "legacies",
+            "path": "83-council-house/86-council-legacies.js"
+          },
+          {
+            "id": "legacies-copy-en",
+            "path": "83-council-house/87-council-legacies-copy-en.js"
+          },
+          {
+            "id": "legacies-copy-fr",
+            "path": "83-council-house/87-council-legacies-copy-fr.js"
+          },
+          {
+            "id": "legacies-copy-es",
+            "path": "83-council-house/87-council-legacies-copy-es.js"
+          },
+          {
+            "id": "legacies-copy-hu",
+            "path": "83-council-house/87-council-legacies-copy-hu.js"
+          },
+          {
+            "id": "public-presence",
+            "path": "83-council-house/88-council-presence.js"
+          }
+        ]
+      },
+      {
+        "id": "assembly-house",
+        "folder": "84-assembly-house"
+      },
+      {
+        "id": "expedition-yard",
+        "folder": "85-expedition-yard",
+        "extensions": [
+          {
+            "id": "lab",
+            "path": "85-expedition-yard/70-expedition-lab.js"
+          },
+          {
+            "id": "lab-scenes",
+            "path": "85-expedition-yard/71-expedition-lab-scenes.js"
+          },
+          {
+            "id": "world",
+            "path": "85-expedition-yard/72-expedition-world.js"
+          },
+          {
+            "id": "narrative",
+            "path": "85-expedition-yard/73-expedition-narrative.js"
+          },
+          {
+            "id": "companions",
+            "path": "85-expedition-yard/74-expedition-companions.js"
+          },
+          {
+            "id": "field",
+            "path": "85-expedition-yard/75-expedition-field.js"
+          }
+        ]
+      },
+      {
+        "id": "entrance-barracks",
+        "folder": "86-entrance-barracks"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "id": "core.extensions",
+      "path": "10-core/00-extensions.js",
+      "after": []
+    },
+    {
+      "id": "languages.core",
+      "path": "00-languages/00-i18n-core.js",
+      "after": []
+    },
+    {
+      "id": "languages.en",
+      "path": "00-languages/01-i18n-en.js",
+      "after": [
+        "languages.core"
+      ]
+    },
+    {
+      "id": "languages.fr",
+      "path": "00-languages/02-i18n-fr.js",
+      "after": [
+        "languages.core",
+        "languages.en"
+      ]
+    },
+    {
+      "id": "languages.es",
+      "path": "00-languages/03-i18n-es.js",
+      "after": [
+        "languages.core",
+        "languages.fr"
+      ]
+    },
+    {
+      "id": "languages.hu",
+      "path": "00-languages/04-i18n-hu.js",
+      "after": [
+        "languages.core",
+        "languages.es"
+      ]
+    },
+    {
+      "id": "core.book-library-catalogue",
+      "path": "10-core/12-book-library-catalogue.js",
+      "after": [
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "core.book-library",
+      "path": "10-core/13-book-library.js",
+      "after": [
+        "core.book-library-catalogue",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "core.state-access",
+      "path": "10-core/00-state-access.js",
+      "after": []
+    },
+    {
+      "id": "core.core-utils",
+      "path": "10-core/00-core-utils.js",
+      "after": [
+        "core.state-access"
+      ]
+    },
+    {
+      "id": "core.pako-codec",
+      "path": "10-core/00a-pako.min.js",
+      "after": [
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "core.fast-storage-codec",
+      "path": "10-core/00b-fast-storage-codec.js",
+      "after": [
+        "core.pako-codec",
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "core.durable-saves",
+      "path": "10-core/00-durable-saves.js",
+      "after": [
+        "core.core-utils",
+        "core.fast-storage-codec"
+      ]
+    },
+    {
+      "id": "core.rng",
+      "path": "10-core/01-rng.js",
+      "after": [
+        "core.state-access",
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "core.difficulty",
+      "path": "10-core/02-difficulty.js",
+      "after": [
+        "languages.core",
+        "core.core-utils",
+        "core.rng"
+      ]
+    },
+    {
+      "id": "core.debug",
+      "path": "10-core/03-debug-record.js",
+      "after": [
+        "languages.core",
+        "core.core-utils",
+        "core.rng",
+        "core.difficulty"
+      ]
+    },
+    {
+      "id": "core.interactive-encounter",
+      "path": "10-core/04-interactive-encounter.js",
+      "after": [
+        "languages.core",
+        "core.core-utils",
+        "core.rng"
+      ]
+    },
+    {
+      "id": "core.intimacy-core",
+      "path": "10-core/04-intimacy-core.js",
+      "after": [
+        "core.core-utils",
+        "core.rng"
+      ]
+    },
+    {
+      "id": "core.debug-render",
+      "path": "10-core/04-debug-render.js",
+      "after": [
+        "core.debug",
+        "core.interactive-encounter",
+        "core.intimacy-core"
+      ]
+    },
+    {
+      "id": "core.navigation",
+      "path": "10-core/02-navigation.js",
+      "after": [
+        "core.state-access",
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "core.journals",
+      "path": "10-core/03-journals.js",
+      "after": [
+        "core.state-access",
+        "core.core-utils",
+        "core.navigation"
+      ]
+    },
+    {
+      "id": "core.event-ledger",
+      "path": "10-core/03-event-ledger.js",
+      "after": [
+        "core.journals",
+        "core.state-access"
+      ]
+    },
+    {
+      "id": "core.personal-chronicle",
+      "path": "10-core/03-personal-chronicle.js",
+      "after": [
+        "core.journals",
+        "core.event-ledger"
+      ]
+    },
+    {
+      "id": "core.bastion-identity",
+      "path": "10-core/05-bastion-identity.js",
+      "after": [
+        "core.core-utils",
+        "core.rng"
+      ]
+    },
+    {
+      "id": "core.canon-registry",
+      "path": "10-core/06-canon-registry.js",
+      "after": [
+        "languages.core",
+        "core.core-utils",
+        "core.bastion-identity"
+      ]
+    },
+    {
+      "id": "core.scene-backgrounds",
+      "path": "10-core/10-scene-backgrounds.js",
+      "after": [
+        "core.core-utils",
+        "core.bastion-identity"
+      ]
+    },
+    {
+      "id": "core.scene-audio",
+      "path": "10-core/11-scene-audio.js",
+      "after": [
+        "core.scene-backgrounds",
+        "core.difficulty"
+      ]
+    },
+    {
+      "id": "core.story-macros",
+      "path": "10-core/20-story-macros.js",
+      "after": [
+        "core.core-utils",
+        "core.scene-backgrounds"
+      ]
+    },
+    {
+      "id": "core.district-ui",
+      "path": "10-core/15-district-ui.js",
+      "after": [
+        "languages.core",
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "core.conversation-providers",
+      "path": "10-core/16-conversation-providers.js",
+      "after": [
+        "core.core-utils",
+        "core.district-ui"
+      ]
+    },
+    {
+      "id": "core.world-time-hooks",
+      "path": "10-core/17-world-time-hooks.js",
+      "after": [
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "core.bastion-weather",
+      "path": "10-core/18-bastion-weather.js",
+      "after": [
+        "core.world-time-hooks",
+        "core.scene-audio",
+        "core.bastion-identity"
+      ]
+    },
+    {
+      "id": "character.data",
+      "path": "20-character/00-character-data.js",
+      "after": [
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "character.copy-en",
+      "path": "20-character/01-character-copy-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "character.data"
+      ]
+    },
+    {
+      "id": "character.copy-fr",
+      "path": "20-character/02-character-copy-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "character.copy-en"
+      ]
+    },
+    {
+      "id": "character.copy-es",
+      "path": "20-character/03-character-copy-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "character.copy-fr"
+      ]
+    },
+    {
+      "id": "character.copy-hu",
+      "path": "20-character/04-character-copy-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "character.copy-es"
+      ]
+    },
+    {
+      "id": "character.learning-copy-en",
+      "path": "20-character/11-learning-copy-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "character.copy-hu"
+      ]
+    },
+    {
+      "id": "character.learning-copy-fr",
+      "path": "20-character/12-learning-copy-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "character.learning-copy-en"
+      ]
+    },
+    {
+      "id": "character.learning-copy-es",
+      "path": "20-character/13-learning-copy-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "character.learning-copy-fr"
+      ]
+    },
+    {
+      "id": "character.learning-copy-hu",
+      "path": "20-character/14-learning-copy-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "character.learning-copy-es"
+      ]
+    },
+    {
+      "id": "character.system",
+      "path": "20-character/10-character-system.js",
+      "after": [
+        "core.core-utils",
+        "character.learning-copy-hu"
+      ]
+    },
+    {
+      "id": "character.trait-effects",
+      "path": "20-character/12-trait-effects.js",
+      "after": [
+        "character.system",
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "character.gambling-luck",
+      "path": "20-character/16-gambling-luck.js",
+      "after": [
+        "character.trait-effects",
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "character.gambling-luck-copy",
+      "path": "20-character/17-gambling-luck-copy.js",
+      "after": [
+        "languages.core",
+        "character.gambling-luck"
+      ]
+    },
+    {
+      "id": "character.learning-system",
+      "path": "20-character/15-learning-system.js",
+      "after": [
+        "core.core-utils",
+        "character.system",
+        "core.district-ui",
+        "character.trait-effects"
+      ]
+    },
+    {
+      "id": "character.ui",
+      "path": "20-character/20-character-ui.js",
+      "after": [
+        "core.core-utils",
+        "character.learning-system"
+      ]
+    },
+    {
+      "id": "prologue.age-gate",
+      "path": "30-prologue/00-age-gate.js",
+      "after": [
+        "languages.core"
+      ]
+    },
+    {
+      "id": "prologue.admission-system",
+      "path": "30-prologue/00-admission-system.js",
+      "after": [
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "prologue.copy-en",
+      "path": "30-prologue/01-prologue-copy-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "prologue.admission-system"
+      ]
+    },
+    {
+      "id": "prologue.copy-fr",
+      "path": "30-prologue/02-prologue-copy-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "prologue.copy-en"
+      ]
+    },
+    {
+      "id": "prologue.copy-es",
+      "path": "30-prologue/03-prologue-copy-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "prologue.copy-fr"
+      ]
+    },
+    {
+      "id": "prologue.copy-hu",
+      "path": "30-prologue/04-prologue-copy-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "prologue.copy-es"
+      ]
+    },
+    {
+      "id": "survival.copy-en",
+      "path": "35-survival/00-survival-copy-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "survival.copy-fr",
+      "path": "35-survival/01-survival-copy-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "survival.copy-en"
+      ]
+    },
+    {
+      "id": "survival.copy-es",
+      "path": "35-survival/02-survival-copy-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "survival.copy-fr"
+      ]
+    },
+    {
+      "id": "survival.copy-hu",
+      "path": "35-survival/03-survival-copy-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "survival.copy-es"
+      ]
+    },
+    {
+      "id": "survival.activity-system",
+      "path": "35-survival/09-survival-activity-system.js",
+      "after": [
+        "core.core-utils",
+        "survival.copy-hu",
+        "core.world-time-hooks",
+        "character.trait-effects"
+      ]
+    },
+    {
+      "id": "survival.system",
+      "path": "35-survival/10-survival-system.js",
+      "after": [
+        "survival.activity-system"
+      ]
+    },
+    {
+      "id": "world.world-copy-en",
+      "path": "40-world/01-world-copy-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "world.world-copy-fr",
+      "path": "40-world/02-world-copy-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "world.world-copy-en"
+      ]
+    },
+    {
+      "id": "world.world-copy-es",
+      "path": "40-world/03-world-copy-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "world.world-copy-fr"
+      ]
+    },
+    {
+      "id": "world.world-copy-hu",
+      "path": "40-world/04-world-copy-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "world.world-copy-es"
+      ]
+    },
+    {
+      "id": "world.item-hints-en",
+      "path": "40-world/04-item-hints-en.js",
+      "after": [
+        "world.world-copy-hu"
+      ]
+    },
+    {
+      "id": "world.item-hints-fr",
+      "path": "40-world/04-item-hints-fr.js",
+      "after": [
+        "world.item-hints-en"
+      ]
+    },
+    {
+      "id": "world.item-hints-es",
+      "path": "40-world/04-item-hints-es.js",
+      "after": [
+        "world.item-hints-fr"
+      ]
+    },
+    {
+      "id": "world.item-hints-hu",
+      "path": "40-world/04-item-hints-hu.js",
+      "after": [
+        "world.item-hints-es"
+      ]
+    },
+    {
+      "id": "world.items-registry",
+      "path": "40-world/05-items-registry.js",
+      "after": [
+        "core.rng",
+        "world.world-copy-hu",
+        "world.item-hints-hu"
+      ]
+    },
+    {
+      "id": "world.items-equipment",
+      "path": "40-world/06-items-equipment.js",
+      "after": [
+        "world.items-registry"
+      ]
+    },
+    {
+      "id": "world.items-medical",
+      "path": "40-world/07-items-medical.js",
+      "after": [
+        "world.items-equipment"
+      ]
+    },
+    {
+      "id": "world.items-material",
+      "path": "40-world/08-items-material.js",
+      "after": [
+        "world.items-medical"
+      ]
+    },
+    {
+      "id": "world.items-relic",
+      "path": "40-world/09-items-relic.js",
+      "after": [
+        "world.items-material"
+      ]
+    },
+    {
+      "id": "world.items-object",
+      "path": "40-world/10-items-object.js",
+      "after": [
+        "world.items-relic"
+      ]
+    },
+    {
+      "id": "world.items-tool",
+      "path": "40-world/11-items-tool.js",
+      "after": [
+        "world.items-object"
+      ]
+    },
+    {
+      "id": "world.items-resource",
+      "path": "40-world/12-items-resource.js",
+      "after": [
+        "world.items-tool"
+      ]
+    },
+    {
+      "id": "world.world-system",
+      "path": "40-world/10-world-system.js",
+      "after": [
+        "core.core-utils",
+        "world.world-copy-hu",
+        "world.items-resource",
+        "core.debug-render",
+        "core.conversation-providers",
+        "core.world-time-hooks"
+      ]
+    },
+    {
+      "id": "world.scheduled-meetings",
+      "path": "40-world/12-scheduled-meetings.js",
+      "after": [
+        "world.world-system",
+        "core.personal-chronicle"
+      ]
+    },
+    {
+      "id": "world.meetings-translations",
+      "path": "40-world/13-meetings-translations.js",
+      "after": [
+        "world.scheduled-meetings",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "world.conversation-ui",
+      "path": "40-world/11-world-conversation-ui.js",
+      "after": [
+        "world.world-system",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "world.bastion-map-system",
+      "path": "40-world/20-bastion-map-system.js",
+      "after": [
+        "core.core-utils",
+        "world.world-system"
+      ]
+    },
+    {
+      "id": "world.casual-work-system",
+      "path": "40-world/24-casual-work-system.js",
+      "after": [
+        "core.core-utils",
+        "world.bastion-map-system"
+      ]
+    },
+    {
+      "id": "world.careers-registry",
+      "path": "40-world/25-careers-registry.js",
+      "after": [
+        "core.core-utils",
+        "world.casual-work-system",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "world.standard-workplace-career",
+      "path": "40-world/26-standard-workplace-career.js",
+      "after": [
+        "world.careers-registry",
+        "core.district-ui"
+      ]
+    },
+    {
+      "id": "world.sabotage-system",
+      "path": "40-world/26-sabotage-system.js",
+      "after": [
+        "core.journals",
+        "world.careers-registry",
+        "world.world-system"
+      ]
+    },
+    {
+      "id": "world.inventory-system",
+      "path": "40-world/30-inventory-system.js",
+      "after": [
+        "core.core-utils",
+        "world.careers-registry",
+        "world.items-registry"
+      ]
+    },
+    {
+      "id": "world.story-objects",
+      "path": "40-world/31-story-objects.js",
+      "after": [
+        "world.inventory-system",
+        "world.items-registry",
+        "core.event-ledger",
+        "core.conversation-providers",
+        "core.world-time-hooks"
+      ]
+    },
+    {
+      "id": "world.debt-notebook",
+      "path": "40-world/32-debt-notebook.js",
+      "after": [
+        "world.story-objects",
+        "core.conversation-providers",
+        "core.event-ledger"
+      ]
+    },
+    {
+      "id": "world.dirty-economy-system",
+      "path": "40-world/27-dirty-economy-system.js",
+      "after": [
+        "world.inventory-system",
+        "world.careers-registry",
+        "world.sabotage-system",
+        "core.rng",
+        "core.world-time-hooks"
+      ]
+    },
+    {
+      "id": "world.context-events-system",
+      "path": "40-world/35-context-events-system.js",
+      "after": [
+        "core.rng",
+        "core.journals",
+        "world.world-system",
+        "world.inventory-system"
+      ]
+    },
+    {
+      "id": "world.bastion-hope-system",
+      "path": "40-world/28-bastion-hope-system.js",
+      "after": [
+        "world.context-events-system",
+        "world.dirty-economy-system",
+        "core.world-time-hooks"
+      ]
+    },
+    {
+      "id": "world.hum-activity-system",
+      "path": "40-world/36-hum-activity-system.js",
+      "after": [
+        "world.context-events-system",
+        "survival.system",
+        "core.rng"
+      ]
+    },
+    {
+      "id": "rumours.texts-en",
+      "path": "41-rumours/00-rumours-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "rumours.texts-fr",
+      "path": "41-rumours/01-rumours-texts-fr.js",
+      "after": [
+        "rumours.texts-en"
+      ]
+    },
+    {
+      "id": "rumours.texts-es",
+      "path": "41-rumours/02-rumours-texts-es.js",
+      "after": [
+        "rumours.texts-fr"
+      ]
+    },
+    {
+      "id": "rumours.texts-hu",
+      "path": "41-rumours/03-rumours-texts-hu.js",
+      "after": [
+        "rumours.texts-es"
+      ]
+    },
+    {
+      "id": "rumours.data",
+      "path": "41-rumours/10-rumours-data.js",
+      "after": [
+        "rumours.texts-hu",
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "rumours.system",
+      "path": "41-rumours/20-rumours-system.js",
+      "after": [
+        "rumours.data",
+        "world.dirty-economy-system",
+        "world.context-events-system",
+        "world.world-system",
+        "core.rng"
+      ]
+    },
+    {
+      "id": "rumours.interface",
+      "path": "41-rumours/30-rumours-interface.js",
+      "after": [
+        "rumours.system",
+        "core.district-ui"
+      ]
+    },
+    {
+      "id": "district.central-square.texts-en",
+      "path": "45-central-square/00-central-square-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.central-square.texts-fr",
+      "path": "45-central-square/01-central-square-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.central-square.texts-en"
+      ]
+    },
+    {
+      "id": "district.central-square.texts-es",
+      "path": "45-central-square/02-central-square-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.central-square.texts-fr"
+      ]
+    },
+    {
+      "id": "district.central-square.texts-hu",
+      "path": "45-central-square/03-central-square-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.central-square.texts-es"
+      ]
+    },
+    {
+      "id": "district.central-square.data",
+      "path": "45-central-square/10-central-square-data.js",
+      "after": [
+        "core.core-utils",
+        "district.central-square.texts-hu",
+        "world.items-registry"
+      ]
+    },
+    {
+      "id": "district.central-square.state",
+      "path": "45-central-square/20-central-square-state.js",
+      "after": [
+        "district.central-square.data"
+      ]
+    },
+    {
+      "id": "district.central-square.economy",
+      "path": "45-central-square/30-central-square-economy.js",
+      "after": [
+        "district.central-square.state"
+      ]
+    },
+    {
+      "id": "district.central-square.career",
+      "path": "45-central-square/40-central-square-career.js",
+      "after": [
+        "district.central-square.economy",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "district.central-square.events",
+      "path": "45-central-square/50-central-square-events.js",
+      "after": [
+        "district.central-square.career"
+      ]
+    },
+    {
+      "id": "district.central-square.interface",
+      "path": "45-central-square/60-central-square-interface.js",
+      "after": [
+        "district.central-square.events",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "district.central-square.interface-commerce",
+      "path": "45-central-square/61-central-square-interface-commerce.js",
+      "after": [
+        "district.central-square.interface"
+      ]
+    },
+    {
+      "id": "district.central-square.interface-social",
+      "path": "45-central-square/62-central-square-interface-social.js",
+      "after": [
+        "district.central-square.interface-commerce"
+      ]
+    },
+    {
+      "id": "district.central-square.art-copy",
+      "path": "45-central-square/63-art-copy.js",
+      "after": [
+        "district.central-square.interface-social",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.central-square.art-career",
+      "path": "45-central-square/64-art-career.js",
+      "after": [
+        "district.central-square.art-copy",
+        "core.event-ledger"
+      ]
+    },
+    {
+      "id": "district.central-square.art-voices",
+      "path": "45-central-square/65-art-voices.js",
+      "after": [
+        "district.central-square.art-career",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "district.central-square.art-ui",
+      "path": "45-central-square/66-art-ui.js",
+      "after": [
+        "district.central-square.art-voices",
+        "core.district-ui"
+      ]
+    },
+    {
+      "id": "district.central-square.expedition-art",
+      "path": "45-central-square/67-expedition-art.js",
+      "after": [
+        "district.central-square.art-ui"
+      ]
+    },
+    {
+      "id": "district.central-square.art-arrivals-copy",
+      "path": "45-central-square/68-art-arrivals-copy.js",
+      "after": [
+        "district.central-square.expedition-art",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.central-square.market-stalls",
+      "path": "45-central-square/69-market-stalls.js",
+      "after": [
+        "district.central-square.art-arrivals-copy",
+        "core.district-ui"
+      ]
+    },
+    {
+      "id": "district.central-square.market-assortment",
+      "path": "45-central-square/70-market-assortment.js",
+      "after": [
+        "district.central-square.market-stalls",
+        "district.central-square.data"
+      ]
+    },
+    {
+      "id": "district.workshops.texts-en",
+      "path": "46-workshops/00-workshops-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.workshops.texts-fr",
+      "path": "46-workshops/01-workshops-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.workshops.texts-en"
+      ]
+    },
+    {
+      "id": "district.workshops.texts-es",
+      "path": "46-workshops/02-workshops-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.workshops.texts-fr"
+      ]
+    },
+    {
+      "id": "district.workshops.texts-hu",
+      "path": "46-workshops/03-workshops-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.workshops.texts-es"
+      ]
+    },
+    {
+      "id": "district.workshops.data",
+      "path": "46-workshops/10-workshops-data.js",
+      "after": [
+        "core.core-utils",
+        "district.workshops.texts-hu",
+        "world.items-registry",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.workshops.state",
+      "path": "46-workshops/20-workshops-state.js",
+      "after": [
+        "district.workshops.data",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "core.casual-work-outcomes",
+      "path": "10-core/05-casual-work-outcomes.js",
+      "after": [
+        "core.core-utils",
+        "core.difficulty"
+      ]
+    },
+    {
+      "id": "district.workshops.economy",
+      "path": "46-workshops/30-workshops-economy.js",
+      "after": [
+        "district.workshops.state",
+        "world.sabotage-system",
+        "core.casual-work-outcomes"
+      ]
+    },
+    {
+      "id": "district.workshops.career",
+      "path": "46-workshops/40-workshops-career.js",
+      "after": [
+        "district.workshops.economy",
+        "world.sabotage-system",
+        "world.standard-workplace-career",
+        "world.story-objects"
+      ]
+    },
+    {
+      "id": "district.workshops.events",
+      "path": "46-workshops/50-workshops-events.js",
+      "after": [
+        "district.workshops.career",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.workshops.interface",
+      "path": "46-workshops/60-workshops-interface.js",
+      "after": [
+        "district.workshops.events",
+        "world.sabotage-system",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "district.insect-works.texts-en",
+      "path": "47-insect-works/00-insect-works-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.insect-works.texts-fr",
+      "path": "47-insect-works/01-insect-works-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.insect-works.texts-en"
+      ]
+    },
+    {
+      "id": "district.insect-works.texts-es",
+      "path": "47-insect-works/02-insect-works-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.insect-works.texts-fr"
+      ]
+    },
+    {
+      "id": "district.insect-works.texts-hu",
+      "path": "47-insect-works/03-insect-works-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.insect-works.texts-es"
+      ]
+    },
+    {
+      "id": "district.insect-works.data",
+      "path": "47-insect-works/10-insect-works-data.js",
+      "after": [
+        "core.core-utils",
+        "district.insect-works.texts-hu",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.insect-works.state",
+      "path": "47-insect-works/20-insect-works-state.js",
+      "after": [
+        "district.insect-works.data",
+        "world.sabotage-system",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "district.insect-works.economy",
+      "path": "47-insect-works/30-insect-works-economy.js",
+      "after": [
+        "district.insect-works.state",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.insect-works.career",
+      "path": "47-insect-works/40-insect-works-career.js",
+      "after": [
+        "district.insect-works.economy",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.insect-works.events",
+      "path": "47-insect-works/50-insect-works-events.js",
+      "after": [
+        "district.insect-works.career",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.mycelium-works.texts-en",
+      "path": "48-mycelium-works/00-mycelium-works-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.mycelium-works.texts-fr",
+      "path": "48-mycelium-works/01-mycelium-works-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.mycelium-works.texts-en"
+      ]
+    },
+    {
+      "id": "district.mycelium-works.texts-es",
+      "path": "48-mycelium-works/02-mycelium-works-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.mycelium-works.texts-fr"
+      ]
+    },
+    {
+      "id": "district.mycelium-works.texts-hu",
+      "path": "48-mycelium-works/03-mycelium-works-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.mycelium-works.texts-es"
+      ]
+    },
+    {
+      "id": "district.mycelium-works.data",
+      "path": "48-mycelium-works/10-mycelium-works-data.js",
+      "after": [
+        "core.core-utils",
+        "district.mycelium-works.texts-hu",
+        "world.items-registry",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.mycelium-works.state",
+      "path": "48-mycelium-works/20-mycelium-works-state.js",
+      "after": [
+        "district.mycelium-works.data",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.mycelium-works.economy",
+      "path": "48-mycelium-works/30-mycelium-works-economy.js",
+      "after": [
+        "district.mycelium-works.state",
+        "world.sabotage-system",
+        "core.casual-work-outcomes"
+      ]
+    },
+    {
+      "id": "district.mycelium-works.career",
+      "path": "48-mycelium-works/40-mycelium-works-career.js",
+      "after": [
+        "district.mycelium-works.economy",
+        "world.sabotage-system",
+        "world.standard-workplace-career"
+      ]
+    },
+    {
+      "id": "district.mycelium-works.events",
+      "path": "48-mycelium-works/50-mycelium-works-events.js",
+      "after": [
+        "district.mycelium-works.career",
+        "world.sabotage-system",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "district.mycelium-works.interface",
+      "path": "48-mycelium-works/60-mycelium-works-interface.js",
+      "after": [
+        "district.mycelium-works.events",
+        "world.sabotage-system",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "district.communal-restaurant.texts-en",
+      "path": "49-communal-restaurant/00-communal-restaurant-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.communal-restaurant.texts-fr",
+      "path": "49-communal-restaurant/01-communal-restaurant-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.communal-restaurant.texts-en"
+      ]
+    },
+    {
+      "id": "district.communal-restaurant.texts-es",
+      "path": "49-communal-restaurant/02-communal-restaurant-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.communal-restaurant.texts-fr"
+      ]
+    },
+    {
+      "id": "district.communal-restaurant.texts-hu",
+      "path": "49-communal-restaurant/03-communal-restaurant-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.communal-restaurant.texts-es"
+      ]
+    },
+    {
+      "id": "district.communal-restaurant.data",
+      "path": "49-communal-restaurant/10-communal-restaurant-data.js",
+      "after": [
+        "core.core-utils",
+        "district.communal-restaurant.texts-hu",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.communal-restaurant.state",
+      "path": "49-communal-restaurant/20-communal-restaurant-state.js",
+      "after": [
+        "district.communal-restaurant.data",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.communal-restaurant.economy",
+      "path": "49-communal-restaurant/30-communal-restaurant-economy.js",
+      "after": [
+        "district.communal-restaurant.state",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.communal-restaurant.career",
+      "path": "49-communal-restaurant/40-communal-restaurant-career.js",
+      "after": [
+        "district.communal-restaurant.economy",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.communal-restaurant.events",
+      "path": "49-communal-restaurant/50-communal-restaurant-events.js",
+      "after": [
+        "district.communal-restaurant.career",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.communal-restaurant.interface",
+      "path": "49-communal-restaurant/60-communal-restaurant-interface.js",
+      "after": [
+        "district.communal-restaurant.events",
+        "world.sabotage-system",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "district.warehouses.texts-en",
+      "path": "49-warehouses/00-warehouses-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.warehouses.texts-fr",
+      "path": "49-warehouses/01-warehouses-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.warehouses.texts-en"
+      ]
+    },
+    {
+      "id": "district.warehouses.texts-es",
+      "path": "49-warehouses/02-warehouses-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.warehouses.texts-fr"
+      ]
+    },
+    {
+      "id": "district.warehouses.texts-hu",
+      "path": "49-warehouses/03-warehouses-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.warehouses.texts-es"
+      ]
+    },
+    {
+      "id": "district.warehouses.data",
+      "path": "49-warehouses/10-warehouses-data.js",
+      "after": [
+        "core.core-utils",
+        "district.warehouses.texts-hu",
+        "world.items-registry",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.warehouses.state",
+      "path": "49-warehouses/20-warehouses-state.js",
+      "after": [
+        "district.warehouses.data",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.warehouses.economy",
+      "path": "49-warehouses/30-warehouses-economy.js",
+      "after": [
+        "district.warehouses.state",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.warehouses.career",
+      "path": "49-warehouses/40-warehouses-career.js",
+      "after": [
+        "district.warehouses.economy",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.warehouses.events",
+      "path": "49-warehouses/50-warehouses-events.js",
+      "after": [
+        "district.warehouses.career",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.warehouses.interface",
+      "path": "49-warehouses/60-warehouses-interface.js",
+      "after": [
+        "district.warehouses.events",
+        "world.sabotage-system",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "npc.data",
+      "path": "50-npc/00-npc-data.js",
+      "after": [
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "npc.generation-core",
+      "path": "50-npc/08-npc-generation-core.js",
+      "after": [
+        "core.core-utils",
+        "npc.data"
+      ]
+    },
+    {
+      "id": "npc.relationship-seeding",
+      "path": "50-npc/09-npc-relationship-seeding.js",
+      "after": [
+        "npc.generation-core"
+      ]
+    },
+    {
+      "id": "npc.population-system",
+      "path": "50-npc/10-npc-population-system.js",
+      "after": [
+        "npc.relationship-seeding"
+      ]
+    },
+    {
+      "id": "npc.skill-mentor-registry",
+      "path": "50-npc/15-skill-mentor-registry.js",
+      "after": [
+        "core.core-utils",
+        "core.rng",
+        "character.learning-system",
+        "npc.population-system",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "npc.mentor-turnover-i18n",
+      "path": "50-npc/16-mentor-turnover-i18n.js",
+      "after": [
+        "languages.core",
+        "npc.skill-mentor-registry"
+      ]
+    },
+    {
+      "id": "npc.schedule-hooks",
+      "path": "50-npc/19-npc-schedule-hooks.js",
+      "after": [
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "npc.schedule-system",
+      "path": "50-npc/20-npc-schedule-system.js",
+      "after": [
+        "core.core-utils",
+        "npc.population-system",
+        "npc.skill-mentor-registry",
+        "npc.schedule-hooks"
+      ]
+    },
+    {
+      "id": "npc.dialogue-en",
+      "path": "50-npc/30-npc-dialogue-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "npc.schedule-system"
+      ]
+    },
+    {
+      "id": "npc.dialogue-fr",
+      "path": "50-npc/31-npc-dialogue-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "npc.dialogue-en"
+      ]
+    },
+    {
+      "id": "npc.dialogue-es",
+      "path": "50-npc/32-npc-dialogue-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "npc.dialogue-fr"
+      ]
+    },
+    {
+      "id": "npc.dialogue-hu",
+      "path": "50-npc/33-npc-dialogue-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "npc.dialogue-es"
+      ]
+    },
+    {
+      "id": "npc.conversation-system",
+      "path": "50-npc/40-npc-conversation-system.js",
+      "after": [
+        "core.core-utils",
+        "npc.dialogue-hu"
+      ]
+    },
+    {
+      "id": "interactions.resolution-system",
+      "path": "55-interactions/00-interaction-resolution-system.js",
+      "after": [
+        "core.core-utils",
+        "core.debug"
+      ]
+    },
+    {
+      "id": "npc.marek-train-events",
+      "path": "50-npc/41-marek-train-events.js",
+      "after": [
+        "npc.conversation-system",
+        "world.context-events-system",
+        "interactions.resolution-system"
+      ]
+    },
+    {
+      "id": "interactions.fight-texts-en",
+      "path": "55-interactions/10-fight-minigame-texts-en.js",
+      "after": [
+        "languages.core",
+        "interactions.resolution-system"
+      ]
+    },
+    {
+      "id": "interactions.fight-texts-fr",
+      "path": "55-interactions/11-fight-minigame-texts-fr.js",
+      "after": [
+        "languages.core",
+        "interactions.fight-texts-en"
+      ]
+    },
+    {
+      "id": "interactions.fight-texts-es",
+      "path": "55-interactions/12-fight-minigame-texts-es.js",
+      "after": [
+        "languages.core",
+        "interactions.fight-texts-fr"
+      ]
+    },
+    {
+      "id": "interactions.fight-texts-hu",
+      "path": "55-interactions/13-fight-minigame-texts-hu.js",
+      "after": [
+        "languages.core",
+        "interactions.fight-texts-es"
+      ]
+    },
+    {
+      "id": "interactions.fight-minigame",
+      "path": "55-interactions/20-fight-minigame.js",
+      "after": [
+        "interactions.fight-texts-hu",
+        "survival.system",
+        "world.world-system",
+        "npc.population-system"
+      ]
+    },
+    {
+      "id": "interactions.fight-club",
+      "path": "55-interactions/30-underground-fight-club.js",
+      "after": [
+        "interactions.fight-minigame",
+        "world.context-events-system"
+      ]
+    },
+    {
+      "id": "social.actions-data",
+      "path": "60-social/00-social-actions-data.js",
+      "after": [
+        "core.core-utils",
+        "world.items-registry"
+      ]
+    },
+    {
+      "id": "social.dialogue-en",
+      "path": "60-social/10-social-dialogue-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "social.actions-data"
+      ]
+    },
+    {
+      "id": "social.dialogue-fr",
+      "path": "60-social/11-social-dialogue-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "social.dialogue-en"
+      ]
+    },
+    {
+      "id": "social.dialogue-es",
+      "path": "60-social/12-social-dialogue-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "social.dialogue-fr"
+      ]
+    },
+    {
+      "id": "social.dialogue-hu",
+      "path": "60-social/13-social-dialogue-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "social.dialogue-es"
+      ]
+    },
+    {
+      "id": "social.actions-registry",
+      "path": "60-social/19-social-actions-registry.js",
+      "after": [
+        "core.core-utils"
+      ]
+    },
+    {
+      "id": "social.actions-base",
+      "path": "60-social/18-social-actions-base.js",
+      "after": [
+        "core.core-utils",
+        "social.dialogue-hu",
+        "social.actions-data"
+      ]
+    },
+    {
+      "id": "social.actions-system",
+      "path": "60-social/20-social-actions-system.js",
+      "after": [
+        "social.actions-base",
+        "social.actions-registry"
+      ]
+    },
+    {
+      "id": "social.actions-builtins",
+      "path": "60-social/21-social-actions-builtins.js",
+      "after": [
+        "social.actions-system"
+      ]
+    },
+    {
+      "id": "npc.social-memory",
+      "path": "50-npc/42-npc-social-memory.js",
+      "after": [
+        "npc.conversation-system",
+        "world.dirty-economy-system",
+        "social.actions-builtins"
+      ]
+    },
+    {
+      "id": "npc.life-history",
+      "path": "50-npc/51-npc-life-history.js",
+      "after": [
+        "npc.social-memory",
+        "core.event-ledger",
+        "npc.population-system"
+      ]
+    },
+    {
+      "id": "npc.consequence-chain",
+      "path": "50-npc/52-npc-consequence-chain.js",
+      "after": [
+        "npc.life-history",
+        "core.world-time-hooks",
+        "core.conversation-providers",
+        "world.world-system",
+        "social.actions-builtins"
+      ]
+    },
+    {
+      "id": "npc.behaviour-profile",
+      "path": "50-npc/43-npc-behaviour-profile.js",
+      "after": [
+        "npc.social-memory",
+        "interactions.resolution-system"
+      ]
+    },
+    {
+      "id": "social.romance-dates",
+      "path": "60-social/22-romance-dates.js",
+      "after": [
+        "social.actions-builtins",
+        "npc.behaviour-profile",
+        "world.world-system",
+        "core.interactive-encounter",
+        "core.world-time-hooks",
+        "core.intimacy-core"
+      ]
+    },
+    {
+      "id": "npc.desire-profile",
+      "path": "50-npc/44-npc-desire-profile.js",
+      "after": [
+        "npc.behaviour-profile",
+        "social.romance-dates",
+        "npc.conversation-system",
+        "social.actions-builtins"
+      ]
+    },
+    {
+      "id": "npc.personal-economy",
+      "path": "50-npc/45-npc-personal-economy.js",
+      "after": [
+        "npc.behaviour-profile",
+        "world.dirty-economy-system",
+        "social.actions-builtins"
+      ]
+    },
+    {
+      "id": "npc.social-aftermath",
+      "path": "50-npc/46-npc-social-aftermath.js",
+      "after": [
+        "core.event-ledger",
+        "core.conversation-providers",
+        "npc.social-memory",
+        "npc.behaviour-profile",
+        "npc.personal-economy"
+      ]
+    },
+    {
+      "id": "npc.social-aftermath-translations",
+      "path": "50-npc/47-npc-social-aftermath-translations.js",
+      "after": [
+        "npc.social-aftermath",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.social-ripples",
+      "path": "50-npc/48-npc-social-ripples.js",
+      "after": [
+        "npc.social-aftermath",
+        "npc.behaviour-profile",
+        "core.world-time-hooks"
+      ]
+    },
+    {
+      "id": "npc.social-ripples-translations",
+      "path": "50-npc/49-npc-social-ripples-translations.js",
+      "after": [
+        "npc.social-ripples",
+        "npc.social-aftermath-translations"
+      ]
+    },
+    {
+      "id": "npc.social-autonomy-texts",
+      "path": "50-npc/53-npc-social-autonomy-texts.js",
+      "after": [
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.power-levers",
+      "path": "50-npc/52b-power-levers.js",
+      "after": [
+        "npc.life-history",
+        "npc.personal-economy",
+        "npc.behaviour-profile",
+        "core.rng",
+        "core.event-ledger",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "npc.power-lever-texts",
+      "path": "50-npc/53b-power-lever-texts.js",
+      "after": [
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.social-fabric",
+      "path": "50-npc/53l-social-fabric-core.js",
+      "after": [
+        "core.state-access",
+        "core.event-ledger",
+        "core.rng",
+        "npc.life-history",
+        "npc.social-autonomy-texts"
+      ]
+    },
+    {
+      "id": "npc.social-autonomy",
+      "path": "50-npc/54-npc-social-autonomy.js",
+      "after": [
+        "npc.life-history",
+        "npc.personal-economy",
+        "npc.behaviour-profile",
+        "core.world-time-hooks",
+        "core.event-ledger",
+        "core.conversation-providers",
+        "rumours.system",
+        "npc.social-autonomy-texts",
+        "npc.power-levers",
+        "npc.power-lever-texts",
+        "npc.social-fabric"
+      ]
+    },
+    {
+      "id": "npc.resident-echoes-texts",
+      "path": "50-npc/56-resident-echoes-texts.js",
+      "after": [
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.resident-echoes",
+      "path": "50-npc/56-resident-echoes.js",
+      "after": [
+        "npc.social-autonomy",
+        "rumours.interface",
+        "npc.resident-echoes-texts",
+        "core.district-ui",
+        "npc.life-history"
+      ]
+    },
+    {
+      "id": "npc.narrative-casting",
+      "path": "50-npc/55-narrative-casting.js",
+      "after": [
+        "npc.life-history",
+        "npc.behaviour-profile",
+        "core.rng"
+      ]
+    },
+    {
+      "id": "npc.initiative-events",
+      "path": "50-npc/44-npc-initiative-events.js",
+      "after": [
+        "world.context-events-system",
+        "world.dirty-economy-system",
+        "social.actions-builtins",
+        "npc.personal-economy",
+        "npc.desire-profile",
+        "social.romance-dates"
+      ]
+    },
+    {
+      "id": "district.infirmary.texts-en",
+      "path": "70-infirmary/00-infirmary-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.infirmary.texts-fr",
+      "path": "70-infirmary/01-infirmary-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.infirmary.texts-en"
+      ]
+    },
+    {
+      "id": "district.infirmary.texts-es",
+      "path": "70-infirmary/02-infirmary-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.infirmary.texts-fr"
+      ]
+    },
+    {
+      "id": "district.infirmary.texts-hu",
+      "path": "70-infirmary/03-infirmary-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.infirmary.texts-es"
+      ]
+    },
+    {
+      "id": "district.infirmary.data",
+      "path": "70-infirmary/10-infirmary-data.js",
+      "after": [
+        "core.core-utils",
+        "district.infirmary.texts-hu",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.infirmary.state",
+      "path": "70-infirmary/20-infirmary-state.js",
+      "after": [
+        "district.infirmary.data",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.infirmary.economy",
+      "path": "70-infirmary/30-infirmary-economy.js",
+      "after": [
+        "district.infirmary.state",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.infirmary.career",
+      "path": "70-infirmary/40-infirmary-career.js",
+      "after": [
+        "district.infirmary.economy",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.infirmary.events",
+      "path": "70-infirmary/50-infirmary-events.js",
+      "after": [
+        "district.infirmary.career",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.infirmary.interface",
+      "path": "70-infirmary/60-infirmary-interface.js",
+      "after": [
+        "district.infirmary.events",
+        "world.sabotage-system",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "housing.copy-en-admission",
+      "path": "80-housing/00-housing-copy-en-admission.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "housing.copy-en-reactions",
+      "path": "80-housing/00-housing-copy-en-reactions.js",
+      "after": [
+        "housing.copy-en-admission"
+      ]
+    },
+    {
+      "id": "housing.copy-en-choice-acceptable",
+      "path": "80-housing/00-housing-copy-en-choice-acceptable.js",
+      "after": [
+        "housing.copy-en-reactions"
+      ]
+    },
+    {
+      "id": "housing.copy-en-choice-wary",
+      "path": "80-housing/00-housing-copy-en-choice-wary.js",
+      "after": [
+        "housing.copy-en-choice-acceptable"
+      ]
+    },
+    {
+      "id": "housing.copy-en-choice-rejecting",
+      "path": "80-housing/00-housing-copy-en-choice-rejecting.js",
+      "after": [
+        "housing.copy-en-choice-wary"
+      ]
+    },
+    {
+      "id": "housing.copy-en-assignment",
+      "path": "80-housing/00-housing-copy-en-assignment.js",
+      "after": [
+        "housing.copy-en-choice-rejecting"
+      ]
+    },
+    {
+      "id": "housing.copy-en-home",
+      "path": "80-housing/00-housing-copy-en-home.js",
+      "after": [
+        "housing.copy-en-assignment"
+      ]
+    },
+    {
+      "id": "housing.copy-fr-admission",
+      "path": "80-housing/01-housing-copy-fr-admission.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "housing.copy-en-home"
+      ]
+    },
+    {
+      "id": "housing.copy-fr-reactions",
+      "path": "80-housing/01-housing-copy-fr-reactions.js",
+      "after": [
+        "housing.copy-fr-admission"
+      ]
+    },
+    {
+      "id": "housing.copy-fr-choice-acceptable",
+      "path": "80-housing/01-housing-copy-fr-choice-acceptable.js",
+      "after": [
+        "housing.copy-fr-reactions"
+      ]
+    },
+    {
+      "id": "housing.copy-fr-choice-wary",
+      "path": "80-housing/01-housing-copy-fr-choice-wary.js",
+      "after": [
+        "housing.copy-fr-choice-acceptable"
+      ]
+    },
+    {
+      "id": "housing.copy-fr-choice-rejecting",
+      "path": "80-housing/01-housing-copy-fr-choice-rejecting.js",
+      "after": [
+        "housing.copy-fr-choice-wary"
+      ]
+    },
+    {
+      "id": "housing.copy-fr-variants",
+      "path": "80-housing/01-housing-copy-fr-variants.js",
+      "after": [
+        "housing.copy-fr-choice-rejecting"
+      ]
+    },
+    {
+      "id": "housing.copy-fr-assignment",
+      "path": "80-housing/01-housing-copy-fr-assignment.js",
+      "after": [
+        "housing.copy-fr-variants"
+      ]
+    },
+    {
+      "id": "housing.copy-fr-home",
+      "path": "80-housing/01-housing-copy-fr-home.js",
+      "after": [
+        "housing.copy-fr-assignment"
+      ]
+    },
+    {
+      "id": "housing.copy-es-admission",
+      "path": "80-housing/02-housing-copy-es-admission.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "housing.copy-fr-home"
+      ]
+    },
+    {
+      "id": "housing.copy-es-reactions",
+      "path": "80-housing/02-housing-copy-es-reactions.js",
+      "after": [
+        "housing.copy-es-admission"
+      ]
+    },
+    {
+      "id": "housing.copy-es-choice-acceptable",
+      "path": "80-housing/02-housing-copy-es-choice-acceptable.js",
+      "after": [
+        "housing.copy-es-reactions"
+      ]
+    },
+    {
+      "id": "housing.copy-es-choice-wary",
+      "path": "80-housing/02-housing-copy-es-choice-wary.js",
+      "after": [
+        "housing.copy-es-choice-acceptable"
+      ]
+    },
+    {
+      "id": "housing.copy-es-choice-rejecting",
+      "path": "80-housing/02-housing-copy-es-choice-rejecting.js",
+      "after": [
+        "housing.copy-es-choice-wary"
+      ]
+    },
+    {
+      "id": "housing.copy-es-assignment",
+      "path": "80-housing/02-housing-copy-es-assignment.js",
+      "after": [
+        "housing.copy-es-choice-rejecting"
+      ]
+    },
+    {
+      "id": "housing.copy-es-home",
+      "path": "80-housing/02-housing-copy-es-home.js",
+      "after": [
+        "housing.copy-es-assignment"
+      ]
+    },
+    {
+      "id": "housing.copy-hu-admission",
+      "path": "80-housing/03-housing-copy-hu-admission.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "housing.copy-es-home"
+      ]
+    },
+    {
+      "id": "housing.copy-hu-reactions",
+      "path": "80-housing/03-housing-copy-hu-reactions.js",
+      "after": [
+        "housing.copy-hu-admission"
+      ]
+    },
+    {
+      "id": "housing.copy-hu-choice-acceptable",
+      "path": "80-housing/03-housing-copy-hu-choice-acceptable.js",
+      "after": [
+        "housing.copy-hu-reactions"
+      ]
+    },
+    {
+      "id": "housing.copy-hu-choice-wary",
+      "path": "80-housing/03-housing-copy-hu-choice-wary.js",
+      "after": [
+        "housing.copy-hu-choice-acceptable"
+      ]
+    },
+    {
+      "id": "housing.copy-hu-choice-rejecting",
+      "path": "80-housing/03-housing-copy-hu-choice-rejecting.js",
+      "after": [
+        "housing.copy-hu-choice-wary"
+      ]
+    },
+    {
+      "id": "housing.copy-hu-assignment",
+      "path": "80-housing/03-housing-copy-hu-assignment.js",
+      "after": [
+        "housing.copy-hu-choice-rejecting"
+      ]
+    },
+    {
+      "id": "housing.copy-hu-home",
+      "path": "80-housing/03-housing-copy-hu-home.js",
+      "after": [
+        "housing.copy-hu-assignment"
+      ]
+    },
+    {
+      "id": "housing.texts-en",
+      "path": "80-housing/04-housing-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "housing.copy-hu-home"
+      ]
+    },
+    {
+      "id": "housing.texts-fr",
+      "path": "80-housing/04-housing-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "housing.texts-en"
+      ]
+    },
+    {
+      "id": "housing.texts-es",
+      "path": "80-housing/04-housing-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "housing.texts-fr"
+      ]
+    },
+    {
+      "id": "housing.texts-hu",
+      "path": "80-housing/04-housing-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "housing.texts-es"
+      ]
+    },
+    {
+      "id": "housing.system",
+      "path": "80-housing/10-housing-system.js",
+      "after": [
+        "core.core-utils",
+        "housing.texts-hu"
+      ]
+    },
+    {
+      "id": "housing.expansion-data",
+      "path": "80-housing/11-housing-expansion-data.js",
+      "after": [
+        "housing.system",
+        "world.items-resource"
+      ]
+    },
+    {
+      "id": "housing.economy",
+      "path": "80-housing/12-housing-economy.js",
+      "after": [
+        "housing.expansion-data",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "housing.expansion-state",
+      "path": "80-housing/12-housing-expansion-state.js",
+      "after": [
+        "housing.economy"
+      ]
+    },
+    {
+      "id": "housing.events",
+      "path": "80-housing/14-housing-events.js",
+      "after": [
+        "housing.expansion-state",
+        "interactions.resolution-system",
+        "social.actions-system"
+      ]
+    },
+    {
+      "id": "world.everyday-context-events",
+      "path": "40-world/37-everyday-context-events.js",
+      "after": [
+        "world.context-events-system",
+        "interactions.fight-minigame",
+        "npc.behaviour-profile",
+        "housing.events"
+      ]
+    },
+    {
+      "id": "world.weather-stories",
+      "path": "40-world/37-weather-stories.js",
+      "after": [
+        "world.everyday-context-events",
+        "world.context-events-system",
+        "core.bastion-weather"
+      ]
+    },
+    {
+      "id": "world.story-event-arcs",
+      "path": "40-world/38-story-event-arcs.js",
+      "after": [
+        "world.everyday-context-events",
+        "world.dirty-economy-system",
+        "npc.social-memory",
+        "interactions.fight-minigame"
+      ]
+    },
+    {
+      "id": "housing.expansion-interface",
+      "path": "80-housing/13-housing-expansion-interface.js",
+      "after": [
+        "housing.events",
+        "core.district-ui"
+      ]
+    },
+    {
+      "id": "district.lower-district.texts-en",
+      "path": "81-lower-district/00-lower-district-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.texts-fr",
+      "path": "81-lower-district/01-lower-district-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.lower-district.texts-en"
+      ]
+    },
+    {
+      "id": "district.lower-district.texts-es",
+      "path": "81-lower-district/02-lower-district-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.lower-district.texts-fr"
+      ]
+    },
+    {
+      "id": "district.lower-district.texts-hu",
+      "path": "81-lower-district/03-lower-district-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.lower-district.texts-es"
+      ]
+    },
+    {
+      "id": "district.lower-district.data",
+      "path": "81-lower-district/10-lower-district-data.js",
+      "after": [
+        "core.core-utils",
+        "district.lower-district.texts-hu",
+        "world.items-registry",
+        "world.sabotage-system",
+        "housing.expansion-interface"
+      ]
+    },
+    {
+      "id": "district.lower-district.state",
+      "path": "81-lower-district/20-lower-district-state.js",
+      "after": [
+        "district.lower-district.data",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.lower-district.economy",
+      "path": "81-lower-district/30-lower-district-economy.js",
+      "after": [
+        "district.lower-district.state",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.lower-district.career",
+      "path": "81-lower-district/40-lower-district-career.js",
+      "after": [
+        "district.lower-district.economy",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.lower-district.events",
+      "path": "81-lower-district/50-lower-district-events.js",
+      "after": [
+        "district.lower-district.career",
+        "world.sabotage-system",
+        "world.context-events-system",
+        "interactions.fight-club"
+      ]
+    },
+    {
+      "id": "district.lower-district.interface",
+      "path": "81-lower-district/60-lower-district-interface.js",
+      "after": [
+        "district.lower-district.events",
+        "world.sabotage-system",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "district.lower-district.sex-work",
+      "path": "81-lower-district/55-lower-district-sex-work.js",
+      "after": [
+        "district.lower-district.interface",
+        "social.romance-dates",
+        "interactions.fight-minigame",
+        "core.world-time-hooks"
+      ]
+    },
+    {
+      "id": "district.upper-district.texts-en",
+      "path": "82-upper-district/00-upper-district-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.upper-district.texts-fr",
+      "path": "82-upper-district/01-upper-district-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.upper-district.texts-en"
+      ]
+    },
+    {
+      "id": "district.upper-district.texts-es",
+      "path": "82-upper-district/02-upper-district-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.upper-district.texts-fr"
+      ]
+    },
+    {
+      "id": "district.upper-district.texts-hu",
+      "path": "82-upper-district/03-upper-district-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.upper-district.texts-es"
+      ]
+    },
+    {
+      "id": "district.upper-district.data",
+      "path": "82-upper-district/10-upper-district-data.js",
+      "after": [
+        "core.core-utils",
+        "district.upper-district.texts-hu"
+      ]
+    },
+    {
+      "id": "district.upper-district.state",
+      "path": "82-upper-district/20-upper-district-state.js",
+      "after": [
+        "district.upper-district.data"
+      ]
+    },
+    {
+      "id": "district.upper-district.economy",
+      "path": "82-upper-district/30-upper-district-economy.js",
+      "after": [
+        "district.upper-district.state"
+      ]
+    },
+    {
+      "id": "district.upper-district.career",
+      "path": "82-upper-district/40-upper-district-career.js",
+      "after": [
+        "district.upper-district.economy"
+      ]
+    },
+    {
+      "id": "district.upper-district.events",
+      "path": "82-upper-district/50-upper-district-events.js",
+      "after": [
+        "district.upper-district.career",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "district.upper-district.interface",
+      "path": "82-upper-district/60-upper-district-interface.js",
+      "after": [
+        "district.upper-district.events",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "district.council-house.texts-en",
+      "path": "83-council-house/00-council-house-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.council-house.texts-fr",
+      "path": "83-council-house/01-council-house-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.council-house.texts-en"
+      ]
+    },
+    {
+      "id": "district.council-house.texts-es",
+      "path": "83-council-house/02-council-house-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.council-house.texts-fr"
+      ]
+    },
+    {
+      "id": "district.council-house.texts-hu",
+      "path": "83-council-house/03-council-house-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.council-house.texts-es"
+      ]
+    },
+    {
+      "id": "district.council-house.data",
+      "path": "83-council-house/10-council-house-data.js",
+      "after": [
+        "core.core-utils",
+        "district.council-house.texts-hu",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.council-house.state",
+      "path": "83-council-house/20-council-house-state.js",
+      "after": [
+        "district.council-house.data",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.council-house.economy",
+      "path": "83-council-house/30-council-house-economy.js",
+      "after": [
+        "district.council-house.state",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.council-house.career",
+      "path": "83-council-house/40-council-house-career.js",
+      "after": [
+        "district.council-house.economy",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.council-house.events",
+      "path": "83-council-house/50-council-house-events.js",
+      "after": [
+        "district.council-house.career",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.council-house.interface",
+      "path": "83-council-house/60-council-house-interface.js",
+      "after": [
+        "district.council-house.events",
+        "world.sabotage-system",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "district.council-house.investigation-system",
+      "path": "83-council-house/55-council-house-investigation-system.js",
+      "after": [
+        "district.council-house.interface",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.council-house.memory-investigation",
+      "path": "83-council-house/56-council-memory-investigation.js",
+      "after": [
+        "district.council-house.investigation-system",
+        "npc.consequence-chain"
+      ]
+    },
+    {
+      "id": "district.council-house.investigation-interface",
+      "path": "83-council-house/65-council-house-investigation-interface.js",
+      "after": [
+        "district.council-house.investigation-system"
+      ]
+    },
+    {
+      "id": "district.council-house.scapegoat-system",
+      "path": "83-council-house/57-scapegoat-system.js",
+      "after": [
+        "district.council-house.memory-investigation",
+        "npc.life-history",
+        "npc.consequence-chain",
+        "rumours.system",
+        "core.world-time-hooks",
+        "npc.narrative-casting"
+      ]
+    },
+    {
+      "id": "district.council-house.scapegoat-texts",
+      "path": "83-council-house/58-scapegoat-texts.js",
+      "after": [
+        "district.council-house.scapegoat-system",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.council-house.scapegoat-aftereffects",
+      "path": "83-council-house/59-scapegoat-aftereffects.js",
+      "after": [
+        "district.council-house.scapegoat-texts",
+        "npc.life-history",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "district.council-house.scapegoat-casting-texts",
+      "path": "83-council-house/59-scapegoat-casting-texts.js",
+      "after": [
+        "district.council-house.scapegoat-texts",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.council-house.scapegoat-interface",
+      "path": "83-council-house/67-scapegoat-interface.js",
+      "after": [
+        "district.council-house.investigation-interface",
+        "district.council-house.scapegoat-aftereffects",
+        "core.district-ui",
+        "district.council-house.scapegoat-casting-texts"
+      ]
+    },
+    {
+      "id": "district.council-house.civic-career",
+      "path": "83-council-house/51-council-civic-career.js",
+      "after": [
+        "district.council-house.scapegoat-interface"
+      ]
+    },
+    {
+      "id": "district.council-house.civic-copy-en",
+      "path": "83-council-house/52-council-civic-copy-en.js",
+      "after": [
+        "district.council-house.civic-career"
+      ]
+    },
+    {
+      "id": "district.council-house.civic-copy-fr",
+      "path": "83-council-house/52-council-civic-copy-fr.js",
+      "after": [
+        "district.council-house.civic-copy-en"
+      ]
+    },
+    {
+      "id": "district.council-house.civic-copy-es",
+      "path": "83-council-house/52-council-civic-copy-es.js",
+      "after": [
+        "district.council-house.civic-copy-fr"
+      ]
+    },
+    {
+      "id": "district.council-house.civic-copy-hu",
+      "path": "83-council-house/52-council-civic-copy-hu.js",
+      "after": [
+        "district.council-house.civic-copy-es"
+      ]
+    },
+    {
+      "id": "district.council-house.civic-interface",
+      "path": "83-council-house/61-council-civic-interface.js",
+      "after": [
+        "district.council-house.civic-copy-hu",
+        "district.council-house.interface"
+      ]
+    },
+    {
+      "id": "district.assembly-house.texts-en",
+      "path": "84-assembly-house/00-assembly-house-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.assembly-house.texts-fr",
+      "path": "84-assembly-house/01-assembly-house-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.assembly-house.texts-en"
+      ]
+    },
+    {
+      "id": "district.assembly-house.texts-es",
+      "path": "84-assembly-house/02-assembly-house-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.assembly-house.texts-fr"
+      ]
+    },
+    {
+      "id": "district.assembly-house.texts-hu",
+      "path": "84-assembly-house/03-assembly-house-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.assembly-house.texts-es"
+      ]
+    },
+    {
+      "id": "district.assembly-house.data",
+      "path": "84-assembly-house/10-assembly-house-data.js",
+      "after": [
+        "core.core-utils",
+        "district.assembly-house.texts-hu",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.assembly-house.state",
+      "path": "84-assembly-house/20-assembly-house-state.js",
+      "after": [
+        "district.assembly-house.data",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.assembly-house.economy",
+      "path": "84-assembly-house/30-assembly-house-economy.js",
+      "after": [
+        "district.assembly-house.state",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.assembly-house.career",
+      "path": "84-assembly-house/40-assembly-house-career.js",
+      "after": [
+        "district.assembly-house.economy",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "district.assembly-house.events",
+      "path": "84-assembly-house/50-assembly-house-events.js",
+      "after": [
+        "district.assembly-house.career",
+        "world.sabotage-system",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.texts-en",
+      "path": "85-expedition-yard/00-expedition-yard-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.texts-fr",
+      "path": "85-expedition-yard/01-expedition-yard-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.expedition-yard.texts-en"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.texts-es",
+      "path": "85-expedition-yard/02-expedition-yard-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.expedition-yard.texts-fr"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.texts-hu",
+      "path": "85-expedition-yard/03-expedition-yard-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.expedition-yard.texts-es"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.data",
+      "path": "85-expedition-yard/10-expedition-yard-data.js",
+      "after": [
+        "core.core-utils",
+        "district.expedition-yard.texts-hu",
+        "world.items-registry"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.state",
+      "path": "85-expedition-yard/20-expedition-yard-state.js",
+      "after": [
+        "district.expedition-yard.data",
+        "world.bastion-hope-system"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.economy",
+      "path": "85-expedition-yard/30-expedition-yard-economy.js",
+      "after": [
+        "district.expedition-yard.state"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.career",
+      "path": "85-expedition-yard/40-expedition-yard-career.js",
+      "after": [
+        "district.expedition-yard.economy"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.events",
+      "path": "85-expedition-yard/50-expedition-yard-events.js",
+      "after": [
+        "district.expedition-yard.career",
+        "world.bastion-hope-system"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.interface",
+      "path": "85-expedition-yard/60-expedition-yard-interface.js",
+      "after": [
+        "district.expedition-yard.events",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "district.entrance-barracks.texts-en",
+      "path": "86-entrance-barracks/00-entrance-barracks-texts-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.entrance-barracks.texts-fr",
+      "path": "86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.entrance-barracks.texts-en"
+      ]
+    },
+    {
+      "id": "district.entrance-barracks.texts-es",
+      "path": "86-entrance-barracks/02-entrance-barracks-texts-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.entrance-barracks.texts-fr"
+      ]
+    },
+    {
+      "id": "district.entrance-barracks.texts-hu",
+      "path": "86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.entrance-barracks.texts-es"
+      ]
+    },
+    {
+      "id": "district.entrance-barracks.data",
+      "path": "86-entrance-barracks/10-entrance-barracks-data.js",
+      "after": [
+        "core.core-utils",
+        "district.entrance-barracks.texts-hu"
+      ]
+    },
+    {
+      "id": "district.entrance-barracks.state",
+      "path": "86-entrance-barracks/20-entrance-barracks-state.js",
+      "after": [
+        "district.entrance-barracks.data"
+      ]
+    },
+    {
+      "id": "district.entrance-barracks.economy",
+      "path": "86-entrance-barracks/30-entrance-barracks-economy.js",
+      "after": [
+        "district.entrance-barracks.state"
+      ]
+    },
+    {
+      "id": "district.entrance-barracks.career",
+      "path": "86-entrance-barracks/40-entrance-barracks-career.js",
+      "after": [
+        "district.entrance-barracks.economy"
+      ]
+    },
+    {
+      "id": "district.entrance-barracks.events",
+      "path": "86-entrance-barracks/50-entrance-barracks-events.js",
+      "after": [
+        "district.entrance-barracks.career",
+        "interactions.fight-club"
+      ]
+    },
+    {
+      "id": "district.entrance-barracks.interface",
+      "path": "86-entrance-barracks/60-entrance-barracks-interface.js",
+      "after": [
+        "district.entrance-barracks.events",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "drugs.copy-en",
+      "path": "52-drugs/00-drugs-copy-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "drugs.copy-fr",
+      "path": "52-drugs/01-drugs-copy-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "drugs.copy-en"
+      ]
+    },
+    {
+      "id": "drugs.copy-es",
+      "path": "52-drugs/02-drugs-copy-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "drugs.copy-fr"
+      ]
+    },
+    {
+      "id": "drugs.copy-hu",
+      "path": "52-drugs/03-drugs-copy-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "drugs.copy-es"
+      ]
+    },
+    {
+      "id": "drugs.core",
+      "path": "52-drugs/10-drug-core.js",
+      "after": [
+        "drugs.copy-hu",
+        "world.inventory-system",
+        "npc.conversation-system",
+        "survival.system",
+        "interactions.resolution-system",
+        "core.conversation-providers",
+        "district.mycelium-works.events",
+        "district.infirmary.events",
+        "district.lower-district.events",
+        "core.world-time-hooks"
+      ]
+    },
+    {
+      "id": "drugs.npc-profiles",
+      "path": "52-drugs/11-drug-npc-profiles.js",
+      "after": [
+        "drugs.core"
+      ]
+    },
+    {
+      "id": "clandestine.networks",
+      "path": "52-drugs/12-clandestine-networks.js",
+      "after": [
+        "drugs.npc-profiles",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "clandestine.trade",
+      "path": "52-drugs/13-clandestine-trade.js",
+      "after": [
+        "clandestine.networks",
+        "world.inventory-system",
+        "interactions.resolution-system"
+      ]
+    },
+    {
+      "id": "npc.daily-variety",
+      "path": "50-npc/53c-npc-everyday-variety.js",
+      "after": [
+        "npc.social-autonomy",
+        "npc.personal-economy",
+        "npc.desire-profile",
+        "clandestine.trade",
+        "drugs.npc-profiles"
+      ]
+    },
+    {
+      "id": "npc.daily-variety-texts",
+      "path": "50-npc/53d-npc-daily-variety-texts.js",
+      "after": [
+        "npc.daily-variety",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "drugs.effects",
+      "path": "52-drugs/14-drug-effects.js",
+      "after": [
+        "drugs.core",
+        "clandestine.trade",
+        "core.world-time-hooks"
+      ]
+    },
+    {
+      "id": "clandestine.conversation",
+      "path": "52-drugs/15-clandestine-conversation.js",
+      "after": [
+        "clandestine.trade",
+        "drugs.effects",
+        "core.conversation-providers",
+        "district.lower-district.events",
+        "district.mycelium-works.events",
+        "district.infirmary.events"
+      ]
+    },
+    {
+      "id": "drugs.context-events",
+      "path": "52-drugs/16-drug-context-events.js",
+      "after": [
+        "clandestine.conversation",
+        "world.context-events-system",
+        "district.central-square.events",
+        "district.lower-district.events",
+        "district.mycelium-works.events",
+        "district.infirmary.events",
+        "district.assembly-house.events",
+        "district.entrance-barracks.events"
+      ]
+    },
+    {
+      "id": "drugs.circulation",
+      "path": "52-drugs/17-mycelium-circulation.js",
+      "after": [
+        "drugs.context-events",
+        "clandestine.conversation",
+        "npc.personal-economy",
+        "core.world-time-hooks"
+      ]
+    },
+    {
+      "id": "drugs.social-voices",
+      "path": "52-drugs/18-mycelium-voices.js",
+      "after": [
+        "drugs.circulation",
+        "core.conversation-providers",
+        "core.event-ledger"
+      ]
+    },
+    {
+      "id": "drugs.substances",
+      "path": "52-drugs/19-substances.js",
+      "after": [
+        "drugs.social-voices",
+        "core.world-time-hooks",
+        "world.inventory-system"
+      ]
+    },
+    {
+      "id": "drugs.substances-copy",
+      "path": "52-drugs/20-substances-copy.js",
+      "after": [
+        "drugs.substances",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "social.gift-rumours",
+      "path": "60-social/23-gift-rumours.js",
+      "after": [
+        "drugs.substances-copy",
+        "rumours.system",
+        "npc.social-ripples",
+        "social.actions-system",
+        "core.world-time-hooks"
+      ]
+    },
+    {
+      "id": "serial-killer.copy-en",
+      "path": "53-serial-killer/00-serial-killer-copy-en.js",
+      "after": [
+        "languages.core"
+      ]
+    },
+    {
+      "id": "serial-killer.copy-fr",
+      "path": "53-serial-killer/01-serial-killer-copy-fr.js",
+      "after": [
+        "serial-killer.copy-en"
+      ]
+    },
+    {
+      "id": "serial-killer.copy-es",
+      "path": "53-serial-killer/02-serial-killer-copy-es.js",
+      "after": [
+        "serial-killer.copy-fr"
+      ]
+    },
+    {
+      "id": "serial-killer.copy-hu",
+      "path": "53-serial-killer/03-serial-killer-copy-hu.js",
+      "after": [
+        "serial-killer.copy-es"
+      ]
+    },
+    {
+      "id": "serial-killer.system",
+      "path": "53-serial-killer/10-serial-killer-system.js",
+      "after": [
+        "serial-killer.copy-hu",
+        "world.context-events-system",
+        "drugs.npc-profiles",
+        "interactions.fight-minigame",
+        "district.expedition-yard.events"
+      ]
+    },
+    {
+      "id": "district.insect-works.interface",
+      "path": "47-insect-works/60-insect-works-interface.js",
+      "after": [
+        "district.insect-works.events",
+        "world.sabotage-system",
+        "serial-killer.system",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "district.assembly-house.interface",
+      "path": "84-assembly-house/60-assembly-house-interface.js",
+      "after": [
+        "district.assembly-house.events",
+        "world.sabotage-system",
+        "serial-killer.system",
+        "rumours.interface"
+      ]
+    },
+    {
+      "id": "world.long-story-arcs",
+      "path": "40-world/39-long-story-arcs.js",
+      "after": [
+        "world.story-event-arcs",
+        "district.council-house.investigation-system",
+        "district.warehouses.career",
+        "district.infirmary.career",
+        "district.expedition-yard.events",
+        "district.entrance-barracks.career",
+        "world.dirty-economy-system",
+        "interactions.fight-minigame",
+        "rumours.system",
+        "world.bastion-hope-system"
+      ]
+    },
+    {
+      "id": "world.witcher-consequence-events",
+      "path": "40-world/40-witcher-consequence-events.js",
+      "after": [
+        "world.long-story-arcs",
+        "district.workshops.career",
+        "district.infirmary.career",
+        "district.lower-district.events",
+        "world.dirty-economy-system",
+        "interactions.fight-minigame",
+        "rumours.system"
+      ]
+    },
+    {
+      "id": "world.upper-district-story-events",
+      "path": "40-world/41-upper-district-story-events.js",
+      "after": [
+        "world.witcher-consequence-events",
+        "district.upper-district.interface",
+        "district.council-house.investigation-system",
+        "housing.system",
+        "npc.social-memory",
+        "rumours.system"
+      ]
+    },
+    {
+      "id": "world.upper-district-story-texts-en",
+      "path": "40-world/42-upper-district-story-texts-en.js",
+      "after": [
+        "world.upper-district-story-events"
+      ]
+    },
+    {
+      "id": "world.upper-district-story-texts-fr",
+      "path": "40-world/43-upper-district-story-texts-fr.js",
+      "after": [
+        "world.upper-district-story-events"
+      ]
+    },
+    {
+      "id": "world.upper-district-story-texts-es",
+      "path": "40-world/44-upper-district-story-texts-es.js",
+      "after": [
+        "world.upper-district-story-events"
+      ]
+    },
+    {
+      "id": "world.upper-district-story-texts-hu",
+      "path": "40-world/45-upper-district-story-texts-hu.js",
+      "after": [
+        "world.upper-district-story-events"
+      ]
+    },
+    {
+      "id": "living-stories.runtime",
+      "path": "88-living-stories/00-living-stories.js",
+      "after": [
+        "world.upper-district-story-texts-hu",
+        "world.context-events-system",
+        "core.conversation-providers",
+        "npc.social-memory",
+        "npc.behaviour-profile",
+        "npc.personal-economy",
+        "world.bastion-hope-system"
+      ]
+    },
+    {
+      "id": "living-stories.data",
+      "path": "88-living-stories/10-living-stories-data.js",
+      "after": [
+        "living-stories.runtime"
+      ]
+    },
+    {
+      "id": "living-stories.texts-fr",
+      "path": "88-living-stories/20-living-stories-fr.js",
+      "after": [
+        "living-stories.data"
+      ]
+    },
+    {
+      "id": "living-stories.texts-en",
+      "path": "88-living-stories/20-living-stories-en.js",
+      "after": [
+        "living-stories.data"
+      ]
+    },
+    {
+      "id": "living-stories.texts-es",
+      "path": "88-living-stories/20-living-stories-es.js",
+      "after": [
+        "living-stories.data"
+      ]
+    },
+    {
+      "id": "living-stories.texts-hu",
+      "path": "88-living-stories/20-living-stories-hu.js",
+      "after": [
+        "living-stories.data"
+      ]
+    },
+    {
+      "id": "living-stories.install",
+      "path": "88-living-stories/90-living-stories-install.js",
+      "after": [
+        "living-stories.texts-fr",
+        "living-stories.texts-en",
+        "living-stories.texts-es",
+        "living-stories.texts-hu"
+      ]
+    },
+    {
+      "id": "living-stories.connections",
+      "path": "88-living-stories/95-story-connections.js",
+      "after": [
+        "living-stories.install"
+      ]
+    },
+    {
+      "id": "npc.narrative-opportunities-texts",
+      "path": "50-npc/57-narrative-opportunities-texts.js",
+      "after": [
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.narrative-opportunities",
+      "path": "50-npc/57-narrative-opportunities.js",
+      "after": [
+        "npc.resident-echoes",
+        "npc.power-levers",
+        "npc.social-autonomy",
+        "npc.narrative-opportunities-texts",
+        "core.conversation-providers",
+        "core.world-time-hooks",
+        "npc.life-history"
+      ]
+    },
+    {
+      "id": "npc.causal-continuity",
+      "path": "50-npc/53e-npc-causal-continuity.js",
+      "after": [
+        "npc.daily-variety",
+        "npc.social-autonomy",
+        "npc.power-levers",
+        "core.event-ledger",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "world.public-social",
+      "path": "40-world/38-public-social.js",
+      "after": [
+        "world.context-events-system",
+        "npc.social-autonomy",
+        "npc.causal-continuity",
+        "social.actions-system",
+        "world.everyday-context-events"
+      ]
+    },
+    {
+      "id": "npc.causal-continuity-texts",
+      "path": "50-npc/53f-npc-causal-continuity-texts.js",
+      "after": [
+        "npc.causal-continuity",
+        "npc.daily-variety-texts",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.destinies-237-texts",
+      "path": "50-npc/53g-npc-destinies-texts.js",
+      "after": [
+        "npc.causal-continuity-texts",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.child-work-texts",
+      "path": "50-npc/53i-child-work-texts.js",
+      "after": [
+        "npc.destinies-237-texts",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.grievance",
+      "path": "50-npc/53h-npc-grievance.js",
+      "after": [
+        "npc.causal-continuity",
+        "district.council-house.scapegoat-system",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "npc.story-voices",
+      "path": "50-npc/53j-npc-story-voices.js",
+      "after": [
+        "npc.causal-continuity",
+        "npc.social-autonomy",
+        "npc.resident-echoes",
+        "core.conversation-providers",
+        "core.event-ledger",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.lived-reactions",
+      "path": "50-npc/53k-npc-lived-reactions.js",
+      "after": [
+        "npc.story-voices",
+        "npc.life-history",
+        "npc.behaviour-profile",
+        "npc.narrative-opportunities",
+        "core.conversation-providers",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.rumour-followups",
+      "path": "50-npc/57a-rumour-followups.js",
+      "after": [
+        "npc.story-voices",
+        "npc.narrative-opportunities",
+        "npc.causal-continuity",
+        "npc.social-autonomy",
+        "core.conversation-providers",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.private-confidences",
+      "path": "50-npc/57b-private-confidences.js",
+      "after": [
+        "npc.rumour-followups",
+        "npc.lived-reactions",
+        "npc.narrative-opportunities",
+        "npc.behaviour-profile",
+        "core.conversation-providers",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.story-bridge",
+      "path": "50-npc/57c-story-bridge.js",
+      "after": [
+        "npc.private-confidences",
+        "npc.rumour-followups",
+        "world.story-objects",
+        "core.conversation-providers",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.biography-crossings",
+      "path": "50-npc/57d-biography-crossings.js",
+      "after": [
+        "npc.story-bridge",
+        "core.conversation-providers",
+        "npc.social-autonomy",
+        "core.event-ledger",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.biography-episodes",
+      "path": "50-npc/57e-biography-episodes.js",
+      "after": [
+        "npc.biography-crossings",
+        "core.conversation-providers",
+        "core.event-ledger",
+        "npc.social-autonomy"
+      ]
+    },
+    {
+      "id": "npc.burner-population",
+      "path": "50-npc/58-burner-population.js",
+      "after": [
+        "npc.population-system",
+        "core.event-ledger",
+        "district.expedition-yard.interface",
+        "npc.social-autonomy",
+        "npc.skill-mentor-registry"
+      ]
+    },
+    {
+      "id": "npc.relationship-imprint",
+      "path": "50-npc/58z-relationship-imprint.js",
+      "after": [
+        "npc.generation-core",
+        "npc.burner-population",
+        "npc.social-fabric"
+      ]
+    },
+    {
+      "id": "npc.youth-lives",
+      "path": "50-npc/59-youth-lives.js",
+      "after": [
+        "npc.burner-population",
+        "core.conversation-providers",
+        "core.event-ledger",
+        "npc.social-autonomy",
+        "core.world-time-hooks",
+        "npc.social-fabric",
+        "npc.relationship-imprint"
+      ]
+    },
+    {
+      "id": "npc.youth-reactions-copy",
+      "path": "50-npc/59a-youth-reactions-copy.js",
+      "after": [
+        "npc.youth-lives",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.narrative-aftermath",
+      "path": "50-npc/60-narrative-aftermath.js",
+      "after": [
+        "npc.youth-lives",
+        "npc.skill-mentor-registry",
+        "core.conversation-providers",
+        "core.event-ledger",
+        "npc.schedule-system"
+      ]
+    },
+    {
+      "id": "npc.two-perspectives",
+      "path": "50-npc/61-two-perspectives.js",
+      "after": [
+        "npc.narrative-aftermath",
+        "npc.youth-lives",
+        "core.conversation-providers",
+        "core.event-ledger"
+      ]
+    },
+    {
+      "id": "npc.narrative-discovery",
+      "path": "50-npc/62-discovery-opportunities.js",
+      "after": [
+        "npc.two-perspectives",
+        "npc.narrative-aftermath",
+        "npc.youth-lives",
+        "core.conversation-providers",
+        "core.event-ledger"
+      ]
+    },
+    {
+      "id": "npc.witness-trails",
+      "path": "50-npc/63-witness-trails.js",
+      "after": [
+        "npc.narrative-discovery",
+        "npc.two-perspectives",
+        "npc.youth-lives",
+        "core.conversation-providers",
+        "core.event-ledger",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.social-fabric-interactions",
+      "path": "50-npc/64-social-fabric-interactions.js",
+      "after": [
+        "npc.social-fabric",
+        "npc.youth-lives",
+        "npc.social-autonomy",
+        "npc.narrative-opportunities",
+        "core.conversation-providers",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.material-food",
+      "path": "50-npc/65-material-food.js",
+      "after": [
+        "npc.social-fabric-interactions",
+        "npc.social-fabric",
+        "npc.social-autonomy",
+        "core.conversation-providers",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.material-social-crossings",
+      "path": "50-npc/66-material-social-crossings.js",
+      "after": [
+        "npc.material-food",
+        "npc.social-fabric-interactions",
+        "npc.social-autonomy",
+        "core.conversation-providers",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.material-social-decisions",
+      "path": "50-npc/67-material-social-decisions.js",
+      "after": [
+        "npc.material-social-crossings",
+        "npc.material-food",
+        "npc.social-fabric",
+        "core.conversation-providers",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.biographical-crossroads",
+      "path": "50-npc/68-biographical-crossroads.js",
+      "after": [
+        "npc.material-social-decisions",
+        "npc.material-social-crossings",
+        "npc.social-fabric",
+        "npc.social-autonomy",
+        "core.conversation-providers",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "world.community-gatherings",
+      "path": "40-world/42-public-community-life.js",
+      "after": [
+        "npc.biographical-crossroads",
+        "world.context-events-system",
+        "core.world-time-hooks",
+        "world.world-system",
+        "rumours.system",
+        "rumours.interface",
+        "core.canon-registry"
+      ]
+    },
+    {
+      "id": "world.community-gatherings-copy",
+      "path": "40-world/43-public-community-copy.js",
+      "after": [
+        "world.community-gatherings",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "core.haven-ecology",
+      "path": "10-core/07-haven-ecology.js",
+      "after": [
+        "core.canon-registry"
+      ]
+    },
+    {
+      "id": "npc.private-lives",
+      "path": "50-npc/69-private-lives.js",
+      "after": [
+        "npc.biographical-crossroads",
+        "world.community-gatherings"
+      ]
+    },
+    {
+      "id": "world.public-afterlife",
+      "path": "40-world/44-public-afterlife.js",
+      "after": [
+        "npc.private-lives",
+        "world.community-gatherings"
+      ]
+    },
+    {
+      "id": "npc.private-lives-copy-en",
+      "path": "50-npc/70-private-lives-copy-en.js",
+      "after": [
+        "npc.private-lives",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "world.public-afterlife-copy-en",
+      "path": "40-world/45-public-afterlife-copy-en.js",
+      "after": [
+        "world.public-afterlife",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.private-lives-copy-fr",
+      "path": "50-npc/70-private-lives-copy-fr.js",
+      "after": [
+        "npc.private-lives",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "world.public-afterlife-copy-fr",
+      "path": "40-world/45-public-afterlife-copy-fr.js",
+      "after": [
+        "world.public-afterlife",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.private-lives-copy-es",
+      "path": "50-npc/70-private-lives-copy-es.js",
+      "after": [
+        "npc.private-lives",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "world.public-afterlife-copy-es",
+      "path": "40-world/45-public-afterlife-copy-es.js",
+      "after": [
+        "world.public-afterlife",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.private-lives-copy-hu",
+      "path": "50-npc/70-private-lives-copy-hu.js",
+      "after": [
+        "npc.private-lives",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "world.public-afterlife-copy-hu",
+      "path": "40-world/45-public-afterlife-copy-hu.js",
+      "after": [
+        "world.public-afterlife",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "world.discoveries",
+      "path": "40-world/46-world-discoveries.js",
+      "after": [
+        "world.public-afterlife",
+        "core.haven-ecology",
+        "npc.social-fabric",
+        "core.world-time-hooks",
+        "district.expedition-yard.events"
+      ]
+    },
+    {
+      "id": "world.discovery-voices",
+      "path": "40-world/47-world-discovery-conversations.js",
+      "after": [
+        "core.conversation-providers",
+        "npc.social-fabric"
+      ]
+    },
+    {
+      "id": "world.discovery-copy",
+      "path": "40-world/48-world-discovery-copy.js",
+      "after": [
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "world.human-voices",
+      "path": "40-world/49-human-voices.js",
+      "after": [
+        "world.discovery-copy",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.notebook-perceptions-copy-en",
+      "path": "50-npc/71-notebook-perceptions-copy-en.js",
+      "after": [
+        "npc.private-lives",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.notebook-perceptions-copy-fr",
+      "path": "50-npc/71-notebook-perceptions-copy-fr.js",
+      "after": [
+        "npc.private-lives",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.notebook-perceptions-copy-es",
+      "path": "50-npc/71-notebook-perceptions-copy-es.js",
+      "after": [
+        "npc.private-lives",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.notebook-perceptions-copy-hu",
+      "path": "50-npc/71-notebook-perceptions-copy-hu.js",
+      "after": [
+        "npc.private-lives",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.notebook-perceptions",
+      "path": "50-npc/72-notebook-perceptions.js",
+      "after": [
+        "npc.life-history",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.adult-relationship-echo",
+      "path": "50-npc/73-adult-relationship-echo.js",
+      "after": [
+        "npc.private-lives",
+        "npc.relationship-imprint",
+        "npc.burner-population",
+        "core.event-ledger",
+        "core.conversation-providers",
+        "npc.social-fabric",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.adult-relationship-copy",
+      "path": "50-npc/74-adult-relationship-copy.js",
+      "after": [
+        "npc.adult-relationship-echo",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.opinions",
+      "path": "50-npc/75-npc-opinions.js",
+      "after": [
+        "npc.social-fabric",
+        "npc.conversation-system",
+        "npc.relationship-imprint",
+        "core.event-ledger",
+        "core.conversation-providers",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.opinions-copy",
+      "path": "50-npc/76-npc-opinions-copy.js",
+      "after": [
+        "npc.opinions",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.social-continuity",
+      "path": "50-npc/77-npc-social-continuity.js",
+      "after": [
+        "npc.private-lives",
+        "npc.social-fabric",
+        "npc.opinions-copy",
+        "core.event-ledger",
+        "npc.biographical-crossroads",
+        "npc.material-social-decisions",
+        "npc.youth-lives",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.resident-stories",
+      "path": "50-npc/78-resident-stories-unified.js",
+      "after": [
+        "npc.social-continuity",
+        "npc.biography-episodes",
+        "npc.youth-lives",
+        "npc.private-lives",
+        "living-stories.connections",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.resident-generations",
+      "path": "50-npc/79-resident-generations.js",
+      "after": [
+        "npc.resident-stories",
+        "npc.social-fabric",
+        "npc.youth-lives",
+        "npc.social-ripples",
+        "core.event-ledger",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "world.open-objectives",
+      "path": "40-world/14-open-objectives.js",
+      "after": [
+        "world.world-system",
+        "world.careers-registry"
+      ]
+    },
+    {
+      "id": "housing.racket-case",
+      "path": "80-housing/15-home-racket-case.js",
+      "after": [
+        "housing.events",
+        "world.open-objectives",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "housing.racket-copy",
+      "path": "80-housing/16-home-racket-copy.js",
+      "after": [
+        "housing.racket-case",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "core.achievements",
+      "path": "10-core/19-achievements.js",
+      "after": [
+        "core.book-library",
+        "core.world-time-hooks",
+        "core.event-ledger",
+        "world.world-system",
+        "world.careers-registry",
+        "world.open-objectives",
+        "housing.racket-case",
+        "languages.hu"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-career",
+      "path": "81-lower-district/41-underworld-career.js",
+      "after": [
+        "district.lower-district.interface",
+        "housing.racket-case",
+        "clandestine.conversation",
+        "social.actions-builtins",
+        "world.careers-registry",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-career-copy-en",
+      "path": "81-lower-district/42-underworld-career-copy-en.js",
+      "after": [
+        "district.lower-district.underworld-career",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-career-copy-fr",
+      "path": "81-lower-district/42-underworld-career-copy-fr.js",
+      "after": [
+        "district.lower-district.underworld-career",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-career-copy-es",
+      "path": "81-lower-district/42-underworld-career-copy-es.js",
+      "after": [
+        "district.lower-district.underworld-career",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-career-copy-hu",
+      "path": "81-lower-district/42-underworld-career-copy-hu.js",
+      "after": [
+        "district.lower-district.underworld-career",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-consequences",
+      "path": "81-lower-district/43-underworld-consequences.js",
+      "after": [
+        "district.lower-district.underworld-career",
+        "core.event-ledger",
+        "social.actions-builtins"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-copy",
+      "path": "81-lower-district/44-underworld-copy.js",
+      "after": [
+        "district.lower-district.underworld-consequences",
+        "district.lower-district.underworld-career-copy-hu",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-ethos",
+      "path": "81-lower-district/45-underworld-ethos.js",
+      "after": [
+        "district.lower-district.underworld-consequences",
+        "district.lower-district.interface",
+        "npc.burner-population",
+        "world.careers-registry",
+        "housing.racket-case",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-ethos-copy-en",
+      "path": "81-lower-district/46-underworld-ethos-copy-en.js",
+      "after": [
+        "district.lower-district.underworld-ethos",
+        "district.lower-district.underworld-copy",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-ethos-copy-fr",
+      "path": "81-lower-district/46-underworld-ethos-copy-fr.js",
+      "after": [
+        "district.lower-district.underworld-ethos",
+        "district.lower-district.underworld-copy",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-ethos-copy-es",
+      "path": "81-lower-district/46-underworld-ethos-copy-es.js",
+      "after": [
+        "district.lower-district.underworld-ethos",
+        "district.lower-district.underworld-copy",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-ethos-copy-hu",
+      "path": "81-lower-district/46-underworld-ethos-copy-hu.js",
+      "after": [
+        "district.lower-district.underworld-ethos",
+        "district.lower-district.underworld-copy",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-recruitment",
+      "path": "81-lower-district/47-underworld-recruitment.js",
+      "after": [
+        "district.lower-district.underworld-ethos",
+        "district.lower-district.interface",
+        "core.conversation-providers",
+        "npc.conversation-system",
+        "world.careers-registry"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-recruitment-copy-en",
+      "path": "81-lower-district/48-underworld-recruitment-copy-en.js",
+      "after": [
+        "district.lower-district.underworld-recruitment",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-recruitment-copy-fr",
+      "path": "81-lower-district/48-underworld-recruitment-copy-fr.js",
+      "after": [
+        "district.lower-district.underworld-recruitment",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-recruitment-copy-es",
+      "path": "81-lower-district/48-underworld-recruitment-copy-es.js",
+      "after": [
+        "district.lower-district.underworld-recruitment",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-recruitment-copy-hu",
+      "path": "81-lower-district/48-underworld-recruitment-copy-hu.js",
+      "after": [
+        "district.lower-district.underworld-recruitment",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-society",
+      "path": "81-lower-district/49-underworld-society.js",
+      "after": [
+        "district.lower-district.underworld-recruitment",
+        "district.lower-district.underworld-ethos",
+        "district.lower-district.underworld-consequences",
+        "npc.population-system",
+        "npc.schedule-system",
+        "core.state-access",
+        "district.lower-district.interface",
+        "world.careers-registry"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-society-copy-en",
+      "path": "81-lower-district/49-underworld-society-copy-en.js",
+      "after": [
+        "district.lower-district.underworld-society",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-society-copy-fr",
+      "path": "81-lower-district/49-underworld-society-copy-fr.js",
+      "after": [
+        "district.lower-district.underworld-society",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-society-copy-es",
+      "path": "81-lower-district/49-underworld-society-copy-es.js",
+      "after": [
+        "district.lower-district.underworld-society",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-society-copy-hu",
+      "path": "81-lower-district/49-underworld-society-copy-hu.js",
+      "after": [
+        "district.lower-district.underworld-society",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.upper-district.underworld-venues",
+      "path": "82-upper-district/55-underworld-venues.js",
+      "after": [
+        "district.upper-district.interface",
+        "district.lower-district.underworld-society",
+        "district.lower-district.underworld-recruitment",
+        "core.conversation-providers",
+        "world.world-system"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-venues-copy-en",
+      "path": "81-lower-district/50-underworld-venues-copy-en.js",
+      "after": [
+        "district.upper-district.underworld-venues",
+        "languages.core",
+        "district.lower-district.underworld-society-copy-hu"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-venues-copy-fr",
+      "path": "81-lower-district/50-underworld-venues-copy-fr.js",
+      "after": [
+        "district.upper-district.underworld-venues",
+        "languages.core",
+        "district.lower-district.underworld-venues-copy-en"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-venues-copy-es",
+      "path": "81-lower-district/50-underworld-venues-copy-es.js",
+      "after": [
+        "district.upper-district.underworld-venues",
+        "languages.core",
+        "district.lower-district.underworld-venues-copy-fr"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-venues-copy-hu",
+      "path": "81-lower-district/50-underworld-venues-copy-hu.js",
+      "after": [
+        "district.upper-district.underworld-venues",
+        "languages.core",
+        "district.lower-district.underworld-venues-copy-es"
+      ]
+    },
+    {
+      "id": "district.upper-district.gaming-management",
+      "path": "82-upper-district/56-gaming-management.js",
+      "after": [
+        "district.upper-district.underworld-venues",
+        "district.lower-district.underworld-society",
+        "district.upper-district.interface",
+        "core.world-time-hooks",
+        "npc.schedule-system"
+      ]
+    },
+    {
+      "id": "district.upper-district.gaming-supplies",
+      "path": "82-upper-district/57-gaming-supplies.js",
+      "after": [
+        "district.upper-district.gaming-management",
+        "district.upper-district.underworld-venues",
+        "district.lower-district.underworld-society",
+        "core.world-time-hooks",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.gaming-management-copy-en",
+      "path": "81-lower-district/51-gaming-management-copy-en.js",
+      "after": [
+        "district.upper-district.gaming-management",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.gaming-management-copy-fr",
+      "path": "81-lower-district/51-gaming-management-copy-fr.js",
+      "after": [
+        "district.lower-district.gaming-management-copy-en",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.gaming-management-copy-es",
+      "path": "81-lower-district/51-gaming-management-copy-es.js",
+      "after": [
+        "district.lower-district.gaming-management-copy-fr",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.gaming-management-copy-hu",
+      "path": "81-lower-district/51-gaming-management-copy-hu.js",
+      "after": [
+        "district.lower-district.gaming-management-copy-es",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.gaming-supplies-copy-en",
+      "path": "81-lower-district/52-gaming-supplies-copy-en.js",
+      "after": [
+        "district.upper-district.gaming-supplies",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.gaming-supplies-copy-fr",
+      "path": "81-lower-district/52-gaming-supplies-copy-fr.js",
+      "after": [
+        "district.upper-district.gaming-supplies",
+        "languages.core",
+        "district.lower-district.gaming-supplies-copy-en"
+      ]
+    },
+    {
+      "id": "district.lower-district.gaming-supplies-copy-es",
+      "path": "81-lower-district/52-gaming-supplies-copy-es.js",
+      "after": [
+        "district.upper-district.gaming-supplies",
+        "languages.core",
+        "district.lower-district.gaming-supplies-copy-fr"
+      ]
+    },
+    {
+      "id": "district.lower-district.gaming-supplies-copy-hu",
+      "path": "81-lower-district/52-gaming-supplies-copy-hu.js",
+      "after": [
+        "district.upper-district.gaming-supplies",
+        "languages.core",
+        "district.lower-district.gaming-supplies-copy-es"
+      ]
+    },
+    {
+      "id": "district.upper-district.gaming-society",
+      "path": "82-upper-district/58-gaming-society.js",
+      "after": [
+        "district.upper-district.gaming-supplies",
+        "district.lower-district.underworld-society",
+        "district.upper-district.underworld-venues",
+        "district.upper-district.interface"
+      ]
+    },
+    {
+      "id": "district.upper-district.gaming-incidents",
+      "path": "82-upper-district/59-gaming-incidents.js",
+      "after": [
+        "district.upper-district.gaming-society",
+        "district.upper-district.gaming-supplies",
+        "district.upper-district.gaming-management",
+        "district.upper-district.interface"
+      ]
+    },
+    {
+      "id": "district.upper-district.gaming-copy-en",
+      "path": "82-upper-district/58-gaming-copy-en.js",
+      "after": [
+        "district.upper-district.gaming-incidents",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.upper-district.gaming-copy-fr",
+      "path": "82-upper-district/58-gaming-copy-fr.js",
+      "after": [
+        "district.upper-district.gaming-incidents",
+        "languages.core",
+        "district.upper-district.gaming-copy-en"
+      ]
+    },
+    {
+      "id": "district.upper-district.gaming-copy-es",
+      "path": "82-upper-district/58-gaming-copy-es.js",
+      "after": [
+        "district.upper-district.gaming-incidents",
+        "languages.core",
+        "district.upper-district.gaming-copy-fr"
+      ]
+    },
+    {
+      "id": "district.upper-district.gaming-copy-hu",
+      "path": "82-upper-district/58-gaming-copy-hu.js",
+      "after": [
+        "district.upper-district.gaming-incidents",
+        "languages.core",
+        "district.upper-district.gaming-copy-es"
+      ]
+    },
+    {
+      "id": "district.insect-works.underworld-pit",
+      "path": "47-insect-works/65-insect-pit-underworld.js",
+      "after": [
+        "district.insect-works.interface",
+        "district.lower-district.underworld-society",
+        "district.lower-district.underworld-career"
+      ]
+    },
+    {
+      "id": "district.insect-works.underworld-pit-copy-en",
+      "path": "47-insect-works/66-insect-pit-copy-en.js",
+      "after": [
+        "district.insect-works.underworld-pit"
+      ]
+    },
+    {
+      "id": "district.insect-works.underworld-pit-copy-fr",
+      "path": "47-insect-works/66-insect-pit-copy-fr.js",
+      "after": [
+        "district.insect-works.underworld-pit"
+      ]
+    },
+    {
+      "id": "district.insect-works.underworld-pit-copy-es",
+      "path": "47-insect-works/66-insect-pit-copy-es.js",
+      "after": [
+        "district.insect-works.underworld-pit"
+      ]
+    },
+    {
+      "id": "district.insect-works.underworld-pit-copy-hu",
+      "path": "47-insect-works/66-insect-pit-copy-hu.js",
+      "after": [
+        "district.insect-works.underworld-pit"
+      ]
+    },
+    {
+      "id": "district.insect-works.management",
+      "path": "47-insect-works/67-insect-pit-management.js",
+      "after": [
+        "district.insect-works.underworld-pit",
+        "district.lower-district.underworld-society"
+      ]
+    },
+    {
+      "id": "district.insect-works.management-copy-en",
+      "path": "47-insect-works/68-insect-pit-copy-en.js",
+      "after": [
+        "district.insect-works.management"
+      ]
+    },
+    {
+      "id": "district.insect-works.management-copy-fr",
+      "path": "47-insect-works/68-insect-pit-copy-fr.js",
+      "after": [
+        "district.insect-works.management"
+      ]
+    },
+    {
+      "id": "district.insect-works.management-copy-es",
+      "path": "47-insect-works/68-insect-pit-copy-es.js",
+      "after": [
+        "district.insect-works.management"
+      ]
+    },
+    {
+      "id": "district.insect-works.management-copy-hu",
+      "path": "47-insect-works/68-insect-pit-copy-hu.js",
+      "after": [
+        "district.insect-works.management"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-branches",
+      "path": "81-lower-district/53-underworld-branches.js",
+      "after": [
+        "district.upper-district.gaming-incidents",
+        "district.insect-works.management",
+        "district.lower-district.underworld-society"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-street",
+      "path": "81-lower-district/54-underworld-street.js",
+      "after": [
+        "district.lower-district.underworld-branches",
+        "core.conversation-providers",
+        "district.lower-district.underworld-consequences"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-fence",
+      "path": "81-lower-district/55-underworld-fence.js",
+      "after": [
+        "district.lower-district.underworld-street",
+        "district.upper-district.underworld-venues",
+        "district.warehouses.interface"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-branches-copy-en",
+      "path": "81-lower-district/56-underworld-branches-copy-en.js",
+      "after": [
+        "district.lower-district.underworld-fence",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-branches-copy-fr",
+      "path": "81-lower-district/56-underworld-branches-copy-fr.js",
+      "after": [
+        "district.lower-district.underworld-fence",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-branches-copy-es",
+      "path": "81-lower-district/56-underworld-branches-copy-es.js",
+      "after": [
+        "district.lower-district.underworld-fence",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-branches-copy-hu",
+      "path": "81-lower-district/56-underworld-branches-copy-hu.js",
+      "after": [
+        "district.lower-district.underworld-fence",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-succession",
+      "path": "81-lower-district/57-underworld-succession.js",
+      "after": [
+        "district.lower-district.underworld-fence",
+        "district.lower-district.underworld-street",
+        "district.insect-works.management"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-succession-copy-en",
+      "path": "81-lower-district/58-underworld-succession-copy-en.js",
+      "after": [
+        "district.lower-district.underworld-succession",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-succession-copy-fr",
+      "path": "81-lower-district/58-underworld-succession-copy-fr.js",
+      "after": [
+        "district.lower-district.underworld-succession",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-succession-copy-es",
+      "path": "81-lower-district/58-underworld-succession-copy-es.js",
+      "after": [
+        "district.lower-district.underworld-succession",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-succession-copy-hu",
+      "path": "81-lower-district/58-underworld-succession-copy-hu.js",
+      "after": [
+        "district.lower-district.underworld-succession",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-business-street",
+      "path": "81-lower-district/61-underworld-business-street.js",
+      "after": [
+        "district.lower-district.interface",
+        "district.lower-district.underworld-succession",
+        "clandestine.trade",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-business-street-copy-en",
+      "path": "81-lower-district/62-underworld-business-street-copy-en.js",
+      "after": [
+        "district.lower-district.underworld-business-street",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-business-street-copy-fr",
+      "path": "81-lower-district/62-underworld-business-street-copy-fr.js",
+      "after": [
+        "district.lower-district.underworld-business-street",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-business-street-copy-es",
+      "path": "81-lower-district/62-underworld-business-street-copy-es.js",
+      "after": [
+        "district.lower-district.underworld-business-street",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-business-street-copy-hu",
+      "path": "81-lower-district/62-underworld-business-street-copy-hu.js",
+      "after": [
+        "district.lower-district.underworld-business-street",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.council-house.crisis",
+      "path": "83-council-house/68-council-crises.js",
+      "after": [
+        "district.council-house.civic-interface"
+      ]
+    },
+    {
+      "id": "district.council-house.crisis-copy-en",
+      "path": "83-council-house/68-council-crises-copy-en.js",
+      "after": [
+        "district.council-house.crisis"
+      ]
+    },
+    {
+      "id": "district.council-house.crisis-copy-fr",
+      "path": "83-council-house/68-council-crises-copy-fr.js",
+      "after": [
+        "district.council-house.crisis-copy-en"
+      ]
+    },
+    {
+      "id": "district.council-house.crisis-copy-es",
+      "path": "83-council-house/68-council-crises-copy-es.js",
+      "after": [
+        "district.council-house.crisis-copy-fr"
+      ]
+    },
+    {
+      "id": "district.council-house.crisis-copy-hu",
+      "path": "83-council-house/68-council-crises-copy-hu.js",
+      "after": [
+        "district.council-house.crisis-copy-es"
+      ]
+    },
+    {
+      "id": "district.council-house.crisis-interface",
+      "path": "83-council-house/69-council-affairs-interface.js",
+      "after": [
+        "district.council-house.crisis-copy-hu"
+      ]
+    },
+    {
+      "id": "district.council-house.succession",
+      "path": "83-council-house/70-council-succession.js",
+      "after": [
+        "district.council-house.crisis-interface"
+      ]
+    },
+    {
+      "id": "district.council-house.succession-copy-en",
+      "path": "83-council-house/70-council-succession-copy-en.js",
+      "after": [
+        "district.council-house.succession"
+      ]
+    },
+    {
+      "id": "district.council-house.succession-copy-fr",
+      "path": "83-council-house/70-council-succession-copy-fr.js",
+      "after": [
+        "district.council-house.succession-copy-en"
+      ]
+    },
+    {
+      "id": "district.council-house.succession-copy-es",
+      "path": "83-council-house/70-council-succession-copy-es.js",
+      "after": [
+        "district.council-house.succession-copy-fr"
+      ]
+    },
+    {
+      "id": "district.council-house.succession-copy-hu",
+      "path": "83-council-house/70-council-succession-copy-hu.js",
+      "after": [
+        "district.council-house.succession-copy-es"
+      ]
+    },
+    {
+      "id": "district.council-house.mandate",
+      "path": "83-council-house/72-council-mandate.js",
+      "after": [
+        "district.council-house.succession-copy-hu"
+      ]
+    },
+    {
+      "id": "district.council-house.mandate-copy-en",
+      "path": "83-council-house/72-council-mandate-copy-en.js",
+      "after": [
+        "district.council-house.mandate"
+      ]
+    },
+    {
+      "id": "district.council-house.mandate-copy-fr",
+      "path": "83-council-house/72-council-mandate-copy-fr.js",
+      "after": [
+        "district.council-house.mandate-copy-en"
+      ]
+    },
+    {
+      "id": "district.council-house.mandate-copy-es",
+      "path": "83-council-house/72-council-mandate-copy-es.js",
+      "after": [
+        "district.council-house.mandate-copy-fr"
+      ]
+    },
+    {
+      "id": "district.council-house.mandate-copy-hu",
+      "path": "83-council-house/72-council-mandate-copy-hu.js",
+      "after": [
+        "district.council-house.mandate-copy-es"
+      ]
+    },
+    {
+      "id": "district.council-house.leadership",
+      "path": "83-council-house/74-council-leadership.js",
+      "after": [
+        "district.council-house.mandate-copy-hu"
+      ]
+    },
+    {
+      "id": "district.council-house.leadership-copy-en",
+      "path": "83-council-house/74-council-leadership-copy-en.js",
+      "after": [
+        "district.council-house.leadership"
+      ]
+    },
+    {
+      "id": "district.council-house.leadership-copy-fr",
+      "path": "83-council-house/74-council-leadership-copy-fr.js",
+      "after": [
+        "district.council-house.leadership-copy-en"
+      ]
+    },
+    {
+      "id": "district.council-house.leadership-copy-es",
+      "path": "83-council-house/74-council-leadership-copy-es.js",
+      "after": [
+        "district.council-house.leadership-copy-fr"
+      ]
+    },
+    {
+      "id": "district.council-house.leadership-copy-hu",
+      "path": "83-council-house/74-council-leadership-copy-hu.js",
+      "after": [
+        "district.council-house.leadership-copy-es"
+      ]
+    },
+    {
+      "id": "district.council-house.hardship",
+      "path": "83-council-house/75-council-hardship.js",
+      "after": [
+        "district.council-house.leadership-copy-hu"
+      ]
+    },
+    {
+      "id": "district.council-house.accountability",
+      "path": "83-council-house/76-council-accountability.js",
+      "after": [
+        "district.council-house.hardship"
+      ]
+    },
+    {
+      "id": "district.council-house.diplomacy",
+      "path": "83-council-house/77-council-diplomacy.js",
+      "after": [
+        "district.council-house.accountability"
+      ]
+    },
+    {
+      "id": "district.council-house.campaigns",
+      "path": "83-council-house/78-council-campaigns.js",
+      "after": [
+        "district.council-house.diplomacy"
+      ]
+    },
+    {
+      "id": "district.council-house.council-hardship-campaigns-copy-en",
+      "path": "83-council-house/79-council-hardship-campaigns-copy-en.js",
+      "after": [
+        "district.council-house.campaigns"
+      ]
+    },
+    {
+      "id": "district.council-house.council-hardship-campaigns-copy-fr",
+      "path": "83-council-house/79-council-hardship-campaigns-copy-fr.js",
+      "after": [
+        "district.council-house.council-hardship-campaigns-copy-en"
+      ]
+    },
+    {
+      "id": "district.council-house.council-hardship-campaigns-copy-es",
+      "path": "83-council-house/79-council-hardship-campaigns-copy-es.js",
+      "after": [
+        "district.council-house.council-hardship-campaigns-copy-fr"
+      ]
+    },
+    {
+      "id": "district.council-house.council-hardship-campaigns-copy-hu",
+      "path": "83-council-house/79-council-hardship-campaigns-copy-hu.js",
+      "after": [
+        "district.council-house.council-hardship-campaigns-copy-es"
+      ]
+    },
+    {
+      "id": "district.council-house.autonomy",
+      "path": "83-council-house/80-council-autonomy.js",
+      "after": [
+        "district.council-house.council-hardship-campaigns-copy-hu"
+      ]
+    },
+    {
+      "id": "district.council-house.council-autonomy-copy-en",
+      "path": "83-council-house/81-council-autonomy-copy-en.js",
+      "after": [
+        "district.council-house.autonomy"
+      ]
+    },
+    {
+      "id": "district.council-house.council-autonomy-copy-fr",
+      "path": "83-council-house/81-council-autonomy-copy-fr.js",
+      "after": [
+        "district.council-house.council-autonomy-copy-en"
+      ]
+    },
+    {
+      "id": "district.council-house.council-autonomy-copy-es",
+      "path": "83-council-house/81-council-autonomy-copy-es.js",
+      "after": [
+        "district.council-house.council-autonomy-copy-fr"
+      ]
+    },
+    {
+      "id": "district.council-house.council-autonomy-copy-hu",
+      "path": "83-council-house/81-council-autonomy-copy-hu.js",
+      "after": [
+        "district.council-house.council-autonomy-copy-es"
+      ]
+    },
+    {
+      "id": "district.council-house.public-politics",
+      "path": "83-council-house/82-council-public-politics.js",
+      "after": [
+        "district.council-house.council-autonomy-copy-hu"
+      ]
+    },
+    {
+      "id": "district.council-house.council-public-politics-copy-en",
+      "path": "83-council-house/83-council-public-politics-copy-en.js",
+      "after": [
+        "district.council-house.public-politics"
+      ]
+    },
+    {
+      "id": "district.council-house.council-public-politics-copy-fr",
+      "path": "83-council-house/83-council-public-politics-copy-fr.js",
+      "after": [
+        "district.council-house.council-public-politics-copy-en"
+      ]
+    },
+    {
+      "id": "district.council-house.council-public-politics-copy-es",
+      "path": "83-council-house/83-council-public-politics-copy-es.js",
+      "after": [
+        "district.council-house.council-public-politics-copy-fr"
+      ]
+    },
+    {
+      "id": "district.council-house.council-public-politics-copy-hu",
+      "path": "83-council-house/83-council-public-politics-copy-hu.js",
+      "after": [
+        "district.council-house.council-public-politics-copy-es"
+      ]
+    },
+    {
+      "id": "district.council-house.concordance",
+      "path": "83-council-house/84-council-concordance.js",
+      "after": [
+        "district.council-house.council-public-politics-copy-hu"
+      ]
+    },
+    {
+      "id": "district.council-house.concordance-copy-en",
+      "path": "83-council-house/85-council-concordance-copy-en.js",
+      "after": [
+        "district.council-house.concordance"
+      ]
+    },
+    {
+      "id": "district.council-house.concordance-copy-fr",
+      "path": "83-council-house/85-council-concordance-copy-fr.js",
+      "after": [
+        "district.council-house.concordance-copy-en"
+      ]
+    },
+    {
+      "id": "district.council-house.concordance-copy-es",
+      "path": "83-council-house/85-council-concordance-copy-es.js",
+      "after": [
+        "district.council-house.concordance-copy-fr"
+      ]
+    },
+    {
+      "id": "district.council-house.concordance-copy-hu",
+      "path": "83-council-house/85-council-concordance-copy-hu.js",
+      "after": [
+        "district.council-house.concordance-copy-es"
+      ]
+    },
+    {
+      "id": "district.council-house.legacies",
+      "path": "83-council-house/86-council-legacies.js",
+      "after": [
+        "district.council-house.concordance-copy-hu"
+      ]
+    },
+    {
+      "id": "district.council-house.legacies-copy-en",
+      "path": "83-council-house/87-council-legacies-copy-en.js",
+      "after": [
+        "district.council-house.legacies"
+      ]
+    },
+    {
+      "id": "district.council-house.legacies-copy-fr",
+      "path": "83-council-house/87-council-legacies-copy-fr.js",
+      "after": [
+        "district.council-house.legacies-copy-en"
+      ]
+    },
+    {
+      "id": "district.council-house.legacies-copy-es",
+      "path": "83-council-house/87-council-legacies-copy-es.js",
+      "after": [
+        "district.council-house.legacies-copy-fr"
+      ]
+    },
+    {
+      "id": "district.council-house.legacies-copy-hu",
+      "path": "83-council-house/87-council-legacies-copy-hu.js",
+      "after": [
+        "district.council-house.legacies-copy-es"
+      ]
+    },
+    {
+      "id": "district.central-square.artist-studio-copy",
+      "path": "45-central-square/71-art-studio-copy.js",
+      "after": [
+        "district.central-square.market-assortment",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.central-square.artist-studio-social",
+      "path": "45-central-square/72-art-studio-social.js",
+      "after": [
+        "district.central-square.artist-studio-copy",
+        "npc.schedule-hooks",
+        "district.central-square.art-career"
+      ]
+    },
+    {
+      "id": "district.central-square.artist-incidents",
+      "path": "45-central-square/73-art-studio-incidents.js",
+      "after": [
+        "district.central-square.artist-studio-social",
+        "npc.marek-train-events",
+        "npc.conversation-system",
+        "world.context-events-system"
+      ]
+    },
+    {
+      "id": "district.central-square.artist-incidents-copy",
+      "path": "45-central-square/74-art-studio-incidents-copy.js",
+      "after": [
+        "district.central-square.artist-incidents",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "core.beta-telemetry",
+      "path": "10-core/21-beta-telemetry.js",
+      "after": [
+        "core.achievements",
+        "core.world-time-hooks",
+        "core.event-ledger",
+        "core.pako-codec",
+        "world.world-system",
+        "world.careers-registry",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "core.council-daily",
+      "path": "10-core/22-council-daily.js",
+      "after": [
+        "core.world-time-hooks",
+        "world.world-system"
+      ]
+    },
+    {
+      "id": "district.council-house.public-presence",
+      "path": "83-council-house/88-council-presence.js",
+      "after": [
+        "district.council-house.legacies",
+        "npc.schedule-hooks",
+        "district.council-house.state",
+        "world.world-system"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.lab",
+      "path": "85-expedition-yard/70-expedition-lab.js",
+      "after": [
+        "core.beta-telemetry",
+        "district.expedition-yard.interface",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.lab-scenes",
+      "path": "85-expedition-yard/71-expedition-lab-scenes.js",
+      "after": [
+        "district.expedition-yard.lab"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.world",
+      "path": "85-expedition-yard/72-expedition-world.js",
+      "after": [
+        "district.expedition-yard.lab",
+        "languages.core",
+        "district.expedition-yard.lab-scenes"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.narrative",
+      "path": "85-expedition-yard/73-expedition-narrative.js",
+      "after": [
+        "district.expedition-yard.world",
+        "district.expedition-yard.interface"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.companions",
+      "path": "85-expedition-yard/74-expedition-companions.js",
+      "after": [
+        "district.expedition-yard.narrative"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.field",
+      "path": "85-expedition-yard/75-expedition-field.js",
+      "after": [
+        "district.expedition-yard.companions"
+      ]
+    },
+    {
+      "id": "core.legacy-namespace-aliases",
+      "path": "10-core/99-legacy-namespace-aliases.js",
+      "after": []
+    }
+  ],
+  "allowedOverrides": []
+}

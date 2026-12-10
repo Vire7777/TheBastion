@@ -1,0 +1,12 @@
+.soupir-audio-credits {
+    margin: 1.25rem 0 0;
+    padding: .7rem 1rem;
+    border: 1px solid rgba(169, 147, 118, .4);
+    border-radius: .35rem;
+    font-size: .875rem;
+    line-height: 1.45;
+}
+.soupir-audio-credits summary { cursor: pointer; font-weight: 600; }
+.soupir-audio-credits p { margin: .65rem 0; }
+.soupir-audio-credits ul { margin: .35rem 0 0; padding-left: 1.15rem; }
+.soupir-audio-credits li { margin: .25rem 0; overflow-wrap: anywhere; }

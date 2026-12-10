@@ -1,0 +1,987 @@
+{
+  "version": "0.2.167",
+  "base": "0.2.166",
+  "registry_entries": 104,
+  "distinct_target_context_events": 46,
+  "completed_context_events_total": 34,
+  "newly_completed_context_events": 3,
+  "new_context_event_ids": [
+    "long_price_of_silence",
+    "long_wrong_door",
+    "long_wrong_door_after"
+  ],
+  "inherited_completed_context_events": 31,
+  "remaining_context_events": 12,
+  "remaining_context_event_ids": [
+    "community_public_gathering_040",
+    "expedition_secret_relic_peddler",
+    "investigation_case_aftermath",
+    "long_barracks_prisoner",
+    "lower_extortion",
+    "npc_spontaneous_approach",
+    "serial_assembly_body",
+    "serial_expedition_body",
+    "serial_mycelium_body",
+    "serial_restaurant_body",
+    "studio_artworks_141",
+    "studio_reserve_141"
+  ],
+  "deep_reconstructions_completed": 5,
+  "deep_reconstructions_remaining": [
+    "npc_spontaneous_approach"
+  ],
+  "council_campaign_record_variants_revised": 8,
+  "council_fallback_revised": 1,
+  "council_other_texts_complete": false,
+  "mafia_career_rewrite_complete": false,
+  "new_language_values": 84,
+  "new_language_keys_per_language": 21,
+  "events": [
+    {
+      "numero": "1",
+      "identifiant": "arc_ignifere_forge_followup",
+      "famille": "forge_bestiary",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Suite d incident encore principalement factuelle; ajouter reactions personnelles en cas de blessure.",
+      "priorite": "moyenne",
+      "revision": "v0.2.165"
+    },
+    {
+      "numero": "2",
+      "identifiant": "arc_locker47",
+      "famille": "locker47",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Bonne accroche mais dialogue du voleur et reactions trop restreints.",
+      "priorite": "moyenne",
+      "revision": "v0.2.162"
+    },
+    {
+      "numero": "3",
+      "identifiant": "arc_locker47_market",
+      "famille": "locker47",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Negociation du recel peu incarnee.",
+      "priorite": "moyenne",
+      "revision": "v0.2.162"
+    },
+    {
+      "numero": "4",
+      "identifiant": "arc_locker47_owner",
+      "famille": "locker47",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Confrontation avec le proprietaire tranchee trop vite.",
+      "priorite": "moyenne",
+      "revision": "v0.2.162"
+    },
+    {
+      "numero": "5",
+      "identifiant": "arc_small_debt",
+      "famille": "small_debt",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "6",
+      "identifiant": "arc_small_debt_repay",
+      "famille": "small_debt",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Remboursement de dette tres court, reaction et malaise generiques.",
+      "priorite": "moyenne",
+      "revision": "v0.2.163"
+    },
+    {
+      "numero": "7",
+      "identifiant": "arc_small_debt_shark",
+      "famille": "small_debt",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Menace de l usurier efficace mais personnage peu singulier.",
+      "priorite": "moyenne",
+      "revision": "v0.2.163"
+    },
+    {
+      "numero": "8",
+      "identifiant": "assembly_nervous_young_priest",
+      "famille": "assembly_public_service",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "9",
+      "identifiant": "barracks_bench_scrap",
+      "famille": "barracks_daily",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "10",
+      "identifiant": "barracks_desperate_sister",
+      "famille": "barracks_gate",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "11",
+      "identifiant": "barracks_dormitory_smell",
+      "famille": "serial_killer_body",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Potentiel comique du dortoir exploite surtout comme mini-enquete.",
+      "priorite": "moyenne",
+      "revision": "v0.2.163"
+    },
+    {
+      "numero": "12",
+      "identifiant": "barracks_guard_provocation",
+      "famille": "barracks_daily",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Provocation de garde assez convenue.",
+      "priorite": "moyenne",
+      "revision": "v0.2.163"
+    },
+    {
+      "numero": "13",
+      "identifiant": "barracks_hold_this",
+      "famille": "barracks_daily",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "14",
+      "identifiant": "barracks_mattress_sale",
+      "famille": "barracks_daily",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "15",
+      "identifiant": "barracks_package_return",
+      "famille": "barracks_package",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "16",
+      "identifiant": "barracks_package_search",
+      "famille": "barracks_package",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Fouille et confrontation reduites au resultat de controle.",
+      "priorite": "moyenne",
+      "revision": "v0.2.165"
+    },
+    {
+      "numero": "17",
+      "identifiant": "barracks_soup_scrapings",
+      "famille": "barracks_daily",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "18",
+      "identifiant": "barracks_spilled_bucket",
+      "famille": "barracks_daily",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Dispute du seau vite resolue, peu de singularite des voix.",
+      "priorite": "moyenne",
+      "revision": "v0.2.163"
+    },
+    {
+      "numero": "19",
+      "identifiant": "barracks_training_bump",
+      "famille": "barracks_training_social",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Accrochage a l entrainement generique.",
+      "priorite": "moyenne",
+      "revision": "v0.2.165"
+    },
+    {
+      "numero": "20",
+      "identifiant": "bastion-hum-shift",
+      "famille": "hum-shift",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "21",
+      "identifiant": "burner_world_chatter",
+      "famille": "burner_world_pressure",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "22",
+      "identifiant": "community_public_gathering_040",
+      "famille": "community_gathering",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Rassemblements nombreux: prises de parole et consequences parfois plus civiques que vecues.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "23",
+      "identifiant": "drug_bad_batch",
+      "famille": "drug_dependence",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "24",
+      "identifiant": "drug_debt_collection",
+      "famille": "drug_debt",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Recouvrement de dette mecanique et menace convenue.",
+      "priorite": "moyenne",
+      "revision": "v0.2.162"
+    },
+    {
+      "numero": "25",
+      "identifiant": "drug_debt_retaliation",
+      "famille": "drug_debt_retaliation",
+      "diagnostic": "reconstruction_profonde",
+      "raison_du_classement": "Retorsion de dette: voix de gangster stereotypique et confrontation reduite au combat.",
+      "priorite": "haute",
+      "revision": "v0.2.162"
+    },
+    {
+      "numero": "26",
+      "identifiant": "drug_hidden_flask",
+      "famille": "drug_street_find",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "27",
+      "identifiant": "drug_infirmary_leak",
+      "famille": "drug_workplace_traffic",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Temoin du detournement a l infirmerie vite transforme en contact commercial.",
+      "priorite": "moyenne",
+      "revision": "v0.2.166"
+    },
+    {
+      "numero": "28",
+      "identifiant": "drug_lower_bar_handoff",
+      "famille": "drug_trade_discovery",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "29",
+      "identifiant": "drug_official_resale",
+      "famille": "drug_official_hypocrisy",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "30",
+      "identifiant": "drug_player_withdrawal_wave",
+      "famille": "drug_player_withdrawal",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "31",
+      "identifiant": "drug_press_diversion",
+      "famille": "drug_workplace_traffic",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "32",
+      "identifiant": "drug_ritual_invitation",
+      "famille": "drug_ritual",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Prise de parole rituelle un peu composee; dynamiser les voix du cercle.",
+      "priorite": "moyenne",
+      "revision": "v0.2.165"
+    },
+    {
+      "numero": "33",
+      "identifiant": "drug_street_offer",
+      "famille": "drug_trade_discovery",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "34",
+      "identifiant": "drug_withdrawal_plea",
+      "famille": "drug_dependence",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "35",
+      "identifiant": "everyday_clandestine_gambling",
+      "famille": "everyday_social",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "36",
+      "identifiant": "everyday_debt_argument",
+      "famille": "everyday_social",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "37",
+      "identifiant": "everyday_stupid_contest",
+      "famille": "everyday_social",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "38",
+      "identifiant": "expedition_secret_relic_peddler",
+      "famille": "expedition_secret_trade",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Vendeur de reliques: appraisals et resultats essentiellement transactionnels.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "39",
+      "identifiant": "insect_brood_crate_spill",
+      "famille": "insect_works_accident",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "40",
+      "identifiant": "investigation_case_aftermath",
+      "famille": "investigation_case_aftermath",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Retombees d enquete tres synthetiques; manque de vies individuelles.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "41",
+      "identifiant": "living_community",
+      "famille": "living_community",
+      "diagnostic": "passerelle_vers_histoire_persistante",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "42",
+      "identifiant": "living_ongoing_stories",
+      "famille": "living_ongoing_stories",
+      "diagnostic": "passerelle_vers_histoire_persistante",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "43",
+      "identifiant": "living_power",
+      "famille": "living_power",
+      "diagnostic": "passerelle_vers_histoire_persistante",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "44",
+      "identifiant": "living_relations",
+      "famille": "living_relations",
+      "diagnostic": "passerelle_vers_histoire_persistante",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "45",
+      "identifiant": "long_bad_tool_batch",
+      "famille": "long_forge",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Defauts d outils: conflit de production expose plutot que vraiment vecu.",
+      "priorite": "moyenne",
+      "revision": "v0.2.162"
+    },
+    {
+      "numero": "46",
+      "identifiant": "long_bad_tool_batch_after",
+      "famille": "long_forge",
+      "diagnostic": "reconstruction_profonde",
+      "raison_du_classement": "Consequences mortelles d outils defectueux: douleur et responsabilite trop peu incarnee.",
+      "priorite": "haute",
+      "revision": "v0.2.162"
+    },
+    {
+      "numero": "47",
+      "identifiant": "long_barracks_prisoner",
+      "famille": "long_guard",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Cache du prisonnier: suites trop procedurales pour son enjeu moral.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "48",
+      "identifiant": "long_condemned_housing",
+      "famille": "long_guard",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "49",
+      "identifiant": "long_condemned_housing_followup",
+      "famille": "long_guard",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "50",
+      "identifiant": "long_dead_worker_wage",
+      "famille": "long_moral",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "51",
+      "identifiant": "long_dying_wants_out",
+      "famille": "long_moral",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "52",
+      "identifiant": "long_dying_wants_out_after",
+      "famille": "long_moral",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Retombees du depart du mourant reduites a quelques formalites.",
+      "priorite": "moyenne",
+      "revision": "v0.2.163"
+    },
+    {
+      "numero": "53",
+      "identifiant": "long_flour_sacks",
+      "famille": "long_warehouse",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "54",
+      "identifiant": "long_flour_sacks_news",
+      "famille": "long_warehouse",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Suite des sacs de farine: reseau humain sous-exploite.",
+      "priorite": "moyenne",
+      "revision": "v0.2.163"
+    },
+    {
+      "numero": "55",
+      "identifiant": "long_hard_expedition_after",
+      "famille": "long_expedition",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Retour du voyage de substitution: remerciement generic et vite clos.",
+      "priorite": "moyenne",
+      "revision": "v0.2.163"
+    },
+    {
+      "numero": "56",
+      "identifiant": "long_hard_expedition_seat",
+      "famille": "long_expedition",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "57",
+      "identifiant": "long_infirmary_debt",
+      "famille": "long_infirmary",
+      "diagnostic": "reconstruction_profonde",
+      "raison_du_classement": "Caisse de medicaments: mecanique de quete plus visible que les rapports humains.",
+      "priorite": "haute",
+      "revision": "v0.2.162"
+    },
+    {
+      "numero": "58",
+      "identifiant": "long_price_of_silence",
+      "famille": "long_infirmary",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Transaction autour du faux rapport medical trop rapide.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "59",
+      "identifiant": "long_wrong_door",
+      "famille": "long_lower",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Porte forcee: plusieurs situations de choix encore trop fonctionnelles.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "60",
+      "identifiant": "long_wrong_door_after",
+      "famille": "long_lower",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Retours du locataire surtout des comptes rendus.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "61",
+      "identifiant": "lower_children_beating",
+      "famille": "lower_children",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "62",
+      "identifiant": "lower_children_parent_followup",
+      "famille": "lower_children",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "63",
+      "identifiant": "lower_extortion",
+      "famille": "lower_hostility",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Extorsion: groupe credible mais membres peu individualises.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "64",
+      "identifiant": "lower_found_money",
+      "famille": "lower_street_find",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "65",
+      "identifiant": "lower_hungry_cat",
+      "famille": "lower_compassion",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "66",
+      "identifiant": "lower_street_provocation",
+      "famille": "lower_hostility",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Provocation de rue encore archetypale.",
+      "priorite": "moyenne",
+      "revision": "v0.2.165"
+    },
+    {
+      "numero": "67",
+      "identifiant": "marek_searches_for_station",
+      "famille": "marek_train",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "68",
+      "identifiant": "npc_spontaneous_approach",
+      "famille": "npc_personal_initiative",
+      "diagnostic": "reconstruction_profonde",
+      "raison_du_classement": "Evenements d initiative PNJ regroupant beaucoup de formules interchangeables.",
+      "priorite": "haute",
+      "revision": "pending"
+    },
+    {
+      "numero": "69",
+      "identifiant": "resident_public_echo_244",
+      "famille": "resident_public_echo",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Echo public de decisions souvent reporte par des phrases de chronique.",
+      "priorite": "moyenne",
+      "revision": "v0.2.166"
+    },
+    {
+      "numero": "70",
+      "identifiant": "serial_assembly_body",
+      "famille": "serial_killer_body",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Corps au lieu de culte: foule generique, voix peu distinctes.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "71",
+      "identifiant": "serial_central_body",
+      "famille": "serial_killer_body",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "72",
+      "identifiant": "serial_council_body",
+      "famille": "serial_killer_body",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "73",
+      "identifiant": "serial_expedition_body",
+      "famille": "serial_killer_body",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Corps au depart d expedition: evenement davantage constate que vecu.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "74",
+      "identifiant": "serial_infirmary_body",
+      "famille": "serial_killer_body",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "75",
+      "identifiant": "serial_lower_body",
+      "famille": "serial_killer_body",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "76",
+      "identifiant": "serial_mycelium_body",
+      "famille": "serial_killer_body",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Corps aux presses: reactions des travailleurs et proches sous-exploitees.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "77",
+      "identifiant": "serial_restaurant_body",
+      "famille": "serial_killer_body",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Corps au restaurant: consequence d enquete assez rapide.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "78",
+      "identifiant": "serial_upper_body",
+      "famille": "serial_killer_body",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "79",
+      "identifiant": "serial_warehouse_body",
+      "famille": "serial_killer_body",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "80",
+      "identifiant": "serial_workshop_body",
+      "famille": "serial_killer_body",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "81",
+      "identifiant": "story_bag_emptied",
+      "famille": "newcomer_authority",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "82",
+      "identifiant": "story_clear_water",
+      "famille": "mycelium_water",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "83",
+      "identifiant": "story_foreman_favor",
+      "famille": "warehouse_corruption",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "84",
+      "identifiant": "story_hum_stops",
+      "famille": "hum_anomaly",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "85",
+      "identifiant": "story_ignifere_forge",
+      "famille": "forge_bestiary",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "86",
+      "identifiant": "story_missing_crate",
+      "famille": "newcomer_scapegoat",
+      "diagnostic": "reconstruction_profonde",
+      "raison_du_classement": "Caisse manquante: accusation et sanction reduites a une synthese de quete.",
+      "priorite": "haute",
+      "revision": "v0.2.162"
+    },
+    {
+      "numero": "87",
+      "identifiant": "story_newcomer_price",
+      "famille": "newcomer_exploitation",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Surfacturation d un nouveau: interactions et reactions tres courtes.",
+      "priorite": "moyenne",
+      "revision": "v0.2.163"
+    },
+    {
+      "numero": "88",
+      "identifiant": "story_next_newcomer",
+      "famille": "newcomer_cycle",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "89",
+      "identifiant": "story_not_even_there",
+      "famille": "workplace_social",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "90",
+      "identifiant": "story_soup_floor",
+      "famille": "newcomer_humiliation",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "91",
+      "identifiant": "story_three_tokens",
+      "famille": "newcomer_exploitation",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "92",
+      "identifiant": "story_verrier_object",
+      "famille": "infirmary_bestiary",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "93",
+      "identifiant": "studio_artworks_141",
+      "famille": "studio_investigations",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Oeuvres disparues: ouverture convaincante, conclusion souvent administrative.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "94",
+      "identifiant": "studio_reserve_141",
+      "famille": "studio_investigations",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Reserve videe: scene lancee avec colere, suites de l enquete trop fonctionnelles.",
+      "priorite": "moyenne",
+      "revision": "pending"
+    },
+    {
+      "numero": "95",
+      "identifiant": "upper_empty_room",
+      "famille": "upper_long_story",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Appartement trop bon marche: mystere efficace mais interactions minces.",
+      "priorite": "moyenne",
+      "revision": "v0.2.164"
+    },
+    {
+      "numero": "96",
+      "identifiant": "upper_empty_room_return",
+      "famille": "upper_long_story",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Retour des anciens locataires: confrontation peu developpee.",
+      "priorite": "moyenne",
+      "revision": "v0.2.164"
+    },
+    {
+      "numero": "97",
+      "identifiant": "upper_mycelium_wall",
+      "famille": "upper_long_story",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Mur au mycelium: forte exposition technique, peu de dynamique entre voisins.",
+      "priorite": "moyenne",
+      "revision": "v0.2.164"
+    },
+    {
+      "numero": "98",
+      "identifiant": "upper_mycelium_wall_follow",
+      "famille": "upper_long_story",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Suite du mycelium mural essentiellement protocolaire.",
+      "priorite": "moyenne",
+      "revision": "v0.2.164"
+    },
+    {
+      "numero": "99",
+      "identifiant": "upper_notable_son",
+      "famille": "upper_long_story",
+      "diagnostic": "reconstruction_profonde",
+      "raison_du_classement": "Fils d un notable accusé de coups: conflit humain trop vite converti en arbitrage.",
+      "priorite": "haute",
+      "revision": "v0.2.162"
+    },
+    {
+      "numero": "100",
+      "identifiant": "upper_private_dinner",
+      "famille": "upper_long_story",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "101",
+      "identifiant": "upper_private_dinner_announcement",
+      "famille": "upper_long_story",
+      "diagnostic": "retouche_editoriale",
+      "raison_du_classement": "Annonce apres le diner: surtout enregistrement de consequence, manque de reactions singulieres.",
+      "priorite": "moyenne",
+      "revision": "v0.2.164"
+    },
+    {
+      "numero": "102",
+      "identifiant": "weather_ash_shutters",
+      "famille": "weather",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "103",
+      "identifiant": "weather_front_breaks",
+      "famille": "weather",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    },
+    {
+      "numero": "104",
+      "identifiant": "weather_rain_awning",
+      "famille": "weather",
+      "diagnostic": "conserver",
+      "raison_du_classement": "",
+      "priorite": "aucune",
+      "revision": "preserve"
+    }
+  ],
+  "council_coalition_result_variants_revised": 6,
+  "community_public_gathering_040": {
+    "subtypes_total": 9,
+    "subtypes_revised": [
+      "worksite"
+    ],
+    "whole_event_completed": false
+  },
+  "last_checkpoint": "062_release_validated",
+  "note": "Trois histoires longues traitees en FR EN ES HU; 50 histoires persistantes inchangees. Community public gathering incomplet."
+}

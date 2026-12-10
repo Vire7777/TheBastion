@@ -1,0 +1,725 @@
+/* =========================================================
+   CHARACTER CREATION
+   ========================================================= */
+
+.creation-scene-note {
+    margin: 1.25rem 0;
+    padding: 0.9rem 1rem;
+
+    color: #c9c1b7;
+    background: rgba(184, 117, 71, 0.08);
+
+    border: 1px solid rgba(184, 117, 71, 0.28);
+    border-left: 3px solid var(--copper);
+
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+.character-builder {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 1.3rem 0 2rem;
+}
+
+.creation-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem 1rem;
+}
+
+.creation-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.38rem;
+    min-width: 0;
+}
+
+.creation-field-wide {
+    max-width: 620px;
+}
+
+.creation-field-label {
+    color: var(--text-light);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 0.92rem;
+    font-weight: 700;
+    letter-spacing: 0.035em;
+}
+
+.creation-input,
+.creation-select {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 42px;
+    padding: 0.58rem 0.72rem;
+
+    color: #eee9e1;
+    background: #121314;
+
+    border: 1px solid rgba(213, 164, 118, 0.35);
+    border-radius: 2px;
+
+    font: inherit;
+}
+
+.creation-input:focus,
+.creation-select:focus {
+    outline: 1px solid var(--copper-light);
+    border-color: var(--copper-light);
+}
+
+.creation-select option {
+    color: #eee9e1;
+    background: #121314;
+}
+
+.creation-note,
+.creation-message {
+    min-height: 1.4em;
+    margin: 0.85rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.creation-message.creation-error {
+    color: #d98c7f;
+}
+
+.creation-skill-cap-warning {
+    margin: 1rem 0;
+    padding: 0.85rem 1rem;
+
+    color: #e2c0a8;
+    background: rgba(125, 70, 42, 0.18);
+
+    border: 1px solid rgba(213, 138, 89, 0.42);
+    border-left: 3px solid #c17a4f;
+}
+
+.creation-skill-cap-warning[hidden] {
+    display: none;
+}
+
+.creation-skill-cap-warning-title {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #efcfb7;
+}
+
+.creation-skill-cap-warning-list {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.creation-skill-cap-warning-entry + .creation-skill-cap-warning-entry {
+    margin-top: 0.25rem;
+}
+
+
+/* Physical summary: age allowance and physical caps are separate ideas. */
+.physical-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.physical-summary-age,
+.physical-summary-limits {
+    display: block;
+}
+
+.physical-summary-limits {
+    color: var(--text-muted);
+}
+
+.identity-truth-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-top: 1rem;
+}
+
+.identity-truth-group .creation-field-label {
+    width: 100%;
+}
+
+.creation-choice-button,
+.creation-continue,
+.skill-button {
+    color: #e9e3da;
+    background: #222324;
+    border: 1px solid rgba(213, 164, 118, 0.35);
+    border-radius: 2px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.creation-choice-button {
+    min-width: 82px;
+    padding: 0.5rem 0.85rem;
+}
+
+.creation-choice-button:hover,
+.creation-choice-button.selected {
+    color: #fff;
+    background: rgba(155, 98, 61, 0.72);
+    border-color: var(--copper-light);
+}
+
+.creation-card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+}
+
+.creation-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.55rem;
+
+    min-width: 0;
+    padding: 1rem 1.05rem;
+
+    color: var(--text-main);
+    background:
+        linear-gradient(
+            145deg,
+            rgba(35, 35, 34, 0.94),
+            rgba(17, 18, 19, 0.98)
+        );
+
+    border: 1px solid rgba(202, 176, 150, 0.2);
+    border-left: 3px solid rgba(184, 117, 71, 0.55);
+    border-radius: 3px;
+
+    text-align: left;
+    cursor: pointer;
+}
+
+.creation-card:hover {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(49, 42, 37, 0.98),
+            rgba(21, 21, 21, 0.98)
+        );
+    border-color: rgba(213, 164, 118, 0.48);
+}
+
+.creation-card.selected {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(100, 59, 36, 0.72),
+            rgba(28, 25, 23, 0.98)
+        );
+    border-color: var(--copper-light);
+    box-shadow: 0 0 0 1px rgba(184, 117, 71, 0.18);
+}
+
+.creation-card.secret-card {
+    border-left-color: #8f695f;
+}
+
+.creation-card-title {
+    color: #efe9e0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.04rem;
+    font-weight: 700;
+}
+
+.creation-card-description {
+    color: #c5beb5;
+    font-size: 0.9rem;
+    line-height: 1.45;
+}
+
+.creation-card-bonuses,
+.record-chip-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.creation-bonus-chip,
+.record-chip {
+    display: inline-block;
+    padding: 0.2rem 0.42rem;
+
+    color: #dfb68e;
+    background: rgba(184, 117, 71, 0.11);
+
+    border: 1px solid rgba(184, 117, 71, 0.25);
+    border-radius: 2px;
+
+    font-size: 0.73rem;
+    line-height: 1.3;
+}
+
+.secret-chip {
+    color: #d5aaa2;
+    background: rgba(128, 67, 59, 0.15);
+    border-color: rgba(170, 91, 80, 0.34);
+}
+
+.creation-secret-warning,
+.record-secret-note {
+    padding: 0.9rem 1rem;
+    color: #d7bbb4;
+    background: rgba(108, 55, 48, 0.14);
+    border: 1px solid rgba(170, 91, 80, 0.32);
+    border-left: 3px solid #9f6258;
+}
+
+.creation-points-status {
+    position: sticky;
+    z-index: 2;
+    top: 0;
+
+    margin-bottom: 1rem;
+    padding: 0.7rem 0.85rem;
+
+    color: #f1e8dc;
+    background: rgba(12, 13, 14, 0.96);
+
+    border: 1px solid rgba(213, 164, 118, 0.36);
+    border-left: 3px solid var(--copper);
+
+    font-weight: 700;
+}
+
+.creation-points-status.points-negative {
+    color: #efafa3;
+    border-color: rgba(190, 91, 76, 0.5);
+    border-left-color: #be5b4c;
+}
+
+.trait-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.creation-section-title {
+    margin: 0 0 0.7rem;
+    color: #e7d9cb;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.05rem;
+}
+
+.positive-title {
+    color: #cdb999;
+}
+
+.negative-title {
+    color: #d1a69e;
+}
+
+.trait-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.trait-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.38rem;
+
+    padding: 0.75rem 0.8rem;
+
+    color: var(--text-main);
+    background: rgba(25, 26, 27, 0.94);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-left: 3px solid rgba(184, 117, 71, 0.45);
+    border-radius: 2px;
+
+    text-align: left;
+    cursor: pointer;
+}
+
+.trait-card.negative-trait {
+    border-left-color: rgba(159, 98, 88, 0.64);
+}
+
+.trait-card:hover {
+    background: rgba(43, 40, 37, 0.98);
+}
+
+.trait-card.selected {
+    background: rgba(104, 61, 37, 0.56);
+    border-color: var(--copper-light);
+}
+
+.trait-card.negative-trait.selected {
+    background: rgba(91, 49, 45, 0.48);
+    border-color: #b9796f;
+}
+
+.trait-card-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.7rem;
+}
+
+.trait-name {
+    color: #ece5dc;
+}
+
+.trait-cost {
+    flex: 0 0 auto;
+    color: var(--copper-light);
+    font-size: 0.8rem;
+}
+
+.negative-trait .trait-cost {
+    color: #cf9187;
+}
+
+.trait-description {
+    color: #bbb4ac;
+    font-size: 0.84rem;
+    line-height: 1.4;
+}
+
+.skill-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.skill-group {
+    min-width: 0;
+    padding: 0.9rem;
+    background: rgba(18, 19, 20, 0.76);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.skill-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.skill-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.75rem;
+
+    padding: 0.58rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.skill-row:first-child {
+    border-top: 0;
+}
+
+.skill-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    min-width: 0;
+}
+
+.skill-name {
+    color: #e9e2d9;
+    font-size: 0.91rem;
+}
+
+.skill-description {
+    color: #aaa39b;
+    font-size: 0.76rem;
+    line-height: 1.3;
+}
+
+.skill-controls {
+    display: grid;
+    grid-template-columns: 30px minmax(112px, auto) 30px;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.skill-button {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+}
+
+.skill-button:hover:not(:disabled) {
+    color: #fff;
+    background: var(--copper-dark);
+    border-color: var(--copper-light);
+}
+
+.skill-button:disabled,
+.creation-continue:disabled {
+    cursor: not-allowed;
+    opacity: 0.38;
+}
+
+.skill-value {
+    color: #d8d1c8;
+    font-size: 0.78rem;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.creation-footer-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.35rem;
+}
+
+.creation-continue {
+    min-height: 44px;
+    padding: 0.7rem 1.3rem;
+
+    color: #f4ece2;
+    background: linear-gradient(180deg, #9b623d, #754126);
+
+    border-color: #c08a60;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700;
+    letter-spacing: 0.035em;
+}
+
+.creation-continue:hover:not(:disabled) {
+    color: #fff;
+    background: linear-gradient(180deg, #b5774d, #874c2c);
+    border-color: #e0a675;
+}
+
+.intake-record {
+    overflow: hidden;
+    background: #151515;
+    border: 1px solid rgba(202, 176, 150, 0.26);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+.intake-record-header {
+    padding: 1.2rem 1.35rem;
+    background: linear-gradient(145deg, rgba(98, 59, 38, 0.5), rgba(28, 27, 26, 0.95));
+    border-bottom: 1px solid rgba(213, 164, 118, 0.28);
+}
+
+.record-kicker {
+    color: var(--copper-light);
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+}
+
+.record-title {
+    margin: 0.25rem 0 0;
+    color: #f1ebe2;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.55rem;
+}
+
+.record-details {
+    display: grid;
+    grid-template-columns: minmax(145px, 0.32fr) minmax(0, 1fr);
+    margin: 0;
+    padding: 1.1rem 1.35rem;
+}
+
+.record-details dt,
+.record-details dd {
+    margin: 0;
+    padding: 0.42rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.record-details dt {
+    color: #aaa198;
+}
+
+.record-details dd {
+    color: #e3ddd5;
+}
+
+.record-secret {
+    color: #d3988d !important;
+}
+
+.record-section {
+    padding: 1rem 1.35rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.record-section-title {
+    margin: 0 0 0.65rem;
+    color: #d8aa7e;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1rem;
+}
+
+.record-paragraph {
+    margin: 0;
+    color: #ccc5bd;
+}
+
+.record-muted {
+    color: #8f8982;
+    font-style: italic;
+}
+
+.record-skill-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.4rem 1.1rem;
+}
+
+.record-skill {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.6rem;
+    padding: 0.35rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.record-skill-name {
+    color: #d7d0c8;
+}
+
+.record-skill-value {
+    color: var(--copper-light);
+    font-size: 0.82rem;
+    white-space: nowrap;
+}
+
+@media screen and (max-width: 900px) {
+    .creation-card-grid,
+    .trait-columns,
+    .skill-groups {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .creation-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-row {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-controls {
+        justify-self: start;
+    }
+
+    .record-details,
+    .record-skill-list {
+        grid-template-columns: 1fr;
+    }
+
+    .record-details dt {
+        padding-bottom: 0;
+        border-bottom: 0;
+    }
+
+    .record-details dd {
+        padding-top: 0.15rem;
+    }
+}
+
+/* =========================================================
+   AGE-LOCKED OCCUPATIONS
+   ========================================================= */
+
+.creation-card.age-locked,
+.creation-card.age-locked:hover {
+    cursor: not-allowed;
+    opacity: 0.46;
+    filter: grayscale(0.72);
+    transform: none;
+    box-shadow: none;
+}
+
+.creation-card.age-locked .creation-card-title,
+.creation-card.age-locked .creation-card-description {
+    color: var(--text-muted);
+}
+
+.age-requirement-chip {
+    color: #d9a27d;
+    background: rgba(112, 53, 31, 0.3);
+    border-color: rgba(190, 116, 72, 0.5);
+}
+
+.age-burden-status {
+    position: static;
+    margin-top: -0.55rem;
+}
+
+.age-burden-section {
+    margin: 0 0 1.2rem;
+    padding: 1rem;
+    border: 1px solid rgba(190, 91, 76, 0.38);
+    border-left: 3px solid #9f6258;
+    background: rgba(77, 42, 38, 0.14);
+}
+
+.age-burden-title {
+    color: #d8afa6;
+}
+
+.age-burden-note {
+    margin: 0 0 0.8rem;
+}
+
+.age-burden-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.age-burden-card {
+    height: 100%;
+}
+
+.age-burden-chip {
+    border-color: rgba(190, 91, 76, 0.52);
+    background: rgba(91, 49, 45, 0.36);
+}
+
+@media (max-width: 760px) {
+    .age-burden-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* v0.1.28 — persistent skill learning */
+.record-skill-progress {
+    grid-column: 1 / -1;
+    font-size: 0.78rem;
+    opacity: 0.72;
+    margin-top: 0.15rem;
+}
+
+.learning-book-card {
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+    padding: 0.9rem 0 0.25rem;
+    margin-top: 0.7rem;
+}
+
+.learning-book-card h4 {
+    margin: 0 0 0.35rem;
+}
+
+.learning-book-card p {
+    margin: 0.3rem 0;
+}
+
+.learning-skill-progress {
+    font-size: 0.85rem;
+    opacity: 0.78;
+}
+
+.work-learning-benefits-section h4 {
+    margin: 1rem 0 0.35rem;
+}

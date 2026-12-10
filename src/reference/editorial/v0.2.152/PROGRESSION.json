@@ -1,0 +1,814 @@
+{
+  "version": "0.2.152",
+  "base_version": "0.2.151",
+  "base_source_library_file_id": "libfile_34175d242c108191a64776b2ff716ffc",
+  "base_source_sha256": "8cdb298f8de1fc3864ca1667ab06bff4e4c08e265c7c2c06b22f30ec74d2a16e",
+  "registry_count": 104,
+  "previously_reviewed_or_routed": 24,
+  "scope": [
+    "arc_ignifere_forge_followup",
+    "arc_locker47",
+    "arc_locker47_market",
+    "arc_locker47_owner",
+    "arc_small_debt",
+    "arc_small_debt_repay",
+    "arc_small_debt_shark",
+    "assembly_nervous_young_priest",
+    "barracks_bench_scrap",
+    "barracks_desperate_sister",
+    "barracks_dormitory_smell",
+    "barracks_guard_provocation",
+    "barracks_hold_this",
+    "barracks_mattress_sale",
+    "barracks_package_return",
+    "barracks_package_search",
+    "barracks_soup_scrapings",
+    "barracks_spilled_bucket",
+    "barracks_training_bump",
+    "bastion-hum-shift",
+    "burner_world_chatter",
+    "community_public_gathering_040",
+    "drug_bad_batch",
+    "drug_debt_collection",
+    "drug_debt_retaliation",
+    "drug_hidden_flask",
+    "drug_infirmary_leak",
+    "drug_lower_bar_handoff",
+    "drug_official_resale",
+    "drug_player_withdrawal_wave",
+    "drug_press_diversion",
+    "drug_ritual_invitation",
+    "drug_street_offer",
+    "drug_withdrawal_plea",
+    "everyday_debt_argument",
+    "expedition_secret_relic_peddler",
+    "insect_brood_crate_spill",
+    "investigation_case_aftermath",
+    "long_bad_tool_batch",
+    "long_bad_tool_batch_after",
+    "long_barracks_prisoner",
+    "long_condemned_housing",
+    "long_condemned_housing_followup",
+    "long_dead_worker_wage",
+    "long_dying_wants_out",
+    "long_dying_wants_out_after",
+    "long_flour_sacks",
+    "long_flour_sacks_news",
+    "long_hard_expedition_after",
+    "long_hard_expedition_seat",
+    "long_infirmary_debt",
+    "long_price_of_silence",
+    "long_wrong_door",
+    "long_wrong_door_after",
+    "marek_searches_for_station",
+    "npc_spontaneous_approach",
+    "resident_public_echo_244",
+    "serial_assembly_body",
+    "serial_central_body",
+    "serial_council_body",
+    "serial_expedition_body",
+    "serial_infirmary_body",
+    "serial_lower_body",
+    "serial_mycelium_body",
+    "serial_restaurant_body",
+    "serial_upper_body",
+    "serial_warehouse_body",
+    "serial_workshop_body",
+    "story_missing_crate",
+    "story_newcomer_price",
+    "upper_empty_room",
+    "upper_empty_room_return",
+    "upper_mycelium_wall",
+    "upper_mycelium_wall_follow",
+    "upper_notable_son",
+    "upper_private_dinner",
+    "upper_private_dinner_announcement",
+    "weather_ash_shutters",
+    "weather_front_breaks",
+    "weather_rain_awning"
+  ],
+  "completed": [
+    {
+      "sequence": 1,
+      "id": "arc_ignifere_forge_followup",
+      "status": "rewritten",
+      "reviewed_keys": 17,
+      "changed_keys": 16,
+      "localized_changes": 64,
+      "record": "events/arc_ignifere_forge_followup.json"
+    },
+    {
+      "sequence": 2,
+      "id": "arc_locker47",
+      "status": "rewritten",
+      "reviewed_keys": 9,
+      "changed_keys": 6,
+      "localized_changes": 24,
+      "record": "events/arc_locker47.json"
+    },
+    {
+      "sequence": 3,
+      "id": "arc_locker47_market",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 5,
+      "localized_changes": 20,
+      "record": "events/arc_locker47_market.json"
+    },
+    {
+      "sequence": 4,
+      "id": "arc_locker47_owner",
+      "status": "rewritten",
+      "reviewed_keys": 8,
+      "changed_keys": 7,
+      "localized_changes": 28,
+      "record": "events/arc_locker47_owner.json"
+    },
+    {
+      "sequence": 5,
+      "id": "arc_small_debt",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 4,
+      "localized_changes": 16,
+      "record": "events/arc_small_debt.json"
+    },
+    {
+      "sequence": 6,
+      "id": "arc_small_debt_repay",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 4,
+      "localized_changes": 16,
+      "record": "events/arc_small_debt_repay.json"
+    },
+    {
+      "sequence": 7,
+      "id": "arc_small_debt_shark",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 6,
+      "localized_changes": 24,
+      "record": "events/arc_small_debt_shark.json"
+    },
+    {
+      "sequence": 8,
+      "id": "assembly_nervous_young_priest",
+      "status": "rewritten",
+      "reviewed_keys": 57,
+      "changed_keys": 29,
+      "localized_changes": 113,
+      "record": "events/assembly_nervous_young_priest.json"
+    },
+    {
+      "sequence": 9,
+      "id": "barracks_bench_scrap",
+      "status": "rewritten",
+      "reviewed_keys": 12,
+      "changed_keys": 11,
+      "localized_changes": 38,
+      "record": "events/barracks_bench_scrap.json"
+    },
+    {
+      "sequence": 10,
+      "id": "barracks_desperate_sister",
+      "status": "rewritten",
+      "reviewed_keys": 14,
+      "changed_keys": 11,
+      "localized_changes": 35,
+      "record": "events/barracks_desperate_sister.json"
+    },
+    {
+      "sequence": 11,
+      "id": "barracks_dormitory_smell",
+      "status": "rewritten",
+      "reviewed_keys": 11,
+      "changed_keys": 9,
+      "localized_changes": 36,
+      "record": "events/barracks_dormitory_smell.json"
+    },
+    {
+      "sequence": 12,
+      "id": "barracks_guard_provocation",
+      "status": "rewritten",
+      "reviewed_keys": 10,
+      "changed_keys": 8,
+      "localized_changes": 32,
+      "record": "events/barracks_guard_provocation.json"
+    },
+    {
+      "sequence": 13,
+      "id": "barracks_hold_this",
+      "status": "rewritten",
+      "reviewed_keys": 5,
+      "changed_keys": 3,
+      "localized_changes": 12,
+      "record": "events/barracks_hold_this.json"
+    },
+    {
+      "sequence": 14,
+      "id": "barracks_mattress_sale",
+      "status": "rewritten",
+      "reviewed_keys": 9,
+      "changed_keys": 4,
+      "localized_changes": 16,
+      "record": "events/barracks_mattress_sale.json"
+    },
+    {
+      "sequence": 15,
+      "id": "barracks_package_return",
+      "status": "rewritten",
+      "reviewed_keys": 2,
+      "changed_keys": 2,
+      "localized_changes": 8,
+      "record": "events/barracks_package_return.json"
+    },
+    {
+      "sequence": 16,
+      "id": "barracks_package_search",
+      "status": "rewritten",
+      "reviewed_keys": 5,
+      "changed_keys": 5,
+      "localized_changes": 20,
+      "record": "events/barracks_package_search.json"
+    },
+    {
+      "sequence": 17,
+      "id": "barracks_soup_scrapings",
+      "status": "rewritten",
+      "reviewed_keys": 11,
+      "changed_keys": 8,
+      "localized_changes": 32,
+      "record": "events/barracks_soup_scrapings.json"
+    },
+    {
+      "sequence": 18,
+      "id": "barracks_spilled_bucket",
+      "status": "rewritten",
+      "reviewed_keys": 8,
+      "changed_keys": 6,
+      "localized_changes": 24,
+      "record": "events/barracks_spilled_bucket.json"
+    },
+    {
+      "sequence": 19,
+      "id": "barracks_training_bump",
+      "status": "rewritten",
+      "reviewed_keys": 16,
+      "changed_keys": 8,
+      "localized_changes": 32,
+      "record": "events/barracks_training_bump.json"
+    },
+    {
+      "sequence": 20,
+      "id": "bastion-hum-shift",
+      "status": "rewritten",
+      "reviewed_keys": 12,
+      "changed_keys": 6,
+      "localized_changes": 23,
+      "record": "events/bastion-hum-shift.json"
+    },
+    {
+      "sequence": 21,
+      "id": "burner_world_chatter",
+      "status": "rewritten",
+      "reviewed_keys": 9,
+      "changed_keys": 5,
+      "localized_changes": 15,
+      "record": "events/burner_world_chatter.json"
+    },
+    {
+      "sequence": 22,
+      "id": "community_public_gathering_040",
+      "status": "rewritten",
+      "reviewed_keys": 140,
+      "changed_keys": 63,
+      "localized_changes": 206,
+      "record": "events/community_public_gathering_040.json"
+    },
+    {
+      "sequence": 23,
+      "id": "drug_bad_batch",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 3,
+      "localized_changes": 12,
+      "record": "events/drug_bad_batch.json"
+    },
+    {
+      "sequence": 24,
+      "id": "drug_debt_collection",
+      "status": "rewritten",
+      "reviewed_keys": 11,
+      "changed_keys": 5,
+      "localized_changes": 20,
+      "record": "events/drug_debt_collection.json"
+    },
+    {
+      "sequence": 25,
+      "id": "drug_debt_retaliation",
+      "status": "rewritten",
+      "reviewed_keys": 12,
+      "changed_keys": 12,
+      "localized_changes": 48,
+      "record": "events/drug_debt_retaliation.json"
+    },
+    {
+      "sequence": 26,
+      "id": "drug_hidden_flask",
+      "status": "rewritten",
+      "reviewed_keys": 5,
+      "changed_keys": 3,
+      "localized_changes": 12,
+      "record": "events/drug_hidden_flask.json"
+    },
+    {
+      "sequence": 27,
+      "id": "drug_infirmary_leak",
+      "status": "rewritten",
+      "reviewed_keys": 4,
+      "changed_keys": 2,
+      "localized_changes": 8,
+      "record": "events/drug_infirmary_leak.json"
+    },
+    {
+      "sequence": 28,
+      "id": "drug_lower_bar_handoff",
+      "status": "rewritten",
+      "reviewed_keys": 4,
+      "changed_keys": 2,
+      "localized_changes": 6,
+      "record": "events/drug_lower_bar_handoff.json"
+    },
+    {
+      "sequence": 29,
+      "id": "drug_official_resale",
+      "status": "rewritten",
+      "reviewed_keys": 10,
+      "changed_keys": 3,
+      "localized_changes": 9,
+      "record": "events/drug_official_resale.json"
+    },
+    {
+      "sequence": 30,
+      "id": "drug_player_withdrawal_wave",
+      "status": "rewritten",
+      "reviewed_keys": 11,
+      "changed_keys": 5,
+      "localized_changes": 20,
+      "record": "events/drug_player_withdrawal_wave.json"
+    },
+    {
+      "sequence": 31,
+      "id": "drug_press_diversion",
+      "status": "rewritten",
+      "reviewed_keys": 4,
+      "changed_keys": 2,
+      "localized_changes": 8,
+      "record": "events/drug_press_diversion.json"
+    },
+    {
+      "sequence": 32,
+      "id": "drug_ritual_invitation",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 4,
+      "localized_changes": 16,
+      "record": "events/drug_ritual_invitation.json"
+    },
+    {
+      "sequence": 33,
+      "id": "drug_street_offer",
+      "status": "rewritten",
+      "reviewed_keys": 10,
+      "changed_keys": 3,
+      "localized_changes": 7,
+      "record": "events/drug_street_offer.json"
+    },
+    {
+      "sequence": 34,
+      "id": "drug_withdrawal_plea",
+      "status": "rewritten",
+      "reviewed_keys": 10,
+      "changed_keys": 5,
+      "localized_changes": 17,
+      "record": "events/drug_withdrawal_plea.json"
+    },
+    {
+      "sequence": 35,
+      "id": "everyday_debt_argument",
+      "status": "rewritten",
+      "reviewed_keys": 11,
+      "changed_keys": 4,
+      "localized_changes": 6,
+      "record": "events/everyday_debt_argument.json"
+    },
+    {
+      "sequence": 36,
+      "id": "expedition_secret_relic_peddler",
+      "status": "rewritten",
+      "reviewed_keys": 51,
+      "changed_keys": 40,
+      "localized_changes": 118,
+      "record": "events/expedition_secret_relic_peddler.json"
+    },
+    {
+      "sequence": 37,
+      "id": "insect_brood_crate_spill",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 5,
+      "localized_changes": 20,
+      "record": "events/insect_brood_crate_spill.json"
+    },
+    {
+      "sequence": 38,
+      "id": "investigation_case_aftermath",
+      "status": "rewritten",
+      "reviewed_keys": 8,
+      "changed_keys": 6,
+      "localized_changes": 18,
+      "record": "events/investigation_case_aftermath.json"
+    },
+    {
+      "sequence": 39,
+      "id": "long_bad_tool_batch",
+      "status": "rewritten",
+      "reviewed_keys": 9,
+      "changed_keys": 6,
+      "localized_changes": 21,
+      "record": "events/long_bad_tool_batch.json"
+    },
+    {
+      "sequence": 40,
+      "id": "long_bad_tool_batch_after",
+      "status": "rewritten",
+      "reviewed_keys": 12,
+      "changed_keys": 6,
+      "localized_changes": 19,
+      "record": "events/long_bad_tool_batch_after.json"
+    },
+    {
+      "sequence": 41,
+      "id": "long_barracks_prisoner",
+      "status": "rewritten",
+      "reviewed_keys": 9,
+      "changed_keys": 8,
+      "localized_changes": 30,
+      "record": "events/long_barracks_prisoner.json"
+    },
+    {
+      "sequence": 42,
+      "id": "long_condemned_housing",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 5,
+      "localized_changes": 20,
+      "record": "events/long_condemned_housing.json"
+    },
+    {
+      "sequence": 43,
+      "id": "long_condemned_housing_followup",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 4,
+      "localized_changes": 16,
+      "record": "events/long_condemned_housing_followup.json"
+    },
+    {
+      "sequence": 44,
+      "id": "long_dead_worker_wage",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 5,
+      "localized_changes": 18,
+      "record": "events/long_dead_worker_wage.json"
+    },
+    {
+      "sequence": 45,
+      "id": "long_dying_wants_out",
+      "status": "rewritten",
+      "reviewed_keys": 9,
+      "changed_keys": 6,
+      "localized_changes": 24,
+      "record": "events/long_dying_wants_out.json"
+    },
+    {
+      "sequence": 46,
+      "id": "long_dying_wants_out_after",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 4,
+      "localized_changes": 16,
+      "record": "events/long_dying_wants_out_after.json"
+    },
+    {
+      "sequence": 47,
+      "id": "long_flour_sacks",
+      "status": "rewritten",
+      "reviewed_keys": 9,
+      "changed_keys": 6,
+      "localized_changes": 24,
+      "record": "events/long_flour_sacks.json"
+    },
+    {
+      "sequence": 48,
+      "id": "long_flour_sacks_news",
+      "status": "rewritten",
+      "reviewed_keys": 5,
+      "changed_keys": 5,
+      "localized_changes": 20,
+      "record": "events/long_flour_sacks_news.json"
+    },
+    {
+      "sequence": 49,
+      "id": "long_hard_expedition_after",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 3,
+      "localized_changes": 12,
+      "record": "events/long_hard_expedition_after.json"
+    },
+    {
+      "sequence": 50,
+      "id": "long_hard_expedition_seat",
+      "status": "rewritten",
+      "reviewed_keys": 9,
+      "changed_keys": 4,
+      "localized_changes": 13,
+      "record": "events/long_hard_expedition_seat.json"
+    },
+    {
+      "sequence": 51,
+      "id": "long_infirmary_debt",
+      "status": "rewritten",
+      "reviewed_keys": 11,
+      "changed_keys": 9,
+      "localized_changes": 28,
+      "record": "events/long_infirmary_debt.json"
+    },
+    {
+      "sequence": 52,
+      "id": "long_price_of_silence",
+      "status": "rewritten",
+      "reviewed_keys": 10,
+      "changed_keys": 8,
+      "localized_changes": 32,
+      "record": "events/long_price_of_silence.json"
+    },
+    {
+      "sequence": 53,
+      "id": "long_wrong_door",
+      "status": "rewritten",
+      "reviewed_keys": 24,
+      "changed_keys": 21,
+      "localized_changes": 59,
+      "record": "events/long_wrong_door.json"
+    },
+    {
+      "sequence": 54,
+      "id": "long_wrong_door_after",
+      "status": "rewritten",
+      "reviewed_keys": 19,
+      "changed_keys": 15,
+      "localized_changes": 47,
+      "record": "events/long_wrong_door_after.json"
+    },
+    {
+      "sequence": 55,
+      "id": "marek_searches_for_station",
+      "status": "rewritten",
+      "reviewed_keys": 29,
+      "changed_keys": 29,
+      "localized_changes": 102,
+      "record": "events/marek_searches_for_station.json"
+    },
+    {
+      "sequence": 56,
+      "id": "npc_spontaneous_approach",
+      "status": "rewritten",
+      "reviewed_keys": 116,
+      "changed_keys": 75,
+      "localized_changes": 229,
+      "record": "events/npc_spontaneous_approach.json"
+    },
+    {
+      "sequence": 57,
+      "id": "resident_public_echo_244",
+      "status": "rewritten",
+      "reviewed_keys": 12,
+      "changed_keys": 9,
+      "localized_changes": 22,
+      "record": "events/resident_public_echo_244.json"
+    },
+    {
+      "sequence": 58,
+      "id": "serial_assembly_body",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 4,
+      "localized_changes": 11,
+      "record": "events/serial_assembly_body.json"
+    },
+    {
+      "sequence": 59,
+      "id": "serial_central_body",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 2,
+      "localized_changes": 2,
+      "record": "events/serial_central_body.json"
+    },
+    {
+      "sequence": 60,
+      "id": "serial_council_body",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 3,
+      "localized_changes": 6,
+      "record": "events/serial_council_body.json"
+    },
+    {
+      "sequence": 61,
+      "id": "serial_expedition_body",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 3,
+      "localized_changes": 7,
+      "record": "events/serial_expedition_body.json"
+    },
+    {
+      "sequence": 62,
+      "id": "serial_infirmary_body",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 4,
+      "localized_changes": 9,
+      "record": "events/serial_infirmary_body.json"
+    },
+    {
+      "sequence": 63,
+      "id": "serial_lower_body",
+      "status": "reviewed_preserved",
+      "reviewed_keys": 4,
+      "changed_keys": 0,
+      "localized_changes": 0,
+      "record": "events/serial_lower_body.json"
+    },
+    {
+      "sequence": 64,
+      "id": "serial_mycelium_body",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 3,
+      "localized_changes": 10,
+      "record": "events/serial_mycelium_body.json"
+    },
+    {
+      "sequence": 65,
+      "id": "serial_restaurant_body",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 4,
+      "localized_changes": 9,
+      "record": "events/serial_restaurant_body.json"
+    },
+    {
+      "sequence": 66,
+      "id": "serial_upper_body",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 3,
+      "localized_changes": 10,
+      "record": "events/serial_upper_body.json"
+    },
+    {
+      "sequence": 67,
+      "id": "serial_warehouse_body",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 5,
+      "localized_changes": 9,
+      "record": "events/serial_warehouse_body.json"
+    },
+    {
+      "sequence": 68,
+      "id": "serial_workshop_body",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 4,
+      "localized_changes": 7,
+      "record": "events/serial_workshop_body.json"
+    },
+    {
+      "sequence": 69,
+      "id": "story_missing_crate",
+      "status": "reviewed_preserved",
+      "reviewed_keys": 8,
+      "changed_keys": 0,
+      "localized_changes": 0,
+      "record": "events/story_missing_crate.json"
+    },
+    {
+      "sequence": 70,
+      "id": "story_newcomer_price",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 5,
+      "localized_changes": 14,
+      "record": "events/story_newcomer_price.json"
+    },
+    {
+      "sequence": 71,
+      "id": "upper_empty_room",
+      "status": "rewritten",
+      "reviewed_keys": 8,
+      "changed_keys": 6,
+      "localized_changes": 22,
+      "record": "events/upper_empty_room.json"
+    },
+    {
+      "sequence": 72,
+      "id": "upper_empty_room_return",
+      "status": "rewritten",
+      "reviewed_keys": 8,
+      "changed_keys": 5,
+      "localized_changes": 18,
+      "record": "events/upper_empty_room_return.json"
+    },
+    {
+      "sequence": 73,
+      "id": "upper_mycelium_wall",
+      "status": "rewritten",
+      "reviewed_keys": 8,
+      "changed_keys": 3,
+      "localized_changes": 12,
+      "record": "events/upper_mycelium_wall.json"
+    },
+    {
+      "sequence": 74,
+      "id": "upper_mycelium_wall_follow",
+      "status": "rewritten",
+      "reviewed_keys": 7,
+      "changed_keys": 5,
+      "localized_changes": 20,
+      "record": "events/upper_mycelium_wall_follow.json"
+    },
+    {
+      "sequence": 75,
+      "id": "upper_notable_son",
+      "status": "rewritten",
+      "reviewed_keys": 10,
+      "changed_keys": 9,
+      "localized_changes": 30,
+      "record": "events/upper_notable_son.json"
+    },
+    {
+      "sequence": 76,
+      "id": "upper_private_dinner",
+      "status": "rewritten",
+      "reviewed_keys": 10,
+      "changed_keys": 9,
+      "localized_changes": 30,
+      "record": "events/upper_private_dinner.json"
+    },
+    {
+      "sequence": 77,
+      "id": "upper_private_dinner_announcement",
+      "status": "rewritten",
+      "reviewed_keys": 9,
+      "changed_keys": 6,
+      "localized_changes": 21,
+      "record": "events/upper_private_dinner_announcement.json"
+    },
+    {
+      "sequence": 78,
+      "id": "weather_ash_shutters",
+      "status": "rewritten",
+      "reviewed_keys": 5,
+      "changed_keys": 2,
+      "localized_changes": 2,
+      "record": "events/weather_ash_shutters.json"
+    },
+    {
+      "sequence": 79,
+      "id": "weather_front_breaks",
+      "status": "rewritten",
+      "reviewed_keys": 6,
+      "changed_keys": 2,
+      "localized_changes": 5,
+      "record": "events/weather_front_breaks.json"
+    },
+    {
+      "sequence": 80,
+      "id": "weather_rain_awning",
+      "status": "rewritten",
+      "reviewed_keys": 5,
+      "changed_keys": 1,
+      "localized_changes": 4,
+      "record": "events/weather_rain_awning.json"
+    }
+  ],
+  "skipped": [],
+  "remaining": []
+}

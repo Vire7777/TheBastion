@@ -1,0 +1,25 @@
+"use strict";
+setup.translations.fr = setup.translations.fr || {};
+Object.assign(setup.translations.fr, {
+  "council.leadership096.coalition.needSupport": "Pour prendre la présidence, il faut rallier les voix des conseillers. De bonnes relations ne garantissent pas leur vote : préparez des coalitions et défendez des propositions communes.",
+  "council.leadership096.title": "Présidence, alliances et contestations",
+  "council.leadership096.you": "vous",
+  "council.leadership096.unfilled": "poste vacant",
+  "council.leadership096.chair": "Chef du Conseil : {name}.",
+  "council.leadership096.vote.pending": "Le Conseil désignera son chef à partir du {date}.",
+  "council.leadership096.vote.choice": "Voter pour {name} à la présidence (15 min)",
+  "council.leadership096.challenge": "Demander une remise en cause de la présidence (45 min)",
+  "council.leadership096.coalition": "Discuter d’une position commune avec les conseillers",
+  "council.leadership096.coalition.ask": "Demander à {name} de {stance} cette politique (45 min)",
+  "council.leadership096.stance.support": "soutenir",
+  "council.leadership096.stance.oppose": "combattre",
+  "council.leadership096.resign": "Démissionner du Conseil (30 min)",
+  "council.leadership096.impeachment": "Deux conseillers ont signalé des offres de corruption qu'ils disent avoir refusées. Dans l'une des dépositions, on lit : « Je pensais que refuser suffirait. Maintenant je comprends qu'on me demandera aussi pourquoi je me suis tu. » La seconde est plus brève : « Je n'ai pas à accepter qu'on essaie encore. » Les témoignages sont enregistrés, sans préjuger du vote. Une audience pourra se tenir à partir du {date}.",
+  "council.leadership096.defend": "Répondre aux accusations devant le Conseil (45 min)",
+  "council.leadership096.coalition.result.compassionate.support": "La réponse de {name} arrive avec l'accord pour soutenir votre position sur {axis}. Le texte est presque entièrement recopié au propre, sauf deux lignes ajoutées à la main :\n\n« Je suis d'accord pour la défendre. Mais j'aimerais qu'on m'explique comment la présenter à ceux qui n'y gagneront rien. Pas leur dire de patienter. On leur a déjà beaucoup dit ça. »\n\nUne seconde note, dans la marge : « Et si tu trouves une bonne façon de le dire, donne-la-moi. Moi, je n'en ai pas. »\n\nL'accord est enregistré. L'explication, elle, reste à trouver.",
+  "council.leadership096.coalition.result.compassionate.oppose": "{name} confirme son accord pour vous opposer à l'orientation envisagée sur {axis}. La réponse contient une phrase barrée si fort que le papier s'est presque déchiré. Dessous, on peut lire :\n\n« Non. Je ne veux pas dire que ceux d'en face sont des salauds. Certains pensent vraiment aider. Mais qu'ils viennent expliquer leur décision aux gens qui devront la supporter, eux. Qu'ils les regardent au moins. »\n\nLe greffe prend acte de votre opposition commune. La rancune ne transforme pas pour autant tous vos adversaires en monstres.",
+  "council.leadership096.coalition.result.stern.support": "Sur {axis}, {name} accepte de soutenir votre position commune. La réponse ne commence pas par une formule de politesse :\n\n« Je soutiens. En revanche, enlève la phrase sur les résultats garantis. Qu'on ait le courage de voter pour une mesure n'oblige pas à prétendre qu'elle réussira. »\n\nLe mot « garantis » est rayé deux fois sur le feuillet retourné. L'accord est net ; il n'inclut pas les promesses que personne n'est en mesure de tenir.",
+  "council.leadership096.coalition.result.stern.oppose": "{name} s'engage à combattre avec vous l'orientation proposée sur {axis}. Trois versions de la réponse se succèdent dans le dossier : la première est pleine de reproches, la deuxième de corrections, la troisième plus courte.\n\n« Voilà. C'est celle-là qu'on déposera. J'ai écrit assez de bêtises sous le coup de la colère aujourd'hui. »\n\nLa note finale énumère des objections précises. La colère n'a pas disparu ; elle a simplement cessé de faire le travail à la place des arguments.",
+  "council.leadership096.coalition.result.cautious.support": "{name} accepte de soutenir votre position sur {axis}, avec une correction à apporter au document. Le mot « définitif » a été rayé. Puis réécrit plus bas. Puis rayé une seconde fois.\n\n« Ce n'est pas que je compte vous lâcher demain. Mais si les choses changent, je veux pouvoir dire qu'elles ont changé. Sans qu'on m'accuse d'avoir trahi une promesse que je n'ai jamais faite. »\n\nLa position commune est enregistrée. Rien n'indique qu'elle engage tous les votes futurs.",
+  "council.leadership096.coalition.result.cautious.oppose": "{name} accepte de vous rejoindre dans l'opposition à la proposition sur {axis}. Avant de confirmer, une question a été ajoutée au bas du papier : « Et après ? »\n\nLa réponse précise :\n\n« Je dirai non avec vous. Mais ne me fais pas dire que ne rien faire suffira. Les gens viendront demander ce qu'on propose à la place, et ils auront raison. Je n'ai pas encore la réponse. Toi ? »\n\nLe refus commun est bien enregistré. Le contre-projet n'existe pas encore.",
+});

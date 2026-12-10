@@ -1,0 +1,14 @@
+.barracks-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.barracks-panel .central-action.is-dangerous {
+    border-color: rgba(168, 93, 85, 0.78);
+    background: rgba(76, 34, 29, 0.42);
+}
+
+@media (max-width: 720px) {
+    .barracks-summary {
+        grid-template-columns: 1fr;
+    }
+}

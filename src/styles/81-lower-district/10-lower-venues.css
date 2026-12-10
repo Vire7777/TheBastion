@@ -1,0 +1,121 @@
+/* =========================================================
+   SOUPIR: THE BASTION — LOWER DISTRICT HIDDEN VENUES
+   ========================================================= */
+
+.lower-venue-modal .soupir-modal-dialog {
+    width: min(980px, 94vw);
+}
+
+.lower-venue-meta,
+.lower-venue-status {
+    margin: 0.75rem 0;
+    padding: 0.65rem 0.8rem;
+    color: var(--text-muted);
+    background: rgba(184, 117, 71, 0.07);
+    border-left: 3px solid var(--copper-dark);
+}
+
+.lower-venue-owner-actions,
+.lower-venue-main-actions {
+    margin: 0.75rem 0 1rem;
+}
+
+.lower-venue-offer-grid,
+.lower-venue-people-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 0.8rem 0 1rem;
+}
+
+.lower-venue-offer-card,
+.lower-venue-person-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 0.9rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(202, 176, 150, 0.22);
+}
+
+.lower-venue-offer-card h3,
+.lower-venue-person-card h4 {
+    margin: 0 0 0.45rem;
+    color: var(--text-light);
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 0.98rem;
+    letter-spacing: 0.035em;
+    text-transform: uppercase;
+}
+
+.lower-venue-offer-card p,
+.lower-venue-person-card p {
+    margin: 0 0 0.75rem;
+    color: var(--text-muted);
+    line-height: 1.48;
+}
+
+.lower-venue-offer-card .central-inline-actions,
+.lower-venue-person-card .central-inline-actions {
+    margin-top: auto;
+}
+
+.lower-restaurant-modal .central-result.is-bad {
+    margin: 0.8rem 0 1rem;
+}
+
+@media screen and (max-width: 760px) {
+    .lower-venue-offer-grid,
+    .lower-venue-people-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.lower-venue-page-panel {
+    margin-top: 1.2rem;
+}
+
+.lower-venue-introduction p {
+    margin: 0;
+}
+
+.lower-venue-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.lower-venue-page-panel > .lower-venue-owner-actions {
+    margin: 0;
+    padding: 0.85rem 1rem;
+    background: rgba(14, 15, 16, 0.78);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+@media screen and (max-width: 760px) {
+    .lower-venue-summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Dedicated clandestine material dealer page. */
+.lower-material-vendor-section {
+    padding: 1rem;
+    background: rgba(14, 15, 16, 0.78);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.lower-material-vendor-section > h2 {
+    margin: 0 0 0.85rem;
+    color: var(--copper-light);
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.lower-material-vendor-grid {
+    margin-top: 0;
+}
+
+/* Explicit drink effects before purchase. */
+.lower-bar-drink-effects { display: block; opacity: .9; margin: .45rem 0; }
+.lower-bar-drink-warning { opacity: .82; }

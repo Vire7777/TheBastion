@@ -1,0 +1,86 @@
+{
+  "sequence": 78,
+  "id": "weather_ash_shutters",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "ashLead",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "ashHelpResult",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "ashShelterResult",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "ashTakeResult",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "resultTitle",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    }
+  ],
+  "changed_keys": 2,
+  "localized_changes": 2,
+  "notes": "Quatre textes narratifs et le titre commun resultTitle relus dans les quatre langues. FR/EN/ES déjà naturels entièrement conservés ; deux tournures HU clarifiées (mains prises dans la corde, travail des autres et poussière). Homme et femme âgée sont les figurants écrits, sans PNJ à genre variable. Aide trente minutes et réputation +1 sans paiement ; abri quinze minutes/stress -1 sans fin de cendre promise ; ramassage de trois jetons/reputation -1 sans combat. Résultats et titre partagés préservés, aucun effet ou objet ajouté. Lecture du moteur réel WeatherStories.open/isAvailable/register ; aucune étape de test optionnelle.",
+  "entries": {
+    "ashLead": {
+      "fr": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "Le vent pousse la cendre en paquets sous une porte donnant sur la rue. Deux habitants tentent de rabattre les volets ; l'un d'eux a les mains prises dans une corde. Il te lance un regard bref, presque honteux. « Un coup de main ? »",
+        "after": "Le vent pousse la cendre en paquets sous une porte donnant sur la rue. Deux habitants tentent de rabattre les volets ; l'un d'eux a les mains prises dans une corde. Il te lance un regard bref, presque honteux. « Un coup de main ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "Wind pushes ash in clumps under a street door. Two residents are trying to pull the shutters closed; one has both hands tangled in a rope. He gives you a quick, almost embarrassed look. 'A hand?'",
+        "after": "Wind pushes ash in clumps under a street door. Two residents are trying to pull the shutters closed; one has both hands tangled in a rope. He gives you a quick, almost embarrassed look. 'A hand?'"
+      },
+      "es": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "El viento amontona ceniza bajo una puerta que da a la calle. Dos vecinos intentan cerrar los postigos; uno tiene ambas manos enredadas en una cuerda. Te mira con cierta vergüenza. «¿Una mano?»",
+        "after": "El viento amontona ceniza bajo una puerta que da a la calle. Dos vecinos intentan cerrar los postigos; uno tiene ambas manos enredadas en una cuerda. Te mira con cierta vergüenza. «¿Una mano?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "A szél hamut hajt be az utcára nyíló ajtó alatt. Két lakó próbálja behúzni a spalettákat; az egyik kezét kötél fogja le. Zavartan rád pillant. „Segítenél?”",
+        "after": "A szél hamut hajt be az utcára nyíló ajtó alatt. Két lakó próbálja behúzni a spalettákat; egyiküknek mindkét keze a kötélbe gabalyodott. Zavartan rád pillant. „Segítenél?”"
+      }
+    },
+    "ashShelterResult": {
+      "fr": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "Tu restes sous l'arcade. Les autres finissent sans toi, la bouche pleine de poussière. Quand tu ressors, tout est poudré de gris.",
+        "after": "Tu restes sous l'arcade. Les autres finissent sans toi, la bouche pleine de poussière. Quand tu ressors, tout est poudré de gris."
+      },
+      "en": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "You stay beneath the arch. The others finish without you, their mouths full of dust. When you step out, everything has turned grey.",
+        "after": "You stay beneath the arch. The others finish without you, their mouths full of dust. When you step out, everything has turned grey."
+      },
+      "es": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "Te quedas bajo el arco. Los otros terminan sin ti, con la boca llena de polvo. Cuando sales, todo está cubierto de gris.",
+        "after": "Te quedas bajo el arco. Los otros terminan sin ti, con la boca llena de polvo. Cuando sales, todo está cubierto de gris."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "A boltív alatt maradsz. A többiek nélküled végeznek, tele porral a szájuk. Amikor kilépsz, mindent szürke hamu lep be.",
+        "after": "A boltív alatt maradsz. A többiek nélküled csukják be a spalettákat, közben port nyelnek. Amikor kilépsz, mindent szürke hamu lep be."
+      }
+    }
+  }
+}

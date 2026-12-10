@@ -1,0 +1,375 @@
+@@ invisible_overtime|opening|TEXT|
+== fr
+Sur le quai des entrepôts, une charrette attend encore d'être déchargée. Deux manutentionnaires s'étirent le dos. Le troisième a déjà retiré ses gants.
+
+« On avait dit qu'on finissait à la relève », lance l'un d'eux.
+
+Derrière le bureau, {a} ferme le registre d'un geste sec.
+
+« Et moi, j'avais dit qu'on viderait toutes les charrettes. Celle-là ne va pas se vider toute seule. »
+
+« Ça fait une heure de plus ! »
+
+« On vous la rendra quand ça sera moins chargé. »
+
+Un des manutentionnaires laisse échapper un petit rire.
+
+« Tu nous as dit ça mardi aussi. »
+
+{a} rouvre le registre. Une colonne comporte les heures officielles ; à côté, des mentions au crayon s'accumulent dans la marge.
+
+« C'est marqué, regarde. On oublie rien. »
+
+Vous vous approchez. Les heures ajoutées n'ont jamais été totalisées.
+
+{a} remarque votre regard.
+
+« Tu sais faire des additions ? Alors tu peux m'aider à finir ce registre. Mais sans me bloquer tout le quai pour une histoire de colonnes, d'accord ? »
+== en
+At the warehouse quay, one cart still needs unloading. Two porters stretch their backs. A third has already taken off their gloves.
+
+“We were supposed to finish at the change of shift,” one says.
+
+Behind the desk, {a} snaps the ledger shut.
+
+“And I said we'd empty every cart. That one won't unload itself.”
+
+“That's another whole hour!”
+
+“We'll give it back when things quiet down.”
+
+One of the porters lets out a short laugh.
+
+“You said that on Tuesday too.”
+
+{a} opens the ledger again. One column holds the official hours; next to it, pencilled notes have gathered in the margin.
+
+“It's written down. Look. We don't forget anything.”
+
+You step closer. The extra hours have never been added up.
+
+{a} notices where you're looking.
+
+“You can add numbers, can't you? Then help me finish this ledger. Just don't hold up the whole quay over a few columns, all right?”
+== es
+En el muelle de los almacenes queda una carreta por descargar. Dos cargadores se estiran la espalda. El tercero ya se ha quitado los guantes.
+
+«Habíamos quedado en terminar con el relevo», dice uno.
+
+Detrás del escritorio, {a} cierra el registro de golpe.
+
+«Y yo dije que descargaríamos todas las carretas. Esa no se va a vaciar sola».
+
+«¡Es una hora más!»
+
+«Os la devolveremos cuando haya menos trabajo».
+
+Uno de los cargadores suelta una risa breve.
+
+«Eso dijiste el martes también».
+
+{a} vuelve a abrir el registro. En una columna figuran las horas oficiales; a su lado se acumulan apuntes a lápiz.
+
+«Está anotado, mira. No olvidamos nada».
+
+Te acercas. Las horas extras nunca se han sumado.
+
+{a} se da cuenta de lo que miras.
+
+«¿Sabes sumar? Pues ayúdame a cerrar el registro. Pero no me pares todo el muelle por unas columnas, ¿vale?»
+== hu
+A raktárak rakpartján még egy szekér vár kirakodásra. Két rakodómunkás a hátát nyújtóztatja, a harmadik már levette a kesztyűjét.
+
+„Azt mondták, műszakváltáskor végzünk” – szól az egyik.
+
+Az asztal mögött {a} becsapja a nyilvántartást.
+
+„Én meg azt mondtam, hogy minden szekeret kiürítünk. Az nem fogja magát kipakolni.”
+
+„Az még egy egész óra!”
+
+„Visszakapjátok, ha kevesebb lesz a munka.”
+
+Az egyik rakodó röviden felnevet.
+
+„Kedden is ezt mondtad.”
+
+{a} újra kinyitja a könyvet. Az egyik oszlopban a hivatalos órák állnak, mellettük egyre több ceruzás megjegyzés gyűlik a margón.
+
+„Fel van írva, látod? Semmit sem felejtünk el.”
+
+Közelebb lépsz. A pluszórákat sosem adták össze.
+
+{a} észreveszi, mit nézel.
+
+„Számolni tudsz, ugye? Akkor segíthetnél lezárni ezt a könyvet. Csak ne állítsd le az egész rakpartot pár oszlop miatt, jó?”
+@@ invisible_overtime|opening|RESULT|count
+== fr
+Vous prenez la plume et additionnez les heures à voix haute. À la troisième ligne, un manutentionnaire se rapproche.
+
+« Attends, mardi, c'était deux heures, pas une. »
+
+{a} serre les lèvres.
+
+« Très bien. Deux. Continuez, tant qu'on y est. »
+
+Le total finit par occuper toute la marge. {a} ne le raye pas, mais quand vous demandez un coup de main pour ranger les registres, les autres ont brusquement beaucoup à faire ailleurs.
+== en
+You pick up the pen and add up the hours aloud. By the third line, a porter steps closer.
+
+“Hang on. Tuesday was two hours, not one.”
+
+{a} presses their lips together.
+
+“Fine. Two. Go on, since we're doing this.”
+
+The total eventually takes up the whole margin. {a} doesn't cross it out, but when you ask for help putting the books away, everyone suddenly has something urgent to do elsewhere.
+== es
+Coges la pluma y sumas las horas en voz alta. A la tercera línea se acerca un cargador.
+
+«Espera. El martes fueron dos horas, no una».
+
+{a} aprieta los labios.
+
+«Vale. Dos. Seguid, ya que estamos».
+
+El total acaba ocupando todo el margen. {a} no lo tacha, pero cuando pides ayuda para guardar los registros, de pronto todos tienen algo urgente que hacer en otra parte.
+== hu
+Felveszed a tollat, és hangosan összeadod az órákat. A harmadik sornál egy rakodó közelebb lép.
+
+„Várj. Kedden két óra volt, nem egy.”
+
+{a} összeszorítja az ajkát.
+
+„Jó. Kettő. Folytassátok, ha már belevágtunk.”
+
+A végösszeg kitölti az egész margót. {a} nem húzza át, de amikor segítséget kérsz a könyvek elpakolásához, hirtelen mindenkinek akad sürgős dolga máshol.
+@@ invisible_overtime|opening|RESULT|favour
+== fr
+« Je vérifie les chiffres officiels, pas les notes au crayon. »
+
+{a} glisse deux jetons vers vous, à l'abri du registre.
+
+« Voilà. Pour ton temps. »
+
+Vous vérifiez la colonne imprimée. Elle tombe juste. Les heures griffonnées dans la marge restent à part.
+
+Un porteur vous voit rendre le livre et demande :
+
+« Alors, c'est bon ? Ils ont compté nos heures ? »
+
+{a} répond avant vous : « On s'en occupera. Allez, on ferme. »
+== en
+“I'll check the official figures, not the pencil notes.”
+
+{a} slides two tokens towards you, half-hidden by the ledger.
+
+“There. For your time.”
+
+You check the printed column. It adds up. The pencilled hours in the margin stay separate.
+
+A porter sees you return the book and asks:
+
+“So? Did they count our hours?”
+
+{a} answers before you can. “We'll get to it. Come on, we're closing.”
+== es
+«Revisaré las cifras oficiales, no las notas a lápiz».
+
+{a} desliza dos fichas hacia ti, medio ocultas por el registro.
+
+«Toma. Por tu tiempo».
+
+Compruebas la columna oficial. Cuadra. Las horas escritas al margen siguen aparte.
+
+Un cargador te ve devolver el libro y pregunta:
+
+«¿Y bien? ¿Han contado nuestras horas?»
+
+{a} contesta antes que tú: «Ya nos ocuparemos. Venga, que cerramos».
+== hu
+„A hivatalos számokat ellenőrzöm, nem a ceruzás jegyzeteket.”
+
+{a} két zsetont csúsztat feléd, félig a könyv takarásában.
+
+„Tessék. Az idődért.”
+
+Ellenőrzöd a hivatalos oszlopot. Az stimmel. A margóra írt túlórák külön maradnak.
+
+Egy rakodó látja, hogy visszaadod a könyvet, és megkérdezi:
+
+„Na? Összeadták az óráinkat?”
+
+{a} előbb felel, mint te: „Majd foglalkozunk vele. Gyerünk, zárunk.”
+@@ invisible_overtime|opening|RESULT|leave
+== fr
+Vous rendez le registre sans l'ouvrir.
+
+« Cherche quelqu'un d'autre. »
+
+« Comme tu veux », répond {a}.
+
+Au moment où vous vous éloignez, la dernière charrette heurte le quai avec un bruit sourd.
+
+« Allez ! Encore celle-là ! »
+
+Les manutentionnaires remettent leurs gants. Le livre, lui, est déjà fermé.
+== en
+You hand back the ledger without opening it.
+
+“Find someone else.”
+
+“Suit yourself,” says {a}.
+
+As you leave, the last cart bumps against the quay with a heavy thud.
+
+“Come on! Just this one more!”
+
+The porters put their gloves back on. The ledger is already closed.
+== es
+Devuelves el registro sin abrirlo.
+
+«Busca a otra persona».
+
+«Como quieras», responde {a}.
+
+Cuando te alejas, la última carreta golpea el muelle con un ruido sordo.
+
+«¡Vamos! ¡Solo queda esta!»
+
+Los cargadores vuelven a ponerse los guantes. El libro ya está cerrado.
+== hu
+Kinyitás nélkül visszaadod a könyvet.
+
+„Keress mást.”
+
+„Ahogy akarod” – feleli {a}.
+
+Ahogy távozol, az utolsó szekér tompán nekikoccan a rakpartnak.
+
+„Na gyerünk! Már csak ez van!”
+
+A rakodók visszahúzzák a kesztyűjüket. A könyv addigra már be van csukva.
+@@ invisible_overtime|colleague|TEXT|
+== fr
+Vous retrouvez {b} près des charrettes vides. Une trace d'encre traverse le poignet, à moitié effacée par la sueur.
+
+« C'est moi qui ai marqué mes heures », explique {b}. « Sur ma peau, oui. Parce que les bouts de papier disparaissent. »
+
+{b} vous montre la marque.
+
+« Celle-là, c'est ma nuit de mercredi. J'ai chargé jusqu'à ce que les lampes s'éteignent. »
+
+Un autre ouvrier passe et lance : « Fais attention, tu vas encore te faire promettre une journée de repos ! »
+
+{b} ne sourit pas.
+
+« Tu as vu le registre, non ? Dis-moi juste si c'est encore écrit quelque part. »
+== en
+You find {b} by the empty carts. A streak of ink runs across one wrist, half erased by sweat.
+
+“I marked my hours myself,” {b} explains. “On my skin, yes. Scraps of paper go missing.”
+
+{b} shows you the mark.
+
+“That one's Wednesday night. I loaded until they turned the lamps off.”
+
+Another worker passes and calls, “Careful, they'll promise you another day off!”
+
+{b} doesn't smile.
+
+“You saw the ledger, didn't you? Just tell me whether it's still written down anywhere.”
+== es
+Encuentras a {b} junto a las carretas vacías. Una línea de tinta cruza su muñeca, medio borrada por el sudor.
+
+«Yo mismo apunté mis horas», explica {b}. «En la piel, sí. Los papeles se pierden».
+
+{b} te enseña la marca.
+
+«Esta es la noche del miércoles. Cargué hasta que apagaron las lámparas».
+
+Otro trabajador pasa y grita: «¡Cuidado, que te volverán a prometer un día libre!»
+
+{b} no sonríe.
+
+«Tú has visto el registro, ¿no? Dime solo si todavía está escrito en algún sitio».
+== hu
+Az üres szekereknél találod meg {b} alakját. Egy tintacsík húzódik a csuklóján, félig lemosta az izzadság.
+
+„Magamnak jelöltem az óráimat” – magyarázza {b}. „Igen, a bőrömön. A papírfecnik eltűnnek.”
+
+{b} megmutatja a jelet.
+
+„Ez a szerda éjszaka. Addig rakodtam, amíg leoltották a lámpákat.”
+
+Egy másik munkás odaszól menet közben: „Vigyázz, még megígérnek egy újabb szabadnapot!”
+
+{b} nem mosolyog.
+
+„Láttad a könyvet, nem? Csak azt mondd meg, fel van-e még írva valahol.”
+@@ invisible_overtime|colleague|RESULT|copy
+== fr
+Vous récupérez une feuille et recopiez les dates avec {b}. Chaque ligne est relue deux fois.
+
+« Attends. Mercredi, c'était après la relève, pas avant. »
+
+Vous corrigez. {b} plie la copie avec soin et la glisse à l'intérieur d'une chaussure.
+
+« Ça ne me paiera pas ce soir. Mais au moins, c'est plus seulement leur livre contre ma mémoire. »
+== en
+You find a sheet and copy the dates with {b}. Each line is checked twice.
+
+“Hang on. Wednesday was after the shift change, not before.”
+
+You correct it. {b} folds the copy carefully and slips it inside a shoe.
+
+“Won't pay me tonight. But at least it's not just their book against my memory anymore.”
+== es
+Consigues una hoja y copias las fechas con {b}. Repasáis dos veces cada línea.
+
+«Espera. El miércoles fue después del relevo, no antes».
+
+Lo corriges. {b} dobla la copia con cuidado y la guarda dentro de un zapato.
+
+«No me pagará esta noche. Pero al menos ya no es solo su libro contra mi memoria».
+== hu
+Kerítesz egy lapot, és {b} segítségével lemásolod a dátumokat. Minden sort kétszer ellenőriztek.
+
+„Várj. Szerdán a váltás után volt, nem előtte.”
+
+Kijavítod. {b} gondosan összehajtja a másolatot, és a cipőjébe csúsztatja.
+
+„Ma este ettől még nem fizetnek. De legalább már nem csak az ő könyvük áll szemben az emlékezetemmel.”
+@@ invisible_overtime|colleague|RESULT|shrug
+== fr
+« Je ne m'occupe pas des salaires. »
+
+{b} vous regarde, puis baisse la manche sur la trace d'encre.
+
+« C'est drôle. Chaque fois que je demande qui s'en occupe, tout le monde répond exactement ça. »
+
+{b} reprend la sangle d'une charrette et retourne au quai.
+== en
+“I don't handle wages.”
+
+{b} looks at you, then pulls a sleeve over the ink mark.
+
+“Funny. Every time I ask who does, that's exactly what everyone says.”
+
+{b} picks up a cart strap and heads back to the quay.
+== es
+«Yo no me encargo de los salarios».
+
+{b} te mira y luego se baja la manga sobre la marca de tinta.
+
+«Qué curioso. Cada vez que pregunto quién se encarga, todo el mundo me dice exactamente eso».
+
+{b} recoge la correa de una carreta y vuelve al muelle.
+== hu
+„Nem én intézem a béreket.”
+
+{b} rád néz, aztán a tintajelre húzza a ruhaujját.
+
+„Érdekes. Akárkit kérdezek, ki intézi, mindenki pontosan ezt mondja.”
+
+{b} felkap egy szekérhevedert, és visszamegy a rakpartra.

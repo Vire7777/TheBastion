@@ -1,0 +1,1163 @@
+{
+  "sequence": 8,
+  "id": "assembly_nervous_young_priest",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "assembly.context.youngPriest.scene",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.problem",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.sermonBegin",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.result.pass",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.result.leaveAfterAsk",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.result.perfect",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.result.mixed",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.result.failed",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.result.missing",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.round.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.round.answer.spread",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.round.answer.harden",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.round.answer.burn",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.saiman.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.saiman.answer.layDownFire",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.saiman.answer.commandHumus",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.saiman.answer.killCrocheuse",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.communion.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.communion.answer.acceptNeed",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.communion.answer.ownLives",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.circle.communion.answer.sealDoors",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.accused.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.accused.answer.notProven",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.accused.answer.alreadyGuilty",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.accused.answer.bestForgotten",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.passive.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.passive.answer.hidesResponsibility",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.passive.answer.honorsDead",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.passive.answer.preventsRumors",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.memory.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.memory.answer.principle",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.memory.answer.weakness",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.ashWitnesses.memory.answer.forgiveness",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.attention.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.attention.answer.noticesPatterns",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.attention.answer.predictsIntentions",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.attention.answer.rejectsDoubt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.discipline.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.discipline.answer.notAboutUs",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.discipline.answer.everyChangeWarning",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.discipline.answer.silenceMeansGone",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.context.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.context.answer.whereStand",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.context.answer.whoIsGuilty",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.humListeners.context.answer.whichGodSpeaks",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.discipline.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.discipline.answer.purificationFire",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.discipline.answer.painDeath",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.discipline.answer.faithFear",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.vigilance.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.vigilance.answer.scraperPrayer",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.vigilance.answer.closedEyes",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.vigilance.answer.sacredFuel",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.mastery.prompt",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.mastery.answer.restraint",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.mastery.answer.largestBlaze",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "assembly.context.youngPriest.lastFlame.mastery.answer.burnFirst",
+      "files": [
+        "javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "javascript/84-assembly-house/03-assembly-house-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 29,
+  "localized_changes": 113,
+  "notes": "Sous-partie scènes uniquement : 9 blocs relus et repris, sans les prompts ni les réponses du quiz. Personne de 18–32 ans sans genre imposé ; noms des cultes employés avec leur article existant. Anxiété montrée dans les gestes, les reprises et les demandes d'aide. Résultats compatibles avec 3, 2 ou moins de 2 réponses justes ; aucune amitié automatique, rémunération ou durée ajoutée. Aucun fichier runtime modifié. Partie quiz exclusivement : les 12 prompts et 36 réponses ont été relus dans les quatre langues. Les 12 prompts deviennent des hésitations et paroles du prêche, sans genre imposé au personnage. 8 clés de réponse retouchées : miracle du Saiman, accusation/preuve, responsabilité cachée et trois réponses de humListeners.discipline. Les trois réponses hongroises de ashWitnesses.accused, déjà naturelles, sont conservées à l’identique dans ces clés. 28 autres clés de réponse sont conservées. humListeners.discipline pose désormais une question positive sur ce que l’écoute enseigne : notAboutUs refuse l’interprétation centrée sur nous; everyChangeWarning l’affirme et devient donc réellement erronée; silenceMeansGone affirme une disparition définitive, également erronée. Les 12 correct IDs et les 36 answer IDs sont inchangés. Doctrines attribuées au prêche/culte, aucun nom propre de PNJ, variable, test, ordre, score, durée ou récompense ajouté. La dénomination HU Utolsó Láng remplace le Végső Láng du prompt de conclusion pour suivre le nom réel du culte. Aucun fichier src modifié.",
+  "entries": {
+    "assembly.context.youngPriest.scene": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "{name}, jeune religieux de {cult}, maltraite le même pli de tissu entre ses doigts. À chaque fois que quelqu’un entre, ses yeux filent vers les bancs puis reviennent au sol. L’office approche et ses mains n’arrivent plus à rester immobiles.",
+        "after": "C'est {name} qui doit parler ce soir pour {cult}. Près des bancs, ses doigts tirent sur un pli de vêtement, le lissent, puis recommencent. À chaque nouvelle arrivée dans la salle, quelques mots se forment sur ses lèvres sans sortir."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "{name}, a young cleric of {cult}, keeps smoothing the same fold of cloth between both hands. Their eyes keep returning to the benches as the service approaches, and the strain on their face is impossible to miss.",
+        "after": "Tonight, {name} is due to speak for {cult}. Beside the benches, their fingers tug at a fold of clothing, smooth it out, then start again. Each time someone enters the hall, their lips form a few words without a sound."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "{name}, un joven religioso de {cult}, alisa una y otra vez el mismo pliegue de tela entre las manos. Mira continuamente hacia los bancos mientras se acerca el oficio, y la tensión en su rostro es imposible de ocultar.",
+        "after": "Esta noche le toca hablar a {name} por {cult}. Junto a los bancos, sus dedos tiran de un pliegue de la ropa, lo alisan y vuelven a empezar. Cada vez que entra alguien en la sala, sus labios forman unas palabras sin llegar a pronunciarlas."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "{name}, {cult} egyik fiatal papja újra és újra ugyanazt a ruharedőt simítja a két keze között. Ahogy közeledik a szertartás, folyton a padokra pillant, és az arcán jól látszik a feszültség.",
+        "after": "Ma este {name} tartja {cult} szertartását. A padok mellett állva a ruhája egyik redőjét húzogatja, kisimítja, aztán újrakezdi. Valahányszor belép valaki a terembe, a szája hangtalanul formál néhány szót."
+      }
+    },
+    "assembly.context.youngPriest.problem": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Les mots sortent trop vite. Le vieux prêtre qui prononce normalement le sermon de ce soir n'est pas revenu, et {name} doit diriger seul l'office de {cult}. « Je connais l'enseignement. Vraiment. Mais quand tout le monde me regarde, des phrases entières disparaissent. Je n'arriverai pas à faire le sermon seul. »",
+        "after": "« Le vieux prêtre n'est pas revenu. C'est moi qui dois parler pour {cult}. » Les mots de {name} se bousculent. « Je connais les passages. Hier, ça allait. Mais là... » Un coup d'œil vers les bancs. « Dès qu'on me regarde, je perds tout. Tu pourrais rester près de moi ? Juste me souffler la suite si je bloque. »"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The words come out too quickly. The old priest who normally gives tonight's sermon has not returned, and {name} has been left to lead {cult} alone. “I know the teaching. I do. But when everyone is looking at me, whole lines disappear. I cannot carry the sermon by myself.”",
+        "after": "\"The old priest hasn't come back. I have to speak for {cult}.\" The words tumble out of {name}. \"I know the passages. Yesterday I could do it. But now...\" A glance at the benches. \"As soon as people look at me, it's all gone. Could you stay close? Just give me the next bit if I get stuck.\""
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Las palabras le salen demasiado deprisa. El viejo sacerdote que normalmente pronuncia el sermón de esta noche no ha regresado, y {name} debe dirigir a {cult} en solitario. «Conozco la enseñanza. De verdad. Pero cuando todos me miran, desaparecen frases enteras. No puedo sostener el sermón yo solo.»",
+        "after": "«El viejo sacerdote no ha vuelto. Me toca hablar por {cult}.» A {name} se le atropellan las palabras. «Conozco los pasajes. Ayer me salían. Pero ahora...» Una mirada hacia los bancos. «En cuanto me miran, se me borra todo. ¿Podrías quedarte cerca? Solo para soplarme lo que sigue si me atasco.»"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Túl gyorsan buknak ki belőle a szavak. Az öreg pap, aki rendszerint a ma esti prédikációt tartja, nem tért vissza, így {name} egyedül kénytelen vezetni {cult} szertartását. „Ismerem a tanítást. Tényleg. De amikor mindenki engem néz, egész mondatok tűnnek el. Egyedül nem bírom végigvinni a prédikációt.”",
+        "after": "„Az öreg pap még nem jött vissza. Nekem kell beszélnem {cult} tanításáról.” Ömlenek a szavak; {name} alig vesz levegőt. „Ismerem a szöveget. Tegnap még ment. De most...” A padokra pillant. „Amint rám néznek, mindent elfelejtek. Itt maradnál mellettem? Csak súgd meg a folytatást, ha elakadok.”"
+      }
+    },
+    "assembly.context.youngPriest.sermonBegin": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "{name} se place devant les bancs et commence le sermon de {cult}. Sa voix tient d'abord. Puis ses yeux cherchent les vôtres. Le premier trou vient d'arriver.",
+        "after": "L'office pour {cult} commence. Face aux bancs, {name} trouve d'abord une voix assez ferme pour couvrir les derniers bavardages. Une phrase, puis une autre. Au milieu de la suivante, les mots s'arrêtent ; vous voyez le souffle retenu, puis le regard qui vous cherche."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "{name} steps before the benches and begins the sermon of {cult}. Their voice holds at first. Then their eyes find yours. The first missing line has arrived.",
+        "after": "The service for {cult} begins. Facing the benches, {name} speaks firmly enough to quiet the last few conversations. One sentence, then another. Halfway through the next, the words stop; you see the held breath, then the eyes searching for yours."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "{name} se coloca frente a los bancos y comienza el sermón de {cult}. Al principio la voz aguanta. Luego busca tu mirada. Ha llegado el primer vacío.",
+        "after": "Empieza el oficio para {cult}. Frente a los bancos, la voz de {name} suena lo bastante firme como para acallar las últimas conversaciones. Una frase, luego otra. A mitad de la siguiente, las palabras se detienen; contiene el aliento y te busca con la mirada."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "{name} a padok elé áll, és belekezd {cult} prédikációjába. Eleinte biztos a hangja. Aztán rád néz. Megérkezett az első kihagyás.",
+        "after": "Elkezdődik {cult} szertartása. A padok elé állva {name} eleinte elég határozottan beszél ahhoz, hogy az utolsó beszélgetések is elhalkuljanak. Egy mondat, aztán még egy. A következő közepén elakad; visszafojtja a lélegzetét, és téged keres a szemével."
+      }
+    },
+    "assembly.context.youngPriest.result.pass": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Vous laissez le jeune prêtre avec son inquiétude. L'office commencera sans vous.",
+        "after": "Vous passez sans vous arrêter. Derrière vous, on se serre sur les bancs pour faire de la place aux dernières arrivées."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "You leave the young priest with their worry. The service begins without you.",
+        "after": "You pass without stopping. Behind you, people shuffle along the benches to make room for the latest arrivals."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Dejas al joven sacerdote con su preocupación. El oficio comenzará sin ti.",
+        "after": "Pasas sin detenerte. A tu espalda, la gente se aprieta en los bancos para dejar sitio a quienes acaban de llegar."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "A fiatal papot magára hagyod az aggodalmával. A szertartás nélküled kezdődik el.",
+        "after": "Megállás nélkül továbbmész. Mögötted összébb húzódnak a padokon, hogy az újonnan érkezők is leülhessenek."
+      }
+    },
+    "assembly.context.youngPriest.result.leaveAfterAsk": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Vous lui souhaitez bonne chance. Sa bouche s’ouvre quand vous vous retournez, puis se referme. Il vous laisse partir sans appeler.",
+        "after": "Vous souhaitez bonne chance et faites un pas pour partir. « Tu ne... » La phrase s'arrête là. Personne ne vous retient."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "You wish them luck and step away. They look as if they might ask you to stay, then swallow the request.",
+        "after": "You wish them luck and take a step away. \"You won't...\" The sentence stops there. Nobody holds you back."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Le deseas suerte y te apartas. Parece a punto de pedirte que te quedes, pero se traga la petición.",
+        "after": "Le deseas suerte y das un paso para irte. «¿No podrías...?» La frase se queda ahí. Nadie te retiene."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Sok szerencsét kívánsz neki, majd félreállsz. Úgy tűnik, megkérne, hogy maradj, de végül lenyeli a kérést.",
+        "after": "Sok szerencsét kívánsz, és indulnál. „Nem tudnál...” A mondat félbemarad. Nem tartanak vissza."
+      }
+    },
+    "assembly.context.youngPriest.result.perfect": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Trois fois, {name} cherche ses mots ; trois fois, vous retrouvez le passage de sa doctrine. Les fidèles attendent sans comprendre ce qui vient de se passer. Après l'office, le jeune prêtre vous serre l'avant-bras. « J'avais tout oublié. Tout. Et pourtant hier... » Un rire de soulagement lui échappe.",
+        "after": "Trois fois, vous avez soufflé le passage qui manquait. À chaque fois, {name} a pu reprendre avant que l'attente devienne gênante. Après l'office, une main se pose sur votre avant-bras. « J'avais tout oublié. Tout. Et pourtant hier... » Un rire lui échappe, encore un peu tremblant. « Merci. Je sais pas ce que j'aurais fait. »"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "Three times {name} loses the words; three times you find the right passage from the doctrine. The congregation waits, unaware of what almost happened. Afterwards the young priest grips your forearm. \"I'd forgotten everything. All of it. Yesterday I could...\" A relieved laugh escapes.",
+        "after": "Three times, you supplied the missing passage. Each time, {name} picked it up before the pause became awkward. After the service, a hand rests on your forearm. \"I'd forgotten everything. All of it. Yesterday I could...\" A laugh escapes, still a little shaky. \"Thank you. I don't know what I'd have done.\""
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Tres veces {name} pierde las palabras; tres veces encuentras el pasaje correcto de su doctrina. Los fieles esperan sin advertir lo ocurrido. Después, el joven sacerdote te agarra el antebrazo. «Lo había olvidado todo. Todo. Y eso que ayer...» Se le escapa una risa de alivio.",
+        "after": "Tres veces has soplado el pasaje que faltaba. Las tres, {name} ha podido seguir antes de que la espera resultara incómoda. Después del oficio, una mano se posa en tu antebrazo. «Se me había olvidado todo. Todo. Y eso que ayer...» Se le escapa una risa, todavía temblorosa. «Gracias. No sé qué habría hecho.»"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "{name} háromszor veszti el a fonalat; te háromszor megtalálod a tanítás megfelelő részét. A hívek mit sem sejtve várnak. Utána a fiatal pap megszorítja az alkarodat. „Mindent elfelejtettem. Mindent. Pedig tegnap még...” Megkönnyebbült nevetés szakad ki belőle.",
+        "after": "Háromszor súgtad meg a hiányzó részt. Mindháromszor sikerült folytatni, mielőtt kínossá vált volna a csend. A szertartás után {name} a karodra teszi a kezét. „Mindent elfelejtettem. Mindent. Pedig tegnap még...” Felnevet, még mindig kicsit remeg a hangja. „Köszönöm. Nem tudom, mit csináltam volna.”"
+      }
+    },
+    "assembly.context.youngPriest.result.mixed": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Vous aidez {name} à retrouver le fil, puis une mauvaise réponse le fait trébucher de plus belle. L'office va quand même jusqu'au bout. Vos excuses reçoivent un geste épuisé. « Tu m'as pas lâché. Merci. Pour le reste... on va essayer d'oublier. »",
+        "after": "Une des phrases que vous soufflez ne convient pas. Le temps de la reprendre, {name} s'embrouille davantage, mais le reste permet d'aller au bout de l'office. Après, vous essayez de vous excuser. « Oui, j'ai entendu. Enfin... merci d'avoir essayé. » Il faut se pousser : les fidèles commencent à quitter les bancs."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "You help {name} find the thread, then a wrong answer sends him stumbling worse than before. The service still makes it to the end. Your apology gets an exhausted wave. \"You didn't bail on me. Thanks. The rest... let's try to forget it.\"",
+        "after": "One of the lines you supply is wrong. Trying to correct it tangles {name} up further, but the rest gets the service to its end. Afterwards, you try to apologise. \"Yes, I heard. Well... thanks for trying.\" You have to step aside as people start leaving the benches."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Ayudas a {name} a recuperar el hilo, pero una respuesta errónea lo hace tropezar aún más. Aun así, el oficio llega al final. Recibe tus disculpas con un gesto agotado. «No me dejaste solo. Gracias. Lo demás... intentaremos olvidarlo.»",
+        "after": "Una de las frases que soplas no encaja. Al intentar corregirla, {name} se enreda aún más, pero el resto permite llegar al final del oficio. Después intentas disculparte. «Sí, lo he oído. Bueno... gracias por intentarlo.» Tenéis que apartaros: la gente empieza a levantarse de los bancos."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Segítesz, hogy {name} visszataláljon a fonalhoz, aztán egy rossz válasz miatt még jobban belezavarodik. Az istentisztelet azért végigmegy. A bocsánatkérésedre fáradt intés a válasz. „Nem hagytál cserben. Köszönöm. A többit... próbáljuk elfelejteni.”",
+        "after": "Az egyik megsúgott mondat nem jó. Javítani próbálja, de {name} ettől még jobban belezavarodik. A többi segítségével azért végigmegy a szertartás. Utána bocsánatot kérnél. „Igen, hallottam. Mindegy... köszönöm, hogy megpróbáltad.” Félre kell húzódnotok: a hívek már indulnak kifelé a padsorokból."
+      }
+    },
+    "assembly.context.youngPriest.result.failed": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Les mauvaises réponses s'accumulent et {name} perd ce qui lui restait d'assurance. Les fidèles gardent les yeux baissés jusqu'à la fin. Après l'office : « Tu pouvais dire que tu savais pas. » Sa voix se casse sur le dernier mot. Près de la porte, deux fidèles en parlent déjà en ricanant.",
+        "after": "Vos indications ajoutent encore des erreurs au sermon. Chaque reprise coûte davantage à {name} ; au bout d'un moment, les fidèles ne regardent plus que le sol. Après l'office : « Tu pouvais dire que tu savais pas. » La voix se casse sur le dernier mot. Près de la porte, deux personnes répètent déjà une des phrases en ricanant."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The wrong answers pile up and {name} loses whatever confidence was left. The faithful keep their eyes down until the end. Afterwards: \"You could've said you didn't know.\" His voice cracks on the last word. By the door, two of the faithful are already sniggering about it.",
+        "after": "Your cues add more mistakes to the sermon. Each attempt to start again takes more out of {name}; after a while, the congregation stares at the floor. Afterwards: \"You could've said you didn't know.\" The voice cracks on the last word. By the door, two people are already repeating one of the lines and sniggering."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Se acumulan las respuestas erróneas y {name} pierde la poca seguridad que le quedaba. Los fieles mantienen la mirada baja hasta el final. Después: «Podías haber dicho que no lo sabías.» La voz se le quiebra en la última palabra. Junto a la puerta, dos fieles ya lo comentan entre risitas.",
+        "after": "Tus indicaciones añaden más errores al sermón. A {name} le cuesta cada vez más retomar el hilo; al final, los fieles no miran más que al suelo. Después del oficio: «Podías haber dicho que no lo sabías.» La voz se quiebra en la última palabra. Junto a la puerta, dos personas ya repiten una de las frases entre risitas."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "A rossz válaszok egymásra halmozódnak, és {name} maradék magabiztossága is elfogy. A hívek a végéig lesütik a szemüket. Utána: „Mondhattad volna, hogy nem tudod.” Az utolsó szónál elcsuklik a hangja. Az ajtó mellett két hívő már vihogva beszél róla.",
+        "after": "A súgásaid újabb hibákat hoznak a prédikációba. Minden újrakezdés nehezebben megy, {name} alig tudja folytatni; egy idő után a hívek már csak a padlót nézik. A szertartás után: „Mondhattad volna, hogy nem tudod.” Az utolsó szónál elcsuklik a hangja. Az ajtónál ketten már az egyik elhangzott mondatot ismételgetik, és vihognak rajta."
+      }
+    },
+    "assembly.context.youngPriest.result.missing": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Le jeune prêtre se fond dans la foule avant la fin du sermon et ne reparaît pas. Les bancs se vident sans vous attendre.",
+        "after": "Vous cherchez dans la foule la personne que vous aidiez, sans parvenir à la retrouver. Les bancs se vident. Vous restez un moment près du passage, puis il n'y a plus personne à qui parler."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The young priest melts into the crowd before the sermon ends and doesn't come back. The benches empty without waiting for you.",
+        "after": "You search the crowd for the person you were helping, but cannot find them. The benches empty. You wait by the aisle for a while; then there is nobody left to speak to."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "El joven sacerdote se pierde entre la multitud antes de que acabe el sermón y no vuelve a aparecer. Los bancos se vacían sin esperarte.",
+        "after": "Buscas entre la gente a la persona a la que ayudabas, pero no consigues encontrarla. Los bancos se vacían. Esperas un momento junto al pasillo; luego ya no queda nadie con quien hablar."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "A fiatal pap beleolvad a tömegbe, mielőtt véget érne a prédikáció, és nem kerül elő többé. A padok kiürülnek, senki sem vár rád.",
+        "after": "A tömegben keresed, akinek segítettél, de nem találod. Kiürülnek a padok. Egy darabig még vársz a sorok mellett, aztán már nincs kit megszólítanod."
+      }
+    },
+    "assembly.context.youngPriest.circle.round.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Le jeune prêtre arrive au passage sur la Ronde, avale sa salive puis vous regarde. « Une Ronde se détruit afin que ce qui vient après elle… »",
+        "after": "« Une Ronde se détruit pour que ce qui vient après elle… » La phrase reste suspendue. Vous attendez encore un instant, mais aucun mot ne vient."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The young priest reaches the passage about the Ronde, swallows, then looks at you. “A Ronde destroys itself so that what comes after it…”",
+        "after": "“A Ronde destroys itself so that what comes after it…” The sentence hangs there. You wait another moment, but no more words come."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "El joven sacerdote llega al pasaje sobre la Ronde, traga saliva y te mira. «Una Ronde se destruye para que lo que venga después…»",
+        "after": "«Una Ronde se destruye para que lo que venga después…» La frase queda en el aire. Esperas un momento más, pero no llega ninguna otra palabra."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "A fiatal pap a Ronde-ról szóló részhez ér, nyel egyet, majd rád néz. „Egy Ronde elpusztítja önmagát, hogy ami utána jön…”",
+        "after": "„Egy Ronde elpusztítja önmagát, hogy ami utána jön…” Félbemarad a mondat. Vársz még egy pillanatot, de nem jön több szó."
+      }
+    },
+    "assembly.context.youngPriest.circle.saiman.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Nouveau trou de mémoire, au récit du premier miracle du Saiman. Selon le Cercle, en quoi consistait vraiment ce miracle ?",
+        "after": "« Le premier miracle du Saiman… » La voix traîne, puis s’interrompt. Plus bas : « Vous savez. Le feu. » Que raconte le Cercle de ce miracle ?"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "Another blank, at the story of the Saiman's first miracle. According to the Circle, what was that miracle really?",
+        "after": "“The Saiman’s first miracle…” The words trail off. Then, more quietly: “You know. The fire.” What does the Circle teach about that miracle?"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Otro vacío, en el relato del primer milagro del Saiman. Según el Círculo, ¿en qué consistió de verdad aquel milagro?",
+        "after": "«El primer milagro del Saiman…» La voz se apaga. Luego, más bajo: «Ya sabes. El fuego.» ¿Qué cuenta el Círculo sobre ese milagro?"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Újabb kihagyás, a Saiman első csodájának történeténél. A Kör szerint valójában mi volt ez a csoda?",
+        "after": "„A Saiman első csodája…” Elhal a hang. Aztán halkabban: „Tudod. A tűz.” Mit tanít erről a csodáról a Kör?"
+      }
+    },
+    "assembly.context.youngPriest.circle.saiman.answer.layDownFire": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Il posa le feu et survécut à l'humiliation de ne pas pouvoir dominer ce qui l'entourait.",
+        "after": "Il a posé le feu et supporté l’humiliation de ne plus pouvoir tout commander autour de lui."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "He laid down the fire and survived the humiliation of not dominating what surrounded him.",
+        "after": "He set the fire down and bore the humiliation of no longer controlling everything around him."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Dejó el fuego y sobrevivió a la humillación de no poder dominar lo que lo rodeaba.",
+        "after": "Dejó el fuego y soportó la humillación de no poder seguir dominando todo lo que lo rodeaba."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Letette a tüzet, és túlélte annak megaláztatását, hogy nem uralhat mindent maga körül.",
+        "after": "Letette a tüzet, és elviselte a megaláztatást: többé nem ő parancsolt mindennek maga körül."
+      }
+    },
+    "assembly.context.youngPriest.circle.communion.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Le prêtre se fige encore en définissant la communion. Selon le Cercle, elle commence lorsque le besoin d'un autre devient…",
+        "after": "« Vous n’avez pas envie d’aider. Ça vous dérange. Mais quelqu’un a besoin de vous, et… » Une pause, plus longue que prévu. C’est là que le Cercle fait commencer la communion : quand le besoin d’autrui devient…"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The priest freezes again while defining communion. According to the Circle, it begins when another person's need becomes…",
+        "after": "“You don’t feel like helping. It’s a nuisance. But someone needs you, and…” The pause lasts longer than it should. This is where the Circle says communion begins: when another person’s need becomes…"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "El sacerdote vuelve a quedarse en blanco al definir la comunión. Según el Círculo, comienza cuando la necesidad de otra persona se convierte en…",
+        "after": "«No te apetece ayudar. Te molesta. Pero alguien te necesita, y…» La pausa se alarga más de la cuenta. Ahí sitúa el Círculo el comienzo de la comunión: cuando la necesidad de otra persona se convierte en…"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "A pap ismét elakad, amikor a közösséget magyarázza. A Kör szerint az akkor kezdődik, amikor valaki más szüksége…",
+        "after": "„Nincs kedved segíteni. Terhedre van. De valakinek szüksége van rád, és…” A kelleténél hosszabb csend támad. A Kör tanítása szerint a közösség ott kezdődik, amikor másvalaki rászorultsága…"
+      }
+    },
+    "assembly.context.youngPriest.ashWitnesses.accused.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Le jeune prêtre arrive à la réponse que l'on prononce pour ceux qui ont été condamnés sans audience. Sa bouche s'ouvre, rien ne vient. Comment commence-t-elle ?",
+        "after": "« Et pour ceux qu’on a condamnés sans les entendre, nous disons… » Les lèvres bougent encore, sans un son. Au fond, quelqu’un tousse. Comment commence la réponse des Témoins ?"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The young priest reaches the response spoken for those condemned without a hearing. His mouth opens; nothing comes. How does it begin?",
+        "after": "“And for those condemned without being heard, we say…” Their lips keep moving, but no sound comes. Someone coughs at the back. How does the Witnesses’ response begin?"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "El joven sacerdote llega a la respuesta que se pronuncia por quienes fueron condenados sin audiencia. Abre la boca y no sale nada. ¿Cómo empieza?",
+        "after": "«Y por quienes fueron condenados sin ser escuchados, decimos…» Los labios siguen moviéndose, sin sonido. Al fondo, alguien tose. ¿Cómo empieza la respuesta de los Testigos?"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "A fiatal pap ahhoz a válaszhoz ér, amelyet a meghallgatás nélkül elítéltekért mondanak. Kinyitja a száját, de nem jön ki rajta hang. Hogyan kezdődik?",
+        "after": "„Azokért pedig, akiket meghallgatás nélkül ítéltek el, azt mondjuk…” Az ajkak még mozognak, de hang nem jön. Hátul valaki köhög. Hogyan kezdődik a Tanúk válasza?"
+      }
+    },
+    "assembly.context.youngPriest.ashWitnesses.accused.answer.notProven": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "« Accusé ne veut pas dire prouvé… »",
+        "after": "« Une accusation n’est pas une preuve… »"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "“Accused does not mean proven…”",
+        "after": "“An accusation isn’t proof…”"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "«Acusado no significa probado…»",
+        "after": "«Una acusación no es una prueba…»"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "„A vád még nem bizonyíték…”",
+        "after": "„A vád még nem bizonyíték…”"
+      }
+    },
+    "assembly.context.youngPriest.ashWitnesses.accused.answer.alreadyGuilty": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "« Accusé veut dire déjà coupable… »",
+        "after": "« Une accusation suffit : la personne est coupable… »"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "“Accused means already guilty…”",
+        "after": "“An accusation is enough: that person is guilty…”"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "«Acusado significa ya culpable…»",
+        "after": "«Una acusación basta: esa persona es culpable…»"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "„Akit megvádolnak, az már bűnös…”",
+        "after": "„Akit megvádolnak, az már bűnös…”"
+      }
+    },
+    "assembly.context.youngPriest.ashWitnesses.accused.answer.bestForgotten": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "« Accusé veut dire bon à oublier… »",
+        "after": "« Quand quelqu’un est accusé, mieux vaut l’oublier… »"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "“Accused means best forgotten…”",
+        "after": "“Once someone’s accused, it’s best to forget them…”"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "«Acusado significa mejor olvidado…»",
+        "after": "«Cuando acusan a alguien, lo mejor es olvidarse de esa persona…»"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "„Akit megvádolnak, azt jobb elfelejteni…”",
+        "after": "„Akit megvádolnak, azt jobb elfelejteni…”"
+      }
+    },
+    "assembly.context.youngPriest.ashWitnesses.passive.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Il perd le fil en parlant des rapports qu'on réécrit après un décès. Où les Témoins disent-ils que la responsabilité se cache le plus souvent ?",
+        "after": "« La porte était fermée. Très bien. Mais… » La voix hésite. C’est le passage sur les rapports qu’on réécrit après une mort. Où les Témoins demandent-ils de chercher la responsabilité ?"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "He loses the thread while talking about reports rewritten after a death. Where do the Witnesses say responsibility most often hides?",
+        "after": "“The door was closed. Very well. But…” They hesitate. This is the passage about reports rewritten after a death. Where do the Witnesses say to look for responsibility?"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Pierde el hilo al hablar de los informes que se reescriben tras una muerte. ¿Dónde dicen los Testigos que suele esconderse la responsabilidad?",
+        "after": "«La puerta estaba cerrada. Muy bien. Pero…» La voz vacila. Es el pasaje sobre los informes que se reescriben tras una muerte. ¿Dónde dicen los Testigos que hay que buscar la responsabilidad?"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Elveszíti a fonalat, amikor a halálesetek után átírt jelentésekről beszél. A Tanúk szerint hol bújik meg leggyakrabban a felelősség?",
+        "after": "„Az ajtó zárva volt. Rendben. De…” Elakad a mondat. Ez a rész a halálesetek után átírt jelentésekről szól. Hol kell keresni a felelősséget a Tanúk szerint?"
+      }
+    },
+    "assembly.context.youngPriest.ashWitnesses.passive.answer.hidesResponsibility": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Dans les tournures passives.",
+        "after": "Dans les phrases qui disent ce qui s’est passé sans dire qui l’a fait."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "In passive phrasing.",
+        "after": "In sentences that say what happened, but leave out who did it."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "En las construcciones pasivas.",
+        "after": "En las frases que cuentan lo ocurrido sin decir quién lo hizo."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "A szenvedő szerkezetű megfogalmazásban.",
+        "after": "Azokban a mondatokban, amelyekből kimarad, ki tette."
+      }
+    },
+    "assembly.context.youngPriest.ashWitnesses.memory.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Dernière panne, sur la leçon qui demande de se souvenir même de ceux qu'on méprisait. Il vous jette un regard affolé. Une mémoire qui protège jusqu'aux méprisés devient…",
+        "after": "« Même les gens qu’on détestait, on ne les efface pas. Notre mémoire devient alors… » La fin de la phrase se perd dans un souffle. Quel mot manque ?"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The last stall comes on the lesson about remembering even those you despised. He throws you a panicked look. A memory that protects even the despised becomes…",
+        "after": "“Even the people we hated must not be erased. Our memory then becomes…” The last words fade into a breath. What is the missing word?"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "El último bloqueo llega con la lección de recordar incluso a quienes despreciábamos. Te lanza una mirada de pánico. Una memoria que protege incluso a los despreciados se convierte en…",
+        "after": "«Ni siquiera a quienes odiábamos debemos borrarlos de la memoria. Entonces nuestra memoria se convierte en…» La frase termina en un susurro. ¿Qué palabra falta?"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Az utolsó elakadás annál a tanításnál jön, amely szerint még azokra is emlékezni kell, akiket megvetettünk. Riadtan rád néz. Az emlékezet, amely még a megvetetteket is védi…",
+        "after": "„Még azokat sem töröljük ki az emlékezetünkből, akiket gyűlöltünk. Az emlékezetünk így…” A mondat vége már csak lehelet. Melyik szó hiányzik?"
+      }
+    },
+    "assembly.context.youngPriest.humListeners.attention.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Le prêtre s'arrête après avoir décrit le rythme qui se resserre avant l'explosion d'une Ronde. Qu'est-ce qui sépare l'attention de la panique ?",
+        "after": "« Quand une Ronde va éclater, il arrive que le rythme se resserre. Mais il faut distinguer l’attention de la panique… » La suite ne vient pas. Deux doigts se pressent contre la tempe. Que soufflez-vous ?"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The priest stops after describing the tightening rhythm before a Ronde bursts. What separates attention from panic?",
+        "after": "“Before a Ronde bursts, the rhythm sometimes tightens. But we must distinguish attention from panic…” Nothing follows. They press two fingers to their temple. What do you whisper?"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "El sacerdote se detiene tras describir el ritmo que se estrecha antes de que estalle una Ronde. ¿Qué separa la atención del pánico?",
+        "after": "«Antes de que estalle una Ronde, a veces el ritmo se acelera. Pero hay que distinguir la atención del pánico…» No llega la continuación. Dos dedos presionan la sien. ¿Qué le susurras?"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "A pap elhallgat, miután leírta a Ronde felrobbanása előtti sűrűsödő ritmust. Mi különbözteti meg a figyelmet a pániktól?",
+        "after": "„Mielőtt egy Ronde felrobban, néha sűrűsödik a ritmus. De a figyelmet meg kell különböztetni a pániktól…” A folytatás elmarad. Két ujj a halántékhoz szorul. Mit súgsz?"
+      }
+    },
+    "assembly.context.youngPriest.humListeners.discipline.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Il bute ensuite sur la première discipline de l'écoute du Bourdon. À quoi un Auditeur doit-il résister ?",
+        "after": "« Nous l’écoutons chaque jour. La première chose qu’un Auditeur doit apprendre, c’est… » La voix s’arrête. Au premier rang, quelqu’un se penche pour mieux entendre. Quelle idée faut-il rappeler ?"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "Next he stumbles over the first discipline of listening to the Hum. What must a Listener resist?",
+        "after": "“We listen to it every day. The first thing a Listener must learn is…” They stop. Someone in the front row leans forward to hear better. What is the lesson?"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Luego tropieza con la primera disciplina de la escucha del Zumbido. ¿A qué debe resistirse un Oyente?",
+        "after": "«Lo escuchamos cada día. Lo primero que debe aprender un Oyente es…» La voz se detiene. En la primera fila, alguien se inclina para oír mejor. ¿Qué idea hay que recordar?"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Aztán a Zúgás hallgatásának első fegyelménél akad el. Minek kell ellenállnia egy Hallgatónak?",
+        "after": "„Mindennap hallgatjuk. Egy Hallgatónak először azt kell megtanulnia…” Itt elakad a mondat. Az első sorban valaki előrehajol, hogy jobban hallja. Mi is ez a tanítás?"
+      }
+    },
+    "assembly.context.youngPriest.humListeners.discipline.answer.notAboutUs": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Au désir de faire parler le monde uniquement de nous.",
+        "after": "Que le monde peut changer sans chercher à nous parler."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The desire to make the world speak only about us.",
+        "after": "That the world can change without trying to tell us something."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Al deseo de hacer que el mundo hable únicamente de nosotros.",
+        "after": "Que el mundo puede cambiar sin intentar decirnos algo."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Annak a vágynak, hogy a világ csak rólunk beszéljen.",
+        "after": "Hogy a világ úgy is változhat, hogy nem nekünk üzen."
+      }
+    },
+    "assembly.context.youngPriest.humListeners.discipline.answer.everyChangeWarning": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "À l'idée que chaque changement est un avertissement qui nous est destiné.",
+        "after": "Que chaque changement du Bourdon est un avertissement qui nous est destiné."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The belief that every change is a warning meant for us.",
+        "after": "That every change in the Hum is a warning meant for us."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "A creer que cada cambio es una advertencia dirigida a nosotros.",
+        "after": "Que cada cambio del Zumbido es una advertencia dirigida a nosotros."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Annak a hitnek, hogy minden változás nekünk szóló figyelmeztetés.",
+        "after": "Hogy a Zúgás minden változása nekünk szóló figyelmeztetés."
+      }
+    },
+    "assembly.context.youngPriest.humListeners.discipline.answer.silenceMeansGone": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "À la peur que le silence signifie la disparition du Bourdon.",
+        "after": "Que si nous n’entendons plus rien, le Bourdon a disparu pour de bon."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The fear that silence means the Hum has disappeared.",
+        "after": "That if we hear nothing, the Hum must be gone for good."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Al miedo de que el silencio signifique que el Zumbido ha desaparecido.",
+        "after": "Que si dejamos de oírlo, el Zumbido ha desaparecido para siempre."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Annak a félelemnek, hogy a csend a Zúgás eltűnését jelenti.",
+        "after": "Hogy ha nem hallunk semmit, a Zúgás örökre eltűnt."
+      }
+    },
+    "assembly.context.youngPriest.humListeners.context.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Dernier blanc, juste sur l'avertissement : interpréter sans contexte, c'est se tromper à coup sûr. Que faut-il demander d'abord ?",
+        "after": "« La pluie, le sol, les gens autour… Avant de donner un sens à ce qu’on entend, posons déjà cette question. » Un silence. « Toute simple, pourtant. » Le regard revient vers vous. Laquelle ?"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The last blank falls right on the warning: interpreting without context means being wrong, every time. What must be asked first?",
+        "after": "“Rain, the ground, the people nearby… Before deciding what a sound means, ask this question.” A pause. “It’s a simple one.” Their eyes return to you. Which question?"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "El último vacío cae justo en la advertencia: interpretar sin contexto es equivocarse seguro. ¿Qué hay que preguntar primero?",
+        "after": "«La lluvia, el suelo, la gente alrededor… Antes de decidir qué significa lo que oímos, hagámonos esta pregunta.» Hay una pausa. «Y mira que es sencilla.» Vuelve a buscarte con la mirada. ¿Qué pregunta?"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Az utolsó kihagyás épp a figyelmeztetésnél jön: aki környezet nélkül értelmez, biztosan téved. Mit kell először megkérdezni?",
+        "after": "„Az eső, a talaj, a körülöttünk állók… Mielőtt értelmezni kezdenénk, amit hallunk, előbb tegyük fel ezt a kérdést.” Csend. „Pedig egyszerű.” Ismét rád néz. Melyik kérdésről van szó?"
+      }
+    },
+    "assembly.context.youngPriest.lastFlame.discipline.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Le jeune prêtre arrive à l'enseignement sur la flamme nourrie sans mesure. La Fraternité appelle discipline la différence entre…",
+        "after": "« Une flamme qu’on nourrit sans mesure finit par nous échapper. C’est la discipline qui fait la différence entre… » Les mains s’écartent pour marquer la différence, mais les mots ne suivent pas."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The young priest reaches the teaching about a flame that is fed without measure. The Brotherhood calls discipline the difference between…",
+        "after": "“Feed a flame without restraint and it gets away from us. Discipline is the difference between…” Their hands move apart to mark the difference, but the words do not follow."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "El joven sacerdote llega a la enseñanza sobre una llama alimentada sin medida. La Hermandad llama disciplina a la diferencia entre…",
+        "after": "«Si alimentamos una llama sin medida, acaba escapándose de nuestro control. La disciplina marca la diferencia entre…» Las manos se separan para marcar la diferencia, pero las palabras no llegan."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "A fiatal pap ahhoz a tanításhoz ér, amely a mértéktelenül táplált lángról szól. A Testvériség szerint a fegyelem különbséget tesz…",
+        "after": "„Ha mértéktelenül tápláljuk a lángot, többé nem tudjuk kordában tartani. A fegyelem tesz különbséget…” Széttárul a két kéz, de a szavak nem követik a mozdulatot."
+      }
+    },
+    "assembly.context.youngPriest.lastFlame.vigilance.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Il trébuche encore en décrivant l'inspection nocturne des jointures, tissus humides et fibres pâles. La vigilance est une prière accomplie avec…",
+        "after": "« Avant de dormir, regardez les joints, les tissus humides, les fibres pâles. La vigilance, c’est une prière qu’on fait avec… » Le silence s’allonge. On attend la fin."
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "They stumble again while describing the nightly inspection of joints, damp cloth and pale fibres. Vigilance is a prayer performed with…",
+        "after": "“Before sleeping, check the joints, the damp cloth, the pale fibres. Vigilance is a prayer performed with…” The silence stretches. Everyone waits for the ending."
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "Vuelve a tropezar al describir la inspección nocturna de juntas, telas húmedas y fibras pálidas. La vigilancia es una oración realizada con…",
+        "after": "«Antes de dormir, revisad las juntas, las telas húmedas, las fibras pálidas. La vigilancia es una oración que se hace con…» El silencio se alarga. Se espera el final."
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Újra elakad az illesztések, nedves szövetek és halvány rostok esti ellenőrzésénél. Az éberség olyan ima, amelyet…",
+        "after": "„Lefekvés előtt nézzétek meg az illesztéseket, a nedves szöveteket, a halvány rostokat. Az éberség olyan ima, amelyet…” Nyúlik a csend. Mindenki a mondat végét várja."
+      }
+    },
+    "assembly.context.youngPriest.lastFlame.mastery.prompt": {
+      "fr": {
+        "file": "src/javascript/84-assembly-house/01-assembly-house-texts-fr.js",
+        "before": "Le dernier trou de mémoire tombe sur la conclusion du sermon. Selon la Dernière Flamme, quelle est la maîtrise du feu la plus difficile ?",
+        "after": "Le prêche touche à sa fin. « Avec le feu, le plus difficile, c’est… » La voix s’arrête. Les mains, cette fois, restent immobiles. Quelle réponse enseigne la Dernière Flamme ?"
+      },
+      "en": {
+        "file": "src/javascript/84-assembly-house/00-assembly-house-texts-en.js",
+        "before": "The last blank falls on the end of the sermon. According to the Last Flame, what is the hardest mastery of fire?",
+        "after": "The sermon is nearly over. “With fire, the hardest thing is…” They stop. This time their hands stay still. What answer does the Last Flame teach?"
+      },
+      "es": {
+        "file": "src/javascript/84-assembly-house/02-assembly-house-texts-es.js",
+        "before": "El último vacío cae en la conclusión del sermón. Según la Última Llama, ¿cuál es el dominio más difícil del fuego?",
+        "after": "El sermón está terminando. «Con el fuego, lo más difícil es…» La voz se detiene. Esta vez, las manos no se mueven. ¿Qué enseña la Última Llama?"
+      },
+      "hu": {
+        "file": "src/javascript/84-assembly-house/03-assembly-house-texts-hu.js",
+        "before": "Az utolsó kihagyás a prédikáció zárásánál jön. A Végső Láng szerint mi a tűz feletti uralom legnehezebb formája?",
+        "after": "A prédikáció a végéhez ér. „Amikor tüzet használsz, az a legnehezebb…” Elakad a mondat. Ezúttal mozdulatlanul vár. Mit tanít erről az Utolsó Láng?"
+      }
+    }
+  }
+}

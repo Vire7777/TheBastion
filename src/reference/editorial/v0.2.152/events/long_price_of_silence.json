@@ -1,0 +1,248 @@
+{
+  "sequence": 52,
+  "id": "long_price_of_silence",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.priceSilence.lead",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.priceSilence.result.bribeTaken",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.priceSilence.result.lenderReported",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.priceSilence.result.leverageFailed",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.priceSilence.result.leveraged",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.priceSilence.result.lost",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.priceSilence.result.patientClosed",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.priceSilence.result.silenceKept",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.priceSilence.result.truthKept",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.priceSilence.truth.lead",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    }
+  ],
+  "changed_keys": 8,
+  "localized_changes": 32,
+  "notes": "Dix clés relues dans les quatre langues contre LSA2.openPriceSilence, openPriceSilenceTruth, priceSilenceFinal et startSilenceLenderRemoval. Deux textes déjà naturels (échec du chantage, scène perdue) conservés. La carrière suffit à déclencher, sans condition de service actif : ouverture située à l’Infirmerie sans présumer un horaire de travail. Le récit de la dette et la crainte de ne plus pouvoir emprunter passent par la parole du patient, sans garantie narrateur sur tous les crédits disponibles. lenderReported peut suivre le signalement immédiat ou l’aveu : le rapport conduit au nom, il ne suppose plus le nom déjà connu du joueur. Indisponibilité de {days} jours conservée ; aucune autre sanction ni pénurie ajoutée. Bribe de quatre jetons, chantage de six et refus d’argent préservés. Silence initial sans révéler une dette non encore avouée ; vérité gardée sans attribuer toutes les blessures futures au même prêteur. Tous rôles neutres ; aucune modification de mécanique.",
+  "entries": {
+    "long.priceSilence.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "« Une chute. » {patient} répète cela tandis que vous examinez une profonde coupure au ventre, pendant votre service à l'Infirmerie. Vous parlez de signalement. Une main cherche discrètement quatre jetons. « Vous pouvez laisser ça vague ? »",
+        "after": "« Une chute. » {patient} répète cela tandis que vous examinez une profonde coupure au ventre, à l'Infirmerie. Vous parlez de signalement. Une main cherche discrètement quatre jetons. « Vous pouvez laisser ça vague ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "\"A fall.\" {patient} repeats it while you examine a deep cut to the belly during your Infirmary shift. You mention reporting the wound. A hand quietly reaches for four tokens. \"Could you leave it vague?\"",
+        "after": "\"A fall.\" {patient} repeats it while you examine a deep cut to the belly at the Infirmary. You mention reporting the wound. A hand quietly reaches for four tokens. \"Could you leave it vague?\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "«Una caída.» {patient} lo repite mientras examinas un corte profundo en el vientre durante tu turno en la Enfermería. Mencionas que debes informar. Una mano busca discretamente cuatro fichas. «¿Puedes dejarlo sin concretar?»",
+        "after": "«Una caída.» {patient} lo repite mientras examinas un corte profundo en el vientre, en la Enfermería. Mencionas que debes informar. Una mano busca discretamente cuatro fichas. «¿Puedes dejarlo sin concretar?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "„Elestem.” {patient} ezt ismétli, miközben gyengélkedői szolgálatod alatt a mély hasi vágást vizsgálod. Megemlíted a bejelentést. Egy kéz négy zseton után nyúl. „Nem lehetne csak általánosságban leírni?”",
+        "after": "„Elestem.” {patient} ezt ismétli, miközben a Gyengélkedőben a mély hasi vágást vizsgálod. Megemlíted a bejelentést. Egy kéz négy zseton után nyúl. „Nem lehetne csak általánosságban leírni?”"
+      }
+    },
+    "long.priceSilence.truth.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{patient} finit par cracher le nom de {lender}, un prêteur des Bas Quartiers. L'argent devait payer les soins de quelqu'un d'autre. Le remboursement n'est pas venu, alors le prêteur s'est payé dans la chair, comme promis. Une dénonciation l'écarterait pour un temps ; elle fermerait aussi l'une des dernières portes où l'on prête encore à ceux que tout le monde refuse.",
+        "after": "« C'est {lender}. » {patient} parle si bas que vous devez vous pencher. « J'avais besoin de cet argent pour des soins. Pas pour moi. J'ai pas pu rembourser à temps. » Un regard vers l'entaille. « C'est comme ça qu'on me fait payer. Et si vous faites un signalement... la prochaine fois, où j'irai chercher l'argent ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{patient} finally spits out a name: {lender}, a moneylender in the Lower District. The money was meant to pay for someone else's care. The repayment never came, so the lender took it out of flesh, as promised. Reporting them would get them out of the way for a while; it would also close one of the last doors where people everyone else turns away can still borrow.",
+        "after": "\"It was {lender}.\" {patient} speaks so quietly you have to lean closer. \"I needed the money for treatment. Not for me. I couldn't pay it back in time.\" A glance at the cut. \"That's how they make you pay. And if you report it... what happens when I need money again?\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{patient} acaba escupiendo el nombre de {lender}, un prestamista de los Barrios Bajos. El dinero era para pagar los cuidados de otra persona. El pago no llegó, así que el prestamista se cobró en carne, tal como había prometido. Denunciarlo lo apartaría un tiempo; también cerraría una de las últimas puertas donde todavía se presta a quienes todos rechazan.",
+        "after": "«Fue {lender}.» {patient} habla tan bajo que tienes que acercarte. «Necesitaba el dinero para pagar unos cuidados. No eran para mí. No pude devolverlo a tiempo.» Mira el corte. «Así me lo han cobrado. Y si presentas una denuncia... ¿qué hago la próxima vez que necesite dinero?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "{patient} végül kinyögi a nevet: {lender}, egy alsó negyedbeli pénzkölcsönző. A pénz valaki más ápolására kellett. A visszafizetés elmaradt, így a hitelező húsból hajtotta be, ahogy megígérte. Egy feljelentés egy időre félreállítaná; de bezárulna vele az egyik utolsó ajtó is, ahol még kölcsönt kaphat az, akit mindenki más elutasít.",
+        "after": "„{lender} volt.” {patient} olyan halkan beszél, hogy közelebb kell hajolnod. „Kezelésre kellett a pénz. Nem nekem. Nem tudtam időben visszafizetni.” A vágásra pillant. „Így hajtották be rajtam. És ha feljelented... legközelebb honnan szerzek pénzt?”"
+      }
+    },
+    "long.priceSilence.result.bribeTaken": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous prenez {amount} jetons et transformez une blessure de lame en chute administrative. {patient} quitte l'Infirmerie en sachant exactement combien coûte votre silence.",
+        "after": "Vous prenez les {amount} jetons et inscrivez « chute » sur le rapport. {patient} attend de voir la suite. « Rien d'autre ? » Vous secouez la tête et repliez la feuille."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You take {amount} tokens and turn a knife wound into an administrative fall. {patient} leaves knowing exactly what your silence costs.",
+        "after": "You take the {amount} tokens and write \"fall\" in the report. {patient} waits to see what comes next. \"Nothing else?\" You shake your head and fold the sheet."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Aceptas {amount} fichas y conviertes una herida de arma en una caída administrativa. {patient} se marcha sabiendo exactamente cuánto cuesta tu silencio.",
+        "after": "Aceptas las {amount} fichas y escribes «caída» en el informe. {patient} espera a ver qué más añades. «¿Nada más?» Niegas con la cabeza y doblas la hoja."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Elfogadsz {amount} zsetont, és egy késes sebet adminisztratív eséssé alakítod. {patient} pontosan tudja, mennyibe kerül a hallgatásod.",
+        "after": "Elveszed a {amount} zsetont, és annyit írsz a jelentésbe: „elesett”. {patient} várja, mi következik. „Semmi más?” Megrázod a fejed, és összehajtod a lapot."
+      }
+    },
+    "long.priceSilence.result.lenderReported": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous donnez le nom de {lender}. Les gardes l'écartent pour {days} jours environ. Pendant ce temps, les Bas Quartiers ont un usurier violent de moins, et une porte de moins où emprunter quand on n'a plus rien. {patient} sait très bien d'où c'est venu.",
+        "after": "Votre signalement mène jusqu'à {lender}. Les gardes l'écartent pour environ {days} jours. Quand {patient} apprend la nouvelle, la question vient aussitôt : « Et quand ça sera fini ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You give up the name of {lender}. The guards take them out of circulation for about {days} days. In the meantime, the Lower District has one violent loan shark fewer, and one less door to knock on for a loan when you've got nothing left. {patient} knows exactly where that came from.",
+        "after": "Your report leads to {lender}. The guards take them out of circulation for about {days} days. When {patient} hears the news, the question comes straight away: \"And when that's over?\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Das el nombre de {lender}. Los guardias lo apartan durante unos {days} días. Mientras tanto, los Barrios Bajos tienen un usurero violento menos, y una puerta menos a la que pedir prestado cuando ya no queda nada. {patient} sabe muy bien de dónde ha salido.",
+        "after": "Tu denuncia conduce hasta {lender}. La guardia impide que vuelva a prestar durante unos {days} días. Cuando {patient} se entera, pregunta enseguida: «¿Y cuando todo eso termine?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Kiadod a nevet: {lender}. Az őrök nagyjából {days} napra félreállítják. Addig az Alsó Negyedben eggyel kevesebb az erőszakos uzsorás, és eggyel kevesebb az ajtó, ahol kölcsönt kaphat, akinek már semmije sincs. {patient} pontosan tudja, honnan jött ez.",
+        "after": "A bejelentésed nyomán {lender} kerül sorra. Az őrök nagyjából {days} napra félreállítják. Amikor {patient} meghallja a hírt, rögtön megkérdezi: „És ha ez véget ér?”"
+      }
+    },
+    "long.priceSilence.result.leveraged": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous faites du secret médical un moyen de pression. {lender} paie {amount} jetons pour que son nom reste hors du rapport, pièce par pièce, sans vous quitter des yeux. Les prêts continuent, et vous voilà sur une autre liste : celle des gens à ne pas oublier.",
+        "after": "Vous annoncez votre prix. {lender} compte les {amount} jetons un à un, sans vous quitter des yeux. « Et après ça, tu oublies mon nom. » Vous prenez l'argent."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You turn medical confidentiality into leverage. {lender} pays {amount} tokens to keep their name out of the report, coin by coin, never taking their eyes off you. The lending goes on, and now you're on a different list: the people not to forget.",
+        "after": "You name your price. {lender} counts out {amount} tokens one by one, never taking their eyes off you. \"After this, you forget my name.\" You take the money."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Conviertes el secreto médico en palanca. {lender} paga {amount} fichas para que su nombre no aparezca en el informe, moneda a moneda, sin quitarte los ojos de encima. Los préstamos siguen, y ahora estás en otra lista: la de la gente que no hay que olvidar.",
+        "after": "Dices tu precio. {lender} cuenta las {amount} fichas una a una, sin quitarte los ojos de encima. «Después de esto, te olvidas de mi nombre.» Tomas el dinero."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Az orvosi titoktartásból zsarolási eszközt csinálsz. {lender} {amount} zsetont fizet, hogy a neve kimaradjon a jelentésből, darabonként leszámolva, le sem véve rólad a szemét. A kölcsönzés folytatódik, te pedig most egy másik listára kerültél: azokéra, akiket nem szabad elfelejteni.",
+        "after": "Megmondod az árat. {lender} egyenként leszámol {amount} zsetont, közben le sem veszi rólad a szemét. „Ezután elfelejted a nevemet.” Elteszed a pénzt."
+      }
+    },
+    "long.priceSilence.result.patientClosed": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "« J'ai glissé. C'est tout. » {patient} répète la même phrase jusqu'au dernier point de suture, les yeux au plafond. Vous avez trop poussé.",
+        "after": "« J'ai glissé. C'est tout. » {patient} répète la même phrase jusqu'au dernier point de suture, les yeux au plafond."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "\"I slipped. That's all.\" {patient} repeats the same line until the last stitch, eyes on the ceiling. You pushed too hard.",
+        "after": "\"I slipped. That's all.\" {patient} repeats the same line until the last stitch, eyes on the ceiling."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "«Me resbalé. Eso es todo.» {patient} repite la misma frase hasta el último punto, con los ojos clavados en el techo. Has presionado demasiado.",
+        "after": "«Me resbalé. Eso es todo.» {patient} repite la misma frase hasta el último punto, con los ojos clavados en el techo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "„Megcsúsztam. Ennyi.” {patient} az utolsó öltésig ugyanezt ismételgeti, a plafont bámulva. Túl erősen szorongattad.",
+        "after": "„Megcsúsztam. Ennyi.” {patient} az utolsó öltésig ugyanezt ismételgeti, a plafont bámulva."
+      }
+    },
+    "long.priceSilence.result.silenceKept": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous notez « accident » sans plus de détails et vous ne posez plus de questions. {patient} repart avec le nom du prêteur bien gardé, et la dette qui lui a valu cette entaille aussi.",
+        "after": "Vous notez « accident » sans plus de détails et ne posez plus de questions. {patient} range les jetons qui vous étaient destinés. « Merci. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You write \"accident\" with no further detail and ask nothing more. {patient} leaves with the lender's name safely kept, along with the debt that earned that cut.",
+        "after": "You write \"accident\" with no further detail and ask nothing more. {patient} puts away the tokens meant for you. \"Thank you.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Anotas «accidente» sin más detalles y no haces más preguntas. {patient} se marcha con el nombre del prestamista bien guardado, y con la deuda que le valió ese tajo.",
+        "after": "Anotas «accidente» sin más detalles y no haces más preguntas. {patient} guarda las fichas que te había ofrecido. «Gracias.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Annyit írsz be, hogy „baleset”, és nem kérdezel többet. {patient} úgy megy el, hogy a hitelező neve titok marad, ahogy az az adósság is, amiért ezt a vágást kapta.",
+        "after": "Annyit írsz be, hogy „baleset”, és nem kérdezel többet. {patient} elteszi a neked szánt zsetonokat. „Köszönöm.”"
+      }
+    },
+    "long.priceSilence.result.truthKept": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous savez qui a tailladé le ventre de {patient}, et ce nom ne figure nulle part dans votre rapport. Les prêts continuent. La prochaine fois qu'une « chute » passera la porte de l'Infirmerie, vous saurez déjà d'où elle vient.",
+        "after": "Vous connaissez maintenant le nom, mais vous ne le notez pas. {patient} demande encore : « Ça reste ici ? » Vous confirmez que vous n'en parlerez pas."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You know who slashed {patient}'s belly, and that name appears nowhere in your report. The loans carry on. The next time a \"fall\" comes through the Infirmary door, you'll already know where it came from.",
+        "after": "You know the name now, but you don't write it down. {patient} asks once more, \"This stays here?\" You confirm that you won't speak of it."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Sabes quién le rajó el vientre a {patient}, y ese nombre no aparece en ninguna parte de tu informe. Los préstamos continúan. La próxima vez que una «caída» cruce la puerta de la Enfermería, ya sabrás de dónde viene.",
+        "after": "Ya sabes el nombre, pero no lo anotas. {patient} vuelve a preguntar: «¿Esto queda aquí?» Confirmas que no hablarás del asunto."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Tudod, ki hasította fel {patient} hasát, és ez a név sehol sem szerepel a jelentésedben. A kölcsönzés folytatódik. Amikor legközelebb egy „esés” lép be a Gyengélkedő ajtaján, már tudni fogod, honnan jött.",
+        "after": "Most már tudod a nevet, de nem írod le. {patient} még egyszer megkérdezi: „Ez itt marad köztünk?” Megígéred, hogy nem mondod el másnak."
+      }
+    }
+  }
+}

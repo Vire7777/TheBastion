@@ -1,0 +1,25 @@
+/* Only known people and observed history; no game time passes in this modal. */
+.npc-notebook {display:flex; flex-direction:column; gap:.55rem; max-width:45rem; margin:auto;}
+.npc-notebook-intro {color:var(--text-muted); font-size:.9rem;}
+.npc-notebook-person, .npc-notebook-back {width:100%; text-align:left; padding:.65rem .85rem;
+    color:var(--text-light); background:rgba(39,35,32,.9); border:1px solid rgba(202,176,150,.35); cursor:pointer;}
+.npc-notebook-person:hover, .npc-notebook-person:focus-visible,
+.npc-notebook-back:hover, .npc-notebook-back:focus-visible {background:rgba(76,53,39,.95); border-color:var(--copper-light);}
+.npc-notebook-back {max-width:14rem;}
+.npc-notebook h3 {margin:.7rem 0 .2rem; color:var(--copper-light);}
+.npc-notebook h4 {margin:.8rem 0 .15rem;}
+.npc-notebook-fact {padding:.55rem .75rem; margin:0; border-left:2px solid rgba(184,117,71,.75); background:rgba(17,17,17,.42);
+    overflow-wrap:anywhere; line-height:1.5;}
+
+/* v0.3.24: inline searchable Chronicle people list, including mobile widths. */
+.chronicle-modal .npc-notebook {max-width:none; width:100%; margin:0 0 1rem;}
+.npc-notebook-search {box-sizing:border-box; width:100%; min-height:2.8rem;
+    padding:.65rem .85rem; font:inherit; color:var(--text-light);
+    border:1px solid rgba(202,176,150,.55); border-radius:.25rem;
+    background:rgba(28,25,22,.94);}
+.npc-notebook-search::placeholder {color:var(--text-muted); opacity:1;}
+.npc-notebook-search:focus-visible {outline:2px solid var(--copper-light); outline-offset:2px;}
+.npc-notebook-results {display:flex; flex-direction:column; gap:.42rem; max-height:26rem;
+    overflow-y:auto; overscroll-behavior:contain; padding-right:.2rem;}
+.npc-notebook-results .modal-empty {margin:.5rem 0;}
+.chronicle-living-history-heading {margin:1.25rem 0 .5rem; color:var(--copper-light); font-size:1.05em;}

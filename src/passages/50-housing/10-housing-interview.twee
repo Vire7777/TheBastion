@@ -1,0 +1,43 @@
+:: InfirmaryDurationQuestion [nobr]
+<<run setup.Housing.doctor()>>
+<div class="story-text-block">
+    <<textsegments setup.Housing.doctorOpeningSegments()>>
+</div>
+<div class="passage-actions">
+    <<link `setup.t("housing.stay.unsure")`>>
+        <<run setup.Housing.chooseStayIntention("unsure")>>
+    <</link>>
+    <<link `setup.t("housing.stay.needed")`>>
+        <<run setup.Housing.chooseStayIntention("needed")>>
+    <</link>>
+    <<link `setup.t("housing.stay.indefinite")`>>
+        <<run setup.Housing.chooseStayIntention("indefinite")>>
+    <</link>>
+</div>
+
+:: InfirmaryHousingChoice [nobr]
+<<set _choice = setup.Housing.choiceContext()>>
+<div class="story-text-block">
+    <<textsegments _choice.segments _choice.values>>
+</div>
+<div class="passage-actions">
+    <<link `setup.t("housing.choice.shared", { price: setup.Housing.OFFICIAL_WEEKLY_RENT.shared })`>>
+        <<run setup.Housing.assign("shared")>>
+    <</link>>
+    <<link `setup.t("housing.choice.private", { price: setup.Housing.OFFICIAL_WEEKLY_RENT.private })`>>
+        <<run setup.Housing.assign("private")>>
+    <</link>>
+    <<link `setup.t("housing.choice.searchOwn")`>>
+        <<run setup.Housing.declineOfficialHousing()>>
+    <</link>>
+</div>
+
+:: InfirmaryAssignmentComplete [nobr]
+<div class="story-text-block">
+    <<textsegments setup.Housing.completionSegments()>>
+</div>
+<div class="passage-actions">
+    <<link `setup.t("housing.action.openMap")` "BastionFirstEntry">>
+        <<set $infirmaryStage = "finished">>
+    <</link>>
+</div>

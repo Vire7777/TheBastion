@@ -1,0 +1,2380 @@
+{
+  "milestone": 44,
+  "authored": {
+    "dailyPerLanguage": 400,
+    "socialPerLanguage": 269,
+    "keyedPerLanguage": 234,
+    "perLanguage": 903,
+    "localizedTotal": 3612
+  },
+  "languageCoverage": {
+    "fr": {
+      "translationKeys": 11269,
+      "changedKeys": 234,
+      "unchangedKeys": 11035,
+      "categories": {
+        "ui": {
+          "total": 19,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "modal": {
+          "total": 1,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "resource": {
+          "total": 3,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "story": {
+          "total": 160,
+          "changed": 0,
+          "longProse": 89,
+          "changedLong": 0
+        },
+        "creation": {
+          "total": 54,
+          "changed": 0,
+          "longProse": 24,
+          "changedLong": 0
+        },
+        "character": {
+          "total": 16,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "identity": {
+          "total": 7,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "occupation": {
+          "total": 42,
+          "changed": 0,
+          "longProse": 18,
+          "changedLong": 0
+        },
+        "background": {
+          "total": 28,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "traits": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "skills": {
+          "total": 7,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "record": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "option": {
+          "total": 63,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "skillLevel": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "skillCategory": {
+          "total": 4,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "skill": {
+          "total": 64,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "trait": {
+          "total": 56,
+          "changed": 0,
+          "longProse": 16,
+          "changedLong": 0
+        },
+        "dossier": {
+          "total": 75,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "learning": {
+          "total": 129,
+          "changed": 0,
+          "longProse": 50,
+          "changedLong": 0
+        },
+        "council": {
+          "total": 1345,
+          "changed": 0,
+          "longProse": 481,
+          "changedLong": 0
+        },
+        "barracks": {
+          "total": 413,
+          "changed": 0,
+          "longProse": 225,
+          "changedLong": 0
+        },
+        "career": {
+          "total": 37,
+          "changed": 0,
+          "longProse": 10,
+          "changedLong": 0
+        },
+        "intro": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "start": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "quarantine": {
+          "total": 14,
+          "changed": 0,
+          "longProse": 8,
+          "changedLong": 0
+        },
+        "guard": {
+          "total": 36,
+          "changed": 0,
+          "longProse": 8,
+          "changedLong": 0
+        },
+        "arrivals": {
+          "total": 12,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "neighbour": {
+          "total": 32,
+          "changed": 0,
+          "longProse": 6,
+          "changedLong": 0
+        },
+        "woman": {
+          "total": 12,
+          "changed": 0,
+          "longProse": 5,
+          "changedLong": 0
+        },
+        "shared": {
+          "total": 8,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "cover": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "admission": {
+          "total": 65,
+          "changed": 0,
+          "longProse": 28,
+          "changedLong": 0
+        },
+        "survival": {
+          "total": 111,
+          "changed": 0,
+          "longProse": 19,
+          "changedLong": 0
+        },
+        "item": {
+          "total": 87,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "careers": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "bastion": {
+          "total": 26,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "inventory": {
+          "total": 39,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "fight": {
+          "total": 81,
+          "changed": 0,
+          "longProse": 22,
+          "changedLong": 0
+        },
+        "tasks": {
+          "total": 13,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "task": {
+          "total": 24,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "location": {
+          "total": 13,
+          "changed": 13,
+          "longProse": 13,
+          "changedLong": 13
+        },
+        "casualWork": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "sabotage": {
+          "total": 33,
+          "changed": 0,
+          "longProse": 19,
+          "changedLong": 0
+        },
+        "economy": {
+          "total": 40,
+          "changed": 0,
+          "longProse": 8,
+          "changedLong": 0
+        },
+        "hum": {
+          "total": 15,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "everyday": {
+          "total": 44,
+          "changed": 0,
+          "longProse": 25,
+          "changedLong": 0
+        },
+        "chronicle": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 7,
+          "changedLong": 0
+        },
+        "insect": {
+          "total": 188,
+          "changed": 0,
+          "longProse": 90,
+          "changedLong": 0
+        },
+        "story243": {
+          "total": 34,
+          "changed": 0,
+          "longProse": 14,
+          "changedLong": 0
+        },
+        "story244": {
+          "total": 31,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "story247": {
+          "total": 8,
+          "changed": 0,
+          "longProse": 7,
+          "changedLong": 0
+        },
+        "rumour": {
+          "total": 240,
+          "changed": 0,
+          "longProse": 210,
+          "changedLong": 0
+        },
+        "central": {
+          "total": 388,
+          "changed": 0,
+          "longProse": 176,
+          "changedLong": 0
+        },
+        "workshops": {
+          "total": 399,
+          "changed": 0,
+          "longProse": 256,
+          "changedLong": 0
+        },
+        "mycelium": {
+          "total": 448,
+          "changed": 0,
+          "longProse": 278,
+          "changedLong": 0
+        },
+        "restaurant": {
+          "total": 261,
+          "changed": 0,
+          "longProse": 122,
+          "changedLong": 0
+        },
+        "warehouses": {
+          "total": 181,
+          "changed": 0,
+          "longProse": 89,
+          "changedLong": 0
+        },
+        "mentor": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "profession": {
+          "total": 41,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "mood": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "npc": {
+          "total": 655,
+          "changed": 122,
+          "longProse": 346,
+          "changedLong": 121
+        },
+        "relation": {
+          "total": 11,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "people": {
+          "total": 22,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "conversation": {
+          "total": 53,
+          "changed": 19,
+          "longProse": 16,
+          "changedLong": 15
+        },
+        "marek": {
+          "total": 34,
+          "changed": 0,
+          "longProse": 23,
+          "changedLong": 0
+        },
+        "social": {
+          "total": 86,
+          "changed": 0,
+          "longProse": 23,
+          "changedLong": 0
+        },
+        "romance": {
+          "total": 51,
+          "changed": 0,
+          "longProse": 26,
+          "changedLong": 0
+        },
+        "infirmary": {
+          "total": 199,
+          "changed": 0,
+          "longProse": 74,
+          "changedLong": 0
+        },
+        "housing": {
+          "total": 351,
+          "changed": 0,
+          "longProse": 77,
+          "changedLong": 0
+        },
+        "arc": {
+          "total": 114,
+          "changed": 0,
+          "longProse": 62,
+          "changedLong": 0
+        },
+        "lower": {
+          "total": 421,
+          "changed": 0,
+          "longProse": 211,
+          "changedLong": 0
+        },
+        "context": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "upper": {
+          "total": 282,
+          "changed": 0,
+          "longProse": 152,
+          "changedLong": 0
+        },
+        "scapegoat": {
+          "total": 94,
+          "changed": 0,
+          "longProse": 52,
+          "changedLong": 0
+        },
+        "assembly": {
+          "total": 495,
+          "changed": 80,
+          "longProse": 286,
+          "changedLong": 80
+        },
+        "expedition": {
+          "total": 497,
+          "changed": 0,
+          "longProse": 271,
+          "changedLong": 0
+        },
+        "relic": {
+          "total": 19,
+          "changed": 0,
+          "longProse": 14,
+          "changedLong": 0
+        },
+        "drugs": {
+          "total": 252,
+          "changed": 0,
+          "longProse": 127,
+          "changedLong": 0
+        },
+        "clandestine": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "serial": {
+          "total": 148,
+          "changed": 0,
+          "longProse": 82,
+          "changedLong": 0
+        },
+        "long": {
+          "total": 280,
+          "changed": 0,
+          "longProse": 145,
+          "changedLong": 0
+        },
+        "living": {
+          "total": 913,
+          "changed": 0,
+          "longProse": 371,
+          "changedLong": 0
+        },
+        "living246": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 10,
+          "changedLong": 0
+        },
+        "story248": {
+          "total": 84,
+          "changed": 0,
+          "longProse": 6,
+          "changedLong": 0
+        },
+        "story249": {
+          "total": 39,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "burner200": {
+          "total": 63,
+          "changed": 0,
+          "longProse": 31,
+          "changedLong": 0
+        },
+        "youth209": {
+          "total": 38,
+          "changed": 0,
+          "longProse": 13,
+          "changedLong": 0
+        },
+        "aftermath017": {
+          "total": 16,
+          "changed": 0,
+          "longProse": 16,
+          "changedLong": 0
+        },
+        "perspective018": {
+          "total": 27,
+          "changed": 0,
+          "longProse": 9,
+          "changedLong": 0
+        },
+        "discovery019": {
+          "total": 21,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "witness020": {
+          "total": 14,
+          "changed": 0,
+          "longProse": 5,
+          "changedLong": 0
+        },
+        "social021": {
+          "total": 102,
+          "changed": 0,
+          "longProse": 61,
+          "changedLong": 0
+        },
+        "public040": {
+          "total": 117,
+          "changed": 0,
+          "longProse": 50,
+          "changedLong": 0
+        },
+        "life041": {
+          "total": 45,
+          "changed": 0,
+          "longProse": 42,
+          "changedLong": 0
+        },
+        "public041": {
+          "total": 55,
+          "changed": 0,
+          "longProse": 53,
+          "changedLong": 0
+        },
+        "world042": {
+          "total": 41,
+          "changed": 0,
+          "longProse": 27,
+          "changedLong": 0
+        },
+        "world043": {
+          "total": 22,
+          "changed": 0,
+          "longProse": 22,
+          "changedLong": 0
+        }
+      }
+    },
+    "en": {
+      "translationKeys": 11269,
+      "changedKeys": 234,
+      "unchangedKeys": 11035,
+      "categories": {
+        "ui": {
+          "total": 19,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "modal": {
+          "total": 1,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "resource": {
+          "total": 3,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "story": {
+          "total": 160,
+          "changed": 0,
+          "longProse": 88,
+          "changedLong": 0
+        },
+        "creation": {
+          "total": 54,
+          "changed": 0,
+          "longProse": 24,
+          "changedLong": 0
+        },
+        "character": {
+          "total": 16,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "identity": {
+          "total": 7,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "occupation": {
+          "total": 42,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "background": {
+          "total": 28,
+          "changed": 0,
+          "longProse": 7,
+          "changedLong": 0
+        },
+        "traits": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "skills": {
+          "total": 7,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "record": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "option": {
+          "total": 63,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "skillLevel": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "skillCategory": {
+          "total": 4,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "skill": {
+          "total": 64,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "trait": {
+          "total": 56,
+          "changed": 0,
+          "longProse": 10,
+          "changedLong": 0
+        },
+        "dossier": {
+          "total": 75,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "learning": {
+          "total": 129,
+          "changed": 0,
+          "longProse": 43,
+          "changedLong": 0
+        },
+        "council": {
+          "total": 1345,
+          "changed": 0,
+          "longProse": 433,
+          "changedLong": 0
+        },
+        "barracks": {
+          "total": 413,
+          "changed": 0,
+          "longProse": 207,
+          "changedLong": 0
+        },
+        "career": {
+          "total": 37,
+          "changed": 0,
+          "longProse": 7,
+          "changedLong": 0
+        },
+        "intro": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "start": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "quarantine": {
+          "total": 14,
+          "changed": 0,
+          "longProse": 6,
+          "changedLong": 0
+        },
+        "guard": {
+          "total": 36,
+          "changed": 0,
+          "longProse": 5,
+          "changedLong": 0
+        },
+        "arrivals": {
+          "total": 12,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "neighbour": {
+          "total": 32,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "woman": {
+          "total": 12,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "shared": {
+          "total": 8,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "cover": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "admission": {
+          "total": 65,
+          "changed": 0,
+          "longProse": 26,
+          "changedLong": 0
+        },
+        "survival": {
+          "total": 111,
+          "changed": 0,
+          "longProse": 16,
+          "changedLong": 0
+        },
+        "item": {
+          "total": 87,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "careers": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "bastion": {
+          "total": 26,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "inventory": {
+          "total": 39,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "fight": {
+          "total": 81,
+          "changed": 0,
+          "longProse": 19,
+          "changedLong": 0
+        },
+        "tasks": {
+          "total": 13,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "task": {
+          "total": 24,
+          "changed": 0,
+          "longProse": 11,
+          "changedLong": 0
+        },
+        "location": {
+          "total": 13,
+          "changed": 13,
+          "longProse": 13,
+          "changedLong": 13
+        },
+        "casualWork": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "sabotage": {
+          "total": 33,
+          "changed": 0,
+          "longProse": 17,
+          "changedLong": 0
+        },
+        "economy": {
+          "total": 40,
+          "changed": 0,
+          "longProse": 8,
+          "changedLong": 0
+        },
+        "hum": {
+          "total": 15,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "everyday": {
+          "total": 44,
+          "changed": 0,
+          "longProse": 25,
+          "changedLong": 0
+        },
+        "chronicle": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 5,
+          "changedLong": 0
+        },
+        "insect": {
+          "total": 188,
+          "changed": 0,
+          "longProse": 83,
+          "changedLong": 0
+        },
+        "story243": {
+          "total": 34,
+          "changed": 0,
+          "longProse": 9,
+          "changedLong": 0
+        },
+        "story244": {
+          "total": 31,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "story247": {
+          "total": 8,
+          "changed": 0,
+          "longProse": 6,
+          "changedLong": 0
+        },
+        "rumour": {
+          "total": 240,
+          "changed": 0,
+          "longProse": 210,
+          "changedLong": 0
+        },
+        "central": {
+          "total": 388,
+          "changed": 0,
+          "longProse": 167,
+          "changedLong": 0
+        },
+        "workshops": {
+          "total": 399,
+          "changed": 0,
+          "longProse": 249,
+          "changedLong": 0
+        },
+        "mycelium": {
+          "total": 448,
+          "changed": 0,
+          "longProse": 266,
+          "changedLong": 0
+        },
+        "restaurant": {
+          "total": 261,
+          "changed": 0,
+          "longProse": 108,
+          "changedLong": 0
+        },
+        "warehouses": {
+          "total": 181,
+          "changed": 0,
+          "longProse": 85,
+          "changedLong": 0
+        },
+        "mentor": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "profession": {
+          "total": 41,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "mood": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "npc": {
+          "total": 655,
+          "changed": 122,
+          "longProse": 300,
+          "changedLong": 120
+        },
+        "relation": {
+          "total": 11,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "people": {
+          "total": 22,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "conversation": {
+          "total": 53,
+          "changed": 19,
+          "longProse": 16,
+          "changedLong": 15
+        },
+        "marek": {
+          "total": 34,
+          "changed": 0,
+          "longProse": 22,
+          "changedLong": 0
+        },
+        "social": {
+          "total": 86,
+          "changed": 0,
+          "longProse": 23,
+          "changedLong": 0
+        },
+        "romance": {
+          "total": 51,
+          "changed": 0,
+          "longProse": 19,
+          "changedLong": 0
+        },
+        "infirmary": {
+          "total": 199,
+          "changed": 0,
+          "longProse": 63,
+          "changedLong": 0
+        },
+        "housing": {
+          "total": 351,
+          "changed": 0,
+          "longProse": 69,
+          "changedLong": 0
+        },
+        "arc": {
+          "total": 114,
+          "changed": 0,
+          "longProse": 62,
+          "changedLong": 0
+        },
+        "lower": {
+          "total": 421,
+          "changed": 0,
+          "longProse": 184,
+          "changedLong": 0
+        },
+        "context": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "upper": {
+          "total": 282,
+          "changed": 0,
+          "longProse": 150,
+          "changedLong": 0
+        },
+        "scapegoat": {
+          "total": 94,
+          "changed": 0,
+          "longProse": 38,
+          "changedLong": 0
+        },
+        "assembly": {
+          "total": 495,
+          "changed": 80,
+          "longProse": 269,
+          "changedLong": 80
+        },
+        "expedition": {
+          "total": 497,
+          "changed": 0,
+          "longProse": 229,
+          "changedLong": 0
+        },
+        "relic": {
+          "total": 19,
+          "changed": 0,
+          "longProse": 11,
+          "changedLong": 0
+        },
+        "drugs": {
+          "total": 252,
+          "changed": 0,
+          "longProse": 122,
+          "changedLong": 0
+        },
+        "clandestine": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "serial": {
+          "total": 148,
+          "changed": 0,
+          "longProse": 82,
+          "changedLong": 0
+        },
+        "long": {
+          "total": 280,
+          "changed": 0,
+          "longProse": 144,
+          "changedLong": 0
+        },
+        "living": {
+          "total": 913,
+          "changed": 0,
+          "longProse": 319,
+          "changedLong": 0
+        },
+        "living246": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 8,
+          "changedLong": 0
+        },
+        "story248": {
+          "total": 84,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "story249": {
+          "total": 39,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "burner200": {
+          "total": 63,
+          "changed": 0,
+          "longProse": 13,
+          "changedLong": 0
+        },
+        "youth209": {
+          "total": 38,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "aftermath017": {
+          "total": 16,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "perspective018": {
+          "total": 27,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "discovery019": {
+          "total": 21,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "witness020": {
+          "total": 14,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "social021": {
+          "total": 102,
+          "changed": 0,
+          "longProse": 48,
+          "changedLong": 0
+        },
+        "public040": {
+          "total": 117,
+          "changed": 0,
+          "longProse": 50,
+          "changedLong": 0
+        },
+        "life041": {
+          "total": 45,
+          "changed": 0,
+          "longProse": 42,
+          "changedLong": 0
+        },
+        "public041": {
+          "total": 55,
+          "changed": 0,
+          "longProse": 51,
+          "changedLong": 0
+        },
+        "world042": {
+          "total": 41,
+          "changed": 0,
+          "longProse": 26,
+          "changedLong": 0
+        },
+        "world043": {
+          "total": 22,
+          "changed": 0,
+          "longProse": 22,
+          "changedLong": 0
+        }
+      }
+    },
+    "es": {
+      "translationKeys": 11269,
+      "changedKeys": 234,
+      "unchangedKeys": 11035,
+      "categories": {
+        "ui": {
+          "total": 19,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "modal": {
+          "total": 1,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "resource": {
+          "total": 3,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "story": {
+          "total": 160,
+          "changed": 0,
+          "longProse": 88,
+          "changedLong": 0
+        },
+        "creation": {
+          "total": 54,
+          "changed": 0,
+          "longProse": 24,
+          "changedLong": 0
+        },
+        "character": {
+          "total": 16,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "identity": {
+          "total": 7,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "occupation": {
+          "total": 42,
+          "changed": 0,
+          "longProse": 16,
+          "changedLong": 0
+        },
+        "skill": {
+          "total": 64,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "background": {
+          "total": 28,
+          "changed": 0,
+          "longProse": 9,
+          "changedLong": 0
+        },
+        "traits": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "skills": {
+          "total": 7,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "record": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "option": {
+          "total": 63,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "skillLevel": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "skillCategory": {
+          "total": 4,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "trait": {
+          "total": 56,
+          "changed": 0,
+          "longProse": 14,
+          "changedLong": 0
+        },
+        "dossier": {
+          "total": 75,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "learning": {
+          "total": 129,
+          "changed": 0,
+          "longProse": 44,
+          "changedLong": 0
+        },
+        "council": {
+          "total": 1345,
+          "changed": 0,
+          "longProse": 429,
+          "changedLong": 0
+        },
+        "barracks": {
+          "total": 413,
+          "changed": 0,
+          "longProse": 211,
+          "changedLong": 0
+        },
+        "career": {
+          "total": 37,
+          "changed": 0,
+          "longProse": 6,
+          "changedLong": 0
+        },
+        "intro": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "start": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "quarantine": {
+          "total": 14,
+          "changed": 0,
+          "longProse": 7,
+          "changedLong": 0
+        },
+        "guard": {
+          "total": 36,
+          "changed": 0,
+          "longProse": 6,
+          "changedLong": 0
+        },
+        "arrivals": {
+          "total": 12,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "neighbour": {
+          "total": 32,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "woman": {
+          "total": 12,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "shared": {
+          "total": 8,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "cover": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "admission": {
+          "total": 65,
+          "changed": 0,
+          "longProse": 27,
+          "changedLong": 0
+        },
+        "survival": {
+          "total": 111,
+          "changed": 0,
+          "longProse": 17,
+          "changedLong": 0
+        },
+        "fight": {
+          "total": 81,
+          "changed": 0,
+          "longProse": 18,
+          "changedLong": 0
+        },
+        "item": {
+          "total": 87,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "tasks": {
+          "total": 13,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "task": {
+          "total": 24,
+          "changed": 0,
+          "longProse": 10,
+          "changedLong": 0
+        },
+        "location": {
+          "total": 13,
+          "changed": 13,
+          "longProse": 13,
+          "changedLong": 13
+        },
+        "careers": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "bastion": {
+          "total": 26,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "inventory": {
+          "total": 39,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "casualWork": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "sabotage": {
+          "total": 33,
+          "changed": 0,
+          "longProse": 19,
+          "changedLong": 0
+        },
+        "economy": {
+          "total": 40,
+          "changed": 0,
+          "longProse": 8,
+          "changedLong": 0
+        },
+        "hum": {
+          "total": 15,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "everyday": {
+          "total": 44,
+          "changed": 0,
+          "longProse": 25,
+          "changedLong": 0
+        },
+        "chronicle": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 7,
+          "changedLong": 0
+        },
+        "insect": {
+          "total": 188,
+          "changed": 0,
+          "longProse": 83,
+          "changedLong": 0
+        },
+        "story243": {
+          "total": 34,
+          "changed": 0,
+          "longProse": 8,
+          "changedLong": 0
+        },
+        "story244": {
+          "total": 31,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "story247": {
+          "total": 8,
+          "changed": 0,
+          "longProse": 5,
+          "changedLong": 0
+        },
+        "rumour": {
+          "total": 240,
+          "changed": 0,
+          "longProse": 210,
+          "changedLong": 0
+        },
+        "central": {
+          "total": 388,
+          "changed": 0,
+          "longProse": 170,
+          "changedLong": 0
+        },
+        "workshops": {
+          "total": 399,
+          "changed": 0,
+          "longProse": 246,
+          "changedLong": 0
+        },
+        "mycelium": {
+          "total": 448,
+          "changed": 0,
+          "longProse": 273,
+          "changedLong": 0
+        },
+        "restaurant": {
+          "total": 261,
+          "changed": 0,
+          "longProse": 112,
+          "changedLong": 0
+        },
+        "warehouses": {
+          "total": 181,
+          "changed": 0,
+          "longProse": 87,
+          "changedLong": 0
+        },
+        "mentor": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "conversation": {
+          "total": 53,
+          "changed": 19,
+          "longProse": 15,
+          "changedLong": 14
+        },
+        "profession": {
+          "total": 41,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "mood": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "npc": {
+          "total": 655,
+          "changed": 122,
+          "longProse": 293,
+          "changedLong": 118
+        },
+        "relation": {
+          "total": 11,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "people": {
+          "total": 22,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "marek": {
+          "total": 34,
+          "changed": 0,
+          "longProse": 23,
+          "changedLong": 0
+        },
+        "social": {
+          "total": 86,
+          "changed": 0,
+          "longProse": 22,
+          "changedLong": 0
+        },
+        "romance": {
+          "total": 51,
+          "changed": 0,
+          "longProse": 22,
+          "changedLong": 0
+        },
+        "infirmary": {
+          "total": 199,
+          "changed": 0,
+          "longProse": 66,
+          "changedLong": 0
+        },
+        "housing": {
+          "total": 351,
+          "changed": 0,
+          "longProse": 82,
+          "changedLong": 0
+        },
+        "arc": {
+          "total": 114,
+          "changed": 0,
+          "longProse": 62,
+          "changedLong": 0
+        },
+        "lower": {
+          "total": 421,
+          "changed": 0,
+          "longProse": 196,
+          "changedLong": 0
+        },
+        "context": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "upper": {
+          "total": 282,
+          "changed": 0,
+          "longProse": 151,
+          "changedLong": 0
+        },
+        "scapegoat": {
+          "total": 94,
+          "changed": 0,
+          "longProse": 38,
+          "changedLong": 0
+        },
+        "assembly": {
+          "total": 495,
+          "changed": 80,
+          "longProse": 269,
+          "changedLong": 80
+        },
+        "expedition": {
+          "total": 497,
+          "changed": 0,
+          "longProse": 239,
+          "changedLong": 0
+        },
+        "relic": {
+          "total": 19,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "drugs": {
+          "total": 252,
+          "changed": 0,
+          "longProse": 121,
+          "changedLong": 0
+        },
+        "clandestine": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "serial": {
+          "total": 148,
+          "changed": 0,
+          "longProse": 81,
+          "changedLong": 0
+        },
+        "long": {
+          "total": 280,
+          "changed": 0,
+          "longProse": 144,
+          "changedLong": 0
+        },
+        "living": {
+          "total": 913,
+          "changed": 0,
+          "longProse": 310,
+          "changedLong": 0
+        },
+        "living246": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 7,
+          "changedLong": 0
+        },
+        "story248": {
+          "total": 84,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "story249": {
+          "total": 39,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "burner200": {
+          "total": 63,
+          "changed": 0,
+          "longProse": 16,
+          "changedLong": 0
+        },
+        "youth209": {
+          "total": 38,
+          "changed": 0,
+          "longProse": 5,
+          "changedLong": 0
+        },
+        "aftermath017": {
+          "total": 16,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "perspective018": {
+          "total": 27,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "discovery019": {
+          "total": 21,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "witness020": {
+          "total": 14,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "social021": {
+          "total": 102,
+          "changed": 0,
+          "longProse": 49,
+          "changedLong": 0
+        },
+        "public040": {
+          "total": 117,
+          "changed": 0,
+          "longProse": 46,
+          "changedLong": 0
+        },
+        "life041": {
+          "total": 45,
+          "changed": 0,
+          "longProse": 42,
+          "changedLong": 0
+        },
+        "public041": {
+          "total": 55,
+          "changed": 0,
+          "longProse": 52,
+          "changedLong": 0
+        },
+        "world042": {
+          "total": 41,
+          "changed": 0,
+          "longProse": 26,
+          "changedLong": 0
+        },
+        "world043": {
+          "total": 22,
+          "changed": 0,
+          "longProse": 22,
+          "changedLong": 0
+        }
+      }
+    },
+    "hu": {
+      "translationKeys": 11269,
+      "changedKeys": 234,
+      "unchangedKeys": 11035,
+      "categories": {
+        "ui": {
+          "total": 19,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "modal": {
+          "total": 1,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "resource": {
+          "total": 3,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "story": {
+          "total": 160,
+          "changed": 0,
+          "longProse": 88,
+          "changedLong": 0
+        },
+        "creation": {
+          "total": 54,
+          "changed": 0,
+          "longProse": 23,
+          "changedLong": 0
+        },
+        "character": {
+          "total": 16,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "identity": {
+          "total": 7,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "occupation": {
+          "total": 42,
+          "changed": 0,
+          "longProse": 16,
+          "changedLong": 0
+        },
+        "skill": {
+          "total": 64,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "background": {
+          "total": 28,
+          "changed": 0,
+          "longProse": 8,
+          "changedLong": 0
+        },
+        "traits": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "skills": {
+          "total": 7,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "record": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "option": {
+          "total": 63,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "skillLevel": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "skillCategory": {
+          "total": 4,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "trait": {
+          "total": 56,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "dossier": {
+          "total": 75,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "learning": {
+          "total": 129,
+          "changed": 0,
+          "longProse": 42,
+          "changedLong": 0
+        },
+        "council": {
+          "total": 1345,
+          "changed": 0,
+          "longProse": 434,
+          "changedLong": 0
+        },
+        "barracks": {
+          "total": 413,
+          "changed": 0,
+          "longProse": 202,
+          "changedLong": 0
+        },
+        "career": {
+          "total": 37,
+          "changed": 0,
+          "longProse": 5,
+          "changedLong": 0
+        },
+        "intro": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "start": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "quarantine": {
+          "total": 14,
+          "changed": 0,
+          "longProse": 6,
+          "changedLong": 0
+        },
+        "guard": {
+          "total": 36,
+          "changed": 0,
+          "longProse": 5,
+          "changedLong": 0
+        },
+        "arrivals": {
+          "total": 12,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "neighbour": {
+          "total": 32,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "woman": {
+          "total": 12,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "shared": {
+          "total": 8,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "cover": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "admission": {
+          "total": 65,
+          "changed": 0,
+          "longProse": 25,
+          "changedLong": 0
+        },
+        "survival": {
+          "total": 111,
+          "changed": 0,
+          "longProse": 14,
+          "changedLong": 0
+        },
+        "fight": {
+          "total": 81,
+          "changed": 0,
+          "longProse": 18,
+          "changedLong": 0
+        },
+        "item": {
+          "total": 87,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "tasks": {
+          "total": 13,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "task": {
+          "total": 24,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "location": {
+          "total": 13,
+          "changed": 13,
+          "longProse": 13,
+          "changedLong": 13
+        },
+        "careers": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "bastion": {
+          "total": 26,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "inventory": {
+          "total": 39,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "casualWork": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "sabotage": {
+          "total": 33,
+          "changed": 0,
+          "longProse": 17,
+          "changedLong": 0
+        },
+        "economy": {
+          "total": 40,
+          "changed": 0,
+          "longProse": 8,
+          "changedLong": 0
+        },
+        "hum": {
+          "total": 15,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "everyday": {
+          "total": 44,
+          "changed": 0,
+          "longProse": 25,
+          "changedLong": 0
+        },
+        "chronicle": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 8,
+          "changedLong": 0
+        },
+        "insect": {
+          "total": 188,
+          "changed": 0,
+          "longProse": 84,
+          "changedLong": 0
+        },
+        "story243": {
+          "total": 34,
+          "changed": 0,
+          "longProse": 11,
+          "changedLong": 0
+        },
+        "story244": {
+          "total": 31,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "story247": {
+          "total": 8,
+          "changed": 0,
+          "longProse": 5,
+          "changedLong": 0
+        },
+        "rumour": {
+          "total": 240,
+          "changed": 0,
+          "longProse": 209,
+          "changedLong": 0
+        },
+        "central": {
+          "total": 388,
+          "changed": 0,
+          "longProse": 163,
+          "changedLong": 0
+        },
+        "workshops": {
+          "total": 399,
+          "changed": 0,
+          "longProse": 241,
+          "changedLong": 0
+        },
+        "mycelium": {
+          "total": 448,
+          "changed": 0,
+          "longProse": 268,
+          "changedLong": 0
+        },
+        "restaurant": {
+          "total": 261,
+          "changed": 0,
+          "longProse": 106,
+          "changedLong": 0
+        },
+        "warehouses": {
+          "total": 181,
+          "changed": 0,
+          "longProse": 83,
+          "changedLong": 0
+        },
+        "mentor": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 2,
+          "changedLong": 0
+        },
+        "conversation": {
+          "total": 53,
+          "changed": 19,
+          "longProse": 14,
+          "changedLong": 13
+        },
+        "profession": {
+          "total": 41,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "mood": {
+          "total": 23,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "npc": {
+          "total": 655,
+          "changed": 122,
+          "longProse": 294,
+          "changedLong": 119
+        },
+        "relation": {
+          "total": 11,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "people": {
+          "total": 22,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "marek": {
+          "total": 34,
+          "changed": 0,
+          "longProse": 23,
+          "changedLong": 0
+        },
+        "social": {
+          "total": 86,
+          "changed": 0,
+          "longProse": 23,
+          "changedLong": 0
+        },
+        "romance": {
+          "total": 51,
+          "changed": 0,
+          "longProse": 21,
+          "changedLong": 0
+        },
+        "infirmary": {
+          "total": 199,
+          "changed": 0,
+          "longProse": 63,
+          "changedLong": 0
+        },
+        "housing": {
+          "total": 351,
+          "changed": 0,
+          "longProse": 71,
+          "changedLong": 0
+        },
+        "arc": {
+          "total": 114,
+          "changed": 0,
+          "longProse": 62,
+          "changedLong": 0
+        },
+        "lower": {
+          "total": 421,
+          "changed": 0,
+          "longProse": 189,
+          "changedLong": 0
+        },
+        "context": {
+          "total": 2,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "upper": {
+          "total": 282,
+          "changed": 0,
+          "longProse": 149,
+          "changedLong": 0
+        },
+        "scapegoat": {
+          "total": 94,
+          "changed": 0,
+          "longProse": 36,
+          "changedLong": 0
+        },
+        "assembly": {
+          "total": 495,
+          "changed": 80,
+          "longProse": 263,
+          "changedLong": 80
+        },
+        "expedition": {
+          "total": 497,
+          "changed": 0,
+          "longProse": 234,
+          "changedLong": 0
+        },
+        "relic": {
+          "total": 19,
+          "changed": 0,
+          "longProse": 12,
+          "changedLong": 0
+        },
+        "drugs": {
+          "total": 252,
+          "changed": 0,
+          "longProse": 118,
+          "changedLong": 0
+        },
+        "clandestine": {
+          "total": 6,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "serial": {
+          "total": 148,
+          "changed": 0,
+          "longProse": 82,
+          "changedLong": 0
+        },
+        "long": {
+          "total": 280,
+          "changed": 0,
+          "longProse": 142,
+          "changedLong": 0
+        },
+        "living": {
+          "total": 913,
+          "changed": 0,
+          "longProse": 314,
+          "changedLong": 0
+        },
+        "living246": {
+          "total": 20,
+          "changed": 0,
+          "longProse": 9,
+          "changedLong": 0
+        },
+        "story248": {
+          "total": 84,
+          "changed": 0,
+          "longProse": 3,
+          "changedLong": 0
+        },
+        "story249": {
+          "total": 39,
+          "changed": 0,
+          "longProse": 0,
+          "changedLong": 0
+        },
+        "burner200": {
+          "total": 63,
+          "changed": 0,
+          "longProse": 18,
+          "changedLong": 0
+        },
+        "youth209": {
+          "total": 38,
+          "changed": 0,
+          "longProse": 6,
+          "changedLong": 0
+        },
+        "aftermath017": {
+          "total": 16,
+          "changed": 0,
+          "longProse": 10,
+          "changedLong": 0
+        },
+        "perspective018": {
+          "total": 27,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "discovery019": {
+          "total": 21,
+          "changed": 0,
+          "longProse": 1,
+          "changedLong": 0
+        },
+        "witness020": {
+          "total": 14,
+          "changed": 0,
+          "longProse": 4,
+          "changedLong": 0
+        },
+        "social021": {
+          "total": 102,
+          "changed": 0,
+          "longProse": 53,
+          "changedLong": 0
+        },
+        "public040": {
+          "total": 117,
+          "changed": 0,
+          "longProse": 38,
+          "changedLong": 0
+        },
+        "life041": {
+          "total": 45,
+          "changed": 0,
+          "longProse": 42,
+          "changedLong": 0
+        },
+        "public041": {
+          "total": 55,
+          "changed": 0,
+          "longProse": 49,
+          "changedLong": 0
+        },
+        "world042": {
+          "total": 41,
+          "changed": 0,
+          "longProse": 25,
+          "changedLong": 0
+        },
+        "world043": {
+          "total": 22,
+          "changed": 0,
+          "longProse": 22,
+          "changedLong": 0
+        }
+      }
+    }
+  },
+  "baselineMechanicalSocialPerLanguage": 1300,
+  "claims": {
+    "allRuntimeKeysInventoried": true,
+    "allKeysIndividuallyRewritten": false,
+    "nativeProofreading": false,
+    "personalityScope": [
+      "NPC.dialogueLine",
+      "SocialActions.line"
+    ]
+  },
+  "interpolationMismatches": 0,
+  "removedTranslationKeys": 0
+}

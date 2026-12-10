@@ -1,0 +1,1 @@
+Base officielle pour la prochaine reprise : v0.2.153. Repartir UNIQUEMENT de l’archive source intégrale v0.2.153 ; ne pas restaurer d’anciennes variantes. Les événements non inclus dans cette passe conservent le texte v0.2.152. Référence : reference/editorial/v0.2.153/README.md.

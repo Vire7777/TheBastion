@@ -1,0 +1,179 @@
+{
+  "council.investigator.advanced.borrowedMedicine.answer.medic.count": {
+    "fr": "« Trois doses. J'ai recompté. Vous pouvez compter aussi, ça ne les fera pas revenir. »"
+  },
+  "council.investigator.advanced.borrowedMedicine.answer.patient.debt": {
+    "fr": "« On m'a dit que je pouvais travailler. Et que j'avais déjà trop de dettes pour les médicaments rares. » Les mains restent serrées entre les genoux. « Les dettes, ça, ils les ont bien regardées. »"
+  },
+  "council.investigator.advanced.borrowedMedicine.answer.patient.treatment": {
+    "fr": "« Cette nuit-là, oui. On m'en a apporté, sans passer par le bureau. » La voix baisse. « Il fallait que je les refuse ? »"
+  },
+  "council.investigator.advanced.falseRationSeal.answer.clerk.seals": {
+    "fr": "« Nous sommes quelques-uns à y toucher. Moi compris, oui. Je n'allais pas vous dire le contraire avec mon nom dans le registre. »"
+  },
+  "council.investigator.advanced.falseRationSeal.answer.vendor.chits": {
+    "fr": "« Un par-ci, un par-là. Pas des liasses. Vous avez déjà vu un trafic qui tourne avec si peu ? Moi, non. »"
+  },
+  "council.investigator.advanced.falseRationSeal.answer.sibling.hunger": {
+    "fr": "« Depuis que je n'ai plus de travail. Je sautais des repas. Plusieurs jours comme ça. » Un haussement d'épaules, presque honteux. « On finit par ne plus bien compter. »"
+  },
+  "council.investigator.advanced.voilardHunt.answer.reporter.missing": {
+    "fr": "« {victim} n'a pas fait son rapport en rentrant de la chasse. Puis son service a commencé sans lui. Une chose, je peux comprendre. Les deux, ça m'a inquiété. »"
+  },
+  "council.investigator.advanced.voilardHunt.answer.reporter.relations": {
+    "fr": "« Les pièges, les parts de viande... ils trouvaient toujours quelque chose. Ça durait depuis des semaines. Et il y avait de vieilles histoires entre eux, pas seulement la chasse. »"
+  },
+  "council.investigator.advanced.voilardHunt.answer.huntingPartner.hunt": {
+    "fr": "{huntingPartner} cesse de contourner la question. « Oui, on s'est battus. On s'engueulait et on en est venus aux mains. Voilà. Vous le savez. »"
+  },
+  "council.investigator.advanced.voilardHunt.answer.huntingPartner.lastSeen": {
+    "fr": "« {victim} tenait debout quand je suis parti. Des bleus, oui. Furieux, aussi. Mais vivant. Ne notez pas juste la moitié de ce que je dis. »"
+  },
+  "council.investigator.advanced.voilardHunt.answer.huntingPartnerSpouse.mood": {
+    "fr": "« Il n'était pas comme d'habitude. Il s'est lavé, puis encore une fois. Et dès qu'on disait {victimPartner}, il s'énervait. » Un silence. « C'est ça qui m'est resté. Les deux lavages. »"
+  },
+  "council.investigator.advanced.voilardHunt.answer.victimPartner.return": {
+    "fr": "« Il est rentré. Je vous le dis, il est rentré. La bouche en sang, furieux. » Elle vous regarde jusqu'à ce que vous releviez la tête de vos notes."
+  },
+  "council.investigator.advanced.voilardHunt.answer.victimPartner.leftAgain": {
+    "fr": "« Un outil. Pour les pièges. Il l'avait oublié, alors il est reparti le chercher. » Elle reprend exactement la même explication quand vous insistez."
+  },
+  "council.investigator.advanced.voilardHunt.answer.victimPartner.bruises": {
+    "fr": "Elle finit par parler de {victim}. « Ce n'est pas la première fois. Ça faisait des mois. » Elle tire sa manche sur une marque, puis renonce à la cacher."
+  },
+  "council.investigator.advanced.voilardHunt.answer.victimPartner.truth": {
+    "fr": "« {victim} m'a encore frappée. J'avais cet outil dans la main... je l'ai repoussé. Il est tombé contre le bord du poêle. » Elle s'arrête pour respirer. « Il ne respirait plus, lui. Je ne savais pas quoi faire. Je ne savais plus. »"
+  },
+  "council.investigator.advanced.burnerLedger.answer.adviser.decisions": {
+    "fr": "{adviser} énumère les votes : tribut, patrouilles, concessions du Bastion. « Parfois, ça a évité qu'ils frappent. Je crois. » La voix se brise sur la suite. « D'autres fois, on leur a livré des gens. Je ne vais pas prétendre que c'était la même chose. »"
+  },
+  "council.investigator.advanced.spoiledPaste.answer.keeper.delivery": {
+    "fr": "« Sec, fermé, scellé. Voilà comment le lot est arrivé. Après la remise, je ne l'ai pas rouvert. »"
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.guard.desk": {
+    "fr": "« Le coursier attendait avec ses formulaires vierges. Moi, j'avais une altercation sur les bras. Je ne pouvais pas regarder le bureau et séparer les gens en même temps. »"
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.guard.entry": {
+    "fr": "« {clerk} avait déjà regardé le document et laissé passer. Avant mon contrôle. Ce n'est pas moi qui ai donné le premier accord. »"
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.courier.forms": {
+    "fr": "« Un paquet ficelé, remis à {clerk}, puis je suis parti. Les formulaires étaient vierges. Vierges : rien d'écrit dessus. »"
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.courier.seal": {
+    "fr": "« Non. Ni le sceau, ni la clé du tiroir. Je n'ai pas non plus accès aux numéros de série. Vous voulez que je vous le redise dans un autre ordre ? »"
+  },
+  "council.investigator.advanced.forgedWorkPass.answer.clerk.courier": {
+    "fr": "« Le coursier. Il aura copié un formulaire. » {clerk} a déjà son explication alors que vous n'avez pas encore posé vos preuves sur la table."
+  },
+  "council.investigator.advanced.silentAlarm.answer.runner.warning": {
+    "fr": "« Pas de Ronde active. Pas de Crocheuse non plus, près de la porte. Ça, je l'aurais signalé. Avant l'alarme comme après, rien vu. »"
+  },
+  "council.investigator.advanced.blackenedKnife.answer.blacksmith.knife": {
+    "fr": "« Il manquait déjà au râtelier. Depuis plusieurs jours. Je ne vous parle pas de ce matin. »"
+  },
+  "council.investigator.advanced.blackenedKnife.answer.blacksmith.argument": {
+    "fr": "« Une petite dette entre nous. Des insultes, oui. Pas des menaces de mort. On peut s'envoyer promener sans vouloir s'égorger. »"
+  },
+  "council.investigator.advanced.emptyCrate.answer.porter.handover": {
+    "fr": "« Je l'ai laissée dans la voie de transfert de l'entrepôt. Encore scellée. J'ai signé, puis rendu le chariot. C'est là que mon travail s'arrêtait. »"
+  },
+  "council.investigator.advanced.emptyCrate.answer.porter.cart": {
+    "fr": "« À l'heure où vous dites qu'elle est sortie, le chariot était déjà rangé. Regardez les heures. Je n'en ai pas deux. »"
+  },
+  "council.investigator.advanced.emptyCrate.answer.guard.gate": {
+    "fr": "« Une caisse de cette taille ? Non. Rien de pareil n'est passé. Vous pouvez me reposer la question, ça ne changera pas ma réponse. »"
+  },
+  "council.investigator.advanced.tributeReserve.answer.guard.nights": {
+    "fr": "« Des petits chariots, couverts. Ça montait vers le quartier supérieur les nuits de tribut. Pas le grand défilé, non. Justement. »"
+  },
+  "council.investigator.advanced.tributeReserve.answer.scavenger.buyers": {
+    "fr": "« Des acheteurs ? Aucun. Pas une rumeur de revente, pas de marchandise du tribut au marché noir. J'ai beau chercher, je ne vois pas de commerce là-dedans. »"
+  },
+  "council.investigator.advanced.sweetSleep.answer.preacher.sermon": {
+    "fr": "« Je parlais des rations qu'on réserve aux privilégiés. Des décisions du Conseil qu'on nous cache. Oui, les gens étaient tendus. Vous pensez qu'ils avaient besoin de moi pour avoir faim ? »"
+  },
+  "council.investigator.advanced.sweetSleep.answer.server.water": {
+    "fr": "« Une seule cruche mise à part. Couverte, pour une table du Conseil. Les autres, on les servait normalement. »"
+  },
+  "council.investigator.advanced.closedWard.answer.partner.symptoms": {
+    "fr": "« Le soir, c'était supportable. Enfin... on le croyait. Dans la nuit, ça s'est aggravé d'un coup. Ce n'était plus du tout la même chose. »"
+  },
+  "council.investigator.advanced.upperServantTheft.answer.owner.relic": {
+    "fr": "« Des mois de salaire. Voilà ce que vaut cette relique. Et le domestique pouvait entrer. » Le propriétaire attend, manifestement persuadé de vous avoir déjà tout expliqué."
+  },
+  "council.investigator.advanced.upperServantTheft.answer.servant.shift": {
+    "fr": "« Deux fois dans la pièce, pour le travail. Après : les cuisines, les escaliers, les livraisons. Vous voulez les trajets dans l'ordre ? Je peux essayer. »"
+  },
+  "council.investigator.advanced.upperServantTheft.answer.recipient.relic": {
+    "fr": "« De quoi vivre, pas des objets précieux. Et on ne nous a jamais demandé de vendre quoi que ce soit. » La réponse est nette, presque impatiente."
+  },
+  "council.investigator.advanced.upperServantTheft.answer.relative.money": {
+    "fr": "« Une dette privée, oui. Sous contrôle. Aucun rapport avec la relique. » La réponse vient vite ; l'explication de ce fameux contrôle, beaucoup moins."
+  },
+  "npc.lived.memory.gift": {
+    "fr": "« Ce jour-là, vous avez été correct avec moi. Je ne vous l'ai peut-être pas dit sur le moment. Alors voilà : merci. »",
+    "en": "\"You were decent to me that day. I may not have said much at the time. So, thanks.\"",
+    "es": "«Aquel día te portaste bien conmigo. Puede que entonces no dijera gran cosa. Así que... gracias.»",
+    "hu": "„Azon a napon rendes volt velem. Lehet, hogy akkor nem mondtam. Szóval: köszönöm.”"
+  },
+  "npc.lived.memory.gift.alt1": {
+    "fr": "« Ce jour-là, votre geste m'a surpris. Je cherche toujours ce que vous attendiez en retour. Rien ? Vous voyez, j'ai du mal avec cette réponse. »",
+    "en": "\"What you did that day surprised me. I'm still trying to work out what you wanted in return. Nothing? That's the answer I find difficult.\"",
+    "es": "«Lo que hiciste aquel día me sorprendió. Sigo pensando qué esperabas a cambio. ¿Nada? Esa respuesta es la que me cuesta creer.»",
+    "hu": "„Meglepett, amit azon a napon tett. Még mindig azon gondolkodom, mit várt cserébe. Semmit? Na, ezt nehéz elhinnem.”"
+  },
+  "npc.lived.memory.insult": {
+    "fr": "« Vous m'avez [[speaker|humilié|humiliée]] ce jour-là. Et maintenant, on parle de quoi ? Du repas ? Je sais pas faire comme si de rien n'était. »",
+    "en": "\"You humiliated me that day. What are we supposed to talk about now? Lunch? I can't just pretend it didn't happen.\"",
+    "es": "«Me humillaste aquel día. ¿Y ahora de qué hablamos? ¿De la comida? No sé fingir que no pasó nada.»",
+    "hu": "„Azon a napon megalázott. Most miről beszélgessünk? Az ebédről? Nem tudok úgy tenni, mintha semmi sem történt volna.”"
+  },
+  "npc.lived.memory.insult.alt1": {
+    "fr": "« Ce jour-là, j'ai très bien entendu. Vous pouvez me dire que ce n'était pas ce que vous vouliez dire. C'est quand même ce que vous avez dit. »",
+    "en": "\"I heard you perfectly well that day. You can tell me you didn't mean it. You still said it.\"",
+    "es": "«Aquel día te oí perfectamente. Puedes decir que no era tu intención. Lo dijiste de todas formas.»",
+    "hu": "„Azon a napon nagyon is hallottam. Mondhatja, hogy nem úgy gondolta. Attól még kimondta.”"
+  },
+  "npc.lived.memory.threat": {
+    "fr": "« Depuis que vous m'avez [[speaker|menacé|menacée]], ce jour-là, je regarde les sorties avant de vous répondre. Oui, encore maintenant. Vous trouvez ça ridicule ? »",
+    "en": "\"Ever since you threatened me that day, I check the exits before I answer you. Yes, even now. Does that seem ridiculous to you?\"",
+    "es": "«Desde que me amenazaste aquel día, miro las salidas antes de contestarte. Sí, ahora también. ¿Te parece ridículo?»",
+    "hu": "„Azon a napon megfenyegetett. Azóta megnézem, hol a kijárat, mielőtt válaszolok. Igen, most is. Nevetségesnek találja?”"
+  },
+  "npc.lived.memory.defiance": {
+    "fr": "« Ce jour-là, je vous ai vu tenir tête. Franchement, je pensais que vous alliez céder. C'était du courage, ou vous étiez juste trop en colère ? »",
+    "en": "\"I saw you stand your ground that day. Honestly, I thought you'd give in. Was that courage, or were you just too angry?\"",
+    "es": "«Aquel día vi que no cedías. Sinceramente, pensaba que ibas a hacerlo. ¿Fue valor o tenías demasiada rabia?»",
+    "hu": "„Azon a napon láttam, hogy nem hátrált meg. Őszintén? Azt hittem, engedni fog. Bátorság volt, vagy csak nagyon feldühödött?”"
+  },
+  "npc.lived.memory.betrayal": {
+    "fr": "« Je repense ce jour-là. Vous, vous êtes peut-être passé à autre chose. Moi, pas encore. »",
+    "en": "\"I keep thinking about that day. You may have moved on. I haven't.\"",
+    "es": "«Sigo pensando en aquel día. Puede que tú ya lo hayas dejado atrás. Yo todavía no.»",
+    "hu": "„Még mindig eszembe jut azt a napot. Maga talán már túllépett rajta. Én még nem.”"
+  },
+  "story249.bio.episode.0": {
+    "fr": "« {detail} Je n'avais pas prévu de vous raconter ça. »",
+    "en": "“{detail} I wasn't planning to tell you that.”",
+    "es": "«{detail} No pensaba contarte esto.»",
+    "hu": "„{detail} Nem akartam erről beszélni.”"
+  },
+  "upper.story.wall.result.silenceDemanded": {
+    "es": "{owner} cuenta dos veces los {amount} fichas antes de dártelos. Nadie menciona reparar la pared. «De esto no se vuelve a hablar.»"
+  },
+  "upper.story.room.letters.lead": {
+    "es": "Detrás de un cajón encuentras cartas dobladas: presiones y luego amenazas desde los Barrios Altos para echar a los antiguos inquilinos. {landlord} vuelve al precio. «{rent} fichas por semana. ¿Buscas una casa o problemas?»"
+  },
+  "upper.story.room.result.rented": {
+    "es": "Pagas los primeros {rent} fichas. La llave gira sin atascarse; la puerta cierra. Por ese precio, lo compruebas otra vez."
+  },
+  "upper.story.room.return.result.lettersSold": {
+    "es": "Las cartas cambian de manos por {amount} fichas. Quien las compra revisa cada hoja antes de guardarlas. Ya no podrás devolver al antiguo inquilino las copias que vino a buscar."
+  },
+  "upper.story.notable.result.compensated": {
+    "es": "La familia paga los doce fichas. La víctima los acepta sin decir que la paliza no fue nada. Ambos bandos se quejan de la cantidad, pero nadie retira el dinero."
+  },
+  "drugs.event.drug_lower_bar_handoff.scene": {
+    "es": "Apartados del ruido del bar del Barrio Bajo, unos fichas se deslizan bajo dos dedos. {name} pasa un frasco tapado bajo la mesa sin mirar a quien lo compra. Bebe, hace ademán de irse y se queda unos segundos más, con los ojos entrecerrados."
+  }
+}

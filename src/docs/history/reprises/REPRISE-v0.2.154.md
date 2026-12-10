@@ -1,0 +1,1 @@
+Base officielle de reprise : SOUPIR: The Bastion v0.2.154. Repartir exclusivement de cette archive source intégrale. Passe ciblée des voix de la pègre et du Conseil ; 113 clés / 452 localisations ; les autres textes demeurent ceux de v0.2.153. Détails et vérifications : src/reference/editorial/v0.2.154/README.md.

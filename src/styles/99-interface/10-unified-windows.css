@@ -1,0 +1,69 @@
+/* v0.3.76: one shell for the main dossiers. Do not resize when the
+   selected tab, inventory contents or local population changes. */
+.soupir-modal-backdrop:has(> :is(.inventory-modal,.record-modal,.pilot-journal-modal,.pilot-roster-modal,.work-modal)) {
+    width:100vw;right:auto;
+}
+.soupir-modal:is(.inventory-modal,.record-modal,.pilot-journal-modal,.pilot-roster-modal,.work-modal) {
+    width:min(1280px,100%);height:min(820px,90vh);height:min(820px,90dvh);
+    max-height:calc(100vh - 2.5rem);max-height:calc(100dvh - 2.5rem);
+    box-sizing:border-box;
+}
+.soupir-modal:is(.inventory-modal,.record-modal,.pilot-journal-modal,.pilot-roster-modal,.work-modal) > .soupir-modal-content {
+    flex:1 1 auto;min-height:0;min-width:0;scrollbar-gutter:stable;
+    scrollbar-color:#806349 #191918;
+}
+/* The bag's natural minimum height is still set by the equipment and health.
+   Free space stretches that column and the possessions together, not the
+   outer dialog. Short viewports may scroll without losing the bottom action. */
+@media (min-width:1001px) {
+    .inventory-modal > .pilot-inventory {grid-template-rows:auto minmax(min-content,1fr);align-content:start;}
+    .inventory-modal > .pilot-inventory > .pilot-inventory-side {align-self:stretch;grid-template-rows:auto minmax(min-content,1fr);}
+    .inventory-modal > .pilot-inventory:has(.pilot-pending) {grid-template-rows:auto minmax(min-content,1fr) auto;}
+}
+@media (max-width:700px) {
+    .soupir-modal:is(.inventory-modal,.record-modal,.pilot-journal-modal,.pilot-roster-modal,.work-modal) {
+        height:calc(100vh - 1.1rem);height:calc(100dvh - 1.1rem);
+        max-height:calc(100vh - 1.1rem);max-height:calc(100dvh - 1.1rem);
+    }
+}
+/* Lists opened from public boards, using the existing modal lifecycle. */
+.soupir-modal.public-list-modal-376 {width:min(780px,100%);}
+.public-list-376 {display:grid;gap:.45rem;min-width:0;}
+.public-list-row-376 {box-sizing:border-box;min-width:0;margin:0;padding:.75rem .9rem;background:linear-gradient(145deg,#20201e,#171817);border:1px solid #62503e;border-radius:4px;color:#e5d6c5;line-height:1.55;overflow-wrap:anywhere;}
+.public-list-row-376 > p {margin:0 0 .45rem;}
+.public-list-row-376 > p:last-child {margin:0;}
+.public-list-row-376 .central-action {margin-top:.25rem;}
+
+/* The map keeps its exact existing frame ratio and hotspot coordinates.
+   Navigation cards use the same copper icons as the district pages. */
+body.bastion-map-page #passages {width:100%;max-width:1120px;}
+body.bastion-map-page .bastion-map-screen {box-sizing:border-box;width:100%;max-width:1180px;margin:0 auto;padding:0 .6rem 1rem;}
+.bastion-map-header {padding:.6rem 0 .85rem;margin:0 0 .85rem;text-align:left;border-bottom:1px solid #8a6748;}
+.bastion-map-header h1 {display:flex;align-items:center;gap:.8rem;color:var(--refit-heading);font-size:clamp(1.45rem,2.4vw,2.5rem);line-height:1.25;}
+.bastion-map-header h1::before {content:"";display:block;flex:0 0 2.9rem;height:2.9rem;box-sizing:border-box;background:var(--refit-map) center/1.9rem no-repeat,linear-gradient(145deg,#30251d,#171614);border:1px solid var(--refit-border);border-radius:5px;}
+.bastion-map-header p {color:#e0dcd5;}
+.bastion-map-frame {min-height:0;box-shadow:0 12px 30px #0007;border-radius:5px;}
+.bastion-map-image {position:absolute;inset:0;box-sizing:border-box;border-color:var(--refit-border);border-radius:5px;}
+.bastion-map-legend {color:#d8b28a;margin:.75rem auto;}
+.bastion-map-text-navigation {width:100%;margin:1rem auto 0;padding:1rem;background:var(--refit-panel);border:1px solid var(--refit-border);border-radius:5px;}
+.bastion-map-text-navigation h2 {display:flex;align-items:center;gap:.6rem;color:var(--refit-heading);font-size:clamp(1.05rem,1.6vw,1.45rem);text-align:left;}
+.bastion-map-text-navigation h2::before {content:"";display:block;width:1.8rem;height:1.8rem;flex:none;background:var(--refit-compass) center/contain no-repeat;}
+.bastion-map-text-navigation > p {color:#d8cbbd;text-align:left;margin:.45rem 0 .9rem;}
+.bastion-map-text-navigation-grid {grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;align-items:stretch;}
+button.bastion-map-text-button {display:flex;align-items:center;gap:.7rem;min-width:0;min-height:4.15rem;box-sizing:border-box;text-align:left;text-transform:none;letter-spacing:0;font:inherit;font-size:.94rem;line-height:1.35;color:#e7bb8d;padding:.5rem .65rem;background:linear-gradient(130deg,#34291e,#201b16 68%,#1c1916);border:1px solid #916741;border-radius:4px;box-shadow:inset 0 1px 0 #e6b27812;white-space:normal;overflow-wrap:anywhere;}
+.map-route-marker-376 {display:grid;position:relative;place-items:center;flex:0 0 2.55rem;height:2.55rem;background:var(--refit-icon,var(--refit-compass)) center/1.75rem no-repeat,#191613;border:1px solid #6c523b;border-radius:4px;}
+.map-route-number-376 {position:absolute;right:-.2rem;bottom:-.2rem;min-width:1.05rem;padding:0 .12rem;text-align:center;font-size:.66rem;line-height:1.15rem;color:#e9c7a2;background:#272019;border:1px solid #8a6748;border-radius:50%;}
+.map-route-details-376 {display:grid;gap:.25rem;min-width:0;flex:1;}
+.map-route-details-376 > strong {color:inherit;font-weight:600;}
+.map-route-details-376 > small {font-size:.77rem;color:#d0b59b;line-height:1.25;}
+button.bastion-map-text-button:hover:not(:disabled),button.bastion-map-text-button:focus-visible:not(:disabled) {background:linear-gradient(130deg,#63482c,#32261d);color:#fff0d9;border-color:#d6a26b;}
+button.bastion-map-text-button:focus-visible {outline:2px solid #e3b27e;outline-offset:2px;}
+button.bastion-map-text-button.is-current {background:#292822;color:#e5d6bf;border-color:#b99a62;opacity:1;}
+button.bastion-map-text-button.is-current .map-route-details-376 > small {color:#dec18b;}
+@media (max-width:1100px) {.bastion-map-text-navigation-grid {grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:640px) {
+    body.bastion-map-page .bastion-map-screen {padding:0 0 .5rem;}
+    .bastion-map-text-navigation {padding:.7rem;}
+    .bastion-map-text-navigation-grid {grid-template-columns:minmax(0,1fr);}
+    .bastion-map-header h1 {gap:.55rem;}
+}

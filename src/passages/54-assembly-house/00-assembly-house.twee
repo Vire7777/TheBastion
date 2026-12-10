@@ -1,0 +1,35 @@
+:: BastionAssemblyHouse [nobr]
+<<run setup.AssemblyHouse.prepareVisit()>>
+<<set _assemblyDescription = setup.AssemblyHouse.currentDescription()>>
+<section class="district-shell bastion-location-screen assembly-house-screen">
+    <h1><<i18n "bastion.map.location.12">></h1>
+    <div class="district-intro story-text-block assembly-house-introduction">
+        <<textlines _assemblyDescription>>
+    </div>
+    <<assemblyhousepanel>>
+</section>
+
+:: AssemblyCircleHall [nobr]
+<<goto "BastionAssemblyHouse">>
+
+:: AssemblyAshHall [nobr]
+<<goto "BastionAssemblyHouse">>
+
+:: AssemblyHumHall [nobr]
+<<goto "BastionAssemblyHouse">>
+
+:: AssemblyFlameHall [nobr]
+<<goto "BastionAssemblyHouse">>
+
+:: AssemblyRootCell [nobr]
+<<run setup.World.arrive(12)>>
+<section class="district-shell bastion-location-screen assembly-cell-screen">
+    <h1><<i18n "assembly.cell.title">></h1>
+    <div class="district-intro story-text-block assembly-cell-introduction">
+        <div><<i18n "assembly.cell.description.1">></div>
+        <div><<i18n "assembly.cell.description.2">></div>
+        <<if !setup.AssemblyHouse.cellMeetingOpen()>><div><<i18n "assembly.cell.description.closed">></div><</if>>
+    </div>
+    <<assemblycellpanel>>
+    <div class="passage-actions"><<i18nlink "assembly.cell.return" "BastionAssemblyHouse">></div>
+</section>

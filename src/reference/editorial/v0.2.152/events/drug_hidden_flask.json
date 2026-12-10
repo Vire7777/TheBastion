@@ -1,0 +1,123 @@
+{
+  "sequence": 26,
+  "id": "drug_hidden_flask",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.event.drug_hidden_flask.result.full",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_hidden_flask.result.leave",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_hidden_flask.result.taken",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_hidden_flask.result.turnedIn",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_hidden_flask.scene",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 3,
+  "localized_changes": 12,
+  "notes": "Cinq clés narratives relues en quatre langues, choix et attribution de qualité vérifiés. Inventaire plein et remise à l’autorité conservés. L’ouverture garde les détails observables, la prise et le départ restent des gestes concrets sans récit promis ni avertissement sur un futur retour. Qualité conservée ; tournure hongroise sans article fixe devant utcai/felütött. Aucun effet ajouté.",
+  "entries": {
+    "drugs.event.drug_hidden_flask.scene": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Quelque chose accroche la lumière derrière un tuyau : une petite fiole bouchée, enroulée dans un chiffon sale. Le liquide est pâle et trouble. Pas de nom, pas de marque, et personne en vue pour la réclamer. Ici, ça ne veut pas dire qu'elle n'est à personne.",
+        "after": "Quelque chose accroche la lumière derrière un tuyau : une petite fiole bouchée, enroulée dans un chiffon sale. Le liquide est pâle et trouble. Pas de nom, pas de marque, et personne en vue pour la réclamer."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Something catches the light behind a pipe: a small stoppered flask wrapped in a dirty rag. The liquid is pale and cloudy. No name, no mark, and nobody in sight to claim it. Around here, that doesn't mean it belongs to no one.",
+        "after": "Something catches the light behind a pipe: a small stoppered flask wrapped in a dirty rag. The liquid is pale and cloudy. No name, no mark, and nobody in sight to claim it."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Algo refleja la luz detrás de una tubería: un frasquito con tapón, envuelto en un trapo sucio. El líquido es pálido y turbio. Ni nombre, ni marca, ni nadie a la vista para reclamarlo. Aquí, eso no significa que no sea de nadie.",
+        "after": "Algo refleja la luz detrás de una tubería: un frasquito con tapón, envuelto en un trapo sucio. El líquido es pálido y turbio. Ni nombre, ni marca, ni nadie a la vista para reclamarlo."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Valami megcsillan egy cső mögött: egy kis bedugaszolt üveg, piszkos rongyba tekerve. A folyadék halvány és zavaros. Se név, se jel, és senki a közelben, aki magáénak mondaná. Errefelé ez nem jelenti azt, hogy senkié.",
+        "after": "Valami megcsillan egy cső mögött: egy kis bedugaszolt üveg, piszkos rongyba tekerve. A folyadék halvány és zavaros. Se név, se jel, és senki a közelben, aki magáénak mondaná."
+      }
+    },
+    "drugs.event.drug_hidden_flask.result.taken": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous empochez l'eau de mycélium {quality}. Quelqu'un l'avait cachée là. Son histoire, désormais, c'est un peu la vôtre.",
+        "after": "Vous repliez le chiffon autour de la fiole et rangez l’eau de mycélium {quality} dans vos affaires."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You pocket the {quality} mycelium water. Somebody hid it there. Whatever its story is, you're part of it now.",
+        "after": "You wrap the rag around the flask and put the {quality} mycelium water away with your things."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Te guardas el agua de micelio {quality}. Alguien la escondió ahí. Sea cual sea su historia, ahora formas parte de ella.",
+        "after": "Vuelves a envolver el frasco en el trapo y guardas el agua de micelio {quality} con tus cosas."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Zsebre teszed a {quality} micéliumvizet. Valaki elrejtette ide. Bármi is a története, most már te is része vagy.",
+        "after": "Visszatekered az üveg köré a rongyot, és elteszed a benne lévő {quality} micéliumvízzel együtt."
+      }
+    },
+    "drugs.event.drug_hidden_flask.result.leave": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous laissez la fiole où elle est. Si vous repassez par ici, ne comptez pas la retrouver.",
+        "after": "Vous remettez le chiffon sur la fiole et la laissez derrière le tuyau."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You leave the flask where it is. If you come back this way, don't count on finding it.",
+        "after": "You put the rag back over the flask and leave it behind the pipe."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Dejas el frasco donde está. Si vuelves a pasar por aquí, no cuentes con encontrarlo.",
+        "after": "Vuelves a cubrir el frasco con el trapo y lo dejas detrás de la tubería."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Ott hagyod az üveget, ahol van. Ha később erre jársz, ne számíts rá, hogy még megtalálod.",
+        "after": "Visszahajtod a rongyot az üvegre, és ott hagyod a cső mögött."
+      }
+    }
+  }
+}

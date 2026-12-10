@@ -1,0 +1,25 @@
+"use strict";
+setup.translations.es = setup.translations.es || {};
+Object.assign(setup.translations.es, {
+  "council.leadership096.coalition.needSupport": "Para presidir, debes ganar los votos reales de los consejeros. Llevarse bien no garantiza su apoyo: forma coaliciones y defiende propuestas comunes.",
+  "council.leadership096.title": "Presidencia, alianzas y controversias",
+  "council.leadership096.you": "tú",
+  "council.leadership096.unfilled": "vacante",
+  "council.leadership096.chair": "Presidencia del Consejo: {name}.",
+  "council.leadership096.vote.pending": "El Consejo elegirá la presidencia a partir del {date}.",
+  "council.leadership096.vote.choice": "Votar por {name} como presidente (15 min)",
+  "council.leadership096.challenge": "Pedir que se reconsidere la presidencia (45 min)",
+  "council.leadership096.coalition": "Hablar con los consejeros sobre una política",
+  "council.leadership096.coalition.ask": "Pedir a {name} que {stance} esta medida (45 min)",
+  "council.leadership096.stance.support": "apoye",
+  "council.leadership096.stance.oppose": "rechace",
+  "council.leadership096.resign": "Renunciar al escaño del Consejo (30 min)",
+  "council.leadership096.impeachment": "Dos consejeros han denunciado ofertas de soborno que aseguran haber rechazado. Una declaración dice: «Creía que bastaba con decir que no. Ahora entiendo que también me preguntarán por qué guardé silencio». La otra es más breve: «No tengo por qué esperar a que vuelvan a intentarlo». Se registran los testimonios, sin anticipar el resultado del voto. La audiencia podrá celebrarse a partir del {date}.",
+  "council.leadership096.defend": "Responder a la acusación ante el Consejo (45 min)",
+  "council.leadership096.coalition.result.compassionate.support": "La respuesta de {name} confirma su apoyo a vuestra postura común sobre {axis}. Casi todo está pasado a limpio, salvo dos líneas añadidas a mano: \n\n«Ayudaré a defenderla. Pero me gustaría que alguien me dijera cómo explicársela a quienes no ganan nada. No basta con pedirles que esperen. Ya les hemos dicho eso demasiadas veces».\n\nOtra nota en el margen: «Y si encuentras la forma de decirlo, cuéntamela. Yo no la tengo».\n\nEl acuerdo queda registrado. La explicación aún está por encontrar.",
+  "council.leadership096.coalition.result.compassionate.oppose": "{name} acepta oponerse contigo a la orientación propuesta sobre {axis}. En la respuesta hay una frase tachada con tanta fuerza que casi ha rasgado el papel. Debajo se lee: \n\n«No. No quiero decir que los del otro lado sean unos canallas. Algunos creen de verdad que ayudan. Pero que vayan ellos a explicar la decisión a quienes tendrán que soportarla. Que al menos los miren a la cara».\n\nEl registro deja constancia de vuestra oposición común. El enfado no convierte a todos los adversarios en monstruos.",
+  "council.leadership096.coalition.result.stern.support": "Sobre {axis}, {name} acepta defender vuestra postura común. La respuesta no empieza con ninguna cortesía: \n\n«La apoyo. Pero quita la frase de los resultados garantizados. Tener el valor de votar una medida no obliga a fingir que funcionará».\n\nLa palabra «garantizados» está tachada dos veces en la hoja devuelta. El acuerdo es firme, pero no incluye promesas imposibles.",
+  "council.leadership096.coalition.result.stern.oppose": "{name} se compromete a combatir contigo la orientación propuesta sobre {axis}. En el expediente aparecen tres versiones de la respuesta: la primera llena de reproches, la segunda de correcciones, la tercera mucho más breve.\n\n«Ya está. Esa es la que presentaremos. Hoy he escrito bastantes tonterías en caliente».\n\nLa nota definitiva contiene objeciones concretas. El enfado sigue ahí, pero ha dejado de sustituir a los argumentos.",
+  "council.leadership096.coalition.result.cautious.support": "{name} acepta apoyar tu posición sobre {axis} con una corrección en el documento. La palabra «definitivo» está tachada. Luego aparece otra vez más abajo. Después, vuelve a estar tachada.\n\n«No es que piense dejarte tirado mañana. Pero si cambian las cosas, quiero poder reconocerlo sin que me acusen de traicionar una promesa que nunca hice».\n\nLa posición común queda registrada. No compromete todos los votos futuros.",
+  "council.leadership096.coalition.result.cautious.oppose": "{name} acepta unirse a tu oposición a la propuesta sobre {axis}. Antes de confirmar, ha añadido una pregunta al pie del papel: «¿Y después?».\n\nLa respuesta aclara: \n\n«Diré que no contigo. Pero no me hagas decir que bastará con no hacer nada. La gente preguntará qué proponemos en su lugar y tendrá razón. Todavía no tengo la respuesta. ¿Tú sí?».\n\nEl rechazo común queda registrado. Aún no existe una contrapropuesta.",
+});

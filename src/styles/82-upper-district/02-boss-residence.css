@@ -1,0 +1,26 @@
+/* Separate rooms and mission actions at the boss's residence. */
+.boss-residence-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.boss-residence-panel .boss-residence-group {
+    margin: 0;
+}
+
+.boss-residence-panel .boss-residence-group p {
+    margin: 0 0 .8rem;
+}
+
+.boss-residence-panel .boss-residence-group .central-action-list {
+    margin-top: .6rem;
+}
+
+.boss-residence-panel .boss-residence-group .central-info-row {
+    margin-top: .45rem;
+}
+
+.boss-residence-introduction {
+    max-width: 840px;
+}

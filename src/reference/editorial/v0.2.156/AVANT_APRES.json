@@ -1,0 +1,1997 @@
+{
+  "version": "0.2.156",
+  "base": "0.2.155",
+  "scope": "mafias dedicated narrative modules",
+  "revisedKeys": 71,
+  "localizedValues": 284,
+  "records": [
+    {
+      "key": "underworld.bar.known",
+      "language": "fr",
+      "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "before": "Votre nom commence à circuler. La porte de l’arrière-salle peut s’ouvrir pour vous ; ce que vous valez, c’est le chef qui le dira.",
+      "after": "À votre arrivée, le portier regarde vers l'arrière-salle. « On m'a dit de te laisser demander. Pas de te laisser entrer. » Derrière la porte, quelqu'un proteste contre une collecte. Votre nom circule, mais c'est encore le chef qui décide de vous recevoir."
+    },
+    {
+      "key": "underworld.bar.known",
+      "language": "en",
+      "file": "javascript/81-lower-district/42-underworld-copy-en-069.js",
+      "before": "Your name has started to get around. The back-room door may open for you; what you’re worth is for the boss to say.",
+      "after": "When you arrive, the doorkeeper glances towards the back room. 'I was told you could ask. Not that I should let you in.' Behind the door, someone is arguing about a collection. People know your name now, but the boss still decides whether to see you."
+    },
+    {
+      "key": "underworld.bar.known",
+      "language": "es",
+      "file": "javascript/81-lower-district/42-underworld-copy-es-069.js",
+      "before": "Tu nombre empieza a correr. La puerta de la trastienda puede abrirse para ti; lo que vales, eso lo dirá el jefe.",
+      "after": "Al llegar, el portero mira hacia la trastienda. «Me han dicho que puedes preguntar. No que deba dejarte entrar». Tras la puerta, alguien discute por un cobro. Tu nombre ya circula, pero sigue siendo el jefe quien decide si te recibe."
+    },
+    {
+      "key": "underworld.bar.known",
+      "language": "hu",
+      "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js",
+      "before": "A neved kezd körbejárni. A hátsó szoba ajtaja megnyílhat előtted; hogy mennyit érsz, azt majd a főnök mondja meg.",
+      "after": "Amikor megérkezel, az ajtónálló a hátsó szoba felé pillant. „Azt mondták, kérdezhetsz. Azt nem, hogy be kell engedjelek.” Az ajtó mögül egy behajtás miatti vita hallatszik. A nevedet már ismerik, de még mindig a főnök dönti el, fogad-e."
+    },
+    {
+      "key": "underworld.bar.leader",
+      "language": "fr",
+      "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "before": "L’arrière-salle est à vous, désormais. On vous obéit. Certains le font en regardant leurs chaussures.",
+      "after": "L'arrière-salle est à vous. Un membre apporte les comptes et attend debout. « Avant, on réglait ça entre nous », finit-il par dire. Puis il pousse le carnet vers vous : « Enfin, maintenant c'est toi qui tranches. » Il n'a pas l'air soulagé."
+    },
+    {
+      "key": "underworld.bar.leader",
+      "language": "en",
+      "file": "javascript/81-lower-district/42-underworld-copy-en-069.js",
+      "before": "The back room is yours now. People do as you say. Some of them do it while staring at their shoes.",
+      "after": "The back room is yours. A member brings the accounts and remains standing. 'We used to settle this between ourselves,' they finally say, pushing the ledger towards you. 'Well. Now you decide.' They do not look relieved."
+    },
+    {
+      "key": "underworld.bar.leader",
+      "language": "es",
+      "file": "javascript/81-lower-district/42-underworld-copy-es-069.js",
+      "before": "La trastienda es tuya a partir de ahora. Te obedecen. Algunos lo hacen mirándose los zapatos.",
+      "after": "La trastienda es tuya. Un miembro trae las cuentas y se queda de pie. «Antes arreglábamos esto entre nosotros», acaba diciendo. Luego te acerca el libro: «Bueno, ahora decides tú». No parece aliviado."
+    },
+    {
+      "key": "underworld.bar.leader",
+      "language": "hu",
+      "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js",
+      "before": "A hátsó szoba mostantól a tiéd. Engedelmeskednek neked. Van, aki közben a cipője orrát nézi.",
+      "after": "A hátsó szoba most a tiéd. Egy tag behozza az elszámolást, és állva marad. „Régen ezt egymás közt intéztük” – szólal meg végül. Aztán eléd tolja a könyvet. „Most már te döntesz.” Nem látszik megkönnyebbültnek."
+    },
+    {
+      "key": "underworld.bar.exiled",
+      "language": "fr",
+      "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "before": "Le portier se met en travers de la porte de l’arrière-salle avant que vous ayez levé la main. Il n’a pas besoin de dire pourquoi.",
+      "after": "Le portier barre la porte de l'arrière-salle. « Ne m'oblige pas à le répéter. » Il baisse la voix : « J'ai travaillé avec toi, je sais. Mais si je te laisse passer, c'est moi qu'on viendra chercher demain. » Il reste devant la porte."
+    },
+    {
+      "key": "underworld.bar.exiled",
+      "language": "en",
+      "file": "javascript/81-lower-district/42-underworld-copy-en-069.js",
+      "before": "The doorman steps in front of the back-room door before you can even raise a hand. He doesn’t need to say why.",
+      "after": "The doorkeeper blocks the back-room door. 'Don't make me say it twice.' His voice drops. 'I worked with you. I know. But if I let you through, they'll come for me tomorrow.' He does not move."
+    },
+    {
+      "key": "underworld.bar.exiled",
+      "language": "es",
+      "file": "javascript/81-lower-district/42-underworld-copy-es-069.js",
+      "before": "El portero se planta delante de la puerta de la trastienda antes de que levantes la mano. No necesita decir por qué.",
+      "after": "El portero bloquea la trastienda. «No me hagas repetirlo». Baja la voz: «Trabajé contigo, ya lo sé. Pero si te dejo pasar, mañana vendrán a buscarme a mí». No se aparta."
+    },
+    {
+      "key": "underworld.bar.exiled",
+      "language": "hu",
+      "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js",
+      "before": "A kidobó odaáll a hátsó szoba ajtaja elé, mielőtt felemelhetnéd a kezed. Nem kell megmondania, miért.",
+      "after": "Az ajtónálló elállja a hátsó szoba bejáratát. „Ne mondd, hogy kétszer kell elismételnem.” Lehalkítja a hangját. „Dolgoztunk együtt, tudom. De ha beengedlek, holnap értem jönnek.” Nem mozdul."
+    },
+    {
+      "key": "underworld.bar.resigned",
+      "language": "fr",
+      "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "before": "Vous avez quitté le réseau de votre plein gré. Les anciens vous saluent encore d’un signe de tête, mais plus personne ne vous donne d’ordres, et les portes ne s’ouvrent plus comme avant.",
+      "after": "Vous avez quitté le réseau de votre plein gré. Au comptoir, un ancien camarade vous salue comme avant, puis se tait lorsqu'un collecteur s'approche. « On se voit dehors », murmure-t-il. Vous pouvez encore boire ici ; les affaires de l'arrière-salle ne vous regardent plus."
+    },
+    {
+      "key": "underworld.bar.resigned",
+      "language": "en",
+      "file": "javascript/81-lower-district/42-underworld-copy-en-069.js",
+      "before": "You left the network of your own accord. The old hands still give you a nod, but nobody gives you orders any more, and doors don’t open the way they used to.",
+      "after": "You left the organisation of your own accord. At the counter, an old associate greets you as before, then falls silent when a collector approaches. 'See you outside,' they murmur. You can still drink here; the back-room business no longer involves you."
+    },
+    {
+      "key": "underworld.bar.resigned",
+      "language": "es",
+      "file": "javascript/81-lower-district/42-underworld-copy-es-069.js",
+      "before": "Dejaste la red por decisión propia. Los veteranos todavía te saludan con la cabeza, pero ya nadie te da órdenes, y las puertas no se abren como antes.",
+      "after": "Dejaste la red por voluntad propia. En la barra, un antiguo compañero te saluda como siempre, pero se calla al acercarse un cobrador. «Nos vemos fuera», murmura. Aún puedes beber aquí; los asuntos de la trastienda ya no son tuyos."
+    },
+    {
+      "key": "underworld.bar.resigned",
+      "language": "hu",
+      "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js",
+      "before": "Saját döntésedből hagytad ott a hálózatot. A régiek még biccentenek, ha meglátnak, de parancsot már senki sem ad, és az ajtók sem nyílnak úgy, mint régen.",
+      "after": "Saját döntésedből távoztál a hálózatból. A pultnál egy régi társad ugyanúgy köszön, mint korábban, de elhallgat, amikor egy behajtó közeledik. „Kint találkozunk” – súgja. Itt még ihatsz, de a hátsó szoba ügyei már nem tartoznak rád."
+    },
+    {
+      "key": "underworld.rumour.refused",
+      "language": "fr",
+      "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "before": "Des rires, un autre verre commandé, puis un nom interrompu au milieu d’une syllabe. Pas ce soir.",
+      "after": "À la table voisine, quelqu'un commence un nom. Son voisin lui marche sur le pied sous la table. « Quoi ? » « Rien. Bois. » Les dés repartent et personne ne reprend la phrase. Vous n'apprendrez rien de plus ce soir."
+    },
+    {
+      "key": "underworld.rumour.refused",
+      "language": "en",
+      "file": "javascript/81-lower-district/42-underworld-copy-en-069.js",
+      "before": "You hear laughter, an order for another drink and a deliberately unfinished name. Not tonight.",
+      "after": "At the next table, someone begins to say a name. Their neighbour steps on their foot under the table. 'What?' 'Nothing. Drink.' The dice start rolling again, and no one finishes the sentence. You will learn nothing more tonight."
+    },
+    {
+      "key": "underworld.rumour.refused",
+      "language": "es",
+      "file": "javascript/81-lower-district/42-underworld-copy-es-069.js",
+      "before": "Oyes algunas risas, el pedido de otra bebida y un nombre que interrumpen deliberadamente antes de terminarlo. Esta noche no te dirán nada más.",
+      "after": "En la mesa de al lado, alguien empieza a pronunciar un nombre. Su vecino le pisa el pie por debajo. «¿Qué?» «Nada. Bebe». Los dados vuelven a rodar y nadie termina la frase. Esta noche no sabrás más."
+    },
+    {
+      "key": "underworld.rumour.refused",
+      "language": "hu",
+      "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js",
+      "before": "Nevetést hallasz, valaki még egy italt rendel, aztán szándékosan félbeszakítanak egy nevet, mielőtt kimondanák. Ma éjjel ennél többet nem tudsz meg tőlük.",
+      "after": "A szomszéd asztalnál valaki belekezd egy névbe. A mellette ülő az asztal alatt rálép a lábára. „Mi van?” „Semmi. Igyál.” Újra gurulnak a kockák, és senki sem fejezi be a mondatot. Ma este nem tudsz meg többet."
+    },
+    {
+      "key": "underworld.mission.failed",
+      "language": "fr",
+      "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "before": "Des têtes se tournent vers vous au mauvais moment. Le travail reste à faire, et des gens ont vu votre visage.",
+      "after": "La mission échoue. Quelqu'un a vu votre visage au mauvais moment ; une seconde personne a peut-être retenu votre voix. « Tu pensais vraiment que personne ne regarderait ? » vous lance-t-on avant que vous puissiez vous éloigner. Le travail reste à faire."
+    },
+    {
+      "key": "underworld.mission.failed",
+      "language": "en",
+      "file": "javascript/81-lower-district/42-underworld-copy-en-069.js",
+      "before": "Heads turn your way at the worst moment. The job still needs doing, and people have seen your face.",
+      "after": "The job falls through. Someone saw your face at the wrong moment; another may have remembered your voice. 'Did you really think nobody would look?' someone calls after you. The job remains unfinished."
+    },
+    {
+      "key": "underworld.mission.failed",
+      "language": "es",
+      "file": "javascript/81-lower-district/42-underworld-copy-es-069.js",
+      "before": "Varias cabezas se giran hacia ti en el peor momento. El trabajo sigue pendiente, y hay gente que te ha visto la cara.",
+      "after": "El encargo sale mal. Alguien te ha visto la cara en el peor momento; otra persona quizá recuerde tu voz. «¿De verdad creías que nadie miraría?», te gritan mientras te alejas. El trabajo sigue pendiente."
+    },
+    {
+      "key": "underworld.mission.failed",
+      "language": "hu",
+      "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js",
+      "before": "A legrosszabb pillanatban fordulnak feléd a fejek. A munka még hátravan, és most már többen látták az arcodat.",
+      "after": "A megbízás kudarcba fullad. Valaki rosszkor látta az arcodat, más talán a hangodat is megjegyezte. „Tényleg azt hitted, senki sem figyel?” – kiáltják utánad. A munka elvégezetlen marad."
+    },
+    {
+      "key": "underworld.courier.completed",
+      "language": "fr",
+      "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "before": "Le paquet arrive dans les bonnes mains. Vous recevez {money} jetons ; {due} sont pour le réseau.",
+      "after": "Le destinataire prend le paquet par les coins, sans défaire le sceau. « Il a bien dit de ne pas l'ouvrir ? » demande-t-il. Vous confirmez la livraison et recevez {money} jetons. Sur cette somme, {due} sont destinés au réseau."
+    },
+    {
+      "key": "underworld.courier.completed",
+      "language": "en",
+      "file": "javascript/81-lower-district/42-underworld-copy-en-069.js",
+      "before": "The parcel reaches the right hands. You receive {money} tokens; {due} belong to the network.",
+      "after": "The recipient takes the parcel by its corners without breaking the seal. 'He did say not to open it?' they ask. You complete the delivery and receive {money} tokens; {due} of those belong to the organisation."
+    },
+    {
+      "key": "underworld.courier.completed",
+      "language": "es",
+      "file": "javascript/81-lower-district/42-underworld-copy-es-069.js",
+      "before": "El paquete llega a su destino. Cobras {money} fichas; {due} son para la red.",
+      "after": "El destinatario coge el paquete por las esquinas, sin romper el sello. «¿Dijo de verdad que no lo abriera?», pregunta. Entregas el paquete y cobras {money} fichas; {due} corresponden a la red."
+    },
+    {
+      "key": "underworld.courier.completed",
+      "language": "hu",
+      "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js",
+      "before": "A csomag végül valóban a megfelelő kezekbe kerül. {money} zsetont kapsz érte, de ebből {due} a hálózat közös pénztárát illeti meg.",
+      "after": "A címzett a sarkainál fogja meg a csomagot, és nem töri fel a pecsétet. „Biztos azt mondta, hogy ne nyissam ki?” – kérdezi. Átadod a csomagot, és {money} zsetont kapsz; ebből {due} a hálózatot illeti."
+    },
+    {
+      "key": "underworld.report.noMoney",
+      "language": "fr",
+      "file": "javascript/81-lower-district/42-underworld-copy-fr-069.js",
+      "before": "Vous devez {due} jetons de cette affaire. Si vous avez dépensé l’argent, le chef n’acceptera pas une histoire à la place.",
+      "after": "Il manque {due} jetons pour solder l'affaire. Le chef regarde la somme, puis votre visage. « Je peux comprendre un refus. Je peux même comprendre une erreur. Mais je veux savoir où est passé l'argent. » Vous ne pouvez pas encore remettre les recettes exigées."
+    },
+    {
+      "key": "underworld.report.noMoney",
+      "language": "en",
+      "file": "javascript/81-lower-district/42-underworld-copy-en-069.js",
+      "before": "You owe {due} tokens from the job. If you have spent the money, the boss will not accept a story in its place.",
+      "after": "You are {due} tokens short of settling the job. The boss looks at the money, then at you. 'I can understand a refusal. I can even understand a mistake. But I want to know where the money went.' You still cannot hand over the required proceeds."
+    },
+    {
+      "key": "underworld.report.noMoney",
+      "language": "es",
+      "file": "javascript/81-lower-district/42-underworld-copy-es-069.js",
+      "before": "Debes entregar {due} fichas por ese trabajo. Si ya te gastaste el dinero, el jefe no aceptará una historia o una excusa en su lugar.",
+      "after": "Faltan {due} fichas para saldar el encargo. El jefe mira el dinero y luego tu cara. «Puedo entender un rechazo. Hasta puedo entender un error. Pero quiero saber dónde fue a parar el dinero». Aún no puedes entregar la recaudación exigida."
+    },
+    {
+      "key": "underworld.report.noMoney",
+      "language": "hu",
+      "file": "javascript/81-lower-district/42-underworld-copy-hu-069.js",
+      "before": "A munkából {due} zsetonnal tartozol a hálózatnak. Ha már elköltötted a pénzt, a főnök nem fogad el helyette sem kitalált történetet, sem magyarázkodást.",
+      "after": "Még {due} zseton hiányzik az ügy elszámolásához. A főnök a pénzre, majd rád néz. „A visszautasítást megértem. A hibát is. De azt tudni akarom, hová tűnt a pénz.” Még nem tudod leadni az előírt összeget."
+    },
+    {
+      "key": "underworld070.mission.hitDetails",
+      "language": "fr",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "La cible : {name}. Si vous allez au bout, il y aura un mort, et une famille pour l’enterrer. Vous pouvez encore l’épargner.",
+      "after": "Le chef inscrit le nom de {name} sur une feuille. « C'est cette personne-là. » Une voix près de la porte demande pourquoi. « Tu sais ce que ça coûte, de poser des questions ici ? » réplique le chef. Il laisse pourtant la feuille devant vous. Vous pouvez encore refuser ou épargner la cible."
+    },
+    {
+      "key": "underworld070.mission.hitDetails",
+      "language": "en",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "The target: {name}. If you go through with it, there will be a body, and a family to bury it. You can still spare them.",
+      "after": "The boss writes {name} on a sheet. 'This is the person.' Someone by the door asks why. 'Do you know what questions cost in this room?' the boss replies, but leaves the sheet in front of you. You can still refuse or spare the target."
+    },
+    {
+      "key": "underworld070.mission.hitDetails",
+      "language": "es",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "El objetivo: {name}. Si llegas hasta el final, habrá un muerto, y una familia que tendrá que enterrarlo. Todavía puedes perdonarle la vida.",
+      "after": "El jefe escribe el nombre de {name} en una hoja. «Es esta persona». Alguien junto a la puerta pregunta por qué. «¿Sabes lo que cuesta hacer preguntas aquí?», replica el jefe, pero deja la hoja ante ti. Aún puedes negarte o perdonar a la víctima."
+    },
+    {
+      "key": "underworld070.mission.hitDetails",
+      "language": "hu",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "A célpont: {name}. Ha végigcsinálod, lesz egy halott, és egy család, amelyiknek el kell temetnie. Még megkímélheted.",
+      "after": "A főnök felírja {name} nevét egy lapra. „Ő az.” Az ajtó mellett valaki megkérdezi, miért. „Tudod, mibe kerül itt a kérdezősködés?” – feleli a főnök, de előtted hagyja a papírt. Még visszautasíthatod a megbízást, vagy megkímélheted a célpontot."
+    },
+    {
+      "key": "underworld070.resisted",
+      "language": "fr",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} vous tient tête, assez fort pour que des voisins sortent sur le pas de leur porte. Le réseau n’aura pas son argent aujourd’hui.",
+      "after": "{name} ne recule pas. « Tu peux revenir avec tes amis si tu veux. Tu n'auras pas plus de jetons. » Sur le pas d'une porte, un voisin lance : « On vous entend jusqu'au bout de la rue ! » D'autres volets s'ouvrent. Le réseau ne récupérera rien aujourd'hui."
+    },
+    {
+      "key": "underworld070.resisted",
+      "language": "en",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} stands up to you, loudly enough that neighbours come out onto their doorsteps. The network won’t get its money today.",
+      "after": "{name} stands their ground. 'You can come back with your friends. There still won't be any more tokens.' A neighbour calls from a doorway: 'We can hear you all the way down the street!' More shutters open. The organisation will collect nothing today."
+    },
+    {
+      "key": "underworld070.resisted",
+      "language": "es",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} te planta cara, tan alto que algunos vecinos salen a la puerta. La red no cobrará hoy.",
+      "after": "{name} no retrocede. «Puedes volver con tus amigos. Seguirá sin haber más fichas». Un vecino grita desde una puerta: «¡Se os oye desde el final de la calle!». Se abren más contraventanas. Hoy la red no cobrará nada."
+    },
+    {
+      "key": "underworld070.resisted",
+      "language": "hu",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} szembeszáll veled, olyan hangosan, hogy a szomszédok kilépnek az ajtóba. A hálózat ma nem kapja meg a pénzét.",
+      "after": "{name} nem hátrál. „Visszajöhetsz a barátaiddal. Akkor sem lesz több zseton.” Egy szomszéd az ajtóból kiált: „Az utca végéig hallatszotok!” Újabb spaletták nyílnak ki. A hálózat ma nem hajt be semmit."
+    },
+    {
+      "key": "underworld070.spared",
+      "language": "fr",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "Vous prévenez {name} et vous laissez tomber le contrat. Il y a désormais quelqu’un de vivant qui ne devrait pas l’être, et le chef voudra savoir pourquoi.",
+      "after": "Vous prévenez {name} du contrat et renoncez à l'exécuter. « Qu'est-ce que je t'ai fait, moi ? » demande la personne. Vous ne pouvez pas lui donner une réponse qui rende l'ordre acceptable. Elle reste vivante, et le chef attendra des explications."
+    },
+    {
+      "key": "underworld070.spared",
+      "language": "en",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "You warn {name} and drop the contract. There’s now someone alive who shouldn’t be, and the boss will want to know why.",
+      "after": "You warn {name} about the contract and refuse to carry it out. 'What did I ever do to you?' they ask. You have no answer that could make the order acceptable. They are alive, and the boss will expect an explanation."
+    },
+    {
+      "key": "underworld070.spared",
+      "language": "es",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "Avisas a {name} y abandonas el encargo. Ahora hay alguien vivo que no debería estarlo, y el jefe querrá saber por qué.",
+      "after": "Adviertes a {name} del encargo y decides no cumplirlo. «¿Qué te he hecho yo?», pregunta. No tienes una respuesta que justifique esa orden. Sigue con vida, y el jefe te pedirá explicaciones."
+    },
+    {
+      "key": "underworld070.spared",
+      "language": "hu",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "Figyelmezteted {name} személyt, és ejted a megbízást. Most életben van valaki, akinek nem kellene, és a főnök tudni akarja majd, miért.",
+      "after": "Figyelmezteted {name} személyt a megbízásra, és nem hajtod végre. „Mit ártottam én neked?” – kérdezi. Nincs olyan válaszod, amely elfogadhatóvá tenné a parancsot. Életben marad, a főnök pedig magyarázatot vár majd."
+    },
+    {
+      "key": "underworld070.hitFailed",
+      "language": "fr",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} vous échappe. Et votre visage, maintenant, n’est peut-être plus celui d’un inconnu.",
+      "after": "{name} vous échappe au dernier moment. « Je t'ai vu ! » crie une voix en s'éloignant. Vous n'avez pas rempli le contrat ; votre visage risque désormais de circuler avec la description de l'agression."
+    },
+    {
+      "key": "underworld070.hitFailed",
+      "language": "en",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} gets away from you. And now your face may no longer be a stranger’s.",
+      "after": "{name} slips away at the last moment. 'I saw you!' a voice shouts while fleeing. The contract remains unfulfilled; your face may now circulate along with the account of the attack."
+    },
+    {
+      "key": "underworld070.hitFailed",
+      "language": "es",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} se te escapa. Y puede que ahora tu cara ya no sea la de un desconocido.",
+      "after": "{name} escapa en el último momento. «¡Te he visto!», grita una voz mientras huye. No has cumplido el encargo, y puede que ahora tu cara circule junto con el relato del ataque."
+    },
+    {
+      "key": "underworld070.hitFailed",
+      "language": "hu",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} kicsúszik a kezeid közül. Lehet, hogy az arcod mostantól már nem egy idegené.",
+      "after": "{name} az utolsó pillanatban elmenekül. „Láttalak!” – kiáltja egy távolodó hang. A megbízás teljesítetlen marad, az arcodat pedig most már a támadás hírével együtt emlegethetik."
+    },
+    {
+      "key": "underworld070.hitDone",
+      "language": "fr",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} ne respire plus. Quelque part, ce soir, quelqu’un mettra une assiette de trop sur la table.",
+      "after": "{name} est à terre. Vous attendez encore un souffle, un mouvement, n'importe quoi. Rien ne vient. Une porte claque non loin ; quelqu'un continue sa journée sans savoir ce qui s'est passé ici. Le contrat est exécuté."
+    },
+    {
+      "key": "underworld070.hitDone",
+      "language": "en",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} is no longer breathing. Somewhere tonight, someone will set one plate too many on the table.",
+      "after": "{name} lies on the ground. You wait for a breath, a movement, anything. Nothing comes. A door slams nearby; someone is carrying on with their day, unaware of what happened here. The contract is complete."
+    },
+    {
+      "key": "underworld070.hitDone",
+      "language": "es",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} ya no respira. En algún lugar, esta noche, alguien pondrá un plato de más en la mesa.",
+      "after": "{name} yace en el suelo. Esperas un aliento, un movimiento, cualquier cosa. Nada. Una puerta se cierra de golpe cerca; alguien sigue con su día sin saber lo que ha ocurrido aquí. El encargo se ha cumplido."
+    },
+    {
+      "key": "underworld070.hitDone",
+      "language": "hu",
+      "file": "javascript/81-lower-district/44-underworld-copy-070.js",
+      "before": "{name} már nem lélegzik. Valahol ma este valaki eggyel több tányért tesz az asztalra.",
+      "after": "{name} a földön fekszik. Vársz még egy lélegzetre, egy mozdulatra, bármire. Semmi. Nem messze becsapódik egy ajtó; valaki úgy folytatja a napját, hogy nem tudja, mi történt itt. A megbízást teljesítetted."
+    },
+    {
+      "key": "underworld071.contact.revealed",
+      "language": "fr",
+      "file": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "before": "{name} vous examine un long moment. « Demain, demandez {boss}. Et soyez poli. Je ne vous ai jamais parlé. »",
+      "after": "{name} vous observe un moment. « Demain, demande {boss}. » La personne se penche un peu. « Et si on te demande qui t'a donné ce nom, tu diras que tu l'as entendu au comptoir. J'ai déjà assez d'ennuis. »"
+    },
+    {
+      "key": "underworld071.contact.revealed",
+      "language": "en",
+      "file": "javascript/81-lower-district/46-underworld-copy-en-071.js",
+      "before": "{name} studies you. \"Tomorrow, ask for {boss}. Be polite. I never spoke to you.\"",
+      "after": "{name} studies you for a moment. 'Tomorrow, ask for {boss}.' They lean a little closer. 'And if anyone asks who gave you the name, say you overheard it at the bar. I've got enough trouble already.' "
+    },
+    {
+      "key": "underworld071.contact.revealed",
+      "language": "es",
+      "file": "javascript/81-lower-district/46-underworld-copy-es-071.js",
+      "before": "{name} te examina. \"Mañana pregunta por {boss}. Y sé educado. Yo no te dije nada.\"",
+      "after": "{name} te observa un rato. «Mañana pregunta por {boss}». Se inclina un poco. «Y si te preguntan quién te dio el nombre, di que lo oíste en la barra. Ya tengo bastantes problemas»."
+    },
+    {
+      "key": "underworld071.contact.revealed",
+      "language": "hu",
+      "file": "javascript/81-lower-district/46-underworld-copy-hu-071.js",
+      "before": "{name} végigmér. \"Holnap keresd {boss} embert. És légy udvarias. Tőlem nem hallottad.\"",
+      "after": "{name} egy darabig méreget. „Holnap kérd {boss} nevét.” Kicsit közelebb hajol. „Ha megkérdezik, kitől tudod, mondd, hogy a pultnál hallottad. Van így is elég bajom.”"
+    },
+    {
+      "key": "underworld071.gossip.missed",
+      "language": "fr",
+      "file": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "before": "Une allusion, un rire nerveux, plus rien. Les gens sont moins ivres qu’ils n’en ont l’air.",
+      "after": "« La protégée du parrain, tu crois qu'elle... » Un verre heurte brusquement la table. « Je te dis que ça ne nous regarde pas. » La conversation repart sur les dés, trop fort et trop vite. Vous n'obtenez aucun nom."
+    },
+    {
+      "key": "underworld071.gossip.missed",
+      "language": "en",
+      "file": "javascript/81-lower-district/46-underworld-copy-en-071.js",
+      "before": "A hint, a nervous laugh, then nothing. People are less drunk than they look.",
+      "after": " 'The boss's favourite, do you think she—' A glass hits the table. 'I'm telling you it's none of our business.' The conversation switches back to the dice, too loudly and too quickly. You get no name."
+    },
+    {
+      "key": "underworld071.gossip.missed",
+      "language": "es",
+      "file": "javascript/81-lower-district/46-underworld-copy-es-071.js",
+      "before": "Una alusión, una risa nerviosa, nada más. Están menos borrachos de lo que parecen.",
+      "after": "«La protegida del padrino, ¿tú crees que...?». Un vaso golpea la mesa. «Te digo que no es asunto nuestro». La conversación vuelve a los dados, demasiado deprisa y demasiado fuerte. No consigues ningún nombre."
+    },
+    {
+      "key": "underworld071.gossip.missed",
+      "language": "hu",
+      "file": "javascript/81-lower-district/46-underworld-copy-hu-071.js",
+      "before": "Célzás, ideges nevetés, semmi több. Nem olyan részegek, mint látszanak.",
+      "after": "„A keresztapa védence, szerinted ő...” Egy pohár csattan az asztalon. „Mondom, semmi közünk hozzá.” A beszélgetés túl gyorsan és túl hangosan visszatér a kockákhoz. Egyetlen nevet sem tudsz meg."
+    },
+    {
+      "key": "underworld071.inquiry.short",
+      "language": "fr",
+      "file": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "before": "Les poches retournées, les boîtes ouvertes : cette fois, ce n’est pas une comédie. Il manque vraiment de quoi tout payer.",
+      "after": "La personne sort le contenu de ses poches, puis ouvre une boîte vide. « Tu veux compter les boutons aussi ? » demande-t-elle. Vous le faites presque malgré vous. Même en additionnant le peu qui reste, la somme exigée n'y est pas."
+    },
+    {
+      "key": "underworld071.inquiry.short",
+      "language": "en",
+      "file": "javascript/81-lower-district/46-underworld-copy-en-071.js",
+      "before": "Pockets turned out, tins opened: this time it’s no act. There really isn’t enough to pay it all.",
+      "after": "They empty their pockets and then open an empty tin. 'Want to count the buttons too?' they ask. You almost do. Even adding up everything left, there is nowhere near enough to cover the demanded sum."
+    },
+    {
+      "key": "underworld071.inquiry.short",
+      "language": "es",
+      "file": "javascript/81-lower-district/46-underworld-copy-es-071.js",
+      "before": "Bolsillos vacíos, latas abiertas: esta vez no es teatro. De verdad no alcanza para pagarlo todo.",
+      "after": "La persona vacía sus bolsillos y abre después una caja vacía. «¿Quieres contar también los botones?», pregunta. Casi lo haces. Ni sumando todo lo que queda alcanza para pagar lo exigido."
+    },
+    {
+      "key": "underworld071.inquiry.short",
+      "language": "hu",
+      "file": "javascript/81-lower-district/46-underworld-copy-hu-071.js",
+      "before": "Kifordított zsebek, kinyitott dobozok: ezúttal nem színjáték. Tényleg nincs elég, hogy az egészet kifizesse.",
+      "after": "A másik kiüríti a zsebeit, majd kinyit egy üres dobozt. „A gombokat is megszámolod?” – kérdezi. Majdnem megteszed. A maradék mindenestül sem elég a követelt összegre."
+    },
+    {
+      "key": "underworld071.strike.resisted",
+      "language": "fr",
+      "file": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "before": "La victime se dégage et crie. Des volets s’ouvrent dans la rue. Vous repartez les mains vides.",
+      "after": "Vous portez le premier coup, mais la personne se dégage et crie. « Hé ! » lance quelqu'un derrière un volet. « Vous n'avez pas fini ? » D'autres fenêtres s'ouvrent. Vous repartez sans obtenir les jetons."
+    },
+    {
+      "key": "underworld071.strike.resisted",
+      "language": "en",
+      "file": "javascript/81-lower-district/46-underworld-copy-en-071.js",
+      "before": "The victim breaks free and shouts. Shutters open along the street. You leave empty-handed.",
+      "after": "You strike first, but the person pulls free and shouts. 'Hey!' someone calls from behind a shutter. 'Haven't you had enough?' More windows open. You leave without collecting the tokens."
+    },
+    {
+      "key": "underworld071.strike.resisted",
+      "language": "es",
+      "file": "javascript/81-lower-district/46-underworld-copy-es-071.js",
+      "before": "La víctima se zafa y grita. Se abren postigos a lo largo de la calle. Te vas con las manos vacías.",
+      "after": "Das el primer golpe, pero la persona se zafa y grita. «¡Eh!», se oye detrás de una contraventana. «¿Todavía no habéis terminado?». Se abren otras ventanas. Te marchas sin cobrar las fichas."
+    },
+    {
+      "key": "underworld071.strike.resisted",
+      "language": "hu",
+      "file": "javascript/81-lower-district/46-underworld-copy-hu-071.js",
+      "before": "Az áldozat kiszabadítja magát és kiabál. Az utcán sorra nyílnak a spaletták. Üres kézzel távozol.",
+      "after": "Te ütsz először, de az illető kiszabadul és kiabálni kezd. „Hé!” – szól valaki egy spaletta mögül. „Nem volt még elég?” Több ablak is kinyílik. Zsetonok nélkül távozol."
+    },
+    {
+      "key": "underworld071.strike.beloved",
+      "language": "fr",
+      "file": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "before": "{name} reste à terre, en sang. Avant la nuit, le parrain est au courant. Vous êtes [[player|chassé|chassée]] du réseau, et ses hommes vont venir vous trouver.",
+      "after": "{name} s'effondre sous vos coups. Quelqu'un veut s'approcher, mais un autre le retient : « Attends. Tu sais à qui le parrain tient. » Avant la nuit, l'affaire lui est rapportée. Vous êtes [[player|chassé|chassée]] du réseau ; ses hommes vont vous retrouver."
+    },
+    {
+      "key": "underworld071.strike.beloved",
+      "language": "en",
+      "file": "javascript/81-lower-district/46-underworld-copy-en-071.js",
+      "before": "{name} stays down, bleeding. Before nightfall, the boss knows. You are thrown out of the network, and his men are coming to find you.",
+      "after": "{name} falls under your blows. Someone starts towards them, but another holds them back. 'Wait. You know who matters to the boss.' By nightfall he has heard what happened. You are expelled from the organisation; his men will come for you."
+    },
+    {
+      "key": "underworld071.strike.beloved",
+      "language": "es",
+      "file": "javascript/81-lower-district/46-underworld-copy-es-071.js",
+      "before": "{name} se queda en el suelo, sangrando. Antes de que caiga la noche, el jefe ya lo sabe. Te expulsan de la red, y sus hombres vendrán a buscarte.",
+      "after": "{name} cae al suelo bajo tus golpes. Alguien se acerca, pero otra persona le detiene: «Espera. Sabes a quién protege el padrino». Antes del anochecer, el asunto llega a sus oídos. Quedas fuera de la red; sus hombres irán a por ti."
+    },
+    {
+      "key": "underworld071.strike.beloved",
+      "language": "hu",
+      "file": "javascript/81-lower-district/46-underworld-copy-hu-071.js",
+      "before": "{name} vérezve a földön marad. Estére a főnök már tud róla. Kizárnak a hálózatból, és az emberei hamarosan felkeresnek.",
+      "after": "{name} összeesik az ütéseidtől. Valaki elindul felé, de egy másik visszatartja. „Várj. Tudod, ki fontos a keresztapának.” Sötétedésig eljut hozzá a hír. Kizárnak a hálózatból; az emberei a nyomodba erednek."
+    },
+    {
+      "key": "underworld071.bar.banned",
+      "language": "fr",
+      "file": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "before": "Le portier vous reconnaît et croise les bras devant la porte. Ni le bar ni le réseau ne vous rouvriront.",
+      "after": "Le portier vous reconnaît avant que vous arriviez à sa hauteur. « Ne commence pas », souffle-t-il. « J'ai entendu ce qui s'est passé. » Il ferme la porte sur les conversations du bar. Ni le bar ni le réseau ne vous accueilleront."
+    },
+    {
+      "key": "underworld071.bar.banned",
+      "language": "en",
+      "file": "javascript/81-lower-district/46-underworld-copy-en-071.js",
+      "before": "The doorman recognizes you and folds his arms across the doorway. Neither the bar nor the network will ever open to you again.",
+      "after": "The doorkeeper recognises you before you reach him. 'Don't start,' he whispers. 'I heard what happened.' He closes the door on the voices inside. Neither the bar nor the organisation will welcome you."
+    },
+    {
+      "key": "underworld071.bar.banned",
+      "language": "es",
+      "file": "javascript/81-lower-district/46-underworld-copy-es-071.js",
+      "before": "El portero te reconoce y se cruza de brazos ante la puerta. Ni el bar ni la red volverán a abrirse para ti.",
+      "after": "El portero te reconoce antes de que llegues a su altura. «No empieces», murmura. «Me he enterado de lo que pasó». Cierra la puerta y deja las voces del bar al otro lado. Ni el bar ni la red te recibirán."
+    },
+    {
+      "key": "underworld071.bar.banned",
+      "language": "hu",
+      "file": "javascript/81-lower-district/46-underworld-copy-hu-071.js",
+      "before": "A kidobó felismer, és karba tett kézzel elállja az ajtót. Sem a bár, sem a hálózat nem nyílik meg előtted többé.",
+      "after": "Az ajtónálló már messziről felismer. „Ne is kezdd” – suttogja. „Hallottam, mi történt.” Rád csukja az ajtót; bentről még beszűrődnek a hangok. Sem a bár, sem a hálózat nem fogad vissza."
+    },
+    {
+      "key": "underworld071.revenge.maimed",
+      "language": "fr",
+      "file": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "before": "Ils vous laissent au sol. Vous vous relèverez, mais quelque chose, dans votre corps, ne sera plus comme avant.",
+      "after": "Ils s'arrêtent enfin. Le plus jeune demande : « Ça suffit, non ? » Personne ne lui répond. On vous abandonne au sol, vivant, avec une blessure dont vous garderez les séquelles. Vous entendez leurs pas s'éloigner avant de pouvoir vous relever."
+    },
+    {
+      "key": "underworld071.revenge.maimed",
+      "language": "en",
+      "file": "javascript/81-lower-district/46-underworld-copy-en-071.js",
+      "before": "They leave you on the ground. You’ll get up again, but something in your body will never be quite the same.",
+      "after": "At last they stop. The youngest asks, 'That's enough, isn't it?' Nobody answers him. They leave you on the ground, alive, with an injury that will leave its mark. You hear their footsteps fade before you can get up."
+    },
+    {
+      "key": "underworld071.revenge.maimed",
+      "language": "es",
+      "file": "javascript/81-lower-district/46-underworld-copy-es-071.js",
+      "before": "Te dejan en el suelo. Volverás a levantarte, pero algo en tu cuerpo ya no será como antes.",
+      "after": "Por fin se detienen. El más joven pregunta: «Ya basta, ¿no?». Nadie le responde. Te abandonan en el suelo, con vida, pero con una lesión que dejará secuelas. Oyes sus pasos alejarse antes de poder levantarte."
+    },
+    {
+      "key": "underworld071.revenge.maimed",
+      "language": "hu",
+      "file": "javascript/81-lower-district/46-underworld-copy-hu-071.js",
+      "before": "A földön hagynak. Fel fogsz még kelni, de valami a testedben már soha nem lesz olyan, mint régen.",
+      "after": "Végül abbahagyják. A legfiatalabb megkérdezi: „Ennyi elég, nem?” Senki sem felel. A földön hagynak, életben, de maradandó sérüléssel. Már messze járnak, mire fel tudsz kelni."
+    },
+    {
+      "key": "underworld071.revenge.escaped",
+      "language": "fr",
+      "file": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "before": "Vous leur échappez, à peine. Le chef continuera de vous chercher.",
+      "after": "Vous réussissez à leur échapper. Derrière vous, l'un des hommes crie de prendre l'autre passage. Un second répond qu'il ne vous voit plus. Cette fois, vous êtes hors de portée ; le parrain, lui, n'a pas abandonné la chasse."
+    },
+    {
+      "key": "underworld071.revenge.escaped",
+      "language": "en",
+      "file": "javascript/81-lower-district/46-underworld-copy-en-071.js",
+      "before": "You barely escape. The boss will keep looking for you.",
+      "after": "You manage to slip away. Behind you, one of the men shouts to take the other passage. Another answers that he has lost sight of you. You are out of reach for now; the boss has not called off the hunt."
+    },
+    {
+      "key": "underworld071.revenge.escaped",
+      "language": "es",
+      "file": "javascript/81-lower-district/46-underworld-copy-es-071.js",
+      "before": "Escapas por poco. El jefe seguirá buscándote.",
+      "after": "Consigues escapar. A tu espalda, uno de los hombres grita que tomen el otro paso. Otro responde que ya no te ve. Por ahora estás fuera de su alcance; el padrino no ha detenido la persecución."
+    },
+    {
+      "key": "underworld071.revenge.escaped",
+      "language": "hu",
+      "file": "javascript/81-lower-district/46-underworld-copy-hu-071.js",
+      "before": "Éppen elmenekülsz. A főnök tovább keres.",
+      "after": "Sikerül elmenekülnöd. Mögötted az egyik férfi azt kiáltja, menjenek a másik átjárón. Egy másik azt feleli, elvesztett szem elől. Most egy időre leráztad őket, de a keresztapa nem állította le a hajszát."
+    },
+    {
+      "key": "underworld071.track.failed",
+      "language": "fr",
+      "file": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "before": "Votre attaque échoue. Vous vous en sortez de justesse, [[player|grièvement blessé|grièvement blessée]], et les hommes du parrain reprennent la chasse.",
+      "after": "Vous n'atteignez pas le parrain. Un de ses hommes vous coupe la route ; un autre crie son nom pour qu'il s'éloigne. Vous réussissez à fuir, [[player|grièvement blessé|grièvement blessée]]. Ils savent désormais que vous avez tenté de le tuer et reprennent la chasse."
+    },
+    {
+      "key": "underworld071.track.failed",
+      "language": "en",
+      "file": "javascript/81-lower-district/46-underworld-copy-en-071.js",
+      "before": "Your attack fails. You barely get out of it, badly wounded, and the boss’s men take up the hunt again.",
+      "after": "You never reach the boss. One of his men blocks your way; another calls to him to get clear. You escape, badly wounded, and they know you tried to kill him. The pursuit resumes."
+    },
+    {
+      "key": "underworld071.track.failed",
+      "language": "es",
+      "file": "javascript/81-lower-district/46-underworld-copy-es-071.js",
+      "before": "Tu ataque fracasa. Sales de esta por los pelos, con heridas graves, y los hombres del jefe reanudan la caza.",
+      "after": "No llegas hasta el padrino. Uno de sus hombres te corta el paso; otro le grita que se aleje. Logras huir, con heridas graves. Ya saben que intentaste matarlo y vuelven a perseguirte."
+    },
+    {
+      "key": "underworld071.track.failed",
+      "language": "hu",
+      "file": "javascript/81-lower-district/46-underworld-copy-hu-071.js",
+      "before": "A támadásod kudarcba fullad. Épphogy megúszod, súlyos sebekkel, és a főnök emberei újra a nyomodba erednek.",
+      "after": "Nem jutsz el a keresztapáig. Egyik embere elállja az utad, egy másik rákiált, hogy húzódjon félre. Súlyosan megsebesülve menekülsz el. Most már tudják, hogy meg akartad ölni, és újra üldözőbe vesznek."
+    },
+    {
+      "key": "underworld071.track.killed",
+      "language": "fr",
+      "file": "javascript/81-lower-district/46-underworld-copy-fr-071.js",
+      "before": "Le chef est mort. Plus personne ne vous traque en son nom. Ceux qui lui étaient fidèles, eux, n’oublieront pas votre visage.",
+      "after": "Le parrain ne se relève plus. Un de ses hommes cherche quelqu'un à qui donner un ordre ; personne ne répond tout de suite. La traque menée en son nom s'arrête avec lui. Ceux qui lui étaient fidèles, en revanche, vous ont vu et n'oublieront pas."
+    },
+    {
+      "key": "underworld071.track.killed",
+      "language": "en",
+      "file": "javascript/81-lower-district/46-underworld-copy-en-071.js",
+      "before": "The boss is dead. Nobody is hunting you in that name any more. The ones who were loyal, though, won’t forget your face.",
+      "after": "The boss does not get up. One of his men looks around for someone to give orders; for a moment nobody answers. The hunt ordered in his name ends with him. Those who stood by him have seen you, though, and will not forget."
+    },
+    {
+      "key": "underworld071.track.killed",
+      "language": "es",
+      "file": "javascript/81-lower-district/46-underworld-copy-es-071.js",
+      "before": "El jefe está muerto. Ya nadie te persigue en su nombre. Sus leales, en cambio, no olvidarán tu cara.",
+      "after": "El padrino ya no se levanta. Uno de sus hombres busca a alguien que dé órdenes; durante un instante nadie responde. La persecución ordenada en su nombre termina con él. Pero quienes le eran fieles te han visto y no van a olvidarlo."
+    },
+    {
+      "key": "underworld071.track.killed",
+      "language": "hu",
+      "file": "javascript/81-lower-district/46-underworld-copy-hu-071.js",
+      "before": "A főnök meghalt. Már senki sem vadászik rád a nevében. A hívei viszont nem felejtik el az arcodat.",
+      "after": "A keresztapa nem kel fel többé. Egyik embere körbenéz, hogy ki ad most parancsot; egy ideig senki sem felel. A nevében indított hajtóvadászat véget ér vele. Akik hűségesek voltak hozzá, láttak téged, és nem felejtenek."
+    },
+    {
+      "key": "underworld072.scene.denial",
+      "language": "fr",
+      "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "before": "Vous payez. {name} empoche les jetons, puis se remet à boire comme si vous aviez déjà quitté la table. De rendez-vous, il n’est pas question.",
+      "after": "Vous payez. {name} fait disparaître les jetons dans sa poche, puis reprend son verre. « Et la présentation ? » demandez-vous. « J'ai dit que je connaissais du monde. Je n'ai pas dit que ce monde voulait te connaître. » La personne vous laisse assis à la table, sans rendez-vous."
+    },
+    {
+      "key": "underworld072.scene.denial",
+      "language": "en",
+      "file": "javascript/81-lower-district/48-underworld-copy-en-072.js",
+      "before": "You pay. {name} pockets the tokens and goes back to drinking as if you’d already left the table. A meeting is out of the question.",
+      "after": "You pay. {name} slips the tokens into a pocket and takes another drink. 'What about the introduction?' you ask. 'I said I knew people. I didn't say those people wanted to know you.' You are left at the table without an appointment."
+    },
+    {
+      "key": "underworld072.scene.denial",
+      "language": "es",
+      "file": "javascript/81-lower-district/48-underworld-copy-es-072.js",
+      "before": "Pagas. {name} se guarda las fichas y vuelve a beber como si ya te hubieras ido de la mesa. De cita, ni hablar.",
+      "after": "Pagas. {name} guarda las fichas en el bolsillo y vuelve a beber. «¿Y la presentación?», preguntas. «Dije que conocía a gente. No dije que esa gente quisiera conocerte». Te deja sentado a la mesa, sin ninguna cita."
+    },
+    {
+      "key": "underworld072.scene.denial",
+      "language": "hu",
+      "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+      "before": "Fizetsz. {name} zsebre vágja a zsetonokat, és iszik tovább, mintha már ott sem lennél. Találkozóról szó sincs.",
+      "after": "Fizetsz. {name} zsebre teszi a zsetonokat, majd újra iszik. „És a bemutatás?” – kérdezed. „Azt mondtam, ismerek embereket. Azt nem, hogy ők is meg akarnak ismerni téged.” Az asztalnál hagy, találkozó nélkül."
+    },
+    {
+      "key": "underworld072.scene.denial2",
+      "language": "fr",
+      "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "before": "« Quel argent ? » {name} soutient votre regard. « Tu dois confondre. » À la table voisine, on cesse discrètement de parler.",
+      "after": "« Quel argent ? » {name} ne hausse même pas la voix. Vous répétez la somme. Un client à la table voisine regarde dans son verre. « Tu as un témoin ? » demande {name}. Personne ne lève la main."
+    },
+    {
+      "key": "underworld072.scene.denial2",
+      "language": "en",
+      "file": "javascript/81-lower-district/48-underworld-copy-en-072.js",
+      "before": "\"What money?\" {name} meets your eyes. \"I have no idea what you are talking about.\" Other customers listen.",
+      "after": " 'What money?' {name} does not even raise their voice. You repeat the amount. A patron at the next table stares into a glass. 'Got a witness?' {name} asks. No hand goes up."
+    },
+    {
+      "key": "underworld072.scene.denial2",
+      "language": "es",
+      "file": "javascript/81-lower-district/48-underworld-copy-es-072.js",
+      "before": "\"¿Qué dinero?\" {name} te mira fijamente. \"No sé de qué hablas.\" Los demas escuchan.",
+      "after": "«¿Qué dinero?». {name} ni siquiera levanta la voz. Repites la cantidad. Un cliente de la mesa vecina mira su vaso. «¿Tienes algún testigo?», pregunta {name}. Nadie levanta la mano."
+    },
+    {
+      "key": "underworld072.scene.denial2",
+      "language": "hu",
+      "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+      "before": "„Miféle pénz?” {name} egyenesen a szemedbe néz. „Fogalmam sincs, miről beszélsz.” Közben más vendégek is figyelni kezdik a vitát.",
+      "after": "„Milyen pénz?” {name} még csak fel sem emeli a hangját. Elismétled az összeget. A szomszéd asztalnál valaki a poharába bámul. „Van tanúd?” – kérdezi {name}. Senki sem jelentkezik."
+    },
+    {
+      "key": "underworld072.scene.counter",
+      "language": "fr",
+      "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "before": "{name} esquisse un sourire. « Des belles paroles, j’en entends chaque soir. Pourquoi je te croirais, toi ? »",
+      "after": "{name} écoute jusqu'au bout, ce qui surprend la personne assise à côté. « Tu parles bien », dit enfin {name}. « Ici, ça peut rapporter. Ou ça peut te faire passer pour quelqu'un qui n'a jamais eu à tenir une promesse. Pourquoi je te croirais ? »"
+    },
+    {
+      "key": "underworld072.scene.counter",
+      "language": "en",
+      "file": "javascript/81-lower-district/48-underworld-copy-en-072.js",
+      "before": "{name} gives a thin smile. \"Words cost less than tokens. Why should I take you seriously?\"",
+      "after": "{name} listens without interrupting, to the surprise of the person sitting nearby. 'You talk well,' {name} finally says. 'That can earn you money here. Or make you sound like someone who's never had to keep a promise. Why should I believe you?' "
+    },
+    {
+      "key": "underworld072.scene.counter",
+      "language": "es",
+      "file": "javascript/81-lower-district/48-underworld-copy-es-072.js",
+      "before": "{name} sonríe. \"Las palabras cuestan menos qué las fichas. Demuestra qué vales algo.\"",
+      "after": "{name} escucha hasta el final, para sorpresa de quien está a su lado. «Hablas bien», dice por fin. «Aquí eso puede darte dinero. O hacerte parecer alguien que nunca ha tenido que cumplir una promesa. ¿Por qué iba a creerte?»"
+    },
+    {
+      "key": "underworld072.scene.counter",
+      "language": "hu",
+      "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+      "before": "{name} fanyarul mosolyog. \"A beszéd olcsóbb, mint a penz. Miért vennelek komolyan?\"",
+      "after": "{name} végighallgat, amin a mellette ülő is meglepődik. „Szépen beszélsz” – mondja végül. „Itt ezzel pénzt lehet keresni. Vagy úgy hangzik, mintha sosem kellett volna megtartanod az ígéreted. Miért higgyek neked?”"
+    },
+    {
+      "key": "underworld072.scene.debtCollect",
+      "language": "fr",
+      "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "before": "« Ah, tu acceptes ? Vas-y donc. » Le recruteur reste à sa place, attentif à ce que vous ferez à l’employé.",
+      "after": "« Tu acceptes ? » Le recruteur glisse son verre sur le côté pour mieux voir le comptoir. « Alors vas-y. » L'employé continue de servir, sans savoir encore qu'on vient de le désigner. Le recruteur reste assis : c'est votre décision qu'il veut observer."
+    },
+    {
+      "key": "underworld072.scene.debtCollect",
+      "language": "en",
+      "file": "javascript/81-lower-district/48-underworld-copy-en-072.js",
+      "before": "\"Fine. Go ask.\" The recruiter watches to see whether you will threaten an innocent person.",
+      "after": " 'You're agreeing?' The recruiter moves a glass aside for a better view of the counter. 'Then go on.' The worker keeps serving, unaware that they have just been singled out. The recruiter stays seated: it is your choice they want to watch."
+    },
+    {
+      "key": "underworld072.scene.debtCollect",
+      "language": "es",
+      "file": "javascript/81-lower-district/48-underworld-copy-es-072.js",
+      "before": "\"Bien. Ve a reclamarlo.\" Quieren ver si amenazas a alguien inocente.",
+      "after": "«¿Aceptas?». Quien te recluta aparta el vaso para ver mejor la barra. «Pues ve». El empleado sigue sirviendo, sin saber aún que acaban de señalarlo. Quien te recluta permanece sentado: quiere ver lo que decides hacer."
+    },
+    {
+      "key": "underworld072.scene.debtCollect",
+      "language": "hu",
+      "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+      "before": "\"Rendben, menj es kérd.\" Azt figyeli, megfenyegetsz-e egy ártatlant.",
+      "after": "„Vállalod?” A toborzó félrehúzza a poharát, hogy jobban lássa a pultot. „Akkor menj.” A dolgozó tovább szolgál fel, nem is sejtve, hogy épp őt jelölték ki. A toborzó ülve marad: azt figyeli, mit döntesz."
+    },
+    {
+      "key": "underworld072.paid",
+      "language": "fr",
+      "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "before": "« Quel argent ? » {name} vous regarde avec des yeux d’agneau. Vos {amount} jetons, eux, sont déjà loin.",
+      "after": "Vos {amount} jetons sont dans la poche de {name}. « Mais tu avais promis... » commencez-vous. « Je sais ce que j'ai dit », répond la personne en ramenant son propre verre devant elle. Personne ne se présente à vous."
+    },
+    {
+      "key": "underworld072.paid",
+      "language": "en",
+      "file": "javascript/81-lower-district/48-underworld-copy-en-072.js",
+      "before": "“What money?” {name} looks at you with lamb’s eyes. Your {amount} tokens are long gone.",
+      "after": "Your {amount} tokens are in {name}'s pocket. 'But you promised—' you begin. 'I know what I said,' comes the reply, as they draw their own glass closer. Nobody introduces you to anyone."
+    },
+    {
+      "key": "underworld072.paid",
+      "language": "es",
+      "file": "javascript/81-lower-district/48-underworld-copy-es-072.js",
+      "before": "«¿Qué dinero?» {name} te mira con ojos de cordero. Tus {amount} fichas ya están muy lejos.",
+      "after": "Tus {amount} fichas están en el bolsillo de {name}. «Pero prometiste...», empiezas. «Sé lo que dije», responde, acercándose su propio vaso. Nadie te presenta a nadie."
+    },
+    {
+      "key": "underworld072.paid",
+      "language": "hu",
+      "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+      "before": "„Milyen pénz?” {name} ártatlan bárányszemekkel néz rád. A {amount} zsetonod már messze jár.",
+      "after": "A {amount} zsetonod már {name} zsebében van. „De megígérted...” – kezded. „Tudom, mit mondtam” – feleli, és közelebb húzza a saját poharát. Senki sem mutat be senkinek."
+    },
+    {
+      "key": "underworld072.fightStart",
+      "language": "fr",
+      "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "before": "{name} repousse sa chaise et fait craquer ses jointures. Autour, on écarte les tables.",
+      "after": "{name} repousse sa chaise. Une joueuse ramasse ses jetons avant que la table ne bascule. « Pas sur les verres », grogne le serveur. Trop tard : vous êtes déjà face à face, les poings prêts."
+    },
+    {
+      "key": "underworld072.fightStart",
+      "language": "en",
+      "file": "javascript/81-lower-district/48-underworld-copy-en-072.js",
+      "before": "{name} shoves back the chair and cracks their knuckles. Around you, people drag the tables aside.",
+      "after": "{name} pushes back their chair. A player scoops up her tokens before the table can tip. 'Not near the glasses,' the server mutters. Too late: you are already facing one another, fists ready."
+    },
+    {
+      "key": "underworld072.fightStart",
+      "language": "es",
+      "file": "javascript/81-lower-district/48-underworld-copy-es-072.js",
+      "before": "{name} echa la silla hacia atrás y se hace crujir los nudillos. Alrededor, la gente aparta las mesas.",
+      "after": "{name} aparta la silla. Una jugadora recoge sus fichas antes de que la mesa se vuelque. «Lejos de los vasos», gruñe el camarero. Demasiado tarde: ya estáis frente a frente, con los puños preparados."
+    },
+    {
+      "key": "underworld072.fightStart",
+      "language": "hu",
+      "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+      "before": "{name} hátralöki a székét, és megropogtatja az ujjait. Körülöttetek félrehúzzák az asztalokat.",
+      "after": "{name} hátralöki a székét. Egy játékos gyorsan összeszedi a zsetonjait, mielőtt felborulna az asztal. „Csak ne a poharak közelében” – morog a felszolgáló. Késő: már egymással szemben álltok, ökölbe szorított kézzel."
+    },
+    {
+      "key": "underworld072.debtProof",
+      "language": "fr",
+      "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "before": "« Tu veux une preuve ? Demande donc à {target}. » Le sourire qui accompagne la phrase n’a rien de rassurant.",
+      "after": "« Une preuve ? Va lui demander, à {target}. » Le recruteur montre le comptoir du menton. « Mais s'il te dit non, tu feras quoi ? » Vous n'avez toujours ni reçu ni témoin de la prétendue dette."
+    },
+    {
+      "key": "underworld072.debtProof",
+      "language": "en",
+      "file": "javascript/81-lower-district/48-underworld-copy-en-072.js",
+      "before": "“Want proof? Go and ask {target}.” The smile that goes with it is anything but reassuring.",
+      "after": " 'Proof? Go ask {target}.' The recruiter nods towards the counter. 'And when they say no, what will you do?' You still have neither a receipt nor a witness to this supposed debt."
+    },
+    {
+      "key": "underworld072.debtProof",
+      "language": "es",
+      "file": "javascript/81-lower-district/48-underworld-copy-es-072.js",
+      "before": "«¿Quieres pruebas? Pregúntale a {target}.» La sonrisa que acompaña la frase no tiene nada de tranquilizadora.",
+      "after": "«¿Una prueba? Ve a preguntarle a {target}». El reclutador señala la barra con la barbilla. «Y si te dice que no, ¿qué harás?». Sigues sin tener un recibo ni un testigo de esa supuesta deuda."
+    },
+    {
+      "key": "underworld072.debtProof",
+      "language": "hu",
+      "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+      "before": "„Bizonyíték kell? Kérdezd meg őt: {target}.” A mosoly, ami a mondatot kíséri, egyáltalán nem megnyugtató.",
+      "after": "„Bizonyíték? Kérdezd meg {target} személyt.” A toborzó a pult felé biccent. „És ha nemet mond, mit csinálsz?” Továbbra sincs sem nyugtád, sem tanúd az állítólagos tartozásra."
+    },
+    {
+      "key": "underworld072.extorted",
+      "language": "fr",
+      "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "before": "Vous réclamez à {name} une dette qui n’existe pas. Derrière le comptoir, un torchon se tord entre deux mains crispées. On se souviendra de votre visage.",
+      "after": "Vous exigez de {name} une dette qui n'existe pas. La personne s'essuie les mains sur un torchon. « Je travaille derrière ce comptoir. Ça ne fait pas de moi ton débiteur. » Les autres employés continuent de travailler, mais ils ont entendu. Vous quittez le comptoir avec ce regard derrière vous."
+    },
+    {
+      "key": "underworld072.extorted",
+      "language": "en",
+      "file": "javascript/81-lower-district/48-underworld-copy-en-072.js",
+      "before": "You demand from {name} a debt that doesn’t exist. Behind the counter, a rag twists between clenched hands. Your face will be remembered.",
+      "after": "You demand payment from {name} for a debt that does not exist. The worker dries their hands on a cloth. 'I work behind this counter. That doesn't make me your debtor.' The other staff keep working, but they heard. You walk away from the counter with that look following you."
+    },
+    {
+      "key": "underworld072.extorted",
+      "language": "es",
+      "file": "javascript/81-lower-district/48-underworld-copy-es-072.js",
+      "before": "Le reclamas a {name} una deuda que no existe. Detrás de la barra, un trapo se retuerce entre dos manos crispadas. Se acordarán de tu cara.",
+      "after": "Reclamas a {name} una deuda que no existe. La persona se seca las manos con un trapo. «Trabajo detrás de esta barra. Eso no significa que te deba dinero». Los demás empleados siguen trabajando, pero lo han oído. Te alejas de la barra con esa mirada a la espalda."
+    },
+    {
+      "key": "underworld072.extorted",
+      "language": "hu",
+      "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+      "before": "Nem létező tartozást követelsz {name} személytől. A pult mögött egy rongy csavarodik a görcsösen szorító kezek között. Az arcodra emlékezni fognak.",
+      "after": "Egy nem létező tartozást követelsz {name} személytől. Az illető egy rongyba törli a kezét. „A pult mögött dolgozom. Attól még nem tartozom neked.” A többi dolgozó folytatja a munkát, de hallották. Az a tekintet akkor is követ, amikor elindulsz a pulttól."
+    },
+    {
+      "key": "underworld072.introducedFight",
+      "language": "fr",
+      "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "before": "{name} essuie le sang au coin de sa bouche, puis éclate d’un rire bref. « T’es pas seulement grande gueule. Viens. Je te présente à {boss}, maintenant. » Le parrain peut vous recevoir dès cette nuit.",
+      "after": "{name} essuie sa lèvre fendue. Le serveur approche un linge, que la personne refuse d'un geste. « Tu cognes fort. Mais surtout, tu n'as pas reculé quand tout le monde nous regardait. » Un bref rire. « Viens. Je te présente à {boss}, maintenant. » Le parrain peut vous recevoir cette nuit."
+    },
+    {
+      "key": "underworld072.introducedFight",
+      "language": "en",
+      "file": "javascript/81-lower-district/48-underworld-copy-en-072.js",
+      "before": "{name} wipes the blood from their mouth and gives a short laugh. \"All right. You are not just talk. Come with me. I am taking you to {boss}, now.\" You may meet the boss tonight.",
+      "after": "{name} wipes a split lip. The server offers a cloth, waved away. 'You hit hard. More importantly, you didn't back down when everyone was watching.' A short laugh. 'Come on. I'll introduce you to {boss} now.' The boss can see you tonight."
+    },
+    {
+      "key": "underworld072.introducedFight",
+      "language": "es",
+      "file": "javascript/81-lower-district/48-underworld-copy-es-072.js",
+      "before": "{name} se limpia la sangre de los labios y suelta una carcajada. «Vale. No solo hablas. Ven conmigo. Te presentaré a {boss}, ahora mismo». Puedes ver al jefe esta noche.",
+      "after": "{name} se limpia el labio partido. El camarero ofrece un paño, que rechaza con un gesto. «Pegas fuerte. Pero, sobre todo, no retrocediste cuando todos miraban». Una risa breve. «Vamos. Te presentaré a {boss} ahora». El padrino puede recibirte esta noche."
+    },
+    {
+      "key": "underworld072.introducedFight",
+      "language": "hu",
+      "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+      "before": "{name} letörli a vért a szája széléről, és halkan felnevet. „Jól van. Nem csak a szád jár. Gyere, most bemutatlak {boss} előtt.” A főnökkel még ma éjjel találkozhatsz.",
+      "after": "{name} letörli a vért a felrepedt ajkáról. A felszolgáló kendőt nyújt, de elhárítja. „Nagyot ütsz. De ami fontosabb: nem hátráltál meg, amikor mindenki minket nézett.” Röviden felnevet. „Gyere. Most bemutatlak {boss} személynek.” A főnök még ma este fogadhat."
+    },
+    {
+      "key": "underworld072.failedChallenge",
+      "language": "fr",
+      "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "before": "« Beaucoup de bruit pour rien. » Votre interlocuteur ne vous présentera à personne.",
+      "after": "Votre interlocuteur vous laisse finir, puis se tourne vers la table voisine. « Vous avez entendu ? On vient m'apprendre mon métier. » Un rire court répond. « Ce sera non pour la présentation », ajoute la personne sans vous regarder."
+    },
+    {
+      "key": "underworld072.failedChallenge",
+      "language": "en",
+      "file": "javascript/81-lower-district/48-underworld-copy-en-072.js",
+      "before": "\"All noise, nothing behind it.\" They end the meeting without introducing you.",
+      "after": "The recruiter lets you finish, then turns to the next table. 'Hear that? Someone's come to teach me my job.' A brief laugh answers. 'And that's a no to the introduction,' they add without looking at you."
+    },
+    {
+      "key": "underworld072.failedChallenge",
+      "language": "es",
+      "file": "javascript/81-lower-district/48-underworld-copy-es-072.js",
+      "before": "\"Mucho ruido, pocas razones.\" Te rechazan.",
+      "after": "Quien te recluta te deja terminar y se vuelve hacia la mesa vecina. «¿Habéis oído? Han venido a enseñarme mi oficio». Le responde una risa breve. «Y no habrá presentación», añade sin mirarte."
+    },
+    {
+      "key": "underworld072.failedChallenge",
+      "language": "hu",
+      "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+      "before": "\"Csak zaj, semmi tobb.\" Nem kapsz bemutatást.",
+      "after": "A toborzó hagyja, hogy befejezd, majd a szomszéd asztalhoz fordul. „Hallottátok? Eljöttek megtanítani a munkámra.” Rövid nevetés a válasz. „Bemutatás pedig nem lesz” – teszi hozzá anélkül, hogy rád nézne."
+    },
+    {
+      "key": "underworld072.lostFight",
+      "language": "fr",
+      "file": "javascript/81-lower-district/48-underworld-copy-fr-072.js",
+      "before": "Vous perdez le combat. Le mafieux ne vous recommandera pas, et il se souviendra de vos coups.",
+      "after": "Vous perdez le combat. Votre adversaire reprend sa chaise en grimaçant. « Tu m'as fait perdre une soirée », dit la personne en ramassant son verre. « Ne me demande pas en plus de te présenter. » Vous n'obtenez aucune recommandation."
+    },
+    {
+      "key": "underworld072.lostFight",
+      "language": "en",
+      "file": "javascript/81-lower-district/48-underworld-copy-en-072.js",
+      "before": "The fight ends badly. This person will not recommend you and will remember the blows.",
+      "after": "The fight ends with you beaten. Your opponent pulls the chair back with a grimace. 'You cost me an evening,' they say, retrieving a glass. 'Don't ask me to introduce you as well.' You receive no recommendation."
+    },
+    {
+      "key": "underworld072.lostFight",
+      "language": "es",
+      "file": "javascript/81-lower-district/48-underworld-copy-es-072.js",
+      "before": "Pierdes la pelea. Nadie te recomendará aqui y recordaran tus golpes.",
+      "after": "Pierdes la pelea. Tu rival vuelve a acercar la silla con una mueca. «Me has hecho perder una noche», dice al recoger el vaso. «No me pidas encima que te presente». No consigues ninguna recomendación."
+    },
+    {
+      "key": "underworld072.lostFight",
+      "language": "hu",
+      "file": "javascript/81-lower-district/48-underworld-copy-hu-072.js",
+      "before": "Elveszíted a harcot. Nem ajanlanak be es emlékeznek a támadásra.",
+      "after": "Elveszíted a verekedést. Az ellenfeled fintorogva visszahúzza a székét. „Elvetted az estémet” – mondja, miközben felveszi a poharát. „Ne kérd még azt is, hogy bemutassalak.” Nem kapsz ajánlást."
+    },
+    {
+      "key": "underworld073.protectionGranted",
+      "language": "fr",
+      "file": "javascript/81-lower-district/49-underworld-copy-fr-073.js",
+      "before": "La caisse paie quatre jetons pour ce foyer. Dans la rue, ce genre de geste peut finir par se savoir.",
+      "after": "La caisse du réseau verse quatre jetons pour aider ce foyer. Au bar, un collecteur fait glisser son doigt sur le registre. « Quatre pour eux. Et demain, je réclame combien aux autres ? » Personne ne lui répond. Dans la rue, l'aide risque de se savoir."
+    },
+    {
+      "key": "underworld073.protectionGranted",
+      "language": "en",
+      "file": "javascript/81-lower-district/49-underworld-copy-en-073.js",
+      "before": "The treasury puts up four tokens for this household. In the street, that kind of thing can get around.",
+      "after": "The organisation pays four tokens to help that household. At the bar, a collector runs a finger down the ledger. 'Four for them. How much am I meant to demand from the others tomorrow?' Nobody answers. Word of the help may spread through the street."
+    },
+    {
+      "key": "underworld073.protectionGranted",
+      "language": "es",
+      "file": "javascript/81-lower-district/49-underworld-copy-es-073.js",
+      "before": "La caja pone cuatro fichas por este hogar. En la calle, estas cosas pueden acabar sabiéndose.",
+      "after": "La caja de la red entrega cuatro fichas para ayudar a ese hogar. En el bar, un cobrador recorre el registro con el dedo. «Cuatro para ellos. ¿Y cuánto tengo que exigir a los otros mañana?». Nadie responde. En la calle puede correrse la voz."
+    },
+    {
+      "key": "underworld073.protectionGranted",
+      "language": "hu",
+      "file": "javascript/81-lower-district/49-underworld-copy-hu-073.js",
+      "before": "A pénztár négy zsetont ad ennek a háztartásnak. Az utcán az ilyesmi könnyen kitudódhat.",
+      "after": "A hálózat kasszája négy zsetont ad annak a háztartásnak. A bárban egy behajtó végighúzza az ujját a könyvön. „Nekik négy. És holnap mennyit kérjek a többiektől?” Senki sem felel. Az utcán híre mehet a segítségnek."
+    },
+    {
+      "key": "underworld074.barBriefIntro",
+      "language": "fr",
+      "file": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "before": "{name} a les comptes étalés sur la table de l'arrière-salle. Le parrain, lui, ne quitte pas sa maison des Hauts Quartiers : c'est ici que vous ferez votre rapport.",
+      "after": "{name} attend devant le registre de l'arrière-salle. « Le parrain est chez lui. Et moi, je peux pas aller là-bas pour chaque jeton qui manque. » Une autre personne lui tend une feuille à signer. « Celle-là aussi ? » « Après. » Votre rapport se fera ici."
+    },
+    {
+      "key": "underworld074.barBriefIntro",
+      "language": "en",
+      "file": "javascript/81-lower-district/50-underworld-copy-en-074.js",
+      "before": "{name} has the accounts spread across the back-room table. The boss doesn’t leave his house in the Upper District: you’ll make your report here.",
+      "after": "{name} waits over the back-room ledger. 'The boss is at home. I can't run up there for every missing token.' Someone else offers a page for signature. 'This one too?' 'Later.' Your report will be made here."
+    },
+    {
+      "key": "underworld074.barBriefIntro",
+      "language": "es",
+      "file": "javascript/81-lower-district/50-underworld-copy-es-074.js",
+      "before": "{name} tiene las cuentas extendidas sobre la mesa de la trastienda. El jefe no sale de su casa del barrio alto: aquí es donde darás tu informe.",
+      "after": "{name} espera ante el registro de la trastienda. «El padrino está en casa. No puedo ir hasta allí por cada ficha que falte». Alguien le ofrece otra hoja para firmar. «¿Esta también?». «Luego». Aquí darás tu informe."
+    },
+    {
+      "key": "underworld074.barBriefIntro",
+      "language": "hu",
+      "file": "javascript/81-lower-district/50-underworld-copy-hu-074.js",
+      "before": "{name} a hátsó szoba asztalán kiterítve tartja a könyvelést. A főnök ki sem mozdul a felső negyedbeli házából: itt teszed meg a jelentésedet.",
+      "after": "{name} a hátsó szoba főkönyve fölött vár. „A keresztapa otthon van. Nem rohanhatok oda minden hiányzó zseton miatt.” Valaki újabb lapot nyújt aláírásra. „Ezt is?” „Később.” Itt kell leadnod a jelentést."
+    },
+    {
+      "key": "underworld074.clubProof",
+      "language": "fr",
+      "file": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "before": "Vous penchez une carte sous la lampe : une petite encoche, faite à l'ongle. Cette fois, vous avez une preuve.",
+      "after": "Vous tournez une carte sous la lampe. Une entaille minuscule accroche la lumière, exactement là où le doigt du joueur revient chaque fois. Le croupier la prend à son tour. « Celle-là, je ne l'avais pas vue. » Vous avez enfin une preuve de triche."
+    },
+    {
+      "key": "underworld074.clubProof",
+      "language": "en",
+      "file": "javascript/81-lower-district/50-underworld-copy-en-074.js",
+      "before": "Under the lamp, a card shows a tiny notch made with a fingernail. This time, you have proof.",
+      "after": "You turn a card under the lamp. A tiny nick catches the light, exactly where the player's finger keeps returning. The dealer examines it too. 'I didn't see that one.' At last, you have proof of cheating."
+    },
+    {
+      "key": "underworld074.clubProof",
+      "language": "es",
+      "file": "javascript/81-lower-district/50-underworld-copy-es-074.js",
+      "before": "Bajo la lámpara, una carta muestra una pequeña muesca hecha con la uña. Esta vez tienes una prueba.",
+      "after": "Giras una carta bajo la lámpara. Una muesca diminuta brilla justo donde el jugador vuelve a poner el dedo. El crupier también la examina. «Esa no la había visto». Por fin tienes una prueba de trampa."
+    },
+    {
+      "key": "underworld074.clubProof",
+      "language": "hu",
+      "file": "javascript/81-lower-district/50-underworld-copy-hu-074.js",
+      "before": "A lámpa alatt az egyik lapon apró, körömmel ejtett bevágás látszik. Ezúttal van bizonyítékod.",
+      "after": "A lámpa alatt elforgatsz egy lapot. Apró bemetszés villan fel, éppen ott, ahová a játékos ujja mindig visszatér. Az osztó is megnézi. „Ezt nem vettem észre.” Most már bizonyítékod van a csalásra."
+    },
+    {
+      "key": "underworld074.clubExpelProof",
+      "language": "fr",
+      "file": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "before": "{name} doit quitter la salle sous escorte. Personne ne proteste : la carte marquée a déjà fait le tour des tables.",
+      "after": "Vous montrez la carte marquée et faites raccompagner {name} dehors. « Je suis pas le seul à savoir faire ça ! » proteste la personne. « Alors donne des noms », répond le croupier. Aucun nom ne vient. Les tables reprennent, plus lentement."
+    },
+    {
+      "key": "underworld074.clubExpelProof",
+      "language": "en",
+      "file": "javascript/81-lower-district/50-underworld-copy-en-074.js",
+      "before": "{name} has to leave the room under escort. Nobody protests: the marked card has already been round every table.",
+      "after": "You show the marked card and have {name} escorted out. 'I'm not the only one who knows how!' they protest. 'Then give us names,' the dealer replies. No names come. The tables resume, more slowly."
+    },
+    {
+      "key": "underworld074.clubExpelProof",
+      "language": "es",
+      "file": "javascript/81-lower-district/50-underworld-copy-es-074.js",
+      "before": "{name} tiene que abandonar la sala bajo escolta. Nadie protesta: la carta marcada ya ha dado la vuelta a todas las mesas.",
+      "after": "Muestras la carta marcada y haces acompañar a {name} a la salida. «¡No soy el único que sabe hacerlo!», protesta. «Pues da nombres», responde el crupier. No llega ninguno. Las mesas reanudan el juego, más despacio."
+    },
+    {
+      "key": "underworld074.clubExpelProof",
+      "language": "hu",
+      "file": "javascript/81-lower-district/50-underworld-copy-hu-074.js",
+      "before": "{name} kénytelen kíséret mellett elhagyni a termet. Senki sem tiltakozik: a megjelölt lap már minden asztalt megjárt.",
+      "after": "Felmutatod a megjelölt lapot, és kivezetteted {name} személyt. „Nem csak én tudok ilyet!” – tiltakozik. „Akkor mondj neveket” – feleli az osztó. Név nem hangzik el. Az asztaloknál lassan újraindul a játék."
+    },
+    {
+      "key": "underworld074.clubCollect",
+      "language": "fr",
+      "file": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "before": "Vous prenez {amount} jetons à {name}. Ce soir, la marmite sera plus légère chez ses proches.",
+      "after": "Vous prenez {amount} jetons à {name}. La personne les laisse tomber dans votre main un à un. « J'ai joué, je sais. Mais j'espérais au moins pouvoir rentrer sans qu'on me regarde compter ce qui reste. » Le croupier détourne les yeux."
+    },
+    {
+      "key": "underworld074.clubCollect",
+      "language": "en",
+      "file": "javascript/81-lower-district/50-underworld-copy-en-074.js",
+      "before": "You take {amount} tokens from {name}. Tonight, the pot will be lighter at home.",
+      "after": "You take {amount} tokens from {name}. They drop them into your hand one by one. 'I played. I know. But I thought I'd at least be able to go home without someone watching me count what's left.' The dealer looks away."
+    },
+    {
+      "key": "underworld074.clubCollect",
+      "language": "es",
+      "file": "javascript/81-lower-district/50-underworld-copy-es-074.js",
+      "before": "Le quitas {amount} fichas a {name}. Esta noche, en su casa, la olla irá más ligera.",
+      "after": "Cobras {amount} fichas a {name}. Las deja caer en tu mano una a una. «Jugué, ya lo sé. Pero pensaba que al menos podría volver a casa sin que me miraran contar lo que queda». El crupier aparta la vista."
+    },
+    {
+      "key": "underworld074.clubCollect",
+      "language": "hu",
+      "file": "javascript/81-lower-district/50-underworld-copy-hu-074.js",
+      "before": "Elveszel {amount} zsetont {name} személytől. Ma este otthon soványabb lesz a fazék tartalma.",
+      "after": "Elveszel {amount} zsetont {name} személytől. Egyenként ejti a kezedbe. „Játszottam, tudom. De azt hittem, legalább úgy mehetek haza, hogy senki sem nézi, mennyi maradt.” Az osztó félrenéz."
+    },
+    {
+      "key": "underworld074.clubRefuse",
+      "language": "fr",
+      "file": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "before": "Vous arrêtez les paris et refusez tout nouveau crédit. {name} sort en claquant la porte, avec ses dernières pièces encore en poche.",
+      "after": "Vous refusez tout nouveau crédit à {name} et mettez fin à ses parties. « Juste le temps de récupérer ma veste », demande la personne. Le serveur la lui tend. Elle sort sans regarder les tables. Les jetons qui lui restent sont encore dans sa poche."
+    },
+    {
+      "key": "underworld074.clubRefuse",
+      "language": "en",
+      "file": "javascript/81-lower-district/50-underworld-copy-en-074.js",
+      "before": "You stop the betting and refuse any more credit. {name} storms out, slamming the door, with the last few coins still in pocket.",
+      "after": "You refuse {name} any further credit and stop their games. 'Can I at least get my coat?' they ask. The server hands it over. They leave without looking at the tables, the remaining tokens still in their pocket."
+    },
+    {
+      "key": "underworld074.clubRefuse",
+      "language": "es",
+      "file": "javascript/81-lower-district/50-underworld-copy-es-074.js",
+      "before": "Detienes las apuestas y niegas más crédito. {name} se va dando un portazo, con sus últimas monedas todavía en el bolsillo.",
+      "after": "Niegás más crédito a {name} y pones fin a sus partidas. «¿Puedo al menos recoger mi chaqueta?», pregunta. El camarero se la entrega. Sale sin mirar las mesas; las fichas que le quedan siguen en el bolsillo."
+    },
+    {
+      "key": "underworld074.clubRefuse",
+      "language": "hu",
+      "file": "javascript/81-lower-district/50-underworld-copy-hu-074.js",
+      "before": "Leállítod a fogadásokat, és nem adsz több hitelt. {name} ajtócsapkodva távozik, a zsebében az utolsó érmékkel.",
+      "after": "Nem adsz több hitelt {name} személynek, és véget vetsz a játékának. „Legalább a kabátomat elvihetem?” – kérdezi. A felszolgáló odanyújtja. Úgy távozik, hogy rá sem néz az asztalokra; a maradék zseton nála marad."
+    },
+    {
+      "key": "underworld074.clubApologyGood",
+      "language": "fr",
+      "file": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "before": "{name} accepte les excuses. Le bruit habituel revient lentement.",
+      "after": "{name} écoute vos excuses sans vous interrompre. « J'ai invité des gens ici. Je ne veux pas passer pour quelqu'un qui se fait jeter comme ça. » Vous reconnaissez que la plainte a été mal reçue. « Bon. N'en parlons plus ce soir. » La personne reste et les conversations reprennent."
+    },
+    {
+      "key": "underworld074.clubApologyGood",
+      "language": "en",
+      "file": "javascript/81-lower-district/50-underworld-copy-en-074.js",
+      "before": "{name} accepts the apology. The room gradually returns to its usual noise.",
+      "after": "{name} hears out your apology. 'I brought people here. I don't want them thinking I can be dismissed like that.' You admit the complaint was handled badly. 'Fine. Let's leave it there tonight.' The guest stays, and the room resumes its conversations."
+    },
+    {
+      "key": "underworld074.clubApologyGood",
+      "language": "es",
+      "file": "javascript/81-lower-district/50-underworld-copy-es-074.js",
+      "before": "{name} acepta tus disculpas.",
+      "after": "{name} escucha tus disculpas sin interrumpir. «He traído gente aquí. No quiero que crean que me pueden despachar así». Reconoces que atendieron mal su queja. «Bien. No hablemos más esta noche». La persona se queda y vuelven las conversaciones."
+    },
+    {
+      "key": "underworld074.clubApologyGood",
+      "language": "hu",
+      "file": "javascript/81-lower-district/50-underworld-copy-hu-074.js",
+      "before": "{name} elfogadja a bocsánatkérést.",
+      "after": "{name} végighallgatja a bocsánatkérésedet. „Embereket hoztam ide. Nem akarom, hogy azt higgyék, velem így lehet bánni.” Elismered, hogy rosszul kezelték a panaszát. „Rendben. Ma estére hagyjuk.” A vendég marad, és újraindul a beszélgetés."
+    },
+    {
+      "key": "underworld074.clubApologyBad",
+      "language": "fr",
+      "file": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "before": "{name} écoute vos excuses d'une oreille distraite et s'en va sans finir son verre. Dans les Hauts Quartiers, on en parlera.",
+      "after": "{name} vous laisse présenter vos excuses. « C'est curieux. Quand j'ai demandé à parler au responsable, personne n'était responsable. Et maintenant vous l'êtes tous. » La personne s'en va en laissant son verre à moitié plein. La plainte risque de circuler dans les Hauts Quartiers."
+    },
+    {
+      "key": "underworld074.clubApologyBad",
+      "language": "en",
+      "file": "javascript/81-lower-district/50-underworld-copy-en-074.js",
+      "before": "{name} half-listens to your apology and leaves without finishing the drink. Up in the Upper District, people will hear about it.",
+      "after": "{name} allows you to apologise. 'Funny. When I asked for someone in charge, nobody was in charge. Now you're all in charge.' They leave a half-full glass behind. The complaint may spread through the Upper Districts."
+    },
+    {
+      "key": "underworld074.clubApologyBad",
+      "language": "es",
+      "file": "javascript/81-lower-district/50-underworld-copy-es-074.js",
+      "before": "{name} escucha tus disculpas a medias y se va sin terminarse la copa. En el barrio alto se hablará de esto.",
+      "after": "{name} te deja disculparte. «Qué curioso. Cuando pedí hablar con el responsable, nadie era responsable. Y ahora lo sois todos». Se marcha dejando el vaso a medio beber. La queja podría circular por los Barrios Altos."
+    },
+    {
+      "key": "underworld074.clubApologyBad",
+      "language": "hu",
+      "file": "javascript/81-lower-district/50-underworld-copy-hu-074.js",
+      "before": "{name} fél füllel hallgatja a bocsánatkérésedet, és távozik, mielőtt kiinná a poharát. A felső negyedben beszélni fognak róla.",
+      "after": "{name} hagyja, hogy bocsánatot kérj. „Érdekes. Amikor a felelőst kerestem, senki sem volt felelős. Most meg mindenki az.” Félig teli poharat hagy maga után. A panasz eljuthat a Felső Negyedekbe."
+    },
+    {
+      "key": "underworld074.clubCompensated",
+      "language": "fr",
+      "file": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "before": "La caisse verse {amount} jetons à {name}. La plainte s'apaise.",
+      "after": "La caisse verse {amount} jetons à {name}. « C'est donc ça, le prix d'une soirée gâchée ? » demande la personne en les comptant. « C'est ce que nous pouvons faire maintenant », répond le caissier. La plainte s'apaise, sans que la conversation ait vraiment fini."
+    },
+    {
+      "key": "underworld074.clubCompensated",
+      "language": "en",
+      "file": "javascript/81-lower-district/50-underworld-copy-en-074.js",
+      "before": "The treasury pays {amount} tokens to {name}; the complaint subsides.",
+      "after": "The house pays {amount} tokens to {name}. 'So that's what a ruined evening costs?' they ask while counting. 'It's what we can do now,' the cashier replies. The complaint eases, though the conversation does not quite end."
+    },
+    {
+      "key": "underworld074.clubCompensated",
+      "language": "es",
+      "file": "javascript/81-lower-district/50-underworld-copy-es-074.js",
+      "before": "La caja paga {amount} fichas a {name} y la queja se apaga.",
+      "after": "La caja entrega {amount} fichas a {name}. «¿Así que eso cuesta una noche arruinada?», pregunta mientras cuenta. «Es lo que podemos hacer ahora», responde el cajero. La queja se calma, aunque la conversación no acaba del todo."
+    },
+    {
+      "key": "underworld074.clubCompensated",
+      "language": "hu",
+      "file": "javascript/81-lower-district/50-underworld-copy-hu-074.js",
+      "before": "A kassza {amount} zsetont ad {name} számára. A panasz elcsitul.",
+      "after": "A kassza {amount} zsetont fizet {name} személynek. „Ennyit ér egy tönkretett este?” – kérdezi számolás közben. „Most ennyit tehetünk” – feleli a pénztáros. A panasz csillapodik, de a beszélgetés nem ér véget igazán."
+    },
+    {
+      "key": "underworld074.clubIgnored",
+      "language": "fr",
+      "file": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "before": "Vous laissez l'affaire en plan. Dès le lendemain, on murmure que les registres du club ne sont pas très propres.",
+      "after": "Vous laissez la pièce manquante sans explication. Le caissier repose le registre. « Si quelqu'un demande demain, je montre quelle page ? » Personne ne répond. Dès le lendemain, on parle de comptes peu fiables dans le club."
+    },
+    {
+      "key": "underworld074.clubIgnored",
+      "language": "en",
+      "file": "javascript/81-lower-district/50-underworld-copy-en-074.js",
+      "before": "You let the matter drop. By the next day, people are muttering that the club’s ledgers aren’t all that clean.",
+      "after": "You leave the missing receipt unexplained. The cashier puts down the ledger. 'If someone asks tomorrow, which page do I show them?' Nobody answers. By the next day, people are talking about unreliable accounts at the club."
+    },
+    {
+      "key": "underworld074.clubIgnored",
+      "language": "es",
+      "file": "javascript/81-lower-district/50-underworld-copy-es-074.js",
+      "before": "Dejas el asunto a medias. Al día siguiente, ya se murmura que los registros del club no están muy limpios.",
+      "after": "Dejas sin explicar el recibo desaparecido. El cajero suelta el registro. «Si mañana pregunta alguien, ¿qué página le enseño?». Nadie responde. Al día siguiente ya se habla de cuentas poco fiables en el club."
+    },
+    {
+      "key": "underworld074.clubIgnored",
+      "language": "hu",
+      "file": "javascript/81-lower-district/50-underworld-copy-hu-074.js",
+      "before": "Annyiban hagyod az ügyet. Másnapra már azt suttogják, hogy a klub könyvei nem egészen tiszták.",
+      "after": "Nem tisztázod a hiányzó bizonylat ügyét. A pénztáros leteszi a főkönyvet. „Ha holnap kérdezik, melyik oldalt mutassam?” Senki sem felel. Másnap már a klub megbízhatatlan könyveléséről beszélnek."
+    },
+    {
+      "key": "underworld074.clubAccused",
+      "language": "fr",
+      "file": "javascript/81-lower-district/50-underworld-copy-fr-074.js",
+      "before": "Vous accusez {name} sans la moindre preuve. On vous fixe longtemps, sans un mot. Ce regard-là, vous le reverrez.",
+      "after": "Vous accusez {name} sans preuve. « Tu as compté ? » demande la personne. Vous ne pouvez montrer aucune ligne qui établisse le vol. À la porte, un autre employé hésite, puis sort sans rien dire. Votre accusation reste dans la salle."
+    },
+    {
+      "key": "underworld074.clubAccused",
+      "language": "en",
+      "file": "javascript/81-lower-district/50-underworld-copy-en-074.js",
+      "before": "You accuse {name} without a shred of proof. You get a long stare, not a word. You’ll see that look again.",
+      "after": "You accuse {name} without proof. 'Did you count it?' they ask. You cannot produce a single line showing theft. By the door, another employee hesitates, then leaves without a word. Your accusation stays in the room."
+    },
+    {
+      "key": "underworld074.clubAccused",
+      "language": "es",
+      "file": "javascript/81-lower-district/50-underworld-copy-es-074.js",
+      "before": "Acusas a {name} sin la menor prueba. Te clavan una mirada larga, sin una palabra. Volverás a ver esa mirada.",
+      "after": "Acusas a {name} sin pruebas. «¿Lo has contado?», pregunta. No puedes mostrar una sola línea que demuestre un robo. Junto a la puerta, otro empleado duda y acaba saliendo sin decir nada. Tu acusación queda en la sala."
+    },
+    {
+      "key": "underworld074.clubAccused",
+      "language": "hu",
+      "file": "javascript/81-lower-district/50-underworld-copy-hu-074.js",
+      "before": "Minden bizonyíték nélkül vádolod {name} személyt. Hosszan, szótlanul néz rád. Ezzel a tekintettel még találkozol.",
+      "after": "Bizonyíték nélkül megvádolod {name} személyt. „Megszámoltad?” – kérdezi. Nem tudsz egyetlen sort sem mutatni, amely lopást bizonyítana. Az ajtónál egy másik dolgozó habozik, majd szó nélkül távozik. A vád a teremben marad."
+    },
+    {
+      "key": "underworld075.bossVisit",
+      "language": "fr",
+      "file": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "before": "{name} a quitté sa demeure pour faire un tour entre les tables. Les dés roulent moins fort, et plus personne ne rit très haut.",
+      "after": "{name} entre au club sans annoncer sa venue. Le croupier se lève à moitié, puis se rassied sur un geste du parrain. « Continue. Je veux voir comment ça marche quand je ne suis pas là. » Les dés repartent. Le serveur évite de croiser son regard."
+    },
+    {
+      "key": "underworld075.bossVisit",
+      "language": "en",
+      "file": "javascript/81-lower-district/51-underworld-copy-en-075.js",
+      "before": "{name} has left the residence to take a turn among the tables. The dice roll more quietly, and nobody laughs very loud any more.",
+      "after": "{name} enters the club without warning. The dealer half rises, then sits again at the boss's gesture. 'Carry on. I want to see how this place runs when I'm not here.' The dice roll once more. The server avoids meeting the boss's eyes."
+    },
+    {
+      "key": "underworld075.bossVisit",
+      "language": "es",
+      "file": "javascript/81-lower-district/51-underworld-copy-es-075.js",
+      "before": "{name} ha salido de su residencia para dar una vuelta entre las mesas. Los dados ruedan con menos ruido, y ya nadie se ríe muy alto.",
+      "after": "{name} entra en el club sin anunciarse. El crupier empieza a levantarse, pero se sienta cuando el padrino le hace un gesto. «Sigue. Quiero ver cómo funciona esto cuando no estoy». Los dados vuelven a rodar. El camarero evita mirarlo a los ojos."
+    },
+    {
+      "key": "underworld075.bossVisit",
+      "language": "hu",
+      "file": "javascript/81-lower-district/51-underworld-copy-hu-075.js",
+      "before": "{name} elhagyta a rezidenciáját, hogy körbejárja az asztalokat. A kockák halkabban gurulnak, és senki sem nevet már túl hangosan.",
+      "after": "{name} bejelentés nélkül lép be a klubba. Az osztó félig feláll, de a keresztapa intésére visszaül. „Folytasd. Látni akarom, hogyan működik ez, amikor nem vagyok itt.” Újra gurulnak a kockák. A felszolgáló kerüli a tekintetét."
+    },
+    {
+      "key": "underworld076.event.BackroomExposed",
+      "language": "fr",
+      "file": "javascript/81-lower-district/52-underworld-copy-fr-076.js",
+      "before": "Les gardes ont trouvé l’arrière-salle. Ils sont repartis avec des jetons, et le Conseil regarde désormais le club de travers.",
+      "after": "Les gardes ont trouvé l'arrière-salle. Un employé rapporte qu'ils ont emporté des jetons. « Et les registres ? » demande le comptable. « Ils les ont regardés. Assez longtemps. » La caisse a perdu de l'argent et le Conseil surveillera davantage le club."
+    },
+    {
+      "key": "underworld076.event.BackroomExposed",
+      "language": "en",
+      "file": "javascript/81-lower-district/52-underworld-copy-en-076.js",
+      "before": "The guards found the back room. They left with tokens, and the Council now looks at the club with a sour eye.",
+      "after": "The guards have found the hidden room. An employee reports that they left with tokens. 'What about the ledgers?' the accountant asks. 'They looked at those. For a long time.' Money has left the till, and the Council will keep a closer eye on the club."
+    },
+    {
+      "key": "underworld076.event.BackroomExposed",
+      "language": "es",
+      "file": "javascript/81-lower-district/52-underworld-copy-es-076.js",
+      "before": "Los guardias encontraron la sala trasera. Se fueron con fichas, y ahora el Consejo mira el club de reojo.",
+      "after": "Los guardias han descubierto la sala oculta. Un empleado cuenta que se llevaron fichas. «¿Y los libros?», pregunta el contable. «Los miraron. Mucho rato». La caja ha perdido dinero y el Consejo vigilará más de cerca el club."
+    },
+    {
+      "key": "underworld076.event.BackroomExposed",
+      "language": "hu",
+      "file": "javascript/81-lower-district/52-underworld-copy-hu-076.js",
+      "before": "Az őrök megtalálták a hátsó szobát. Zsetonokkal távoztak, és a Tanács azóta ferde szemmel nézi a klubot.",
+      "after": "Az őrök megtalálták a rejtett szobát. Egy dolgozó elmondja, hogy zsetonokat vittek el. „És a könyvek?” – kérdezi a könyvelő. „Azokat is nézték. Jó sokáig.” A kasszából pénz hiányzik, és a Tanács ezután jobban figyel a klubra."
+    },
+    {
+      "key": "underworld075.roulette.jackpot",
+      "language": "fr",
+      "file": "javascript/81-lower-district/51-underworld-copy-fr-075.js",
+      "before": "Le signe rare apparaît ! Mise de {bet}, {payout} jetons payés par la caisse.",
+      "after": "Le signe rare apparaît. Un joueur siffle entre ses dents. « Ça paie vraiment ? » demande quelqu'un derrière vous. Le croupier compte la somme sans sourire : {payout} jetons pour une mise de {bet}, pris sur la caisse du réseau."
+    },
+    {
+      "key": "underworld075.roulette.jackpot",
+      "language": "en",
+      "file": "javascript/81-lower-district/51-underworld-copy-en-075.js",
+      "before": "A rare mark hits! Bet {bet}, paid {payout} tokens from the house reserve.",
+      "after": "The rare symbol appears. A player whistles through their teeth. 'Does that really pay out?' someone asks behind you. The dealer counts the winnings without smiling: {payout} tokens on a {bet}-token stake, paid from the organisation's funds."
+    },
+    {
+      "key": "underworld075.roulette.jackpot",
+      "language": "es",
+      "file": "javascript/81-lower-district/51-underworld-copy-es-075.js",
+      "before": "¡Sale una marca rarísima! Apuesta {bet}, pago {payout} fichas.",
+      "after": "Sale el símbolo poco común. Un jugador silba entre dientes. «¿De verdad pagan eso?», pregunta alguien detrás de ti. El crupier cuenta sin sonreír: {payout} fichas por una apuesta de {bet}, pagadas con la caja de la red."
+    },
+    {
+      "key": "underworld075.roulette.jackpot",
+      "language": "hu",
+      "file": "javascript/81-lower-district/51-underworld-copy-hu-075.js",
+      "before": "Ritka jelzés! Tét: {bet}, kifizetés: {payout} zseton.",
+      "after": "A ritka jel jelenik meg. Egy játékos halkan füttyent. „Ezt tényleg kifizetik?” – kérdezi valaki mögötted. Az osztó mosoly nélkül számolja ki: {bet} zsetonos tétre {payout} zseton jár a hálózat kasszájából."
+    },
+    {
+      "key": "underworld080.sideChosen",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "Vous avez choisi votre camp : {side}. Avant ce soir, tout le réseau le saura, et l'autre camp ne l'oubliera pas.",
+      "after": "Vous avez fait connaître votre position : {side}. Un membre vous demande si vous comptez l'annoncer aussi devant l'autre lieutenant. « C'est déjà fait », répond quelqu'un avant vous. Dans le réseau, ce genre de choix reste rarement secret."
+    },
+    {
+      "key": "underworld080.sideChosen",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "You’ve picked your side: {side}. Before tonight the whole network will know, and the other side won’t forget.",
+      "after": "You have made your position known: {side}. A member asks whether you plan to tell the other lieutenant as well. 'Someone already did,' another voice answers for you. Choices like this seldom stay private in the organisation."
+    },
+    {
+      "key": "underworld080.sideChosen",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "Has elegido bando: {side}. Antes de esta noche lo sabrá toda la red, y el otro bando no lo olvidará.",
+      "after": "Has dejado clara tu posición: {side}. Un miembro pregunta si también piensas decírselo al otro teniente. «Ya se lo han dicho», responde alguien antes que tú. Estas decisiones rara vez quedan en secreto dentro de la red."
+    },
+    {
+      "key": "underworld080.sideChosen",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "Választottál oldalt: {side}. Estére az egész hálózat tudni fogja, és a másik oldal nem felejti el.",
+      "after": "Nyilvánossá tetted az álláspontodat: {side}. Egy tag megkérdezi, a másik hadnagynak is elmondod-e. „Már megtette valaki” – feleli helyetted egy másik hang. Az ilyen döntések ritkán maradnak titokban a hálózatban."
+    },
+    {
+      "key": "underworld080.decision.backBusiness",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "Les affaires obtiennent votre soutien. La rue prend note de cette préférence.",
+      "after": "Vous soutenez publiquement la branche des affaires. Le responsable des comptes vous remercie ; celui de la rue ne lève pas les yeux de sa liste. « Très bien », dit-il. « La prochaine fois qu'il manquera quelqu'un pour faire une collecte, tu sauras où nous trouver. » La tension ne disparaît pas."
+    },
+    {
+      "key": "underworld080.decision.backBusiness",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "Business gets your backing. The street takes note of the preference.",
+      "after": "You publicly back the business branch. The accounts chief thanks you; the street lieutenant does not look up from the list. 'Fine,' they say. 'Next time you need someone to collect a debt, you'll know where to find us.' The tension remains."
+    },
+    {
+      "key": "underworld080.decision.backBusiness",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "Los negocios reciben tu apoyo. La calle toma nota de tu preferencia.",
+      "after": "Apoyas públicamente la rama de los negocios. Quien lleva las cuentas te da las gracias; el teniente de la calle no levanta la vista de su lista. «Bien», dice. «La próxima vez que necesitéis a alguien para cobrar una deuda, ya sabréis dónde estamos». La tensión no desaparece."
+    },
+    {
+      "key": "underworld080.decision.backBusiness",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "Az üzleti ág megkapja a támogatásodat. Az utca ezt nem felejti el.",
+      "after": "Nyilvánosan az üzleti ágat támogatod. A könyvelés vezetője megköszöni; az utcai hadnagy fel sem néz a listájából. „Rendben” – mondja. „Ha legközelebb kell valaki egy tartozást behajtani, tudni fogjátok, hol találjátok.” A feszültség megmarad."
+    },
+    {
+      "key": "underworld080.decision.backStreet",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "La rue obtient votre soutien. Les affaires prennent note de cette préférence.",
+      "after": "Vous accordez votre soutien à la branche de la rue. Des collecteurs approuvent du regard. Le lieutenant des affaires referme son registre. « Sans les tables et le bar, vos hommes attendraient encore leur paie. » Personne ne conteste le calcul ; cela ne rend pas la phrase plus aimable."
+    },
+    {
+      "key": "underworld080.decision.backStreet",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "The street gets your backing. Business takes note of the preference.",
+      "after": "You back the street branch. A few collectors nod. The business lieutenant closes the ledger. 'Without the tables and the bar, your people would still be waiting for their wages.' Nobody disputes the arithmetic. That does not make the remark any kinder."
+    },
+    {
+      "key": "underworld080.decision.backStreet",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "La calle recibe tu apoyo. Los negocios toman nota de tu preferencia.",
+      "after": "Respaldas a la rama de la calle. Algunos cobradores asienten. El teniente de los negocios cierra el libro. «Sin las mesas y el bar, los tuyos seguirían esperando su paga». Nadie discute las cuentas; eso no vuelve más amable la frase."
+    },
+    {
+      "key": "underworld080.decision.backStreet",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "Az utca megkapja a támogatásodat. Az üzleti ág ezt nem felejti el.",
+      "after": "Az utcai ágat támogatod. Néhány behajtó bólint. Az üzleti hadnagy becsukja a főkönyvet. „Az asztalok és a bár nélkül a ti embereitek még mindig a bérükre várnának.” Senki sem vitatja a számolást, de ettől a mondat nem lesz kedvesebb."
+    },
+    {
+      "key": "underworld080.succession",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "La succession est contestée. Rien n'est joué : ce sont les actes des uns et des autres qui trancheront.",
+      "after": "La succession reste ouverte. Un collecteur demande à qui rapporter l'argent ; on lui répond par deux noms différents. Il garde la bourse dans sa main. Tant que les lieutenants se disputent l'autorité, chaque ordre risque d'être contesté."
+    },
+    {
+      "key": "underworld080.succession",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "The succession is contested. Nothing is settled: what people do will decide it.",
+      "after": "The succession remains unsettled. A collector asks whom to give the money to and receives two different names. They keep hold of the purse. While the lieutenants dispute authority, every order can be challenged."
+    },
+    {
+      "key": "underworld080.succession",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "La sucesión está en disputa. No hay nada decidido: lo que hagan unos y otros será lo que zanje la cuestión.",
+      "after": "La sucesión sigue sin resolverse. Un cobrador pregunta a quién debe entregar el dinero; le responden con dos nombres distintos. Se queda con la bolsa en la mano. Mientras los tenientes discutan quién manda, cualquier orden puede ser cuestionada."
+    },
+    {
+      "key": "underworld080.succession",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "Az utódlás vitatott. Semmi sem dőlt még el: az emberek tettei döntenek majd.",
+      "after": "Az utódlás továbbra is vitás. Egy behajtó megkérdezi, kinek adja a pénzt; két különböző nevet mondanak neki. A zacskó a kezében marad. Amíg a hadnagyok a hatalomért vitáznak, minden parancs megkérdőjelezhető."
+    },
+    {
+      "key": "underworld080.street.located",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "{name} est bien là, en chair et en os. Vous avez de quoi faire votre rapport au lieutenant.",
+      "after": "Vous reconnaissez {name} parmi les passants. La personne s'arrête pour laisser passer une charrette, puis reprend son chemin. Vous avez enfin localisé la cible. Le lieutenant pourra recevoir cette information ; vous n'en savez pas davantage pour l'instant."
+    },
+    {
+      "key": "underworld080.street.located",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "{name} is really there, in the flesh. You have enough to report to the lieutenant.",
+      "after": "You recognise {name} among the passers-by. They stop to let a cart pass, then continue on. You have located the person. You can report that to the lieutenant; for now, you know nothing more."
+    },
+    {
+      "key": "underworld080.street.located",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "{name} está ahí, en carne y hueso. Ya tienes con qué informar al lugarteniente.",
+      "after": "Reconoces a {name} entre los transeúntes. Se detiene para dejar pasar un carro y sigue su camino. Por fin has localizado a la persona. Puedes informar al teniente; de momento no sabes nada más."
+    },
+    {
+      "key": "underworld080.street.located",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "{name} tényleg ott van, teljes valójában. Most már van mit jelentened az alvezérnek.",
+      "after": "Felismered {name} személyt a járókelők között. Megáll, hogy elengedjen egy kocsit, majd továbbmegy. Megtaláltad a célpontot. Ezt már jelentheted a hadnagynak; egyelőre többet nem tudsz."
+    },
+    {
+      "key": "underworld080.street.evasive",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "On vous répond par monosyllabes, puis plus du tout. Vous n'avez rien de solide. Un autre jour, peut-être.",
+      "after": "« C'était quel jour ? » demandez-vous. La personne hausse les épaules. « Le même jour que tout le monde, j'imagine. » Vous essayez autrement ; les réponses deviennent plus courtes, puis cessent. Impossible de faire un rapport solide sur ces seules paroles."
+    },
+    {
+      "key": "underworld080.street.evasive",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "You get one-word answers, then none at all. You have nothing solid. Another day, maybe.",
+      "after": " 'Which day was it?' you ask. They shrug. 'The same day as everyone else, I suppose.' You try another question; the replies get shorter, then stop. This is not enough for a reliable report."
+    },
+    {
+      "key": "underworld080.street.evasive",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "Te responden con monosílabos, y luego ya ni eso. No tienes nada sólido. Otro día, quizá.",
+      "after": "«¿Qué día fue?», preguntas. La persona se encoge de hombros. «El mismo que para todo el mundo, supongo». Pruebas otra pregunta; las respuestas se acortan hasta desaparecer. Con eso no puedes presentar un informe sólido."
+    },
+    {
+      "key": "underworld080.street.evasive",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "Egyszavas válaszokat kapsz, aztán már azt sem. Semmi kézzelfogható nincs a kezedben. Talán egy másik napon.",
+      "after": "„Melyik nap volt?” – kérdezed. Vállat von. „Ugyanaz, mint mindenki másnak, gondolom.” Másképp kérdezed; a válaszok egyre rövidebbek, aztán elmaradnak. Ennyiből nem lehet megbízható jelentést írni."
+    },
+    {
+      "key": "underworld080.street.investigated",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "Vous avez sa version des faits. Au lieutenant de juger ce qu'elle vaut.",
+      "after": "Vous avez entendu la version de la personne recherchée. « Je ne te demande pas de me croire », ajoute-t-elle. « Mais rapporte au moins ce que j'ai dit, pas seulement ce qu'ils veulent entendre. » Il appartient maintenant au lieutenant de juger ce témoignage."
+    },
+    {
+      "key": "underworld080.street.investigated",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "You have their version of events. It’s up to the lieutenant to judge what it’s worth.",
+      "after": "You have heard the person's account. 'I'm not asking you to believe me,' they add. 'Just tell them what I actually said, not only what they want to hear.' The lieutenant must now decide what the testimony is worth."
+    },
+    {
+      "key": "underworld080.street.investigated",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "Tienes su versión de los hechos. Al lugarteniente le toca juzgar cuánto vale.",
+      "after": "Has escuchado la versión de la persona buscada. «No te pido que me creas», añade. «Solo cuenta lo que he dicho, no únicamente lo que quieren oír». Ahora le corresponde al teniente valorar el testimonio."
+    },
+    {
+      "key": "underworld080.street.investigated",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "Megvan az ő változata a történtekről. Az alvezér dolga eldönteni, mennyit ér.",
+      "after": "Meghallgattad a keresett személy történetét. „Nem kérem, hogy higgy nekem” – teszi hozzá. „Csak azt jelentsd, amit mondtam, ne csak azt, amit hallani akarnak.” Most a hadnagyon múlik, mit ér a vallomás."
+    },
+    {
+      "key": "underworld080.street.covered",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "Vous sortez {amount} jetons de votre propre poche pour le réseau. La cible, elle, n'aura rien à payer.",
+      "after": "Vous réglez vous-même les {amount} jetons exigés, versés à la caisse du réseau. Vous annoncez à la personne visée qu'elle n'aura rien à payer. « Et maintenant, je te dois quelque chose à toi ? » Vous n'exigez rien : pour cette affaire, elle n'aura pas à payer."
+    },
+    {
+      "key": "underworld080.street.covered",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "You take {amount} tokens out of your own pocket for the network. The target won’t have to pay a thing.",
+      "after": "You settle the demanded {amount} tokens yourself, crediting the organisation’s funds. You tell the person targeted that they owe nothing for this job. 'So do I owe you something now?' You demand nothing; for this job, they will not have to pay."
+    },
+    {
+      "key": "underworld080.street.covered",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "Sacas {amount} fichas de tu propio bolsillo para la red. El objetivo no tendrá que pagar nada.",
+      "after": "Pagas de tu bolsillo las {amount} fichas exigidas, que entran en la caja de la red. Dices a la persona afectada que no tendrá que pagar nada. «¿Y ahora te debo algo a ti?». No le exiges nada; en este encargo no tendrá que pagar."
+    },
+    {
+      "key": "underworld080.street.covered",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "{amount} zsetont adsz a hálózatnak a saját zsebedből. A célpontnak semmit sem kell fizetnie.",
+      "after": "Saját zsebből fizeted be a követelt {amount} zsetont a hálózat kasszájába. Közlöd a célponttal, hogy neki nem kell fizetnie. „Akkor most neked tartozom?” Nem követelsz semmit; ezért az ügyért neki nem kell fizetnie."
+    },
+    {
+      "key": "underworld080.street.spared",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "Vous renoncez à la collecte. Le lieutenant risque de ne pas apprécier.",
+      "after": "Vous renoncez à prendre l'argent. « Vraiment ? » demande la personne. Vous repartez sans répondre à cette question. Le lieutenant apprendra que la collecte n'a pas eu lieu ; il pourrait ne pas apprécier votre décision."
+    },
+    {
+      "key": "underworld080.street.spared",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "You abandon the collection. The lieutenant may not appreciate it.",
+      "after": "You decide not to take the money. 'Really?' the person asks. You leave without answering. The lieutenant will learn that the collection did not happen; he may not appreciate the decision."
+    },
+    {
+      "key": "underworld080.street.spared",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "Renuncias al cobro. Puede que al lugarteniente no le agrade.",
+      "after": "Renuncias a llevarte el dinero. «¿De verdad?», pregunta la persona. Te marchas sin responder. El teniente sabrá que no se cobró nada y quizá no apruebe tu decisión."
+    },
+    {
+      "key": "underworld080.street.spared",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "Elállsz a behajtástól. Az alvezérnek ez aligha tetszik majd.",
+      "after": "Lemondasz a pénzről. „Tényleg?” – kérdezi az illető. Válasz nélkül távozol. A hadnagy megtudja majd, hogy elmaradt a behajtás; lehet, hogy nem fog örülni a döntésednek."
+    },
+    {
+      "key": "underworld080.street.collected",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "{name} vous remet {amount} jetons. Une part devra revenir au réseau.",
+      "after": "{name} vous remet {amount} jetons. « Est-ce qu'au moins tu vas leur dire que j'ai payé ? » demande la personne avant de retirer sa main. Vous avez l'argent ; une part doit revenir au réseau."
+    },
+    {
+      "key": "underworld080.street.collected",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "{name} actually hands over {amount} tokens. A share belongs to the network.",
+      "after": "{name} hands you {amount} tokens. 'Will you at least tell them I paid?' they ask before withdrawing their hand. You have the money; part of it must go to the organisation."
+    },
+    {
+      "key": "underworld080.street.collected",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "{name} te entrega realmente {amount} fichas. Una parte corresponde a la red.",
+      "after": "{name} te entrega {amount} fichas. «¿Al menos les dirás que he pagado?», pregunta antes de retirar la mano. Tienes el dinero; una parte corresponde a la red."
+    },
+    {
+      "key": "underworld080.street.collected",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "{name} ténylegesen átad {amount} zsetont. Egy rész a hálózatot illeti.",
+      "after": "{name} átad neked {amount} zsetont. „Legalább megmondod nekik, hogy fizettem?” – kérdezi, mielőtt visszahúzná a kezét. Nálad a pénz; egy részét le kell adnod a hálózatnak."
+    },
+    {
+      "key": "underworld080.street.refused",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "Vous gardez les poings dans les poches. Il faudra l'expliquer au lieutenant.",
+      "after": "Vous refusez de frapper. « Alors tu n'es pas venu pour ça ? » demande la personne, sans savoir encore si elle peut vous croire. Vous laissez vos poings ouverts. Le lieutenant attendait une autre réponse : il faudra lui expliquer la vôtre."
+    },
+    {
+      "key": "underworld080.street.refused",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "You keep your fists in your pockets. You’ll have to explain it to the lieutenant.",
+      "after": "You refuse to strike. 'So you didn't come here for that?' the person asks, still unsure whether to believe you. You leave your hands open. The lieutenant expected a different answer; you will have to explain yours."
+    },
+    {
+      "key": "underworld080.street.refused",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "Te guardas los puños en los bolsillos. Tendrás que explicárselo al lugarteniente.",
+      "after": "Te niegas a golpear. «¿Entonces no has venido para eso?», pregunta la persona, sin saber aún si puede creerte. Mantienes las manos abiertas. El teniente esperaba otra respuesta; tendrás que explicarle la tuya."
+    },
+    {
+      "key": "underworld080.street.refused",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "Zsebben tartod az öklödet. Ezt majd meg kell magyaráznod az alvezérnek.",
+      "after": "Nem vagy hajlandó ütni. „Akkor nem ezért jöttél?” – kérdezi az illető, még mindig bizonytalanul. Nyitva hagyod a kezed. A hadnagy más választ várt; meg kell majd magyaráznod a döntésedet."
+    },
+    {
+      "key": "underworld080.street.cancelOK",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "Le lieutenant reprend l'affaire d'un geste sec. Votre abandon est noté.",
+      "after": "Le lieutenant reprend la fiche. « Tu pouvais refuser avant qu'on commence à compter sur toi. » Il la glisse sous une pile d'autres affaires. « Maintenant, je dois trouver quelqu'un d'autre. » Votre abandon est enregistré."
+    },
+    {
+      "key": "underworld080.street.cancelOK",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "The lieutenant takes the job back with a curt gesture. Your withdrawal has been noted.",
+      "after": "The lieutenant takes the job sheet back. 'You could have said no before people started counting on you.' He slides it beneath a pile of other jobs. 'Now I need someone else.' Your withdrawal is recorded."
+    },
+    {
+      "key": "underworld080.street.cancelOK",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "El lugarteniente retoma el encargo con un gesto seco. Tu abandono queda anotado.",
+      "after": "El teniente recupera la ficha. «Podías negarte antes de que empezáramos a contar contigo». La mete bajo una pila de otros encargos. «Ahora tengo que encontrar a otra persona». Tu abandono queda registrado."
+    },
+    {
+      "key": "underworld080.street.cancelOK",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "Az alvezér egy kurta mozdulattal visszaveszi a feladatot. A visszalépésedet feljegyezték.",
+      "after": "A hadnagy visszaveszi a feladatlapot. „Még azelőtt nemet mondhattál volna, hogy számítani kezdtünk rád.” Más ügyek alá csúsztatja. „Most kereshetek valaki mást.” Feljegyzi a visszalépésedet."
+    },
+    {
+      "key": "underworld080.fence.intro",
+      "language": "fr",
+      "file": "javascript/81-lower-district/56-underworld-copy-fr-080.js",
+      "before": "{name} fait le tour des caisses, carnet en main. Le réseau a {cash} jetons pour racheter. Ce que vous cédez ne disparaît pas : ça dort ici, dans la réserve clandestine, jusqu'à ce que quelqu'un en veuille.",
+      "after": "{name} passe entre les caisses, un carnet à la main. « Tu me vends un outil, je l'inscris. On me le réclame demain, je dois pouvoir le retrouver. » Une voix demande ce qu'il advient des objets que personne ne réclame. « Ils attendent. Comme nous. » La caisse du réseau dispose de {cash} jetons pour racheter."
+    },
+    {
+      "key": "underworld080.fence.intro",
+      "language": "en",
+      "file": "javascript/81-lower-district/56-underworld-copy-en-080.js",
+      "before": "{name} makes the rounds of the crates, notebook in hand. The network has {cash} tokens to buy with. What you sell doesn’t vanish: it sits here, in the hidden stock, until someone wants it.",
+      "after": "{name} walks between the crates, ledger in hand. 'You sell me a tool, I write it down. Someone wants it tomorrow, I have to find it.' Someone asks what happens to goods nobody comes for. 'They wait. Like us.' The organisation has {cash} tokens available to buy."
+    },
+    {
+      "key": "underworld080.fence.intro",
+      "language": "es",
+      "file": "javascript/81-lower-district/56-underworld-copy-es-080.js",
+      "before": "{name} recorre las cajas con una libreta en la mano. La organización tiene {cash} fichas para comprar. Lo que vendas no desaparece: se queda aquí, en la reserva oculta, hasta que alguien lo quiera.",
+      "after": "{name} camina entre las cajas, libreta en mano. «Me vendes una herramienta, la apunto. Si mañana la piden, tengo que encontrarla». Alguien pregunta qué pasa con los objetos que nadie reclama. «Esperan. Como nosotros». La red dispone de {cash} fichas para comprar."
+    },
+    {
+      "key": "underworld080.fence.intro",
+      "language": "hu",
+      "file": "javascript/81-lower-district/56-underworld-copy-hu-080.js",
+      "before": "{name} jegyzetfüzettel a kezében végigjárja a ládákat. A hálózatnak {cash} zsetonja van a felvásárlásra. Amit eladsz, nem tűnik el: itt pihen a titkos készletben, amíg valakinek szüksége nem lesz rá.",
+      "after": "{name} jegyzetfüzettel jár a ládák között. „Eladsz nekem egy szerszámot, felírom. Ha holnap kérik, meg kell találnom.” Valaki megkérdezi, mi lesz azzal, amiért senki sem jön. „Vár. Mint mi.” A hálózat kasszájában {cash} zseton van felvásárlásra."
+    },
+    {
+      "key": "underworld081.steppedDown",
+      "language": "fr",
+      "file": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "before": "Vous quittez le poste de {post}. La place est désormais libre pour les autres membres.",
+      "after": "Vous abandonnez la responsabilité de {post}. « Qui signe à ta place maintenant ? » demande quelqu'un devant les registres. Personne n'a encore de nom à donner. Le poste est vacant ; les autres membres pourront le réclamer."
+    },
+    {
+      "key": "underworld081.steppedDown",
+      "language": "en",
+      "file": "javascript/81-lower-district/58-underworld-copy-en-081.js",
+      "before": "You relinquish {post}. Another real member may now be appointed.",
+      "after": "You give up the post of {post}. 'Who's signing these now?' someone asks beside the ledgers. Nobody has a name to offer yet. The position is vacant; other members can seek it."
+    },
+    {
+      "key": "underworld081.steppedDown",
+      "language": "es",
+      "file": "javascript/81-lower-district/58-underworld-copy-es-081.js",
+      "before": "Abandonas el puesto de {post}. Otro miembro podrá ocuparlo.",
+      "after": "Renuncias al cargo de {post}. «¿Quién firma ahora en tu lugar?», pregunta alguien junto a los registros. Nadie tiene todavía un nombre que dar. El puesto queda libre para otros miembros."
+    },
+    {
+      "key": "underworld081.steppedDown",
+      "language": "hu",
+      "file": "javascript/81-lower-district/58-underworld-copy-hu-081.js",
+      "before": "Lemondasz erről: {post}. Új, valódi tag léphet a helyedbe.",
+      "after": "Lemondasz a(z) {post} tisztségről. „Most ki írja ezeket alá?” – kérdezi valaki a könyvek mellett. Egyelőre senki sem tud nevet mondani. A poszt üres, más tagok jelentkezhetnek rá."
+    },
+    {
+      "key": "underworld081.teamIssued",
+      "language": "fr",
+      "file": "javascript/81-lower-district/58-underworld-copy-fr-081.js",
+      "before": "Vous chargez {agent} d'observer quelqu'un. Encore faut-il croiser cette personne dans les rues du Bastion.",
+      "after": "Vous chargez {agent} de suivre quelqu'un. « Et si je ne trouve pas la personne ? » demande l'agent. « Alors tu me diras que tu ne l'as pas trouvée. » Le travail est confié, mais il faudra encore croiser la cible dans les rues du Bastion."
+    },
+    {
+      "key": "underworld081.teamIssued",
+      "language": "en",
+      "file": "javascript/81-lower-district/58-underworld-copy-en-081.js",
+      "before": "You put {agent} on watching someone. First, that person has to be found in the streets of the Bastion.",
+      "after": "You ask {agent} to follow someone. 'And what if I can't find them?' the agent asks. 'Then tell me you couldn't find them.' The job has been assigned, but the target must still be encountered somewhere in the Bastion."
+    },
+    {
+      "key": "underworld081.teamIssued",
+      "language": "es",
+      "file": "javascript/81-lower-district/58-underworld-copy-es-081.js",
+      "before": "Encargas a {agent} vigilar a alguien. Antes, habrá que cruzarse con esa persona en las calles del Bastión.",
+      "after": "Encargas a {agent} seguir a alguien. «¿Y si no encuentro a esa persona?», pregunta. «Entonces me dirás que no la encontraste». La misión está asignada, pero aún hay que cruzarse con la persona en las calles del Bastión."
+    },
+    {
+      "key": "underworld081.teamIssued",
+      "language": "hu",
+      "file": "javascript/81-lower-district/58-underworld-copy-hu-081.js",
+      "before": "Megbízást adsz, hogy figyeljenek meg valakit: {agent} viszi az ügyet. Előbb azonban össze kell futni az illetővel a Bastion utcáin.",
+      "after": "Megbízod {agent} személyt valakinek a megfigyelésével. „És ha nem találom meg?” – kérdezi. „Akkor azt mondd, hogy nem találtad meg.” A feladatot kiadtad, de a célponttal még találkozni kell a Bastion utcáin."
+    },
+    {
+      "key": "underworld082.bar.quiet",
+      "language": "fr",
+      "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "before": "La direction du bar exige davantage de discrétion. La rue perd un peu de terrain ; la surveillance se relâche.",
+      "after": "Vous demandez à la direction du bar de réduire les allées et venues. « On ne peut pas faire boire les clients en leur disant de ne parler à personne », objecte un serveur. « Pas besoin de les faire taire. Juste de fermer la mauvaise porte », répond le responsable. La surveillance se relâche ; la branche de la rue perd des facilités."
+    },
+    {
+      "key": "underworld082.bar.quiet",
+      "language": "en",
+      "file": "javascript/81-lower-district/62-underworld-copy-en-082.js",
+      "before": "The bar tightens its discretion. Street influence falls a little; attention eases.",
+      "after": "You ask the bar's management to cut back the traffic through its rooms. 'We can't sell drinks and tell customers not to speak to anyone,' a server objects. 'We don't need them silent. Just keep the wrong door shut,' the manager replies. Scrutiny eases, but the street branch loses some access."
+    },
+    {
+      "key": "underworld082.bar.quiet",
+      "language": "es",
+      "file": "javascript/81-lower-district/62-underworld-copy-es-082.js",
+      "before": "El bar impone discreción. La calle pierde influencia y baja la vigilancia.",
+      "after": "Pides a la dirección del bar que reduzca el movimiento por las salas. «No podemos servir bebidas y decir a los clientes que no hablen», protesta un camarero. «No hace falta callarlos. Basta con cerrar la puerta equivocada», replica el encargado. Baja la vigilancia, pero la rama de la calle pierde facilidades."
+    },
+    {
+      "key": "underworld082.bar.quiet",
+      "language": "hu",
+      "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js",
+      "before": "A bár óvatosabb lesz. Az utca befolyása csökken, a figyelem enyhül.",
+      "after": "Arra utasítod a bár vezetését, hogy kevesebben járjanak ki-be a hátsó szobákba. „Nem adhatunk italt úgy, hogy közben megtiltjuk a vendégeknek a beszédet” – tiltakozik egy felszolgáló. „Nem kell elhallgattatni őket. Csak a rossz ajtót kell bezárni” – feleli a vezető. Enyhül a figyelem, de az utcai ág mozgástere szűkül."
+    },
+    {
+      "key": "underworld082.started",
+      "language": "fr",
+      "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "before": "Le lieutenant vous demande de trouver {name}. Mission : {task}.",
+      "after": "Le lieutenant glisse vers vous un nom : {name}. « {task}. » Vous demandez si la personne sait qu'on cherche à la voir. « Pas de ma part », répond-il. La mission commence ; aucune rencontre n'est encore faite."
+    },
+    {
+      "key": "underworld082.started",
+      "language": "en",
+      "file": "javascript/81-lower-district/62-underworld-copy-en-082.js",
+      "before": "The lieutenant asks you to find {name}. Task: {task}.",
+      "after": "The lieutenant slides a name towards you: {name}. '{task}.' You ask whether the person knows someone is looking for them. 'Not from me,' he replies. The job begins; you have not made contact yet."
+    },
+    {
+      "key": "underworld082.started",
+      "language": "es",
+      "file": "javascript/81-lower-district/62-underworld-copy-es-082.js",
+      "before": "El teniente te pide encontrar a {name}. Encargo: {task}.",
+      "after": "El teniente te acerca un nombre: {name}. «{task}». Preguntas si la persona sabe que la están buscando. «Por mí, no», responde. La misión empieza; aún no has establecido contacto."
+    },
+    {
+      "key": "underworld082.started",
+      "language": "hu",
+      "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js",
+      "before": "A hadnagy megkér, keresd meg {name} személyét. Feladat: {task}.",
+      "after": "A hadnagy eléd csúsztat egy nevet: {name}. „{task}.” Megkérdezed, tudja-e az illető, hogy keresik. „Tőlem nem” – feleli. A megbízás elkezdődik; a találkozó még nem történt meg."
+    },
+    {
+      "key": "underworld082.delivered",
+      "language": "fr",
+      "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "before": "Vous confiez une fiole d’eau de mycélium de qualité {quality} à {name}. Le réseau vous verse {fee} jetons ; la fiole rejoint ses réserves.",
+      "after": "Vous remettez une fiole d'eau de mycélium de qualité {quality} à {name}. Le contact la tourne dans sa main. « Vous les rangez debout, au moins ? Les bouchons tiennent mal. » La fiole rejoint les réserves du réseau, qui vous paie {fee} jetons."
+    },
+    {
+      "key": "underworld082.delivered",
+      "language": "en",
+      "file": "javascript/81-lower-district/62-underworld-copy-en-082.js",
+      "before": "You hand {name} a flask of {quality} mycelium water. The network pays you {fee} tokens, and the flask joins the dealer’s supplies.",
+      "after": "You hand {name} a vial of mycelium water of quality {quality}. The contact turns it over in one hand. 'You store these upright, right? The stoppers are poor.' The vial joins the organisation's stock, which pays you {fee} tokens."
+    },
+    {
+      "key": "underworld082.delivered",
+      "language": "es",
+      "file": "javascript/81-lower-district/62-underworld-copy-es-082.js",
+      "before": "Se entrega a {name} un frasco de agua de micelio de calidad {quality}. La red paga {fee} fichas y el frasco queda entre sus provisiones.",
+      "after": "Entregas a {name} un frasco de agua de micelio de calidad {quality}. Le da vueltas entre los dedos. «Al menos los guardáis de pie, ¿no? Los tapones no cierran bien». El frasco pasa a las reservas de la red, que te paga {fee} fichas."
+    },
+    {
+      "key": "underworld082.delivered",
+      "language": "hu",
+      "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js",
+      "before": "{name} megkapja a {quality} minőségű micéliumvizet tartalmazó fiolát. A hálózat {fee} zsetont fizet; a fiola a díler készletébe kerül.",
+      "after": "Átadsz {name} személynek egy {quality} minőségű micéliumvizes fiolát. A kapcsolat forgatja az ujjai között. „Legalább állítva tartjátok ezeket? Rosszak a dugók.” A fiola a hálózat készletébe kerül, te pedig {fee} zsetont kapsz érte."
+    },
+    {
+      "key": "underworld082.inspected",
+      "language": "fr",
+      "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "before": "Vous débouchez une fiole et la sentez : qualité {quality}. Vous trancherez à la prochaine discussion avec le dealer.",
+      "after": "Vous débouchez une fiole et examinez l'eau : qualité {quality}. Le dealer tend la main pour reprendre le flacon. « Alors ? » « Pas encore. Je dois décider si ce lot peut être vendu », répondez-vous. L'inspection est faite ; la décision sur la vente reste à prendre."
+    },
+    {
+      "key": "underworld082.inspected",
+      "language": "en",
+      "file": "javascript/81-lower-district/62-underworld-copy-en-082.js",
+      "before": "You uncork a vial and sniff it: {quality} quality. You’ll decide next time you talk with the dealer.",
+      "after": "You unstopper a vial and examine the water: quality {quality}. The dealer holds out a hand for it. 'Well?' 'Not yet. I need to decide whether the batch can be sold,' you reply. The inspection is done; the decision about selling is still pending."
+    },
+    {
+      "key": "underworld082.inspected",
+      "language": "es",
+      "file": "javascript/81-lower-district/62-underworld-copy-es-082.js",
+      "before": "Destapas un frasco y lo hueles: calidad {quality}. Lo decidirás en la próxima conversación con el camello.",
+      "after": "Destapas un frasco y examinas el agua: calidad {quality}. El vendedor alarga la mano para recuperarlo. «¿Y bien?». «Todavía no. Tengo que decidir si se puede vender el lote», respondes. La inspección ha terminado; aún queda decidir sobre la venta."
+    },
+    {
+      "key": "underworld082.inspected",
+      "language": "hu",
+      "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js",
+      "before": "Kinyitsz egy fiolát, és beleszagolsz. Minőség: {quality}. A dílerrel folytatott következő beszélgetésen döntesz.",
+      "after": "Kinyitsz egy fiolát, és megvizsgálod a vizet: minősége {quality}. Az árus nyújtja a kezét az üvegért. „Nos?” „Még nem. El kell döntenem, eladható-e ez a tétel” – feleled. A vizsgálat kész, de az eladásról még dönteni kell."
+    },
+    {
+      "key": "underworld082.blocked",
+      "language": "fr",
+      "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "before": "Vous suspendez les ventes de ce fournisseur pour aujourd’hui.",
+      "after": "Vous interrompez les ventes de ce fournisseur pour aujourd'hui. « Tu vas vraiment bloquer tout le lot pour ça ? », proteste le dealer. Une autre personne lui répond : « Et toi, combien de temps tu as passé à vérifier le lot ? » Les fioles restent de côté jusqu'au lendemain."
+    },
+    {
+      "key": "underworld082.blocked",
+      "language": "en",
+      "file": "javascript/81-lower-district/62-underworld-copy-en-082.js",
+      "before": "You suspend this supplier’s sales for the day.",
+      "after": "You stop this supplier's sales for today. 'You’re really stopping the whole batch over this?' the dealer protests. Someone else answers: 'And how long did you spend checking the batch?' The vials are set aside until tomorrow."
+    },
+    {
+      "key": "underworld082.blocked",
+      "language": "es",
+      "file": "javascript/81-lower-district/62-underworld-copy-es-082.js",
+      "before": "Las ventas de este proveedor quedan suspendidas por hoy.",
+      "after": "Suspendes las ventas de este proveedor por hoy. «¿De verdad vas a bloquear todo el lote por esto?», protesta el vendedor. Otra persona replica: «¿Y cuánto pasaste tú comprobando el lote?». Los frascos quedan apartados hasta mañana."
+    },
+    {
+      "key": "underworld082.blocked",
+      "language": "hu",
+      "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js",
+      "before": "Mára leállítod ennek a beszállítónak az eladásait.",
+      "after": "Mára leállítod a beszállító eladásait. „Tényleg az egész tételt leállítod emiatt?” – tiltakozik az árus. Valaki más közbevág: „És te mennyi ideig ellenőrizted a tételt?” A fiolák holnapig félrekerülnek."
+    },
+    {
+      "key": "underworld082.approved",
+      "language": "fr",
+      "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "before": "Vous laissez la vente se faire. Les gardes pourraient finir par s’y intéresser.",
+      "after": "Vous autorisez la vente du lot. Le dealer referme la caisse. « D'accord. Mais si les gardes posent des questions, je leur donne quel nom ? » Vous ne lui en donnez pas. Les ventes peuvent continuer, avec le risque d'attirer l'attention."
+    },
+    {
+      "key": "underworld082.approved",
+      "language": "en",
+      "file": "javascript/81-lower-district/62-underworld-copy-en-082.js",
+      "before": "You let the sale go ahead. The guards might end up taking an interest.",
+      "after": "You allow the batch to be sold. The dealer closes the crate. 'Fine. But if the guards start asking questions, whose name do I give them?' You give none. Sales can continue, with the risk of drawing attention."
+    },
+    {
+      "key": "underworld082.approved",
+      "language": "es",
+      "file": "javascript/81-lower-district/62-underworld-copy-es-082.js",
+      "before": "Dejas que la venta siga adelante. Puede que los guardias acaben interesándose.",
+      "after": "Autorizas la venta del lote. El vendedor cierra la caja. «Bien. Pero si los guardias empiezan a preguntar, ¿qué nombre les doy?». No le das ninguno. Las ventas pueden continuar, con el riesgo de llamar la atención."
+    },
+    {
+      "key": "underworld082.approved",
+      "language": "hu",
+      "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js",
+      "before": "Hagyod, hogy az eladás megtörténjen. Az őrök végül felfigyelhetnek rá.",
+      "after": "Engedélyezed a tétel árusítását. Az árus lezárja a ládát. „Rendben. De ha az őrök kérdezősködnek, kinek a nevét mondjam?” Nem adsz nevet. Az eladás folytatódhat, a lebukás kockázatával."
+    },
+    {
+      "key": "underworld082.protected",
+      "language": "fr",
+      "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "before": "Vous laissez le contact tranquille, au risque de déplaire au lieutenant.",
+      "after": "Vous laissez le contact tranquille. « Je peux reprendre mon travail ? » demande la personne. Vous vous écartez. Le lieutenant n'obtiendra pas la pression qu'il espérait exercer ; il pourrait vous en vouloir."
+    },
+    {
+      "key": "underworld082.protected",
+      "language": "en",
+      "file": "javascript/81-lower-district/62-underworld-copy-en-082.js",
+      "before": "You leave the contact alone, even if the lieutenant disapproves.",
+      "after": "You leave the contact alone. 'Can I get back to work?' the person asks. You step aside. The lieutenant will not get the pressure he hoped to apply; he may hold it against you."
+    },
+    {
+      "key": "underworld082.protected",
+      "language": "es",
+      "file": "javascript/81-lower-district/62-underworld-copy-es-082.js",
+      "before": "Dejas en paz al contacto, aunque al teniente no le guste.",
+      "after": "Decides dejar en paz al contacto. «¿Puedo volver a trabajar?», pregunta. Te apartas. El teniente no conseguirá ejercer la presión que esperaba; quizá te lo reproche."
+    },
+    {
+      "key": "underworld082.protected",
+      "language": "hu",
+      "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js",
+      "before": "Békén hagyod a kapcsolatot, még ha a hadnagy ellenzi is.",
+      "after": "Békén hagyod a kapcsolatot. „Visszamehetek dolgozni?” – kérdezi. Félreállsz. A hadnagy nem érheti el a remélt nyomásgyakorlást; lehet, hogy ezt a szemedre veti."
+    },
+    {
+      "key": "underworld082.abandoned",
+      "language": "fr",
+      "file": "javascript/81-lower-district/62-underworld-copy-fr-082.js",
+      "before": "Vous abandonnez la mission ; la branche de la rue s’en souviendra.",
+      "after": "Vous rendez au lieutenant la mission inachevée. Il lit le nom du contact, puis pose le papier à plat. « Je ne te demande pas d'aimer ce travail. Je te demande de me prévenir quand tu ne le fais pas. » La branche de la rue garde la trace de votre abandon."
+    },
+    {
+      "key": "underworld082.abandoned",
+      "language": "en",
+      "file": "javascript/81-lower-district/62-underworld-copy-en-082.js",
+      "before": "You abandon the job. The street branch will remember.",
+      "after": "You return the unfinished assignment to the lieutenant. He reads the contact's name, then lays the paper flat. 'I'm not asking you to like the work. I'm asking you to tell me when you won't do it.' The street branch records your withdrawal."
+    },
+    {
+      "key": "underworld082.abandoned",
+      "language": "es",
+      "file": "javascript/81-lower-district/62-underworld-copy-es-082.js",
+      "before": "Abandonas el encargo. La rama callejera lo recordará.",
+      "after": "Devuelves al teniente la misión sin terminar. Lee el nombre del contacto y deja el papel sobre la mesa. «No te pido que te guste este trabajo. Te pido que me avises cuando no pienses hacerlo». La rama de la calle deja constancia de tu abandono."
+    },
+    {
+      "key": "underworld082.abandoned",
+      "language": "hu",
+      "file": "javascript/81-lower-district/62-underworld-copy-hu-082.js",
+      "before": "Feladod a feladatot. Az utcai ág emlékezni fog rá.",
+      "after": "Visszaadod a hadnagynak a befejezetlen megbízást. Elolvassa a kapcsolat nevét, majd kisimítja a papírt. „Nem azt kérem, hogy szeresd ezt a munkát. Azt kérem, hogy szólj, ha nem végzed el.” Az utcai ág feljegyzi a visszalépésedet."
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "council.hearings.result.noSanction": {
+    "fr": "Il n’y a aucune sanction en cours à contester. Le greffier vérifie une deuxième fois, puis vous rend le dossier. « Pour une fois, c’est une bonne nouvelle. »",
+    "en": "There is no active sanction to appeal. The clerk checks a second time, then hands back the file. “For once, that is good news.”",
+    "es": "No hay ninguna sanción vigente que recurrir. El escribiente comprueba el registro otra vez y le devuelve el expediente. «Por una vez, es una buena noticia».",
+    "hu": "Nincs hatályos szankció, amely ellen fellebbezhetne. Az írnok még egyszer ellenőrzi a nyilvántartást, majd visszaadja az iratot. „Kivételesen ez jó hír.”"
+  },
+  "council.hearings.result.appealGranted": {
+    "fr": "Le Conseil annule la sanction. Vous entendez le greffier demander s’il doit aussi rayer l’accusation. « Non. La décision seulement », répond une voix. Le dossier reste plus épais qu’avant l’audience.",
+    "en": "The Council overturns the sanction. You hear the clerk ask whether the accusation should be crossed out too. “No. Just the decision,” someone replies. The file is still thicker than before the hearing.",
+    "es": "El Consejo anula la sanción. Oye al escribiente preguntar si también debe tachar la acusación. «No. Solo la decisión», responde una voz. El expediente sigue siendo más grueso que antes de la audiencia.",
+    "hu": "A Tanács visszavonja a büntetést. Hallja, ahogy az írnok megkérdezi, a vádat is áthúzza-e. „Nem. Csak a határozatot” – feleli valaki. Az iratcsomó így is vastagabb marad, mint a meghallgatás előtt."
+  },
+  "council.hearings.result.appealDenied": {
+    "fr": "L’appel est rejeté. « Vous pouvez au moins noter que j’ai contesté ? » demandez-vous. Le greffier montre la ligne qu’il vient de remplir. Il ne relève pas les yeux.",
+    "en": "The appeal is denied. “Can you at least record that I objected?” you ask. The clerk points to the line he has just written. He does not look up.",
+    "es": "Se rechaza el recurso. «¿Puede al menos anotar que me opuse?», preguntas. El escribiente señala la línea que acaba de rellenar. No levanta la vista.",
+    "hu": "A fellebbezést elutasítják. „Legalább azt feljegyzi, hogy vitattam a döntést?” – kérdezi. Az írnok a frissen kitöltött sorra mutat. Fel sem néz."
+  },
+  "council.hearings.result.cleared": {
+    "fr": "Le Conseil vous met hors de cause pour {charge}. Le greffier s’arrête avant d’écrire votre nom dans la colonne des condamnés. Il change de page, sans commentaire.",
+    "en": "The Council clears you of {charge}. The clerk pauses before writing your name in the convictions column. He turns to a different page without comment.",
+    "es": "El Consejo te absuelve de {charge}. El escribiente se detiene antes de escribir tu nombre en la columna de condenas. Pasa a otra página sin decir nada.",
+    "hu": "A Tanács felmenti a {charge} vádja alól. Az írnok megáll, mielőtt a nevét az elítéltek oszlopába írná. Szó nélkül másik lapra fordít."
+  },
+  "council.hearings.result.warning": {
+    "fr": "Pour {charge}, le Conseil prononce un avertissement. Pas de jetons à payer. Le greffier vous fait tout de même signer une ligne : « Que personne ne dise ensuite qu’on ne vous a rien dit. »",
+    "en": "For {charge}, the Council issues a warning. No tokens are owed. The clerk still asks you to sign a line: “So nobody can say later that you weren’t told.”",
+    "es": "Por {charge}, el Consejo dicta una advertencia. No hay jetones que pagar. Aun así, el escribiente te hace firmar una línea: «Para que luego nadie diga que no se le avisó».",
+    "hu": "A {charge} ügyében a Tanács figyelmeztetést ad. Zsetont nem kell fizetnie. Az írnok mégis aláírat egy sort: „Hogy később senki ne mondhassa, hogy nem szóltunk.”"
+  },
+  "council.hearings.result.fine": {
+    "fr": "Pour {charge}, la décision est défavorable : {amount} jetons sont prélevés. Le greffier compte les pièces, en écarte une usée, puis la reprend. « Celle-là aussi, ça ira. »",
+    "en": "The ruling goes against you on {charge}: {amount} tokens are taken. The clerk counts them, sets aside a worn one, then takes it back. “That one will do as well.”",
+    "es": "El fallo te es desfavorable por {charge}: te cobran {amount} jetones. El escribiente los cuenta, aparta uno gastado y luego lo recoge. «Este también sirve».",
+    "hu": "A {charge} ügyében ön ellen döntenek: {amount} zsetont vonnak le. Az írnok megszámolja őket, félretesz egy kopott darabot, aztán mégis visszaveszi. „Ez is jó lesz.”"
+  },
+  "council.hearings.result.fineAndRestriction": {
+    "fr": "Le Conseil vous sanctionne pour {charge} : {amount} jetons prélevés et autorisations sensibles révoquées. Un garde reçoit la liste des permis annulés. Il la plie avant même que vous ayez fini de la lire.",
+    "en": "The Council penalizes you for {charge}: {amount} tokens taken and sensitive permits revoked. A guard receives the list of cancelled permits and folds it before you have finished reading it.",
+    "es": "El Consejo te sanciona por {charge}: cobra {amount} jetones y revoca los permisos sensibles. Un guardia recibe la lista de autorizaciones anuladas y la dobla antes de que termines de leerla.",
+    "hu": "A Tanács a {charge} ügyében büntetést szab ki: {amount} zsetont levonnak, és a különleges engedélyeit visszavonják. Egy őr átveszi az érvénytelenített engedélyek listáját, és összehajtja, mielőtt végigolvasná."
+  },
+  "council.hearings.result.fine.partial": {
+    "fr": "Pour {charge}, l’amende s’élève à {total} jetons. Vous en versez {amount}. Le greffier écrit {remaining} dans la colonne des sommes dues et pousse le registre vers vous pour que vous puissiez vérifier.",
+    "en": "The fine for {charge} is {total} tokens. You pay {amount}. The clerk writes {remaining} in the outstanding balance column and turns the register so you can check it.",
+    "es": "La multa por {charge} asciende a {total} jetones. Pagas {amount}. El escribiente anota {remaining} en la columna de deuda y gira el libro para que puedas comprobarlo.",
+    "hu": "A {charge} ügyében kiszabott bírság {total} zseton. Ebből {amount} zsetont fizet be. Az írnok a fennmaradó {remaining} zsetont tartozásként jegyzi fel, majd maga felé fordítja a nyilvántartást, hogy ellenőrizhesse."
+  },
+  "council.hearings.result.fineAndRestriction.partial": {
+    "fr": "Pour {charge}, l’amende est de {total} jetons. {amount} sont prélevés, {remaining} restent dus et vos autorisations sensibles sont révoquées. « L’argent pourra attendre », dit le greffier. Il vous tend d’abord la liste des permis perdus.",
+    "en": "The fine for {charge} is {total} tokens. {amount} are taken, {remaining} remain unpaid, and your sensitive permits are revoked. “The money can wait,” says the clerk, handing you the cancelled-permit list first.",
+    "es": "La multa por {charge} es de {total} jetones. Se cobran {amount}, quedan {remaining} pendientes y se revocan tus permisos sensibles. «El dinero puede esperar», dice el escribiente, entregándote primero la lista de permisos anulados.",
+    "hu": "A {charge} ügyében kiszabott bírság {total} zseton. Ebből {amount} zsetont levonnak, {remaining} zseton még hátravan, és a különleges engedélyeit visszavonják. „A pénz várhat” – mondja az írnok, és előbb a visszavont engedélyek listáját adja át."
+  },
+  "council.registers.result.complaint": {
+    "fr": "Votre plainte porte désormais le numéro {id}. Le greffier souffle sur l’encre, puis glisse la feuille sous une pile épaisse. « Gardez ce numéro. On vous le demandera. »",
+    "en": "Your complaint now bears the number {id}. The clerk blows on the ink, then slides the sheet beneath a thick stack. “Keep that number. Someone will ask for it.”",
+    "es": "Tu denuncia lleva ahora el número {id}. El escribiente sopla la tinta y desliza la hoja bajo un montón de expedientes. «Guarda el número. Te lo pedirán».",
+    "hu": "Panaszát {id} számon iktatták. Az írnok megfújja a tintát, majd a lapot egy vastag iratköteg alá csúsztatja. „Őrizze meg ezt a számot. Kérni fogják.”"
+  },
+  "council.office.hearings.description": {
+    "fr": "Une table surélevée, un banc qui grince et plusieurs chaises pour ceux qu’on autorise à parler. On entend parfois davantage les plumes que les voix.",
+    "en": "A raised table, a creaking bench, and a few chairs for those permitted to speak. Sometimes the scratching of pens is louder than the voices.",
+    "es": "Una mesa elevada, un banco que cruje y unas pocas sillas para quienes tienen permiso de hablar. A veces se oyen más las plumas que las voces.",
+    "hu": "Emelvényre állított asztal, nyikorgó pad és néhány szék azoknak, akik szót kaphatnak. Néha a tollak sercegése hangosabb, mint a beszéd."
+  },
+  "council.description.3.1": {
+    "fr": "Près du guichet, une femme tente de faire tenir trois dossiers dans une seule enveloppe. Un garçon lui tend un bout de ficelle. Le greffier leur fait signe d’avancer ; elle n’a pas encore fini son nœud.",
+    "en": "Near the counter, a woman tries to squeeze three files into one envelope. A boy offers her a piece of string. The clerk waves them forward; she has not finished the knot.",
+    "es": "Junto a la ventanilla, una mujer intenta meter tres expedientes en un solo sobre. Un chico le ofrece un trozo de cuerda. El escribiente les hace avanzar; ella aún no ha terminado el nudo.",
+    "hu": "Az ügyfélablaknál egy asszony három iratcsomót próbál egyetlen borítékba gyömöszölni. Egy fiú madzagot nyújt neki. Az írnok int, hogy menjenek tovább; a csomó még nincs kész."
+  },
+  "council.description.4.1": {
+    "fr": "La porte de la salle d’audience s’ouvre. Deux personnes en sortent sans se regarder. L’une s’arrête pour relire un papier ; l’autre descend déjà l’escalier. Le suivant est appelé.",
+    "en": "The hearing-room door opens. Two people come out without looking at each other. One stops to reread a paper; the other is already heading down the stairs. The next name is called.",
+    "es": "Se abre la puerta de la sala de audiencias. Salen dos personas sin mirarse. Una se detiene a releer un papel; la otra ya baja las escaleras. Llaman al siguiente.",
+    "hu": "Kinyílik a tárgyalóterem ajtaja. Ketten jönnek ki, egymásra sem néznek. Az egyik megáll, hogy újraolvasson egy papírt; a másik már lefelé megy a lépcsőn. Szólítják a következőt."
+  },
+  "council.civic.listen.result": {
+    "fr": "{name} remonte plusieurs fois au début de son histoire, comme si un détail avait été oublié. Puis s’arrête net. « Je me répète, là ? » Vous dites que non. Ce n’est pas tout à fait vrai. Vous avez néanmoins écouté jusqu’au bout.",
+    "en": "{name} starts the story over several times, as if a detail has been left out. Then stops. “Am I repeating myself?” You say no. It is not entirely true. You have listened to the end, though.",
+    "es": "{name} vuelve varias veces al principio de su historia, como si hubiera olvidado un detalle. De pronto se detiene. «¿Me estoy repitiendo?». Dices que no. No es del todo cierto. Pero has escuchado hasta el final.",
+    "hu": "{name} többször is elölről kezdi a történetét, mintha kihagyott volna valami részletet. Aztán hirtelen elhallgat. „Ugye ismétlem magam?” Azt mondja, nem. Ez nem egészen igaz. De végighallgatta."
+  },
+  "council.civic.letter.refused.service": {
+    "fr": "{name} répond sur un feuillet presque vide : « Je ne connais pas vos intentions. Je dois parler de ce que vous avez fait. Pour l’instant, j’en sais trop peu. »",
+    "en": "{name} replies on an almost blank slip of paper: “I don’t know your intentions. I have to speak about what you have done. Right now, I know too little.”",
+    "es": "{name} responde en una hoja casi vacía: «No conozco tus intenciones. Tengo que hablar de lo que has hecho. Por ahora sé demasiado poco».",
+    "hu": "{name} szinte üres cédulán válaszol: „Nem ismerem a szándékait. Arról kell beszélnem, amit tett. Egyelőre túl keveset tudok.”"
+  },
+  "council.civic.letter.refused.confidence": {
+    "fr": "La lettre de {name} a été pliée deux fois. « Les gens du guichet disent du bien de vous. Tant mieux. Cela ne veut pas dire que je vous confierais ma voix. Pas encore. »",
+    "en": "The letter from {name} has been folded twice. “People at the counter speak well of you. Good. That does not mean I would put my vote in your hands. Not yet.”",
+    "es": "La carta de {name} está doblada dos veces. «En la ventanilla hablan bien de ti. Me alegro. Eso no quiere decir que te confiaría mi voto. Todavía no».",
+    "hu": "{name} levele kétszer is össze van hajtva. „A pultnál jókat mondanak magáról. Örülök. Ettől még nem bíznám magára a szavazatomat. Egyelőre nem.”"
+  },
+  "council.account097.pending": {
+    "fr": "Deux pétitionnaires distincts demandent des comptes à {name}, qui préside le Conseil. Leur requête est sur le registre ; l’audience est prévue à partir du jour {day}. On a laissé libre une case pour la réponse.",
+    "en": "Two separate petitioners are challenging {name}, the Council chair. Their request is on the register; the hearing is due from day {day}. A space has been left blank for the response.",
+    "es": "Dos peticionarios distintos piden cuentas a {name}, que preside el Consejo. Su petición figura en el registro; la audiencia está prevista a partir del día {day}. Han dejado un espacio en blanco para la respuesta.",
+    "hu": "Két külön kérelmező kér számon döntéseket {name} tanácselnökön. A beadvány bekerült a nyilvántartásba; a meghallgatás a(z) {day}. naptól várható. A válasznak üres helyet hagytak."
+  },
+  "council.account097.finished": {
+    "fr": "L’audience concernant {name} est close. Dans le registre, le résultat tient sur une ligne : {result}. Les pétitions restent attachées au dossier.",
+    "en": "The hearing concerning {name} is over. In the register, the outcome takes one line: {result}. The petitions remain attached to the file.",
+    "es": "La audiencia relativa a {name} ha terminado. En el registro, el resultado ocupa una sola línea: {result}. Las peticiones siguen adjuntas al expediente.",
+    "hu": "Lezárult a {name} ügyében tartott meghallgatás. A nyilvántartásban egyetlen sor áll az eredménynél: {result}. A beadványokat az aktához csatolva hagyták."
+  },
+  "council.diplomacy097.refused": {
+    "fr": "La réponse arrive sans signature : « Non. » Le greffier retourne le feuillet, cherchant la suite. Il n’y en a pas. Le réseau clandestin refuse de négocier.",
+    "en": "The reply arrives unsigned: “No.” The clerk turns the slip over, looking for the rest. There is none. The underground network refuses to negotiate.",
+    "es": "La respuesta llega sin firma: «No». El escribiente da la vuelta al papel, buscando el resto. No hay nada más. La red clandestina se niega a negociar.",
+    "hu": "A válasz aláírás nélkül érkezik: „Nem.” Az írnok megfordítja a lapot, hátha a hátoldalon folytatódik. Nem folytatódik. Az illegális hálózat nem tárgyal."
+  },
+  "council.diplomacy097.agreement.information": {
+    "fr": "L’intermédiaire a indiqué des voies d’approvisionnement possibles. Dans la colonne des biens reçus, le greffier trace un zéro. « Les chemins, ce n’est pas de la nourriture », dit-il. Aucune provision n’a été remise.",
+    "en": "The intermediary has described possible supply routes. In the goods-received column, the clerk writes a zero. “Routes aren’t food,” he says. No provisions were delivered.",
+    "es": "El intermediario ha indicado posibles rutas de abastecimiento. En la columna de bienes recibidos, el escribiente escribe un cero. «Los caminos no se comen», dice. No se han entregado provisiones.",
+    "hu": "A közvetítő lehetséges utánpótlási útvonalakat nevezett meg. Az átvett készletek rovatába az írnok nullát ír. „Az útvonalakat nem lehet megenni” – mondja. Ellátmány nem érkezett."
+  },
+  "council.diplomacy097.agreement.decline": {
+    "fr": "La proposition de l’intermédiaire a été refusée. Un espace entier du procès-verbal est laissé vide : celui où l’on aurait dû inscrire les conditions de l’accord.",
+    "en": "The intermediary’s proposal was declined. A whole section of the record remains blank: the part where the terms of an agreement would have gone.",
+    "es": "Se ha rechazado la propuesta del intermediario. Queda en blanco toda una sección del acta: la que habría recogido las condiciones del acuerdo.",
+    "hu": "A közvetítő ajánlatát elutasították. A jegyzőkönyv egy teljes rovata üresen marad: oda kerültek volna a megállapodás feltételei."
+  },
+  "council.autonomy098.pact": {
+    "fr": "{first} et {second} ont conclu un accord public au sujet de « {axis} », valable jusqu’au jour {until}. Leurs deux noms figurent sur la même ligne. Les votes à venir diront ce que cet accord vaut.",
+    "en": "{first} and {second} have made a public agreement on “{axis}”, valid until day {until}. Their names share a line in the register. The votes ahead will show what the agreement is worth.",
+    "es": "{first} y {second} han alcanzado un acuerdo público sobre «{axis}», válido hasta el día {until}. Sus nombres figuran en la misma línea del registro. Las próximas votaciones mostrarán cuánto vale el acuerdo.",
+    "hu": "{first} és {second} nyilvános megállapodást kötött „{axis}” ügyében, amely a(z) {until}. napig érvényes. Nevük ugyanabban a sorban szerepel. A következő szavazások megmutatják, mennyit ér az egyezség."
+  },
+  "council.politics099.break": {
+    "fr": "Jour {day} : {first} et {second} ont voté en sens opposé sur {axis}. Leur accord est rompu. Le registre ne garde que leurs deux noms et deux marques dans des colonnes différentes.",
+    "en": "Day {day}: {first} and {second} voted on opposite sides over {axis}. Their agreement has ended. The register shows only their names and two marks in different columns.",
+    "es": "Día {day}: {first} y {second} votaron en sentidos opuestos sobre {axis}. Su acuerdo se ha roto. En el registro solo quedan sus nombres y dos marcas en columnas distintas.",
+    "hu": "{day}. nap: {first} és {second} ellentétesen szavazott {axis} ügyében. Megállapodásuk megszűnt. A nyilvántartásban csak a két név és két jel maradt, két külön oszlopban."
+  },
+  "council.affairs093.decision.approved": {
+    "fr": "Le Conseil a autorisé une redistribution. Le relevé fait état de {count} remises réellement effectuées ; il ne dit pas combien de personnes sont reparties les mains vides.",
+    "en": "The Council authorized redistribution. The record shows {count} transfers actually made; it does not say how many people left empty-handed.",
+    "es": "El Consejo autorizó un reparto. El registro indica {count} entregas efectivamente realizadas; no dice cuántas personas se marcharon con las manos vacías.",
+    "hu": "A Tanács engedélyezte a szétosztást. A kimutatás szerint {count} átadás valóban megtörtént; arról nem ír, hányan távoztak üres kézzel."
+  },
+  "council.affairs093.decision.declined": {
+    "fr": "Le Conseil n’a pas autorisé la redistribution. La requête reste classée avec la décision. Aucune remise n’a été ordonnée.",
+    "en": "The Council did not authorize redistribution. The request has been filed with the decision. No transfer was ordered.",
+    "es": "El Consejo no autorizó el reparto. La petición queda archivada junto a la decisión. No se ordenó ninguna entrega.",
+    "hu": "A Tanács nem engedélyezte az osztást. A kérelmet a határozattal együtt iktatták. Átadásra nem adtak utasítást."
+  },
+  "council.affairs097.decision.approved": {
+    "fr": "Le Conseil a accepté d’intervenir. {count} mesures ont réellement été exécutées ; le registre conserve les noms de ceux qui en ont bénéficié.",
+    "en": "The Council agreed to intervene. {count} measures were actually carried out; the register keeps the beneficiaries’ names.",
+    "es": "El Consejo aceptó intervenir. Se ejecutaron {count} medidas; los nombres de las personas beneficiadas figuran en el registro.",
+    "hu": "A Tanács elfogadta a beavatkozást. {count} intézkedést ténylegesen végrehajtottak; a kedvezményezettek neve a nyilvántartásban szerepel."
+  },
+  "council.affairs097.decision.declined": {
+    "fr": "Le Conseil a refusé d’intervenir. Le dossier retourne au greffe sans mesure exécutée.",
+    "en": "The Council declined to intervene. The case returns to the registry with no measure carried out.",
+    "es": "El Consejo se negó a intervenir. El expediente vuelve al registro sin ninguna medida ejecutada.",
+    "hu": "A Tanács nem hagyta jóvá a beavatkozást. Az ügy intézkedés nélkül kerül vissza az iktatóba."
+  },
+  "council.affairs093.decision.water.approved": {
+    "fr": "Le Conseil a autorisé une redistribution d’eau. Le relevé dénombre {count} remises effectives. À côté du chiffre, quelqu’un a noté : « Gourdes, pas promesses. »",
+    "en": "The Council authorized a water redistribution. The record lists {count} transfers actually made. Beside the figure someone has written, “Canteens, not promises.”",
+    "es": "El Consejo autorizó un reparto de agua. El registro recoge {count} entregas efectivas. Junto a la cifra, alguien ha escrito: «Cantimploras, no promesas».",
+    "hu": "A Tanács jóváhagyta a víz szétosztását. A nyilvántartás {count} tényleges átadást mutat. A szám mellett valaki ezt írta: „Kulacsok, nem ígéretek.”"
+  },
+  "council.affairs093.decision.water.declined": {
+    "fr": "La demande d’eau a été rejetée. Un greffier a barré la case « distribution » sans remplir celle des noms. Aucune gourde n’a été remise par cette décision.",
+    "en": "The water petition was denied. A clerk crossed out the distribution box without filling in any names. No canteen was handed out under this decision.",
+    "es": "Se rechazó la petición de agua. Un escribiente tachó la casilla «reparto» sin escribir ningún nombre. Esta decisión no entregó ninguna cantimplora.",
+    "hu": "A vízre vonatkozó kérelmet elutasították. Egy írnok áthúzta a „szétosztás” rovatot anélkül, hogy neveket írt volna be. E döntés alapján senki nem kapott kulacsot."
+  },
+  "council.affairs093.decision.food.approved": {
+    "fr": "Le Conseil a approuvé le partage de nourriture. Le relevé enregistre {count} remises effectives. Les signatures occupent une petite colonne ; les discussions qui ont précédé le vote n’y figurent pas.",
+    "en": "The Council approved food sharing. The record lists {count} transfers actually made. The signatures take up a narrow column; the arguments before the vote are not recorded there.",
+    "es": "El Consejo aprobó el reparto de comida. El registro recoge {count} entregas efectivas. Las firmas ocupan una columna estrecha; las discusiones previas a la votación no figuran en ella.",
+    "hu": "A Tanács jóváhagyta az élelem megosztását. A kimutatás {count} tényleges átadást rögzít. Az aláírások egy keskeny oszlopba férnek; a szavazás előtti viták nem szerepelnek ott."
+  },
+  "council.affairs093.decision.food.declined": {
+    "fr": "Le Conseil a refusé le partage des vivres. Le nombre d’interventions reste à zéro. Le procès-verbal tient sur quelques lignes ; les repas manquants, eux, ne disparaissent pas du dossier.",
+    "en": "The Council refused to share provisions. The number of transfers remains zero. The minutes take only a few lines; the missing meals do not disappear with them.",
+    "es": "El Consejo rechazó repartir víveres. El número de entregas sigue en cero. El acta ocupa unas pocas líneas; las comidas que faltan no desaparecen por ello.",
+    "hu": "A Tanács elutasította az élelem megosztását. Az átadások száma nulla maradt. A jegyzőkönyv néhány sor; a hiányzó étkezések ettől még nem tűnnek el."
+  },
+  "council.affairs097.decision.housing.approved": {
+    "fr": "Le Conseil a reconnu la détresse de ces foyers. {count} aides en jetons sont réellement parvenues aux personnes concernées, prélevées sur d’autres habitants volontaires. Aucun nouveau logement n’a été créé.",
+    "en": "The Council acknowledged these households’ hardship. {count} token transfers actually reached the affected residents, supplied by willing neighbours. No new home was created.",
+    "es": "El Consejo reconoció la precariedad de esos hogares. Se realizaron {count} ayudas en jetones aportadas por vecinos voluntarios. No se creó ninguna vivienda nueva.",
+    "hu": "A Tanács elismerte a háztartások nehéz helyzetét. {count} önkéntes lakóktól származó zsetonos segítség jutott el az érintettekhez. Új lakás nem jött létre."
+  },
+  "council.affairs097.decision.housing.declined": {
+    "fr": "Le Conseil n’a pas accepté de solliciter d’aide en jetons pour ces foyers. La demande reste au registre ; aucune contribution n’a été transférée.",
+    "en": "The Council declined to seek token assistance for these households. The petition remains on file; no contribution was transferred.",
+    "es": "El Consejo no aceptó solicitar ayuda en jetones para esos hogares. La petición permanece en el registro; no se transfirió ninguna contribución.",
+    "hu": "A Tanács nem járult hozzá, hogy zsetonos segítséget kérjen ezeknek a háztartásoknak. A kérelem az irattárban marad; átadás nem történt."
+  },
+  "council.affairs097.decision.housing.blocked": {
+    "fr": "Le Conseil a accepté le principe d’une aide aux foyers, mais aucune contribution n’a pu être transférée au moment de l’exécution. Pas de jetons reçus. La décision reste inscrite.",
+    "en": "The Council agreed in principle to household assistance, but no contribution could be transferred when the order was carried out. No tokens were received. The ruling remains on record.",
+    "es": "El Consejo aceptó en principio ayudar a esos hogares, pero no se pudo realizar ninguna transferencia al ejecutar la medida. No se recibieron jetones. La decisión sigue registrada.",
+    "hu": "A Tanács elvben elfogadta a háztartások támogatását, de a végrehajtáskor nem lehetett hozzájárulást átadni. Nem érkezett zseton. A határozat a nyilvántartásban marad."
+  },
+  "council.affairs097.decision.labor.approved": {
+    "fr": "Le Conseil est intervenu dans les retenues de salaire documentées. {count} blocages ont été levés. Le greffe note la fin des retenues, sans prétendre que les salaires manquants ont déjà été versés.",
+    "en": "The Council intervened in documented wage holds. {count} holds were lifted. The registry records their end without claiming the missing pay has already been delivered.",
+    "es": "El Consejo intervino en retenciones salariales documentadas. Se levantaron {count} bloqueos. El registro anota el fin de las retenciones, sin afirmar que ya se hayan pagado los salarios pendientes.",
+    "hu": "A Tanács intézkedett az igazolt bérvisszatartások ügyében. {count} visszatartást megszüntettek. A nyilvántartás a zárolás végét rögzíti, nem állítja, hogy az elmaradt béreket már kifizették."
+  },
+  "council.affairs097.decision.labor.declined": {
+    "fr": "Le Conseil a refusé d’intervenir sur les pertes de revenus. Aucune retenue documentée n’est levée par cette décision. Le dossier revient au registre.",
+    "en": "The Council declined to intervene in the income losses. No documented wage hold was lifted by this decision. The file returns to the registry.",
+    "es": "El Consejo se negó a intervenir ante la pérdida de ingresos. Esta decisión no levantó ninguna retención salarial documentada. El expediente vuelve al registro.",
+    "hu": "A Tanács nem intézkedett a jövedelemkiesések ügyében. E döntés egyetlen igazolt bérvisszatartást sem oldott fel. Az ügy visszakerül az iktatóba."
+  },
+  "council.affairs097.decision.labor.blocked": {
+    "fr": "Le Conseil a voté une intervention, mais aucune retenue salariale encore active ne pouvait être levée au moment de l’exécution. Les pertes de revenus constatées ne sont pas réparées par un vote.",
+    "en": "The Council voted to intervene, but no active wage hold could be lifted when the order was carried out. A vote alone cannot repair recorded income losses.",
+    "es": "El Consejo votó intervenir, pero al ejecutar la orden ya no había ninguna retención salarial activa que levantar. Un voto por sí solo no repara las pérdidas de ingresos registradas.",
+    "hu": "A Tanács megszavazta a beavatkozást, de a végrehajtáskor már nem volt feloldható, aktív bérvisszatartás. A megállapított jövedelemkiesést egy szavazás önmagában nem pótolja."
+  },
+  "council.leadership096.coalition.result.compassionate.support": {
+    "fr": "Le greffe consigne l’accord de {name} pour appuyer une position commune sur {axis}. Une remarque accompagne la signature : « Il faudra aussi la défendre devant ceux qui n’auront rien gagné. »",
+    "en": "The registry records {name}’s agreement to back a shared position on {axis}. A note accompanies the signature: “We will also have to defend it to those who gain nothing.”",
+    "es": "El registro consigna el acuerdo de {name} para apoyar una posición común sobre {axis}. Junto a la firma hay una nota: «También habrá que defenderla ante quienes no ganen nada».",
+    "hu": "Az iktató rögzíti, hogy {name} támogat egy közös álláspontot {axis} ügyében. Az aláírás mellett megjegyzés áll: „Azok előtt is meg kell majd védenünk, akik semmit sem nyernek vele.”"
+  },
+  "council.leadership096.coalition.result.compassionate.oppose": {
+    "fr": "{name} accepte de s’opposer avec vous à une orientation sur {axis}. Sur le feuillet remis au greffe : « Pas pour humilier ceux qui la défendent. Pour éviter qu’on oublie qui en paiera le prix. »",
+    "en": "{name} agrees to oppose a position on {axis} with you. On the paper filed with the clerk: “Not to humiliate the people arguing for it. To stop us forgetting who will pay for it.”",
+    "es": "{name} acepta oponerse contigo a una orientación sobre {axis}. En la hoja entregada al registro: «No para humillar a quienes la defienden. Para que no olvidemos quién pagará el precio».",
+    "hu": "{name} beleegyezik, hogy önnel együtt ellenezzen egy {axis} tárgyú irányvonalat. Az iktatott lapon ez áll: „Nem azért, hogy megszégyenítsük a támogatóit. Hanem hogy ne feledjük, ki fizeti meg az árát.”"
+  },
+  "council.leadership096.coalition.result.stern.support": {
+    "fr": "{name} accepte de soutenir la ligne commune sur {axis}. Le feuillet porte une annotation sèche : « D’accord sur le fond. Je ne signerai pas une promesse qu’on ne peut pas tenir. »",
+    "en": "{name} agrees to support the shared line on {axis}. The slip bears a terse annotation: “Agreed on the substance. I will not sign a promise we cannot keep.”",
+    "es": "{name} acepta apoyar la línea común sobre {axis}. En la hoja hay una anotación escueta: «De acuerdo en lo esencial. No firmaré una promesa imposible de cumplir».",
+    "hu": "{name} elfogadja a közös irányvonal támogatását {axis} ügyében. A lapon szűkszavú megjegyzés áll: „A lényeggel egyetértek. Betarthatatlan ígéretet nem írok alá.”"
+  },
+  "council.leadership096.coalition.result.stern.oppose": {
+    "fr": "{name} accepte de combattre cette orientation sur {axis}. Le greffe reçoit une note en deux lignes : « Objections précises. Pas d’insultes. Je veux qu’on puisse relire ça après le vote. »",
+    "en": "{name} agrees to oppose this line on {axis}. The clerk receives a two-line note: “Specific objections. No insults. I want this to stand up when we read it after the vote.”",
+    "es": "{name} acepta combatir esa orientación sobre {axis}. El registro recibe una nota de dos líneas: «Objeciones concretas. Nada de insultos. Quiero poder releer esto después de votar».",
+    "hu": "{name} beleegyezik, hogy ellenezze a {axis} ügyében javasolt irányt. Az iktatóba kétsoros megjegyzés kerül: „Pontos kifogások. Sértegetés nélkül. A szavazás után is vállalható legyen.”"
+  },
+  "council.leadership096.coalition.result.cautious.support": {
+    "fr": "{name} accepte de se rapprocher de votre position sur {axis}, mais rature le mot « définitif » avant de signer. « On s’entend là-dessus. Pour le reste, on verra. »",
+    "en": "{name} agrees to move closer to your position on {axis}, but crosses out the word “final” before signing. “We agree on this. We will see about the rest.”",
+    "es": "{name} acepta acercarse a tu postura sobre {axis}, pero tacha la palabra «definitivo» antes de firmar. «En esto estamos de acuerdo. Lo demás ya veremos».",
+    "hu": "{name} közelebb kerül az ön álláspontjához {axis} ügyében, de aláírás előtt kihúzza a „végleges” szót. „Ebben egyetértünk. A többit majd meglátjuk.”"
+  },
+  "council.leadership096.coalition.result.cautious.oppose": {
+    "fr": "{name} accepte de s’opposer avec vous à cette orientation sur {axis}. Une condition, écrite au bas de la feuille : « Qu’on propose aussi une issue. Dire non ne suffira pas. »",
+    "en": "{name} agrees to oppose this line on {axis} with you. One condition is written at the bottom: “We should also offer a way forward. Saying no will not be enough.”",
+    "es": "{name} acepta oponerse contigo a esa orientación sobre {axis}. Al pie de la hoja figura una condición: «También tendremos que proponer una salida. Decir que no será insuficiente».",
+    "hu": "{name} vállalja, hogy önnel együtt ellenezze az {axis} tárgyú irányvonalat. A lap aljára egy feltételt ír: „Kiutat is javasoljunk. A nem önmagában kevés lesz.”"
+  },
+  "council.civic.listen.result.reserved": {
+    "fr": "{name} observe longtemps le bord du guichet. « Je sais pas par où commencer. » Après un silence : « Enfin, si. Mais ça ne changera peut-être rien. » Vous restez. La personne finit par raconter ce qui l’a amenée ici.",
+    "en": "{name} stares at the edge of the counter for a long time. “I don’t know where to begin.” After a silence: “Well, I do. But it might change nothing.” You stay. Eventually the person tells you what brought them here.",
+    "es": "{name} mira durante un buen rato el borde de la ventanilla. «No sé por dónde empezar». Tras un silencio: «Bueno, sí. Pero quizá no cambie nada». Te quedas. Al final, la persona cuenta qué la ha traído hasta aquí.",
+    "hu": "{name} sokáig a pult szélét nézi. „Nem tudom, hol kezdjem.” Kis csend után: „Dehogynem. Csak lehet, hogy semmi sem változik.” Ön ott marad. Végül elmondja, miért jött ide."
+  },
+  "council.civic.listen.result.talkative": {
+    "fr": "{name} parle si vite que vous perdez le fil au bout de quelques phrases. « Attendez, je reprends. Vous devez croire que je raconte n’importe quoi. » Puis un rire bref : « Non, en fait, c’est eux qui vont me faire perdre la tête. » Vous laissez la personne retrouver son histoire.",
+    "en": "{name} talks so fast you lose the thread after a few sentences. “Wait, I’ll start again. You must think I’m mad.” Then a short laugh: “No, actually, they’re the ones driving me mad.” You let the person find the thread again.",
+    "es": "{name} habla tan deprisa que pierdes el hilo a las pocas frases. «Espere, vuelvo a empezar. Debe pensar que no sé lo que digo». Luego suelta una risita: «No, en realidad son ellos los que van a hacerme perder la cabeza». Dejas que retome su historia.",
+    "hu": "{name} olyan gyorsan beszél, hogy néhány mondat után elveszíti a fonalat. „Várjon, újrakezdem. Biztos őrültnek tart.” Aztán felnevet: „Nem, igazából ők kergetnek az őrületbe.” Hagyja, hogy újra összeszedje a történetet."
+  },
+  "council.civic.listen.result.ordinary": {
+    "fr": "{name} explique son problème sans hausser la voix. À un moment, la personne s’interrompt pour demander l’heure. Vous la lui donnez ; elle fait un calcul de tête, soupire et termine ce qu’elle avait à dire. Vous n’avez pas de solution immédiate.",
+    "en": "{name} explains the problem without raising their voice. At one point they stop to ask the time. You tell them; they do a calculation in their head, sigh, and finish what they came to say. You have no immediate solution.",
+    "es": "{name} explica el problema sin alzar la voz. En un momento se detiene para preguntar la hora. Se la dices; hace un cálculo mental, suspira y termina lo que tenía que contar. No tienes una solución inmediata.",
+    "hu": "{name} hangemelés nélkül mondja el a gondját. Egyszer csak megáll, hogy megkérdezze az időt. Megmondja; fejben számol valamit, sóhajt, majd befejezi, amit el akart mondani. Azonnali megoldása nincs."
+  }
+}

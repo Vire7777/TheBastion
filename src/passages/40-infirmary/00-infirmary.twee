@@ -1,0 +1,29 @@
+:: BastionInfirmaryArrival
+<<run setup.World.arrive(3)>>\
+<<run setup.InfirmaryAdmission.ensureVisit()>>\
+<<set _stage = $infirmaryStage>>\
+<<nobr>>
+<section class="district-shell bastion-location-screen infirmary-screen">
+    <h1><<print setup.World.locationName(3)>></h1>
+
+    <<switch _stage>>
+        <<case "duration">>
+            <<include "InfirmaryDurationQuestion">>
+        <<case "housingChoice">>
+            <<include "InfirmaryHousingChoice">>
+        <<case "complete">>
+            <<include "InfirmaryAssignmentComplete">>
+        <<case "finished">>
+            <<include "InfirmaryFinished">>
+        <<default>>
+            <<include "InfirmaryQueueScene">>
+    <</switch>>
+    <<if setup.WorldState.hasSeenMap() and _stage is "finished">>
+        <div class="passage-actions infirmary-exit-actions">
+            <<link `setup.t("infirmary.district.action.leave317")` "BastionFirstEntry">>
+                <<run setup.InfirmaryAdmission.leaveQueue()>>
+            <</link>>
+        </div>
+    <</if>>
+</section>
+<</nobr>>

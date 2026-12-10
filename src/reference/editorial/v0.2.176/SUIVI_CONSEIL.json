@@ -1,0 +1,34 @@
+{
+  "base": "0.2.175",
+  "version": "0.2.176",
+  "purpose": "Humanisation ciblée des paroles et conclusions politiques existantes, sans extension narrative",
+  "changedNarrativeKeys": 11,
+  "translatedValuesModified": 44,
+  "sections": [
+    {
+      "checkpoint": 115,
+      "title": "Convaincre un conseiller sans inventer de second interlocuteur",
+      "narrativeKeys": 5
+    },
+    {
+      "checkpoint": 116,
+      "title": "Diplomatie : reponse ecrite, pas de rencontre imaginaire",
+      "narrativeKeys": 5
+    },
+    {
+      "checkpoint": 117,
+      "title": "Temoignages lors de la mise en cause pour corruption",
+      "narrativeKeys": 1
+    }
+  ],
+  "polishCheckpoint": 118,
+  "finalCheckpoint": 119,
+  "councilCareerFinished": false,
+  "previousWorkPreserved": {
+    "contextualEvents": 46,
+    "underworldLiteraryReview": true,
+    "firstCouncilPass": 18
+  },
+  "untouched": "Débats et souvenirs des fondateurs déjà aboutis, interface/états administratifs",
+  "next": "Poursuivre audit éditorial prudent du Conseil puis validation générale; ne pas inventer des rencontres."
+}

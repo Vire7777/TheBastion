@@ -1,0 +1,154 @@
+{
+  "sequence": 62,
+  "id": "serial_infirmary_body",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "serial.infirmary.lead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.infirmary.result.ask",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.infirmary.result.inspect",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.infirmary.result.inspect_unclear",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.infirmary.result.leave",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.ceremonial_burn",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 9,
+  "notes": "Six clés relues dans les quatre langues. Français, ouverture et témoignage déjà naturels conservés. Traductions de l’examen rendues moins littérales ; brûlure triangulaire à l’intérieur du poignet, créée avant la mort, et blessures mortelles ailleurs restent distinctes. L’inspection incertaine révèle encore la marque sans l’expliquer. L’indice compare bien une trace à celle des pinces chaudes des braseros, sans affirmer qu’un objet a été trouvé ni identifier le meurtrier. Indice inscrit dès l’ouverture, aucun effet ni ordre ajouté.",
+  "entries": {
+    "serial.infirmary.result.inspect": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Les blessures mortelles sont ailleurs. À l’intérieur du poignet, en revanche, une petite brûlure triangulaire a été faite alors que la victime vivait encore. Le bord est trop régulier pour un accident : du métal chauffé, posé exprès.",
+        "after": "Les blessures mortelles sont ailleurs. À l’intérieur du poignet, en revanche, une petite brûlure triangulaire a été faite alors que la victime vivait encore. Le bord est trop régulier pour un accident : du métal chauffé, posé exprès."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "The fatal injuries are elsewhere, but a small triangular burn on the inside of the wrist was made while the victim was still alive. It resembles a controlled mark from heated metal, not an accident.",
+        "after": "The fatal wounds are elsewhere. On the inside of the wrist is a small triangular burn, made while the victim was alive. Its even edges suggest someone deliberately pressed hot metal to the skin."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Las heridas mortales están en otra parte, pero la pequeña quemadura triangular en el interior de la muñeca fue hecha mientras la víctima seguía viva. Parece una marca controlada con metal calentado, no un accidente.",
+        "after": "Las heridas mortales están en otra parte. En la cara interna de la muñeca hay una pequeña quemadura triangular, hecha mientras la víctima seguía viva. Sus bordes regulares sugieren que alguien apoyó metal caliente sobre la piel a propósito."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A halálos sérülések máshol vannak, de a csukló belső oldalán lévő apró, háromszög alakú égést még az áldozat életében okozták. Inkább kontrollált, felhevített fémmel készített jelnek tűnik, mint balesetnek.",
+        "after": "A halálos sérülések máshol vannak. A csukló belső oldalán látható apró, háromszög alakú égést még az áldozat életében okozták. Szabályos a széle, mintha valaki szándékosan nyomott volna forró fémet a bőréhez."
+      }
+    },
+    "serial.infirmary.result.inspect_unclear": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Il y a trop de marques anciennes et récentes pour lire le corps correctement. L'aide vous montre pourtant une brûlure triangulaire très nette à l'intérieur du poignet que personne ne sait expliquer.",
+        "after": "Il y a trop de marques anciennes et récentes pour lire le corps correctement. L'aide vous montre pourtant une brûlure triangulaire très nette à l'intérieur du poignet que personne ne sait expliquer."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "There are too many marks, old and new, to read the body confidently. The orderly nevertheless points out a neat triangular burn on the inner wrist that nobody can explain.",
+        "after": "There are too many marks, old and new, to make sense of the injuries. The orderly points out a neat triangular burn on the inside of the wrist. Nobody can explain it."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Hay demasiadas marcas, antiguas y recientes, como para leer el cuerpo con seguridad. Aun así, el asistente señala una quemadura triangular limpia en la cara interna de la muñeca que nadie sabe explicar.",
+        "after": "Hay demasiadas marcas, antiguas y recientes, para saber qué ocurrió. Aun así, el auxiliar te señala una quemadura triangular bien definida en la cara interna de la muñeca. Nadie sabe explicarla."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Túl sok a régi és friss nyom ahhoz, hogy biztosan olvasni tudd a testet. Az ápoló mégis rámutat egy szabályos, háromszög alakú égésre a csukló belső oldalán, amelyet senki sem tud megmagyarázni.",
+        "after": "A régi és friss sérülések között nem könnyű eligazodni. Az ápoló egy szabályos, háromszög alakú égésre mutat a csukló belső oldalán. Senki sem tudja megmagyarázni."
+      }
+    },
+    "serial.infirmary.result.leave": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Vous vous écartez, mais derrière vous on parle déjà de l'étrange brûlure triangulaire au poignet.",
+        "after": "Vous vous écartez, mais derrière vous on parle déjà de l'étrange brûlure triangulaire au poignet."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "You move away, but the unexplained triangular burn on the wrist is already being discussed behind you.",
+        "after": "You move away, but the unexplained triangular burn on the wrist is already being discussed behind you."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Te apartas, pero detrás de ti ya están hablando de la inexplicable quemadura triangular de la muñeca.",
+        "after": "Te apartas, pero detrás de ti ya están hablando de la inexplicable quemadura triangular de la muñeca."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Eltávolodsz, de mögötted már az egészségügyi személyzet az érthetetlen, háromszög alakú csuklóégésről beszél.",
+        "after": "Odébb lépsz, de mögötted már a csuklón talált furcsa, háromszög alakú égésről beszélnek."
+      }
+    },
+    "serial.clue.ceremonial_burn": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Infirmerie — une petite brûlure triangulaire à l'intérieur du poignet correspond aux pinces chauffées utilisées autour des braseros cérémoniels.",
+        "after": "Infirmerie — une petite brûlure triangulaire à l'intérieur du poignet correspond aux pinces chauffées utilisées autour des braseros cérémoniels."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Infirmary — a small triangular burn on the inner wrist matches the heated tongs used around ceremonial braziers.",
+        "after": "Infirmary — a small triangular burn on the inner wrist matches the heated tongs used around ceremonial braziers."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Enfermería — una pequeña quemadura triangular en la muñeca coincide con pinzas calentadas usadas en braseros ceremoniales.",
+        "after": "Enfermería — una pequeña quemadura triangular en la cara interna de la muñeca coincide con la marca de las pinzas calientes que se usan junto a los braseros ceremoniales."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Gyengélkedő — a csukló belső oldalán lévő háromszög alakú égés a szertartási parázstartóknál használt forró fogóhoz hasonlít.",
+        "after": "Gyengélkedő — a csukló belső oldalán lévő apró, háromszög alakú égés a szertartási parázstartóknál használt forró fogók nyomának felel meg."
+      }
+    }
+  }
+}

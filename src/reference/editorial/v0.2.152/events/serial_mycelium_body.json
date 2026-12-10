@@ -1,0 +1,132 @@
+{
+  "sequence": 64,
+  "id": "serial_mycelium_body",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "serial.mycelium.lead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.mycelium.result.ask",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.mycelium.result.inspect",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.mycelium.result.inspect_unclear",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.mycelium.result.leave",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.press_diversion_target",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 3,
+  "localized_changes": 10,
+  "notes": "Six clés relues dans les quatre langues. Ouverture, inspection incertaine et départ conservés. Le témoignage passe en paroles directes, sans biographie supplémentaire ; son assertion sur ce que savait la personne responsable reste attribuée à la voix entendue. Tube ciré caché, prélèvement avant mesure officielle, ouverture et vidage préservés. Indice sans sexe imposé à la personne recherchée, avec le même degré d’incertitude sur la filière. Aucun ordre entre lieux ni acquisition conditionnée à l’inspection, aucun effet ajouté.",
+  "entries": {
+    "serial.mycelium.result.ask": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "« Il en gardait un peu. Aux presses. » On vous fait signe de parler moins fort. De réponse en réponse, le secret se précise : l'eau détournée était revendue. Le meurtrier savait où la chercher.",
+        "after": "« Il en gardait un peu. Aux presses. » On vous fait signe de parler moins fort. « Il revendait l’eau. La personne qui l’a tué savait où chercher. »"
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "\"He kept a little back. At the presses.\" Someone signals for you to lower your voice. Answer by answer, the secret emerges: the diverted water was being sold. The killer knew where to look for it.",
+        "after": "\"He kept a little back. At the presses.\" Someone signals for you to lower your voice. \"He sold the water. Whoever killed him knew where to look for it.\""
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "«Se quedaba un poco. En las prensas.» Te indican que bajes la voz. Respuesta a respuesta, el secreto se aclara: el agua desviada se revendía. Quien mató sabía dónde buscarla.",
+        "after": "«Se quedaba con un poco. En las prensas.» Te indican que bajes la voz. «Luego vendía el agua. Quien lo mató sabía dónde buscarla.»"
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "„Félretett belőle egy keveset. A préseknél.” Intenek, hogy halkabban beszélj. Válaszról válaszra kirajzolódik a titok: az eltérített vizet eladta. A gyilkos tudta, hol keresse.",
+        "after": "„Félretett belőle egy keveset. A préseknél.” Intenek, hogy halkabban beszélj. „Aztán eladta. Aki megölte, tudta, hol keresse a vizet.”"
+      }
+    },
+    "serial.mycelium.result.inspect": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Un petit tube ciré dissimulé part du poste de la victime. Il servait à siphonner de faibles quantités d'eau de mycélium avant la mesure officielle. Le tube a été ouvert et vidé.",
+        "after": "Un petit tube ciré part du poste de la victime, à l’abri des regards. Il servait à siphonner de faibles quantités d’eau de mycélium avant la mesure officielle. Le tube a été ouvert et vidé."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "A concealed waxed tube leads away from the victim's station. It was used to siphon small amounts of mycelium water before the official measure. The tube has been cut open and emptied.",
+        "after": "A concealed waxed tube leads away from the victim’s station. It was used to siphon small amounts of mycelium water before the official measurement. The tube has been cut open and emptied."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Un tubo encerado y oculto se aleja del puesto de la víctima. Se utilizaba para desviar pequeñas cantidades de agua de micelio antes de la medición oficial. El tubo ha sido abierto y vaciado.",
+        "after": "Un tubo encerado sale del puesto de la víctima, oculto a la vista. Se utilizaba para desviar pequeñas cantidades de agua de micelio antes de la medición oficial. El tubo ha sido abierto y vaciado."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Egy elrejtett, viaszolt cső vezet el az áldozat munkaállomásától. Kis mennyiségű micéliumvizet szívtak le rajta a hivatalos mérés előtt. A csövet felvágták és kiürítették.",
+        "after": "Egy elrejtett, viaszolt cső vezet el az áldozat munkaállomásától. Kis mennyiségű micéliumvizet szívtak le rajta a hivatalos mérés előtt. A csövet felvágták és kiürítették."
+      }
+    },
+    "serial.clue.press_diversion_target": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Travaux du mycélium — l’ouvrier mort détournait de l’eau de mycélium aux presses. Le hasard n’y est sans doute pour rien : le tueur semble remonter la filière de la drogue.",
+        "after": "Travaux du mycélium — l’ouvrier mort détournait de l’eau de mycélium aux presses. Le hasard n’y est sans doute pour rien : la personne qui l’a tué semble remonter la filière de la drogue."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Mycelium Works — the dead worker was secretly diverting mycelium water from the presses. Chance probably had nothing to do with it: the killer seems to be working along the drug trade.",
+        "after": "Mycelium Works — the dead worker was secretly diverting mycelium water from the presses. Chance probably had nothing to do with it: the killer seems to be following the drug supply chain."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Trabajos de Micelio — el obrero muerto desviaba en secreto agua de micelio de las prensas. Probablemente no fue casualidad: el asesino parece ir siguiendo la cadena de la droga.",
+        "after": "Trabajos de Micelio — el obrero muerto desviaba en secreto agua de micelio de las prensas. Probablemente no fue casualidad: quien lo mató parece ir siguiendo la cadena de la droga."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Micéliumművek — a halott munkás titokban micéliumvizet térített el a présekből. Aligha véletlen: a gyilkos mintha a drog útját követné végig.",
+        "after": "Micéliumművek — a halott munkás titokban micéliumvizet térített el a présekből. Aligha véletlen: a gyilkos mintha a drog útját követné végig."
+      }
+    }
+  }
+}

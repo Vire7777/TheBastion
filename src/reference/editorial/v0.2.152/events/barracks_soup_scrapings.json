@@ -1,0 +1,316 @@
+{
+  "sequence": 17,
+  "id": "barracks_soup_scrapings",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "barracks.daily.soup.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.soup.result.eat_good",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.soup.result.eat_thin",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.soup.result.eat_sour",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.soup.result.eat_rancid",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.soup.result.inspect_good",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.soup.result.inspect_thin",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.soup.result.inspect_sour",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.soup.result.inspect_rancid",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.soup.result.inspect_unclear",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.soup.result.leave",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 8,
+  "localized_changes": 32,
+  "notes": "11 blocs relus ; ingestion rance, inspection indécise et départ conservés. Huit blocs repris : nourriture décrite par goût, consistance et gestes, sans bilan moral ou classement inventé des repas précédents. L'heure d'attente supposée de l'ancien eat_sour est retirée ; aucun temps n'avance ici. Aucune maladie certaine ajoutée à l'issue rance, qui ne blesse que sur tirage.",
+  "entries": {
+    "barracks.daily.soup.lead": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "À côté des baraquements, on racle jusqu'au fond une marmite cabossée. Les restes sont offerts à qui les veut : pâtée grise d'insectes, eau grasse et tout ce qui s'est déposé au fond pendant la journée. De la nourriture gratuite reste de la nourriture. En général.",
+        "after": "À côté des baraquements, la louche racle le fond d'une marmite cabossée. « S'il y en a qui en veulent, servez-vous. » Il reste de la pâtée grise d'insectes dans une eau grasse. On incline la marmite pour rassembler ce qui colle encore au fond."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "A dented pot is being scraped clean beside the barracks. What remains is offered to whoever wants it: grey insect mash, greasy water and whatever settled at the bottom during the day. Free food is still food. Usually.",
+        "after": "Beside the barracks, a ladle scrapes the bottom of a dented pot. \"If anyone wants some, help yourselves.\" Grey insect mash remains in greasy water. The pot is tilted to gather what still clings to the bottom."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Junto a los barracones raspan hasta el fondo una olla abollada. Lo que queda se ofrece a quien lo quiera: papilla gris de insectos, agua grasienta y todo lo que se haya depositado abajo durante el día. La comida gratis sigue siendo comida. Normalmente.",
+        "after": "Junto a los barracones, un cucharón raspa el fondo de una olla abollada. «Si alguien quiere, que se sirva.» Queda papilla gris de insectos en agua grasienta. Inclinan la olla para reunir lo que aún se pega al fondo."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A barakkok mellett egy horpadt fazék alját kaparják tisztára. A maradékot bárki elviheti: szürke rovarpép, zsíros víz és minden, ami nap közben leülepedett. Az ingyen étel még mindig étel. Többnyire.",
+        "after": "A barakkok mellett merőkanál kaparja egy horpadt fazék alját. „Akinek kell, szedjen.” Szürke rovarpép maradt a zsíros vízben. Megdöntik a fazekat, hogy összegyűljön, ami még az aljára tapadt."
+      }
+    },
+    "barracks.daily.soup.result.eat_good": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Contre toute attente, les raclures sont épaisses, salées, et elles tiennent au corps. Peut-être le meilleur repas gratuit que vous ayez avalé depuis des jours.",
+        "after": "C'est épais, salé, encore assez chaud. Vous vous attendiez à grimacer ; vous finissez par racler votre portion jusqu'au dernier morceau. Vous posez le récipient avec moins de précipitation que vous ne l'aviez pris."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Against all odds, the scrapings are thick, salty and they stick to your ribs. Maybe the best free meal you've had in days.",
+        "after": "It is thick, salty and still warm enough. You expected to grimace; instead, you scrape up every last bit of your portion. You set the bowl down less hurriedly than you picked it up."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Contra todo pronóstico, las raspaduras están espesas, saladas y llenan de verdad el estómago. Quizá la mejor comida gratis que te has llevado a la boca en días.",
+        "after": "Está espesa, salada y todavía bastante caliente. Esperabas poner una mueca; acabas raspando tu porción hasta el último resto. Dejas el recipiente con menos prisa de la que tuviste al cogerlo."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Minden várakozás ellenére a kapart maradék sűrű, sós, és kitart. Talán napok óta ez a legjobb ingyen étel, amit lenyeltél.",
+        "after": "Sűrű, sós, és még elég meleg. Azt hitted, majd fintorogsz; végül az utolsó falatot is kikaparod az adagodból. Már kevésbé sietve teszed le az edényt, mint ahogy felvetted."
+      }
+    },
+    "barracks.daily.soup.result.eat_thin": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "C'est essentiellement de l'eau tiède avec des grains d'insectes en suspension. Votre estomac accepte le volume, sinon l'insulte.",
+        "after": "Les grains d'insectes vous restent entre les dents ; le reste se boit presque comme de l'eau. Vous terminez la portion. Ça remplit un peu, mais vous avez surtout avalé du liquide tiède."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "It is mostly warm water with insect grit floating through it. Your stomach accepts the volume, if not the insult.",
+        "after": "Bits of insect grit stick between your teeth; the rest goes down almost like water. You finish the portion. It fills you a little, but most of what you swallowed was lukewarm liquid."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Es casi todo agua tibia con arenilla de insecto flotando. Tu estómago acepta el volumen, aunque no el insulto.",
+        "after": "Los granos de insecto se te quedan entre los dientes; el resto baja casi como agua. Terminas la porción. Llena un poco, pero sobre todo has tragado líquido tibio."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Szinte csak langyos víz, benne lebegő rovarszemcsékkel. A gyomrod elfogadja a mennyiséget, ha a sértést nem is.",
+        "after": "Rovarszemcsék szorulnak a fogaid közé; a többi szinte vízként csúszik le. Elfogyasztod az adagot. Valamennyire megtölt, de főleg langyos folyadékot nyeltél."
+      }
+    },
+    "barracks.daily.soup.result.eat_sour": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "La première bouchée a une pointe acide. Vous en avalez assez pour calmer la faim, puis passez l'heure suivante à vous demander si c'était du courage ou de la stupidité.",
+        "after": "La première bouchée pique la langue. Vous en avalez encore un peu, en évitant de respirer par le nez, puis vous reposez le récipient. L'acidité reste dans la bouche et vous passez la main sur votre ventre, sans trop savoir qu'en attendre."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The first mouthful has a sour edge. You finish enough to take the hunger down, then spend the next hour wondering whether that was courage or stupidity.",
+        "after": "The first mouthful stings your tongue. You swallow a little more, avoiding breathing through your nose, then put the bowl down. The sourness stays in your mouth, and you rub your stomach, unsure what to expect."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "El primer bocado tiene un punto agrio. Comes lo suficiente para reducir el hambre y pasas la hora siguiente preguntándote si fue valor o estupidez.",
+        "after": "El primer bocado te pica en la lengua. Tragas un poco más, evitando respirar por la nariz, y dejas el recipiente. La acidez sigue en la boca; te pasas la mano por el vientre, sin saber muy bien qué esperar."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Az első falat savanykás. Annyit eszel, hogy csökkenjen az éhség, aztán egy órán át azon gondolkodsz, bátorság volt-e vagy ostobaság.",
+        "after": "Az első falat csípi a nyelvedet. Nyelsz még egy keveset, közben nem veszel levegőt az orrodon, aztán leteszed az edényt. A savanyú íz a szádban marad; végigsimítasz a hasadon, nem tudod, mire számíts."
+      }
+    },
+    "barracks.daily.soup.result.inspect_good": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "La pâtée est laide, mais assez fraîche. La graisse n'a pas tourné et les protéines d'insectes sentent la cuisson, pas la pourriture.",
+        "after": "Vous approchez une louche du nez. L'odeur est celle d'insectes cuits ; la graisse tient encore, sans odeur rance. En remuant, vous trouvez une pâtée épaisse sous la surface. Malgré sa couleur, elle est fraîche."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The mash is ugly but fresh enough. The fat has not turned and the insect protein smells cooked rather than rotten.",
+        "after": "You bring a ladleful near your nose. It smells of cooked insects; the fat has not turned, with no rancid taint in the air. Stirring finds thick mash beneath the surface. Despite the colour, it is fresh."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "La papilla es fea, pero bastante fresca. La grasa no se ha pasado y la proteína de insecto huele a cocida, no a podrida.",
+        "after": "Acercas un cucharón a la nariz. Huele a insectos cocidos; no se nota olor rancio en la grasa. Al remover, encuentras papilla espesa bajo la superficie. A pesar del color, está fresca."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A pép ronda, de elég friss. A zsír nem avas, a rovarfehérje főttnek, nem rothadtnak szaglik.",
+        "after": "Az orrodhoz emeled a merőkanalat. Főtt rovarok szagát érzed; a zsír még nem avas. Megkeverve sűrű pépet találsz a felszín alatt. A színe ellenére friss."
+      }
+    },
+    "barracks.daily.soup.result.inspect_thin": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Il n'y a presque rien de mauvais dedans parce qu'il n'y a presque rien dedans. Quelqu'un a allongé la marmite avec de l'eau jusqu'à ce qu'on puisse presque voir le métal au travers.",
+        "after": "Vous passez la louche dans la marmite. Il faut racler pour trouver quelques grains ; partout ailleurs, c'est de l'eau. À travers, le métal du fond reste presque visible."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "There is almost nothing wrong with it because there is almost nothing in it. Someone stretched the pot with water until the metal shows through.",
+        "after": "You sweep the ladle through the pot. You have to scrape to find a few grains; everywhere else is water. The metal bottom is almost visible through it."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Casi no tiene nada malo porque casi no tiene nada dentro. Alguien ha estirado la olla con agua hasta que casi se ve el metal a través.",
+        "after": "Pasas el cucharón por la olla. Hay que raspar para encontrar unos granos; el resto es agua. Casi se ve el metal del fondo a través del agua."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Szinte semmi baja, mert szinte semmi nincs benne. Valaki annyi vízzel hígította, hogy majdnem átlátszik rajta a fazék alja.",
+        "after": "Végighúzod a merőkanalat a fazékban. Kaparnod kell, hogy néhány szemcsét találj; mindenütt máshol víz van. Szinte átlátszik rajta a fazék alja."
+      }
+    },
+    "barracks.daily.soup.result.inspect_sour": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Cette acidité n'est pas un assaisonnement. Une fermentation a commencé là où elle ne devrait pas. Vous pourriez probablement manger ça, mais votre ventre servirait de dé.",
+        "after": "L'odeur acide monte dès que vous remuez. Vous la reconnaissez : la pâtée a commencé à fermenter."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The acidity is not seasoning. Fermentation has started somewhere it should not have. You could probably eat it, but you would be gambling with your gut.",
+        "after": "A sour smell rises as soon as you stir. You recognise it: the mash has begun to ferment."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "La acidez no es condimento. Ha empezado una fermentación donde no debería. Probablemente podrías comerlo, pero estarías jugando con tus tripas.",
+        "after": "El olor ácido sube en cuanto remueves. Lo reconoces: la papilla ha empezado a fermentar."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A savanyúság nem fűszerezés. Olyan helyen indult erjedés, ahol nem kellene. Valószínűleg megeheted, de a gyomroddal játszol.",
+        "after": "Amint megkevered, savanyú szag száll fel. Felismered: a pép erjedni kezdett."
+      }
+    },
+    "barracks.daily.soup.result.inspect_rancid": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Une seule inspiration près de la graisse suffit. Cela aurait dû être jeté, pas distribué à des gens affamés.",
+        "after": "Vous n'avez pas besoin de goûter. Près de la surface, la graisse dégage une odeur rance qui vous fait reculer la tête. Vous reposez la louche sur le bord de la marmite."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "One sniff close to the grease is enough. This should have been thrown out, not handed to hungry people.",
+        "after": "You do not need to taste it. Near the surface, the rancid smell of the fat makes you draw your head back. You rest the ladle on the edge of the pot."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Una sola olida cerca de la grasa basta. Esto debería haberse tirado, no repartido entre gente hambrienta.",
+        "after": "No necesitas probarla. Cerca de la superficie, el olor rancio de la grasa te hace apartar la cabeza. Apoyas el cucharón en el borde de la olla."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Egyetlen szippantás a zsír közelében elég. Ezt ki kellett volna dobni, nem éhes embereknek adni.",
+        "after": "Megkóstolnod sem kell. A felszín közelében az avas zsír szagától hátrakapod a fejed. A merőkanalat a fazék szélére támasztod."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "The final « Casi se ve el metal del fondo a través » leaves the usual a través de construction unfinished. Name the liquid being looked through.",
+      "entries": {
+        "barracks.daily.soup.result.inspect_thin": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Vous passez la louche dans la marmite. Il faut racler pour trouver quelques grains ; partout ailleurs, c'est de l'eau. À travers, le métal du fond reste presque visible.",
+            "after": "Vous passez la louche dans la marmite. Il faut racler pour trouver quelques grains ; partout ailleurs, c'est de l'eau. À travers, le métal du fond reste presque visible."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "You sweep the ladle through the pot. You have to scrape to find a few grains; everywhere else is water. The metal bottom is almost visible through it.",
+            "after": "You sweep the ladle through the pot. You have to scrape to find a few grains; everywhere else is water. The metal bottom is almost visible through it."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "Pasas el cucharón por la olla. Hay que raspar para encontrar unos granos; el resto es agua. Casi se ve el metal del fondo a través.",
+            "after": "Pasas el cucharón por la olla. Hay que raspar para encontrar unos granos; el resto es agua. Casi se ve el metal del fondo a través del agua."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "Végighúzod a merőkanalat a fazékban. Kaparnod kell, hogy néhány szemcsét találj; mindenütt máshol víz van. Szinte átlátszik rajta a fazék alja.",
+            "after": "Végighúzod a merőkanalat a fazékban. Kaparnod kell, hogy néhány szemcsét találj; mindenütt máshol víz van. Szinte átlátszik rajta a fazék alja."
+          }
+        }
+      }
+    }
+  ]
+}

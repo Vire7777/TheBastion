@@ -1,0 +1,171 @@
+{
+  "sequence": 6,
+  "id": "arc_small_debt_repay",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "arc.smallDebt.repay.lead",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.repay.result.taken_full",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.repay.result.taken_partial",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.repay.result.full_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.repay.result.full_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.repay.result.favor",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.repay.result.forgiven",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 16,
+  "notes": "7 blocs relus ; arrivée, remboursement complet spontané et remise de dette conservés. Quatre résultats repris. Suppression des commentaires prédisant ce qui restera du ton employé ou la valeur abstraite des faveurs. Acceptation partielle et demande infructueuse ferment toujours la dette comme dans le code.",
+  "entries": {
+    "arc.smallDebt.repay.result.taken_partial": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous prenez la somme et renoncez au reste. {name} ouvre la bouche, la referme, puis demande : « On est quittes, alors ? » Vous dites oui. Aucun des deux ne sait trop quoi faire de ses mains.",
+        "after": "Vous prenez les jetons. « On va dire que ça suffit. » Au moment où vous les rangez, {name} vous arrête. « Attends. Tu veux dire qu'on est quittes ? » Oui. Vous le répétez pour qu'il n'y ait pas de malentendu."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You take the money and let the rest go. {name} opens their mouth, shuts it, then asks, \"So we're square?\" You say yes. Neither of you quite knows what to do with your hands.",
+        "after": "You take the tokens. \"Let's call that enough.\" As you put them away, {name} stops you. \"Wait. You mean we're square?\" Yes. You say it again to make sure it is understood."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Coges el dinero y renuncias al resto. {name} abre la boca, la cierra y pregunta: «¿Estamos en paz, entonces?» Dices que sí. Ninguno de los dos sabe muy bien qué hacer con las manos.",
+        "after": "Coges las fichas. «Vamos a dejarlo así.» Cuando las guardas, {name} te detiene. «Espera. ¿Dices que estamos en paz?» Sí. Lo repites para que no haya dudas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Elveszed a pénzt, a többit elengeded. {name} szólásra nyitja a száját, becsukja, aztán megkérdezi: „Akkor kvittek vagyunk?” Igent mondasz. Egyikőtök sem tudja igazán, mit kezdjen a kezével.",
+        "after": "Elveszed a zsetonokat. „Legyen ennyi.” Már tennéd el őket, amikor {name} megállít. „Várj. Úgy érted, kvittek vagyunk?” Igen. Elismétled, hogy ne legyen félreértés."
+      }
+    },
+    "arc.smallDebt.repay.result.full_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous insistez. La discussion se tend, puis {name} finit par trouver les {owed} jetons. « Voilà. Tu peux compter encore une fois. » Tout est remboursé. Le ton, lui, restera.",
+        "after": "Vous réclamez la somme entière. Après une discussion de plus en plus sèche, {name} finit par réunir les {owed} jetons. « Voilà. Tu peux recompter, si tu veux. » Vous le faites. Tout y est."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You insist. The argument grows tense before {name} finally finds the {owed} tokens. \"There. You can count it again.\" Everything is repaid. The tone will be remembered.",
+        "after": "You demand the full amount. After an increasingly sharp argument, {name} finally produces the {owed} tokens. \"There. Count them again if you like.\" You do. It is all there."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Insistes. La discusión se tensa hasta que {name} consigue las {owed} fichas. «Ahí tienes. Puedes contarlas otra vez.» Recuperas todo. El tono no se olvida tan fácilmente.",
+        "after": "Exiges la cantidad entera. Tras una discusión cada vez más áspera, {name} acaba reuniendo las {owed} fichas. «Ahí tienes. Vuelve a contarlas, si quieres.» Lo haces. Están todas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Ragaszkodsz hozzá. A vita elmérgesedik, végül {name} előkeríti a {owed} zsetont. „Tessék. Megszámolhatod még egyszer.” Mindent visszakaptál. A hangnemre még emlékezni fogtok.",
+        "after": "A teljes összeget kéred. Egyre élesebben vitáztok, míg végül {name} előkeríti a {owed} zsetont. „Tessék. Számold meg még egyszer, ha akarod.” Megszámolod. Mind megvan."
+      }
+    },
+    "arc.smallDebt.repay.result.full_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "« Je peux pas te donner ce que j'ai pas ! » Les {offered} jetons glissent vers vous d'une poussée sèche. Vous finissez par les prendre, sous un regard qui ne vous pardonnera pas de sitôt.",
+        "after": "« Je peux pas te donner ce que j'ai pas ! » Une poussée sèche ramène les {offered} jetons devant vous. Vous les prenez. « Et viens plus me faire la leçon. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "\"I can't give you what I haven't got!\" The {offered} tokens are shoved back towards you. You take them in the end, under a look that won't forgive you any time soon.",
+        "after": "\"I can't give you what I haven't got!\" A sharp shove sends the {offered} tokens back towards you. You take them. \"And spare me the lecture next time.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "«¡No puedo darte lo que no tengo!» Las {offered} fichas se deslizan hacia ti de un empujón seco. Al final las coges, bajo una mirada que tardará en perdonarte.",
+        "after": "«¡No puedo darte lo que no tengo!» Un empujón seco devuelve las {offered} fichas hacia ti. Las coges. «Y ahórrate el sermón.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "„Ami nincs, azt nem tudom odaadni!” A {offered} zsetont egy türelmetlen mozdulattal eléd tolják. Végül elveszed, egy olyan pillantás kíséretében, amely egyhamar nem fog megbocsátani.",
+        "after": "„Ami nincs, azt nem tudom odaadni!” Egy türelmetlen mozdulattal visszatolják eléd a {offered} zsetont. Elveszed. „És ne oktass ki többet.”"
+      }
+    },
+    "arc.smallDebt.repay.result.favor": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous prenez ce qu'il y a et transformez le reste en faveur. {name} vous doit maintenant un service, et un service peut valoir bien plus que quelques jetons. Vous le savez tous les deux.",
+        "after": "Vous acceptez la somme. « Pour l'argent, on arrête là. Mais tu me devras un coup de main. » Cette fois, {name} vous répond tout de suite : « Ça, oui. Tu me diras quand. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You take what's there and turn the rest into a favor. {name} now owes you a service, and a service can be worth a lot more than a few tokens. You both know it.",
+        "after": "You accept the money. \"That's the money settled. But you'll owe me a hand with something.\" This time, {name} answers at once. \"That I can do. Tell me when.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Tomas lo que hay y conviertes el resto en un favor. {name} te debe ahora un servicio, y un servicio puede valer mucho más que unas fichas. Los dos lo sabéis.",
+        "after": "Aceptas la cantidad. «Con el dinero lo dejamos aquí. Pero me deberás un favor.» Esta vez, {name} responde enseguida: «Eso sí. Dime cuándo.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Elveszed, ami van, a maradékot pedig szívességre váltod. {name} most egy szívességgel tartozik neked, és egy szívesség jóval többet érhet néhány zsetonnál. Ezt mindketten tudjátok.",
+        "after": "Elfogadod a pénzt. „A pénzt hagyjuk ennyiben. De egyszer majd segítesz nekem valamiben.” Erre {name} rögtön válaszol. „Azt igen. Csak szólj, mikor.”"
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "Correction linguistique issue de la seconde relecture : Me deberás una mano is a literal calque; the idiomatic expression here is deber un favor.",
+      "entries": {
+        "arc.smallDebt.repay.result.favor": {
+          "fr": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "Vous acceptez la somme. « Pour l'argent, on arrête là. Mais tu me devras un coup de main. » Cette fois, {name} vous répond tout de suite : « Ça, oui. Tu me diras quand. »",
+            "after": "Vous acceptez la somme. « Pour l'argent, on arrête là. Mais tu me devras un coup de main. » Cette fois, {name} vous répond tout de suite : « Ça, oui. Tu me diras quand. »"
+          },
+          "en": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "You accept the money. \"That's the money settled. But you'll owe me a hand with something.\" This time, {name} answers at once. \"That I can do. Tell me when.\"",
+            "after": "You accept the money. \"That's the money settled. But you'll owe me a hand with something.\" This time, {name} answers at once. \"That I can do. Tell me when.\""
+          },
+          "es": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "Aceptas la cantidad. «Con el dinero lo dejamos aquí. Pero me deberás una mano.» Esta vez, {name} responde enseguida: «Eso sí. Dime cuándo.»",
+            "after": "Aceptas la cantidad. «Con el dinero lo dejamos aquí. Pero me deberás un favor.» Esta vez, {name} responde enseguida: «Eso sí. Dime cuándo.»"
+          },
+          "hu": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "Elfogadod a pénzt. „A pénzt hagyjuk ennyiben. De egyszer majd segítesz nekem valamiben.” Erre {name} rögtön válaszol. „Azt igen. Csak szólj, mikor.”",
+            "after": "Elfogadod a pénzt. „A pénzt hagyjuk ennyiben. De egyszer majd segítesz nekem valamiben.” Erre {name} rögtön válaszol. „Azt igen. Csak szólj, mikor.”"
+          }
+        }
+      }
+    }
+  ]
+}

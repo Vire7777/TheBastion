@@ -1,0 +1,164 @@
+/* =========================================================
+   SOUPIR: THE BASTION — INVENTORY
+   ========================================================= */
+
+/* =========================================================
+   INVENTORY SCREEN
+   ========================================================= */
+
+.inventory-screen {
+    display: grid;
+    width: min(780px, 100%);
+    gap: 0.9rem;
+}
+
+.inventory-section {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 1.1rem 1.25rem;
+    background: rgba(22, 23, 24, 0.72);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--copper-dark);
+}
+
+.inventory-section-title {
+    margin: 0 0 0.85rem;
+    color: var(--copper-light);
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.inventory-resource-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.45rem 1.5rem;
+    margin: 0;
+}
+
+.inventory-resource-grid dt,
+.inventory-resource-grid dd {
+    margin: 0;
+}
+
+.inventory-resource-grid dd {
+    color: var(--text-light);
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+}
+
+.inventory-item-list {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.inventory-item-list li {
+    margin: 0.3rem 0;
+}
+
+.inventory-empty {
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+.soupir-modal.inventory-modal {
+    width: min(720px, 100%);
+}
+
+.inventory-modal .soupir-modal-content.inventory-screen {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+
+.inventory-equipment-grid {
+    display: grid;
+    gap: 0.45rem;
+}
+
+.inventory-equipment-row,
+.inventory-item-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.48rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.inventory-equipment-row:last-child,
+.inventory-item-row:last-child { border-bottom: 0; }
+.inventory-equipment-row strong { color: var(--text-muted); font-size: 0.78rem; text-transform: uppercase; }
+.inventory-item-row small { color: var(--text-muted); }
+.inventory-equipment-row button,
+.inventory-item-row button {
+    appearance: none;
+    padding: 0.35rem 0.5rem;
+    color: #eeeae3;
+    background: rgba(184,117,71,0.12);
+    border: 1px solid rgba(184,117,71,0.3);
+    font: inherit;
+    font-size: 0.72rem;
+    cursor: pointer;
+}
+
+/* v0.3.28: subtle object explanations, keyboard/hover and touch accessible. */
+.inventory-item-name-wrap { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.32rem; min-width: 0; }
+.inventory-item-name-wrap > .record-help-tooltip { min-width: 0; overflow-wrap: anywhere; }
+.soupir-modal .inventory-item-help-button {
+    appearance: none; display: inline-flex; align-items: center; justify-content: center;
+    width: 2.75rem; min-width: 2.75rem; height: 2.75rem; min-height: 2.75rem; padding: 0;
+    border: 1px solid rgba(192, 141, 97, 0.38); border-radius: 50%;
+    background: rgba(184, 117, 71, 0.1); color: #d8af8c; font-size: 0.87rem;
+    line-height: 1; cursor: pointer;
+}
+.soupir-modal .inventory-item-help-button:hover, .soupir-modal .inventory-item-help-button:focus-visible {
+    color: #fff; border-color: rgba(212, 154, 109, 0.8);
+}
+.inventory-item-hint-detail {
+    grid-column: 1 / -1; display: block; width: 100%; box-sizing: border-box;
+    padding: 0.35rem 0.58rem; margin: 0.15rem 0 0.2rem;
+    color: #cfc3b6; background: rgba(82, 57, 38, 0.22);
+    border-left: 2px solid rgba(212, 154, 109, 0.65);
+    font-size: 0.83rem; font-weight: 400; line-height: 1.4; white-space: normal;
+}
+.inventory-item-hint-detail[hidden] { display: none !important; }
+.inventory-resource-grid dt .inventory-item-hint-detail { max-width: 22rem; }
+@media (hover: none) {
+    /* Touch users open the inline text rather than a clipped hover balloon. */
+    .inventory-screen .record-help-tooltip::before,
+    .inventory-screen .record-help-tooltip::after { display: none; }
+}
+
+/* v0.3.29: escape the inventory scroll clip on desktop and keyboard focus.
+ * The information button still offers its inline, scrollable disclosure on
+ * touch devices. Other record/skill hints keep their existing appearance. */
+.inventory-screen .record-help-tooltip::before,
+.inventory-screen .record-help-tooltip::after {
+    display: none !important;
+}
+.inventory-floating-hint {
+    position: fixed;
+    z-index: 11010;
+    box-sizing: border-box;
+    width: max-content;
+    max-width: min(340px, calc(100vw - 20px));
+    padding: 0.55rem 0.68rem;
+    color: #eee9df;
+    background: rgba(12, 13, 14, 0.98);
+    border: 1px solid rgba(207, 156, 111, 0.72);
+    border-radius: 2px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+    font-size: 0.76rem;
+    font-weight: 400;
+    line-height: 1.42;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    overflow-y: auto;
+    pointer-events: none;
+}
+.inventory-floating-hint[hidden] { display: none !important; }

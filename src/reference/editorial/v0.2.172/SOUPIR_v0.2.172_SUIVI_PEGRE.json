@@ -1,0 +1,56 @@
+{
+  "base": "0.2.171",
+  "version": "0.2.172",
+  "phase": "Underworld literary rewriting round 2",
+  "round172DistinctNarrativeKeys": 30,
+  "round172ValuesAcrossFourLanguages": 120,
+  "previousRound171DistinctKeys": 43,
+  "cumulativeUnique171And172": 73,
+  "sections": {
+    "street_mission_contacts": 7,
+    "street_mission_consequences": 8,
+    "underworld071_sanctions": 8,
+    "underworld070_collection_contract_morality": 4,
+    "gambling_club": 3
+  },
+  "checkpoints": [
+    "SOUPIR_v0.2.172_CHECKPOINT_094_street_contacts.zip",
+    "SOUPIR_v0.2.172_CHECKPOINT_095_street_consequences.zip",
+    "SOUPIR_v0.2.172_CHECKPOINT_096_sanctions.zip",
+    "SOUPIR_v0.2.172_CHECKPOINT_097_moral_choices.zip",
+    "SOUPIR_v0.2.172_CHECKPOINT_098_club_and_canon.zip",
+    "SOUPIR_v0.2.172_CHECKPOINT_099_release_validated.zip"
+  ],
+  "unmodifiedSuccessfulDialogues": [
+    "underworld080.decision.mediate",
+    "underworld080.decision.backBusiness",
+    "underworld080.decision.backStreet",
+    "underworld080.decision.confront"
+  ],
+  "nextLiteraryAreas": [
+    "Protection and household pressure not covered in this pass",
+    "longer relationships and resentments within gang",
+    "clandestine gaming and fence where still too procedural",
+    "comprehensive Council career dialogues"
+  ],
+  "underworldCareerFinished": false,
+  "contextualEventCampaignFinished": true,
+  "codeLogicChanged": false,
+  "qa": {
+    "v070_v071": {
+      "passed": 51,
+      "failed": 0
+    },
+    "v074_v080": {
+      "passed": 48,
+      "failed": 0
+    }
+  },
+  "browser": {
+    "street080": "PASS",
+    "fence080": "PASS",
+    "politics099": "PASS",
+    "venues074": "FAIL_BASELINE_REPRODUCED",
+    "venues074_baseline_v171": "FAIL_SAME_bossHome_false"
+  }
+}

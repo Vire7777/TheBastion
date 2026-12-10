@@ -1,0 +1,25 @@
+{
+  "version": "v0.2.112",
+  "meaning": "coverage of automated real-API attempts, not proof of gameplay balance or career completion",
+  "statusTypes": {
+    "realApi": "The observer attempts real career actions and records actual success and refusal",
+    "partial": "A real recruitment/activity exists but a major part of progression cannot yet be automated without inventing actions",
+    "notAutomated": "Listed for completeness; observer explicitly records adapterRequiresRealInteraction"
+  },
+  "realApi": [
+    "marchand", "coursier", "forgeron", "reparateur", "eleveur-insectes", "presse-myc", "coupe-ronde",
+    "cuisinier", "reserve-restaurant", "manutentionnaire", "magasinier", "soignant", "pharmacien", "garde",
+    "artiste", "mafieux-livraison", "mafieux-recouvrement", "mafieux-protection", "mafieux-escort", "conseiller"
+  ],
+  "partial": {
+    "inspecteur": "Council inspector interview and recruitment; office duties not yet scripted"
+  },
+  "notAutomated": {
+    "marchand-independant": "Buying and operating player-owned 120-token market stall needs a legitimate earning and stocking itinerary",
+    "expeditionnaire": "Joining a real expedition needs departure, journey and all subsequent player choice events",
+    "mafieux-eau": "Water-delivery missions have no identified person target; a distinct mission interaction is required",
+    "jeux-pegre": "Casino management uses branch-specific prerequisites and managerial controls not yet scripted",
+    "fosse-insectes": "Insect pit management requires specific recruitment and management controls not yet scripted"
+  },
+  "warning": "No simulation may mark these five unfinished adapters as a tested successful career. Complete the interaction paths before comparing the whole 26-career matrix."
+}

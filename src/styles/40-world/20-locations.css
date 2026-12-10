@@ -1,0 +1,41 @@
+/* =========================================================
+   SOUPIR: THE BASTION — BASTION LOCATIONS
+   ========================================================= */
+
+/* =========================================================
+   BASTION LOCATION SCREENS
+   ========================================================= */
+
+.bastion-location-screen {
+    width: min(980px, 100%);
+}
+
+
+/* =========================================================
+   UNIFIED DISTRICT PRESENTATION
+   All playable Bastion districts follow the Central Square model.
+   ========================================================= */
+
+.bastion-location-screen > .story-text-block:first-of-type {
+    margin-bottom: 1.3rem;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+
+.bastion-location-screen > h1 {
+    margin: 0 0 1.4rem;
+    color: var(--text-light);
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.location-map-hint {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-style: italic;
+}

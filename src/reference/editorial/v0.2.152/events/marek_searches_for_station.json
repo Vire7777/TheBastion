@@ -1,0 +1,911 @@
+{
+  "sequence": 55,
+  "id": "marek_searches_for_station",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "marek.train.firstIntro",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.1",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.2",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.3",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.4",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.5",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.6",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.7",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.8",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.9",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.10",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.11",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.12",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.scene.13",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.familiarIntro.0",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.familiarIntro.1",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.familiarIntro.2",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.familiarIntro.3",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.familiarIntro.4",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.familiarIntro.5",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.familiarIntro.6",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.familiarIntro.7",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.result.cruel",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.result.cruel.defended",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.result.kind",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.result.kind.final",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.result.leave",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.result.lie",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    },
+    {
+      "key": "marek.train.person.unknown",
+      "files": [
+        "javascript/50-npc/30-npc-dialogue-en.js",
+        "javascript/50-npc/31-npc-dialogue-fr.js",
+        "javascript/50-npc/32-npc-dialogue-es.js",
+        "javascript/50-npc/33-npc-dialogue-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 29,
+  "localized_changes": 102,
+  "notes": "Partie A seule : firstIntro et treize scènes, quatorze clés relues dans FR/EN/ES/HU contre 41-marek-train-events.js et configureMarek/makeSpecialResidents. Les scènes de chaque quartier restent autonomes et compatibles avec une première rencontre ou toute introduction de retrouvailles ; aucune chronologie des lieux ni réponse passée du joueur ajoutée. La troisième question au restaurant reste une répétition à l’intérieur de cette seule scène, pas une troisième rencontre. Première introduction : manteau de travers, hésitation observable puis nom donné sans hésiter ; retrait du jamais vu qui excluait à tort une vignette ambiante antérieure, sans imposer au joueur de l’avoir vue. Retrait de l’affirmation générale sur des souvenirs que personne d’autre ne posséderait. Marek sans sexe imposé pour respecter les replis du casting ; le genre des silhouettes locales sans acteur persistant est conservé. Chaque {name} reste un sujet pouvant accueillir un prénom ou le libellé inconnu, sans article/suffixe ajouté. La racine neutralise person.unknown séparément à la fusion ; cette clé demeure hors de mon périmètre. Tutoiement narratif et dialogue cohérents ES/HU avec la partie B ; vouvoiement FR conservé. De nombreuses phrases sont conservées, notamment les scènes 3 et 13 FR/EN et la scène 7 HU intégrales ; les autres retouches sont souvent limitées aux pronoms, à la cohérence de personne et à un geste ou une réaction déjà suggérés. La forge distingue explicitement Marek du forgeron ; aucune direction réellement confirmée, diagnostic, souvenir du joueur, soin, trajet accompli, salaire, rendez-vous ou effet de jeu ajouté. Aucun src modifié, aucun apply ni upload effectué.\nPartie B complète : les huit introductions familières et les six résultats ont été relus dans les quatre langues.\nConservation des formulations naturelles FR/EN des introductions 0, 2 et 3, du FR des introductions 4 et 6 et du HU de l’introduction 2 ; les neuf valeurs localisées correspondantes sont inchangées.\nES/HU passent au tutoiement narratif. Les formulations qui imposaient le sexe de Marek sont neutralisées en cohérence avec la partie A ; le défenseur ne reçoit aucun genre ni métier inventé.\nLes retrouvailles restent compatibles avec toute réponse antérieure et avec leur cycle de huit introductions. Correction française de comme si suivi du conditionnel dans l’introduction 7.\nLa branche cruelle reste sèche et la défense conserve une réplique rude. Le départ est décrit sans imposer au joueur la pensée que ce ne serait pas son problème.\nLa conclusion garde les sanglots, les souvenirs des trains et le souhait de construire une gare. La clarté de la parole ne dure que quelques instants ; aucune guérison, construction achevée ni action supplémentaire n’est annoncée.\nPlaceholders conservés exactement ; aucun changement de source, de routage ou de mécanique.\nLibellé inconnu compatible avec les replis de makeSpecialResidents : priorité masculine mais repli eligible[0] sans filtre de sexe ; configureMarek ne force pas sex. Aucun changement de casting, âge, nom public ou mécanique.",
+  "entries": {
+    "marek.train.firstIntro": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Vous remarquez un vieil homme que vous n’avez jamais vu, le manteau boutonné de travers. Il a l’âge de se souvenir de choses que presque personne ici n’a connues, et l’air de ne plus très bien savoir sur quel sol il marche. Quelqu’un lui demande son nom ; il répond sans hésiter : « Marek. »",
+        "after": "Le manteau boutonné de travers, une personne âgée s’arrête à quelques pas de vous. Un regard à droite, à gauche, puis vers les passants. Quelqu’un demande : « Comment vous vous appelez ? » La réponse vient sans hésiter : « Marek. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "You notice an old man you've never seen before, his coat buttoned crooked. He's old enough to remember things almost nobody here has ever known, and he looks unsure of the very ground he walks on. Someone asks his name; he answers without hesitating: “Marek.”",
+        "after": "An older person stops a few paces from you, their coat buttoned crooked. They look right, then left, then at the people passing. Someone asks, “What’s your name?” The answer comes without hesitation: “Marek.”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Se fija en un anciano al que no ha visto nunca, con el abrigo mal abotonado. Tiene edad para recordar cosas que casi nadie aquí ha conocido, y parece no saber muy bien qué suelo pisa. Alguien le pregunta su nombre, y responde sin dudar: «Marek.»",
+        "after": "Una persona mayor se detiene a unos pasos de ti, con el abrigo mal abotonado. Mira a un lado, al otro y después a quienes pasan. Alguien pregunta: «¿Cómo te llamas?» La respuesta sale sin vacilar: «Marek.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Feltűnik önnek egy öregember, akit még sosem látott; a kabátja félregombolva. Elég idős ahhoz, hogy olyasmikre emlékezzen, amiket itt szinte senki sem ismert, és úgy fest, mint aki már abban sem biztos, milyen talajon jár. Valaki megkérdezi a nevét, mire habozás nélkül feleli: „Marek.”",
+        "after": "Egy idős ember megáll tőled néhány lépésre, félregombolt kabátban. Jobbra néz, aztán balra, majd a járókelőkre. Valaki megkérdezi: „Hogy hívnak?” Habozás nélkül jön a válasz: „Marek.”"
+      }
+    },
+    "marek.train.scene.1": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} s’arrête près de la porte de la caserne et demande à un garde si la gare se trouve derrière la grande porte extérieure. Le garde le fixe, puis détourne les yeux. Marek vous remarque. « Vous savez, vous, non ? Elle est où, la gare ? »",
+        "after": "{name} s’arrête près de la porte de la caserne et demande à un garde si la gare se trouve derrière la grande porte extérieure. Le garde reste un moment sans répondre, puis détourne les yeux. Marek vous remarque. « Vous savez, vous, non ? Elle est où, la gare ? »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} stops beside the barracks gate and asks a guard whether the station lies beyond the outer door. The guard stares at him, then looks away. Marek notices you. “You know, don’t you? Where is the station?”",
+        "after": "{name} stops beside the barracks gate and asks a guard whether the station lies beyond the outer door. The guard stares at them, then looks away. Marek notices you. “You know, don’t you? Where is the station?”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} se detiene junto a la puerta del cuartel y pregunta a un guardia si la estación está detrás de la gran puerta exterior. El guardia lo mira y aparta la vista. Marek lo ve a usted. «Usted lo sabe, ¿verdad? ¿Dónde está la estación?»",
+        "after": "{name} se detiene junto a la puerta del cuartel y pregunta a un guardia si la estación está detrás de la gran puerta exterior. El guardia no responde y aparta la vista. Marek te ve. «Tú lo sabes, ¿verdad? ¿Dónde está la estación?»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} megáll a laktanya kapujánál, és megkérdez egy őrt, hogy az állomás a külső kapun túl van-e. Az őr ránéz, majd elfordul. Marek észreveszi önt. „Maga tudja, ugye? Hol van az állomás?”",
+        "after": "{name} megáll a laktanya kapujánál, és megkérdez egy őrt, hogy az állomás a külső kapun túl van-e. Az őr ránéz, majd elfordul. Marek észrevesz téged. „Te tudod, ugye? Hol van az állomás?”"
+      }
+    },
+    "marek.train.scene.2": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} interroge les gens qui reviennent d’expédition. « Quel convoi va jusqu’à la gare ? Il me faut le train, pas un camion. » Personne ne lui répond longtemps. Il finit par se tourner vers vous. « Vous connaissez le chemin ? »",
+        "after": "{name} interroge les gens qui reviennent d’expédition. « Quel convoi va jusqu’à la gare ? Il me faut le train, pas un camion. » On lui répond sans s’arrêter. Marek finit par se tourner vers vous. « Vous connaissez le chemin ? »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} is questioning people returning from an expedition. “Which convoy goes to the station? I need the train, not a truck.” Nobody answers for long. He finally turns to you. “Do you know the way?”",
+        "after": "{name} is questioning people returning from an expedition. “Which convoy goes to the station? I need the train, not a truck.” People answer without stopping. Eventually, Marek turns to you. “Do you know the way?”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} interroga a la gente que regresa de una expedición. «¿Qué convoy va hasta la estación? Necesito el tren, no un camión.» Nadie le responde mucho rato. Al final se vuelve hacia usted. «¿Conoce el camino?»",
+        "after": "{name} pregunta a la gente que regresa de una expedición. «¿Qué convoy va hasta la estación? Necesito el tren, no un camión.» Le responden sin detenerse. Al final, Marek se vuelve hacia ti. «¿Conoces el camino?»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} az expedícióról visszatérő embereket kérdezgeti. „Melyik konvoj megy az állomásra? Vonat kell, nem teherautó.” Senki sem válaszol sokáig. Végül önhöz fordul. „Ismeri az utat?”",
+        "after": "{name} az expedícióról visszatérő embereket kérdezgeti. „Melyik konvoj megy az állomásra? Vonat kell, nem teherautó.” Válaszolnak, de közben mennek tovább. Végül Marek hozzád fordul. „Ismered az utat?”"
+      }
+    },
+    "marek.train.scene.3": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} se tient près de l’entrée de l’infirmerie et demande les horaires des trains à un aide-soignant. Celui-ci lui répond qu’il n’y en a pas. Marek fronce les sourcils puis se tourne vers vous. « Alors peut-être que vous savez où est la gare. »",
+        "after": "{name} se tient près de l’entrée de l’infirmerie et demande les horaires des trains à un aide-soignant. Celui-ci lui répond qu’il n’y en a pas. Marek fronce les sourcils puis se tourne vers vous. « Alors peut-être que vous savez où est la gare. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} stands near the infirmary entrance asking an orderly for the train times. The orderly says there are none. Marek frowns and turns to you. “Then perhaps you know where the station is.”",
+        "after": "{name} stands near the infirmary entrance asking an orderly for the train times. The orderly says there are none. Marek frowns and turns to you. “Then perhaps you know where the station is.”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} está junto a la entrada de la enfermería preguntando a un auxiliar por los horarios de los trenes. Le dicen que no hay ninguno. Marek frunce el ceño y se vuelve hacia usted. «Entonces quizá usted sepa dónde está la estación.»",
+        "after": "{name} está junto a la entrada de la enfermería preguntando a un auxiliar por los horarios de los trenes. Le dicen que no hay ninguno. Marek frunce el ceño y se vuelve hacia ti. «Entonces quizá tú sepas dónde está la estación.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} a gyengélkedő bejáratánál áll, és egy segédtől a vonatok menetrendjét kérdezi. A segéd azt mondja, nincs ilyen. Marek összevonja a szemöldökét, majd önhöz fordul. „Akkor talán maga tudja, hol van az állomás.”",
+        "after": "{name} a gyengélkedő bejáratánál áll, és egy ápolótól kéri a vonatok menetrendjét. Az ápoló azt feleli, hogy nem járnak vonatok. Marek összevonja a szemöldökét, majd hozzád fordul. „Akkor talán te tudod, hol van az állomás.”"
+      }
+    },
+    "marek.train.scene.4": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} passe d’un étal à l’autre en demandant où l’on vend les billets. Un marchand lui ordonne de ne plus bloquer son comptoir. Il vient vers vous. « La gare. C’est par quelle rue ? »",
+        "after": "{name} passe d’un étal à l’autre en demandant où l’on vend les billets. Un marchand lui ordonne de ne plus bloquer son comptoir. Marek vient vers vous. « La gare. C’est par quelle rue ? »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} moves from stall to stall asking where tickets are sold. A vendor tells him to stop blocking the counter. He comes to you instead. “The station. Which street?”",
+        "after": "{name} moves from stall to stall asking where tickets are sold. A vendor tells them to stop blocking the counter. Marek comes to you instead. “The station. Which street?”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} va de puesto en puesto preguntando dónde se venden los billetes. Un vendedor le ordena que deje libre el mostrador. Marek se acerca a usted. «La estación. ¿Por qué calle se va?»",
+        "after": "{name} va de puesto en puesto preguntando dónde se venden los billetes. Un vendedor le ordena que deje libre el mostrador. Marek se acerca a ti. «La estación. ¿Por qué calle se va?»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} pulttól pultig jár, és azt kérdezi, hol árulják a jegyeket. Egy árus elküldi, mert feltartja a sort. Marek inkább önhöz lép. „Az állomás. Melyik utcán van?”",
+        "after": "{name} pulttól pultig jár, és azt kérdezi, hol árulják a jegyeket. Egy árus elküldi, mert feltartja a sort. Marek inkább hozzád lép. „Az állomás. Melyik utcán van?”"
+      }
+    },
+    "marek.train.scene.5": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} regarde des ouvriers déplacer des caisses de larves. Le claquement métallique des machines lui arrache un sourire. « Un train », murmure-t-il. Puis, à vous : « L’entrée de la gare, c’est de quel côté ? »",
+        "after": "{name} regarde des ouvriers déplacer des caisses de larves. Le claquement métallique des machines lui arrache un sourire. « Un train », murmure Marek. Puis, à vous : « L’entrée de la gare, c’est de quel côté ? »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} watches workers shifting crates of larvae. The metallic clatter of the machines draws a smile from him. “A train,” he whispers. Then, to you: “Which way's the station entrance?”",
+        "after": "{name} watches workers shifting crates of larvae. The metallic clatter of the machines draws a smile. “A train,” Marek whispers. Then, to you: “Which way’s the station entrance?”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} observa a unos obreros mover cajas de larvas. El traqueteo metálico de las máquinas le arranca una sonrisa. «Un tren», murmura. Luego se dirige a usted: «La entrada de la estación, ¿por dónde queda?»",
+        "after": "{name} observa a unos obreros mover cajas de larvas. El traqueteo metálico de las máquinas le arranca una sonrisa. «Un tren», murmura. Luego se dirige a ti: «La entrada de la estación, ¿por dónde queda?»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} munkásokat figyel, akik lárvákkal teli ládákat pakolnak. A gépek fémes csattogása mosolyt csal az arcára. „Egy vonat” — suttogja. Aztán önhöz fordul: „Merre van az állomás bejárata?”",
+        "after": "{name} munkásokat figyel, akik lárvákkal teli ládákat pakolnak. A gépek fémes csattogása mosolyt csal az arcára. „Egy vonat” — suttogja. Aztán hozzád fordul: „Merre van az állomás bejárata?”"
+      }
+    },
+    "marek.train.scene.6": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} a arrêté deux ouvriers des presses pour leur demander où les rails traversent la manufacture de mycélium. Ils rient sans lui répondre. Il vous regarde. « Eux, ils ne se souviennent plus. Vous, peut-être ? »",
+        "after": "{name} a arrêté deux ouvriers des presses pour leur demander où les rails traversent la manufacture de mycélium. Ils rient sans lui répondre. Marek cherche votre regard. « Eux, ils ne se souviennent plus. Vous, peut-être ? »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} has stopped two press workers to ask where the rails pass through the mycelium works. They laugh without answering. He looks to you. “They don’t remember. You do, perhaps?”",
+        "after": "{name} has stopped two press workers to ask where the rails pass through the mycelium works. They laugh without answering. Marek looks to you. “They don’t remember. You do, perhaps?”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} ha detenido a dos obreros de las prensas para preguntar por dónde pasan los raíles de la fábrica de micelio. Se ríen sin responder. Marek lo mira. «Ellos ya no se acuerdan. ¿Usted sí?»",
+        "after": "{name} ha detenido a dos obreros de las prensas para preguntar por dónde pasan los raíles de la fábrica de micelio. Se ríen sin responder. Marek te mira. «Ellos ya no se acuerdan. ¿Tú sí?»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} megállított két présmunkást, hogy megkérdezze, hol futnak a sínek a micéliumüzemen keresztül. Azok csak nevetnek. Marek önre néz. „Ők már nem emlékeznek. Talán maga igen?”",
+        "after": "{name} megállított két présmunkást, hogy megkérdezze, hol futnak a sínek a micéliumüzemen keresztül. Azok csak nevetnek. Marek rád néz. „Ők már nem emlékeznek. Talán te igen?”"
+      }
+    },
+    "marek.train.scene.7": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} demande à un porteur si les entrepôts étaient autrefois la consigne à bagages. Le porteur le chasse d’un geste. Marek pointe plus loin dans le quartier. « Les quais doivent être par là-bas. C’est bien ça ? »",
+        "after": "{name} demande à un porteur si les entrepôts étaient autrefois la consigne à bagages. Le porteur l’écarte d’un geste. Marek pointe plus loin dans le quartier. « Les quais doivent être par là-bas. C’est bien ça ? »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} is asking a porter whether the warehouses are the old luggage depot. The porter waves him away. Marek points deeper into the district. “The platforms must be somewhere back there. Is that right?”",
+        "after": "{name} is asking a porter whether the warehouses are the old luggage depot. The porter waves them away. Marek points deeper into the district. “The platforms must be somewhere back there. Is that right?”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} pregunta a un mozo si los almacenes eran antes la consigna de equipajes. El mozo lo despacha con la mano. Marek señala al fondo del distrito. «Los andenes tienen que estar por allí. ¿Verdad?»",
+        "after": "{name} pregunta a un mozo si los almacenes eran antes la consigna de equipajes. El mozo le hace un gesto para que se aparte. Marek señala al fondo del distrito. «Los andenes tienen que estar por allí. ¿Verdad?»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} egy hordárt kérdez, hogy a raktárak régen poggyászmegőrzők voltak-e. A hordár elhajtja. Marek a negyed belseje felé mutat. „A peronoknak arra kell lenniük. Ugye?”",
+        "after": "{name} egy hordárt kérdez, hogy a raktárak régen poggyászmegőrzők voltak-e. A hordár elhajtja. Marek a negyed belseje felé mutat. „A peronoknak arra kell lenniük. Ugye?”"
+      }
+    },
+    "marek.train.scene.8": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} demande à un forgeron si l’on répare les locomotives ici. Le forgeron croit d’abord à une plaisanterie, jusqu’à ce que Marek répète sa question. Puis il vous aperçoit. « On les répare où, les trains, maintenant ? »",
+        "after": "{name} demande à un forgeron si l’on répare les locomotives ici. Le forgeron sourit, mais la question revient, mot pour mot. Le sourire disparaît. Marek vous aperçoit. « On les répare où, les trains, maintenant ? »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} asks a smith whether locomotives are repaired here. The smith thinks it is a joke until Marek asks a second time. Then he notices you. “Where do they repair the trains now?”",
+        "after": "{name} asks a smith whether locomotives are repaired here. The smith smiles, but the question comes again, word for word. The smile fades. Marek notices you. “Where do they repair the trains now?”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} pregunta a un herrero si aquí reparan locomotoras. El herrero cree que es una broma hasta que Marek insiste. Entonces lo ve a usted. «¿Dónde reparan ahora los trenes?»",
+        "after": "{name} pregunta a un herrero si aquí reparan locomotoras. El herrero sonríe, pero la pregunta se repite, palabra por palabra. La sonrisa desaparece. Marek te ve. «¿Dónde reparan ahora los trenes?»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} egy kovácstól kérdezi, javítanak-e itt mozdonyokat. A kovács tréfának hiszi, amíg Marek újra meg nem kérdezi. Ekkor észreveszi önt. „Hol javítják most a vonatokat?”",
+        "after": "{name} egy kovácstól kérdezi, javítanak-e itt mozdonyokat. A kovács elmosolyodik, de a kérdés szóról szóra megismétlődik. Eltűnik a mosoly az arcáról. Marek észrevesz téged. „Hol javítják most a vonatokat?”"
+      }
+    },
+    "marek.train.scene.9": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} a coincé un serveur et lui demande, pour la troisième fois, à quelle heure part le train après le repas du soir. « Il y avait un horaire, avant », insiste-t-il. Quand le serveur finit par s’éloigner, il se tourne vers vous. « Vous, vous savez où est la gare ? »",
+        "after": "{name} a coincé un serveur et lui demande, pour la troisième fois, à quelle heure part le train après le repas du soir. « Il y avait un horaire, avant », insiste Marek. Quand le serveur finit par s’éloigner, Marek se tourne vers vous. « Vous, vous savez où est la gare ? »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} has cornered a server and is asking, for the third time, when the train leaves after the evening meal. “There used to be a timetable,” he insists. When the server finally escapes, he turns to you. “You know where the station is, don't you?”",
+        "after": "{name} has cornered a server and is asking, for the third time, when the train leaves after the evening meal. “There used to be a timetable,” Marek insists. When the server finally escapes, Marek turns to you. “You know where the station is, don’t you?”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} ha acorralado a un camarero y le pregunta, por tercera vez, a qué hora sale el tren después de la cena. «Antes había un horario», insiste. Cuando el camarero por fin se escabulle, se vuelve hacia usted. «Usted sí sabe dónde está la estación, ¿verdad?»",
+        "after": "{name} ha acorralado a un camarero y le pregunta, por tercera vez, a qué hora sale el tren después de la cena. «Antes había un horario», insiste. Cuando el camarero por fin se escabulle, Marek se vuelve hacia ti. «Tú sí sabes dónde está la estación, ¿verdad?»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} sarokba szorított egy felszolgálót, és már harmadszor kérdezi tőle, mikor indul a vonat a vacsora után. „Régen volt menetrend” — bizonygatja. Amikor a felszolgáló végre elszabadul, önhöz fordul. „Ön tudja, hol az állomás, ugye?”",
+        "after": "{name} sarokba szorított egy felszolgálót, és már harmadszor kérdezi tőle, mikor indul a vonat a vacsora után. „Régen volt menetrend” — bizonygatja. Amikor a felszolgáló végre elszabadul, Marek hozzád fordul. „Te tudod, hol az állomás, ugye?”"
+      }
+    },
+    "marek.train.scene.10": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} s’est perdu dans les ruelles et demande aux passants laquelle mène à la gare. La plupart l’ignorent. Il accroche votre regard. « Vous habitez par ici ? Alors vous devez savoir. »",
+        "after": "{name} hésite entre les ruelles et demande aux passants laquelle mène à la gare. La plupart l’ignorent. Marek accroche votre regard. « Vous habitez par ici ? Alors vous devez savoir. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} is lost between the alleys, asking passers-by whether one of them leads to the station. Most ignore him. He catches your eye. “You live around here? Then you must know.”",
+        "after": "{name} is lost in the alleys, asking passers-by for the way to the station. Most ignore them. Marek catches your eye. “You live around here? Then you must know.”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} se ha perdido entre los callejones y pregunta a los transeúntes cuál lleva a la estación. Casi todos lo ignoran. Se cruza con su mirada. «¿Vive por aquí? Entonces tiene que saberlo.»",
+        "after": "{name} se ha perdido entre los callejones y pregunta a los transeúntes cuál lleva a la estación. Casi nadie responde. Busca tu mirada. «¿Vives por aquí? Entonces tienes que saberlo.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} eltévedt a sikátorok között, és a járókelőket kérdezi, melyik vezet az állomásra. A legtöbben ügyet sem vetnek rá. Elkapja az ön tekintetét. „Maga itt lakik? Akkor biztos tudja.”",
+        "after": "{name} eltévedt a sikátorok között, és a járókelőket kérdezi, melyik vezet az állomásra. A legtöbben ügyet sem vetnek rá. Elkapja a tekintetedet. „Te itt laksz? Akkor biztos tudod.”"
+      }
+    },
+    "marek.train.scene.11": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} tente de convaincre un employé qu’un bureau de la Maison du Conseil doit forcément conserver les horaires des chemins de fer. L’employé le renvoie. Marek se tourne vers vous. « J’ai peut-être demandé au mauvais bureau. Elle est où, la gare ? »",
+        "after": "{name} tente de convaincre un employé qu’un bureau de la Maison du Conseil doit forcément conserver les horaires des chemins de fer. L’employé lui montre la sortie. Marek se tourne vers vous. « J’ai peut-être demandé au mauvais bureau. Elle est où, la gare ? »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} is trying to convince a clerk that some office in the Council House must keep the railway timetables. The clerk sends him away. Marek turns to you. “Perhaps I asked the wrong office. Where is the station?”",
+        "after": "{name} is trying to convince a clerk that some office in the Council House must keep the railway timetables. The clerk sends them away. Marek turns to you. “Perhaps I asked the wrong office. Where is the station?”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} intenta convencer a un empleado de que alguna oficina de la Casa del Consejo debe guardar los horarios ferroviarios. El empleado lo echa. Marek se vuelve hacia usted. «Quizá pregunté en la oficina equivocada. ¿Dónde está la estación?»",
+        "after": "{name} intenta convencer a un empleado de que alguna oficina de la Casa del Consejo debe guardar los horarios ferroviarios. El empleado corta la conversación y le señala la salida. Marek se vuelve hacia ti. «Quizá pregunté en la oficina equivocada. ¿Dónde está la estación?»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} egy hivatalnokot próbál meggyőzni arról, hogy a Tanácsház valamelyik irodájában biztosan őrzik a vasúti menetrendeket. A hivatalnok elküldi. Marek önhöz fordul. „Talán rossz irodában kérdeztem. Hol van az állomás?”",
+        "after": "{name} egy hivatalnokot próbál meggyőzni arról, hogy a Tanácsház valamelyik irodájában biztosan őrzik a vasúti menetrendeket. A hivatalnok elküldi. Marek hozzád fordul. „Talán rossz irodában kérdeztem. Hol van az állomás?”"
+      }
+    },
+    "marek.train.scene.12": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} attend près de la Maison des Assemblées et demande aux fidèles qui sortent si le dernier train attend la fin du sermon. Quelqu’un marmonne qu’il est perdu. Marek vous demande : « Il n’est pas encore parti, hein ? »",
+        "after": "{name} attend près de la Maison des Assemblées et demande aux fidèles qui sortent si le dernier train attend la fin du sermon. « Ça n’a aucun sens », marmonne quelqu’un. Marek vous demande : « Il n’est pas encore parti, hein ? »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} waits near the Assembly House and asks people leaving whether the last train waits until after the sermon. Someone mutters that he is confused. Marek asks you instead. “It hasn’t left yet, has it?”",
+        "after": "{name} waits near the Assembly House and asks people leaving whether the last train waits until after the sermon. “That makes no sense,” someone mutters. Marek asks you instead. “It hasn’t left yet, has it?”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} espera cerca de la Casa de las Asambleas y pregunta a los fieles si el último tren espera a que termine el sermón. Alguien murmura que está confundido. Marek le pregunta a usted: «Todavía no se ha ido, ¿verdad?»",
+        "after": "{name} espera cerca de la Casa de las Asambleas y pregunta a los fieles si el último tren espera a que termine el sermón. «Eso no tiene sentido», murmura alguien. Marek te pregunta: «Todavía no se ha ido, ¿verdad?»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} a Gyűlések Háza közelében vár, és a távozó hívektől kérdezi, hogy az utolsó vonat megvárja-e a prédikáció végét. Valaki azt morogja, hogy össze van zavarodva. Marek önt kérdezi: „Még nem ment el, ugye?”",
+        "after": "{name} a Gyűlések Háza közelében vár, és a távozó hívektől kérdezi, hogy az utolsó vonat megvárja-e a prédikáció végét. „Ennek semmi értelme” — morogja valaki. Marek téged kérdez: „Még nem ment el, ugye?”"
+      }
+    },
+    "marek.train.scene.13": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} interroge un domestique des Quartiers hauts pour savoir quelle avenue propre mène à la gare. Le domestique refuse de répondre. Marek vous adresse un regard plein d’espoir. « Vous, vous avez l’air de connaître le chemin. »",
+        "after": "{name} interroge un domestique des Quartiers hauts pour savoir quelle avenue propre mène à la gare. Le domestique refuse de répondre. Marek vous adresse un regard plein d’espoir. « Vous, vous avez l’air de connaître le chemin. »"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} is questioning a servant in the Upper District about which clean avenue leads to the station. The servant refuses to answer. Marek gives you a hopeful look. “You look as though you know the way.”",
+        "after": "{name} is questioning a servant in the Upper District about which clean avenue leads to the station. The servant refuses to answer. Marek gives you a hopeful look. “You look as though you know the way.”"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} pregunta a un sirviente del Distrito Alto qué avenida limpia lleva a la estación. El sirviente se niega a responder. Marek lo mira con esperanza. «Usted parece conocer el camino.»",
+        "after": "{name} pregunta a un sirviente del Distrito Alto qué avenida limpia lleva a la estación. El sirviente se niega a responder. Marek te mira con esperanza. «Pareces conocer el camino.»"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} a Felső negyed egyik szolgáját kérdezi, melyik tiszta sugárút vezet az állomásra. A szolga nem válaszol. Marek reménykedve néz önre. „Maga úgy néz ki, mint aki ismeri az utat.”",
+        "after": "{name} a Felső negyed egyik szolgáját kérdezi, melyik tiszta sugárút vezet az állomásra. A szolga nem válaszol. Marek reménykedve néz rád. „Úgy nézel ki, mint aki ismeri az utat.”"
+      }
+    },
+    "marek.train.familiarIntro.0": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Vous reconnaissez {name} presque aussitôt.",
+        "after": "Vous reconnaissez {name} presque aussitôt."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "You recognize {name} almost immediately.",
+        "after": "You recognize {name} almost immediately."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Reconoce a {name} casi de inmediato.",
+        "after": "Reconoces a {name} casi de inmediato."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Szinte azonnal felismeri {name} alakját.",
+        "after": "Szinte azonnal felismered {name} alakját."
+      }
+    },
+    "marek.train.familiarIntro.1": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "C’est encore {name}. Vous commencez à reconnaître cette façon qu’il a de chercher quelque chose que personne d’autre ne cherche.",
+        "after": "C’est encore {name}, à scruter les alentours pendant que les autres continuent leur chemin."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "It is {name} again. You are starting to recognize the way he searches for something nobody else is looking for.",
+        "after": "There's {name} again, looking around while everyone else gets on with their day."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Es {name} otra vez. Empieza a reconocer esa forma suya de buscar algo que nadie más está buscando.",
+        "after": "Ahí está {name} otra vez, mirando a su alrededor mientras los demás siguen con lo suyo."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Már megint {name}. Kezdi felismerni azt a módot, ahogyan olyasmit keres, amit rajta kívül senki más.",
+        "after": "Megint {name} az. Kutatva néz körül, miközben a többiek mennek a dolgukra."
+      }
+    },
+    "marek.train.familiarIntro.2": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name} est de nouveau là, au milieu du passage, à dévisager les gens un par un.",
+        "after": "{name} est de nouveau là, au milieu du passage, à dévisager les gens un par un."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name} is here again, in the middle of the street, studying people's faces one by one.",
+        "after": "{name} is here again, in the middle of the street, studying people's faces one by one."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name} vuelve a estar ahí, en medio del paso, mirando a la gente a la cara uno por uno.",
+        "after": "Ahí está {name} de nuevo, en medio del paso, mirando las caras de quienes pasan."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name} megint itt van, az út közepén, és egyenként fürkészi az embereket.",
+        "after": "{name} megint itt van, az út közepén, és egyenként fürkészi az embereket."
+      }
+    },
+    "marek.train.familiarIntro.3": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "{name}, encore. Vous savez déjà quelle question risque de suivre.",
+        "after": "{name}, encore. Vous savez déjà quelle question risque de suivre."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "{name}, again. You already know what question is likely to follow.",
+        "after": "{name}, again. You already know what question is likely to follow."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "{name}, otra vez. Ya sabe qué pregunta probablemente vendrá después.",
+        "after": "Otra vez {name}. Ya te imaginas qué va a preguntar."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "{name}, megint. Már sejti, milyen kérdés fog következni.",
+        "after": "Megint {name}. Már sejted, mi lesz a kérdés."
+      }
+    },
+    "marek.train.familiarIntro.4": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Cette silhouette voûtée, vous la reconnaîtriez de loin, maintenant. {name}, évidemment.",
+        "after": "Cette silhouette voûtée, vous la reconnaîtriez de loin, maintenant. {name}, évidemment."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "You'd know that stooped silhouette from a long way off by now. {name}, of course.",
+        "after": "You'd recognize that stooped figure from a distance by now. {name}, of course."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Esa silueta encorvada ya la reconocería de lejos. {name}, por supuesto.",
+        "after": "A estas alturas reconocerías esa figura encorvada desde lejos. {name}, claro."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Ezt a görnyedt alakot már messziről is felismerné. {name}, persze.",
+        "after": "Ezt a görnyedt alakot már messziről felismernéd. Hát persze, {name}."
+      }
+    },
+    "marek.train.familiarIntro.5": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Vous apercevez {name}. Une fois de plus, il semble chercher sa gare.",
+        "after": "Vous apercevez {name}, toujours à la recherche de la gare."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "You notice {name}. Once again, he seems to be looking for his station.",
+        "after": "You spot {name}, still looking for the station."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Ve a {name}. Una vez más, parece estar buscando su estación.",
+        "after": "Ves a {name}. Una vez más, parece estar buscando su estación."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Megpillantja {name} alakját. Megint az állomását keresi.",
+        "after": "Megpillantod {name} alakját. Úgy tűnik, megint az állomást keresi."
+      }
+    },
+    "marek.train.familiarIntro.6": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Pas besoin de demander son nom cette fois : c’est {name}.",
+        "after": "Pas besoin de demander son nom cette fois : c’est {name}."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "No need to ask his name this time: it is {name}.",
+        "after": "No need for introductions this time. It's {name}."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Esta vez no hace falta preguntar su nombre: es {name}.",
+        "after": "Esta vez no necesitas preguntar cómo se llama: es {name}."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Ezúttal nem kell megkérdeznie a nevét: {name} az.",
+        "after": "Ezúttal már nem kell megkérdezned a nevét: {name} az."
+      }
+    },
+    "marek.train.familiarIntro.7": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Vous croisez encore {name}. Toujours ce même air buté, comme si la gare finirait par apparaître à force d’être cherchée.",
+        "after": "Vous croisez encore {name}. Toujours ce même air buté, comme si la gare allait finir par apparaître à force d’être cherchée."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "You run into {name} again. Still that same stubborn look, as if the station will turn up eventually if he just keeps looking.",
+        "after": "You run into {name} again. Still that same stubborn look, as if searching long enough could make the station appear."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Se cruza otra vez con {name}. Sigue con esa misma expresión terca, como si la estación fuera a aparecer a fuerza de buscarla.",
+        "after": "Te cruzas otra vez con {name}. Sigue con esa misma expresión terca, como si la estación fuera a aparecer a fuerza de buscarla."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Ismét összefut {name} alakjával. Ugyanaz a makacs arckifejezés, mintha az állomás előkerülne, ha elég sokáig keresi.",
+        "after": "Újra {name} kerül az utadba. Ugyanaz a makacs tekintet, mintha az állomás egyszer csak előkerülne, ha elég sokáig keresi."
+      }
+    },
+    "marek.train.result.cruel": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Vous dites sèchement à Marek qu’il n’y a pas de gare, qu’il n’y en a plus depuis plus longtemps qu’il ne peut s’en souvenir et qu’il devrait arrêter d’ennuyer tout le monde avec ses histoires. Il baisse les yeux. Personne autour de vous n’intervient.",
+        "after": "Vous coupez court : « Il n’y a pas de gare. Arrêtez d’ennuyer tout le monde avec ça. » Marek baisse les yeux. Personne ne dit rien."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "You tell Marek there is no station, there has not been one for longer than he can remember, and that he should stop pestering everyone with nonsense. He lowers his eyes. Nobody nearby intervenes.",
+        "after": "You cut Marek off. “There is no station. Stop bothering everyone about it.” Marek looks down. Nobody says a word."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Le dice con dureza a Marek que no hay estación, que no la hay desde hace más tiempo del que puede recordar y que debería dejar de molestar a todos con sus historias. Él baja la mirada. Nadie interviene.",
+        "after": "Cortas a Marek en seco. «No hay ninguna estación. Deja de molestar a todo el mundo con eso.» Marek baja la mirada. Nadie dice nada."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Durván közli Marekkel, hogy nincs állomás, már régebb óta nincs, mint amire ő emlékezhet, és hagyja abba az emberek zaklatását az ostobaságaival. Marek lesüti a szemét. Senki sem szól közbe.",
+        "after": "Félbeszakítod Mareket. „Nincs állomás. Ne zaklasd már ezzel az embereket.” Marek lesüti a szemét. Senki sem szól közbe."
+      }
+    },
+    "marek.train.result.cruel.defended": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Vous dites à Marek d’arrêter d’ennuyer les gens avec ses histoires. {defender} s’interpose presque aussitôt. « Il est fou, c’est tout. Il n’y a pas de gare. C’est pas une raison pour le traiter comme de la merde parce qu’il a plus toute sa tête. » Plusieurs personnes ont entendu. Leurs regards restent sur vous lorsque Marek s’éloigne.",
+        "after": "Vous dites à Marek d’arrêter d’ennuyer les gens. {defender} se place entre vous. « Il n’y a pas de gare, d’accord. Mais vous voyez bien que Marek ne sait plus où aller. C’est une raison pour traiter quelqu’un comme de la merde ? » Quelques personnes se sont arrêtées pour écouter. Marek s’éloigne, et leurs regards restent sur vous."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "You tell Marek to stop pestering people with nonsense. {defender} immediately steps between you. “He’s confused, that’s all. There is no station. You don’t have to treat him like dirt because his head is gone.” Several people have heard. Their looks stay on you after Marek walks away.",
+        "after": "You tell Marek to stop bothering people. {defender} steps between you. “There's no station, fine. Can't you see Marek's lost? Is that a reason to treat someone like shit?” A few people have stopped to listen. Marek walks away, but they're still looking at you."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Le dice a Marek que deje de molestar a la gente con sus historias. {defender} se interpone casi de inmediato. «Está loco, eso es todo. No hay estación. No hace falta tratarlo como basura porque ya no tenga bien la cabeza.» Varias personas lo han oído. Sus miradas siguen sobre usted cuando Marek se aleja.",
+        "after": "Le dices a Marek que deje de molestar a la gente. {defender} se pone en medio. «Vale, no hay estación. Pero ¿no ves que Marek ya no sabe adónde ir? ¿Eso te da derecho a tratar a alguien como una mierda?» Algunas personas se han parado a escuchar. Marek se aleja, pero las miradas siguen puestas en ti."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Azt mondja Mareknek, hagyja abba az emberek zaklatását. {defender} szinte azonnal közéjük lép. „Megbolondult, ennyi az egész. Nincs állomás. Attól még nem kell szemétként bánni vele, hogy nincs rendben a feje.” Többen is hallották. A tekintetek önön maradnak, miközben Marek elsétál.",
+        "after": "Rászólsz Marekre, hogy ne zaklassa az embereket. {defender} rögtön közétek lép. „Jó, nincs állomás. De nem látod, hogy Marek azt se tudja, merre menjen? Ezért már úgy kell bánni valakivel, mint a szarral?” Néhányan megállnak a közelben. Marek továbbmegy, de az emberek még mindig téged néznek."
+      }
+    },
+    "marek.train.result.kind": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Vous expliquez doucement à Marek qu’il n’y a pas de gare ici. Plus maintenant. Celle dont il se souvient a disparu avec le monde qui l’avait construite. Il vous regarde longtemps, hoche la tête comme s’il avait presque compris, puis repart en errant.",
+        "after": "Vous expliquez doucement à Marek qu’il n’y a plus de gare ici. Tout cela a disparu avec l’ancien monde. Marek vous regarde longtemps, hoche la tête, puis reprend sa marche sans direction précise."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "You tell Marek gently that there is no station here. Not anymore. Whatever station he remembers disappeared with the world that built it. He studies your face for a long moment, nods as if he almost understands, and wanders off.",
+        "after": "You gently explain to Marek that there's no station here anymore. It vanished with the old world. Marek studies your face for a while, nods, then wanders off again."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Le explica con suavidad a Marek que aquí no hay estación. Ya no. La que él recuerda desapareció con el mundo que la construyó. Él lo observa largo rato, asiente como si casi lo comprendiera y se aleja vagando.",
+        "after": "Le explicas con calma a Marek que aquí ya no hay estación. Desapareció con el viejo mundo. Marek te mira un buen rato, asiente y se aleja sin rumbo."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Nyugodtan elmagyarázza Mareknek, hogy itt nincs állomás. Már nincs. Amire ő emlékszik, azzal a világgal együtt tűnt el, amely megépítette. Marek sokáig nézi, aztán bólint, mintha majdnem megértette volna, és továbbbolyong.",
+        "after": "Szelíden elmagyarázod Mareknek, hogy itt már nincs állomás. Eltűnt azzal a világgal együtt, amelyik megépítette. Marek sokáig néz rád, aztán bólint, és céltalanul továbbindul."
+      }
+    },
+    "marek.train.result.kind.final": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Vous expliquez encore une fois à Marek, doucement, qu’il n’y a pas de gare. Cette fois, il ne repart pas. Sa bouche tremble. Puis il éclate en sanglots. « Bien sûr qu’il n’y a pas de gare, dit-il. Je sais bien qu’il n’y en a pas. » Il s’essuie le visage des deux mains. « Mais ce n’est pas une raison pour perdre espoir. » Il parle du temps d’autrefois : des machines d’acier plus longues que des maisons, des roues qui traversaient des pays, des wagons remplis d’inconnus, des sifflements qu’on entendait de très loin. Pendant un instant, toute sa confusion disparaît. « Vous avez raison, finit-il par dire. Il n’y en a pas. » Il regarde vers la porte du Bastion. « Alors il faut en faire une. » Puis il repart avant que vous puissiez lui demander ce qu’il veut dire.",
+        "after": "Vous répétez doucement à Marek qu’il n’y a pas de gare. Cette fois, Marek ne s’éloigne pas. Les lèvres tremblent, puis viennent les sanglots. « Je sais. Je sais bien qu’il n’y en a pas. » Marek s’essuie le visage des deux mains. « Mais ce n’est pas une raison pour perdre espoir. » La voix hésite, puis les souvenirs se précisent : des machines d’acier plus longues que des maisons, des wagons pleins d’inconnus, le bruit des roues d’un pays à l’autre, les sifflements qu’on entendait de loin. Pendant quelques instants, les mots viennent sans hésitation. « Vous avez raison. Il n’y en a plus. » Un regard vers la porte du Bastion. « Alors il faut en construire une. » Marek reprend sa marche avant que vous ayez pu demander comment."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "You tell Marek once more, gently, that there is no station. This time he does not wander away. His mouth trembles. Then he starts crying. “Of course there isn’t a station,” he says. “I know there isn’t.” He wipes his face with both hands. “But that is no reason to stop hoping.” He speaks of the old world: steel machines longer than houses, wheels that crossed countries, carriages full of strangers, whistles heard from far away. For a moment his confusion disappears completely. “You’re right,” he finally says. “There isn’t one.” He looks toward the Bastion gate. “So we’ll have to make one.” Then he leaves before you can ask what he means.",
+        "after": "Once more, you gently tell Marek there is no station. This time Marek stays. Their lips tremble, then they start to cry. “I know. I know there isn't one.” They wipe their face with both hands. “But that's no reason to give up hope.” The words come haltingly at first, then the memories grow clearer: steel machines longer than houses, carriages full of strangers, wheels crossing whole countries, whistles heard from far away. For a few moments, there's no hesitation. “You're right. There isn't one anymore.” Marek looks towards the Bastion gate. “Then we'll have to build one.” They leave before you can ask how."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Le explica una vez más a Marek, con suavidad, que no hay estación. Esta vez no se marcha. Le tiembla la boca. Luego rompe a llorar. «Claro que no hay estación», dice. «Ya sé que no la hay.» Se seca la cara con ambas manos. «Pero eso no es motivo para perder la esperanza.» Habla de otros tiempos: máquinas de acero más largas que casas, ruedas que cruzaban países, vagones llenos de desconocidos, silbidos que se oían desde muy lejos. Durante un instante desaparece toda su confusión. «Tiene razón», acaba diciendo. «No hay ninguna.» Mira hacia la puerta del Bastión. «Entonces habrá que hacer una.» Y se marcha antes de que pueda preguntarle qué quiere decir.",
+        "after": "Vuelves a explicarle a Marek, con calma, que no hay estación. Esta vez Marek no se marcha. Le tiemblan los labios y rompe a llorar. «Lo sé. Ya sé que no hay ninguna.» Se seca la cara con las dos manos. «Pero eso no es motivo para perder la esperanza.» Al principio las palabras salen a trompicones; luego los recuerdos se vuelven precisos: máquinas de acero más largas que casas, vagones llenos de desconocidos, ruedas que cruzaban países, silbidos que se oían desde muy lejos. Durante unos instantes, habla sin vacilar. «Tienes razón. Ya no hay estación.» Mira hacia la puerta del Bastión. «Entonces habrá que construir una.» Se marcha antes de que puedas preguntar cómo."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Még egyszer, kedvesen elmondja Mareknek, hogy nincs állomás. Ezúttal nem indul tovább. Megremeg a szája, aztán sírva fakad. „Persze hogy nincs állomás” — mondja. „Tudom én, hogy nincs.” Mindkét kezével megtörli az arcát. „De ez még nem ok arra, hogy elveszítsük a reményt.” A régi időkről beszél: házaknál hosszabb acélgépekről, országokon átgördülő kerekekről, idegenekkel teli kocsikról, messziről hallható sípszóról. Egy pillanatra teljesen eltűnik a zavartsága. „Igaza van” — mondja végül. „Nincs.” A Bástya kapuja felé néz. „Akkor építenünk kell egyet.” Aztán elmegy, mielőtt megkérdezhetné, mire gondol.",
+        "after": "Ismét szelíden elmondod Mareknek, hogy nincs állomás. Ezúttal Marek nem megy tovább. Megremeg a szája, aztán sírva fakad. „Tudom. Tudom én, hogy nincs.” Mindkét kezével megtörli az arcát. „De azért még nem kell feladni a reményt.” Eleinte akadoznak a szavak, aztán egyre pontosabbak az emlékek: házaknál hosszabb acélgépek, idegenekkel teli vagonok, országokon átgördülő kerekek, messzire hallatszó sípszó. Néhány pillanatig eltűnik a bizonytalanság a hangjából. „Igazad van. Már nincs állomás.” A Bástya kapuja felé néz. „Akkor építeni kell egyet.” Elindul, mielőtt megkérdezhetnéd, hogyan."
+      }
+    },
+    "marek.train.result.leave": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Vous décidez que ce n’est pas votre problème. Marek reste là, regardant un visage après l’autre dans l’espoir que quelqu’un accepte enfin de lui répondre.",
+        "after": "Vous passez votre chemin sans répondre. Marek reste là et regarde les autres passants, à la recherche de quelqu’un qui voudra bien s’arrêter."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "You decide it is not your problem. Marek remains where he is, looking from one face to another for somebody willing to answer him.",
+        "after": "You walk on without answering. Marek stays behind, looking from face to face for someone willing to answer."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Decide que no es su problema. Marek se queda allí, mirando un rostro tras otro con la esperanza de que alguien acepte responderle.",
+        "after": "Sigues tu camino sin responder. Marek se queda allí, buscando entre los demás a alguien que quiera contestar."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Úgy dönt, ez nem az ön problémája. Marek ott marad, egyik arcról a másikra nézve, hátha valaki végre válaszol neki.",
+        "after": "Válasz nélkül továbbmész. Marek ott marad, egyik arcról a másikra néz, hátha valaki végre szóba áll vele."
+      }
+    },
+    "marek.train.result.lie": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Vous désignez avec assurance une direction choisie au hasard et inventez même deux embranchements. Marek vous écoute très sérieusement, vous remercie puis part dans cette direction. Vous ignorez combien de temps il suivra votre mensonge.",
+        "after": "Vous désignez avec assurance une direction au hasard et inventez même deux embranchements. Marek écoute vos indications très sérieusement, vous remercie, puis s’en va du côté indiqué. Vous ignorez jusqu’où mènera ce mensonge."
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "You point confidently in a direction you chose at random and invent two turns for good measure. Marek listens with complete seriousness, thanks you and sets off that way. You have no idea how long he will follow the lie.",
+        "after": "You point confidently in a direction you chose at random and invent two turns for good measure. Marek listens carefully, thanks you and sets off that way. You have no idea how far those directions will take Marek."
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "Señala con seguridad una dirección elegida al azar e incluso inventa dos giros. Marek escucha con absoluta seriedad, le da las gracias y se marcha por allí. No sabe cuánto tiempo seguirá su mentira.",
+        "after": "Señalas con seguridad una dirección al azar y añades dos cruces inventados. Marek te escucha con toda seriedad, te da las gracias y se marcha por allí. No sabes hasta dónde le llevará tu mentira."
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Magabiztosan egy találomra választott irányba mutat, és még két kanyart is kitalál hozzá. Marek teljes komolysággal hallgatja, megköszöni, majd elindul arra. Fogalma sincs, meddig követi majd a hazugságot.",
+        "after": "Magabiztosan mutatsz egy találomra választott irányba, és még két kanyart is kitalálsz hozzá. Marek komolyan végighallgat, megköszöni, majd elindul arra. Fogalmad sincs, meddig jut ezzel a hamis útbaigazítással."
+      }
+    },
+    "marek.train.person.unknown": {
+      "fr": {
+        "file": "src/javascript/50-npc/31-npc-dialogue-fr.js",
+        "before": "Le vieil homme",
+        "after": "La personne âgée"
+      },
+      "en": {
+        "file": "src/javascript/50-npc/30-npc-dialogue-en.js",
+        "before": "The old man",
+        "after": "The older person"
+      },
+      "es": {
+        "file": "src/javascript/50-npc/32-npc-dialogue-es.js",
+        "before": "El anciano",
+        "after": "La persona mayor"
+      },
+      "hu": {
+        "file": "src/javascript/50-npc/33-npc-dialogue-hu.js",
+        "before": "Az öregember",
+        "after": "Az idős ember"
+      }
+    }
+  }
+}

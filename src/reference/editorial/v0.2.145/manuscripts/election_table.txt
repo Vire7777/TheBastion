@@ -1,0 +1,391 @@
+@@ election_table|opening|TEXT|
+== fr
+À l'entrée de la Maison du Conseil, {a} a posé une boîte à jetons sur une table bancale. Une femme y laisse une pièce.
+
+« Pour les lits ? »
+
+« Pour les lits, oui. Merci. Votre nom ? »
+
+La femme le donne, et {a} l'inscrit sur une feuille. Puis sur une seconde, presque identique.
+
+« Pourquoi deux listes ? » demande-t-elle.
+
+« Celle-ci, c'est pour les dons. L'autre montre qui soutient notre travail au Conseil. »
+
+« Mais j'ai donné pour les lits. »
+
+« Évidemment. Et les lits, c'est aussi notre travail. »
+
+La femme repart sans répondre. {a} lisse les deux feuilles, vous aperçoit et soulève la boîte.
+
+« Il manque toujours des couvertures. Trois jetons, ça nous aiderait vraiment. »
+
+Vous regardez les noms recopiés deux fois. {a} suit votre regard.
+
+« Quoi ? C'est une bonne cause. Personne ne dit le contraire. »
+== en
+At the Council House entrance, {a} has set a token box on a wobbly table. A woman drops in a coin.
+
+“For the beds?”
+
+“For the beds, yes. Thank you. Your name?”
+
+She gives it, and {a} writes it on one sheet. Then on a second, almost identical one.
+
+“Why are there two lists?” she asks.
+
+“This one's for donations. The other shows who supports our work on the Council.”
+
+“But I gave for the beds.”
+
+“Of course. And the beds are part of our work.”
+
+The woman walks off without answering. {a} smooths the two sheets, spots you and lifts the box.
+
+“We're still short of blankets. Three tokens would really help.”
+
+You look at the names copied twice. {a} follows your gaze.
+
+“What? It's a good cause. Nobody's saying otherwise.”
+== es
+A la entrada de la Casa del Consejo, {a} ha dejado una caja para fichas sobre una mesa coja. Una mujer echa una moneda.
+
+«¿Para las camas?»
+
+«Para las camas, sí. Gracias. ¿Su nombre?»
+
+La mujer se lo da y {a} lo apunta en una hoja. Después, en otra casi idéntica.
+
+«¿Por qué hay dos listas?»
+
+«Esta es de donaciones. La otra muestra quién apoya nuestro trabajo en el Consejo».
+
+«Pero yo he dado para las camas».
+
+«Claro. Y las camas también son parte de nuestro trabajo».
+
+La mujer se va sin contestar. {a} alisa ambas hojas, te ve y levanta la caja.
+
+«Siguen faltando mantas. Tres fichas nos vendrían de maravilla».
+
+Miras los nombres copiados dos veces. {a} sigue tu mirada.
+
+«¿Qué? Es por una buena causa. Nadie dice lo contrario».
+== hu
+A Tanácsház bejáratánál {a} egy billegő asztalra tett egy zsetongyűjtő dobozt. Egy nő beledob egy érmét.
+
+„Az ágyakra?”
+
+„Az ágyakra, igen. Köszönöm. A nevét?”
+
+A nő megmondja, {a} pedig felírja egy lapra. Aztán egy másikra is, amely szinte ugyanolyan.
+
+„Miért van két lista?”
+
+„Ez az adományoké. A másik azt mutatja, ki támogatja a tanácsi munkánkat.”
+
+„De én az ágyakra adtam.”
+
+„Persze. Az ágyak is a munkánk részei.”
+
+A nő válasz nélkül távozik. {a} kisimítja a két lapot, észrevesz téged, és felemeli a dobozt.
+
+„Még mindig kevés a takaró. Három zseton nagyon sokat segítene.”
+
+A kétszer felírt neveket nézed. {a} követi a pillantásodat.
+
+„Mi az? Jó ügyre gyűjtünk. Ezt senki sem vitatja.”
+@@ election_table|opening|RESULT|donate
+== fr
+Vous déposez trois jetons. {a} les compte, puis prend la plume.
+
+« Ton nom, c'est bien... ? »
+
+Vous le répétez. Il apparaît d'abord sur la feuille des dons, puis sur celle des soutiens.
+
+« Merci. Vraiment. »
+
+Le sourire de {a} est plus large quand vous vous éloignez. Il reste cependant deux listes sur la table.
+== en
+You put down three tokens. {a} counts them, then picks up the pen.
+
+“Your name was...?”
+
+You repeat it. It goes onto the donations sheet first, then onto the supporters' list.
+
+“Thank you. Really.”
+
+{a} smiles more warmly as you leave. There are still two lists on the table.
+== es
+Dejas tres fichas. {a} las cuenta y coge la pluma.
+
+«Tu nombre era... ¿?»
+
+Lo repites. Primero aparece en la hoja de donaciones y luego en la de apoyos.
+
+«Gracias. De verdad».
+
+{a} te despide con una sonrisa más amplia. Sobre la mesa siguen quedando dos listas.
+== hu
+Leteszel három zsetont. {a} megszámolja őket, aztán tollat fog.
+
+„A neved... hogy is volt?”
+
+Megismétled. Előbb az adományozók lapjára kerül, aztán a támogatókéra.
+
+„Köszönöm. Tényleg.”
+
+{a} jóval barátságosabban mosolyog, amikor elmész. Az asztalon azonban továbbra is két lista marad.
+@@ election_table|opening|RESULT|direct
+== fr
+« Et si je venais porter les lits à la place ? »
+
+{a} repose la boîte.
+
+« Il faut des jetons pour les acheter. »
+
+« Il faut aussi des bras pour les installer, non ? »
+
+Un court silence. {a} vous tend finalement l'adresse du dortoir.
+
+« Vois avec eux. Mais je peux pas inscrire ça comme un don. »
+
+Sur les deux feuilles, aucune ligne ne porte votre nom.
+== en
+“What if I helped carry the beds instead?”
+
+{a} sets the box down.
+
+“We need tokens to buy them.”
+
+“And people to put them in place, don't we?”
+
+A short pause. {a} eventually hands you the dormitory address.
+
+“Ask them. But I can't record that as a donation.”
+
+Your name appears on neither sheet.
+== es
+«¿Y si ayudo a llevar las camas en vez de dar dinero?»
+
+{a} baja la caja.
+
+«Necesitamos fichas para comprarlas».
+
+«Y también manos para montarlas, ¿no?»
+
+Tras un breve silencio, {a} te entrega la dirección del dormitorio.
+
+«Habla con ellos. Pero eso no puedo apuntarlo como donación».
+
+Tu nombre no aparece en ninguna de las dos hojas.
+== hu
+„És ha pénz helyett segítenék felcipelni az ágyakat?”
+
+{a} leteszi a dobozt.
+
+„Zseton kell, hogy megvegyük őket.”
+
+„De ahhoz is kell ember, hogy a helyükre kerüljenek, nem?”
+
+Rövid csend. {a} végül odaadja a hálóterem címét.
+
+„Beszélj velük. De ezt nem írhatom fel adományként.”
+
+Egyik lapon sem szerepel a neved.
+@@ election_table|opening|RESULT|refuse
+== fr
+« Non, merci. »
+
+{a} hoche la tête et se tourne déjà vers la personne derrière vous.
+
+« Pour les lits, trois jetons si vous pouvez. Votre nom ? »
+
+La boîte reste ouverte. Les deux listes aussi.
+== en
+“No, thank you.”
+
+{a} nods and is already turning to the person behind you.
+
+“For the beds. Three tokens if you can spare them. Your name?”
+
+The box stays open. So do both lists.
+== es
+«No, gracias».
+
+{a} asiente y ya se vuelve hacia quien está detrás de ti.
+
+«Para las camas. Tres fichas, si puede. ¿Su nombre?»
+
+La caja sigue abierta. Las dos listas también.
+== hu
+„Nem, köszönöm.”
+
+{a} bólint, és már a mögötted állóhoz fordul.
+
+„Az ágyakra gyűjtünk. Három zseton, ha megengedheti magának. A nevét?”
+
+A doboz nyitva marad. Mindkét lista is.
+@@ election_table|beds|TEXT|
+== fr
+Au dortoir de la Maison des Assemblées, {b} est à genoux devant un lit qui penche dangereusement.
+
+« Attends... Là, ça tient ? »
+
+Un autre bénévole s'assied sur le bord. Le lit grince, mais ne bascule pas.
+
+« Miracle. On a inventé un lit qui supporte un être humain. »
+
+Vous remarquez la cale : une liasse de feuilles couvertes de noms.
+
+« C'est la liste des donateurs ? »
+
+{b} la tire un peu plus sous le pied.
+
+« On m'a dit de la mettre bien en vue. Elle est très utile, comme tu vois. »
+
+Un rire bref. Puis {b} montre les couvertures empilées.
+
+« Celles-là sont arrivées. Tout a été pris dès la première nuit. Par contre, si t'as encore un peu de temps, les sommiers ne vont pas se porter tout seuls. »
+== en
+In the Assembly House dormitory, {b} is kneeling beside a bed that leans dangerously to one side.
+
+“Hang on... Does that hold?”
+
+Another volunteer sits on the edge. The bed creaks, but stays upright.
+
+“Miracle. We've invented a bed that can hold a human being.”
+
+You notice the wedge: a stack of sheets covered in names.
+
+“Is that the donors' list?”
+
+{b} pushes it farther under the leg.
+
+“They told me to display it prominently. Very useful, as you can see.”
+
+A brief laugh. Then {b} points to the folded blankets.
+
+“Those came in. Every one was taken the first night. If you've got any time left, though, the bed frames aren't going to carry themselves.”
+== es
+En el dormitorio de la Casa de las Asambleas, {b} está de rodillas ante una cama que se inclina peligrosamente.
+
+«Espera... ¿Así aguanta?»
+
+Otra persona se sienta en el borde. La cama cruje, pero no se cae.
+
+«Milagro. Hemos inventado una cama capaz de soportar a un ser humano».
+
+Te fijas en la cuña: un montón de hojas llenas de nombres.
+
+«¿Esa es la lista de donantes?»
+
+{b} la mete un poco más bajo la pata.
+
+«Me dijeron que la pusiera bien a la vista. Ya ves lo útil que es».
+
+{b} se ríe brevemente y señala las mantas dobladas.
+
+«Esas sí llegaron. Se las llevaron todas la primera noche. Pero, si tienes un rato, los somieres no van a cargarse solos».
+== hu
+A Gyűlések Házának hálótermében {b} egy veszélyesen félrebillenő ágy mellett térdel.
+
+„Várj... Így tart?”
+
+Egy másik önkéntes ráül a szélére. Az ágy megnyikordul, de nem dől el.
+
+„Csoda. Feltaláltuk az ágyat, amely kibír egy embert.”
+
+Észreveszed az éket: egy nevekkel teleírt lapköteget.
+
+„Ez az adományozók listája?”
+
+{b} még beljebb tolja az ágy lába alá.
+
+„Azt mondták, tegyem jól látható helyre. Látod, milyen hasznos.”
+
+Rövid nevetés. Aztán {b} a felhalmozott takarókra mutat.
+
+„Azok megérkeztek. Az első éjszaka mind elfogyott. De ha van még egy kis időd, az ágykeretek nem cipelik fel magukat.”
+@@ election_table|beds|RESULT|work
+== fr
+Vous prenez un sommier par une extrémité. {b} saisit l'autre.
+
+« Attention à la porte. La dernière fois, on a arraché la poignée. »
+
+Le dernier lit finit par tenir droit. {b} s'essuie le front.
+
+« Comment tu t'appelles, déjà ? »
+
+Vous donnez votre prénom.
+
+« Merci. Non, je vais pas l'écrire. Je voulais juste savoir à qui je disais merci. »
+== en
+You take one end of a bed frame. {b} grips the other.
+
+“Watch the doorway. Last time we tore the handle off.”
+
+The last bed finally stands straight. {b} wipes a brow.
+
+“What's your name again?”
+
+You give your first name.
+
+“Thanks. No, I'm not writing it down. I just wanted to know who I was thanking.”
+== es
+Agarras un extremo del somier. {b} coge el otro.
+
+«Cuidado con la puerta. La última vez arrancamos el tirador».
+
+La última cama acaba quedando derecha. {b} se seca la frente.
+
+«¿Cómo te llamabas?»
+
+Dices tu nombre.
+
+«Gracias. No, no voy a apuntarlo. Solo quería saber a quién le daba las gracias».
+== hu
+Megfogod egy ágykeret egyik végét. {b} a másikat emeli.
+
+„Vigyázz az ajtóban. Legutóbb letéptük a kilincset.”
+
+Az utolsó ágy is végre egyenesen áll. {b} megtörli a homlokát.
+
+„Hogy is hívnak?”
+
+Megmondod a keresztneved.
+
+„Köszönöm. Nem, nem írom fel. Csak tudni akartam, kinek köszönöm.”
+@@ election_table|beds|RESULT|leave
+== fr
+Vous regardez les couvertures, puis les sommiers encore empilés contre le mur.
+
+« Au moins, elles sont arrivées », dites-vous.
+
+« Ouais. Ça, personne pourra nous le retirer. »
+
+{b} se penche pour reprendre le travail. Vous vous écartez afin de laisser passer les prochains lits.
+== en
+You look at the blankets, then at the bed frames still stacked against the wall.
+
+“At least they arrived,” you say.
+
+“Yeah. Nobody can take that away from us.”
+
+{b} bends to get back to work. You step aside to let the next beds through.
+== es
+Miras las mantas y luego los somieres que siguen amontonados contra la pared.
+
+«Por lo menos han llegado», dices.
+
+«Sí. Eso no nos lo quita nadie».
+
+{b} se agacha para seguir trabajando. Te apartas para dejar pasar las siguientes camas.
+== hu
+A takarókra nézel, majd a fal mellett felhalmozott ágykeretekre.
+
+„Legalább megérkeztek” – mondod.
+
+„Igen. Ezt legalább senki sem veheti el tőlünk.”
+
+{b} lehajol, hogy folytassa a munkát. Félreállsz a következő ágyak útjából.

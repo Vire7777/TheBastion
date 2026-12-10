@@ -1,0 +1,216 @@
+{
+  "sequence": 38,
+  "id": "investigation_case_aftermath",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "council.investigator.aftermath.politicalShock.text",
+      "files": [
+        "javascript/83-council-house/00-council-house-texts-en.js",
+        "javascript/83-council-house/01-council-house-texts-fr.js",
+        "javascript/83-council-house/02-council-house-texts-es.js",
+        "javascript/83-council-house/03-council-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "council.investigator.aftermath.retaliation.fightIntro",
+      "files": [
+        "javascript/83-council-house/00-council-house-texts-en.js",
+        "javascript/83-council-house/01-council-house-texts-fr.js",
+        "javascript/83-council-house/02-council-house-texts-es.js",
+        "javascript/83-council-house/03-council-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "council.investigator.aftermath.retaliation.leaveResult",
+      "files": [
+        "javascript/83-council-house/00-council-house-texts-en.js",
+        "javascript/83-council-house/01-council-house-texts-fr.js",
+        "javascript/83-council-house/02-council-house-texts-es.js",
+        "javascript/83-council-house/03-council-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "council.investigator.aftermath.retaliation.result",
+      "files": [
+        "javascript/83-council-house/00-council-house-texts-en.js",
+        "javascript/83-council-house/01-council-house-texts-fr.js",
+        "javascript/83-council-house/02-council-house-texts-es.js",
+        "javascript/83-council-house/03-council-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "council.investigator.aftermath.retaliation.text",
+      "files": [
+        "javascript/83-council-house/00-council-house-texts-en.js",
+        "javascript/83-council-house/01-council-house-texts-fr.js",
+        "javascript/83-council-house/02-council-house-texts-es.js",
+        "javascript/83-council-house/03-council-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "council.investigator.aftermath.supervisorApprove.text",
+      "files": [
+        "javascript/83-council-house/00-council-house-texts-en.js",
+        "javascript/83-council-house/01-council-house-texts-fr.js",
+        "javascript/83-council-house/02-council-house-texts-es.js",
+        "javascript/83-council-house/03-council-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "council.investigator.aftermath.supervisorRebuke.text",
+      "files": [
+        "javascript/83-council-house/00-council-house-texts-en.js",
+        "javascript/83-council-house/01-council-house-texts-fr.js",
+        "javascript/83-council-house/02-council-house-texts-es.js",
+        "javascript/83-council-house/03-council-house-texts-hu.js"
+      ]
+    },
+    {
+      "key": "council.investigator.aftermath.supervisorUneasy.text",
+      "files": [
+        "javascript/83-council-house/00-council-house-texts-en.js",
+        "javascript/83-council-house/01-council-house-texts-fr.js",
+        "javascript/83-council-house/02-council-house-texts-es.js",
+        "javascript/83-council-house/03-council-house-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 6,
+  "localized_changes": 18,
+  "notes": "Huit clés relues dans les quatre langues contre la programmation et les suites d’enquête. Choc politique, introduction du combat et dialogues déjà naturels préservés. Le résultat commun ne préjuge ni vainqueur, ni blessure, ni survie/départ de l’adversaire ; la fuite verbale ne décrète pas les souvenirs de chacun. La réprimande porte sur la conclusion fausse, sans inventer un temps d’enquête trop court ni une sanction infligée à un tiers. Supervision FR neutre ; lien à un dossier conservé sans rencontre préalable du joueur imposée. Aucun effet, gain ou calcul modifié.",
+  "entries": {
+    "council.investigator.aftermath.retaliation.leaveResult": {
+      "fr": {
+        "file": "src/javascript/83-council-house/01-council-house-texts-fr.js",
+        "before": "Vous vous écartez et partez sans répondre. Un rire mauvais vous suit jusqu'au coin de la rue. Personne ne s'est battu, et personne n'a rien oublié.",
+        "after": "Vous vous écartez et partez sans répondre. Un rire mauvais vous suit jusqu’au coin de la rue. Vous tournez ; le rire finit par se perdre derrière les autres voix."
+      },
+      "en": {
+        "file": "src/javascript/83-council-house/00-council-house-texts-en.js",
+        "before": "You step aside and leave without a word. A nasty laugh follows you to the corner. Nobody threw a punch, and nobody has forgotten anything.",
+        "after": "You step aside and leave without a word. A nasty laugh follows you to the corner. You turn, and it finally fades among the other voices."
+      },
+      "es": {
+        "file": "src/javascript/83-council-house/02-council-house-texts-es.js",
+        "before": "Te apartas y te vas sin responder. Una risa desagradable te sigue hasta la esquina. Nadie ha dado un golpe, y nadie ha olvidado nada.",
+        "after": "Te apartas y te vas sin responder. Una risa desagradable te sigue hasta la esquina. Doblas la esquina y al fin se pierde entre las otras voces."
+      },
+      "hu": {
+        "file": "src/javascript/83-council-house/03-council-house-texts-hu.js",
+        "before": "Félreállsz, és szó nélkül elmész. Gúnyos nevetés kísér a sarokig. Senki sem ütött, és senki sem felejtett el semmit.",
+        "after": "Félreállsz, és szó nélkül elmész. Gúnyos nevetés kísér a sarokig. Befordulsz, és a nevetés végül elvész a többi hang között."
+      }
+    },
+    "council.investigator.aftermath.retaliation.result": {
+      "fr": {
+        "file": "src/javascript/83-council-house/01-council-house-texts-fr.js",
+        "before": "Ça s'arrête aussi vite que ça a commencé. Au bureau, votre rapport dort dans un classeur. Ici, dans la rue, quelqu'un vient de vous en présenter la note.",
+        "after": "Les bruits de la rue vous parviennent de nouveau. Des voix demandent ce qui s’est passé. Au milieu des réponses, vous entendez encore le nom de l’affaire."
+      },
+      "en": {
+        "file": "src/javascript/83-council-house/00-council-house-texts-en.js",
+        "before": "It ends as fast as it started. At the office, your report is asleep in a binder. Out here in the street, someone has just handed you the bill for it.",
+        "after": "The sounds of the street reach you again. Voices ask what happened. Among the answers, you hear the name of the case once more."
+      },
+      "es": {
+        "file": "src/javascript/83-council-house/02-council-house-texts-es.js",
+        "before": "Termina tan rápido como empezó. En la oficina, tu informe duerme en una carpeta. Aquí, en la calle, alguien acaba de pasarte la factura.",
+        "after": "Vuelves a oír los ruidos de la calle. Varias voces preguntan qué ha pasado. Entre las respuestas, oyes otra vez el nombre del caso."
+      },
+      "hu": {
+        "file": "src/javascript/83-council-house/03-council-house-texts-hu.js",
+        "before": "Ugyanolyan gyorsan véget ér, ahogy kezdődött. Az irodában a jelentésed egy dossziéban porosodik. Itt, az utcán viszont valaki épp most nyújtotta be érte a számlát.",
+        "after": "Újra hallod az utca zaját. Hangok kérdezik, mi történt. A válaszok közül megint kihallod az ügy nevét."
+      }
+    },
+    "council.investigator.aftermath.retaliation.text": {
+      "fr": {
+        "file": "src/javascript/83-council-house/01-council-house-texts-fr.js",
+        "before": "{name} vous barre le passage, et il vous faut une seconde pour remettre ce visage : vous l'avez croisé dans un de vos dossiers. « Tu croyais que ça s'arrêtait quand t'avais rendu ton papier ? »",
+        "after": "{name} vous barre le passage. Ce nom figure dans un de vos dossiers. « Tu croyais que ça s’arrêtait quand t’avais rendu ton papier ? »"
+      },
+      "en": {
+        "file": "src/javascript/83-council-house/00-council-house-texts-en.js",
+        "before": "{name} blocks your way, and it takes you a second to place the face: it was in one of your files. \"Thought it was over once you'd handed in your bit of paper?\"",
+        "after": "{name} blocks your way. You know the name from one of your case files. “Thought it was over once you’d handed in your bit of paper?”"
+      },
+      "es": {
+        "file": "src/javascript/83-council-house/02-council-house-texts-es.js",
+        "before": "{name} te corta el paso, y tardas un segundo en ubicar esa cara: aparecía en uno de tus expedientes. «¿Creías que se acababa al entregar tu papelito?»",
+        "after": "{name} te corta el paso. Conoces el nombre por uno de tus expedientes. «¿Creías que se acababa al entregar tu papelito?»"
+      },
+      "hu": {
+        "file": "src/javascript/83-council-house/03-council-house-texts-hu.js",
+        "before": "{name} az utadba áll, és eltart egy pillanatig, mire hova teszed az arcot: az egyik aktádban szerepelt. „Azt hitted, vége, amint leadtad azt a papírt?”",
+        "after": "{name} az utadba áll. A név ismerős az egyik aktádból. „Azt hitted, vége, amint leadtad azt a papírt?”"
+      }
+    },
+    "council.investigator.aftermath.supervisorApprove.text": {
+      "fr": {
+        "file": "src/javascript/83-council-house/01-council-house-texts-fr.js",
+        "before": "Votre supérieur tapote le rapport. « Ça a tenu. On a vérifié. » Vous attendez la suite. « C'est un compliment. Vous pouvez arrêter de me regarder comme ça. »",
+        "after": "On tapote votre rapport du bout des doigts. « Ça a tenu. On a vérifié. » Vous attendez la suite. « C’est un compliment. Vous pouvez arrêter de me regarder comme ça. »"
+      },
+      "en": {
+        "file": "src/javascript/83-council-house/00-council-house-texts-en.js",
+        "before": "Your supervisor taps the report. \"It held up. We checked.\" You wait for the rest. \"That was a compliment. You can stop looking at me like that.\"",
+        "after": "Your supervisor taps the report. \"It held up. We checked.\" You wait for the rest. \"That was a compliment. You can stop looking at me like that.\""
+      },
+      "es": {
+        "file": "src/javascript/83-council-house/02-council-house-texts-es.js",
+        "before": "Tu superior da unos golpecitos al informe. «Se sostiene. Lo hemos comprobado.» Esperas lo que viene después. «Era un elogio. Puedes dejar de mirarme así.»",
+        "after": "Tu superior da unos golpecitos al informe. «Se sostiene. Lo hemos comprobado.» Esperas lo que viene después. «Era un elogio. Puedes dejar de mirarme así.»"
+      },
+      "hu": {
+        "file": "src/javascript/83-council-house/03-council-house-texts-hu.js",
+        "before": "A felettesed megkocogtatja a jelentést. „Megállta a helyét. Ellenőriztük.” Várod a folytatást. „Ez dicséret volt. Ne nézzen már így rám.”",
+        "after": "A felettesed megkocogtatja a jelentést. „Megállta a helyét. Ellenőriztük.” Várod a folytatást. „Ez dicséret volt. Ne nézzen már így rám.”"
+      }
+    },
+    "council.investigator.aftermath.supervisorRebuke.text": {
+      "fr": {
+        "file": "src/javascript/83-council-house/01-council-house-texts-fr.js",
+        "before": "Le rapport retombe devant vous. « Vous avez clos l'affaire trop vite. Voilà ce qu'on a trouvé après. » Votre supérieur ne hausse pas la voix. « Prenez le temps de regarder, cette fois. Quelqu'un a déjà payé pour votre conclusion. »",
+        "after": "Le rapport retombe devant vous. « Votre conclusion ne tient pas. Voilà ce qu’on a trouvé après. » Le ton reste égal. « Relisez. Et expliquez-moi comment vous avez abouti à ça. »"
+      },
+      "en": {
+        "file": "src/javascript/83-council-house/00-council-house-texts-en.js",
+        "before": "The report lands in front of you. \"You closed it too soon. This is what we found afterwards.\" Your supervisor doesn't raise their voice. \"Take the time to look this time. Someone has already paid for your conclusion.\"",
+        "after": "The report lands in front of you. “Your conclusion doesn’t hold up. This is what we found afterwards.” Your supervisor’s voice stays level. “Read it again. Then tell me how you came to that conclusion.”"
+      },
+      "es": {
+        "file": "src/javascript/83-council-house/02-council-house-texts-es.js",
+        "before": "El informe cae delante de ti. «Cerraste el caso demasiado pronto. Esto es lo que encontramos después.» Tu superior no levanta la voz. «Esta vez, tómate el tiempo de mirar. Alguien ya ha pagado por tu conclusión.»",
+        "after": "El informe cae delante de ti. «Tu conclusión no se sostiene. Esto es lo que encontramos después.» El tono sigue siendo tranquilo. «Vuelve a leerlo. Y explícame cómo llegaste a esa conclusión.»"
+      },
+      "hu": {
+        "file": "src/javascript/83-council-house/03-council-house-texts-hu.js",
+        "before": "Eléd esik a jelentés. „Túl korán zárta le. Ezt találtuk utána.” A felettesed nem emeli fel a hangját. „Ezúttal szánjon időt arra, hogy megnézze. Valaki már megfizetett a következtetéséért.”",
+        "after": "Eléd esik a jelentés. „A következtetése nem állja meg a helyét. Ezt találtuk utána.” A felettesed hangja egyenletes marad. „Olvassa el újra. Aztán mondja el, hogyan jutott erre a következtetésre.”"
+      }
+    },
+    "council.investigator.aftermath.supervisorUneasy.text": {
+      "fr": {
+        "file": "src/javascript/83-council-house/01-council-house-texts-fr.js",
+        "before": "« Le rapport est accepté. » Votre supérieur relit une ligne sans vous regarder. « Je ne sais pas si j'aurais fait mieux. Ça ne veut pas dire que ça me plaît. »",
+        "after": "« Le rapport est accepté. » On relit une ligne sans vous regarder. « Je ne sais pas si j’aurais fait mieux. Ça ne veut pas dire que ça me plaît. »"
+      },
+      "en": {
+        "file": "src/javascript/83-council-house/00-council-house-texts-en.js",
+        "before": "\"The report is accepted.\" Your supervisor rereads a line without looking at you. \"I don't know if I'd have done any better. Doesn't mean I like it.\"",
+        "after": "\"The report is accepted.\" Your supervisor rereads a line without looking at you. \"I don't know if I'd have done any better. Doesn't mean I like it.\""
+      },
+      "es": {
+        "file": "src/javascript/83-council-house/02-council-house-texts-es.js",
+        "before": "«El informe está aceptado.» Tu superior relee una línea sin mirarte. «No sé si yo lo habría hecho mejor. Eso no significa que me guste.»",
+        "after": "«El informe está aceptado.» Tu superior relee una línea sin mirarte. «No sé si yo lo habría hecho mejor. Eso no significa que me guste.»"
+      },
+      "hu": {
+        "file": "src/javascript/83-council-house/03-council-house-texts-hu.js",
+        "before": "„A jelentést elfogadtuk.” A felettesed rád sem nézve újraolvas egy sort. „Nem tudom, én jobban csináltam volna-e. Attól még nem tetszik.”",
+        "after": "„A jelentést elfogadtuk.” A felettesed rád sem nézve újraolvas egy sort. „Nem tudom, én jobban csináltam volna-e. Attól még nem tetszik.”"
+      }
+    }
+  }
+}

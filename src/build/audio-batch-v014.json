@@ -1,0 +1,172 @@
+[
+  {
+    "id": "842337",
+    "original": "842337__harmonicmess__wind-multiple-recs.wav",
+    "asset": "spot-home-wind.ogg",
+    "license": "cc0",
+    "sizeBefore": 17064080,
+    "sizeAfter": 202384,
+    "durationOriginal": 59.25,
+    "durationEmbedded": 22.0
+  },
+  {
+    "id": "863182",
+    "original": "863182__alexarje__mincing-with-mortar-soundaction-204.wav",
+    "asset": "spot-healer-mortar.ogg",
+    "license": "cc-by-4.0",
+    "sizeBefore": 1632334,
+    "sizeAfter": 150142,
+    "durationOriginal": 17.003,
+    "durationEmbedded": 17.003
+  },
+  {
+    "id": "869547",
+    "original": "869547__kevp888__260809_135748_fr_tourists_at_lunch_time.wav",
+    "asset": "field-lower-restaurant-lunch.ogg",
+    "license": "cc-by-4.0",
+    "sizeBefore": 80787728,
+    "sizeAfter": 9706,
+    "durationOriginal": 280.513,
+    "durationEmbedded": 51.0
+  },
+  {
+    "id": "871036",
+    "original": "871036__funkysandwich__metal_chain_pickup2.wav",
+    "asset": "spot-expedition-chain.ogg",
+    "license": "cc0",
+    "sizeBefore": 211632,
+    "sizeAfter": 27809,
+    "durationOriginal": 2.397,
+    "durationEmbedded": 2.397
+  },
+  {
+    "id": "620180",
+    "original": "620180__nita6__move-a-chair.mp3",
+    "asset": "spot-council-chair.ogg",
+    "license": "cc0",
+    "sizeBefore": 117409,
+    "sizeAfter": 32588,
+    "durationOriginal": 4.622,
+    "durationEmbedded": 4.624
+  },
+  {
+    "id": "76904",
+    "original": "76904__ohrwurm__titanic-philharmonie-organ-loin-du-bal.wav",
+    "asset": "music-upper-organ.ogg",
+    "license": "cc0",
+    "sizeBefore": 43041644,
+    "sizeAfter": 3002108,
+    "durationOriginal": 244.0,
+    "durationEmbedded": 244.0
+  },
+  {
+    "id": "103072",
+    "original": "103072__iggy1345__groans.wav",
+    "asset": "spot-infirmary-groan.ogg",
+    "license": "cc0",
+    "sizeBefore": 291443,
+    "sizeAfter": 19897,
+    "durationOriginal": 2.013,
+    "durationEmbedded": 2.013
+  },
+  {
+    "id": "240743",
+    "original": "240743__nwsp__tool-box.wav",
+    "asset": "spot-junk-toolbox.ogg",
+    "license": "cc-by-4.0",
+    "sizeBefore": 5207132,
+    "sizeAfter": 218463,
+    "durationOriginal": 18.08,
+    "durationEmbedded": 18.08
+  },
+  {
+    "id": "257349",
+    "original": "257349__arseniiv__small-water-drops.flac",
+    "asset": "spot-home-drips.ogg",
+    "license": "cc0",
+    "sizeBefore": 583444,
+    "sizeAfter": 74613,
+    "durationOriginal": 8.553,
+    "durationEmbedded": 8.553
+  },
+  {
+    "id": "334495",
+    "original": "334495__sruelas__drawer-open.wav",
+    "asset": "spot-shop-drawer-open.ogg",
+    "license": "cc-by-3.0",
+    "sizeBefore": 399678,
+    "sizeAfter": 17876,
+    "durationOriginal": 1.506,
+    "durationEmbedded": 1.506
+  },
+  {
+    "id": "434079",
+    "original": "434079__felixblume__flag-flapping-in-the-wind-cable-knocking-on-the-mast-close-recording.wav",
+    "asset": "spot-infirmary-flapping.ogg",
+    "license": "cc0",
+    "sizeBefore": 146818180,
+    "sizeAfter": 64051,
+    "durationOriginal": 254.891,
+    "durationEmbedded": 5.0
+  },
+  {
+    "id": "556713",
+    "original": "556713__nachtmahrtv__squeaking-door.wav",
+    "asset": "spot-home-squeak.ogg",
+    "license": "cc0",
+    "sizeBefore": 18976444,
+    "sizeAfter": 95615,
+    "durationOriginal": 71.715,
+    "durationEmbedded": 9.0
+  },
+  {
+    "id": "680521",
+    "original": "680521__maurelio817__drawer-slam.m4a",
+    "asset": "spot-shop-drawer-slam.ogg",
+    "license": "cc0",
+    "sizeBefore": 87331,
+    "sizeAfter": 86664,
+    "durationOriginal": 10.005,
+    "durationEmbedded": 10.005
+  },
+  {
+    "id": "767948",
+    "original": "767948__valerie-vivegnis__cry-pain-woman-2.wav",
+    "asset": "spot-infirmary-pain-woman.ogg",
+    "license": "cc-by-4.0",
+    "sizeBefore": 1078316,
+    "sizeAfter": 36705,
+    "durationOriginal": 3.056,
+    "durationEmbedded": 3.056
+  },
+  {
+    "id": "768194",
+    "original": "768194__valerie-vivegnis__pain-man-crying-and-groaning.wav",
+    "asset": "spot-infirmary-pain-man.ogg",
+    "license": "cc-by-4.0",
+    "sizeBefore": 2847788,
+    "sizeAfter": 79851,
+    "durationOriginal": 8.072,
+    "durationEmbedded": 8.072
+  },
+  {
+    "id": "730965",
+    "original": "730965__soundbitersfx__whisper-evil-little-nothings-to-me.wav",
+    "asset": "spot-root-whisper-evil.ogg",
+    "license": "cc0",
+    "sizeBefore": 4719050,
+    "sizeAfter": 302700,
+    "durationOriginal": 26.75,
+    "durationEmbedded": 26.75
+  },
+  {
+    "id": "341841",
+    "original": "341841__ianstargem__whisper.wav",
+    "asset": "spot-root-whisper-echo.ogg",
+    "license": "cc0",
+    "sizeBefore": 3358950,
+    "sizeAfter": 71625,
+    "durationOriginal": 9.52,
+    "durationEmbedded": 9.52
+  }
+]

@@ -1,0 +1,60 @@
+SOUPIR: The Bastion — Audio, version 0.2.016 (31 octobre 2026)
+
+Le jeu contient 66 pistes audio en OGG Vorbis dans src/assets/audio :
+- 47 pistes provenant de la v0.2.013, sans aucune modification de leurs octets ;
+- 17 nouvelles pistes provenant des fichiers Freesound remis par le createur,
+  toutes converties en OGG. Aucun original WAV/MP3/FLAC/M4A n'est embarque.
+
+Registre officiel a continuer de maintenir (ne pas en creer un second) :
+  src/build/audio-rights.json
+  src/PROVENANCE-AUDIO.md
+  src/SOURCES-AUDIO.md
+  src/ATTRIBUTIONS-AUDIO.md
+
+Pour ecouter les 66 pistes, ouvrir src/ECOUTER-LES-SONS.html, en gardant
+le dossier assets au meme emplacement. Les credits des pieces CC BY
+figurent dans le registre et dans les options du jeu.
+
+NOUVEAUTES :
+- Extrait des 5 premieres secondes du drapeau Felix Blume en effet de
+  brancard de l'infirmerie (choix sonore du createur du jeu).
+- Extrait de 51 secondes du repas de kevp888 (CC BY 4.0) pour le fond du
+  restaurant des Bas-Quartiers uniquement.
+- Chuchotements dans la cellule de la Racine patiente, avec rotation
+  entre plusieurs variantes ; voix humaines parfois intelligibles.
+- Vent, gouttes, porte pour logements ; chaine a la cour des expeditions ;
+  soins, outils, tiroirs, chaise et grognements dans leurs lieux respectifs.
+- Orgue mecanique historique dans les Quartiers hauts : musique ponctuelle,
+  non bouclee, liee au reglage Musique (CC0 pour l'enregistrement ;
+  composition historique Loin du bal, Ernest Gillet).
+
+DROITS : les 66 pistes ont un statut de licence documente. Les trois
+dernieres confirmations communiquees par le createur le 31 octobre 2026 :
+  spot-healer-mortar.ogg (alexarje / Freesound 863182) : CC BY 4.0
+  spot-shop-drawer-slam.ogg (maurelio817 / Freesound 680521) : CC0
+  spot-infirmary-pain-woman.ogg (Valerie-Vivegnis / Freesound 767948) : CC BY 4.0
+
+La compilation commerciale passe le controle documentaire automatique ;
+les attributions CC BY doivent etre conservees avec toute distribution.
+Les trois fiches Freesound n'ont pas ete reouvertes par l'audit lors de
+cette mise a jour : leurs licences ont ete rapportees par le createur.
+Controle : node src/build/check-audio-rights.mjs --commercial
+(executer depuis la racine du projet contenant src/).
+
+Note historique : l'ancien marche CC BY-NC est remplace depuis v0.2.012
+par Very Busy Bar de richwise (CC0). Le bar CHallSmith demeure inchange ;
+l'affirmation selon laquelle la musique du jukebox a ete coupee provient
+du createur du jeu, sans verification acoustique/juridique independante.
+
+AJOUT V0.2.016 :
+- Deux nouveaux sons CC0 : cris / pas sur beton Freesound 167686 (quartiers hauts et bas),
+  j1987 / pages tournees Freesound 573068 (bibliotheque du Conseil).
+- Le restaurant des Bas-Quartiers conserve la foule et les couverts dans
+  field-lower-restaurant-lunch.ogg sans doublement inutile.
+- Les sons ponctuels ordinaires attendent 10 a 30 secondes aleatoires APRES
+  la fin du son precedent. Fonds continus inchanges. Bruits dramatiques
+  rares et musiques sont proteges d'une repetition excessive.
+- Les toux et l'ecriture utilisent le meme ordonnanceur local : aucune
+  minuterie parallelle pour produire plusieurs bruits simultanes.
+
+Mise au point v0.2.016 : l'ancien OGG field-lower-restaurant-lunch.ogg (51s, 9706 octets, -91 dB) etait pratiquement inaudible. L'audio utilisateur a ete repris sans modification de contenu, coupe 75-126s, converti en OGG audible (-25.5 dB moyen, -3.2 dB peak) ; 63 des 64 anciens OGG restent inchanges.

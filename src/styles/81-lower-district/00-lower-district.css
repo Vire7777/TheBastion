@@ -1,0 +1,121 @@
+/* =========================================================
+   SOUPIR: THE BASTION — LOWER DISTRICT AND HOUSING
+   ========================================================= */
+
+.lower-summary,
+.housing-home-summary,
+.housing-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.lower-summary.is-single {
+    grid-template-columns: 1fr;
+}
+
+.housing-panel-modal .modal-content,
+.housing-material-shop-modal .modal-content {
+    max-width: min(1060px, 95vw);
+}
+
+.housing-panel-section {
+    margin-top: 0.9rem;
+}
+
+.housing-track-grid,
+.housing-material-shop-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.housing-track-card,
+.housing-material-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 0.9rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(202, 176, 150, 0.22);
+}
+
+.housing-track-card h3,
+.housing-material-card h3 {
+    margin: 0 0 0.4rem;
+    color: var(--text-light);
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 0.95rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.housing-track-card p,
+.housing-material-card p {
+    margin: 0 0 0.7rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+}
+
+.housing-track-card .central-inline-actions,
+.housing-material-card .central-inline-actions {
+    margin-top: auto;
+}
+
+.housing-track-status {
+    color: var(--copper-light) !important;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+}
+
+.housing-material-inventory {
+    display: grid;
+    grid-template-columns: minmax(12rem, 1fr) auto;
+    gap: 0.35rem 1rem;
+    margin: 0;
+}
+
+.housing-material-inventory dt {
+    color: var(--text-muted);
+}
+
+.housing-material-inventory dd {
+    margin: 0;
+    color: var(--text-light);
+    text-align: right;
+}
+
+.housing-wallet,
+.housing-helper-note {
+    padding: 0.7rem 0.8rem;
+    background: rgba(184, 117, 71, 0.08);
+    border-left: 3px solid var(--copper-dark);
+}
+
+.housing-project-actions {
+    margin-top: 1rem;
+}
+
+.housing-panel-footer {
+    margin-top: 1rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.housing-home-panel {
+    margin-bottom: 1.2rem;
+}
+
+@media screen and (max-width: 760px) {
+    .lower-summary,
+    .housing-home-summary,
+    .housing-summary,
+    .housing-track-grid,
+    .housing-material-shop-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* v162: multi-paragraph leadership reports remain readable in the venue. */
+.lower-venue-page-panel > .central-result {
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}

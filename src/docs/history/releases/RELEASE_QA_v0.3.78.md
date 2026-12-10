@@ -1,0 +1,10 @@
+# QA v0.3.78
+
+- Compilation Tweego finale réussie : 576 modules, aucun problème de syntaxe ni de route événementielle. HTML SHA-256 `5706f9902c7fbe53ee555be15b744b257bac5f587262ad9c63bba9935882f457`.
+- i18n : 53 064 valeurs, 13 266 clés, quatre langues, 148 clés narratives contrôlées.
+- Chromium sur la compilation finale : 32 contrôles des lieux (2 lieux x 4 langues x 4 tailles), dont 24 consignés dans le journal d'une session arrêtée par la limite d'exécution avant le hongrois, puis 8 dans une session dédiée terminée. Les vérifications portent sur les six offres de chaque lieu, les titres, descriptions et libellés de prix, les boutons, les pictogrammes, les dimensions des panneaux et l'absence de débordement horizontal.
+- Dossier professionnel : 16 configurations (4 langues x 4 tailles), avec comparaison géométrique des cinq fenêtres et vérification des panneaux côte à côte, ainsi que du défilement. Ce parcours complet a été exécuté avant l'ajout des deux derniers pictogrammes du bar. Quatre configurations anglaises ont été rejouées sur la compilation finale avec succès. Les deux modifications intermédiaires sont limitées aux attributs d'icône des sections de la pègre.
+- Achats réels par clic, compilation finale : bouteille de bière, 2 jetons débités, 15 minutes, un objet ajouté ; plat d'insectes, 2 jetons débités, 30 minutes, faim réduite, compteur des repas incrémenté. Résultats d'action présents.
+- Node ciblé : 60 réussites sur 61. L'unique échec, « housing sidebar remains informational and obsolete world-data module stays removed », exige un bouton Housing retiré volontairement en v0.3.71. Le même test échoue à l'identique sur la base v0.3.77 ; aucun changement supplémentaire de ce menu ni du test historique.
+
+Limites : captures du moteur réel avec état de partie préparé ; stockage navigateur émulé et sons neutralisés. Les 10 fournisseurs professionnels utilisent le cadre commun, mais le contrôle visuel détaillé porte sur une carrière à la forge ; les variantes spécifiques à chaque profession, les branches rares, la suite intégrale et Android natif ne sont pas certifiés. La version reste CANDIDAT.

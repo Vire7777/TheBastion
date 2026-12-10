@@ -1,0 +1,110 @@
+:: BastionAdmission
+<<run setup.Admission.prepare()>>\
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "admission.wait.p1">></div>
+    <div><<i18n "admission.wait.p2">></div>
+    <div><<i18n "admission.wait.p3">></div>
+    <div><<i18n "admission.wait.p4">></div>
+    <div><<i18n "admission.guard.enter">></div>
+    <div><<i18n "admission.guard.cleared">></div>
+    <div><<i18n "admission.guard.provisionally">></div>
+    <<dialogue>>
+    <div><<i18n "admission.guard.provisionalQuote">></div>
+    <</dialogue>>
+    <div><<i18n "admission.belongings.p1">></div>
+    <div><<i18n "admission.belongings.common">></div>
+    <div><<i18n "admission.belongings.profession" `({ items: setup.Admission.professionItemsText() })`>></div>
+    <div><<i18n "admission.guard.right">></div>
+    <div><<i18n "admission.guard.directions.p1">></div>
+    <<dialogue>>
+    <div><<i18n "admission.guard.directions.q1">></div>
+    <div><<i18n "admission.guard.directions.q2">></div>
+    <</dialogue>>
+    <div><<i18n "admission.guard.turns">></div>
+    <div><<i18n "admission.guard.listen">></div>
+    <<dialogue>>
+    <div><<i18n "admission.guard.listenQuote">></div>
+    <</dialogue>>
+    <div><<i18n "admission.guard.stare">></div>
+    <<dialogue>>
+    <div><<i18n "admission.guard.warning1">></div>
+    <div><<i18n "admission.guard.warning2">></div>
+    <div><<i18n "admission.guard.warning3">></div>
+    <div><<i18n "admission.guard.warning4">></div>
+    <div><<i18n "admission.guard.warning5">></div>
+    <</dialogue>>
+    <div><<i18n "admission.guard.name">></div>
+    <<dialogue>>
+    <div><<i18n "admission.guard.nameQuote" `({ name: $admissionGuardName })`>></div>
+    <</dialogue>>
+    <div><<i18n "admission.guard.noPromise">></div>
+    <<dialogue>>
+    <div><<i18n "admission.guard.noPromiseQuote">></div>
+    <</dialogue>>
+</div>
+
+<div class="passage-actions">
+    <<i18nlink "admission.choice.thank" "AdmissionThankGuard">>
+    <<i18nlink "admission.choice.doubt" "AdmissionDoubtGuard">>
+    <<i18nlink "admission.choice.defy" "AdmissionDefyGuard">>
+</div>
+<</nobr>>
+
+:: AdmissionThankGuard
+<<run setup.Admission.recordResponse("grateful")>>\
+<<nobr>>
+<div class="story-text-block">
+    <<dialogue>>
+    <div><<i18n "admission.thank.q1">></div>
+    <</dialogue>>
+    <div><<i18n "admission.thank.p1">></div>
+    <div><<i18n "admission.thank.p2" `({ name: $admissionGuardName })`>></div>
+    <div><<i18n "admission.thank.p3">></div>
+    <<dialogue>>
+    <div><<i18n "admission.thank.q2">></div>
+    <</dialogue>>
+</div>
+<div class="passage-actions">
+    <<i18nlink "admission.enter" "BastionFirstEntry">>
+</div>
+<</nobr>>
+
+:: AdmissionDoubtGuard
+<<run setup.Admission.recordResponse("doubtful")>>\
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "admission.doubt.p1">></div>
+    <div><<i18n "admission.doubt.p2" `({ name: $admissionGuardName })`>></div>
+    <<dialogue>>
+    <div><<i18n "admission.doubt.q1">></div>
+    <</dialogue>>
+    <div><<i18n "admission.doubt.p3">></div>
+    <<dialogue>>
+    <div><<i18n "admission.doubt.q2">></div>
+    <</dialogue>>
+</div>
+<div class="passage-actions">
+    <<i18nlink "admission.enter" "BastionFirstEntry">>
+</div>
+<</nobr>>
+
+:: AdmissionDefyGuard
+<<run setup.Admission.recordResponse("defiant")>>\
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "admission.defy.p1">></div>
+    <<dialogue>>
+    <div><<i18n "admission.defy.q1">></div>
+    <</dialogue>>
+    <div><<i18n "admission.defy.p2" `({ name: $admissionGuardName })`>></div>
+    <div><<i18n "admission.defy.p3">></div>
+    <<dialogue>>
+    <div><<i18n "admission.defy.q2">></div>
+    <</dialogue>>
+    <div><<i18n "admission.defy.p4">></div>
+</div>
+<div class="passage-actions">
+    <<i18nlink "admission.enter" "BastionFirstEntry">>
+</div>
+<</nobr>>

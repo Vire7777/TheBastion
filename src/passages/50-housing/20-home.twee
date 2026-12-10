@@ -1,0 +1,22 @@
+:: BastionHome
+<<set _home = setup.Housing.homeContext()>>\
+<<nobr>>
+<section class="district-shell bastion-location-screen housing-home-screen">
+    <h1><<i18n "housing.home.title">></h1>
+
+    <div class="story-text-block">
+        <<textlines _home.paragraphs>>
+    </div>
+
+    <<housinghomepanel>>
+
+    <div class="passage-actions">
+        <<if _home.canTalk>>
+            <<link _home.talkLabel>>
+                <<run setup.GameModal.openConversation(_home.roommate.id)>>
+            <</link>>
+        <</if>>
+        <<link _home.leaveLabel _home.leavePassage>><</link>>
+    </div>
+</section>
+<</nobr>>

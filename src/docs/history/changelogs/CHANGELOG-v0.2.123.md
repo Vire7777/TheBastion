@@ -1,0 +1,18 @@
+# SOUPIR: The Bastion — v0.2.123 (11 novembre 2026)
+
+## Carrière d'artiste — indices de valeur et approvisionnement
+
+- Les **trouvailles à valeur cachée** de la Cour des expéditions affichent un 💎 lorsque le joueur possède le trait `artisticMind`, ou un 👁 lorsqu'il possède **Estimation >= 4/5**. Le trait et la compétence sont deux voies alternatives pour reconnaître la même pièce ; le trait n'est pas obligatoire.
+- Les **curiosités de l'ancien monde** sont affichées par exemplaire lorsque plusieurs lots ont des prix et des propriétés différents : le joueur achète l'exemplaire sur lequel il clique, au prix affiché. Les indices ne sont visibles que sur les vrais lots remarquables issus des expéditions, et leur valeur ne se regénère pas à l'ouverture de la fenêtre. Un achat reconnu crée une trouvaille revendable via la carrière artistique, sans fabriquer un objet ordinaire supplémentaire.
+- Les **rebuts des expéditions** distinguent les morceaux ordinaires et, lorsque la perception du personnage le permet, les morceaux d'une valeur singulière. L'achat ordinaire ne transforme pas par erreur un lot remarquable invisible en œuvre artistique. L'API historique `buyYard(id)` reste compatible.
+- Les retours réussis d'expéditions de fouille ou de reconnaissance restent seuls fournisseurs des **composants complexes** de la cour (pièces mécaniques, carcasses de radio, téléphones morts). Dans leur chargement de rebuts, ils sont maintenant significativement moins fréquents (14% des tirages réservés au groupe des trois composants avancés). Ils ne sont jamais injectés dans les nouveaux stocks courants du marché ou du vide-grenier.
+- Nouvelles fouilles de **15 minutes** dans les **entrepôts**, la **forge** et les **presses de mycélium**. Résultat aléatoire et parfois nul, compétence Observation pertinente (11 points de pourcentage par niveau), trait Esprit artistique donnant +24 points même avec une Observation faible, bonus cumulables ; probabilité de réussite plafonnée à 88%. Un maximum de **six fouilles par jour au total** pour éviter une source illimitée de pièces gratuites. Respect des horaires de chacun des trois établissements et de la capacité d'inventaire ; les actions utilisent le vrai moteur GameTime.
+- Le **vide-grenier** et l'**étal de matériaux du marché** proposent chacun un petit stock quotidien d'objets usuels de création (3 unités de catégories différentes au vide-grenier, 4 au marché), indépendamment des retours d'expédition. Les unités achetées sont réellement ajoutées à l'inventaire et débitées des jetons ; le même stock ne se recrée pas lors de la réouverture du menu. Le marché des matériaux reste accessible sans logement, puisque les rebuts artistiques ne sont pas de la quincaillerie domestique.
+- Quatre langues FR/EN/ES/HU. Stocks, comptages de fouilles et trouvailles sérialisés dans WorldState, donc inclus dans les sauvegardes et observables via le Journal bêta de v0.2.121.
+
+## Compatibilité et qualité
+
+- Pas de modification des six recettes artistiques, des prix de vente ni de la récupération de la demande sur 7 jours.
+- Pas de création automatique de curiosités rares lors d'un simple changement de jour. Les curiosités non revenues avec une expédition peuvent légitimement être absentes du comptoir.
+- Tests de domaine, d'achat, de sérialisation, des anciens marchés, du dialogue artistique et des expéditions ; build Tweego complet ; contrôle Chromium du journal bêta et du marché.
+- La suite complète de régression, un parcours complet de survie économique et un contrôle visuel manuel de toutes les nouvelles fenêtres restent à valider avant une bêta ouverte.

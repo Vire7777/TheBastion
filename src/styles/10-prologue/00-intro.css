@@ -1,0 +1,701 @@
+/* =========================================================
+   SOUPIR: THE BASTION — INTRODUCTION PAGE
+   ========================================================= */
+
+/* =========================================================
+   INTRO PAGE — BACKGROUND
+   ========================================================= */
+
+body.intro-page {
+    background: #050607;
+}
+
+body.intro-page::before {
+    content: "";
+
+    position: fixed;
+    z-index: -3;
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(4, 5, 6, 0.96) 0%,
+            rgba(4, 5, 6, 0.72) 25%,
+            rgba(4, 5, 6, 0.68) 70%,
+            rgba(4, 5, 6, 0.95) 100%
+        ),
+        url("assets/intro.webp");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    filter:
+        blur(var(--scene-background-blur, 0px))
+        brightness(0.42)
+        saturate(0.45);
+
+    transform: scale(1.07);
+}
+
+body.intro-page::after {
+    content: "";
+
+    position: fixed;
+    z-index: -2;
+    inset: 0;
+
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            circle at 55% 35%,
+            rgba(0, 0, 0, 0.08) 0%,
+            rgba(0, 0, 0, 0.4) 58%,
+            rgba(0, 0, 0, 0.79) 100%
+        );
+}
+
+
+/* =========================================================
+   INTRO PAGE — SUGARCUBE CONTENT AREA
+   ========================================================= */
+
+body.intro-page #story {
+    box-sizing: border-box;
+
+    width: auto;
+    max-width: none;
+
+    padding-top: 2rem;
+    padding-right: 2.5rem;
+    padding-bottom: 4rem;
+    padding-left: 2.5rem;
+}
+
+body.intro-page .passage {
+    box-sizing: border-box;
+
+    width: 100%;
+    max-width: none;
+
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =========================================================
+   INTRO CONTAINER
+   ========================================================= */
+
+.intro-page-content {
+    box-sizing: border-box;
+
+    width: min(1240px, 100%);
+    max-width: none;
+
+    margin: 0 auto;
+    padding: 0;
+
+    line-height: normal;
+}
+
+.intro-page-content > * {
+    margin-top: 0;
+}
+
+
+/* =========================================================
+   INTRO HERO IMAGE
+   ========================================================= */
+
+.intro-hero {
+    position: relative;
+    display: block;
+
+    box-sizing: border-box;
+
+    width: 100%;
+    min-height: 470px;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+
+    background-image: url("assets/intro.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    border: 1px solid rgba(210, 191, 167, 0.28);
+    border-bottom: 0;
+    border-radius: 4px 4px 0 0;
+
+    box-shadow:
+        0 24px 65px rgba(0, 0, 0, 0.75),
+        0 0 0 1px rgba(0, 0, 0, 0.85);
+}
+
+.intro-hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0.03) 10%,
+            rgba(0, 0, 0, 0.22) 50%,
+            rgba(2, 3, 4, 0.92) 100%
+        );
+}
+
+.intro-hero-title {
+    position: absolute;
+
+    right: 3rem;
+    bottom: 2.2rem;
+    left: 3rem;
+
+    margin: 0;
+    padding: 0;
+}
+
+.intro-title-main {
+    display: block;
+
+    color: #eee9df;
+
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Palatino,
+        Georgia,
+        serif;
+
+    font-size: clamp(4rem, 8vw, 7rem);
+    font-weight: 700;
+    line-height: 0.88;
+    letter-spacing: 0.13em;
+
+    text-shadow:
+        0 4px 4px rgba(0, 0, 0, 0.95),
+        0 0 25px rgba(0, 0, 0, 0.85);
+}
+
+.intro-title-sub {
+    display: block;
+
+    margin-top: 1rem;
+
+    color: var(--copper-light);
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: clamp(1rem, 2.2vw, 1.55rem);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0.5em;
+
+    text-shadow:
+        0 2px 3px #000,
+        0 0 12px rgba(202, 119, 67, 0.36);
+}
+
+.intro-tagline {
+    max-width: 760px;
+
+    margin: 1.15rem 0 0;
+    padding: 0;
+
+    color: #d8d2c9;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 1.04rem;
+    font-style: italic;
+    line-height: 1.45;
+
+    text-shadow: 0 2px 4px #000;
+}
+
+
+/* =========================================================
+   INTRO MAIN PANEL
+   ========================================================= */
+
+.intro-panel {
+    display: block;
+
+    box-sizing: border-box;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 1.45rem 2.4rem 2rem;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(22, 23, 24, 0.98),
+            rgba(9, 10, 11, 0.99)
+        );
+
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    border-left: 1px solid var(--border);
+
+    border-radius: 0 0 4px 4px;
+
+    box-shadow:
+        0 26px 70px rgba(0, 0, 0, 0.74);
+}
+
+
+/* =========================================================
+   INTRO DISCLAIMER
+   ========================================================= */
+
+.intro-disclaimer {
+    box-sizing: border-box;
+
+    width: 100%;
+    max-width: none;
+
+    margin: 0;
+    padding: 0;
+
+    color: #d5d0c8;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 1rem;
+    line-height: 1.57;
+}
+
+.intro-disclaimer p {
+    box-sizing: border-box;
+
+    width: 100%;
+    max-width: none;
+
+    margin: 0 0 0.68rem;
+    padding: 0;
+
+    text-align: justify;
+    text-justify: inter-word;
+
+    hyphens: auto;
+    overflow-wrap: break-word;
+}
+
+.intro-disclaimer p:last-child {
+    margin-bottom: 0;
+}
+
+.intro-disclaimer strong {
+    color: var(--text-light);
+}
+
+.intro-lead {
+    box-sizing: border-box;
+
+    width: 100%;
+
+    margin: 0 0 0.85rem !important;
+    padding: 0 0 0.8rem;
+
+    color: #eeeae2;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 1.16rem;
+    font-weight: normal;
+    line-height: 1.52;
+
+    text-align: justify !important;
+    text-justify: inter-word;
+
+    border-bottom: 1px solid rgba(192, 129, 80, 0.36);
+}
+
+
+/* =========================================================
+   INTRO INFORMATION CARDS
+   ========================================================= */
+
+.intro-information-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 0.85rem;
+
+    width: 100%;
+
+    margin: 1.45rem 0 0;
+    padding: 0;
+}
+
+.intro-information-card {
+    box-sizing: border-box;
+
+    min-width: 0;
+
+    margin: 0;
+    padding: 1rem 1.2rem;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(39, 38, 36, 0.69),
+            rgba(19, 20, 20, 0.78)
+        );
+
+    border: 1px solid rgba(185, 145, 108, 0.23);
+    border-left: 3px solid #9d643d;
+    border-radius: 3px;
+}
+
+.intro-information-card h2 {
+    margin: 0 0 0.45rem;
+    padding: 0;
+
+    color: #d5a476;
+
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Palatino,
+        Georgia,
+        serif;
+
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+}
+
+.intro-information-card p {
+    margin: 0;
+    padding: 0;
+
+    color: #c8c2b9;
+
+    font-size: 0.91rem;
+    line-height: 1.48;
+
+    text-align: justify;
+    text-justify: inter-word;
+
+    hyphens: auto;
+}
+
+
+/* =========================================================
+   INTRO ENTER BUTTON
+   ========================================================= */
+
+.intro-action {
+    width: 100%;
+
+    margin: 1.7rem 0 0;
+    padding: 0;
+
+    text-align: center;
+}
+
+.intro-action .intro-age-confirm {
+    display: inline-flex;
+
+    box-sizing: border-box;
+
+    min-width: 290px;
+    min-height: 48px;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0.8rem 2.25rem;
+
+    color: #f2e9df !important;
+
+    background:
+        linear-gradient(
+            180deg,
+            #9b623d,
+            #754126
+        );
+
+    border: 1px solid #c08a60;
+    border-radius: 2px;
+
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Palatino,
+        Georgia,
+        serif;
+
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0.09em;
+
+    text-decoration: none;
+    text-transform: uppercase;
+
+    box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.5),
+        inset 0 1px rgba(255, 255, 255, 0.1);
+
+    transition:
+        background 160ms ease,
+        border-color 160ms ease,
+        transform 160ms ease,
+        box-shadow 160ms ease;
+}
+
+.intro-action .intro-age-confirm:hover {
+    color: #fff !important;
+
+    background:
+        linear-gradient(
+            180deg,
+            #b5774d,
+            #874c2c
+        );
+
+    border-color: #e0a675;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.62),
+        0 0 18px rgba(174, 103, 55, 0.24);
+}
+
+
+/* =========================================================
+   INTRO FOOTER
+   ========================================================= */
+
+.intro-footer {
+    box-sizing: border-box;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 1rem;
+
+    color: rgba(210, 204, 194, 0.53);
+
+    font-size: 0.76rem;
+    line-height: 1.4;
+    letter-spacing: 0.09em;
+
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media screen and (max-width: 1000px) {
+
+    body.intro-page #story {
+        padding:
+            1.2rem
+            1.2rem
+            3rem;
+    }
+
+    .intro-hero {
+        min-height: 400px;
+    }
+
+    .intro-hero-title {
+        right: 1.7rem;
+        bottom: 1.6rem;
+        left: 1.7rem;
+    }
+
+    .intro-panel {
+        padding:
+            1.3rem
+            1.55rem
+            1.7rem;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media screen and (max-width: 700px) {
+
+    body.intro-page #story {
+        padding:
+            0.7rem
+            0.7rem
+            2rem;
+    }
+
+    .intro-hero {
+        min-height: 340px;
+    }
+
+    .intro-title-main {
+        font-size: 3.2rem;
+        letter-spacing: 0.08em;
+    }
+
+    .intro-title-sub {
+        margin-top: 0.7rem;
+
+        font-size: 0.9rem;
+        letter-spacing: 0.28em;
+    }
+
+    .intro-tagline {
+        margin-top: 0.8rem;
+        font-size: 0.92rem;
+    }
+
+    .intro-panel {
+        padding:
+            1.1rem
+            1.1rem
+            1.45rem;
+    }
+
+    .intro-disclaimer {
+        font-size: 0.94rem;
+        line-height: 1.53;
+    }
+
+    .intro-disclaimer p {
+        text-align: left;
+        hyphens: none;
+    }
+
+    .intro-lead {
+        font-size: 1.05rem;
+        text-align: left !important;
+    }
+
+    .intro-information-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-information-card p {
+        text-align: left;
+        hyphens: none;
+    }
+
+    .intro-action .intro-age-confirm {
+        width: 100%;
+        min-width: 0;
+    }
+    
+}
+
+
+/* The first-entry welcome is shown above the newly unlocked map. */
+.admission-welcome-modal {
+    width: min(740px, 100%);
+}
+.admission-welcome-modal .soupir-modal-content {
+    padding: clamp(1rem, 3vw, 1.6rem);
+}
+.admission-welcome-lead {
+    margin: 0 0 1.1rem;
+    color: var(--text-light);
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+.admission-welcome-paragraph {
+    margin: 0 0 1rem;
+    line-height: 1.65;
+}
+.admission-welcome-hint {
+    margin: 1.2rem 0;
+    padding: 0.7rem 0.85rem;
+    border-left: 2px solid var(--copper-light);
+    background: rgba(212, 154, 109, 0.07);
+    line-height: 1.6;
+}
+.admission-welcome-actions {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 0.3rem;
+}
+.admission-welcome-continue {
+    padding: 0.65rem 1.05rem;
+    border: 1px solid rgba(212, 154, 109, 0.65);
+    color: #f0ebe2;
+    background: rgba(116, 66, 38, 0.72);
+    font: inherit;
+    cursor: pointer;
+}
+.admission-welcome-continue:hover,
+.admission-welcome-continue:focus-visible {
+    background: rgba(156, 89, 50, 0.85);
+}
+
+
+/* Adult-content choice stays visible and usable at phone widths. */
+.intro-age-gate { display: flex; flex-direction: column; align-items: center; gap: 0.85rem; }
+.intro-age-message { max-width: 660px; margin: 0; color: #d2c8bd; line-height: 1.5; font-size: 0.96rem; text-align: center; }
+.intro-age-buttons { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.8rem; width: 100%; }
+.intro-age-confirm { cursor: pointer; }
+.intro-age-decline {
+    appearance: none;
+    padding: 0.7rem 1.4rem;
+    min-height: 48px;
+    border: 1px solid #665a53;
+    border-radius: 2px;
+    background: #242222;
+    color: #d5c7bd;
+    font-family: inherit;
+    font-size: 0.96rem;
+    cursor: pointer;
+}
+.intro-age-decline:hover, .intro-age-decline:focus-visible { background: #3a3030; border-color: #ae8870; }
+.intro-age-confirm:focus-visible, .intro-age-decline:focus-visible { outline: 2px solid #e6b188; outline-offset: 3px; }
+.intro-age-exit-screen { margin: 5rem auto; max-width: 720px; text-align: center; }
+@media (max-width: 480px) {
+    .intro-age-buttons { flex-direction: column; }
+    .intro-action .intro-age-confirm, .intro-age-decline { width: 100%; min-width: 0; }
+}
+
+/* v0.3.79: compact welcome feedback window, not a game-state action. */
+.soupir-modal.intro-feedback-modal { width: min(590px, 100%); }
+.intro-feedback-modal .intro-feedback-panel { display: grid; gap: .85rem; text-align: center; padding: .5rem .3rem; min-width: 0; }
+.intro-feedback-panel > p { margin: 0; color: #e4d9cb; line-height: 1.6; }
+.intro-feedback-panel .intro-feedback-email { display: block; min-width: 0; color: #edbd89; font-weight: 600; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .2em; }
+.intro-feedback-panel .intro-feedback-languages { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin: .2rem 0 0; }
+.intro-feedback-panel .intro-feedback-languages .language-button { min-width: 0; padding: .45rem .7rem; font-size: .85rem; }
+.intro-feedback-panel .intro-feedback-continue { width: min(240px, 100%); justify-self: center; box-sizing: border-box; padding: .7rem 1rem; color: #f0dfc9; background: linear-gradient(140deg, #553b28, #282019); border: 1px solid #a87b52; border-radius: 4px; cursor: pointer; }
+.intro-feedback-panel .intro-feedback-continue:hover { background: #65462e; color: #fff3e4; }
+.intro-feedback-panel :is(button,a):focus-visible { outline: 2px solid #e6b188; outline-offset: 3px; }

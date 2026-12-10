@@ -1,0 +1,44 @@
+{
+  "base": "0.2.177",
+  "version": "0.2.178",
+  "project": "Council investigator, La pomme du comptoir",
+  "narrativeKeys": 14,
+  "localizedValues": 56,
+  "groups": [
+    {
+      "checkpoint": 125,
+      "title": "La pomme du comptoir — versions opposées et témoins",
+      "narrativeKeys": 5
+    },
+    {
+      "checkpoint": 126,
+      "title": "La pomme du comptoir — pièces matérielles et heure",
+      "narrativeKeys": 4
+    },
+    {
+      "checkpoint": 127,
+      "title": "La pomme du comptoir — trois recherches restées incertaines",
+      "narrativeKeys": 3
+    },
+    {
+      "checkpoint": 128,
+      "title": "La pomme du comptoir — deux décisions, deux conséquences",
+      "narrativeKeys": 2
+    }
+  ],
+  "polishCheckpoint": 129,
+  "releaseCheckpoint": 130,
+  "newStoryEvents": 0,
+  "newGameMechanics": 0,
+  "newEvidence": 0,
+  "changedSaveFields": 0,
+  "councilCareerFinished": false,
+  "priorContextualEvents": 46,
+  "underworldPreserved": true,
+  "unverified": [
+    "full 2852 tests",
+    "all changed branches individually in real browser",
+    "native F5 save roundtrip",
+    "Android physical"
+  ]
+}

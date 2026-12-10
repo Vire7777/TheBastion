@@ -1,0 +1,16 @@
+:: BastionBurnerFall
+<<nobr>>
+<section class="district-shell bastion-location-screen survival-death-screen burner-fall-screen">
+    <h1><<print setup.t("expedition.burnerFall.title")>></h1>
+    <div class="story-text-block">
+        <div><<print setup.t("expedition.burnerFall.p1")>></div>
+        <div><<print setup.t("expedition.burnerFall.p2")>></div>
+        <div><<print setup.t("expedition.burnerFall.p3")>></div>
+        <div><<print setup.t("expedition.burnerFall.p4")>></div>
+        <div class="burner-fall-final"><<print setup.t("expedition.burnerFall.p5")>></div>
+    </div>
+    <div class="passage-actions">
+        <<link setup.t("expedition.burnerFall.quit")>><<run Engine.restart()>><</link>>
+    </div>
+</section>
+<</nobr>>

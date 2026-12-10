@@ -1,0 +1,30 @@
+"use strict";
+setup.translations = setup.translations || {};
+setup.translations.hu = setup.translations.hu || {};
+Object.assign(setup.translations.hu, {
+  "council.affairs093.title": "Közösségi ügyek",
+  "council.affairs093.crisis": "Új ügy kerül a Tanács elé: {kind}. {date} óta {count} lakost érint.",
+  "council.affairs093.none": "Jelenleg nincs nyitott közösségi ügy.",
+  "council.affairs093.kind.water": "ivóvíz",
+  "council.affairs093.kind.food": "élelmiszer",
+  "council.affairs093.petition": "Az ügy tanácsi megvizsgálásának kérése (30 perc)",
+  "council.affairs093.pending": "A Tanács {date} dátumtól tárgyalja a kérelmet.",
+  "council.affairs093.recent": "Legutóbbi ügy ({kind}): {result}. Elvégzett intézkedések: {count}.",
+  "council.affairs093.result.approved": "elfogadva",
+  "council.affairs093.result.declined": "elutasítva",
+  "council.affairs093.support.title": "Név szerinti támogatók: {count}",
+  "council.affairs093.support.intro": "Naponta egy, a Tanácsnál jelen lévő lakostól kérhetsz támogatást. A korábbi segítségedre és a beléd vetett bizalmára támaszkodhatsz.",
+  "council.affairs093.support.ask": "{name} nyilvános támogatásának kérése (30 perc)",
+  "council.affairs093.support.yes": "{name} beleegyezik, hogy a nevét felírják a támogatói közé. „Rendben. Kimondhatom, hogy támogatom. De ha azt kérdezik, mit fog tenni a Tanácsban, azt mondom, magát kérdezzék. Ne engem.” Megvárja, amíg bólint. A támogatását rögzítik, a megválasztását nem.",
+  "council.affairs093.support.no": "{name} nem kíván támogatni.",
+  "council.affairs093.support.no.service": "{name} nem adja a nevét. „Azt kéri, álljak maga mellé. De mit mondjak, ha megkérdezik, miért? Nem fogok választ kitalálni.” Előbb tetteket szeretne látni. Nem kerül be támogatás a nyilvántartásba.",
+  "council.affairs093.support.no.confidence": "{name} végighallgatja. „Nem azt mondom, hogy semmit sem tett. Csak azt, hogy a nevemet a listájára adni más dolog. Erre még nem állok készen.” Udvariasan, de egyértelműen utasítja vissza: ma nem támogatja.",
+  "council.affairs093.support.no.no": "{name} lassan megrázza a fejét. „Meghallgatott, és ezt nem felejtem el. De attól, hogy beszéltünk, még nem vállalhatok felelősséget a maga döntéseiért.” Nem írja alá. Egy beszélgetés még nem nyilvános támogatás.",
+  "council.affairs093.petition.accepted": "A kérelmet nyilvántartásba vették. A Tanács {date} dátumtól tárgyalja.",
+  "council.affairs093.decision.approved": "A Tanács engedélyezte a szétosztást. A kimutatás szerint {count} átadás valóban megtörtént; arról nem ír, hányan távoztak üres kézzel.",
+  "council.affairs093.decision.declined": "A Tanács nem engedélyezte az osztást. A kérelmet a határozattal együtt iktatták. Átadásra nem adtak utasítást.",
+  "council.affairs093.decision.water.approved": "A Tanács jóváhagyta a víz szétosztását. A nyilvántartás {count} tényleges átadást mutat. A szám mellett valaki ezt írta: „Kulacsok, nem ígéretek.”",
+  "council.affairs093.decision.water.declined": "A vízre vonatkozó kérelmet elutasították. Egy írnok áthúzta a „szétosztás” rovatot anélkül, hogy neveket írt volna be. E döntés alapján senki nem kapott kulacsot.",
+  "council.affairs093.decision.food.approved": "A Tanács jóváhagyta az élelem megosztását. A kimutatás {count} tényleges átadást rögzít. Az aláírások egy keskeny oszlopba férnek; a szavazás előtti viták nem szerepelnek ott.",
+  "council.affairs093.decision.food.declined": "A Tanács elutasította az élelem megosztását. Az átadások száma nulla maradt. A jegyzőkönyv néhány sor; a hiányzó étkezések ettől még nem tűnnek el.",
+});

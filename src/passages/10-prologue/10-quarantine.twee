@@ -1,0 +1,322 @@
+:: Start
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "start.p1">></div>
+    <div><<i18n "start.p2">></div>
+    <div><<i18n "start.p3">></div>
+    <div><<i18n "start.p4">></div>
+    <div><<i18n "start.p5">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "start.openEyes" "Quarantine">>
+</div>
+<</nobr>>
+
+:: Quarantine
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "quarantine.p1">></div>
+    <div><<i18n "quarantine.p2">></div>
+    <div><<i18n "quarantine.p3">></div>
+    <div><<i18n "quarantine.p4">></div>
+    <div><<i18n "quarantine.p5">></div>
+    <div><<i18n "quarantine.p6">></div>
+    <div><<i18n "quarantine.p7">></div>
+    <div><<i18n "quarantine.p8">></div>
+    <div><<i18n "quarantine.p9">></div>
+    <div><<i18n "quarantine.warning">></div>
+    <div><<i18n "quarantine.p10">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "quarantine.callGuard" "QuarantineCallGuard">>
+<<i18nlink "quarantine.examineArrivals" "QuarantineArrivals">>
+<<i18nlink "quarantine.waitExaminer" "QuarantineExaminationCall">>
+</div>
+<</nobr>>
+
+:: QuarantineCallGuard
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "guard.call.p1">></div>
+    <div><<i18n "guard.call.p2">></div>
+    <div><<i18n "guard.call.p3">></div>
+    <div><<i18n "guard.call.p4">></div>
+    <div><<i18n "guard.call.p5">></div>
+    <<dialogue>>
+    <div><<i18n "guard.call.quote">></div>
+    <</dialogue>>
+    <div><<i18n "guard.call.p6">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "guard.askTime" "QuarantineAskTime">>
+<<i18nlink "guard.askExamination" "QuarantineAskExamination">>
+<<if !setup.PlayerState.boolean("quarantineDemandedRelease", false)>><<i18nlink "guard.demandRelease" "QuarantineDemandRelease">><</if>>
+<<i18nlink "guard.stepAwayBars" "Quarantine">>
+</div>
+<</nobr>>
+
+:: QuarantineAskTime
+<<nobr>>
+<div class="story-text-block">
+    <<dialogue>>
+    <div><<i18n "guard.time.q1">></div>
+    <</dialogue>>
+    <div><<i18n "guard.time.p1">></div>
+    <<dialogue>>
+    <div><<i18n "guard.time.q2">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "guard.time.q3">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "guard.time.q4">></div>
+    <</dialogue>>
+    <div><<i18n "guard.time.p2">></div>
+    <<dialogue>>
+    <div><<i18n "guard.time.q5">></div>
+    <</dialogue>>
+</div>
+<div class="passage-actions">
+<<i18nlink "guard.askExamination" "QuarantineAskExamination">>
+<<if !setup.PlayerState.boolean("quarantineDemandedRelease", false)>><<i18nlink "guard.demandRelease" "QuarantineDemandRelease">><</if>>
+<<i18nlink "guard.stepAwayDoor" "Quarantine">>
+</div>
+<</nobr>>
+
+:: QuarantineAskExamination
+<<nobr>>
+<div class="story-text-block">
+    <<dialogue>>
+    <div><<i18n "guard.exam.q1">></div>
+    <</dialogue>>
+    <div><<i18n "guard.exam.p1">></div>
+    <<dialogue>>
+    <div><<i18n "guard.exam.q2">></div>
+    <</dialogue>>
+    <div><<i18n "guard.exam.p2">></div>
+    <<dialogue>>
+    <div><<i18n "guard.exam.q3">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "guard.exam.q4">></div>
+    <</dialogue>>
+    <div><<i18n "guard.exam.p3">></div>
+    <div><<i18n "guard.exam.p4">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "guard.askTime" "QuarantineAskTime">>
+<<if !setup.PlayerState.boolean("quarantineDemandedRelease", false)>><<i18nlink "guard.demandRelease" "QuarantineDemandRelease">><</if>>
+<<i18nlink "guard.stepAwayDoor" "Quarantine">>
+</div>
+<</nobr>>
+
+:: QuarantineDemandRelease
+<<nobr>>
+<div class="story-text-block">
+    <<dialogue>>
+    <div><<i18n "guard.demand.q1">></div>
+    <</dialogue>>
+    <div><<i18n "guard.demand.p1">></div>
+    <<dialogue>>
+    <div><<i18n "guard.demand.q2">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "guard.demand.q3">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "guard.demand.q4">></div>
+    <</dialogue>>
+    <div><<i18n "guard.demand.p2">></div>
+    <<dialogue>>
+    <div><<i18n "guard.demand.q5">></div>
+    <</dialogue>>
+    <div><<i18n "guard.demand.p3">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "guard.askTime" "QuarantineAskTime">>
+<<i18nlink "guard.askExamination" "QuarantineAskExamination">>
+<<i18nlink "guard.returnBed" "Quarantine">>
+</div>
+<</nobr>>
+
+:: QuarantineArrivals
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "arrivals.p1">></div>
+    <div><<i18n "arrivals.p2">></div>
+    <div><<i18n "arrivals.p3">></div>
+    <div><<i18n "arrivals.p4">></div>
+    <div><<i18n "arrivals.p5">></div>
+    <div><<i18n "arrivals.p6">></div>
+    <div><<i18n "arrivals.p7">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "arrivals.speakMan" "QuarantineNeighbour">>
+<<i18nlink "arrivals.watchWoman" "QuarantineBandagedWoman">>
+<<i18nlink "arrivals.sharedCell" "QuarantineSharedCell">>
+<<i18nlink "arrivals.returnBed" "Quarantine">>
+</div>
+<</nobr>>
+
+:: QuarantineNeighbour
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "neighbour.p1">></div>
+    <<dialogue>>
+    <div><<i18n "neighbour.q1">></div>
+    <</dialogue>>
+    <div><<i18n "neighbour.p2">></div>
+    <div><<i18n "neighbour.p3">></div>
+    <<dialogue>>
+    <div><<i18n "neighbour.q2">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "neighbour.q3">></div>
+    <</dialogue>>
+    <div><<i18n "neighbour.p4">></div>
+    <<dialogue>>
+    <div><<i18n "neighbour.q4">></div>
+    <</dialogue>>
+</div>
+<div class="passage-actions">
+<<i18nlink "neighbour.askOrigin" "QuarantineNeighbourOrigin">>
+<<i18nlink "neighbour.askContaminated" "QuarantineNeighbourContaminated">>
+<<i18nlink "neighbour.askBastion" "QuarantineNeighbourBastion">>
+<<i18nlink "neighbour.end" "QuarantineArrivals">>
+</div>
+<</nobr>>
+
+:: QuarantineNeighbourOrigin
+<<nobr>>
+<div class="story-text-block">
+    <<dialogue>>
+    <div><<i18n "neighbour.origin.q1">></div>
+    <</dialogue>>
+    <div><<i18n "neighbour.origin.p1">></div>
+    <<dialogue>>
+    <div><<i18n "neighbour.origin.q2">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "neighbour.origin.q3">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "neighbour.origin.q4">></div>
+    <</dialogue>>
+    <div><<i18n "neighbour.origin.p2">></div>
+    <div><<i18n "neighbour.origin.p3">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "neighbour.askContaminated" "QuarantineNeighbourContaminated">>
+<<i18nlink "neighbour.askBastion" "QuarantineNeighbourBastion">>
+<<i18nlink "neighbour.end" "QuarantineArrivals">>
+</div>
+<</nobr>>
+
+:: QuarantineNeighbourContaminated
+<<nobr>>
+<div class="story-text-block">
+    <<dialogue>>
+    <div><<i18n "neighbour.contaminated.q1">></div>
+    <</dialogue>>
+    <div><<i18n "neighbour.contaminated.p1">></div>
+    <<dialogue>>
+    <div><<i18n "neighbour.contaminated.q2">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "neighbour.contaminated.q3">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "neighbour.contaminated.q4">></div>
+    <</dialogue>>
+    <div><<i18n "neighbour.contaminated.p2">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "neighbour.askOrigin" "QuarantineNeighbourOrigin">>
+<<i18nlink "neighbour.askBastion" "QuarantineNeighbourBastion">>
+<<i18nlink "neighbour.end" "QuarantineArrivals">>
+</div>
+<</nobr>>
+
+:: QuarantineNeighbourBastion
+<<nobr>>
+<div class="story-text-block">
+    <<dialogue>>
+    <div><<i18n "neighbour.bastion.q1">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "neighbour.bastion.q2">></div>
+    <</dialogue>>
+    <div><<i18n "neighbour.bastion.p1">></div>
+    <<dialogue>>
+    <div><<i18n "neighbour.bastion.q3">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "neighbour.bastion.q4">></div>
+    <</dialogue>>
+    <div><<i18n "neighbour.bastion.p2">></div>
+    <<dialogue>>
+    <div><<i18n "neighbour.bastion.q5">></div>
+    <</dialogue>>
+</div>
+<div class="passage-actions">
+<<i18nlink "neighbour.askOrigin" "QuarantineNeighbourOrigin">>
+<<i18nlink "neighbour.askContaminated" "QuarantineNeighbourContaminated">>
+<<i18nlink "neighbour.end" "QuarantineArrivals">>
+</div>
+<</nobr>>
+
+:: QuarantineBandagedWoman
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "woman.p1">></div>
+    <div><<i18n "woman.p2">></div>
+    <div><<i18n "woman.q1">></div>
+    <div><<i18n "woman.p3">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "woman.askHands" "QuarantineAskHands">>
+<<i18nlink "woman.apologise" "QuarantineArrivals">>
+</div>
+<</nobr>>
+
+:: QuarantineAskHands
+<<nobr>>
+<div class="story-text-block">
+    <<dialogue>>
+    <div><<i18n "woman.hands.q1">></div>
+    <</dialogue>>
+    <div><<i18n "woman.hands.p1">></div>
+    <<dialogue>>
+    <div><<i18n "woman.hands.q2">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "woman.hands.q3">></div>
+    <</dialogue>>
+    <<dialogue>>
+    <div><<i18n "woman.hands.q4">></div>
+    <</dialogue>>
+    <div><<i18n "woman.hands.p2">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "arrivals.continue" "QuarantineArrivals">>
+</div>
+<</nobr>>
+
+:: QuarantineSharedCell
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "shared.p1">></div>
+    <div><<i18n "shared.p2">></div>
+    <<dialogue>>
+    <div><<i18n "shared.q1">></div>
+    <</dialogue>>
+    <div><<i18n "shared.p3">></div>
+    <div><<i18n "shared.p4">></div>
+    <div><<i18n "shared.p5">></div>
+    <div><<i18n "shared.p6">></div>
+    <div><<i18n "shared.p7">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "arrivals.continue" "QuarantineArrivals">>
+</div>
+<</nobr>>

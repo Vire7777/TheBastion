@@ -1,0 +1,221 @@
+{
+  "sequence": 24,
+  "id": "drug_debt_collection",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.event.drug_debt_collection.result.fight_draw",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_collection.result.fight_loss",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_collection.result.fight_mercy",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_collection.result.fight_overkill",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_collection.result.fight_win",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_collection.result.paid",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_collection.result.partial",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_collection.result.refused",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_collection.result.refusedNoFight",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_collection.scene",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.debt.fightIntro",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 20,
+  "notes": "Onze clés relues dans quatre langues, intro du combat comprise. Scène, intro et quatre issues distinctes de combat déjà naturelles conservées. Le paiement total demandé peut être plafonné par la bourse : paid laisse donc le solde exact sans garantir une dette soldée. Overkill n’impose ni survie, départ ni réplique après les coups. Partial ne genre plus le recouvrement espagnol. Refused (ancien texte non appelé par le moteur actuel) ne crée pas de supplément ; refusedNoFight n’invente pas une violence antérieure. Variables et mécanique conservées.",
+  "entries": {
+    "drugs.event.drug_debt_collection.result.paid": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous remettez {paid} jetons. Dette restante : {debt}. L'affaire se termine sans affection, mais elle se termine.",
+        "after": "Vous remettez {paid} jetons. On les recompte devant vous, puis on corrige le montant dû : {debt} jetons."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You hand over {paid} tokens. Remaining debt: {debt}. The matter closes without affection, but it closes.",
+        "after": "You hand over {paid} tokens. They are counted again in front of you, then the amount owed is corrected: {debt} tokens."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Entregas {paid} fichas. Deuda restante: {debt}. El asunto termina sin cariño, pero termina.",
+        "after": "Entregas {paid} fichas. Las vuelven a contar delante de ti y corrigen la cantidad pendiente: {debt} fichas."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Átadsz {paid} zsetont. Maradék adósság: {debt}. Az ügy szeretet nélkül, de lezárul.",
+        "after": "Átadsz {paid} zsetont. Előtted újraszámolják, majd kijavítják a tartozás összegét: {debt} zseton."
+      }
+    },
+    "drugs.event.drug_debt_collection.result.partial": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous payez {paid} jetons. On les compte deux fois, sans se presser. « Il en reste {debt}. » Puis plus rien : juste ce chiffre, qui vous suit.",
+        "after": "Vous payez {paid} jetons. On les compte deux fois, sans se presser. « Il en reste {debt}. »"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You pay {paid} tokens. They're counted twice, unhurried. “Still {debt}.” Then nothing more: just that number, following you.",
+        "after": "You pay {paid} tokens. They are counted twice, unhurriedly. \"Still {debt}.\""
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Pagas {paid} fichas. El cobrador los cuenta dos veces. «Quedan {debt}.» Se marcha dejándote con esa cifra.",
+        "after": "Pagas {paid} fichas. Las cuentan dos veces, sin prisa. «Quedan {debt}.»"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Fizetsz {paid} zsetont. Kétszer is megszámolják, ráérősen. „Még {debt}.” Aztán semmi több: csak ez a szám, ami veled marad.",
+        "after": "Fizetsz {paid} zsetont. Kétszer is megszámolják, ráérősen. „Még {debt}.”"
+      }
+    },
+    "drugs.event.drug_debt_collection.result.refused": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous refusez. Pas de cri, pas de menace : un crayon sort d’une poche, ajoute quelque chose dans un carnet, puis on vous tourne le dos. Votre dette affiche maintenant {debt} jetons. Le déplacement, visiblement, n’était pas gratuit.",
+        "after": "Vous refusez. On vous regarde un moment, puis le montant est répété, plus lentement : {debt} jetons."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You refuse. No shouting, no threats: a pencil comes out of a pocket, adds something to a notebook, and then you're looking at a back. Your debt now stands at {debt} tokens. The trip out here, it seems, wasn't free.",
+        "after": "You refuse. There is a pause, then the amount is repeated more slowly: {debt} tokens."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Te niegas. La respuesta se acepta con demasiada calma. Cuando se aleja, la deuda ha subido a {debt} fichas y entiendes que el extra es el precio de haberles obligado a venir a buscarte.",
+        "after": "Te niegas. Tras una pausa, te repiten la cantidad, más despacio: {debt} fichas."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Visszautasítod. Se kiabálás, se fenyegetés: egy ceruza kerül elő a zsebből, beír valamit egy noteszbe, aztán hátat fordítanak neked. Az adósságod most {debt} zseton. A kiszállás, úgy tűnik, nem volt ingyen.",
+        "after": "Visszautasítod. Egy pillanatnyi szünet után lassabban megismétlik az összeget: {debt} zseton."
+      }
+    },
+    "drugs.event.drug_debt_collection.result.refusedNoFight": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous refusez de payer. Pour une fois, personne ne frappe. On se contente de vous rappeler le chiffre avant de partir : {debt} jetons.",
+        "after": "Vous refusez de payer. On n’en vient pas aux coups. Vous devez toujours {debt} jetons."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You refuse to pay. For once, nobody swings. They just remind you of the figure before leaving: {debt} tokens.",
+        "after": "You refuse to pay. No blows follow. You still owe {debt} tokens."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Te niegas a pagar. Por una vez, nadie golpea. Solo te recuerdan la cifra antes de irse: {debt} fichas.",
+        "after": "Te niegas a pagar. No se llega a los golpes. Sigues debiendo {debt} fichas."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Nem fizetsz. Ezúttal senki sem üt. Csak a számot ismétlik el távozás előtt: {debt} zseton.",
+        "after": "Nem fizetsz. Ütésváltásra nem kerül sor. Továbbra is {debt} zsetonnal tartozol."
+      }
+    },
+    "drugs.event.drug_debt_collection.result.fight_overkill": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous continuez à frapper alors que {name} ne se défend plus. Quand vous arrêtez enfin, la silhouette s’éloigne en titubant et lâche, presque calmement : « Tu viens de t’acheter de la compagnie. » La dette est toujours de {debt} jetons, et ce n’est plus seulement une affaire d’argent.",
+        "after": "Vous continuez à frapper alors que {name} ne se défend plus. Quand vous abaissez enfin les mains, les conversations autour de vous se sont tues. La dette reste de {debt} jetons."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You keep hitting even though {name} has stopped defending. When you finally stop, the figure staggers off and says, almost calmly: ‘You just bought yourself company.’ The debt is still {debt} tokens, and this is no longer just about money.",
+        "after": "You keep hitting after {name} has stopped defending. When you finally lower your hands, the conversations around you have fallen silent. The debt remains {debt} tokens."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Sigues golpeando aunque {name} ya no se defiende. Cuando por fin paras, la figura se aleja tambaleándose y suelta, casi con calma: «Acabas de comprarte compañía.» La deuda sigue siendo de {debt} fichas, y esto ya no es solo cuestión de dinero.",
+        "after": "Sigues golpeando aunque {name} ya no se defiende. Cuando por fin bajas las manos, las conversaciones a tu alrededor han cesado. La deuda sigue siendo de {debt} fichas."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Akkor is tovább ütsz, amikor {name} már nem is védekezik. Mire végre abbahagyod, tántorogva elindul, és szinte nyugodtan odaveti: „Most vettél magadnak társaságot.” Az adósság továbbra is {debt} zseton, és ez már nem csak pénzről szól.",
+        "after": "Akkor is tovább ütsz, amikor {name} már nem védekezik. Mire végre leengeded a kezed, körülötted elhallgatnak a beszélgetések. Az adósság továbbra is {debt} zseton."
+      }
+    }
+  }
+}

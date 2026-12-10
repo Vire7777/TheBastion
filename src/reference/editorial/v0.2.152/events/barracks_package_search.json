@@ -1,0 +1,167 @@
+{
+  "sequence": 16,
+  "id": "barracks_package_search",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "barracks.daily.packageSearch.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.packageSearch.result.cleared",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.packageSearch.result.hidden",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.packageSearch.result.fined",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.packageSearch.result.detained",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 20,
+  "notes": "5 blocs relus et repris. Les quatre issues restent distinctes : confiscation sans sanction, paquet non découvert, amende variable, détention de six heures. Aucun aveu de mensonge imposé après un tirage raté. Le montant fine reste celui fourni par le code, même nul ; aucune dette supplémentaire inventée.",
+  "entries": {
+    "barracks.daily.packageSearch.lead": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Deux gardes vous arrêtent avec l'assurance de gens qui savent déjà ce qu'ils pensent trouver. L'un vous ordonne de vider vos poches. L'autre regarde exactement l'endroit où vous avez rangé le paquet.",
+        "after": "Deux gardes vous coupent le passage. « Les poches. Videz-les. » Vous commencez à obéir, mais un doigt désigne déjà l'endroit où vous avez rangé le paquet. « Et ça ? »"
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Two guards stop you with the confidence of people who already know what they expect to find. One asks you to empty your pockets. The other is watching the place where you put the bundle.",
+        "after": "Two guards block your way. \"Pockets. Empty them.\" You start to comply, but a finger is already pointing to where you put the parcel. \"And that?\""
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Dos guardias te paran con la seguridad de quienes ya saben qué esperan encontrar. Uno te ordena vaciar los bolsillos. El otro mira exactamente donde guardaste el paquete.",
+        "after": "Dos guardias te cortan el paso. «Los bolsillos. Vacíalos.» Empiezas a obedecer, pero un dedo ya señala donde guardaste el paquete. «¿Y eso?»"
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Két őr állít meg olyan magabiztosan, mintha már tudnák, mit fognak találni. Az egyik kiürítteti a zsebeidet. A másik pontosan azt a helyet figyeli, ahová a csomagot tetted.",
+        "after": "Két őr állja el az utadat. „A zsebeket. Ürítsd ki.” Még alig kezdtél hozzá, máris arra mutatnak, ahová a csomagot tetted. „És az?”"
+      }
+    },
+    "barracks.daily.packageSearch.result.cleared": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Votre version tient debout. Les gardes confisquent le paquet mais vous laissent filer. Le petit service qu'on vous a demandé tout à l'heure, vous le voyez maintenant d'un tout autre œil.",
+        "after": "Vous racontez comment le paquet s'est retrouvé dans vos mains. Les gardes se concertent à voix basse, puis vous font signe de passer. Vous tendez encore la main vers le paquet. « Ça, on le garde. »"
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Your story holds up. The guards confiscate the bundle but let you go. That little favour you were asked earlier looks very different to you now.",
+        "after": "You explain how the parcel ended up in your hands. The guards confer in low voices, then wave you through. You reach towards the parcel once more. \"That stays with us.\""
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Tu versión se sostiene. Los guardias confiscan el paquete pero te dejan ir. Aquel pequeño favor que te pidieron antes lo ves ahora con otros ojos.",
+        "after": "Cuentas cómo acabó el paquete en tus manos. Los guardias hablan en voz baja y luego te hacen pasar. Vuelves a tender la mano hacia el paquete. «Eso se queda aquí.»"
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A változatod megáll. Az őrök elkobozzák a csomagot, de elengednek. Azt a kis szívességet, amire korábban megkértek, most egészen más szemmel látod.",
+        "after": "Elmondod, hogyan került hozzád a csomag. Az őrök halkan összebeszélnek, aztán továbbintenek. Még egyszer a csomag felé nyúlsz. „Az itt marad.”"
+      }
+    },
+    "barracks.daily.packageSearch.result.hidden": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Ils vous fouillent et ne trouvent rien. Lorsqu'ils s'éloignent enfin, le paquet vous paraît deux fois plus lourd.",
+        "after": "On fouille les poches que vous présentez, puis on vous fait tourner. Vous gardez le même rythme, les mêmes gestes. « Bon. Allez. » Le paquet est toujours là, hors de vue ; vous attendez encore avant de le toucher."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "They search you and miss it. When they finally leave, the bundle feels twice as heavy as before.",
+        "after": "They search the pockets you offer, then make you turn around. You keep your movements steady and unhurried. \"All right. Go.\" The parcel is still there, out of sight; you wait a little longer before touching it."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Te registran y no lo encuentran. Cuando por fin se van, el paquete pesa el doble.",
+        "after": "Registran los bolsillos que les muestras y te hacen girar. Mantienes el mismo ritmo, los mismos gestos. «Bueno. Sigue.» El paquete continúa ahí, fuera de la vista; aún esperas antes de tocarlo."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Átkutatnak, de nem találják meg. Amikor végre elmennek, a csomag kétszer olyan nehéznek érződik.",
+        "after": "Átkutatják a megmutatott zsebeket, aztán megfordítanak. Ugyanolyan nyugodtan mozogsz tovább. „Jó. Mehetsz.” A csomag még megvan, nem látszik; vársz még egy kicsit, mielőtt hozzáérnél."
+      }
+    },
+    "barracks.daily.packageSearch.result.fined": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Le paquet est confisqué. L'infraction vous coûte {fine} jetons et une marque contre votre nom. Quant à savoir qui vous l'a confié, ça n'intéresse visiblement personne.",
+        "after": "Le paquet disparaît sous un bras. On compte vos jetons : {fine} pour l'amende. Quand vous essayez de parler de la personne qui vous l'a confié, on vous demande seulement votre nom, puis on le note."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The bundle is confiscated. The offence costs you {fine} tokens and a mark against your name. As for who gave it to you, nobody seems the least bit interested.",
+        "after": "The parcel is tucked under an arm. Your tokens are counted: {fine} for the fine. When you try to explain who gave you the parcel, all they ask for is your name. They write it down."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Confiscan el paquete. La infracción vale {fine} fichas y una marca contra tu nombre. Nadie parece muy interesado en encontrar a quien te lo dio.",
+        "after": "El paquete desaparece bajo un brazo. Cuentan tus fichas: {fine} para la multa. Cuando intentas hablar de la persona que te lo entregó, solo te preguntan tu nombre y lo apuntan."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A csomagot elkobozzák. A vétség {fine} zsetonodba és egy rossz pontba kerül. Hogy ki adta neked, az láthatóan senkit sem érdekel.",
+        "after": "A csomag eltűnik egy hónalj alatt. Megszámolják a zsetonjaidat: {fine} megy a bírságra. Amikor arról beszélnél, kitől kaptad a csomagot, csak a nevedet kérdik, aztán felírják."
+      }
+    },
+    "barracks.daily.packageSearch.result.detained": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "On vous enferme plusieurs heures dans une cellule de la caserne tandis que la journée continue sans vous. La faim, la soif et la fatigue, elles, ne s'arrêtent pas. Lorsque la porte s'ouvre enfin, le paquet a disparu et votre nom ressort plus sale qu'à l'entrée.",
+        "after": "La porte de la cellule se referme. Au début, vous vous levez chaque fois que des pas approchent. Puis vous restez sur place. Six heures passent avant qu'on vous fasse sortir, la gorge sèche et le ventre vide. « Pour le paquet, c'est confisqué. » Votre nom reste sur la liste de garde."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "They put you in a barracks cell for hours while the day moves on without you. Hunger, thirst and fatigue keep their own schedule. By the time the door opens, the bundle is gone and your name is worse than when it entered.",
+        "after": "The cell door closes. At first, you get up whenever footsteps approach. Later, you stay where you are. Six hours pass before they let you out, dry-throated and hungry. \"The parcel's been confiscated.\" Your name stays on the guard's list."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Te meten durante horas en una celda de los barracones mientras el día sigue sin ti. El hambre, la sed y el cansancio mantienen su propio horario. Cuando se abre la puerta, el paquete ha desaparecido y tu nombre sale peor que entró.",
+        "after": "La puerta de la celda se cierra. Al principio te levantas cada vez que se acercan unos pasos. Después dejas de hacerlo. Pasan seis horas antes de que te dejen salir, con la garganta seca y el estómago vacío. «El paquete queda confiscado.» Tu nombre sigue en la lista de la guardia."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Órákra egy barakkcellába zárnak, miközben a nap nélküled halad tovább. Az éhség, szomjúság és fáradtság nem áll meg. Mire kinyílik az ajtó, a csomag eltűnt, a neved pedig rosszabb állapotban jön ki, mint te.",
+        "after": "Becsukódik a cellaajtó. Eleinte minden közeledő lépésre felállsz. Később már a helyeden maradsz. Hat óra telik el, mire kiszabadulsz, száraz torokkal, üres gyomorral. „A csomagot elkoboztuk.” A neved az őrség listáján marad."
+      }
+    }
+  }
+}

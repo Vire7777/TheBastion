@@ -1,0 +1,107 @@
+"use strict";
+/* Underworld career v0.2.069 — localized fiction and UI. */
+setup.translations = setup.translations || {};
+setup.translations.en = setup.translations.en || {};
+Object.assign(setup.translations.en, {
+    "underworld.rank.-1": "Unaffiliated",
+    "underworld.rank.0": "Lookout",
+    "underworld.rank.1": "Runner",
+    "underworld.rank.2": "Operator",
+    "underworld.rank.3": "Operations chief",
+    "underworld.rank.4": "Branch lieutenant",
+    "underworld.rank.5": "The boss",
+    "underworld.bar.heading": "THE SHADOW NETWORK",
+    "underworld.bar.unknown": "At the Lower District bar, an argument dies as the server comes close. 'How much did you promise him?' someone asks. 'Not here.' The dice start rolling again. Nobody is going to volunteer the name of the person behind those debts.",
+    "underworld.bar.known": "When you arrive, the doorkeeper glances towards the back room. 'I was told you could ask. Not that I should let you in.' Behind the door, someone is arguing about a collection. People know your name now, but the boss still decides whether to see you.",
+    "underworld.bar.leader": "The back room is yours. A member brings the accounts and remains standing. 'We used to settle this between ourselves,' they finally say, pushing the ledger towards you. 'Well. Now you decide.' They do not look relieved.",
+    "underworld.bar.exiled": "The doorkeeper blocks the back-room door. 'Don't make me say it twice.' His voice drops. 'I worked with you. I know. But if I let you through, they'll come for me tomorrow.' He does not move.",
+    "underworld.bar.resigned": "You left the organisation of your own accord. At the counter, an old associate greets you as before, then falls silent when a collector approaches. 'See you outside,' they murmur. You can still drink here; the back-room business no longer involves you.",
+    "underworld.bar.listen": "Listen discreetly for the name behind the network (30 min)",
+    "underworld.bar.meet": "Enter the back room and meet the boss",
+    "underworld.bar.run": "Hold court in the back room",
+    "underworld.bar.wait": "An introduction can be arranged from {date} onward.",
+    "underworld.bar.status": "Position: {grade} · Jobs delivered: {jobs} · Money paid in: {tribute}",
+    "underworld.rumour.found": "At the next table, two people argue over a collection. 'Take the money to {name} yourself if you're so keen.' One elbows the other. 'Keep your voice down.' You have a name, and perhaps a chance of arranging a meeting here another night.",
+    "underworld.rumour.refused": "At the next table, someone begins to say a name. Their neighbour steps on their foot under the table. 'What?' 'Nothing. Drink.' The dice start rolling again, and no one finishes the sentence. You will learn nothing more tonight.",
+    "underworld.contact.ask": "Ask who runs the shady business",
+    "underworld.contact.refused": "'You think I'll just give you a name?' The person shakes their head. 'I've still got a door to go home to tonight.' Their gaze drops to your hands before they reach for their drink.",
+    "underworld.contact.found": "“{name},” the person finally says.\n“Sorry?”\n“You heard me. Don't make me say that name any louder.”\nYou ask where to go.\n“The bar, after midnight. After that, you'll have to do the talking yourself. And leave my name out of it.”",
+    "underworld.contact.already": "You have already learned whom to seek.",
+    "underworld.contact.boss": "Mention the business of the network",
+    "underworld.contact.bossMeet": "“Network business? Not here.”\nYou start to explain what you want.\n“I understood,” the boss cuts in. “The bar, after midnight. You can tell me what you have to say there. We're done with it here.”",
+    "underworld.join.employed": "You cannot take on a second permanent career while still working elsewhere.",
+    "underworld.join.accepted": "{name} slides a small notebook toward you, then pulls it back before you can touch it. 'One parcel, one errand, one debt. Start with one job. And if it goes wrong, don't tell people you know me.' You become a lookout.",
+    "underworld.mission.courier": "Carry a sealed parcel to a real contact",
+    "underworld.mission.water": "Sell a real dose of mycelium water",
+    "underworld.mission.pickpocket": "Steal tokens from a named resident",
+    "underworld.mission.burglary": "Break into a named resident’s home",
+    "underworld.mission.anyBuyer": "a paying adult customer",
+    "underworld.mission.noTarget": "The boss scans the list, pauses at a name and crosses it out. 'No. Not this time.' You ask if there's really nobody. 'There are plenty of people. That's different from having someone I can send you to.' The ledger closes. No job is assigned.",
+    "underworld.mission.accepted": "The boss turns a slip toward you. It reads: {task}. In the margin is the contact: {name}. 'Read it before you say yes.' You ask about the person. 'That's part of why I'm sending you. Tell me what you actually did, not a story that sounds better. And keep enough to pay the network's share.' You leave with the assignment.",
+    "underworld.mission.cancelled": "The boss takes back the unfinished sheet and leaves it open while you explain. 'So I can't count on you for this one.' You confirm it. The boss rubs at a pencil mark. 'All right. I'll have to find someone else.' The mission is abandoned; the work hasn't gone away.",
+    "underworld.mission.ready": "The job is done. Report in the back room with {due} tokens for the network.",
+    "underworld.mission.failed": "The attempt goes wrong. One question too many, one gesture taken badly, and the person facing you stops trusting you. 'No. We're done here.' You don't press any further. You've attracted attention without getting what you came for; the job remains unfinished.",
+    "underworld.mission.dailyLimit": "You already tried this assignment today. Try again on another day.",
+    "underworld.action.unavailable": "This delivery is not meant for that person or the arrangement has ended.",
+    "underworld.courier.give": "Pass over the sealed parcel discreetly",
+    "underworld.courier.completed": "The recipient keeps a finger against the seal. 'That's all of it? There isn't another parcel coming after you?' You say there isn't. 'Good. I've spent all morning lying to someone already.' The parcel goes inside unopened. You receive {money} tokens, of which {due} belong to the network.",
+    "underworld.courier.failed": "The door opens just wide enough for a face. 'Not today.' You say they're expecting the delivery. 'And I expected warning. I've got someone at my table who can't see you.' The parcel ends up back in your hands. The delivery has failed; you can try again another day.",
+    "underworld.burglary.action": "Attempt to burgle the home of {name} (90 min)",
+    "underworld.burglary.success": "You ease {name}'s door back into its frame. You take care not to let it slam. The {money} tokens taken from the home weigh in your pocket; you take care not to let them clink together. You leave.",
+    "underworld.burglary.failure": "A floorboard cracks under your foot. Someone moves in the dark. You freeze for a moment—far too late—then run from {name}'s home. Someone may have seen you. You have no idea whether they could recognise you.",
+    "underworld.report.noMoney": "The boss leaves your report open and holds out a hand. 'And the {due} tokens?' You don't have enough. The boss leans back. 'You don't have to like the rule. But you don't settle an account with words.' The report will have to wait until you can bring the network its share.",
+    "underworld.report.accepted": "You set {paid} tokens on the table. The boss counts, stops, and starts again at the third coin. 'Sorry. I've just heard three versions of the same collection.' This time the sum is right. The job goes into the ledger: {count} missions completed. 'Go get something to eat. We'll start again tomorrow.'",
+    "underworld.promotion": "The boss announces your new rank: {grade}. Before you can respond, an old hand raises a glass. 'So you're the one we bother now?' Someone else isn't laughing. They want to know whether the current jobs have a new supervisor. 'Not tonight,' the boss says. You've been promoted; nobody promised to make it easy.",
+    "underworld.coup.ambush": "Attempt to kill the boss and take control",
+    "underworld.coup.mutiny": "Turn the organisation against the boss, without killing",
+    "underworld.coup.ambushWin": "{name} will not get up. One member bends to close the fallen boss's eyes; another catches their wrist. 'Leave it.' They clear a place for you at the table. Nobody applauds. You now lead the network.",
+    "underworld.coup.mutinyWin": "{name} looks at the members seated along the wall. Nobody speaks up. 'You could've said it to my face,' the former boss says. Someone replies, 'We tried.' The boss walks out alive. You take the seat.",
+    "underworld.coup.failed": "Your attempt against {name} fails. 'I'd rather you had come to talk to me,' the boss says. You cannot tell whether it's a lie. The door opens behind you. The network has no place for you now.",
+    "underworld.meeting.title": "A private audience with {name}",
+    "underworld.meeting.leaderTitle": "The network’s back room",
+    "underworld.meeting.intro": "Beyond the curtain, someone protests: 'You said two days. Two.' A chair scrapes back. {name} looks up at you. 'That can wait until tomorrow. Come in.' The person leaving searches for a coat and takes a moment to find it. The boss waits until the door falls shut before asking what you want.",
+    "underworld.meeting.offer": "The boss keeps one hand on the ledger. 'You want work? There are parcels to deliver, people to find, payments to collect.' You ask what happens when someone refuses. 'Depends. You can press them. You can come back and tell me you got nothing. What I won't have is someone else telling me what you did in my name.' Only then does the boss open the ledger.",
+    "underworld.meeting.join": "Ask to work for the network",
+    "underworld.meeting.status": "Rank: {grade} · Completed jobs: {jobs} · Delivered tokens: {tribute} · Criminal jobs: {crimes}",
+    "underworld.meeting.exiled": "They will not let you take up the conversation again.",
+    "underworld.meeting.resigned": "You gave up your place. Nobody threw you out, but the network’s business goes on without you now.",
+    "underworld.meeting.leader": "The boss's seat is yours. A longtime member stands before the table without sitting. 'The other one listened to us, at least,' they say, then press their lips together. They wait for your orders anyway.",
+    "underworld.meeting.current": "Current task: {mission}. Person concerned: {target}. Go and do the job, then come back and report.",
+    "underworld.meeting.reportReady": "Your {mission} job is complete. The boss expects {due} tokens from it.",
+    "underworld.meeting.report": "Deliver the proceeds and report",
+    "underworld.meeting.cancel": "Return the unfinished assignment",
+    "underworld.meeting.choose": "The boss unfolds a handful of notes. One is stained with grease; another has a name crossed out three times. 'I wouldn't take that one,' someone says behind you. The boss does not answer. Choose a job, or take none.",
+    "underworld.meeting.deputy": "You are the right hand. You can keep the business running… or risk everything to take the boss’s place. Nobody’s making you do either.",
+    "underworld.meeting.progress": "For the next rank: {jobs}/{goalJobs} completed jobs, {tribute}/{goalTribute} tokens handed in, {crimes}/{goalCrimes} criminal jobs.",
+    "underworld.meeting.progressNoCrime": "For the next rank: {jobs}/{goalJobs} completed jobs and {tribute}/{goalTribute} tokens handed in. No additional criminal job is required.",
+    "underworld.meeting.promote": "Ask for a promotion",
+    "underworld.career.summary": "Network rank: {grade} · {jobs} reported jobs · {tribute} tokens handed in. The back room at the Lower District bar remains your point of contact.",
+    "underworld102.audience.title": "Meet the boss",
+    "underworld102.audience.description": "A network member has arranged an introduction to {name}. From {date}, return to the Lower District bar in the evening and ask to follow your contact to the boss’s Upper District home. This objective ends at the audience itself. No deadline or guaranteed job.",
+    "underworld.task.title": "Earn your position in the shadow network",
+    "underworld.task.description": "You’re part of the network now, with its ranks and its bosses. Finished jobs, money handed in and good relations will move you up. Everything is decided in the bar’s back room. No deadline."
+});
+
+Object.assign(setup.translations.en, {
+  "underworld089.contract.noFunds": "The network treasury is empty. The boss cannot pay the promised {reward} tokens.",
+  "underworld089.courier.noFunds": "The network treasury cannot pay the {reward} tokens for this delivery."
+});
+
+Object.assign(setup.translations.en, {
+  "underworld089.unknownPerson": "an unfamiliar person",
+  "upper.access.underworld074": "Network pass",
+  "everyday.gambling.result.leave": "You decline the invitation.\n\n“Suit yourself. Better odds for us!”\n\nAs you walk away, someone complains that a die hit the edge of the makeshift table. The argument picks up exactly where it left off.\n\nYou carry on with your two tokens. Nobody follows."
+});
+
+/* v0.2.092: former-occupation recognition and discreet colleague leads. */
+Object.assign(setup.translations.en, {
+  "people.mark.dealer092": "Dealer recognized through your former occupation",
+  "people.mark.fence092": "Fence recognized through your former occupation",
+  "people.mark.escort092": "Sex worker recognized through your former occupation",
+  "underworld092.escort.ask": "Discreetly ask what she knows about the underworld",
+  "underworld092.escort.unavailable": "This person cannot help you with that.",
+  "underworld092.escort.cautious": "“Do you know anyone in that circle?”\n“I know people. That doesn't mean I hand out their names.”\nYou try to explain what you're asking.\n“I understand. But if someone gets into trouble because I wanted to do you a favour, I'm the one who'll have to live with it. So no.”",
+  "underworld092.escort.boss": "“{name}.”\nThe person waits until you're sure you heard.\n“Yes, I know who you're talking about. No, I won't say it again.”\nYou try another question.\n“I've given you one name. Don't try to get anything else out of me. And you didn't get it from me.”",
+  "underworld092.escort.contact": "“Try talking to {name}.”\nYou ask whether you'll be received.\n“I don't know. I'm giving you someone to approach, not making a promise on their behalf. If they don't want to talk, don't insist that I sent you.”",
+  "underworld092.escort.noLead": "“For that sort of business, people always end up mentioning the Lower District bar.”\n“And who should I speak to?”\n“That's where I can't help you. I don't have a name I trust enough to send you to. I'd rather say so than make one up.”"
+});

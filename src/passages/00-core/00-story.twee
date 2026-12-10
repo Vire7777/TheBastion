@@ -1,0 +1,65 @@
+:: StoryTitle
+SOUPIR: The Bastion
+
+:: StoryData
+{
+    "ifid": "65C6BEC3-36C1-4D38-9744-98F2D2BF59FC",
+    "format": "SugarCube",
+    "format-version": "2.30.0",
+    "start": "Intro"
+}
+
+:: StoryCaption
+<<gameui>>
+
+:: StoryInit
+<<set $saveFormatVersion = setup.SAVE_FORMAT.version>>
+<<set $bastionName = setup.BastionIdentity.rollName()>>
+<<set $bastionIdentityVersion = 1>>
+<<set $day = 1>>
+<<set $hour = 7>>
+<<set $minute = 0>>
+<<set $location = "quarantine">>
+
+<<set $health = 100>>
+<<set $hunger = 15>>
+<<set $thirst = 10>>
+<<set $fatigue = 10>>
+<<set $stress = 35>>
+<<set $injuries = []>>
+<<set $survivalState = {}>>
+
+<<set $quarantineComplete = false>>
+<<set $calledGuard = false>>
+<<set $observedArrivals = false>>
+<<set $guardAttitude = 0>>
+<<set $arrivalKnowledge = 0>>
+<<set $examinationStarted = false>>
+
+<<set $admissionGuardName = "">>
+<<set $admissionDecisionReceived = false>>
+<<set $admissionAccepted = false>>
+<<set $admissionSuppliesGranted = false>>
+<<set $admissionWelcomeSeen = false>>
+<<set $admissionProfessionItems = []>>
+<<set $admissionResponse = "">>
+
+<<set $inventory = []>>
+<<set $equipment = {}>>
+<<set $foodRations = 0>>
+<<set $rondePortions = 0>>
+<<set $waterFlasks = 0>>
+<<set $money = 0>>
+<<set $inventoryUnlocked = false>>
+<<set $bastionMapSeen = false>>
+<<set $locationId = 1>>
+<<set $tasks = []>>
+<<set $bastionStatus = "newArrival">>
+<<set $housing = "none">>
+<<set $employment = "none">>
+<<set $districtReputation = {}>>
+<<set $bastionReputation = 0>>
+
+<<set $character = setup.CharacterCreation.newCharacter()>>
+<<run setup.Learning.initializeLibraryStock()>>
+<<run setup.BetaTelemetry.ensure()>>

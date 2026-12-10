@@ -1,0 +1,131 @@
+/* v0.3.49 — contained test lab. No changes to the normal expedition UI. */
+#menu-core #menu-item-expedition-test a { color: #dfbb8d; letter-spacing: 0.07em; }
+#menu-core #menu-item-expedition-test a::before { content: "⬡"; display: inline-block; margin-right: .42em; font-size: 1.05em; }
+.expedition-test-overlay { position: fixed; z-index: 100000; inset: 0; display: flex; justify-content: center; align-items: center; padding: 2.5vh 2vw; box-sizing: border-box; background: rgba(3,5,6,.92); color: #ece4d6; }
+.expedition-test-panel { width: min(1120px, 100%); max-height: 94dvh; overflow: hidden; background: #1d1e1e; border: 1px solid rgba(193,148,102,.52); box-shadow: 0 20px 90px #000; display: flex; flex-direction: column; }
+.expedition-test-head { display: flex; align-items: center; justify-content: space-between; gap: 1em; padding: .85rem 1.1rem; background: #272321; border-bottom: 1px solid #67513d; }
+.expedition-test-brand { color: #d4b186; font: 700 1.24rem/1.25 Georgia,serif; letter-spacing: .03em; }
+.expedition-test-close { cursor:pointer; font: 1.8rem/1 Georgia,serif; background: none; color: #e8d5b7; border: 0; padding: 0 .45rem; }
+.expedition-test-close:hover { color: #fff; }
+.expedition-test-content { padding: 1.05rem 1.15rem 1.4rem; overflow-y: auto; min-height: 0; overscroll-behavior: contain; }
+.expedition-test-content h3 { margin: .3em 0 .75em; color: #e5ca9f; font: 600 1.25rem Georgia,serif; }
+.expedition-test-content h4 { margin: .35em 0; color: #ead9c1; font-size: 1rem; }
+.expedition-test-content p { line-height: 1.65; margin: .35em 0 1em; }
+.expedition-test-muted { color: #b8b2a8; font-size: .9rem; }
+.expedition-test-warning { color: #edb39d; background: rgba(147,55,36,.19); border-left: 3px solid #bd755e; padding: .8rem; }
+.expedition-test-mode { color: #cab18c; text-transform: uppercase; font-size: .73rem; letter-spacing: .11em; font-weight: 700; }
+.expedition-test-catalogue { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .8rem; }
+.expedition-test-mission { border: 1px solid #57483d; background: #292725; padding: .9rem; display: flex; align-items: flex-start; flex-direction: column; gap: .25rem; }
+.expedition-test-mission h4 { flex: 1; }
+.expedition-test-mission button { width: 100%; }
+.expedition-test-topline { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; justify-content: space-between; border-bottom: 1px solid #48403a; padding-bottom: .7rem; margin-bottom: 1rem; }
+.expedition-test-topline strong { font: 600 1.1rem Georgia,serif; color: #efd8b3; }
+.expedition-test-plain { color: #dcc6a7; cursor: pointer; background: #2e2a27; border: 1px solid #655444; padding: .55rem .75rem; line-height: 1.25; }
+.expedition-test-plain:hover:not(:disabled), .expedition-test-plain:focus-visible { color: #fff1d9; border-color: #cfab7d; background: #4d392d; }
+.expedition-test-plain:disabled { opacity: .36; cursor: not-allowed; }
+.expedition-test-stats { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: .5rem; margin-bottom: 1rem; }
+.expedition-test-stat { display:flex; flex-direction:column; gap:.25rem; background:#282623; border:1px solid #53483d; padding:.55rem .6rem; }
+.expedition-test-stat small { color:#bcb4aa; font-size:.73rem; }
+.expedition-test-stat strong { color:#e4c59b; font-size:.98rem; }
+.expedition-test-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.05fr); gap: 1.1rem; align-items:start; }
+.expedition-test-map-side { min-width:0; }
+.expedition-test-map-wrap { border:1px solid #5c503e; background:radial-gradient(circle at 50% 53%,#202522 0,#101515 70%,#0b0e0e 100%); padding: .35rem; }
+.expedition-test-hexmap { display:block; width:100%; height:auto; max-height:290px; }
+.expedition-test-hex polygon { fill:#080b0d; stroke:#454940; stroke-width:1.1; stroke-linejoin:round; }
+.expedition-test-hex.is-visited polygon { fill:#3c433b; stroke:#8c8775; }
+.expedition-test-hex.is-truck polygon { fill:#62513d; stroke:#c0a17a; }
+.expedition-test-hex.is-current polygon { fill:#a4774e; stroke:#efc18b; stroke-width:2.4; }
+.expedition-test-hex.is-neighbor { cursor:pointer; }
+.expedition-test-hex.is-neighbor:hover polygon,.expedition-test-hex.is-neighbor:focus-visible polygon { fill:#646047; stroke:#f0cea2; stroke-width:2; }
+.expedition-test-hex text { font: 19px Georgia,serif; fill:#efd8af; pointer-events:none; }
+.expedition-test-directions { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.35rem; margin: .65rem 0; }
+.expedition-test-directions .expedition-test-plain { font-size:.75rem; padding:.45rem .15rem; }
+.expedition-test-roster { margin-top: .8rem; padding:.75rem; border:1px solid #544d40; background: #262522; }
+.expedition-test-roster h4 { margin:0 0 .4rem; }
+.expedition-test-crew-line { display:flex; justify-content:space-between; gap: 1rem; padding:.27rem 0; border-bottom:1px solid #383632; }
+.expedition-test-crew-line:last-child { border:0; }
+.expedition-test-crew-line small { color:#c9ae91; }
+.expedition-test-story-side { min-width:0; display:flex; flex-direction:column; gap:.65rem; }
+.expedition-test-narrative { background:#292724; border:1px solid #615040; padding:1.2rem; min-height:9rem; }
+.expedition-test-narrative h3 { font-size:1.45rem; margin:.7em 0 .5em; }
+.expedition-test-narrative p { font: 1.06rem/1.75 Georgia,serif; color:#ddd3c6; }
+.expedition-test-choices { display:grid; gap:.55rem; margin-top:1.1rem; }
+.expedition-test-story-side > .central-action, .expedition-test-choices .central-action { width:100%; box-sizing:border-box; text-align:left; white-space:normal; }
+.expedition-test-choice small { display:block; margin-top:.3rem; color:#b4a9a0; font-size:.76rem; }
+.expedition-test-choice.is-locked { color:#988f81 !important; opacity:.6; }
+.expedition-test-footer { margin-top:1rem; padding-top:.75rem; border-top:1px solid #48413a; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.7rem 1.5rem; color:#a9a29b; font-size:.8rem; }
+.expedition-test-setting { display:flex; align-items:center; gap:.45rem; cursor:pointer; }
+.expedition-test-setting input { accent-color:#ab805b; width:1em; height:1em; }
+.expedition-test-road-scene { overflow:hidden; position:relative; height:220px; background:linear-gradient(#1b2223 0%,#393a37 43%,#33332e 62%,#1f1b19 100%); border:1px solid #71604c; isolation:isolate; }
+.expedition-test-horizon, .expedition-test-scrap, .expedition-test-ground { position:absolute; inset:0; }
+.expedition-test-horizon { top:20%; bottom:32%; background:repeating-linear-gradient(90deg,transparent 0 34px,rgba(24,27,27,.7) 35px 42px,transparent 44px 87px,rgba(24,27,27,.7) 91px 124px, transparent 125px 190px); opacity:.7; }
+.expedition-test-scrap { top:50%; bottom:19%; background:repeating-linear-gradient(100deg, transparent 0 48px, #302c27 50px 70px, transparent 72px 135px,#444138 139px 150px,transparent 154px 220px); }
+.expedition-test-ground { top:76%; background:repeating-linear-gradient(100deg,#211d1a 0 26px,#352f26 28px 30px,#1c1b18 33px 62px); }
+.expedition-test-road-scene.is-moving .expedition-test-horizon { animation: expedition-test-scroll 12s linear infinite; }
+.expedition-test-road-scene.is-moving .expedition-test-scrap { animation: expedition-test-scroll 4s linear infinite; }
+.expedition-test-road-scene.is-moving .expedition-test-ground { animation: expedition-test-scroll .9s linear infinite; }
+.expedition-test-truck { position:absolute; width:clamp(138px,36%,238px); height:auto; left:23%; bottom:20%; z-index:3; filter:drop-shadow(0 2px 3px rgba(0,0,0,.72)); }
+.expedition-test-road-scene.is-moving .expedition-test-truck { animation: expedition-test-bounce .75s ease-in-out infinite alternate; }
+@keyframes expedition-test-scroll { to{ transform:translateX(-110px); } }
+@keyframes expedition-test-bounce { to{transform:translateY(2px) rotate(.25deg);} }
+.expedition-test-progress { margin:.75rem 0; }
+.expedition-test-progress > span { display:inline-block; width:33.33%; font-size:.8rem; color:#c6b49c; text-align:center; }
+.expedition-test-progress-track { height:7px; margin-top:.5rem; background:#322b25; border:1px solid #6e5947; }
+.expedition-test-progress-fill { height:100%; background:#b68d5b; transition:width .25s ease; }
+@media (max-width:800px){.expedition-test-stats{grid-template-columns:repeat(3,minmax(0,1fr));}.expedition-test-layout{grid-template-columns:1fr;}.expedition-test-map-side{width:100%;}.expedition-test-hexmap{max-height:250px;}.expedition-test-roster{margin-bottom:.7rem;}.expedition-test-road-scene{height:190px;}}
+@media (max-width:500px){.expedition-test-overlay{padding:0;}.expedition-test-panel{height:100dvh; max-height:100dvh;}.expedition-test-content{padding:.8rem;}.expedition-test-catalogue{grid-template-columns:1fr;}.expedition-test-stats{grid-template-columns:repeat(2,minmax(0,1fr));}.expedition-test-brand{font-size:1rem;}.expedition-test-hexmap{max-height:210px;}}
+@media (prefers-reduced-motion:reduce){.expedition-test-road-scene.is-moving *{animation:none!important;}}
+
+/* v0.3.63: conversations separate from the mechanical decision buttons. */
+.expedition-companions-363 { margin: .85rem 0; padding: .65rem .8rem; border-left: 2px solid #aa9875; background: rgba(130,113,80,.11); }
+.expedition-companions-363 h4 { margin: 0 0 .45rem; color: #d3c09d; }
+.expedition-companions-363 p { margin: .3rem 0 .5rem; line-height: 1.4; }
+.expedition-companion-actions-363 { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .6rem; }
+.expedition-companion-actions-363 button { font-size: .88em; flex: 1 1 10rem; }
+
+.expedition-test-previous-363 { margin-top: .9rem; color: #b8b2a8; font-size: .88rem; }
+.expedition-test-previous-363 summary { cursor: pointer; }
+/* v0.3.64 — same expedition interface inside the official locked modal. */
+.soupir-modal.expedition-field-modal364 { width: min(1120px, 96vw); max-width: 96vw; }
+.expedition-field-modal364 .soupir-modal-content { padding: .3rem; }
+.expedition-field-host364 > .expedition-test-brand { display:none; }
+.expedition-field-host364 .expedition-test-content { overflow: visible; }
+.expedition-field-journal364 { margin-top:.8rem; border-top:1px solid #665344; padding-top:.5rem; }
+.expedition-field-journal364 summary { cursor:pointer; }
+
+/* v0.3.66 expedition readability; original scenery and animation untouched. */
+.expedition-polish366 .expedition-test-topline { margin-bottom:.65rem; }
+.expedition-polish366 .expedition-test-stats { grid-template-columns:repeat(auto-fit,minmax(7.5rem,1fr)); gap:.4rem; margin-bottom:.65rem; }
+.expedition-polish366 .expedition-test-stat { min-width:0; overflow-wrap:anywhere; }
+.expedition-objective366 { display:grid; gap:.35rem; padding:.75rem .85rem; margin:0 0 .85rem; border:1px solid #6c5944; background:#282623; color:#ecd9ba; overflow-wrap:anywhere; }
+.expedition-objective366 progress { width:100%; height:.55rem; accent-color:#b99164; }
+.expedition-objective366 small { color:#c8bfb0; font-size:.8rem; }
+.expedition-guide366,.expedition-roster366 { margin:.55rem 0; padding:.65rem .75rem; border:1px solid #54483b; background:#262522; color:#d5c7b2; }
+.expedition-guide366 summary,.expedition-roster366 summary { cursor:pointer; font-size:.9rem; line-height:1.45; overflow-wrap:anywhere; }
+.expedition-roster366 .expedition-test-roster { border:0; margin:.4rem 0 0; padding:.2rem 0; }
+.expedition-roster366 .expedition-test-roster h4 { display:none; }
+.expedition-roster366 .expedition-test-crew-line { gap:.45rem; align-items:baseline; }
+.expedition-known-return366 { width:100%; min-height:2.55rem; margin:0 0 .35rem; white-space:normal; }
+.expedition-test-progress .is-current-phase { color:#f4d5a2; font-weight:bold; text-decoration:underline; text-underline-offset:.2em; }
+.expedition-polish366 button:focus-visible,.expedition-polish366 summary:focus-visible { outline:2px solid #e6bd88; outline-offset:2px; }
+.expedition-polish366 .expedition-test-narrative { padding:1rem; min-height:0; }
+.expedition-polish366 .expedition-test-choices button,.expedition-polish366 .expedition-companion-actions-363 button,.expedition-polish366 .expedition-test-story-side > button { min-height:2.75rem; overflow-wrap:anywhere; }
+.expedition-polish366 .expedition-test-previous-363 { border-top:1px solid #54483b; padding-top:.45rem; }
+.expedition-polish366 .expedition-test-previous-363 p { font-size:.9rem; }
+@media (max-width:500px){
+    .expedition-polish366 .expedition-test-stats{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .expedition-polish366 .expedition-test-directions .expedition-test-plain{min-height:2.65rem; white-space:normal; overflow-wrap:anywhere;}
+    .expedition-polish366 .expedition-test-narrative{padding:.75rem;}
+    .expedition-polish366 .expedition-test-narrative h3{font-size:1.25rem;}
+    .expedition-polish366 .expedition-test-narrative p{font-size:1rem; line-height:1.55;}
+}
+
+.expedition-stats366 { margin:0 0 .65rem; border:1px solid #54483b; padding:.45rem .65rem; background:#262522; }
+.expedition-stats366 summary { cursor:pointer; font-size:.88rem; line-height:1.45; color:#d5c7b2; overflow-wrap:anywhere; }
+.expedition-stats366[open] .expedition-test-stats { margin:.6rem 0 0; }
+@media (max-width:800px){
+    .expedition-polish366 .expedition-test-topline { gap:.35rem; }
+    .expedition-objective366 { margin-bottom:.55rem; padding:.55rem .65rem; }
+    .expedition-stats366 { margin-bottom:.4rem; }
+    .expedition-polish366 .expedition-test-layout { gap:.7rem; }
+}

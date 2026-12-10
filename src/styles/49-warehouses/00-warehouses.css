@@ -1,0 +1,29 @@
+.warehouse-job-grid,
+.warehouse-stock-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.warehouse-job-card,
+.warehouse-stock-card {
+    padding: 0.85rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.warehouse-job-card h3,
+.warehouse-stock-card h3 {
+    margin-top: 0;
+}
+
+.warehouse-job-terms {
+    opacity: 0.78;
+}
+
+@media (max-width: 720px) {
+    .warehouse-job-grid,
+    .warehouse-stock-grid {
+        grid-template-columns: 1fr;
+    }
+}

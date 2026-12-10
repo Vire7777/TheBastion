@@ -1,0 +1,86 @@
+/* =========================================================
+   SOUPIR: THE BASTION — SHARED DISTRICT COMPONENTS
+   Every district uses these structural classes. District stylesheets should
+   contain only layout or thematic exceptions specific to that location.
+   ========================================================= */
+
+.district-shell,
+.central-square-screen {
+    width: min(980px, 100%);
+}
+
+.district-intro,
+.central-square-introduction {
+    margin-bottom: 1.3rem;
+}
+
+.district-panel,
+.central-square-panel {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.2rem;
+}
+
+.district-actions,
+.central-action-group {
+    padding: 1rem;
+    background: rgba(14, 15, 16, 0.78);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.district-actions h2,
+.central-action-group h2 {
+    margin: 0 0 0.45rem;
+    color: var(--copper-light);
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 1.08rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.district-actions > p,
+.central-action-group > p {
+    margin: 0 0 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+.district-result,
+.central-result {
+    padding: 0.85rem 1rem;
+    line-height: 1.55;
+    background: rgba(38, 34, 30, 0.72);
+    border-left: 3px solid var(--copper);
+}
+
+.district-result.is-good,
+.central-result.is-good {
+    border-left-color: #8da46f;
+}
+
+.district-result.is-bad,
+.central-result.is-bad {
+    border-left-color: #a85d55;
+}
+
+.district-roster {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 0.75rem;
+}
+
+.district-warning {
+    margin: 0.8rem 0;
+    padding: 0.8rem 0.95rem;
+    color: var(--text-light);
+    background: rgba(79, 43, 28, 0.28);
+    border-left: 3px solid rgba(172, 118, 76, 0.75);
+    line-height: 1.5;
+}
+
+@media screen and (max-width: 700px) {
+    .district-roster {
+        grid-template-columns: 1fr;
+    }
+}

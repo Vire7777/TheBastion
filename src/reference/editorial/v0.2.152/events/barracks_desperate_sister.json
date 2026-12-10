@@ -1,0 +1,541 @@
+{
+  "sequence": 10,
+  "id": "barracks_desperate_sister",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "barracks.daily.gateSister.lead.1",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.lead.2",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.lead.3",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.question.name.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.nameCaught",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.question.origin.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.origin.clue.otherBastion",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.origin.clue.burnerRemnant",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.origin.clue.escapedCaptive",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.origin.clue.beyondWalls",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.origin.clue.underclass",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.result.admitted",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.result.caught",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.gateSister.result.denied",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 11,
+  "localized_changes": 35,
+  "notes": "14 blocs relus ; 8 repris. Les scènes déjà directes (première arrivée, question du garde, nom soufflé, admission et refus du joueur) sont conservées. Les cinq indices restent des observations des mêmes vêtements, avec les mêmes origines possibles et sans modifier leur valeur dans le test. La question d'origine ne suppose plus un joueur masculin. Femme de 18–24 ans explicitement imposée par le casting ; genre du garde non imposé.",
+  "entries": {
+    "barracks.daily.gateSister.lead.2": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Puis elle vous aperçoit. Son visage change d’un coup. Elle vous désigne à travers les barreaux et hurle que vous êtes {relation}. Le mensonge sort avec une telle évidence que, pendant une demi-seconde, vous pourriez presque y croire vous-même.",
+        "after": "Puis elle vous aperçoit. « Là ! » Elle vous désigne à travers les barreaux et affirme que vous êtes {relation}. Vous ne l'avez jamais vue. Elle continue pourtant de vous appeler, assez fort pour que vous ne puissiez pas faire semblant de n'avoir rien entendu."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Then she sees you. Her whole face changes. She points through the bars and screams that you are {relation}. The lie is so immediate that for half a second even you almost believe it.",
+        "after": "Then she sees you. \"There!\" She points through the bars and says you are {relation}. You have never seen her before. Still she keeps calling to you, loudly enough that you cannot pretend you did not hear."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Entonces te ve. Su rostro cambia por completo. Te señala entre los barrotes y grita que eres {relation}. La mentira sale con tanta inmediatez que durante medio segundo casi podrías creerla tú también.",
+        "after": "Entonces te ve. «¡Ahí!» Te señala entre los barrotes y afirma que eres {relation}. No la has visto nunca. Aun así, sigue llamándote, lo bastante alto como para que no puedas fingir que no has oído nada."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Aztán meglát téged. Az arca egy pillanat alatt megváltozik. A rácson át rád mutat, és azt kiáltja, hogy te vagy {relation}. Olyan ösztönösen hazudik, hogy fél másodpercre még te is majdnem elhiszed.",
+        "after": "Aztán meglát téged. „Ott!” A rácson át rád mutat, és azt állítja, hogy te vagy {relation}. Sosem láttad még. Mégis tovább kiabál feléd, olyan hangosan, hogy nem tehetsz úgy, mintha nem hallanád."
+      }
+    },
+    "barracks.daily.gateSister.question.origin.lead": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "On ne vous laisse pas le temps de souffler. « Et vous venez d’où, tous les deux ? »",
+        "after": "La question suivante tombe aussitôt. « Et vous venez d'où, elle et vous ? »"
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You aren’t given a moment to breathe. “And where are the two of you from?”",
+        "after": "The next question follows at once. \"And where are you and she from?\""
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "No te dan ni un respiro. «¿Y de dónde venís los dos?»",
+        "after": "La siguiente pregunta llega enseguida. «¿Y de dónde venís, ella y tú?»"
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Levegőt sem hagynak venni. „És honnan jöttetek ti ketten?”",
+        "after": "Rögtön jön a következő kérdés. „És honnan jöttetek?”"
+      }
+    },
+    "barracks.daily.gateSister.origin.clue.otherBastion": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Son manteau a été réparé avec des rectangles répétés, tous de taille réglementaire, et une étiquette d’inventaire en laiton coupée pend encore à l’intérieur du col. Cela ressemble davantage à un vêtement distribué par un autre Bastion qu’à quelque chose assemblé sur la route.",
+        "after": "Les reprises de son manteau sont toutes taillées dans les mêmes rectangles réglementaires. Sous le col pend encore un bout d'étiquette d'inventaire en laiton. Ces marques font penser à un vêtement distribué dans un autre Bastion."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Her coat has been repaired in repeated, regulation-sized rectangles, and a clipped brass inventory tag still hangs inside the collar. It looks like clothing issued by another Bastion rather than something assembled on the road.",
+        "after": "Her coat has been patched with identical, regulation-sized rectangles. A clipped brass inventory tag still hangs beneath the collar. Those details suggest clothing issued by another Bastion."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "El abrigo está reparado con rectángulos repetidos de tamaño reglamentario, y dentro del cuello aún cuelga una etiqueta de inventario de latón recortada. Parece ropa entregada por otro Bastión, no algo montado en el camino.",
+        "after": "Los remiendos del abrigo son rectángulos idénticos, de tamaño reglamentario. Bajo el cuello aún cuelga un trozo de etiqueta de inventario de latón. Esos detalles hacen pensar en ropa entregada por otro Bastión."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A kabátját szabályos méretű, ismétlődő foltokkal javították, a gallér belsejében pedig még ott lóg egy levágott réz leltári címke. Inkább egy másik Bástyában kiosztott ruhának tűnik, mint útközben összerakott holminak.",
+        "after": "A kabát foltjai egyforma, előírt méretű téglalapok. A gallér alatt még ott lóg egy levágott réz leltári címke. Ezek alapján valószínűleg egy másik Bástyában osztották ki a ruhát."
+      }
+    },
+    "barracks.daily.gateSister.origin.clue.burnerRemnant": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Le cuir de ses poignets a durci sous la chaleur, les coutures sont cirées contre les étincelles et la suie de combustible est incrustée beaucoup trop profondément pour provenir d’un seul feu. Elle a passé du temps auprès des Brûleurs.",
+        "after": "Aux poignets, le cuir a durci à force de chauffer. Les coutures sont cirées contre les étincelles ; la suie de combustible est entrée profondément dans le tissu. Vous avez devant vous quelqu'un qui a passé du temps avec les Brûleurs."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The leather at her cuffs is heat-hardened, the seams are waxed against sparks and black fuel soot is worked too deeply into the cloth to come from one fire. She has spent time around Burners.",
+        "after": "At the cuffs, the leather has hardened from repeated heat. The seams are waxed against sparks; fuel soot is ground deep into the cloth. The woman before you has spent time with Burners."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "El cuero de los puños está endurecido por el calor, las costuras enceradas contra las chispas y el hollín de combustible demasiado incrustado para venir de una sola hoguera. Ha pasado tiempo entre Quemadores.",
+        "after": "En los puños, el cuero se ha endurecido de tanto calentarse. Las costuras están enceradas contra las chispas; el hollín de combustible ha penetrado en la tela. La mujer que tienes delante ha pasado tiempo con los Quemadores."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A csuklójánál a bőr hőtől megkeményedett, a varratokat szikrák ellen viaszolták, és az üzemanyag korom túl mélyen ül az anyagban ahhoz, hogy egyetlen tűztől származzon. Időt töltött Égetők között.",
+        "after": "A csuklónál a bőr megkeményedett a sok melegtől. A varratokat szikrák ellen viaszolták, az üzemanyag korma mélyen beivódott az anyagba. Ez a nő élt már Égetők között."
+      }
+    },
+    "barracks.daily.gateSister.origin.clue.escapedCaptive": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Son pantalon et sa veste sont taillés dans la même toile grossière numérotée. Le numéro a été gratté deux fois, maladroitement. Cela ressemble moins aux vêtements choisis par une voyageuse qu’à une tenue distribuée à une main-d’œuvre captive.",
+        "after": "La veste et le pantalon sont taillés dans la même toile grossière numérotée. On a essayé d'effacer le numéro à deux reprises, maladroitement. Cela ressemble aux tenues distribuées aux travailleurs captifs."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Her trousers and jacket are cut from the same coarse numbered canvas. The number has been scraped away twice, badly. They look less like clothes chosen by a traveller than clothes issued to a captive workforce.",
+        "after": "The jacket and trousers are cut from the same coarse, numbered canvas. Two clumsy attempts have been made to scrape the number away. The clothes look like those issued to captive workers."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "El pantalón y la chaqueta están hechos con la misma lona basta numerada. El número ha sido raspado dos veces y mal. Parece menos ropa elegida por una viajera que un uniforme repartido a trabajadores cautivos.",
+        "after": "La chaqueta y el pantalón están hechos de la misma lona basta numerada. Han intentado borrar el número raspándolo dos veces, con poca destreza. Parece ropa de la que se entrega a quienes trabajan en cautiverio."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A nadrágja és a kabátja ugyanabból a durva, számozott vászonból készült. A számot kétszer, ügyetlenül lekaparták. Inkább fogoly munkásoknak kiosztott ruhának tűnik, mint olyasminek, amit egy utazó választott magának.",
+        "after": "A kabát és a nadrág ugyanabból a durva, számozott vászonból készült. A számot kétszer is megpróbálták lekaparni, ügyetlenül. Olyan ruhának tűnik, amilyet fogoly munkásoknak osztanak ki."
+      }
+    },
+    "barracks.daily.gateSister.origin.clue.beyondWalls": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Rien de ce qu’elle porte ne vient du même endroit : trois sortes de fil, du cuir récupéré, des attaches découpées à la main et des réparations pensées pour marcher plutôt que pour paraître. Ce sont les vêtements de quelqu’un qui a longtemps vécu hors des circuits d’approvisionnement des colonies.",
+        "after": "Vous comptez trois sortes de fil dans ses vêtements. Le cuir est récupéré, les attaches découpées à la main ; les réparations tiennent tant bien que mal, mais laissent bouger les jambes. Elle a dû se débrouiller longtemps loin des distributions des colonies."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Nothing she wears belongs to the same place: three kinds of thread, scavenged leather, hand-cut toggles and repairs made for movement rather than appearance. Those are the clothes of someone who has lived outside settlement supply lines.",
+        "after": "You count three kinds of thread in her clothes. The leather is scavenged, the fastenings cut by hand; the repairs barely hold, but leave her legs free to move. She has had to make do far from settlement supplies for a long time."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Nada de lo que lleva procede del mismo sitio: tres tipos de hilo, cuero recuperado, cierres cortados a mano y reparaciones pensadas para caminar, no para verse bien. Es ropa de alguien que ha vivido fuera de las redes de suministro de los asentamientos.",
+        "after": "Cuentas tres tipos de hilo en su ropa. El cuero es recuperado, los cierres están cortados a mano; los arreglos aguantan como pueden, pero dejan mover las piernas. Ha tenido que apañárselas mucho tiempo lejos de los suministros de las colonias."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Semmi sincs rajta ugyanarról a helyről: háromféle cérna, talált bőr, kézzel vágott kapcsok és olyan javítások, amelyeket a mozgásnak, nem a kinézetnek készítettek. Ilyen ruhát hord, aki települési ellátás nélkül élt.",
+        "after": "Háromféle cérnát számolsz meg a ruháján. A bőr talált darabokból van, a kapcsokat kézzel vágták; a javítások alig tartanak, de mozogni lehet bennük. Sokáig kellett boldogulnia a települések ellátásától távol."
+      }
+    },
+    "barracks.daily.gateSister.origin.clue.underclass": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Le tissu vient bien d’une colonie, mais chaque pièce a été retournée, retaillée et rapiécée jusqu’à faire presque disparaître le vêtement d’origine. Ces réparations évoquent davantage l’économie d’un quartier pauvre surpeuplé que la vie sur les routes.",
+        "after": "Le tissu vient d'une colonie. Mais il a été retourné, retaillé, puis rapiécé tant de fois qu'on cherche la coupe d'origine. Ce rapiéçage, où chaque chute sert encore, évoque les quartiers pauvres surpeuplés."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The cloth itself is settlement-made, but every visible piece has been turned, re-cut and patched until the original garment is almost gone. The repairs resemble the economy of a crowded poor quarter rather than life on the open road.",
+        "after": "The cloth comes from a settlement. But it has been turned, recut and patched so often that the original garment is hard to make out. This patchwork, using every last scrap, suggests the crowded poor quarters."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "La tela fue fabricada en un asentamiento, pero cada pieza está girada, recortada y remendada hasta casi borrar la prenda original. Las reparaciones recuerdan a la economía de un barrio pobre abarrotado, no a la vida abierta en la carretera.",
+        "after": "La tela procede de una colonia. Pero la han vuelto del revés, recortado y remendado tantas veces que cuesta reconocer la prenda original. Ese remiendo que aprovecha hasta el último retal recuerda a los barrios pobres abarrotados."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Az anyag településen készült, de minden darabot megfordítottak, újravágtak és addig foltoztak, hogy az eredeti ruha szinte eltűnt. A javítások inkább egy zsúfolt szegénynegyed gazdaságára vallanak, mint országúti életre.",
+        "after": "Az anyag egy településről származik. De annyiszor fordították ki, szabták át és foltozták meg, hogy az eredeti ruhát alig lehet felismerni. Ez a minden maradékot felhasználó foltozás a zsúfolt szegénynegyedekre utal."
+      }
+    },
+    "barracks.daily.gateSister.result.caught": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Après votre réponse, la sentinelle se tait, et ce silence suffit. Un détail cloche, puis un autre. On repousse la jeune femme loin de la barrière, et votre nom finit sur une note qu’on ne vous laisse pas lire. « Ne recommencez pas. »",
+        "after": "« Je ne vous crois pas. » La sentinelle vous fait répéter vos réponses, sans se laisser convaincre. On repousse la jeune femme derrière la barrière et on note votre nom sur un papier qu'on vous retire dès que vous essayez de le lire. « Ne recommencez pas. »"
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "After your answer the sentry says nothing, and the silence is enough. One detail doesn’t fit, then another. The young woman is pushed back from the barrier, and your name ends up on a note you aren’t allowed to read. “Don’t try that again.”",
+        "after": "\"I don't believe you.\" The sentry makes you repeat your answers and remains unconvinced. The young woman is pushed back behind the barrier, and your name is written on a slip pulled away as soon as you try to read it. \"Don't try that again.\""
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Tras tu respuesta, el centinela se calla, y ese silencio basta. Un detalle no encaja, luego otro. Apartan a la joven de la barrera y tu nombre acaba en una nota que no te dejan leer. «No vuelvas a intentarlo.»",
+        "after": "«No te creo.» Quien vigila te hace repetir las respuestas, sin dejarse convencer. Apartan a la joven detrás de la barrera y apuntan tu nombre en un papel que retiran en cuanto intentas leerlo. «No vuelvas a intentarlo.»"
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A válaszod után az őrszem hallgat, és ez a csend elég. Egy részlet nem stimmel, aztán még egy. A fiatal nőt eltolják a sorompótól, a neved pedig egy cetlire kerül, amelyet nem olvashatsz el. „Ne próbáld meg még egyszer.”",
+        "after": "„Nem hiszek neked.” Az őrszem újra elmondatja veled a válaszaidat, de ez sem győzi meg. A fiatal nőt visszatolják a sorompó mögé, a nevedet pedig felírják egy cetlire, amit rögtön elhúznak, amint olvasni próbálod. „Ne próbáld meg még egyszer.”"
+      }
+    },
+    "barracks.daily.gateSister.lead.1": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Une jeune femme, de l’autre côté de la barrière intérieure, supplie qu’on la laisse entrer. Ses vêtements sont gris de cendre, une manche est déchirée jusqu’au coude, et à force de supplier, sa voix s’est cassée. La sentinelle devant elle ne bouge pas d’un pouce.",
+        "after": "Une jeune femme, de l’autre côté de la barrière intérieure, supplie qu’on la laisse entrer. Ses vêtements sont gris de cendre, une manche est déchirée jusqu’au coude, et à force de supplier, sa voix s’est cassée. La sentinelle devant elle ne bouge pas d’un pouce."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "A young woman on the other side of the inner barrier is begging to be let in. Her clothes are grey with ash, one sleeve is torn to the elbow, and she has pleaded so long that her voice has cracked. The sentry in front of her doesn’t move an inch.",
+        "after": "A young woman on the other side of the inner barrier is begging to be let in. Her clothes are grey with ash, one sleeve is torn to the elbow, and she has pleaded so long that her voice has cracked. The sentry in front of her doesn’t move an inch."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Una joven, al otro lado de la barrera interior, suplica que la dejen entrar. Tiene la ropa gris de ceniza, una manga desgarrada hasta el codo, y de tanto suplicar se le ha quebrado la voz. El centinela que tiene delante no se mueve ni un centímetro.",
+        "after": "Una joven, al otro lado de la barrera interior, suplica que la dejen entrar. Tiene la ropa gris de ceniza, una manga desgarrada hasta el codo, y de tanto suplicar se le ha quebrado la voz. Quien vigila la entrada no se mueve ni un centímetro."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A belső sorompó túloldalán egy fiatal nő könyörög, hogy engedjék be. Ruhája szürke a hamutól, egyik ujja könyékig felszakadt, és annyit könyörgött már, hogy a hangja elcsuklik. Az előtte álló őrszem meg sem moccan.",
+        "after": "A belső sorompó túloldalán egy fiatal nő könyörög, hogy engedjék be. Ruhája szürke a hamutól, egyik ujja könyékig felszakadt, és annyit könyörgött már, hogy a hangja elcsuklik. Az előtte álló őrszem meg sem moccan."
+      }
+    },
+    "barracks.daily.gateSister.nameCaught": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Un instant, la sentinelle a regardé ailleurs, et vous avez vu les lèvres de la jeune femme former un mot, sans un son : {name}.",
+        "after": "Un instant, la sentinelle a regardé ailleurs, et vous avez vu les lèvres de la jeune femme former un mot, sans un son : {name}."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "For a moment the sentry looked away, and you saw the young woman’s lips shape a word without a sound: {name}.",
+        "after": "For a moment the sentry looked away, and you saw the young woman’s lips shape a word without a sound: {name}."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Por un instante el centinela miró hacia otro lado, y viste los labios de la joven formar una palabra sin sonido: {name}.",
+        "after": "Por un instante, la persona de guardia miró hacia otro lado, y viste los labios de la joven formar una palabra sin sonido: {name}."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Egy pillanatra az őrszem félrenézett, és láttad, ahogy a fiatal nő ajka hangtalanul egy szót formál: {name}.",
+        "after": "Egy pillanatra az őrszem félrenézett, és láttad, ahogy a fiatal nő ajka hangtalanul egy szót formál: {name}."
+      }
+    },
+    "barracks.daily.gateSister.result.admitted": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "La sentinelle vous dévisage, puis la jeune femme, puis vous encore. Enfin, la barrière s’entrouvre juste assez pour laisser passer un corps. Elle se glisse à l’intérieur avant que quelqu’un change d’avis. En passant près de vous, elle souffle : « {name}. Je m’appelle vraiment {name}. Merci. »",
+        "after": "La sentinelle vous dévisage, puis la jeune femme, puis vous encore. Enfin, la barrière s’entrouvre juste assez pour laisser passer un corps. Elle se glisse à l’intérieur avant que quelqu’un change d’avis. En passant près de vous, elle souffle : « {name}. Je m’appelle vraiment {name}. Merci. »"
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The sentry studies you, then the young woman, then you again. At last the barrier opens just wide enough for one body. She slips inside before anyone can change their mind. As she passes you, she breathes: “{name}. My name really is {name}. Thank you.”",
+        "after": "The sentry studies you, then the young woman, then you again. At last the barrier opens just wide enough for one body. She slips inside before anyone can change their mind. As she passes you, she breathes: “{name}. My name really is {name}. Thank you.”"
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "El centinela te escruta, luego a la joven, luego otra vez a ti. Por fin la barrera se entreabre lo justo para que pase un cuerpo. Ella se cuela dentro antes de que alguien cambie de opinión. Al pasar junto a ti, susurra: «{name}. Me llamo de verdad {name}. Gracias.»",
+        "after": "Quien vigila te escruta, luego a la joven, luego otra vez a ti. Por fin la barrera se entreabre lo justo para que pase un cuerpo. Ella se cuela dentro antes de que alguien cambie de opinión. Al pasar junto a ti, susurra: «{name}. Me llamo de verdad {name}. Gracias.»"
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Az őrszem téged néz, aztán a fiatal nőt, aztán megint téged. Végül a sorompó épp annyira nyílik ki, hogy egy ember átférjen. A nő besurran, mielőtt bárki meggondolná magát. Ahogy elhalad melletted, odasúgja: „{name}. Tényleg {name} a nevem. Köszönöm.”",
+        "after": "Az őrszem téged néz, aztán a fiatal nőt, aztán megint téged. Végül a sorompó épp annyira nyílik ki, hogy egy ember átférjen. A nő besurran, mielőtt bárki meggondolná magát. Ahogy elhalad melletted, odasúgja: „{name}. Tényleg {name} a nevem. Köszönöm.”"
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "The new opening says the player has just contradicted an earlier answer. The only questions concern name and origin, and EBD.finishGateSister can reject even the true-name plus correct-observed-origin route through its capped random final chance. Rejection should express the sentry's disbelief, without requiring an actual contradiction between answers. Preserved el centinela fixes the sentry as masculine. EBD.admissionGuard may fall back to any living adult guard, with no sex restriction. The young woman is explicitly female; the guard is variable. Preserved el centinela fixes the sentry as masculine. EBD.admissionGuard may fall back to any living adult guard, with no sex restriction. The young woman is explicitly female; the guard is variable. Preserved el centinela fixes the sentry as masculine. EBD.admissionGuard may fall back to any living adult guard, with no sex restriction. The young woman is explicitly female; the guard is variable. L'auteur du grattage n'est pas établi. Ne pas l'attribuer à la jeune femme ; conserver la toile numérotée, les deux tentatives maladroites et l'indice de travail captif. La reconnaissance ne doit pas présumer une expérience antérieure du joueur dans un autre Bastion. Décrire les reprises réglementaires et l'étiquette, puis leur interprétation. La formule « vous avez déjà vu » invente un souvenir du joueur. Garder la provenance du tissu, son réemploi intensif et l'indice d'un quartier pauvre surpeuplé.",
+      "entries": {
+        "barracks.daily.gateSister.result.caught": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "« Vous venez de me dire autre chose. » La sentinelle reprend vos réponses, une à une. Votre histoire ne tient plus. On repousse la jeune femme derrière la barrière et on note votre nom sur un papier qu'on vous retire dès que vous essayez de le lire. « Ne recommencez pas. »",
+            "after": "« Je ne vous crois pas. » La sentinelle vous fait répéter vos réponses, sans se laisser convaincre. On repousse la jeune femme derrière la barrière et on note votre nom sur un papier qu'on vous retire dès que vous essayez de le lire. « Ne recommencez pas. »"
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "\"You just told me something else.\" The sentry goes back through your answers, one by one. Your story falls apart. The young woman is pushed back behind the barrier, and your name is written on a slip pulled away as soon as you try to read it. \"Don't try that again.\"",
+            "after": "\"I don't believe you.\" The sentry makes you repeat your answers and remains unconvinced. The young woman is pushed back behind the barrier, and your name is written on a slip pulled away as soon as you try to read it. \"Don't try that again.\""
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "«Acabas de decirme otra cosa.» Quien vigila repasa tus respuestas, una por una. Tu historia ya no se sostiene. Apartan a la joven detrás de la barrera y apuntan tu nombre en un papel que retiran en cuanto intentas leerlo. «No vuelvas a intentarlo.»",
+            "after": "«No te creo.» Quien vigila te hace repetir las respuestas, sin dejarse convencer. Apartan a la joven detrás de la barrera y apuntan tu nombre en un papel que retiran en cuanto intentas leerlo. «No vuelvas a intentarlo.»"
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "„Az előbb még mást mondtál.” Az őrszem sorra veszi a válaszaidat. A történeted szétesik. A fiatal nőt visszatolják a sorompó mögé, a nevedet pedig felírják egy cetlire, amit rögtön elhúznak, amint olvasni próbálod. „Ne próbáld meg még egyszer.”",
+            "after": "„Nem hiszek neked.” Az őrszem újra elmondatja veled a válaszaidat, de ez sem győzi meg. A fiatal nőt visszatolják a sorompó mögé, a nevedet pedig felírják egy cetlire, amit rögtön elhúznak, amint olvasni próbálod. „Ne próbáld meg még egyszer.”"
+          }
+        },
+        "barracks.daily.gateSister.lead.1": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Une jeune femme, de l’autre côté de la barrière intérieure, supplie qu’on la laisse entrer. Ses vêtements sont gris de cendre, une manche est déchirée jusqu’au coude, et à force de supplier, sa voix s’est cassée. La sentinelle devant elle ne bouge pas d’un pouce.",
+            "after": "Une jeune femme, de l’autre côté de la barrière intérieure, supplie qu’on la laisse entrer. Ses vêtements sont gris de cendre, une manche est déchirée jusqu’au coude, et à force de supplier, sa voix s’est cassée. La sentinelle devant elle ne bouge pas d’un pouce."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "A young woman on the other side of the inner barrier is begging to be let in. Her clothes are grey with ash, one sleeve is torn to the elbow, and she has pleaded so long that her voice has cracked. The sentry in front of her doesn’t move an inch.",
+            "after": "A young woman on the other side of the inner barrier is begging to be let in. Her clothes are grey with ash, one sleeve is torn to the elbow, and she has pleaded so long that her voice has cracked. The sentry in front of her doesn’t move an inch."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "Una joven, al otro lado de la barrera interior, suplica que la dejen entrar. Tiene la ropa gris de ceniza, una manga desgarrada hasta el codo, y de tanto suplicar se le ha quebrado la voz. El centinela que tiene delante no se mueve ni un centímetro.",
+            "after": "Una joven, al otro lado de la barrera interior, suplica que la dejen entrar. Tiene la ropa gris de ceniza, una manga desgarrada hasta el codo, y de tanto suplicar se le ha quebrado la voz. Quien vigila la entrada no se mueve ni un centímetro."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "A belső sorompó túloldalán egy fiatal nő könyörög, hogy engedjék be. Ruhája szürke a hamutól, egyik ujja könyékig felszakadt, és annyit könyörgött már, hogy a hangja elcsuklik. Az előtte álló őrszem meg sem moccan.",
+            "after": "A belső sorompó túloldalán egy fiatal nő könyörög, hogy engedjék be. Ruhája szürke a hamutól, egyik ujja könyékig felszakadt, és annyit könyörgött már, hogy a hangja elcsuklik. Az előtte álló őrszem meg sem moccan."
+          }
+        },
+        "barracks.daily.gateSister.nameCaught": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Un instant, la sentinelle a regardé ailleurs, et vous avez vu les lèvres de la jeune femme former un mot, sans un son : {name}.",
+            "after": "Un instant, la sentinelle a regardé ailleurs, et vous avez vu les lèvres de la jeune femme former un mot, sans un son : {name}."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "For a moment the sentry looked away, and you saw the young woman’s lips shape a word without a sound: {name}.",
+            "after": "For a moment the sentry looked away, and you saw the young woman’s lips shape a word without a sound: {name}."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "Por un instante el centinela miró hacia otro lado, y viste los labios de la joven formar una palabra sin sonido: {name}.",
+            "after": "Por un instante, la persona de guardia miró hacia otro lado, y viste los labios de la joven formar una palabra sin sonido: {name}."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "Egy pillanatra az őrszem félrenézett, és láttad, ahogy a fiatal nő ajka hangtalanul egy szót formál: {name}.",
+            "after": "Egy pillanatra az őrszem félrenézett, és láttad, ahogy a fiatal nő ajka hangtalanul egy szót formál: {name}."
+          }
+        },
+        "barracks.daily.gateSister.result.admitted": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "La sentinelle vous dévisage, puis la jeune femme, puis vous encore. Enfin, la barrière s’entrouvre juste assez pour laisser passer un corps. Elle se glisse à l’intérieur avant que quelqu’un change d’avis. En passant près de vous, elle souffle : « {name}. Je m’appelle vraiment {name}. Merci. »",
+            "after": "La sentinelle vous dévisage, puis la jeune femme, puis vous encore. Enfin, la barrière s’entrouvre juste assez pour laisser passer un corps. Elle se glisse à l’intérieur avant que quelqu’un change d’avis. En passant près de vous, elle souffle : « {name}. Je m’appelle vraiment {name}. Merci. »"
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "The sentry studies you, then the young woman, then you again. At last the barrier opens just wide enough for one body. She slips inside before anyone can change their mind. As she passes you, she breathes: “{name}. My name really is {name}. Thank you.”",
+            "after": "The sentry studies you, then the young woman, then you again. At last the barrier opens just wide enough for one body. She slips inside before anyone can change their mind. As she passes you, she breathes: “{name}. My name really is {name}. Thank you.”"
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "El centinela te escruta, luego a la joven, luego otra vez a ti. Por fin la barrera se entreabre lo justo para que pase un cuerpo. Ella se cuela dentro antes de que alguien cambie de opinión. Al pasar junto a ti, susurra: «{name}. Me llamo de verdad {name}. Gracias.»",
+            "after": "Quien vigila te escruta, luego a la joven, luego otra vez a ti. Por fin la barrera se entreabre lo justo para que pase un cuerpo. Ella se cuela dentro antes de que alguien cambie de opinión. Al pasar junto a ti, susurra: «{name}. Me llamo de verdad {name}. Gracias.»"
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "Az őrszem téged néz, aztán a fiatal nőt, aztán megint téged. Végül a sorompó épp annyira nyílik ki, hogy egy ember átférjen. A nő besurran, mielőtt bárki meggondolná magát. Ahogy elhalad melletted, odasúgja: „{name}. Tényleg {name} a nevem. Köszönöm.”",
+            "after": "Az őrszem téged néz, aztán a fiatal nőt, aztán megint téged. Végül a sorompó épp annyira nyílik ki, hogy egy ember átférjen. A nő besurran, mielőtt bárki meggondolná magát. Ahogy elhalad melletted, odasúgja: „{name}. Tényleg {name} a nevem. Köszönöm.”"
+          }
+        },
+        "barracks.daily.gateSister.origin.clue.escapedCaptive": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "La veste et le pantalon portent le même numéro sur une toile grossière. Elle a essayé de l'effacer : deux grattages maladroits, encore visibles. Vous connaissez ce genre de tenue distribuée aux travailleurs captifs.",
+            "after": "La veste et le pantalon sont taillés dans la même toile grossière numérotée. On a essayé d'effacer le numéro à deux reprises, maladroitement. Cela ressemble aux tenues distribuées aux travailleurs captifs."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "The jacket and trousers bear the same number on coarse canvas. She has tried to remove it: two clumsy attempts at scraping, still visible. You know this kind of clothing, issued to captive workers.",
+            "after": "The jacket and trousers are cut from the same coarse, numbered canvas. Two clumsy attempts have been made to scrape the number away. The clothes look like those issued to captive workers."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "La chaqueta y el pantalón llevan el mismo número sobre una lona basta. Ha intentado borrarlo: dos raspaduras torpes, todavía visibles. Conoces ese tipo de ropa que se entrega a quienes trabajan en cautiverio.",
+            "after": "La chaqueta y el pantalón están hechos de la misma lona basta numerada. Han intentado borrar el número raspándolo dos veces, con poca destreza. Parece ropa de la que se entrega a quienes trabajan en cautiverio."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "A kabáton és a nadrágon ugyanaz a szám látszik a durva vásznon. Megpróbálta eltüntetni: két ügyetlen kaparás nyoma maradt utána. Ismered az ilyen ruhát, fogoly munkásoknak szokták kiosztani.",
+            "after": "A kabát és a nadrág ugyanabból a durva, számozott vászonból készült. A számot kétszer is megpróbálták lekaparni, ügyetlenül. Olyan ruhának tűnik, amilyet fogoly munkásoknak osztanak ki."
+          }
+        },
+        "barracks.daily.gateSister.origin.clue.otherBastion": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Les reprises de son manteau sont toutes taillées dans les mêmes rectangles réglementaires. Sous le col pend encore un bout d'étiquette d'inventaire en laiton. Vous reconnaissez la façon dont un autre Bastion équipe ses habitants.",
+            "after": "Les reprises de son manteau sont toutes taillées dans les mêmes rectangles réglementaires. Sous le col pend encore un bout d'étiquette d'inventaire en laiton. Ces marques font penser à un vêtement distribué dans un autre Bastion."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "Her coat has been patched with identical, regulation-sized rectangles. A clipped brass inventory tag still hangs beneath the collar. You recognise the way another Bastion issues clothing to its people.",
+            "after": "Her coat has been patched with identical, regulation-sized rectangles. A clipped brass inventory tag still hangs beneath the collar. Those details suggest clothing issued by another Bastion."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "Los remiendos del abrigo son rectángulos idénticos, de tamaño reglamentario. Bajo el cuello aún cuelga un trozo de etiqueta de inventario de latón. Reconoces la forma en que otro Bastión equipa a sus habitantes.",
+            "after": "Los remiendos del abrigo son rectángulos idénticos, de tamaño reglamentario. Bajo el cuello aún cuelga un trozo de etiqueta de inventario de latón. Esos detalles hacen pensar en ropa entregada por otro Bastión."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "A kabát foltjai egyforma, előírt méretű téglalapok. A gallér alatt még ott lóg egy levágott réz leltári címke. Felismered, hogyan ruházzák fel egy másik Bástya lakóit.",
+            "after": "A kabát foltjai egyforma, előírt méretű téglalapok. A gallér alatt még ott lóg egy levágott réz leltári címke. Ezek alapján valószínűleg egy másik Bástyában osztották ki a ruhát."
+          }
+        },
+        "barracks.daily.gateSister.origin.clue.underclass": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Le tissu vient d'une colonie. Mais il a été retourné, retaillé, puis rapiécé tant de fois qu'on cherche la coupe d'origine. Vous avez déjà vu cette façon de tirer jusqu'au dernier morceau d'une étoffe dans les quartiers pauvres surpeuplés.",
+            "after": "Le tissu vient d'une colonie. Mais il a été retourné, retaillé, puis rapiécé tant de fois qu'on cherche la coupe d'origine. Ce rapiéçage, où chaque chute sert encore, évoque les quartiers pauvres surpeuplés."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "The cloth comes from a settlement. But it has been turned, recut and patched so often that the original garment is hard to make out. You have seen this way of using every last scrap in the crowded poor quarters.",
+            "after": "The cloth comes from a settlement. But it has been turned, recut and patched so often that the original garment is hard to make out. This patchwork, using every last scrap, suggests the crowded poor quarters."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "La tela procede de una colonia. Pero la han vuelto del revés, recortado y remendado tantas veces que cuesta reconocer la prenda original. Ya has visto esa forma de aprovechar hasta el último retal en los barrios pobres abarrotados.",
+            "after": "La tela procede de una colonia. Pero la han vuelto del revés, recortado y remendado tantas veces que cuesta reconocer la prenda original. Ese remiendo que aprovecha hasta el último retal recuerda a los barrios pobres abarrotados."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "Az anyag egy településről származik. De annyiszor fordították ki, szabták át és foltozták meg, hogy az eredeti ruhát alig lehet felismerni. Láttad már, hogyan használnak fel minden utolsó darab szövetet a zsúfolt szegénynegyedekben.",
+            "after": "Az anyag egy településről származik. De annyiszor fordították ki, szabták át és foltozták meg, hogy az eredeti ruhát alig lehet felismerni. Ez a minden maradékot felhasználó foltozás a zsúfolt szegénynegyedekre utal."
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "sequence": 7,
+  "id": "arc_small_debt_shark",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "arc.smallDebt.shark.lead",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.shark.result.convince_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.shark.result.convince_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.shark.result.paid",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.shark.result.fight_win",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.shark.result.fight_loss",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.smallDebt.shark.result.fled",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 6,
+  "localized_changes": 24,
+  "notes": "7 blocs relus ; ouverture conservée, 6 résultats repris. Le résultat fight_win reste valable pour win/mercy/overkill et n'impose donc plus une réplique à l'adversaire. Anomalie préexistante signalée au responsable : result.paid contient {borrower} mais l'appel SA.finish ne transmet que name/paid/owed. Le placeholder est conservé ici, sans modification du code. Toutes les sommes et dettes sont maintenues.",
+  "entries": {
+    "arc.smallDebt.shark.result.convince_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Pas de signature, pas de témoin, pas d'accord : vous tenez bon. {name} finit par s'écarter. « Très bien. Je vais revoir ma source. » Il restera à demander à {borrower} pourquoi votre nom circulait.",
+        "after": "Vous demandez à voir votre signature. Puis un témoin. À chaque question, {name} revient au même nom. « Ce que {borrower} t'a raconté, c'est pas mon accord. » Vous le répétez jusqu'à ce que le carnet se referme. « Bon. Je vais vérifier ça. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "No signature, no witness, no agreement: you hold your ground. {name} finally steps aside. \"Fine. I'll have another word with my source.\" You still need to ask {borrower} why your name was being used.",
+        "after": "You ask to see your signature. Then ask for a witness. At every question, {name} comes back to the same name. \"Whatever {borrower} told you, I never agreed to this.\" You repeat it until the notebook closes. \"All right. I'll check.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Sin firma, sin testigo, sin acuerdo: no cedes. {name} acaba apartándose. «Bien. Volveré a hablar con mi fuente.» Queda preguntarle a {borrower} por qué usó tu nombre.",
+        "after": "Pides que te enseñe tu firma. Luego, un testigo. A cada pregunta, {name} vuelve al mismo nombre. «Lo que te haya contado {borrower} no significa que yo aceptara.» Lo repites hasta que se cierra la libreta. «Bueno. Lo comprobaré.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Nincs aláírás, tanú, megállapodás: nem engedsz. {name} végül félreáll. „Jó. Még beszélek azzal, aki ezt mondta.” {borrower} még magyarázattal tartozik, miért használta a nevedet.",
+        "after": "Előbb az aláírásodat kéred, aztán egy tanút. Minden kérdésnél ugyanazt a nevet ismétli {name}. „Bármit mondott neked {borrower}, én ebbe nem egyeztem bele.” Addig ismétled, míg becsukódik a notesz. „Jó. Utánanézek.”"
+      }
+    },
+    "arc.smallDebt.shark.result.convince_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} écoute vos protestations comme on écoute la pluie. « C'est ça. » Des mains fouillent déjà vos poches. Vous perdez {paid} jeton(s) maintenant et en devez encore {owed}.",
+        "after": "Vous expliquez encore quand {name} tend déjà la main. « Oui, oui. Les jetons. » Vos objections n'arrêtent pas la fouille. On vous prend {paid} jeton(s) ; {owed} restent inscrits à votre nom."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} listens to your protests the way you'd listen to rain. \"Sure.\" Hands are already going through your pockets. You lose {paid} token(s) now and still owe {owed}.",
+        "after": "You are still explaining when {name} holds out a hand. \"Yes, yes. The tokens.\" Your objections do not stop the search. They take {paid} token(s); {owed} remain against your name."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} escucha tus protestas como quien oye llover. «Ya, ya.» Unas manos te registran ya los bolsillos. Pierdes {paid} ficha(s) ahora y aún debes {owed}.",
+        "after": "Aún estás explicándote cuando {name} tiende la mano. «Sí, sí. Las fichas.» Tus protestas no impiden el registro. Te quitan {paid} ficha(s); quedan {owed} apuntadas a tu nombre."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} úgy hallgatja a tiltakozásodat, ahogy az esőt szokás. „Persze.” Kezek kutatnak már a zsebeidben. Most {paid} zsetont veszítesz, és még {owed} marad.",
+        "after": "Még magyarázol, amikor {name} már a kezét nyújtja. „Igen, igen. A zsetonokat.” Hiába tiltakozol, átkutatják a zsebeidet. Elvesznek {paid} zsetont; {owed} továbbra is a neved mellett marad."
+      }
+    },
+    "arc.smallDebt.shark.result.paid": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous payez pour une garantie que vous n'avez jamais donnée. {paid} jeton(s) disparaissent immédiatement ; {owed} restent dus si vous ne pouviez pas couvrir les huit. Le problème de {borrower} est désormais aussi le vôtre.",
+        "after": "« Va plutôt les demander à {borrower}. » Vous protestez, mais vous finissez par payer. On encaisse {paid} jeton(s) et on note {owed} encore dus sur les huit. Le carnet se referme avant que vous ayez autre chose à ajouter."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You pay for a guarantee you never made. {paid} token(s) disappear immediately; {owed} remain owed if you could not cover all eight. Whatever problem {borrower} had is now also yours.",
+        "after": "\"Ask {borrower} for it.\" You protest, but pay in the end. They collect {paid} token(s) and note down {owed} still owed out of the eight. The notebook closes before you can add anything else."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Pagas por una garantía que nunca diste. {paid} ficha(s) desaparecen de inmediato; {owed} siguen pendientes si no podías cubrir las ocho. El problema de {borrower} ahora también es tuyo.",
+        "after": "«Ve a pedírselas a {borrower}.» Protestas, pero acabas pagando. Cobran {paid} ficha(s) y apuntan {owed} pendientes de las ocho. La libreta se cierra antes de que puedas añadir nada."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Olyan kezességért fizetsz, amit sosem vállaltál. {paid} zseton azonnal eltűnik; ha nem tudtad a teljes nyolcat fizetni, {owed} marad. {borrower} problémája most már a tiéd is.",
+        "after": "„Inkább attól kérd, aki tartozik: {borrower}.” Tiltakozol, de végül fizetsz. Elvesznek {paid} zsetont, és felírják, hogy a nyolcból még {owed} hiányzik. A notesz becsukódik, mielőtt bármi mást mondhatnál."
+      }
+    },
+    "arc.smallDebt.shark.result.fight_win": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} recule en se tenant les côtes. « Ça va. Pour aujourd'hui, ça va. » Une fausse garantie ne vaut pas qu'on y laisse des dents.",
+        "after": "Vous reprenez votre souffle, puis vous éloignez. Derrière vous, {name} ne vous barre plus la route. Personne ne réclame les huit jetons."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} backs off, clutching their ribs. \"Fine. For today, fine.\" A fake guarantee isn't worth losing teeth over.",
+        "after": "You catch your breath, then move away. Behind you, {name} no longer blocks your path. Nobody asks for the eight tokens."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} retrocede sujetándose las costillas. «Vale. Por hoy, vale.» Una garantía falsa no vale unos cuantos dientes.",
+        "after": "Recuperas el aliento y te alejas. A tu espalda, {name} ya no te corta el paso. Nadie reclama las ocho fichas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{name} az oldalát fogva hátrál. „Jól van. Mára jól van.” Egy hamis kezességért nem éri meg fogakat hagyni.",
+        "after": "Kifújod magad, aztán továbbindulsz. Mögötted marad {name}, már nem állja el az utadat. Senki sem követeli a nyolc zsetont."
+      }
+    },
+    "arc.smallDebt.shark.result.fight_loss": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous finissez à terre, et l'usurier se sert quand même. Vous perdez {paid} jeton(s) et en devez encore {owed}.",
+        "after": "Vous reprenez à peine votre souffle qu'une main se tend vers vos poches. « Maintenant, les jetons. » On vous prend {paid} jeton(s) ; {owed} restent à payer."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You end up on the ground, and the usurer takes their cut anyway. You lose {paid} token(s) and still owe {owed}.",
+        "after": "You are barely catching your breath when a hand reaches for your pockets. \"Now, the tokens.\" They take {paid} token(s); {owed} remain owed."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Acabas en el suelo, y el usurero cobra de todos modos. Pierdes {paid} ficha(s) y aún debes {owed}.",
+        "after": "Apenas recuperas el aliento cuando una mano se acerca a tus bolsillos. «Ahora, las fichas.» Te quitan {paid} ficha(s); quedan {owed} por pagar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "A földön végzed, az uzsorás pedig így is elveszi, ami szerinte jár neki. {paid} zsetont elveszítesz, és még {owed} marad.",
+        "after": "Még a levegőt kapkodod, amikor egy kéz nyúl a zsebed felé. „Most a zsetonokat.” Elvesznek {paid} zsetont; {owed} még hátravan."
+      }
+    },
+    "arc.smallDebt.shark.result.fled": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous leur échappez, mais la fuite a son prix. Ensuite, les hommes de {name} se rattrapent : menaces, saisies, nouvelle dette. Au bout du compte, votre fuite vous coûte {total} jetons : {paid} perdus tout de suite, {owed} encore dus.",
+        "after": "Vous semez {name} dans les ruelles. Ses gens vous retrouvent ensuite, avec un nouveau chiffre dans le carnet. « T'as fait courir tout le monde. Ça se paie. » La somme passe à {total} jetons : {paid} sont pris, {owed} restent dus."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You get away, but running has its price. Afterwards, {name}'s people make up for it: threats, seizures, a fresh debt. All told, your escape costs you {total} tokens: {paid} gone straight away, {owed} still owed.",
+        "after": "You lose {name} in the alleys. Their people find you later, with a new figure in the notebook. \"You made everyone run after you. That costs.\" The amount is now {total} tokens: {paid} taken, {owed} still owed."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Te escapas, pero la huida tiene su precio. Después, la gente de {name} se cobra a su manera: amenazas, embargos, una deuda nueva. Al final, la huida te cuesta {total} fichas: {paid} perdidas de inmediato y {owed} todavía pendientes.",
+        "after": "Logras perder a {name} entre los callejones. Su gente te encuentra después, con una cifra nueva en la libreta. «Nos has hecho correr detrás de ti. Eso se paga.» La cantidad sube a {total} fichas: se llevan {paid} y quedan {owed} pendientes."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Elmenekülsz, de a futásnak ára van. Utána {name} emberei bepótolják: fenyegetés, lefoglalás, új adósság. Végül a szökés összesen {total} zsetonodba kerül: {paid} azonnal odavan, {owed} még hátravan.",
+        "after": "A sikátorokban sikerül leráznod az üldöződet. Később azonban {name} emberei rád találnak, és a noteszben már más összeg áll. „Mindenkit megfuttattál. Ezt megfizeted.” Most már {total} zsetont követelnek: {paid} zsetont elvesznek, {owed} még hátravan."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "Le résultat non gagnant comprend aussi le match nul : collecte décrite sans imposer le joueur au sol.",
+      "entries": {
+        "arc.smallDebt.shark.result.fight_loss": {
+          "fr": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "À terre, vous essayez de protéger vos poches. « Ça suffit. » On écarte votre main et on se sert : {paid} jeton(s) pris, {owed} encore à payer.",
+            "after": "Vous reprenez à peine votre souffle qu'une main se tend vers vos poches. « Maintenant, les jetons. » On vous prend {paid} jeton(s) ; {owed} restent à payer."
+          },
+          "en": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "On the ground, you try to cover your pockets. \"Enough.\" Your hand is pushed aside and the collection begins: {paid} token(s) taken, {owed} still to pay.",
+            "after": "You are barely catching your breath when a hand reaches for your pockets. \"Now, the tokens.\" They take {paid} token(s); {owed} remain owed."
+          },
+          "es": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "En el suelo, intentas cubrirte los bolsillos. «Ya basta.» Te apartan la mano y cobran: {paid} ficha(s) retiradas, {owed} todavía por pagar.",
+            "after": "Apenas recuperas el aliento cuando una mano se acerca a tus bolsillos. «Ahora, las fichas.» Te quitan {paid} ficha(s); quedan {owed} por pagar."
+          },
+          "hu": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "A földön fekve a zsebeidet próbálod védeni. „Elég.” Félretolják a kezed, és elveszik a pénzt: {paid} zsetont visznek el, {owed} még hátravan.",
+            "after": "Még a levegőt kapkodod, amikor egy kéz nyúl a zsebed felé. „Most a zsetonokat.” Elvesznek {paid} zsetont; {owed} még hátravan."
+          }
+        }
+      }
+    }
+  ]
+}

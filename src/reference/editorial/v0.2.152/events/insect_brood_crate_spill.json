@@ -1,0 +1,185 @@
+{
+  "sequence": 37,
+  "id": "insect_brood_crate_spill",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "insect.context.spill.result.hand",
+      "files": [
+        "javascript/47-insect-works/00-insect-works-texts-en.js",
+        "javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "javascript/47-insect-works/02-insect-works-texts-es.js",
+        "javascript/47-insect-works/03-insect-works-texts-hu.js"
+      ]
+    },
+    {
+      "key": "insect.context.spill.result.handInjury",
+      "files": [
+        "javascript/47-insect-works/00-insect-works-texts-en.js",
+        "javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "javascript/47-insect-works/02-insect-works-texts-es.js",
+        "javascript/47-insect-works/03-insect-works-texts-hu.js"
+      ]
+    },
+    {
+      "key": "insect.context.spill.result.ignore",
+      "files": [
+        "javascript/47-insect-works/00-insect-works-texts-en.js",
+        "javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "javascript/47-insect-works/02-insect-works-texts-es.js",
+        "javascript/47-insect-works/03-insect-works-texts-hu.js"
+      ]
+    },
+    {
+      "key": "insect.context.spill.result.shovel",
+      "files": [
+        "javascript/47-insect-works/00-insect-works-texts-en.js",
+        "javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "javascript/47-insect-works/02-insect-works-texts-es.js",
+        "javascript/47-insect-works/03-insect-works-texts-hu.js"
+      ]
+    },
+    {
+      "key": "insect.context.spill.shovelHint",
+      "files": [
+        "javascript/47-insect-works/00-insect-works-texts-en.js",
+        "javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "javascript/47-insect-works/02-insect-works-texts-es.js",
+        "javascript/47-insect-works/03-insect-works-texts-hu.js"
+      ]
+    },
+    {
+      "key": "insect.context.spill.text.1",
+      "files": [
+        "javascript/47-insect-works/00-insect-works-texts-en.js",
+        "javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "javascript/47-insect-works/02-insect-works-texts-es.js",
+        "javascript/47-insect-works/03-insect-works-texts-hu.js"
+      ]
+    },
+    {
+      "key": "insect.context.spill.text.2",
+      "files": [
+        "javascript/47-insect-works/00-insect-works-texts-en.js",
+        "javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "javascript/47-insect-works/02-insect-works-texts-es.js",
+        "javascript/47-insect-works/03-insect-works-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 20,
+  "notes": "Sept clés relues dans les quatre langues. Ouverture concrète et départ conservés ; réactions de travail et consignes remplacent les jugements sur la bonté du joueur. L’indice de la pelle ne lui invente plus un passé de survie ou de fréquentation. La crainte d’infestation reste une parole. Les aides gardent leurs deux méthodes, temps et relations distincts ; blessure laissée au placeholder sans anatomie ou type imposé. Aucun paiement, gain, personnage persistant ou délai ajouté.",
+  "entries": {
+    "insect.context.spill.result.hand": {
+      "fr": {
+        "file": "src/javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "before": "Vous attrapez une boîte vide et ramassez les insectes et les larves à pleines poignées. C'est lent, et répugnant. {carrier} relève la tête et vous regarde ; les autres éleveurs aussi. Vous auriez pu passer votre chemin, et tout le monde le sait.",
+        "after": "Vous attrapez une boîte vide et ramassez les insectes et les larves à pleines poignées. C’est lent ; quelque chose remue sans arrêt contre vos paumes. {carrier} relève la tête. « Merci. Sous la caisse aussi, regarde. » Une autre boîte glisse vers vous."
+      },
+      "en": {
+        "file": "src/javascript/47-insect-works/00-insect-works-texts-en.js",
+        "before": "You grab an empty box and scoop up insects and larvae by the handful. It's slow, and revolting. {carrier} looks up at you; so do the other keepers. You could have walked on, and everyone knows it.",
+        "after": "You grab an empty box and scoop up insects and larvae by the handful. It is slow work; something keeps wriggling against your palms. {carrier} looks up. “Thanks. Under the crate too, look.” Another box slides toward you."
+      },
+      "es": {
+        "file": "src/javascript/47-insect-works/02-insect-works-texts-es.js",
+        "before": "Agarras una caja vacía y recoges insectos y larvas a puñados. Es lento, y repugnante. {carrier} levanta la cabeza y te mira; los demás cuidadores también. Podías haber seguido tu camino, y todos lo saben.",
+        "after": "Agarras una caja vacía y recoges insectos y larvas a puñados. Avanzas despacio; algo no deja de retorcerse contra tus palmas. {carrier} levanta la cabeza. «Gracias. Mira, debajo de la caja también.» Te acercan otra caja."
+      },
+      "hu": {
+        "file": "src/javascript/47-insect-works/03-insect-works-texts-hu.js",
+        "before": "Felkapsz egy üres dobozt, és marokszám szeded bele a rovarokat meg a lárvákat. Lassú és undorító munka. {carrier} felnéz rád, és a többi gondozó is. Továbbmehettél volna, és ezt mindenki tudja.",
+        "after": "Felkapsz egy üres dobozt, és marokszám szeded bele a rovarokat meg a lárvákat. Lassan haladsz; valami folyton ficánkol a tenyeredben. {carrier} felnéz. „Köszönöm. Nézd, a láda alatt is vannak.” Újabb dobozt csúsztatnak eléd."
+      }
+    },
+    "insect.context.spill.result.handInjury": {
+      "fr": {
+        "file": "src/javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "before": "Vous restez à genoux près de {carrier}, dans le couvain, jusqu'à ce que les rigoles les plus proches soient dégagées. Les éleveurs l'ont vu. Mais la masse grouillante vous est remontée sous les manches et autour des mains, et elle a laissé sa marque : {injury}.",
+        "after": "Vous restez à genoux près de {carrier}, dans le couvain, jusqu’à ce que les rigoles les plus proches soient dégagées. Les boîtes se remplissent, les insectes remontent sous vos manches. Vous finissez de ramasser malgré la douleur : {injury}."
+      },
+      "en": {
+        "file": "src/javascript/47-insect-works/00-insect-works-texts-en.js",
+        "before": "You stay on your knees beside {carrier}, in the middle of the brood, until the nearest drains are clear. The keepers saw it. But the crawling mass got up your sleeves and around your hands, and it left its mark: {injury}.",
+        "after": "You stay on your knees beside {carrier}, among the brood, until the nearest drains are clear. The boxes fill up; insects crawl up your sleeves. You finish gathering them despite the pain: {injury}."
+      },
+      "es": {
+        "file": "src/javascript/47-insect-works/02-insect-works-texts-es.js",
+        "before": "Te quedas de rodillas junto a {carrier}, en medio de la cría, hasta despejar los desagües más cercanos. Los cuidadores lo han visto. Pero la masa se te ha metido por las mangas y entre las manos, y ha dejado su marca: {injury}.",
+        "after": "Sigues de rodillas junto a {carrier}, entre las crías, hasta despejar los desagües más cercanos. Las cajas se llenan y los insectos te suben por las mangas. Terminas de recogerlos pese al dolor: {injury}."
+      },
+      "hu": {
+        "file": "src/javascript/47-insect-works/03-insect-works-texts-hu.js",
+        "before": "{carrier} mellett térdelsz az ivadék közepén, amíg a legközelebbi lefolyók szabaddá nem válnak. A gondozók látták. A nyüzsgő tömeg viszont bemászott a ruhaujjadba és a kezed köré, és nyomot hagyott: {injury}.",
+        "after": "{carrier} mellett térdelsz a rovarok és lárvák között, amíg a legközelebbi lefolyók szabaddá nem válnak. Telnek a dobozok, a rovarok a ruhaujjadba másznak. A fájdalom ellenére befejezed a gyűjtést: {injury}."
+      }
+    },
+    "insect.context.spill.result.shovel": {
+      "fr": {
+        "file": "src/javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "before": "Au lieu de courir après chaque insecte, vous empoignez une large pelle à nourriture et vous servez des murs, des caisses et de vos bottes pour rabattre le couvain en tas. {carrier} comprend tout de suite, et les autres font pareil. La fuite s'arrête avant les rigoles. Plus tard, un éleveur que vous ne connaissez pas vient vous demander votre nom.",
+        "after": "Vous empoignez la large pelle à nourriture et rabattez le couvain en tas, en vous aidant des murs, des caisses et de vos bottes. {carrier} comprend et reprend votre geste. « Comme ça ! Avant les rigoles ! » Les autres suivent. Les derniers insectes glissent dans une caisse ; on vous fait de la place pour passer."
+      },
+      "en": {
+        "file": "src/javascript/47-insect-works/00-insect-works-texts-en.js",
+        "before": "Instead of chasing every insect, you grab a broad feed shovel and use the walls, the crates and your boots to herd the brood into heaps. {carrier} catches on at once, and the others follow suit. The spill stops short of the drains. Later, a keeper you don't know comes over to ask your name.",
+        "after": "You grab the broad feed shovel and herd the brood into heaps, using the walls, crates and your boots. {carrier} catches on and copies your movement. “Like that! Before they reach the drains!” The others follow. The last insects slide into a crate, and the keepers make room for you to pass."
+      },
+      "es": {
+        "file": "src/javascript/47-insect-works/02-insect-works-texts-es.js",
+        "before": "En vez de perseguir cada insecto, agarras una pala ancha de pienso y usas las paredes, las cajas y tus botas para arrinconar la cría en montones. {carrier} lo entiende enseguida y los demás te imitan. La fuga se detiene antes de los desagües. Más tarde, un cuidador al que no conoces se acerca a preguntarte cómo te llamas.",
+        "after": "Agarras la pala ancha de pienso y reúnes las crías en montones, ayudándote de las paredes, las cajas y las botas. {carrier} lo entiende y repite tu gesto. «¡Así! ¡Antes de que lleguen a los desagües!» Los demás te imitan. Los últimos insectos caen en una caja y te hacen sitio para pasar."
+      },
+      "hu": {
+        "file": "src/javascript/47-insect-works/03-insect-works-texts-hu.js",
+        "before": "Ahelyett, hogy egyenként kergetnéd a rovarokat, felkapsz egy széles takarmánylapátot, és a falak, a ládák meg a csizmád segítségével kupacokba tereled az ivadékot. {carrier} azonnal megérti, a többiek pedig utánoznak. A szökés megáll a lefolyók előtt. Később egy gondozó, akit nem ismersz, odajön, és megkérdezi a nevedet.",
+        "after": "Megragadod a széles takarmánylapátot, és a falak, a ládák meg a csizmád segítségével kupacokba tereled a rovarokat és lárvákat. {carrier} megérti, és utánozza a mozdulatodat. „Így! Mielőtt elérik a lefolyókat!” A többiek is követik. Az utolsó rovarok becsúsznak egy ládába, a gondozók pedig helyet adnak, hogy továbbmehess."
+      }
+    },
+    "insect.context.spill.shovelHint": {
+      "fr": {
+        "file": "src/javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "before": "Vous avez assez fréquenté l'endroit, ou assez survécu ailleurs, pour connaître la méthode la plus sûre : on ne court pas après les insectes un par un. On les rabat à la pelle, en tas, avant qu'ils trouvent les rigoles.",
+        "after": "Une large pelle à nourriture est à portée de main. Vous pourriez rabattre le couvain en tas avant qu’il n’atteigne les rigoles. Ce serait plus sûr que de courir après chaque insecte."
+      },
+      "en": {
+        "file": "src/javascript/47-insect-works/00-insect-works-texts-en.js",
+        "before": "You know how this goes, from hanging around here or from surviving elsewhere: you don't chase them one at a time. You herd them with a shovel, into heaps, before they find the drains.",
+        "after": "A broad feed shovel is within reach. You could herd the brood into heaps before it reaches the drains. That would be safer than chasing each insect."
+      },
+      "es": {
+        "file": "src/javascript/47-insect-works/02-insect-works-texts-es.js",
+        "before": "Sabes cómo va esto, de tanto rondar por aquí o de haber sobrevivido en otros sitios: no se los persigue uno por uno. Se los arrincona con una pala, en montones, antes de que encuentren los desagües.",
+        "after": "Hay una pala ancha de pienso al alcance de la mano. Podrías reunir las crías en montones antes de que lleguen a los desagües. Sería más seguro que perseguir cada insecto."
+      },
+      "hu": {
+        "file": "src/javascript/47-insect-works/03-insect-works-texts-hu.js",
+        "before": "Tudod, hogy megy ez, akár mert sokat jártál itt, akár mert máshol tanultál túlélni: nem egyenként kell őket kergetni. Lapáttal kell kupacba terelni őket, mielőtt megtalálják a lefolyókat.",
+        "after": "Karnyújtásnyira van egy széles takarmánylapát. Kupacokba terelhetnéd vele a rovarokat és lárvákat, mielőtt elérik a lefolyókat. Biztonságosabb lenne, mint egyenként kergetni őket."
+      }
+    },
+    "insect.context.spill.text.2": {
+      "fr": {
+        "file": "src/javascript/47-insect-works/01-insect-works-texts-fr.js",
+        "before": "« C'est pas la caisse, le problème ! » crie quelqu'un. « Les rigoles ! » Tout le monde le sait : si le couvain atteint les conduites et les fentes des murs, on retrouvera des insectes dans tout le Bastion pendant des jours.",
+        "after": "« C’est pas la caisse, le problème ! » crie quelqu’un. « Les rigoles ! S’ils passent dans les conduites, on va en retrouver partout pendant des jours ! » Des bottes raclent les planches pour barrer le passage aux premiers insectes."
+      },
+      "en": {
+        "file": "src/javascript/47-insect-works/00-insect-works-texts-en.js",
+        "before": "‘Forget the crate!’ someone shouts. ‘The drains!’ Everyone knows it: if the brood gets into the pipes and the cracks in the walls, there'll be insects all over the Bastion for days.",
+        "after": "“Forget the crate!” someone shouts. “The drains! If they get into the pipes, we’ll be finding them everywhere for days!” Boots scrape across the boards to block the first insects."
+      },
+      "es": {
+        "file": "src/javascript/47-insect-works/02-insect-works-texts-es.js",
+        "before": "‘¡La caja da igual!’, grita alguien. ‘¡Los desagües!’ Todos lo saben: si la cría llega a los conductos y a las grietas de las paredes, habrá insectos por todo el Bastión durante días.",
+        "after": "«¡La caja da igual!», grita alguien. «¡Los desagües! ¡Si entran en las tuberías, vamos a encontrarlos por todas partes durante días!» Unas botas raspan las tablas para cortar el paso a los primeros insectos."
+      },
+      "hu": {
+        "file": "src/javascript/47-insect-works/03-insect-works-texts-hu.js",
+        "before": "„Hagyjátok a ládát!” – kiabálja valaki. „A lefolyók!” Mindenki tudja: ha az ivadék bejut a csövekbe és a falrésekbe, napokig rovarok lesznek az egész Bástyában.",
+        "after": "„Hagyjátok a ládát!” – kiabálja valaki. „A lefolyók! Ha bejutnak a csövekbe, napokig mindenütt ezeket fogjuk találni!” Csizmák csúsznak végig a deszkákon, elállva az első rovarok útját."
+      }
+    }
+  }
+}

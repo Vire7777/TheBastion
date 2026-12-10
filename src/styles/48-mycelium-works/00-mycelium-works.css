@@ -1,0 +1,24 @@
+/* =========================================================
+   SOUPIR: THE BASTION - MYCELIUM WORKS
+   ========================================================= */
+
+.mycelium-works-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.mycelium-small-jobs-modal .central-notice-card {
+    border-left: 3px solid rgba(132, 150, 117, 0.65);
+}
+
+.mycelium-incident-modal .central-modal-lead,
+.mycelium-illegal-modal .central-modal-lead {
+    padding: 0.8rem;
+    background: rgba(76, 91, 66, 0.14);
+    border-left: 3px solid rgba(104, 125, 91, 0.78);
+}
+
+@media screen and (max-width: 760px) {
+    .mycelium-works-summary {
+        grid-template-columns: 1fr;
+    }
+}

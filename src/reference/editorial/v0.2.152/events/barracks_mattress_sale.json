@@ -1,0 +1,184 @@
+{
+  "sequence": 14,
+  "id": "barracks_mattress_sale",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "barracks.daily.mattress.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.mattress.result.buy_good",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.mattress.result.buy_usable",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.mattress.result.buy_infested",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.mattress.result.inspect_good",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.mattress.result.inspect_usable",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.mattress.result.inspect_infested",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.mattress.result.inspect_unclear",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.mattress.result.leave",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 16,
+  "notes": "9 blocs relus ; ouverture, inspections réussies et départ conservés. Les trois achats décrivent le couchage et les parasites plutôt qu'un bilan abstrait ; l'inspection infructueuse reste indécise sans personnifier le matelas. Anomalie préexistante transmise au responsable : lead contient {price}, absent des arguments setup.t alors qu'instance.price existe. Aucun calcul de literie changé.",
+  "entries": {
+    "barracks.daily.mattress.result.buy_good": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Sous les taches, le matelas est étonnamment sain. Une fois nettoyé et installé chez vous, votre couchage y gagne nettement.",
+        "after": "Une fois la crasse retirée, le rembourrage reprend du volume. Vous installez le matelas chez vous et vous asseyez dessus pour essayer. Le poids se répartit sans que les planches vous rentrent dans les cuisses. Les taches peuvent bien rester."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Under the stains, the mattress is surprisingly sound. Once it's cleaned and set up at home, your bed is noticeably better for it.",
+        "after": "Once the grime is removed, the stuffing fluffs up again. You set the mattress up at home and sit on it to try it out. Your weight spreads without boards digging into your thighs. The stains can stay."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Bajo las manchas, el colchón está sorprendentemente sano. Una vez limpio e instalado en casa, tu cama sale ganando con creces.",
+        "after": "Al quitar la mugre, el relleno recupera volumen. Instalas el colchón en casa y te sientas para probarlo. El peso se reparte sin que las tablas se te claven en los muslos. Las manchas pueden quedarse."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A foltok alatt a matrac meglepően ép. Miután kitisztítod és otthon a helyére teszed, a fekhelyed érezhetően jobb lesz.",
+        "after": "A kosz eltávolítása után a tömés újra fellazul. Otthon a helyére teszed a matracot, és próbaképpen ráülsz. Eloszlik rajta a súlyod, a deszkák nem nyomják a combodat. A foltok maradhatnak."
+      }
+    },
+    "barracks.daily.mattress.result.buy_usable": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Il n'est pas bon, mais il lui reste de la vie. Quelques reprises, du rembourrage et un long nettoyage améliorent l'état de votre couche.",
+        "after": "Vous reprenez les coutures et redistribuez ce qui reste de rembourrage. Le matelas garde un creux au milieu, mais la toile tient et vous pouvez en renforcer votre couchage. Il faudra en prendre soin."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "It is not good, but it has life left in it. Patches, stuffing and a long cleaning improve the condition of your sleeping place.",
+        "after": "You mend the seams and spread out what is left of the stuffing. The mattress keeps a hollow in the middle, but the fabric holds and you can use it to reinforce your bedding. It will need looking after."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "No es bueno, pero aún tiene vida. Parches, relleno y una limpieza larga mejoran el estado de tu lugar de descanso.",
+        "after": "Repasas las costuras y repartes el relleno que queda. El colchón conserva un hueco en el centro, pero la tela aguanta y sirve para reforzar tu cama. Habrá que cuidarlo."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Nem jó, de még használható. Foltozással, töméssel és hosszú tisztítással jobb lesz tőle az alvóhelyed.",
+        "after": "Megvarrod a szétnyílt részeket, és elosztod a megmaradt tömést. A matrac közepe továbbra is besüpped, de a vászon tart; meg tudod erősíteni vele a fekhelyedet. Vigyázni kell majd rá."
+      }
+    },
+    "barracks.daily.mattress.result.buy_infested": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Le premier point qui bouge n'apparaît qu'une fois le matelas chez vous. Il grouille de minuscules parasites, et votre literie se porte moins bien depuis leur rencontre.",
+        "after": "Le premier point pâle bouge quand vous posez le matelas sur votre couche. Vous soulevez la couture : il y en a d'autres, beaucoup d'autres. L'un a déjà gagné votre literie. Vous remettez le matelas debout, trop tard."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The first moving speck appears only after you have brought it home. The mattress is alive with tiny parasites and your bedding is worse off for meeting it.",
+        "after": "The first pale speck moves when you lay the mattress on your bed. You lift the seam: there are others, many others. One has already reached your bedding. You stand the mattress up again, too late."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "El primer punto que se mueve solo aparece cuando ya lo has llevado a casa. El colchón está lleno de pequeños parásitos y tu cama sale perdiendo del encuentro.",
+        "after": "El primer punto pálido se mueve cuando dejas el colchón sobre la cama. Levantas la costura: hay más, muchos más. Uno ya ha pasado a tu ropa de cama. Vuelves a poner el colchón de pie, demasiado tarde."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Az első mozgó pötty csak otthon tűnik fel. A matrac tele van apró élősködőkkel, és az ágyneműd rosszabbul jár a találkozással.",
+        "after": "Az első halvány pötty akkor mozdul meg, amikor a matracot a fekhelyedre teszed. Felemeled a varrást: több is van, jóval több. Az egyik már az ágyneműdre mászott. Felállítod a matracot, de elkéstél."
+      }
+    },
+    "barracks.daily.mattress.result.inspect_unclear": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous le pressez, le sentez, le retournez. C'est incontestablement un matelas. Pour le reste, son histoire préfère rester privée.",
+        "after": "Vous pressez le rembourrage, retournez le matelas et approchez le nez d'une couture. Ça sent le vieux tissu. Impossible de savoir si l'intérieur vaut mieux que la surface ; vous le reposez sans pouvoir conclure."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You squeeze, smell and turn it. It is definitely a mattress. Beyond that, its history remains private.",
+        "after": "You press the stuffing, turn the mattress over and sniff along a seam. It smells of old cloth. You cannot tell whether the inside is any better than the surface; you set it down, still unsure."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Lo aprietas, lo hueles y le das la vuelta. Es, sin duda, un colchón. Más allá de eso, su historia prefiere seguir siendo privada.",
+        "after": "Aprietas el relleno, das la vuelta al colchón y acercas la nariz a una costura. Huele a tela vieja. No consigues saber si el interior está mejor que la superficie; lo dejas sin sacar nada en claro."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Megnyomod, megszagolod, megfordítod. Kétségtelenül matrac. A történetéről ennél többet nem árul el.",
+        "after": "Megnyomkodod a tömést, megfordítod a matracot, és megszagolsz egy varrást. Régi szövetszaga van. Nem tudod megállapítani, jobb-e belül, mint kívül; ugyanúgy bizonytalanul teszed le."
+      }
+    }
+  },
+  "display_fixes": [
+    "barracks-mattress-lead-price"
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "sequence": 51,
+  "id": "long_infirmary_debt",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.infirmaryDebt.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.infirmaryDebt.result.cover_cannot_pay",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.infirmaryDebt.result.covered_favor",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.infirmaryDebt.result.covered_recovered",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.infirmaryDebt.result.exposed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.infirmaryDebt.result.force_failed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.infirmaryDebt.result.lost_for_favor",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.infirmaryDebt.result.negotiation_failed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.infirmaryDebt.result.reported_immediately",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.infirmaryDebt.result.staff_silent",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.infirmaryDebt.truth.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 9,
+  "localized_changes": 28,
+  "notes": "Onze clés relues dans les quatre langues contre LSA.openInfirmaryDebt, openInfirmaryTruth, finishInfirmaryDebt et startFight. Les deux résultats de couverture réussie déjà naturels sont conservés ; faveur sans caisse conservée sauf HU maladroit. L’aveu est partagé entre caisse récupérée (paiement/combat/négociation) et non récupérée (enquête/négociation insuffisante) : il ne réclame plus un paiement ni une restitution encore à faire dans tous les cas. Le secret concerne un partenaire sans sexe imposé ; aucune sécurité future garantie pour ce partenaire. Le callback force_failed comprend tous les résultats autres que win, notamment draw/flee/mercy/overkill suivant startFight : aucune blessure, défaite physique ni survie de l’adversaire n’y est affirmée. Reprise et paiement partiel de LSA.take conservés ; aucun nouveau remboursement. Exposition et signalement ne promettent ni peine, licenciement, fermeture durable de la pharmacie ni expérience exceptionnelle du collègue. Échec d’enquête sans motif de complicité établi par le narrateur. Aucun changement de mécanique ni de durée.",
+  "entries": {
+    "long.infirmaryDebt.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "L'Infirmerie vous envoie récupérer une caisse de médicaments disparue. Vous la retrouvez derrière un comptoir de fortune, sous la main de {dealer}, qui revend tout ce qui se revend. « Volée ? On me l'a vendue. Un de chez vous. Allez donc lui demander pourquoi. » La caisse est là, à portée de bras. Reste à savoir pourquoi elle est ici, et comment la reprendre.",
+        "after": "L'Infirmerie vous envoie récupérer une caisse de médicaments disparue. Vous la retrouvez derrière un comptoir de fortune, sous la main de {dealer}, qui revend tout ce qui se revend. « Volée ? On me l'a vendue. Quelqu'un de chez vous. Allez donc lui demander pourquoi. » La caisse est là, à portée de bras. Reste à savoir pourquoi elle est ici, et comment la reprendre."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "The Infirmary sends you to recover a missing crate of medicine. You find it behind a makeshift counter, under the hand of {dealer}, who deals in anything that sells. \"Stolen? Someone sold it to me. One of your lot. Go and ask them why.\" The crate is right there, within arm's reach. You still need to find out why it ended up here, and how to get it back.",
+        "after": "The Infirmary sends you to recover a missing crate of medicine. You find it behind a makeshift counter, under the hand of {dealer}, who deals in anything that sells. \"Stolen? Someone sold it to me. One of your lot. Go and ask them why.\" The crate is right there, within arm's reach. You still need to find out why it ended up here, and how to get it back."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "La Enfermería te envía a recuperar una caja de medicamentos desaparecida. La encuentras tras un mostrador improvisado, bajo la mano de {dealer}, que trafica con todo lo que se vende. «¿Robada? Me la vendieron. Alguien de los vuestros. Id a preguntarle por qué.» La caja está ahí, al alcance de la mano. Falta saber por qué ha acabado aquí, y cómo recuperarla.",
+        "after": "La Enfermería te envía a recuperar una caja de medicamentos desaparecida. La encuentras tras un mostrador improvisado, bajo la mano de {dealer}, que trafica con todo lo que se vende. «¿Robada? Me la vendieron. Alguien de los vuestros. Id a preguntarle por qué.» La caja está ahí, al alcance de la mano. Falta saber por qué ha acabado aquí, y cómo recuperarla."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A Gyengélkedő egy eltűnt gyógyszeres ládát kerestet veled. Egy rögtönzött pult mögött találod meg; a kezét rajta tartja {dealer}, aki mindennel kereskedik, ami eladható. „Lopták? Nekem eladták. Valaki maguk közül. Tőle kérdezze, miért.” A láda ott van, karnyújtásnyira. Már csak azt kell kideríteni, hogyan került ide, és hogyan szerezd vissza.",
+        "after": "A Gyengélkedő egy eltűnt gyógyszeres ládát kerestet veled. Egy rögtönzött pult mögött találod meg; a kezét rajta tartja {dealer}, aki mindennel kereskedik, ami eladható. „Lopták? Nekem eladták. Valaki maguk közül. Tőle kérdezze, miért.” A láda ott van, karnyújtásnyira. Már csak azt kell kideríteni, hogyan került ide, és hogyan szerezd vissza."
+      }
+    },
+    "long.infirmaryDebt.truth.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{colleague} finit par arrêter de nier. « C'était ma dette. Mais c'est pas moi qu'ils allaient venir chercher. » Un regard vers la porte. « C'est mon partenaire qu'ils menaçaient. » Les médicaments ont payé sa tranquillité. Maintenant, {dealer} veut son argent avant de rendre la caisse, et les malades attendent.",
+        "after": "{colleague} finit par arrêter de nier. « C'était ma dette. Mais c'est pas moi qu'ils allaient venir chercher. » Un regard vers la porte. « Ils menaçaient la personne avec qui je suis. Alors j'ai vendu la caisse à {dealer}. » Le regard retombe sur ses mains. « Je savais pas quoi faire d'autre. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{colleague} finally stops denying it. \"It was my debt. But I wasn't the one they were coming for.\" A glance at the door. \"It was my partner they were threatening.\" The medicine bought their safety. Now {dealer} wants paying before handing the crate back, and the patients are waiting.",
+        "after": "{colleague} finally stops denying it. \"It was my debt. But I wasn't the one they were coming for.\" A glance at the door. \"They were threatening my partner. So I sold the crate to {dealer}.\" Their eyes drop to their hands. \"I didn't know what else to do.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{colleague} acaba dejando de negarlo. «La deuda era mía. Pero no era a mí a quien iban a buscar.» Una mirada hacia la puerta. «Amenazaban a mi pareja.» Los medicamentos compraron su tranquilidad. Ahora {dealer} quiere su dinero antes de devolver la caja, y los pacientes esperan.",
+        "after": "{colleague} acaba dejando de negarlo. «La deuda era mía. Pero no era a mí a quien iban a buscar.» Una mirada hacia la puerta. «Amenazaban a mi pareja. Por eso le vendí la caja a {dealer}.» Baja los ojos hacia sus manos. «No sabía qué más hacer.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{colleague} végül feladja a tagadást. „Az én adósságom volt. De nem engem kerestek volna.” Egy pillantás az ajtó felé. „A páromat fenyegették.” A gyógyszerek árán vásárolta meg a nyugalmát. Most {dealer} pénzt akar, mielőtt visszaadja a ládát, a betegek pedig várnak.",
+        "after": "{colleague} végül feladja a tagadást. „Az én adósságom volt. De nem engem kerestek volna.” Egy pillantás az ajtó felé. „A páromat fenyegették. Ezért adtam el a ládát. {dealer} vette meg.” Lesütött szemmel nézi a kezét. „Nem tudtam, mit tehetnék még.”"
+      }
+    },
+    "long.infirmaryDebt.result.cover_cannot_pay": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous promettez de taire le nom de {colleague}, puis vous comptez vos jetons. Il en manque. Le dealer rabat le couvercle de la caisse, sans se presser. Le secret est gardé ; les médicaments, eux, restent ici.",
+        "after": "Vous promettez de taire le nom de {colleague}. Mais ce que vous pouvez payer ne suffit pas. Le couvercle de la caisse se rabat devant vous. « Pas assez. » Vous repartez sans les médicaments."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You promise to keep {colleague}'s name out of it, then count your tokens. You're short. The dealer lowers the lid of the crate, taking their time. The secret is safe; the medicine stays right here.",
+        "after": "You promise to keep {colleague}'s name out of it. But what you can pay isn't enough. The lid of the crate closes in front of you. \"Not enough.\" You leave without the medicine."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Prometes callar el nombre de {colleague} y cuentas tus fichas. No llegan. El dealer baja la tapa de la caja sin prisa. El secreto queda a salvo; los medicamentos se quedan aquí.",
+        "after": "Prometes callar el nombre de {colleague}. Pero lo que puedes pagar no basta. La tapa de la caja se cierra ante ti. «No alcanza.» Te vas sin los medicamentos."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Megígéred, hogy {colleague} neve kimarad, aztán megszámolod a zsetonjaidat. Kevés. Az orgazda ráérősen lecsukja a láda fedelét. A titok megmarad; a gyógyszerek is, itt.",
+        "after": "Megígéred, hogy {colleague} neve kimarad. De nem tudsz eleget fizetni. Előtted csukódik le a láda fedele. „Ez kevés.” Gyógyszer nélkül távozol."
+      }
+    },
+    "long.infirmaryDebt.result.exposed": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Les médicaments reviennent, et le rapport donne le nom de {colleague}. L'explication pèsera peut-être sur la sanction, pas sur le vol. L'Infirmerie retrouve ses stocks, et risque d'y perdre l'une de ses mains les plus expérimentées.",
+        "after": "Vous rapportez les médicaments et donnez le nom de {colleague}. On vous fait répéter l'histoire de la dette avant de la noter. À la fin, votre collègue ne vous regarde plus."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "The medicine comes back, and the report names {colleague}. The explanation may weigh on the punishment, not on the theft. The Infirmary gets its stock back, and may lose one of its most experienced pairs of hands.",
+        "after": "You return the medicine and give {colleague}'s name. You're asked to repeat the story about the debt before it is written down. By the end, your colleague is no longer looking at you."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Los medicamentos vuelven y el informe da el nombre de {colleague}. La explicación quizá pese en el castigo, no en el robo. La Enfermería recupera sus existencias, y puede perder una de sus manos más expertas.",
+        "after": "Devuelves los medicamentos y das el nombre de {colleague}. Te piden que repitas la historia de la deuda antes de anotarla. Al terminar, tu colega ya no te mira."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A gyógyszerek visszakerülnek, a jelentés pedig megnevezi a tettest: {colleague}. A magyarázat talán enyhít a büntetésen, a lopáson nem. A Gyengélkedő visszakapja a készletét, és talán elveszíti egyik legtapasztaltabb emberét.",
+        "after": "Visszaviszed a gyógyszereket, és elmondod, hogy {colleague} adta el őket. Még egyszer el kell mesélned az adósság történetét, mielőtt leírják. A végére a kollégád már rád sem néz."
+      }
+    },
+    "long.infirmaryDebt.result.force_failed": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous tentez de reprendre la caisse de force. Ça tourne mal, et vous finissez par reculer, les médicaments toujours chez le dealer. L'Infirmerie a perdu son stock, le dealer connaît maintenant votre visage, et vous ne savez toujours pas ce qui était vrai dans son histoire.",
+        "after": "La bagarre se termine sans que vous ayez récupéré la caisse. Vous quittez le comptoir les mains vides. À l'Infirmerie, on attend toujours les médicaments — et une explication."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You try to take the crate back by force. It goes badly, and you end up backing off, with the medicine still in the dealer's hands. The Infirmary has lost its stock, the dealer now knows your face, and you still don't know how much of the story was true.",
+        "after": "The fight ends without the crate in your hands. You leave the counter empty-handed. Back at the Infirmary, they're still waiting for the medicine — and an explanation."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Intentas recuperar la caja por la fuerza. Sale mal y acabas retrocediendo, con las medicinas todavía en manos del traficante. La Enfermería ha perdido sus suministros, el traficante ya conoce tu cara y sigues sin saber qué había de cierto en su historia.",
+        "after": "La pelea termina sin que hayas recuperado la caja. Te alejas del mostrador con las manos vacías. En la Enfermería siguen esperando los medicamentos... y una explicación."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Erővel próbálod visszaszerezni a ládát. Rosszul sül el, és végül hátrálnod kell, a gyógyszer pedig az orgazdánál marad. A Gyengélkedő elveszítette a készletét, az orgazda megjegyezte az arcodat, te pedig még mindig nem tudod, mi volt igaz a történetéből.",
+        "after": "A verekedés véget ér, de a ládát nem szerezted vissza. Üres kézzel hagyod ott a pultot. A Gyengélkedőben még mindig várják a gyógyszereket — és a magyarázatot."
+      }
+    },
+    "long.infirmaryDebt.result.lost_for_favor": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous protégez {colleague} et prenez une faveur pour plus tard, plutôt que d'exiger la caisse tout de suite. {colleague} vous doit quelque chose, maintenant. À l'Infirmerie, une étagère reste vide.",
+        "after": "Vous protégez {colleague} et prenez une faveur pour plus tard, plutôt que d'exiger la caisse tout de suite. {colleague} vous doit quelque chose, maintenant. À l'Infirmerie, une étagère reste vide."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You protect {colleague} and take a favor for later instead of demanding the crate right away. {colleague} owes you now. At the Infirmary, a shelf stays empty.",
+        "after": "You protect {colleague} and take a favor for later instead of demanding the crate right away. {colleague} owes you now. At the Infirmary, a shelf stays empty."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Proteges a {colleague} y aceptas un favor para más adelante en vez de exigir la caja enseguida. {colleague} te debe algo, ahora. En la Enfermería, un estante sigue vacío.",
+        "after": "Proteges a {colleague} y aceptas un favor para más adelante en vez de exigir la caja enseguida. {colleague} te debe algo, ahora. En la Enfermería, un estante sigue vacío."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Megvéded {colleague} személyét, és a láda azonnali követelése helyett egy későbbi szívességet kérsz. {colleague} most már tartozik neked. A Gyengélkedőben egy polc üresen marad.",
+        "after": "A jelentésből kihagyod {colleague} nevét, és a láda helyett egy későbbi szívességet kérsz. {colleague} most már tartozik neked. A Gyengélkedőben egy polc üresen marad."
+      }
+    },
+    "long.infirmaryDebt.result.negotiation_failed": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Le dealer en a assez de discuter et tire la caisse hors de votre portée. Pas de médicaments, pas d'explication supplémentaire. Il faudra revenir à l'Infirmerie les mains vides.",
+        "after": "La discussion s'arrête net. On tire la caisse hors de votre portée. Pas de médicaments, pas d'explication supplémentaire. Il faudra revenir à l'Infirmerie les mains vides."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "The dealer has had enough and pulls the crate out of reach. No medicine, no further explanation. You'll have to go back to the Infirmary empty-handed.",
+        "after": "The dealer has had enough and pulls the crate out of reach. No medicine, no further explanation. You'll have to go back to the Infirmary empty-handed."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "El dealer se cansa de discutir y aparta la caja. Ni medicamentos ni más explicaciones. Tendrás que volver a la Enfermería con las manos vacías.",
+        "after": "La caja desaparece de tu alcance y la discusión termina ahí. Ni medicamentos ni más explicaciones. Tendrás que volver a la Enfermería con las manos vacías."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Az orgazda megunja a vitát, és elhúzza a ládát. Se gyógyszer, se további magyarázat. Üres kézzel kell visszamenned a Gyengélkedőre.",
+        "after": "Az orgazda megunja a vitát, és elhúzza a ládát. Se gyógyszer, se további magyarázat. Üres kézzel kell visszamenned a Gyengélkedőre."
+      }
+    },
+    "long.infirmaryDebt.result.reported_immediately": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous rapportez l'affirmation du dealer sans tenter de protéger qui que ce soit. Le responsable reprend l'affaire, verrouille la pharmacie et commence les interrogatoires. L'Infirmerie récupérera peut-être la caisse, mais celui qui l'a vendue sait maintenant que l'enquête a commencé par vous.",
+        "after": "Vous rapportez exactement ce qu'on vous a dit au comptoir. La direction de l'Infirmerie prend note et vous interroge sur l'emplacement de la caisse. Vous expliquez le chemin ; pour le moment, les médicaments sont toujours là-bas."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You report the dealer's claim without trying to protect anyone. The supervisor takes over, locks down the medicine room and begins questioning the staff. The Infirmary may recover the crate, but whoever sold it now knows the investigation began with you.",
+        "after": "You repeat exactly what you were told at the counter. The Infirmary supervisor takes notes and asks where the crate is. You describe the way; for now, the medicine is still over there."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Informas de la versión del traficante sin intentar proteger a nadie. El superior toma el control, cierra el almacén de medicinas y empieza a interrogar al personal. La Enfermería puede recuperar la caja, pero quien la vendió sabe ahora que la investigación comenzó contigo.",
+        "after": "Repites exactamente lo que te dijeron en el mostrador. En la Enfermería toman nota y te preguntan dónde está la caja. Explicas el camino; de momento, los medicamentos siguen allí."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Anélkül jelented a kereskedő állítását, hogy bárkit védeni próbálnál. A felettes átveszi az irányítást, lezárja a gyógyszerraktárt, és kikérdezi a személyzetet. Az Infirmárium talán visszakapja a ládát, de aki eladta, most már tudja, hogy a vizsgálat veled kezdődött.",
+        "after": "Pontosan elmondod, mit hallottál a pultnál. A Gyengélkedőben feljegyzik a szavaidat, és megkérdezik, hol van a láda. Elmagyarázod az utat; a gyógyszerek egyelőre még ott vannak."
+      }
+    },
+    "long.infirmaryDebt.result.staff_silent": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous interrogez le personnel et ne récoltez que des réponses prudentes, des haussements d'épaules, des regards vers la porte. Qui que ce soit, on le couvre ici, par amitié ou par peur. Le temps que vos soupçons se précisent, le dealer a déplacé les médicaments.",
+        "after": "Vous interrogez le personnel et ne récoltez que des réponses prudentes, des haussements d'épaules, des regards vers la porte. Personne ne vous donne de nom. Quand vous retournez au comptoir, la caisse n'y est plus."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You question the staff and get nothing but careful answers, shrugs, glances at the door. Whoever it was, people here are covering for them, out of friendship or fear. By the time your suspicions sharpen, the dealer has moved the medicine.",
+        "after": "You question the staff and get nothing but careful answers, shrugs, glances at the door. Nobody gives you a name. When you return to the counter, the crate is gone."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Interrogas al personal y solo obtienes respuestas prudentes, encogimientos de hombros, miradas hacia la puerta. Sea quien sea, aquí lo cubren, por amistad o por miedo. Para cuando tus sospechas se concretan, el traficante ya ha trasladado las medicinas.",
+        "after": "Preguntas al personal y solo obtienes respuestas prudentes, encogimientos de hombros, miradas hacia la puerta. Nadie te da un nombre. Cuando vuelves al mostrador, la caja ya no está."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Kikérdezed a személyzetet, de csak óvatos válaszokat, vállrándításokat és az ajtó felé vetett pillantásokat kapsz. Bárki volt is, itt fedezik, barátságból vagy félelemből. Mire a gyanúd konkrét lesz, az orgazda már máshová vitte a gyógyszert.",
+        "after": "Kikérdezed a személyzetet, de csak óvatos válaszokat, vállrándításokat és az ajtó felé vetett pillantásokat kapsz. Senki sem mond nevet. Mire visszatérsz a pulthoz, a láda eltűnt."
+      }
+    }
+  }
+}

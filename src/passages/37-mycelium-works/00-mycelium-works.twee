@@ -1,0 +1,18 @@
+:: BastionMyceliumWorks [nobr]
+<<run setup.MyceliumWorks.prepareVisit()>>
+<<run setup.World.arrive(6)>>
+<section class="district-shell bastion-location-screen mycelium-works-screen">
+    <h1><<i18n "bastion.map.location.6">></h1>
+    <div class="district-intro story-text-block mycelium-works-introduction">
+        <<if setup.MyceliumWorks.isOpen()>>
+            <<set _myceliumDescription = setup.MyceliumWorks.currentDescription()>>
+            <div><<print _myceliumDescription[0]>></div>
+            <div><<print _myceliumDescription[1]>></div>
+        <<else>>
+            <div><<i18n "mycelium.description.closed.1">></div>
+            <div><<i18n "mycelium.description.closed.2">></div>
+        <</if>>
+    </div>
+    <<myceliumpanel>>
+    <<assemblysabotage 6 "BastionMyceliumWorks">>
+</section>

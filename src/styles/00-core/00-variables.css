@@ -1,0 +1,20 @@
+/* =========================================================
+   SOUPIR: THE BASTION — GLOBAL VARIABLES
+   ========================================================= */
+
+:root {
+    --background-black: #070809;
+    --panel-black: #111213;
+    --panel-light: #1a1b1c;
+
+    --text-main: #ddd8cf;
+    --text-light: #f0ebe2;
+    --text-muted: #aaa49b;
+
+    --copper: #b87547;
+    --copper-light: #d49a6d;
+    --copper-dark: #744226;
+
+    --border: rgba(202, 176, 150, 0.23);
+    --action-gap: 0.8rem;
+}

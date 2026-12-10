@@ -1,0 +1,163 @@
+{
+  "sequence": 32,
+  "id": "drug_ritual_invitation",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.event.drug_ritual_invitation.result.ask",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_ritual_invitation.result.badReaction",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_ritual_invitation.result.drink",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_ritual_invitation.result.overdose",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_ritual_invitation.result.refuse",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_ritual_invitation.result.relief",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_ritual_invitation.scene",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 16,
+  "notes": "Sept clés relues en quatre langues. Scène, refus et surdose conservés. Ask répond à la question sur l’écoute par une parole incertaine, sans règle d’exclusion automatique ni promesse de stock illimité. Drink reste un geste sans conclusion sur la vérité des croyances. Relief et badReaction conservent la qualité affichée de la coupe proposée, sans affirmer un Bourdon physiquement audible pendant un éventuel silence. Idiome HU corrigé. Constat séparé du défaut préexistant de sélection de lot dans runtime-observation-ritual.json ; aucun changement de mécanique ni explication narrative inventée pour le justifier.",
+  "entries": {
+    "drugs.event.drug_ritual_invitation.result.ask": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "{name} ne vous promet aucune révélation. Un lieu, quelques noms, et un avertissement : ceux qui viennent seulement pour planer ne sont jamais invités deux fois. Au cercle, l'eau ne manque pas.",
+        "after": "« Un rythme, parfois. D’autres fois, rien », répond {name}. « Mais on reste pour écouter. Reviens si tu veux essayer. »"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "{name} promises you no revelation. A place, a few names, and a warning: people who come only to get high are never invited twice. At the circle, there's no shortage of water.",
+        "after": "\"A rhythm, sometimes. Other times, nothing,\" {name} replies. \"But we stay and listen. Come back if you want to try.\""
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "{name} no te promete ninguna revelación. Un lugar, unos cuantos nombres y una advertencia: a quien viene solo a colocarse no se le invita dos veces. En el círculo, el agua no falta.",
+        "after": "«Un ritmo, a veces. Otras veces, nada», responde {name}. «Pero nos quedamos a escuchar. Vuelve si quieres probar.»"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "{name} semmiféle kinyilatkoztatást nem ígér. Egy helyet, néhány nevet és egy figyelmeztetést: aki csak bódulni jön, azt sosem hívják meg kétszer. A körben nincs hiány vízből.",
+        "after": "„Néha egy ritmust. Máskor semmit” – feleli {name}. „De maradunk, és figyelünk. Gyere vissza, ha ki akarod próbálni.”"
+      }
+    },
+    "drugs.event.drug_ritual_invitation.result.drink": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous videz la coupe. Quoi que les autres entendent, l'eau, elle, est bien réelle.",
+        "after": "Vous videz la coupe, puis la reposez doucement au milieu du cercle."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You empty the cup. Whatever the others hear, the water is real enough.",
+        "after": "You empty the cup, then set it down gently in the middle of the circle."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Vacías la copa. Sea lo que sea que oigan los demás, el agua es bastante real.",
+        "after": "Vacías la copa y la dejas con cuidado en el centro del círculo."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Kiiszod a csészét. Bármit is hallanak a többiek, a víz nagyon is valóságos.",
+        "after": "Kiiszod a csészét, majd óvatosan leteszed a kör közepére."
+      }
+    },
+    "drugs.event.drug_ritual_invitation.result.badReaction": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "L'eau {quality} tourne mal dans votre ventre. La nausée monte pendant que les autres continuent d'écouter le Bourdon comme si votre malaise n'était qu'un son de plus dans la pièce.",
+        "after": "Vous écartez la coupe d’eau {quality}. La nausée monte pendant que les autres restent à écouter, comme si votre malaise n’était qu’un son de plus dans la pièce."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "The {quality} water turns sour inside you. Nausea rolls through your stomach while the others keep listening to the Hum as if your discomfort were merely another sound in the room.",
+        "after": "You push the cup of {quality} water away. Nausea rises while the others keep listening, as if your discomfort were merely another sound in the room."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "El agua {quality} se revuelve mal dentro de ti. La náusea sube mientras los demás siguen escuchando el Zumbido como si tu malestar fuera solo otro sonido de la sala.",
+        "after": "Apartas la copa de agua {quality}. La náusea sube mientras los demás siguen escuchando, como si tu malestar fuera solo otro sonido de la sala."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "A {quality} víz rosszul fordul benned. Hányinger hullámzik végig rajtad, miközben a többiek tovább hallgatják a Zúgást, mintha a rosszulléted csak egy újabb hang lenne a szobában.",
+        "after": "Elhúzod magadtól a csészét, amelyben {quality} vizet kínáltak. Hányinger tör rád, miközben a többiek csendben figyelnek, mintha a rosszulléted csak egy újabb hang lenne a szobában."
+      }
+    },
+    "drugs.event.drug_ritual_invitation.result.relief": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "L'eau {quality} descend presque tiède. Votre respiration ralentit. La pièce s'adoucit sur les bords et, pendant un moment, le Bourdon ressemble moins à un bruit qu'à quelque chose possédant son propre rythme.",
+        "after": "Vous reposez la coupe d’eau {quality}. Les conversations vous semblent plus lointaines. Vous restez là, à écouter les respirations autour de vous."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "The {quality} water goes down almost warm. Your breathing slows. The room softens around the edges and, for a little while, the Hum seems less like noise than something with a rhythm of its own.",
+        "after": "You set down the cup of {quality} water. The conversations seem farther away. You stay there, listening to the breathing around you."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "El agua {quality} baja casi tibia. Tu respiración se ralentiza. Los bordes de la sala se suavizan y, durante un rato, el Zumbido parece menos ruido que algo con un ritmo propio.",
+        "after": "Dejas la copa de agua {quality}. Las conversaciones te parecen más lejanas. Te quedas escuchando las respiraciones a tu alrededor."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "A {quality} víz szinte langyosan csúszik le. A légzésed lelassul. A szoba szélei elmosódnak, és egy időre a Zúgás kevésbé zajnak, inkább saját ritmussal rendelkező valaminek tűnik.",
+        "after": "Leteszed a csészét, amelyben {quality} vizet kínáltak. A beszélgetések távolibbnak tűnnek. Ülve maradsz, és a körülötted lévők légzését hallgatod."
+      }
+    }
+  }
+}

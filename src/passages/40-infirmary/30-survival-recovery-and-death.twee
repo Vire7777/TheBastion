@@ -1,0 +1,66 @@
+:: BastionSurvivalRecovery
+<<set _survival = setup.Survival.ensure()>>\
+<<nobr>>
+<section class="district-shell bastion-location-screen infirmary-screen survival-recovery-screen">
+    <h1><<print setup.t("survival.recovery.title")>></h1>
+    <div class="story-text-block">
+        <div><<print setup.t("survival.recovery.reason", {
+            reason: setup.t(`survival.collapse.reason.${_survival.lastCollapseReason || "health"}`)
+        })>></div>
+        <div><<print setup.t("survival.recovery.text")>></div>
+        <div><<print setup.t("survival.recovery.count", {
+            used: _survival.rescuesUsed,
+            limit: setup.Survival.MAX_RESCUES
+        })>></div>
+        <<if _survival.lastInterruptedActivity>>
+            <div><<print setup.Survival.interruptionSummary()>></div>
+        <</if>>
+        <<set _debt = setup.Survival.medicalDebt()>>
+        <<set _deadline = setup.Survival.medicalDebtDeadline()>>
+        <div><<print setup.t(setup.Survival.recoveryWarningKey(), {
+            charge: _debt.lastCharge,
+            debt: _debt.amount
+        })>></div>
+        <<if _debt.amount > 0 && _deadline>>
+            <div><<print setup.t("survival.medicalDebt.summary", {
+                debt: _debt.amount,
+                deadline: setup.GameUI.formatDateTime(_deadline.day, _deadline.hour, _deadline.minute)
+            })>></div>
+        <</if>>
+    </div>
+    <div class="passage-actions">
+        <<link setup.t("survival.recovery.continue") "BastionInfirmaryArrival">><<run setup.Survival.clearRecoveryInterruption()>><</link>>
+    </div>
+</section>
+<</nobr>>
+
+:: BastionDeath
+<<set _survival = setup.Survival.ensure()>>\
+<<nobr>>
+<section class="district-shell bastion-location-screen survival-death-screen">
+    <h1><<print setup.t("survival.death.title")>></h1>
+    <div class="story-text-block">
+        <div><<print setup.t("survival.death.reason", {
+            reason: setup.t(`survival.collapse.reason.${_survival.lastCollapseReason || "health"}`)
+        })>></div>
+        <div><<print setup.t("survival.death.text")>></div>
+    </div>
+    <div class="passage-actions">
+        <<link setup.t("survival.death.restart")>><<run Engine.restart()>><</link>>
+    </div>
+</section>
+<</nobr>>
+
+
+:: BastionExpelled
+<<nobr>>
+<section class="district-shell bastion-location-screen survival-death-screen">
+    <h1><<print setup.t("survival.expelled.title")>></h1>
+    <div class="story-text-block">
+        <div><<print setup.t("survival.expelled.text")>></div>
+    </div>
+    <div class="passage-actions">
+        <<link setup.t("survival.expelled.restart")>><<run Engine.restart()>><</link>>
+    </div>
+</section>
+<</nobr>>

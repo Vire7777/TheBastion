@@ -1,0 +1,20 @@
+{
+  "everyday.debt.result.reconstructed": {
+    "fr": "Vous les faites reprendre depuis le début : ce qui a été prêté, ce qui a été rendu, et ce dont chacun se souvient.\n\n« Pas exactement », coupe {a} une première fois. Puis {b}, à son tour : « Non, ça, je l'ai dit après ! »\n\nAu bout d'un moment, vous parvenez à un montant acceptable pour les deux. Ils se regardent.\n\n« Bon. Mais c'est pas ce que j'avais dit », marmonne {a}.\n\n« Moi non plus », répond {b}. Ils se séparent enfin.",
+    "en": "You take them through the deal from the beginning: what was lent, what came back, and what each remembers.\n\n“Not quite,” {a} interrupts once. Then {b}: “No, I said that afterwards!”\n\nEventually you arrive at an amount both can live with. They look at each other.\n\n“Still not what I said,” {a} mutters.\n\n“Me neither,” says {b}. Finally, they part.",
+    "es": "Les pides que empiecen desde el principio: qué se prestó, qué se devolvió y qué recuerda cada uno.\n\n«No exactamente», interrumpe {a} una vez. Luego {b}: «¡No, eso lo dije después!»\n\nAl final llegáis a una cantidad que ambos aceptan. Se miran.\n\n«Pero no fue eso lo que dije», murmura {a}.\n\n«Yo tampoco», responde {b}. Por fin se separan.",
+    "hu": "Elölről végigveszitek az ügyet: mit adtak kölcsön, mit kaptak vissza, mire emlékeznek.\n\n„Nem egészen” – vág közbe {a}. Aztán {b}: „Nem, ezt csak később mondtam!”\n\nVégül találtok egy összeget, amit mindketten elfogadnak. Egymásra néznek.\n\n„Attól még nem ezt mondtam” – morogja {a}.\n\n„Én sem” – feleli {b}. Végre különválnak."
+  },
+  "everyday.debt.result.truth": {
+    "fr": "« Non, désolé. Je n'étais pas là hier. »\n\n« Même pas au début ? » demande {a}.\n\n« Non. »\n\n{b} soupire. « Bon, ben voilà. On est bien avancés. »\n\n« Comment ça, voilà ? Ça change rien ! Tu me dois toujours six jetons ! »\n\n« Quatre ! »\n\nVous reprenez votre chemin tandis que leur dispute recommence, presque mot pour mot.",
+    "en": "“No, sorry. I wasn't here yesterday.”\n\n“Not even at the start?” asks {a}.\n\n“No.”\n\n{b} sighs. “Right. That's got us nowhere.”\n\n“What do you mean, nowhere? You still owe me six!”\n\n“Four!”\n\nYou walk away while their argument begins again, almost word for word.",
+    "es": "«No, perdona. Ayer no estaba aquí».\n\n«¿Ni siquiera al principio?», pregunta {a}.\n\n«No».\n\n{b} suspira. «Bueno. Pues estamos igual».\n\n«¿Cómo que igual? ¡Todavía me debes seis fichas!»\n\n«¡Cuatro!»\n\nTe alejas mientras la discusión vuelve a empezar casi palabra por palabra.",
+    "hu": "„Nem, sajnálom. Tegnap nem voltam itt.”\n\n„Még az elején sem?” – kérdezi {a}.\n\n„Nem.”\n\n{b} felsóhajt. „Na, ezzel sokra mentünk.”\n\n„Hogyhogy? Még mindig hattal tartozol!”\n\n„Néggyel!”\n\nTovábbmész, ők pedig szinte szóról szóra újrakezdik a vitát."
+  },
+  "upper.story.wall.result.silenceDemanded": {
+    "fr": "« Treize ? » {owner} vous regarde un instant. Puis les jetons arrivent un par un sur la table. « J'espère au moins que tu tiendras parole. »\n\nVous repoussez l'armoire. Au moment de partir, {owner} ajoute : « Tu aurais pu simplement m'aider à réparer. » Vous repartez avec {amount} jetons et sans réponse à donner.",
+    "en": "“Thirteen?” {owner} studies you for a moment. Then the tokens hit the table one by one. “I hope you'll keep your word.”\n\nYou push the wardrobe back. As you leave, {owner} adds, “You could have just helped me fix it.” You go with {amount} tokens and no answer.",
+    "es": "«¿Trece?» {owner} te mira un momento. Luego las fichas van cayendo sobre la mesa, una a una. «Espero que al menos cumplas tu palabra».\n\nVolvéis a colocar el armario. Cuando te marchas, {owner} añade: «Podrías haberme ayudado a arreglarlo». Te vas con {amount} fichas y sin contestar.",
+    "hu": "„Tizenhármat?” {owner} egy ideig csak néz. Aztán a zsetonok egyenként koppannak az asztalon. „Remélem, legalább megtartod a szavad.”\n\nVisszatoljátok a szekrényt. Induláskor {owner} még hozzáteszi: „Akár segíthettél is volna megjavítani.” {amount} zsetonnal távozol, válasz nélkül."
+  }
+}

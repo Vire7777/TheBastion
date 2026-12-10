@@ -1,0 +1,36 @@
+{
+  "base": "0.2.174",
+  "version": "0.2.175",
+  "scope": "Premiere passe litteraire du Conseil, aucun nouveau fait, lien, vote ou evenement",
+  "distinctKeys": 18,
+  "localizedValuesChanged": 72,
+  "sections": [
+    {
+      "checkpoint": 110,
+      "title": "Lettres de conseil et confiance",
+      "keys": 3
+    },
+    {
+      "checkpoint": 111,
+      "title": "Soutiens nominatifs des habitants",
+      "keys": 4
+    },
+    {
+      "checkpoint": 112,
+      "title": "Succession et consultation sans voix inventée",
+      "keys": 5
+    },
+    {
+      "checkpoint": 113,
+      "title": "Paroles de candidats réellement interrogés",
+      "keys": 6
+    }
+  ],
+  "finished": false,
+  "previousCampaignPreserved": {
+    "contextualEvents": 46,
+    "underworldRewriting": true
+  },
+  "pending": "Suite de la carriere politique : arbitrages, destitutions, crises, diplomatie, autres scenes encore a examiner",
+  "fullSuiteRun": false
+}

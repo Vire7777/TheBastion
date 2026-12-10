@@ -1,0 +1,1724 @@
+{
+  "version": "0.3.39",
+  "count": 83,
+  "items": [
+    {
+      "id": "acidSleeves",
+      "name": "Manchettes résistantes à l’acide",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 12,
+      "resaleValue": 4,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 12
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Aux presses, une seule éclaboussure peut emporter la peau ; ces manches raidies portent déjà les cicatrices d’autres journées.",
+        "en": "At the presses, a single splash can strip the skin; these stiff sleeves already bear the scars of other shifts.",
+        "es": "En las prensas, una sola salpicadura puede arrancar la piel; estas mangas rígidas conservan las cicatrices de otros turnos.",
+        "hu": "A préseknél egyetlen fröccsenés is lemarhatja a bőrt; e merev karvédőkön korábbi műszakok nyomai látszanak."
+      }
+    },
+    {
+      "id": "ashFilterMask",
+      "name": "Masque filtrant contre la cendre",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 10,
+      "resaleValue": 4,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 10
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Quand la cendre tombe comme une seconde pluie, sa toile retient assez de poussière pour rendre l’inspiration suivante moins âpre.",
+        "en": "When ash falls like a second rain, its fabric catches enough dust to make the next breath less bitter.",
+        "es": "Cuando la ceniza cae como una segunda lluvia, su tela retiene suficiente polvo para que la siguiente bocanada sea menos áspera.",
+        "hu": "Amikor a hamu második esőként hull, a maszk szövete elég port fog fel ahhoz, hogy a következő lélegzet kevésbé marjon."
+      }
+    },
+    {
+      "id": "backpack",
+      "name": "Sac à dos renforcé",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 16,
+      "resaleValue": 6,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 16
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Ses coutures grincent sous le poids des trouvailles, mais son dos renforcé laisse les mains libres au retour des terres mortes.",
+        "en": "Its seams strain beneath the weight of salvage, but the reinforced back leaves both hands free on the road home from the dead lands.",
+        "es": "Las costuras sufren bajo el peso de lo recuperado, pero la espalda reforzada deja ambas manos libres al volver de las tierras muertas.",
+        "hu": "Varrásai feszülnek a leletek súlya alatt, de megerősített háta szabadon hagyja a kezeket a holt földekről hazafelé."
+      }
+    },
+    {
+      "id": "patchedCoat",
+      "name": "Manteau rapiécé",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 9,
+      "resaleValue": 3,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 9
+        },
+        {
+          "market": "warehouseRequisitions",
+          "basePrice": 7
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Chaque pièce de tissu dissimule une déchirure plus ancienne. Le froid connaît encore les coutures, mais moins bien le corps dessous.",
+        "en": "Every patch hides an older tear. The cold still knows the seams, but no longer reaches the body beneath quite so easily.",
+        "es": "Cada remiendo esconde un desgarro más antiguo. El frío aún conoce las costuras, pero le cuesta más alcanzar el cuerpo.",
+        "hu": "Minden folt egy régebbi szakadást rejt. A hideg még ismeri a varrásokat, de nehezebben talál utat az alatta lévő testhez."
+      }
+    },
+    {
+      "id": "protectiveGloves",
+      "name": "une paire de gants marqués par la chaleur",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 7,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 10
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Des gants marqués par la chaleur, familiers des métaux brûlants.",
+        "en": "Heat-marked gloves that belong among hot metal and restless hands.",
+        "es": "Guantes marcados por el calor, habituales entre metales ardientes.",
+        "hu": "Hő nyomait viselő kesztyűk, amelyek a forró fémek mellé valók."
+      }
+    },
+    {
+      "id": "sturdySatchel",
+      "name": "une solide sacoche en bandoulière",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 10,
+      "resaleValue": 4,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 10
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Usée sur une hanche et recousue plusieurs fois, elle garde près du corps ce qu’on ne veut pas abandonner en chemin.",
+        "en": "Worn smooth against one hip and stitched up more than once, it keeps close whatever must not be left behind.",
+        "es": "Gastada contra la cadera y cosida una y otra vez, mantiene cerca del cuerpo lo que uno no puede abandonar en el camino.",
+        "hu": "Az egyik csípőnél kikopott, sokszor újravarrt táska testközelben tartja azt, amit útközben sem lehet hátrahagyni."
+      }
+    },
+    {
+      "id": "toolRoll",
+      "name": "une trousse compacte d’outils",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 14,
+      "resaleValue": 5,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 14
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Sous les plis de l’étui, il y a de quoi remettre un mécanisme en marche ou sauver une réparation mal engagée.",
+        "en": "Inside the folds of the case lies enough to coax a mechanism back to life or rescue a failing repair.",
+        "es": "Entre los pliegues del estuche hay lo necesario para devolver vida a un mecanismo o salvar un arreglo mal empezado.",
+        "hu": "A tok redőiben akad elég szerszám ahhoz, hogy egy szerkezet újra működjön, vagy egy félresikerült javítás megmeneküljön."
+      }
+    },
+    {
+      "id": "utilityBelt",
+      "name": "Ceinture à objets",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 8,
+      "resaleValue": 3,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 8
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "De quoi garder l’indispensable à la ceinture et libérer un peu de place.",
+        "en": "Keeps the small essentials close and leaves room for a little more.",
+        "es": "Para llevar lo esencial al cinto y ganar algo de espacio.",
+        "hu": "Az apró holmikat kéznél tartja, és egy kis helyet is felszabadít."
+      }
+    },
+    {
+      "id": "workGloves",
+      "name": "Gants de travail",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 6,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 6
+        },
+        {
+          "market": "warehouseRequisitions",
+          "basePrice": 5
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Des gants rêches pour les travaux qui marquent les paumes nues.",
+        "en": "Rough gloves for tasks that leave their marks on bare palms.",
+        "es": "Guantes ásperos para trabajos que dejan huella en las manos desnudas.",
+        "hu": "Durva kesztyűk a munkához, amely nyomot hagy a csupasz tenyéren."
+      }
+    },
+    {
+      "id": "battery",
+      "name": "Batterie",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 24,
+      "resaleValue": 9,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 24
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Un peu d’énergie en réserve pour rendre lumière ou mouvement à une pièce.",
+        "en": "A little stored power for restoring light or movement in a room.",
+        "es": "Energía almacenada para devolver luz o movimiento a una habitación.",
+        "hu": "Eltárolt energia, amellyel fény vagy mozgás térhet vissza egy szobába."
+      }
+    },
+    {
+      "id": "cable",
+      "name": "Fils et câbles",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 4,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 4
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une longueur de câble pour redonner vie à une installation muette.",
+        "en": "A length of cable for bringing a dead installation back into use.",
+        "es": "Un tramo de cable para devolver la vida a una instalación apagada.",
+        "hu": "Kábel egy néma berendezés újbóli életre keltéséhez."
+      }
+    },
+    {
+      "id": "charcoal",
+      "name": "Matériaux filtrants",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 2,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 2
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Cette poussière noire a sa place dans les filtres et autour d’un foyer réparé.",
+        "en": "The black residue has its place around filters and a repaired hearth.",
+        "es": "Este residuo negro sirve entre filtros y fogones reparados.",
+        "hu": "A fekete szénnek a szűrőkben és a kijavított tűzhely körül is helye van."
+      }
+    },
+    {
+      "id": "dynamo",
+      "name": "Dynamo",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 20,
+      "resaleValue": 8,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 20
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une roue qui tourne et pourrait rallumer une lampe rafistolée.",
+        "en": "A turning wheel that could make a patched-up light glow again.",
+        "es": "Una rueda que gira y podría devolver la luz a una lámpara reparada.",
+        "hu": "Forgó kerék, amely ismét fényt adhat egy megfoltozott lámpának."
+      }
+    },
+    {
+      "id": "gears",
+      "name": "Pièces mécaniques de chantier",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 7,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 7
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Lorsque les dents s’emboîtent enfin, un mécanisme peut repartir.",
+        "en": "When teeth finally mesh, a broken device may have a second life.",
+        "es": "Cuando los dientes encajan, un mecanismo puede volver a funcionar.",
+        "hu": "Ha a fogak újra illeszkednek, egy szerkezet második életet kaphat."
+      }
+    },
+    {
+      "id": "lockMechanism",
+      "name": "Mécanisme de serrure",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 10,
+      "resaleValue": 4,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 10
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une serrure qui fonctionne, c’est une rare promesse d’intimité au Bastion.",
+        "en": "A working lock is a rare promise of privacy in the Bastion.",
+        "es": "Una cerradura que funciona promete una rara intimidad en el Bastión.",
+        "hu": "Egy működő zár ritka ígéret a magánéletre a Bástyában."
+      }
+    },
+    {
+      "id": "mechanicalParts",
+      "name": "Pièces mécaniques",
+      "category": "object",
+      "rarity": 1,
+      "baseValue": 6,
+      "resaleValue": 2,
+      "markets": [],
+      "otherSources": [
+        "Fouilles des quatre lieux de récupération"
+      ],
+      "descriptions": {
+        "fr": "Trop disparates pour un catalogue, trop utiles pour la ferraille.",
+        "en": "Too irregular for a catalogue, too useful to leave in the scrap pile.",
+        "es": "Piezas demasiado dispares para catalogar y demasiado útiles para desechar.",
+        "hu": "Túl különfélék a jegyzékhez, túl hasznosak a hulladékba."
+      }
+    },
+    {
+      "id": "metalPlates",
+      "name": "Métal de récupération",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 5,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 5
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "De bonnes pièces pour renforcer murs, portes et surfaces malmenées.",
+        "en": "A sound patch for weak walls, doors and things that must endure heat.",
+        "es": "Buenas piezas para reforzar muros, puertas y superficies castigadas.",
+        "hu": "Jó erősítés falakhoz, ajtókhoz és sokat tűrő felületekhez."
+      }
+    },
+    {
+      "id": "nails",
+      "name": "Fournitures d’assemblage",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 1,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 1
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une poignée de clous peut empêcher une maison de se défaire.",
+        "en": "A fistful of nails can keep a house from coming apart.",
+        "es": "Un puñado de clavos puede impedir que una casa se deshaga.",
+        "hu": "Egy marék szög megakadályozhatja, hogy a ház széthulljon."
+      }
+    },
+    {
+      "id": "pipes",
+      "name": "Tuyaux et raccords",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 4,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 4
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Pour acheminer l’eau ailleurs que sur le sol sale.",
+        "en": "For carrying water somewhere cleaner than the floor beneath it.",
+        "es": "Para llevar el agua lejos del suelo sucio.",
+        "hu": "Hogy a víz ne a piszkos padlón találjon utat."
+      }
+    },
+    {
+      "id": "planks",
+      "name": "Bois de récupération",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 2,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 2
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Toujours utiles pour rafistoler un peu plus son logement.",
+        "en": "Always useful for patching up a home one more time.",
+        "es": "Siempre útiles para remendar una vez más el hogar.",
+        "hu": "A deszka mindig jól jön a lakás újabb foltozásához."
+      }
+    },
+    {
+      "id": "regulator",
+      "name": "Régulateur",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 16,
+      "resaleValue": 6,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 16
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Quand chaleur, pression ou débit s’emballent, une pièce de réglage devient précieuse.",
+        "en": "Small controls matter when heat, pressure and flow refuse to behave.",
+        "es": "Una pieza pequeña puede domar el calor, la presión o el caudal.",
+        "hu": "Apró szabályozó, amely sokat számít, ha a hő vagy a nyomás elszabadul."
+      }
+    },
+    {
+      "id": "tank",
+      "name": "Réservoir",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 9,
+      "resaleValue": 3,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 9
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Un réservoir qu’on apprécie quand chaque goutte propre compte.",
+        "en": "A vessel worth having when every clean drop must be kept.",
+        "es": "Un depósito valioso cuando hay que guardar cada gota limpia.",
+        "hu": "Tartály, amelyre akkor van szükség, amikor minden tiszta csepp számít."
+      }
+    },
+    {
+      "id": "thickCloth",
+      "name": "Tissus et cordages",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 3,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 3
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "De quoi rembourrer un lit ou isoler un mur avec du tissu épais.",
+        "en": "Warmth for a bed, padding for a wall, a second life for heavy fabric.",
+        "es": "Tela gruesa para acolchar una cama o aislar un muro.",
+        "hu": "Vastag szövet az ágy béleléséhez vagy a fal szigeteléséhez."
+      }
+    },
+    {
+      "id": "translucentPanels",
+      "name": "Plaques translucides",
+      "category": "material",
+      "rarity": 1,
+      "baseValue": 7,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "housingMaterials",
+          "basePrice": 7
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Pour laisser entrer un peu de clarté sans ouvrir la maison à la cendre.",
+        "en": "Let a little light indoors without leaving a hole to the ash.",
+        "es": "Para dejar entrar algo de luz sin abrir la casa a las cenizas.",
+        "hu": "Beengedi a fényt anélkül, hogy nyitva hagyná a házat a hamunak."
+      }
+    },
+    {
+      "id": "wire",
+      "name": "Fil métallique",
+      "category": "object",
+      "rarity": 1,
+      "baseValue": 2,
+      "resaleValue": 1,
+      "markets": [],
+      "otherSources": [
+        "Fouilles des quatre lieux de récupération"
+      ],
+      "descriptions": {
+        "fr": "On peut réparer avec ce fil ; un artiste pourrait aussi y voir une forme à faire naître.",
+        "en": "Twist it into a repair, or let an artist see a shape where others see scrap.",
+        "es": "Sirve para reparar; un artista quizá vea en él una forma aún por crear.",
+        "hu": "Javításra jó drót, de a művész talán már a születő formát látja benne."
+      }
+    },
+    {
+      "id": "deadTelephone",
+      "name": "Téléphone de verre noir",
+      "category": "object",
+      "rarity": 4,
+      "baseValue": 66,
+      "resaleValue": 26,
+      "markets": [],
+      "otherSources": [
+        "Fouilles des quatre lieux de récupération"
+      ],
+      "descriptions": {
+        "fr": "Jadis, des voix y traversaient des distances folles. Un artiste y trouverait encore une idée.",
+        "en": "Once it carried voices across impossible distances. Now it may inspire an artist.",
+        "es": "Antes llevaba voces a distancias imposibles; aún puede inspirar a un artista.",
+        "hu": "Egykor lehetetlen távolságokon át vitt hangokat; ma egy művészt ihlethet meg."
+      }
+    },
+    {
+      "id": "glassMarbles",
+      "name": "Billes de verre",
+      "category": "object",
+      "rarity": 1,
+      "baseValue": 22,
+      "resaleValue": 8,
+      "markets": [],
+      "otherSources": [
+        "Fouilles des quatre lieux de récupération"
+      ],
+      "descriptions": {
+        "fr": "De petits mondes colorés qui retrouveraient leur éclat dans une mosaïque.",
+        "en": "Little worlds of colour that could shine again inside a mosaic.",
+        "es": "Pequeños mundos de color que volverían a brillar en un mosaico.",
+        "hu": "Apró színes világok, amelyek egy mozaikban újra ragyoghatnak."
+      }
+    },
+    {
+      "id": "radioShell",
+      "name": "Radio silencieuse",
+      "category": "object",
+      "rarity": 3,
+      "baseValue": 55,
+      "resaleValue": 22,
+      "markets": [],
+      "otherSources": [
+        "Fouilles des quatre lieux de récupération"
+      ],
+      "descriptions": {
+        "fr": "Une coquille muette de voix et de musique, possible matière d’une œuvre.",
+        "en": "A mute shell of voices and music; its parts may become another work.",
+        "es": "Una carcasa muda de voces y música, posible material para una obra.",
+        "hu": "Hangok és zene néma burka, amelyből új műalkotás születhet."
+      }
+    },
+    {
+      "id": "peddlerPocketTorch",
+      "name": "Mini-lampe électrique fonctionnelle",
+      "category": "relic",
+      "rarity": 5,
+      "baseValue": 48,
+      "resaleValue": 26,
+      "markets": [
+        {
+          "market": "expeditionRelics",
+          "basePrice": 48
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une rare lumière qui fonctionne encore pour examiner ce que l’ombre dissimule.",
+        "en": "A rare working beam of light for examining what the dark conceals.",
+        "es": "Un raro haz de luz que aún funciona para mirar lo que oculta la oscuridad.",
+        "hu": "Ritka, működő fénysugár ahhoz, hogy beláss a sötétség rejtekébe."
+      }
+    },
+    {
+      "id": "peddlerIrritantSpray",
+      "name": "Aérosol irritant ancien",
+      "category": "relic",
+      "rarity": 5,
+      "baseValue": 72,
+      "resaleValue": 38,
+      "markets": [
+        {
+          "market": "expeditionRelics",
+          "basePrice": 72
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Un recours de dernière minute quand une bagarre tourne mal.",
+        "en": "A last resort to turn the tide when fists start flying.",
+        "es": "Un último recurso cuando los puños empiezan a volar.",
+        "hu": "Végső eszköz, ha elszabadulnak az öklök."
+      }
+    },
+    {
+      "id": "peddlerStaticOrb",
+      "name": "Petite sphère à arcs électriques",
+      "category": "relic",
+      "rarity": 5,
+      "baseValue": 42,
+      "resaleValue": 22,
+      "markets": [
+        {
+          "market": "expeditionRelics",
+          "basePrice": 42
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Ses arcs crépitants suffisent à attirer tous les regards d’une pièce.",
+        "en": "Its crackling arcs can turn every eye in a room toward you.",
+        "es": "Sus arcos chispeantes pueden atraer todas las miradas de una habitación.",
+        "hu": "Sercegő ívei egy egész szoba tekintetét rád fordíthatják."
+      }
+    },
+    {
+      "id": "peddlerSurvivalManual",
+      "name": "Manuel de survie illustré de l’Avant-Monde",
+      "category": "relic",
+      "rarity": 5,
+      "baseValue": 90,
+      "resaleValue": 48,
+      "markets": [
+        {
+          "market": "expeditionRelics",
+          "basePrice": 90
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Un manuel intact : ses pages savent encore comment tenir dehors.",
+        "en": "An intact guide whose pages still know how to endure the wilderness.",
+        "es": "Un manual intacto cuyas páginas todavía enseñan a resistir allá afuera.",
+        "hu": "Épen maradt kézikönyv, amely még tudja, hogyan lehet túlélni odakint."
+      }
+    },
+    {
+      "id": "peddlerCompass",
+      "name": "Boussole de poche",
+      "category": "relic",
+      "rarity": 5,
+      "baseValue": 58,
+      "resaleValue": 31,
+      "markets": [
+        {
+          "market": "expeditionRelics",
+          "basePrice": 58
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Même lorsque tous les chemins ont disparu sous la cendre, elle continue de pointer le nord.",
+        "en": "Even when every path has vanished beneath the ash, it still points north.",
+        "es": "Incluso cuando todos los caminos han desaparecido bajo la ceniza, sigue señalando el norte.",
+        "hu": "Még amikor minden út eltűnik a hamu alatt, akkor is észak felé mutat."
+      }
+    },
+    {
+      "id": "peddlerMultitool",
+      "name": "Outil multifonction pliant",
+      "category": "relic",
+      "rarity": 5,
+      "baseValue": 66,
+      "resaleValue": 35,
+      "markets": [
+        {
+          "market": "expeditionRelics",
+          "basePrice": 66
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une poignée d’outils précis pour ceux qui réparent et récupèrent.",
+        "en": "A dozen precise edges for hands that repair and recover.",
+        "es": "Herramientas precisas para manos que reparan y recuperan.",
+        "hu": "Pontos szerszámok azok kezébe, akik javítanak és mentenek."
+      }
+    },
+    {
+      "id": "peddlerThermometer",
+      "name": "Thermomètre électronique",
+      "category": "relic",
+      "rarity": 5,
+      "baseValue": 54,
+      "resaleValue": 29,
+      "markets": [
+        {
+          "market": "expeditionRelics",
+          "basePrice": 54
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Pour mesurer la chaleur lorsqu’un malade ou un mélange ne dit rien de sûr.",
+        "en": "A measure of heat when a patient or a mixture gives no clear warning.",
+        "es": "Para medir el calor cuando un paciente o mezcla no ofrece señales claras.",
+        "hu": "A hő mérésére, ha a beteg vagy a keverék semmi biztosat nem árul el."
+      }
+    },
+    {
+      "id": "peddlerStormLighter",
+      "name": "Briquet tempête",
+      "category": "relic",
+      "rarity": 5,
+      "baseValue": 50,
+      "resaleValue": 27,
+      "markets": [
+        {
+          "market": "expeditionRelics",
+          "basePrice": 50
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une étincelle qui répond même lorsque l’air étouffe les flammes.",
+        "en": "A spark that answers even when the air fights every flame.",
+        "es": "Una chispa que responde incluso cuando el aire apaga las llamas.",
+        "hu": "Szikra, amely akkor is engedelmeskedik, amikor a szél elfojtja a lángot."
+      }
+    },
+    {
+      "id": "peddlerThermalBlanket",
+      "name": "Couverture thermique argentée",
+      "category": "relic",
+      "rarity": 5,
+      "baseValue": 44,
+      "resaleValue": 23,
+      "markets": [
+        {
+          "market": "expeditionRelics",
+          "basePrice": 44
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Un refuge argenté et léger quand le froid et l’épuisement vous acculent.",
+        "en": "A thin silver refuge when exhaustion and cold have you cornered.",
+        "es": "Un refugio plateado y ligero cuando el frío y el agotamiento te acorralan.",
+        "hu": "Vékony ezüst menedék, amikor a hideg és a kimerültség sarokba szorít."
+      }
+    },
+    {
+      "id": "peddlerHandCrank",
+      "name": "Chargeur à manivelle",
+      "category": "relic",
+      "rarity": 5,
+      "baseValue": 78,
+      "resaleValue": 42,
+      "markets": [
+        {
+          "market": "expeditionRelics",
+          "basePrice": 78
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Tournez sans vous presser : un appareil épuisé pourrait reprendre vie.",
+        "en": "Turn it patiently and a dead device might wake again.",
+        "es": "Gírala con paciencia y un aparato agotado quizá despierte.",
+        "hu": "Türelmesen tekerve egy kimerült szerkezet újra életre kelhet."
+      }
+    },
+    {
+      "id": "dentedBowl",
+      "name": "Bol cabossé",
+      "category": "object",
+      "rarity": 1,
+      "baseValue": 3,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 3
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Un vieux bol peut trouver sa place dans l’étrange jardin d’un artiste.",
+        "en": "An old bowl can still find a place in an artist's strange little garden.",
+        "es": "Un cuenco viejo aún puede hallar sitio en el extraño jardín de un artista.",
+        "hu": "Egy horpadt tál is helyet kaphat egy művész különös kertjében."
+      }
+    },
+    {
+      "id": "myceliumWaterFlask",
+      "name": "Flacon d’eau de mycélium sans marque",
+      "category": "object",
+      "rarity": 1,
+      "baseValue": 8,
+      "resaleValue": 3,
+      "markets": [
+        {
+          "market": "myceliumContraband",
+          "basePrice": 8
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Douce et tentante, cette eau soulage parfois au prix d’une habitude tenace.",
+        "en": "Sweet and tempting; the relief it offers may come with a price.",
+        "es": "Dulce y tentadora; su alivio puede traer una costumbre difícil de dejar.",
+        "hu": "Édes és csábító víz; az enyhülésnek makacs szokás lehet az ára."
+      }
+    },
+    {
+      "id": "salvagedMetal",
+      "name": "Pièce de métal récupérée utile",
+      "category": "object",
+      "rarity": 1,
+      "baseValue": 1,
+      "resaleValue": 1,
+      "markets": [],
+      "otherSources": [
+        "Fouilles des quatre lieux de récupération"
+      ],
+      "descriptions": {
+        "fr": "De la ferraille pour les uns, le début d’une sculpture pour les autres.",
+        "en": "Scrap to one person, the beginning of a sculpture to another.",
+        "es": "Chatarra para unos, el comienzo de una escultura para otros.",
+        "hu": "Valakinek ócskavas, másnak egy szobor kezdete."
+      }
+    },
+    {
+      "id": "scrapCloth",
+      "name": "Épais morceau de tissu récupéré",
+      "category": "object",
+      "rarity": 1,
+      "baseValue": 1,
+      "resaleValue": 1,
+      "markets": [],
+      "otherSources": [
+        "Fouilles des quatre lieux de récupération"
+      ],
+      "descriptions": {
+        "fr": "Des fils et des chutes qu’un artiste pourrait transformer en motif.",
+        "en": "Threads and patches that an artist could turn into a new pattern.",
+        "es": "Hilos y retales que un artista podría convertir en una forma nueva.",
+        "hu": "Szálak és rongyok, amelyekből a művész új mintát alkothat."
+      }
+    },
+    {
+      "id": "foodRation",
+      "name": "Une ration de nourriture de la taille d’un bol",
+      "category": "resource",
+      "rarity": 1,
+      "baseValue": 2,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 2
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "La pâte froide n’a presque aucun goût. Elle suffit pourtant à faire taire le ventre quand le Bourdon couvre les plaintes.",
+        "en": "The cold paste has almost no flavour. Still, it silences an empty stomach while the Hum drowns out complaints.",
+        "es": "La pasta fría apenas tiene sabor. Aun así, acalla el estómago vacío cuando el Zumbido ahoga las quejas.",
+        "hu": "A hideg pépnek alig van íze. Mégis elhallgattatja az üres gyomrot, miközben a Zúgás elnyomja a panaszokat."
+      }
+    },
+    {
+      "id": "rondePortion",
+      "name": "Une portion fraîche de chair de Ronde",
+      "category": "resource",
+      "rarity": 2,
+      "baseValue": 6,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 6
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "La chair des Rondes cuit lentement et se mâche longtemps ; les jours de pénurie, personne ne demande où elle a été découpée.",
+        "en": "Ronde flesh cooks slowly and takes longer to chew; on lean days no one asks where it was cut.",
+        "es": "La carne de las Rondes tarda en cocerse y aún más en masticarse; cuando falta comida nadie pregunta dónde la cortaron.",
+        "hu": "A Rondék húsa lassan fő meg, és még lassabban rágható; szűkös napokon senki sem kérdi, honnan vágták ki."
+      }
+    },
+    {
+      "id": "waterFlask",
+      "name": "Une gourde remplie",
+      "category": "resource",
+      "rarity": 1,
+      "baseValue": 1,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 1
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une gorgée d’eau claire vaut parfois plus que la promesse d’un toit ; son bouchon se revisse toujours avec soin.",
+        "en": "A swallow of clean water can be worth more than a promised roof; the cap is always screwed back on carefully.",
+        "es": "Un trago de agua limpia a veces vale más que la promesa de un techo; el tapón siempre se cierra con cuidado.",
+        "hu": "Egy korty tiszta víz néha többet ér egy tető ígéreténél; a kupakot mindig gondosan csavarják vissza."
+      }
+    },
+    {
+      "id": "sealedRespirator",
+      "name": "un masque à cartouches serrées pour les fumées les plus lourdes",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 26,
+      "resaleValue": 9,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 26
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Ses cartouches protègent mieux des vapeurs que les masques de fortune.",
+        "en": "Cartridges hold back fumes that cheap masks cannot.",
+        "es": "Sus cartuchos filtran vapores que las máscaras improvisadas no detienen.",
+        "hu": "A patronok olyan gőzöket is kiszűrnek, amelyeket egy olcsó maszk átenged."
+      }
+    },
+    {
+      "id": "reinforcedCoat",
+      "name": "un lourd manteau doublé de pièces de métal",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 23,
+      "resaleValue": 7,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 23
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Des plaques discrètes là où le travail et les coups entament les tissus.",
+        "en": "Small plates protect the places where labour and blows wear through cloth.",
+        "es": "Unas placas protegen donde el trabajo y los golpes gastan la tela.",
+        "hu": "Kis lemezek óvják, ahol a munka és az ütés kikoptatja a szövetet."
+      }
+    },
+    {
+      "id": "sealedSleeves",
+      "name": "des manchettes doublées d’une membrane presque étanche",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 31,
+      "resaleValue": 9,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 31
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une barrière plus sûre lorsque les liquides corrosifs éclaboussent les bras.",
+        "en": "A stronger barrier when corrosive liquid splashes the arms.",
+        "es": "Una barrera más firme frente a las salpicaduras corrosivas.",
+        "hu": "Biztosabb védelem a karra fröccsenő maró folyadék ellen."
+      }
+    },
+    {
+      "id": "reinforcedBelt",
+      "name": "une ceinture renforcée aux poches profondes",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 21,
+      "resaleValue": 7,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 21
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Un peu plus de place à la taille, sans remplacer la sacoche du dos.",
+        "en": "A little extra room at the waist, without replacing the bag on your back.",
+        "es": "Algo más de espacio en la cintura, sin sustituir la bolsa de la espalda.",
+        "hu": "Egy kis többlethely az övnél, a hátizsák helyett azonban nem elég."
+      }
+    },
+    {
+      "id": "insectBar",
+      "name": "une barre dense de protéines d’insectes",
+      "category": "resource",
+      "rarity": 1,
+      "baseValue": 3,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 3
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Facile à emporter ; on ne demande pas le secret de fabrication.",
+        "en": "Easy to carry; best not ask how the paste was made.",
+        "es": "Fácil de llevar; es mejor no preguntar de qué está hecha.",
+        "hu": "Könnyű vinni; a receptet jobb nem firtatni."
+      }
+    },
+    {
+      "id": "myceliumSkewer",
+      "name": "une brochette de champignons du mycélium grillés",
+      "category": "resource",
+      "rarity": 2,
+      "baseValue": 5,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 5
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Le feu transforme même la récolte du mycélium en repas.",
+        "en": "Fire can turn even a mycelium harvest into a meal.",
+        "es": "El fuego convierte incluso la cosecha del micelio en comida.",
+        "hu": "A tűz még a micélium terméséből is ételt csinál."
+      }
+    },
+    {
+      "id": "rootFlatbread",
+      "name": "une galette de racines cuites sur la tôle",
+      "category": "resource",
+      "rarity": 1,
+      "baseValue": 3,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 3
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Des racines pilées et de la patience : une nourriture humble et solide.",
+        "en": "Pounded roots and patience make humble, filling food.",
+        "es": "Raíces machacadas y paciencia para una comida humilde y sustanciosa.",
+        "hu": "Összetört gyökerek és türelem: szerény, de tartalmas falat."
+      }
+    },
+    {
+      "id": "mushroomBroth",
+      "name": "un bol de bouillon de champignons fumant",
+      "category": "resource",
+      "rarity": 2,
+      "baseValue": 4,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 4
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "La chaleur d’un bouillon apaise autant que sa consistance nourrit.",
+        "en": "The warmth of broth comforts as much as its substance feeds.",
+        "es": "El calor reconforta casi tanto como alimenta el caldo.",
+        "hu": "A meleg leves legalább annyira vigasztal, mint amennyire táplál."
+      }
+    },
+    {
+      "id": "mushroomBeerFlask",
+      "name": "une bouteille de bière de champignon",
+      "category": "resource",
+      "rarity": 1,
+      "baseValue": 2,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 2
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une bière trouble et légèrement mousseuse ; après une longue marche, elle désaltère un peu, mais elle finit quand même par tourner la tête.",
+        "en": "Cloudy and lightly foaming, it takes the edge off thirst after a long march, though it can still turn the head.",
+        "es": "Turbia y algo espumosa, alivia un poco la sed tras una larga marcha, aunque también puede subir a la cabeza.",
+        "hu": "Zavaros, enyhén habzó ital: hosszú út után kissé csillapítja a szomjat, de könnyen a fejbe száll."
+      }
+    },
+    {
+      "id": "cutSpiritFlask",
+      "name": "une petite flasque d’alcool coupé",
+      "category": "resource",
+      "rarity": 1,
+      "baseValue": 4,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 4
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "On lui a ajouté tant d’eau que la brûlure hésite. Les jambes, elles, finissent quand même par se dérober.",
+        "en": "They have watered it down until even the burn hesitates. The legs, however, still give way in the end.",
+        "es": "Le han añadido tanta agua que hasta el ardor vacila. Las piernas, sin embargo, acaban fallando igual.",
+        "hu": "Annyi vízzel hígították, hogy még a marása is tétovázik. A lábak végül mégis felmondják a szolgálatot."
+      }
+    },
+    {
+      "id": "strongSpiritFlask",
+      "name": "une flasque de whisky de criquet",
+      "category": "resource",
+      "rarity": 3,
+      "baseValue": 36,
+      "resaleValue": 12,
+      "markets": [],
+      "otherSources": [
+        "Bouteille du bar clandestin"
+      ],
+      "descriptions": {
+        "fr": "Son col ne s’ouvre qu’une fois. La longue soirée qu’elle promet commence par une première rasade ; une fois entamée, personne n’en voudra pour cadeau.",
+        "en": "It opens only once. A long evening starts with the first pour; after that, nobody accepts it as a present.",
+        "es": "Se abre una sola vez. Una noche larga comienza con el primer trago; después nadie la aceptará como regalo.",
+        "hu": "Csak egyszer bontják fel. Egy hosszú este az első korttyal kezdődik; utána senki sem fogadja el ajándékba."
+      }
+    },
+    {
+      "id": "whiteDeathRakiaFlask",
+      "name": "une petite bouteille de rakia de la Mort Blanche",
+      "category": "resource",
+      "rarity": 4,
+      "baseValue": 63,
+      "resaleValue": 21,
+      "markets": [],
+      "otherSources": [
+        "Bouteille du bar clandestin"
+      ],
+      "descriptions": {
+        "fr": "Presque transparente, elle brûle jusqu’aux yeux. Une bouteille pour plusieurs rasades, mais on n’offre pas ce qu’on a déjà entamé.",
+        "en": "Almost clear, it burns to the eyes. A bottle lasts several pours, but no one gives an opened bottle as a gift.",
+        "es": "Casi transparente, quema hasta los ojos. Dura varios tragos, pero nadie regala una botella empezada.",
+        "hu": "Szinte átlátszó, a szemig éget. Több kortyra elég, de felbontott palackot senki sem ad ajándékba."
+      }
+    },
+    {
+      "id": "magnifyingLens",
+      "name": "une loupe rayée",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 9,
+      "resaleValue": 3,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 9
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une rayure sur le métal ou une signature dissimulée : de pareils détails décident parfois du juste prix.",
+        "en": "A scratch on the metal or a hidden mark: such details can decide what something is truly worth.",
+        "es": "Una raya en el metal o una marca oculta: esos detalles a veces deciden el verdadero valor de algo.",
+        "hu": "Karcolás a fémen, elrejtett jel: néha egy ilyen apróság dönti el, mi mennyit ér valójában."
+      }
+    },
+    {
+      "id": "smithingHammer",
+      "name": "un marteau de forge compact",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 12,
+      "resaleValue": 4,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 12
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Le fer résiste moins longtemps lorsqu’on sait où porter le coup, et cette tête a déjà connu bien des enclumes.",
+        "en": "Iron yields sooner when you know where to strike, and this head has met many an anvil.",
+        "es": "El hierro cede antes cuando se sabe dónde golpear, y esta cabeza ha conocido muchos yunques.",
+        "hu": "A vas hamarabb enged, ha tudod, hová üss, és ez a kalapácsfej sok üllőt megjárt."
+      }
+    },
+    {
+      "id": "snareKit",
+      "name": "un jeu de collets et de petits pièges pour les terres mortes",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 6,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 5
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Quelques boucles de fil, des attaches et les bons nœuds : au-delà des murs, les rongeurs trouvent parfois le chemin d’un piège avant celui des provisions.",
+        "en": "A few wire loops, fastenings and the right knots: beyond the walls, a rat may find the snare before it finds your rations.",
+        "es": "Unos lazos de alambre, ataduras y nudos bien hechos: más allá de los muros, un roedor puede encontrar la trampa antes que las raciones.",
+        "hu": "Néhány dróthurok, kapocs és jó csomó: a falakon túl a patkány hamarabb találhat a csapdára, mint az elemózsiára."
+      }
+    },
+    {
+      "id": "patientRootTreatise",
+      "name": "un petit traité manuscrit d’un ancien membre de la Racine Patiente",
+      "category": "equipment",
+      "rarity": 3,
+      "baseValue": 18,
+      "resaleValue": 6,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 18
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Un ancien de la Racine Patiente y a consigné les secrets du mycélium : champignons, Mort Blanche, Crocheuses et Rondes. Certaines marges semblent écrites à la hâte.",
+        "en": "A former member of the Patient Root wrote down what they knew of the mycelium: fungi, the White Death, the Crocheuses and Rondes. Some notes in the margins look hurried.",
+        "es": "Un antiguo miembro de la Raíz Paciente anotó cuanto sabía del micelio: hongos, la Muerte Blanca, las Crocheuses y las Rondes. Algunas notas parecen escritas con prisa.",
+        "hu": "A Türelmes Gyökér egykori tagja leírta, amit a micéliumról tudott: gombák, Fehér Halál, Crocheuses és Rondék. A margóra néhol sietve írtak."
+      }
+    },
+    {
+      "id": "hookedKnife",
+      "name": "un couteau de coupe recourbé",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 9,
+      "resaleValue": 3,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 9
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Sa lame recourbée tranche les fibres d’une Ronde ; prise dans le bon mécanisme, elle peut aussi refermer un piège sur un rongeur.",
+        "en": "Its curved blade cuts Ronde fibres; set into the right mechanism, it can also spring a trap on a rat.",
+        "es": "Su hoja curva corta las fibras de una Ronde; colocada en el mecanismo adecuado, también puede cerrar una trampa sobre un roedor.",
+        "hu": "Görbe pengéje elvágja a Rondék rostjait; megfelelő szerkezetbe fogva rágcsálócsapdát is zárhat."
+      }
+    },
+    {
+      "id": "skinningKnife",
+      "name": "un couteau à dépecer usé",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 9,
+      "resaleValue": 3,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 9
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "La viande se conserve ou se gâte dès la première entaille ; cette lame connaît les bons tendons.",
+        "en": "Meat keeps or spoils from the first cut; this blade knows where the tendons lie.",
+        "es": "La carne se conserva o se estropea desde el primer corte; esta hoja conoce los tendones adecuados.",
+        "hu": "A hús az első vágásnál dől el, hogy eltartható marad-e; ez a penge ismeri az inak helyét."
+      }
+    },
+    {
+      "id": "waxedPouch",
+      "name": "une petite pochette cirée",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 4,
+      "resaleValue": 1,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 4
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Même lorsque l’humidité ronge les réserves, la cire et les coutures tiennent les précieuses portions à l’abri.",
+        "en": "Even when damp creeps into the stores, its wax and seams shelter the precious portions inside.",
+        "es": "Incluso cuando la humedad se cuela en las reservas, la cera y las costuras protegen las preciadas raciones.",
+        "hu": "Még ha nedvesség kúszik is a raktárba, a viasz és a varrás megóvja a benne őrzött értékes adagokat."
+      }
+    },
+    {
+      "id": "ropeCoil",
+      "name": "Rouleau de corde",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 5,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 5
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Bien nouée autour d’une charge, elle épargne aux épaules des efforts inutiles sur les longues distances.",
+        "en": "Tied properly around a load, it spares tired shoulders needless strain over long distances.",
+        "es": "Bien atada a una carga, ahorra a los hombros esfuerzos inútiles durante los trayectos largos.",
+        "hu": "Ha jól kötözik a teherre, a hosszú úton fölösleges erőfeszítéstől kíméli a vállakat."
+      }
+    },
+    {
+      "id": "carePouch",
+      "name": "une trousse de soins au cuir craquelé",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 11,
+      "resaleValue": 4,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 11
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Devant ses linges propres, même une main tremblante peut consentir à se laisser soigner.",
+        "en": "The sight of its clean bandages can persuade even a trembling hand to accept care.",
+        "es": "Al ver sus vendas limpias, hasta una mano temblorosa puede dejarse cuidar.",
+        "hu": "Tiszta kötései láttán még a remegő kéz is hajlandó elfogadni a segítséget."
+      }
+    },
+    {
+      "id": "herbalismBook",
+      "name": "un vieux livre d’herboristerie aux pages tachées de sève",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 16,
+      "resaleValue": 5,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 16
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Des feuilles séchées marquent les pages où plantes, infusions et mélanges se répondent ; les recettes qui soignent y voisinent avec celles qui empoisonnent.",
+        "en": "Dried leaves mark pages of plants, infusions and mixtures; the remedies that heal lie uncomfortably close to the ones that poison.",
+        "es": "Hojas secas marcan las páginas de plantas, infusiones y mezclas; los remedios que curan están demasiado cerca de los que envenenan.",
+        "hu": "Szárított levelek jelölik a növények, főzetek és keverékek oldalait; a gyógyító receptek közelében mérgezők is akadnak."
+      }
+    },
+    {
+      "id": "shortClub",
+      "name": "une courte matraque d’acier",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 7,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 7
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "L’acier pèse dans la paume. Sa garde usée rappelle les heures passées à tenir une porte contre une foule en colère.",
+        "en": "Steel weighs heavily in the palm. Its worn grip remembers long hours holding a door against an angry crowd.",
+        "es": "El acero pesa en la mano. La empuñadura gastada recuerda las horas de contener a una multitud furiosa ante una puerta.",
+        "hu": "Az acél súlyosan nehezedik a tenyérbe. Kopott markolata dühös tömeg előtt őrzött ajtókra emlékeztet."
+      }
+    },
+    {
+      "id": "notebook",
+      "name": "un mince carnet scellé",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 7,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 7
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Les traces et les contradictions tiennent parfois sur une même page, pour qui prend le temps de les rapprocher.",
+        "en": "Traces and contradictions sometimes fit on the same page, for anyone patient enough to compare them.",
+        "es": "Las huellas y contradicciones a veces caben en una misma página, para quien sabe compararlas.",
+        "hu": "A nyomok és ellentmondások néha ugyanarra a lapra férnek, ha valaki türelmesen összeveti őket."
+      }
+    },
+    {
+      "id": "sketchbook",
+      "name": "un carnet de croquis relié de tissu",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 9,
+      "resaleValue": 3,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 9
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Dans ses pages, on apprend à reconnaître ce qu’un débris vaut encore et la forme qu’il pourrait prendre.",
+        "en": "Its pages teach the eye what a broken thing might still be worth, and what shape it could take.",
+        "es": "Sus páginas enseñan a reconocer lo que aún vale un objeto roto y la forma que podría adoptar.",
+        "hu": "Lapjai megtanítanak felismerni, mit érhet még a törött holmi, és milyen alakot ölthet."
+      }
+    },
+    {
+      "id": "fireStriker",
+      "name": "un briquet à silex",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 6,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 6
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une étincelle patiente pour qui part au-delà des murs encore chauds.",
+        "en": "A patient spark for someone setting out beyond the warm walls.",
+        "es": "Una chispa tenaz para quien sale más allá de los muros cálidos.",
+        "hu": "Makacs szikra annak, aki a meleg falakon túlra indul."
+      }
+    },
+    {
+      "id": "debtLedger",
+      "name": "un registre de dettes marqué d’encoches",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 14,
+      "resaleValue": 4,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 14
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Chaque trait rappelle un débiteur, chaque page une visite qui pourrait mal finir.",
+        "en": "Every mark recalls a debtor, every page a visit that could end badly.",
+        "es": "Cada marca recuerda a un deudor y cada página una visita peligrosa.",
+        "hu": "Minden vonás egy adóst, minden oldal egy balul végződő látogatást idéz."
+      }
+    },
+    {
+      "id": "foldingKnife",
+      "name": "un couteau pliant",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 7,
+      "resaleValue": 2,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 7
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Dans les ruelles comme au-delà des murs, une lame de poche peut éviter de finir les mains vides face au danger.",
+        "en": "In the alleys and beyond the walls alike, a pocket blade can keep danger from finding you empty-handed.",
+        "es": "En los callejones y más allá de los muros, una hoja de bolsillo evita afrontar el peligro con las manos vacías.",
+        "hu": "A sikátorokban és a falakon túl is jobb, ha veszély esetén akad egy penge a zsebben, mint ha üres kézzel maradnánk."
+      }
+    },
+    {
+      "id": "escortBadge",
+      "name": "un insigne d’escorte usé à force d’être serré dans la main",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 14,
+      "resaleValue": 4,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 14
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Quand les voix montent et que la foule se rapproche, son métal usé rappelle de tenir bon sans laisser voir la peur.",
+        "en": "As voices rise and the crowd draws close, its worn metal reminds the bearer to stand firm without showing fear.",
+        "es": "Cuando suben las voces y la multitud se acerca, su metal gastado recuerda que hay que mantenerse firme sin mostrar miedo.",
+        "hu": "Amikor emelkednek a hangok és a tömeg közelebb nyomul, kopott féme arra emlékeztet, hogy félelem nélkül kell helytállni."
+      }
+    },
+    {
+      "id": "speechNotes",
+      "name": "un porte-notes couvert d’arguments repris à la marge",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 11,
+      "resaleValue": 4,
+      "markets": [
+        {
+          "market": "workshopOrders",
+          "basePrice": 11
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Les discours les plus assurés commencent parfois par des phrases raturées.",
+        "en": "Even the surest speeches begin as crossed-out sentences.",
+        "es": "Hasta los discursos más firmes empiezan con frases tachadas.",
+        "hu": "A legbiztosabb beszédek is áthúzott mondatokkal kezdődnek."
+      }
+    },
+    {
+      "id": "markedDice",
+      "name": "deux dés aux angles discrètement retravaillés",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 11,
+      "resaleValue": 4,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 11
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Leur poids légèrement faussé rappelle que la valeur d’une mise se négocie autant dans les ruelles qu’autour d’une table.",
+        "en": "Their slightly false weight recalls how the price of a wager is negotiated in the lanes as much as at a gaming table.",
+        "es": "Su peso ligeramente falseado recuerda que el precio de una apuesta se negocia tanto en los callejones como en la mesa.",
+        "hu": "Alig észrevehetően elcsalt súlyuk emlékeztet: a tét értékéről a sikátorokban éppúgy alkudoznak, mint a játékasztalnál."
+      }
+    },
+    {
+      "id": "pryBar",
+      "name": "un petit pied-de-biche",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 8,
+      "resaleValue": 3,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 8
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Glissé au bon endroit et manié sans précipitation, il ouvre ce qui résistait sans réveiller toute la rue.",
+        "en": "Placed just right and handled without haste, it opens a stubborn gap without waking the whole street.",
+        "es": "Colocado con cuidado y manejado sin prisa, abre lo atascado sin despertar a toda la calle.",
+        "hu": "A megfelelő résbe csúsztatva, kapkodás nélkül nyit, anélkül hogy az egész utcát felverné."
+      }
+    },
+    {
+      "id": "scavengerProbe",
+      "name": "une longue sonde de fouille terminée par un crochet",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 9,
+      "resaleValue": 3,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 9
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Sous les gravats, elle rencontre les vides et les objets enfouis bien avant que les doigts s’y risquent.",
+        "en": "Under the rubble it finds hollow places and buried things long before fingers have to reach inside.",
+        "es": "Bajo los escombros encuentra huecos y objetos enterrados mucho antes de que se arriesguen los dedos.",
+        "hu": "A romok alatt üregekre és eltemetett tárgyakra bukkan, mielőtt bárkinek a kezével kellene benyúlnia."
+      }
+    },
+    {
+      "id": "learningSlate",
+      "name": "une ardoise d’étude aux bords ébréchés",
+      "category": "equipment",
+      "rarity": 1,
+      "baseValue": 8,
+      "resaleValue": 3,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 8
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "On y recommence cent fois le même signe, jusqu’au jour où la main le retrouve sans hésiter.",
+        "en": "The same sign is written a hundred times, until one day the hand remembers it without hesitation.",
+        "es": "Se repite el mismo signo cien veces, hasta que un día la mano lo recuerda sin vacilar.",
+        "hu": "Ugyanazt a jelet százszor írják rá, míg egy napon a kéz már tétovázás nélkül emlékszik."
+      }
+    },
+    {
+      "id": "listeningCone",
+      "name": "un cornet d’écoute façonné dans une tôle mince",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 10,
+      "resaleValue": 4,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 10
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Une vibration, un froissement derrière un mur : parfois le danger s’annonce à ceux qui savent écouter.",
+        "en": "A tremor, a rustle behind a wall: sometimes danger speaks first to those who know how to listen.",
+        "es": "Una vibración, un roce tras el muro: a veces el peligro se anuncia a quien sabe escuchar.",
+        "hu": "Rezdülés, nesz a fal mögött: a veszély néha előbb szól ahhoz, aki tud hallgatózni."
+      }
+    },
+    {
+      "id": "forgedPasses",
+      "name": "une liasse de laissez-passer aux cachets imités",
+      "category": "equipment",
+      "rarity": 2,
+      "baseValue": 15,
+      "resaleValue": 5,
+      "markets": [
+        {
+          "market": "central",
+          "basePrice": 15
+        }
+      ],
+      "otherSources": [],
+      "descriptions": {
+        "fr": "Les cachets sont imparfaits ; leur force vient surtout de l’assurance avec laquelle on tend ces papiers.",
+        "en": "The seals are imperfect; most of their power lies in the confidence of the hand that presents them.",
+        "es": "Los sellos son imperfectos; su fuerza está en la seguridad de la mano que muestra los papeles.",
+        "hu": "A pecsétek nem tökéletesek; erejük nagy része abban a magabiztos kézben rejlik, amely felmutatja őket."
+      }
+    },
+    {
+      "id": "smokedMushroomRoll",
+      "name": "une cigarette torsadée de champignon préparé",
+      "category": "resource",
+      "rarity": 3,
+      "baseValue": 7,
+      "resaleValue": 2,
+      "markets": [],
+      "otherSources": [
+        "Fournisseur clandestin connu"
+      ],
+      "descriptions": {
+        "fr": "Sous le papier couleur d’os, une fumée douce, farineuse et amère. Pendant un moment, les mains tremblantes semblent retrouver le calme.",
+        "en": "Bone-pale paper, a sweet, floury bitterness in its smoke. For a while the shaking hands seem to remember stillness.",
+        "es": "Bajo el papel color hueso sale un humo dulce, harinoso y amargo. Por un rato, las manos temblorosas parecen recuperar la calma.",
+        "hu": "A csontszínű papír alól édeskés, lisztes, keserű füst száll fel. A remegő kéz egy időre újra nyugodtnak tűnik."
+      }
+    },
+    {
+      "id": "stimulantPowderSachet",
+      "name": "un petit sachet de poudre stimulante",
+      "category": "resource",
+      "rarity": 4,
+      "baseValue": 11,
+      "resaleValue": 3,
+      "markets": [],
+      "otherSources": [
+        "Fournisseur clandestin connu"
+      ],
+      "descriptions": {
+        "fr": "Un peu de poussière pâle promet de porter les jambes épuisées plus loin qu’elles ne devraient aller. Demain réclamera son dû.",
+        "en": "A pinch of pale dust promises to carry weary feet further than they should go. Tomorrow will demand the debt.",
+        "es": "Una pizca de polvo pálido promete llevar las piernas exhaustas más allá de sus fuerzas. Mañana pasará la cuenta.",
+        "hu": "Egy csipet sápadt por azt ígéri, hogy a kimerült lábakat is továbbviszi. Holnap azonban benyújtja a számlát."
+      }
+    }
+  ]
+}

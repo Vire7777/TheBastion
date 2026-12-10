@@ -1,0 +1,164 @@
+{
+  "sequence": 42,
+  "id": "long_condemned_housing",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.condemned.decision.informed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.decision.uncertain",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.result.evicted",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.result.stayed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.result.treated",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.result.treatment_refused",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 20,
+  "notes": "Sept clés relues en quatre langues. Ouverture et réaction au maintien déjà naturelles conservées. Les résultats d’examen montrent le désaccord sans lire les pensées ; l’examen infructueux reste incertain. Expulsion décrite par les affaires sorties, sans garantie de relouer ; traitement assorti de vigilance, compatible avec l’aggravation possible. Échec de persuasion sans diagnostic sur le rang du joueur. Correctifs d’affichage condemned-inspected-stayed-owner-name et condemned-direct-stayed-owner-name appliqués séparément par la racine : seuls owner sont ajoutés, resident conservé. Test source ciblé à huit cas avant sauvegarde. Aucun autre calcul, gain ou règle changé.",
+  "entries": {
+    "long.condemned.decision.informed": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Le mycélium est bien là, mais il n'a pris qu'un pan de mur. Avec un traitement, l'immeuble n'a sans doute pas besoin d'être vidé. {owner} se sert d'un vrai danger pour obtenir une expulsion plus rentable. {resident}, de son côté, fait comme si ce danger ne pouvait pas grossir.",
+        "after": "Le mycélium n’a pris qu’un pan de mur. Avec un traitement, l’immeuble n’a sans doute pas besoin d’être vidé. « Il faut vider », insiste pourtant {owner}, avant de reparler des loyers après les travaux. {resident} montre le reste du mur. « C’est un seul pan. Pourquoi faudrait-il partir ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "The mycelium is there, all right, but it has only taken one stretch of wall. With treatment, the building probably doesn't need emptying. {owner} is using a real danger to get a more profitable eviction. {resident}, for their part, is acting as if that danger couldn't grow.",
+        "after": "The mycelium has only taken one stretch of wall. With treatment, the building probably does not need emptying. “It has to be cleared,” {owner} insists, before returning to the rents after the repairs. {resident} points to the rest of the wall. “It’s one stretch. Why should we leave?”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "El micelio está ahí, sin duda, pero solo ha tomado un trozo de pared. Con un tratamiento, seguramente no haga falta vaciar el edificio. {owner} se aprovecha de un peligro real para conseguir un desalojo más rentable. {resident}, por su parte, hace como si ese peligro no pudiera crecer.",
+        "after": "El micelio solo ha tomado un tramo de pared. Con un tratamiento, seguramente no haga falta vaciar el edificio. «Hay que desalojarlo», insiste {owner}, antes de volver a hablar de los alquileres tras las obras. {resident} señala el resto de la pared. «Es solo un tramo. ¿Por qué tenemos que irnos?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A micélium tényleg ott van, de csak egy falszakaszt lepett be. Kezeléssel valószínűleg nem kell kiüríteni az egész házat. {owner} egy valódi veszélyt használ ki, hogy jövedelmezőbb kilakoltatást érjen el. {resident} pedig úgy tesz, mintha ez a veszély nem nőhetne tovább.",
+        "after": "A micélium csak egy falszakaszt lepett be. Kezeléssel valószínűleg nem kell kiüríteni az egész házat. „Ki kell üríteni” – erősködik {owner}, majd megint a javítás utáni lakbérekről beszél. {resident} a fal többi részére mutat. „Ez csak egy szakasz. Miért kellene elmennünk?”"
+      }
+    },
+    "long.condemned.decision.uncertain": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Personne ici ne peut vous dire si ce mur va tenir ou empirer. {owner} grossit le danger. {resident} le minimise. Chacun a ses raisons, et les gardes attendent quand même que vous tranchiez.",
+        "after": "Votre examen ne suffit pas à dire si le mur tiendra. « Vous allez les laisser dormir dessous ? » demande {owner}. {resident} répond aussitôt : « On va dormir où, alors ? Dans la rue ? » Les gardes attendent votre décision."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Nobody here can tell you whether this wall will hold or get worse. {owner} plays the danger up. {resident} plays it down. Each has their reasons, and the guards are still waiting for you to decide.",
+        "after": "Your inspection is not enough to tell whether the wall will hold. “You’re going to let them sleep under it?” {owner} asks. {resident} answers at once. “Where are we supposed to sleep, then? In the street?” The guards wait for your decision."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Aquí nadie puede decirte si esta pared aguantará o irá a peor. {owner} exagera el peligro. {resident} le quita importancia. Cada cual tiene sus motivos, y los guardias siguen esperando a que decidas.",
+        "after": "Tu inspección no basta para saber si la pared aguantará. «¿Vas a dejar que duerman debajo?», pregunta {owner}. {resident} responde enseguida: «¿Y dónde vamos a dormir? ¿En la calle?» Los guardias esperan tu decisión."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Itt senki sem tudja megmondani, kitart-e a fal, vagy rosszabb lesz. {owner} felnagyítja a veszélyt. {resident} lekicsinyli. Mindkettőnek megvan rá az oka, az őrök pedig akkor is a te döntésedre várnak.",
+        "after": "A vizsgálatod alapján nem tudod megmondani, kitart-e a fal. „Hagyja, hogy alatta aludjanak?” – kérdezi {owner}. {resident} rögtön válaszol. „Akkor hol aludjunk? Az utcán?” Az őrök a döntésedre várnak."
+      }
+    },
+    "long.condemned.result.evicted": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous faites appliquer l'expulsion. {owner} récupère son bâtiment. {resident} se retrouve dehors avec ses affaires avant que la contamination ait pu tourner à l'urgence. Plus personne ne dort contre ce mur, et l'immeuble pourra se relouer au prix fort.",
+        "after": "Vous faites appliquer l’expulsion. Les affaires descendent par l’escalier, paquet après paquet. {resident} les rassemble sur le trottoir. {owner} attend que le dernier sac soit dehors, puis referme la porte sur le mur pâle."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You enforce the eviction. {owner} gets the building back. {resident} ends up outside with their belongings before the contamination can turn into an emergency. Nobody sleeps against that wall any more, and the place can be let again at a premium.",
+        "after": "You enforce the eviction. Belongings come down the stairs, bundle after bundle. {resident} gathers them on the pavement. {owner} waits until the last sack is outside, then closes the door on the pale wall."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Haces cumplir el desalojo. {owner} recupera su edificio. {resident} acaba en la calle con sus cosas antes de que la contaminación se convierta en una emergencia. Ya nadie duerme junto a esa pared, y el inmueble podrá volver a alquilarse a buen precio.",
+        "after": "Haces cumplir el desalojo. Las pertenencias bajan por la escalera, bulto tras bulto. {resident} las reúne en la acera. {owner} espera a que salga el último saco y cierra la puerta, dejando dentro la pared pálida."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Végrehajtatod a kilakoltatást. {owner} visszakapja az épületet. {resident} a holmijával az utcán találja magát, mielőtt a fertőzésből vészhelyzet lehetne. Annál a falnál már senki sem alszik, a házat pedig borsos áron lehet újra kiadni.",
+        "after": "Végrehajtatod a kilakoltatást. Csomag csomag után kerül le a lépcsőn. {resident} a járdán gyűjti össze a holmikat. {owner} megvárja, amíg az utolsó zsák is kint van, aztán rácsukja az ajtót a sápadt falra."
+      }
+    },
+    "long.condemned.result.treated": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} paie le traitement, non sans protester. {resident} peut rester. On retire les parties atteintes et on traite le mur ; personne de sérieux ne promet que cela dispense de le surveiller.",
+        "after": "{owner} paie le traitement en protestant. Les parties atteintes sont retirées et le mur est traité. {resident} peut rester. « Regardez régulièrement si ça reprend », prévient une voix en rangeant les outils."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} pays for treatment, protesting all the way. {resident} can stay. The affected sections are removed and the wall treated; nobody sensible promises it won't need watching.",
+        "after": "{owner} pays for treatment, protesting. The affected sections are removed and the wall is treated. {resident} can stay. “Keep checking for new growth,” someone warns while putting the tools away."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} paga el tratamiento, entre protestas. {resident} puede quedarse. Retiran las zonas afectadas y tratan el muro; nadie con sensatez promete que ya no haga falta vigilarlo.",
+        "after": "{owner} paga el tratamiento entre protestas. Retiran las partes afectadas y tratan la pared. {resident} puede quedarse. «Vigilad de vez en cuando por si vuelve a salir», advierte una voz mientras recogen las herramientas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} tiltakozva ugyan, de kifizeti a kezelést. {resident} maradhat. Eltávolítják az érintett részeket, kezelik a falat; azt senki nem ígéri, hogy többé nem kell ellenőrizni.",
+        "after": "{owner} tiltakozva kifizeti a kezelést. Eltávolítják az érintett részeket, és kezelik a falat. {resident} maradhat. „Időnként nézzék meg, nem kezd-e újra terjedni” – szól valaki, miközben elrakja a szerszámokat."
+      }
+    },
+    "long.condemned.result.treatment_refused": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} refuse de payer. « Si le traitement rate, qui sera responsable ? Vous ? » Vous n'avez pas assez d'autorité pour imposer les travaux. L'expulsion reste contestée, le mur contaminé.",
+        "after": "{owner} refuse de payer. « Si le traitement rate, qui sera responsable ? Vous ? » La discussion tourne en rond. Les travaux ne commencent pas ; l’expulsion reste contestée, le mur contaminé."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} refuses to pay. \"And if treatment fails, who's responsible? You?\" You lack the authority to force the work. The eviction remains disputed and the wall contaminated.",
+        "after": "{owner} refuses to pay. “And if the treatment fails, who’s responsible? You?” The discussion goes in circles. Work never starts; the eviction remains disputed and the wall contaminated."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} se niega a pagar. «Si falla el tratamiento, ¿quién responde? ¿Tú?» No tienes autoridad suficiente para imponer las obras. El desalojo sigue en disputa y la pared, contaminada.",
+        "after": "{owner} se niega a pagar. «Si falla el tratamiento, ¿quién responde? ¿Tú?» La discusión no lleva a ninguna parte. Las obras no empiezan; el desalojo sigue en disputa y la pared, contaminada."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{owner} nem hajlandó fizetni. „Ha nem használ a kezelés, ki felel érte? Maga?” Nincs elég tekintélyed kikényszeríteni a munkát. A kilakoltatás vitatott marad, a fal fertőzött.",
+        "after": "{owner} nem hajlandó fizetni. „Ha nem használ a kezelés, ki felel érte? Maga?” A vita nem jut előrébb. A munka nem kezdődik el; a kilakoltatás vitatott marad, a fal fertőzött."
+      }
+    }
+  }
+}

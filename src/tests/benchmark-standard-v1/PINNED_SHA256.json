@@ -1,0 +1,13 @@
+{
+  "protocol": "SOUPIR_BENCHMARK_STANDARD_V1_2026-11-04",
+  "files": {
+    "PROFILES_AND_CONTRACT.json": "d76f876944767ae3b115da9523deb3285a30ac5d8bebdd93b13de555bfd69307",
+    "profiles-v1.mjs": "495b6a685ed8cc0b0e344ce4f9ddb95d9bf2facf0c7b0ff46e936891e9f6d2f2",
+    "narrative-bot-v1.mjs": "a8bc108ae3cf24a1451b5c72faf63b73b25d6fdf165ee647a18d3416facc979f",
+    "explorateur-fidele-v1.mjs": "5ee0a183e33df20692b421564b7752aa19f4db5e06e87352aadb983a05d446d5",
+    "social-100d-v1.mjs": "cd1096f7ea2f95135afec08b4226cb61255127d5d5b28abf752e3f4bb0e8a1b6",
+    "survival-300d-v1.mjs": "20f6a895676bc0ae6439b20c750c7eb5cebeeb9cb11524a53fb18da4fc39464a",
+    "run-reference-100d.sh": "683eaac70164a0015735f2e0a6228597502b7ddcfc6c04164a9daa309f841dcd",
+    "analyze-results-v1.py": "b2bcf7b38c3d63f6eb5587a148c310728f76b44ff5cacdf85a806bc29de20c50"
+  }
+}

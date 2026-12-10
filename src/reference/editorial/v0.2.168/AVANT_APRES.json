@@ -1,0 +1,726 @@
+{
+  "version": "0.2.168",
+  "base": "0.2.167",
+  "events": [
+    "serial_expedition_body",
+    "serial_mycelium_body",
+    "serial_restaurant_body",
+    "serial_assembly_body",
+    "studio_reserve_141",
+    "studio_artworks_141"
+  ],
+  "translations": {
+    "fr": {
+      "serial.expedition.lead": {
+        "before": "Personne ne crie les départs dans la Cour des expéditions. Aucun équipage ne charge. Sur le convoi préparé pour les Brûleurs, quelqu’un a hissé un cadavre et l’a ligoté là-haut, bien en vue. La cour est bouclée pour la journée. Nombre de départs prévus annulés : {cancelled}.",
+        "after": "Dans la Cour des expéditions, un porteur tient une caisse à bout de bras depuis trop longtemps.\n\n— Je la pose où, maintenant ?\n— Nulle part. Regarde là-haut.\n\nSur le convoi préparé pour les Brûleurs, un adulte a été attaché en hauteur. Il est mort. Un équipier couvre la bouche de sa collègue quand elle commence à appeler quelqu'un ; elle lui écarte la main, furieuse.\n\n— Je sais ce que j'ai vu. Va chercher les gardes, toi.\n\nLes chargements restent au sol et la cour est fermée pour la journée. Départs annulés : {cancelled}."
+      },
+      "serial.expedition.rumours": {
+        "before": "« Les Brûleurs. Qui d'autre ? » Une voix accuse le Conseil, une autre la Racine patiente. On dispute jusqu'à la loyauté du mort. La cendre froide dans sa bouche, en revanche, n'a toujours pas d'explication.",
+        "after": "— Les Brûleurs l'ont fait, dit un homme.\n— Tu dis ça à chaque fois qu'il arrive quelque chose, répond la femme qui devait conduire le convoi.\n— Et toi, tu les défends toujours.\n\nUn autre accuse le Conseil, puis quelqu'un prononce le nom de la Racine patiente. Le porteur, lui, voudrait surtout savoir s'il doit rapporter sa caisse. Une personne qui a vu le corps parle de cendre froide dans sa bouche, avec une odeur de résine amère. Personne ne sait l'expliquer."
+      },
+      "serial.expedition.result.inspect": {
+        "before": "La cendre est froide et sent la résine amère. Elle a été tassée dans la bouche après la mort. Personne ne fait ça par accident.",
+        "after": "Un gardien vous laisse regarder assez près pour examiner la bouche. La cendre est froide et mêlée de résine amère de cèdre ; elle y a été tassée après la mort.\n\n— On peut le descendre maintenant ? demande un porteur derrière vous.\n— Attends les responsables.\n— C'est toujours ce qu'on dit.\n\nVous notez la cendre et le moment où elle a été placée. Vous n'avez toujours pas le nom de celui qui l'a fait."
+      },
+      "serial.expedition.result.listen": {
+        "before": "« Je dis pas que c'est eux. Je dis qu'ils en seraient capables. » Les accusations tournent en rond. Les gens qui ont vu le corps s'accordent sur un seul détail : la cendre sentait une résine amère.",
+        "after": "— J'ai pas dit que c'étaient eux. J'ai dit que ça leur ressemblait.\n— C'est pas la même chose ?\n— Justement, non.\n\nLa dispute repart. Une femme qui a aperçu le corps s'impatiente :\n— Vous pouvez vous taire deux secondes ? Il y avait de la cendre dans sa bouche. Ça sentait la résine, très fort.\n\nVous retenez ce détail. Pour le reste, les témoins n'ont ni le même récit ni le même coupable."
+      },
+      "serial.expedition.result.leave": {
+        "before": "Vous partez. Le convoi reste immobilisé sous le cadavre et rien ne quittera le Bastion par cette cour aujourd'hui.",
+        "after": "Vous quittez la cour. Derrière vous, quelqu'un demande encore où ranger les caisses, et personne ne lui répond.\n\nLe convoi des Brûleurs reste immobilisé sous le corps. Aucun départ ne reprendra aujourd'hui."
+      },
+      "serial.expedition.closed": {
+        "before": "La Cour des expéditions reste à l’arrêt pour le reste de la journée. Les départs sont annulés, les équipes ont été renvoyées et le convoi des Brûleurs reste immobilisé sous surveillance.",
+        "after": "La Cour des expéditions reste fermée pour la journée. Les équipes renvoyées discutent encore des départs annulés ; le convoi préparé pour les Brûleurs demeure sous surveillance, avec le corps qui y a été découvert."
+      },
+      "serial.mycelium.lead": {
+        "before": "Un cri traverse l'atelier, et les machines s'arrêtent l'une après l'autre. On a retrouvé un ouvrier mort, coincé dans un étroit canal technique à côté des cuves de collecte. Les contremaîtres crient déjà à tout le monde de ne toucher à rien.",
+        "after": "Le premier cri se perd dans le vacarme des presses. Au deuxième, un ouvrier tire l'arrêt ; les machines s'immobilisent l'une après l'autre.\n\n— Qui est en bas ?\n— Personne n'est censé descendre là.\n\nUn corps est coincé dans l'étroit canal technique, près des cuves de collecte. Un collègue reconnaît les vêtements et essaie d'avancer ; le contremaître lui barre le passage.\n\n— Laisse-moi passer, je travaille avec lui !\n— Justement. Ne touche à rien.\n\nUne presse encore chaude claque en refroidissant. Personne n'ose la relancer."
+      },
+      "serial.mycelium.result.inspect": {
+        "before": "Un petit tube ciré part du poste de la victime, à l’abri des regards. Il servait à siphonner de faibles quantités d’eau de mycélium avant la mesure officielle. Le tube a été ouvert et vidé.",
+        "after": "Sous le poste du mort, un petit tube ciré descend vers le circuit de collecte. Il permettait de détourner de faibles quantités d'eau de mycélium avant la mesure officielle. Quelqu'un l'a ouvert et vidé.\n\n— Ça fait combien de temps qu'il est là ? demande un ouvrier.\n— Le tube ou le corps ?\n\nL'autre ne répond pas. Vous consignez le détournement, sans prétendre savoir qui a vidé le tube ni qui a tué l'ouvrier."
+      },
+      "serial.mycelium.result.inspect_unclear": {
+        "before": "Le canal technique est un chaos, mais un autre ouvrier finit par montrer un tube caché sous le poste du mort. Quelqu'un détournait de l'eau de mycélium ici.",
+        "after": "Le canal est trop encombré pour reconstituer ce qui s'est passé. Un ouvrier se penche pourtant, vous agrippe la manche et désigne un tube dissimulé sous le poste du mort.\n\n— Ça, c'est pas une conduite normale. J'en pose toute la journée, je le saurais.\n\nLe tube servait à détourner de l'eau de mycélium. Vous ne savez pas encore à qui elle allait ni ce qui s'est passé dans le canal."
+      },
+      "serial.mycelium.result.ask": {
+        "before": "« Il en gardait un peu. Aux presses. » On vous fait signe de parler moins fort. « Il revendait l’eau. La personne qui l’a tué savait où chercher. »",
+        "after": "— Il en prélevait un peu, dit une ouvrière. Aux presses. Pour revendre.\n— Tu le savais ? demande un collègue.\n— J'avais vu le tuyau. C'est pas la même chose.\n\nLe collègue s'apprête à répliquer, puis regarde de nouveau vers le canal.\n\n— Alors celui qui l'a tué savait peut-être où chercher.\n\nC'est une hypothèse. La femme qui a parlé n'affirme pas avoir vu le meurtre."
+      },
+      "serial.mycelium.result.leave": {
+        "before": "Vous partez lorsque les presses recommencent à tourner. Derrière vous, on chuchote déjà que le mort vendait de l'eau en dehors des registres.",
+        "after": "Vous laissez les contremaîtres reprendre la main. Quand les presses redémarrent, un homme fixe le canal où son collègue a été trouvé.\n\n— Tu peux prendre son poste ? lui demande-t-on.\n— Pas maintenant.\n\nDerrière vous, les murmures commencent déjà : le mort aurait revendu de l'eau en dehors des registres."
+      },
+      "serial.restaurant.lead": {
+        "before": "Un serveur peste : la porte du garde-manger est coincée depuis une demi-heure. Deux personnes finissent par la forcer, et le corps d'un adulte bascule de derrière les sacs empilés. La cuisine ne s'arrête pas. Elle devient seulement plus silencieuse.",
+        "after": "La porte du garde-manger résiste depuis une demi-heure.\n\n— C'est toi qui as coincé le verrou, dit un serveur.\n— Je ne l'ai même pas touché ! Pousse de ton côté.\n\nÀ deux, ils forcent la porte. Un corps d'adulte bascule de derrière les sacs. Le serveur lâche la poignée et recule si brusquement qu'il renverse un seau.\n\n— Je t'ai dit de pousser, pas de...\n\nLa phrase ne va pas plus loin. Une casserole commence à déborder ; personne ne bouge avant qu'une cuisinière n'éteigne le feu. Il y a toujours des gens à nourrir, mais plus personne ne parle des repas."
+      },
+      "serial.restaurant.result.inspect": {
+        "before": "Quelqu'un a tassé du gros sel sec sous la langue du mort. Ce n'est pas le sel qui a tué : on l'a ajouté après, comme une signature. Le message tient en un mot : assécher.",
+        "after": "Sous la langue du mort, quelqu'un a tassé du gros sel bien sec. Ce sel n'est pas la cause de la mort : il a été placé là ensuite, délibérément.\n\n— Mais pourquoi du sel ? demande le serveur.\n— Je sais pas. Et arrête de me regarder comme si j'avais la réponse.\n\nVous notez le geste et sa possible intention d'« assécher » le corps. Ce n'est pas une preuve de l'identité de l'assassin."
+      },
+      "serial.restaurant.result.inspect_unclear": {
+        "before": "Vous n’arrivez pas à comprendre les blessures. Le sel, en revanche, est tassé sous la langue. Il n’a pas pu y tomber par accident pendant le travail en cuisine.",
+        "after": "Les blessures ne vous permettent pas de comprendre comment la personne est morte. La cuisinière approche une lampe, puis vous laisse regarder dans la bouche.\n\n— Attends. C'est du sel, ça ?\n\nDu sel sec, tassé sous la langue. Il n'a pas pu tomber là pendant le travail en cuisine. Vous conservez ce fait, faute de pouvoir en tirer davantage."
+      },
+      "serial.restaurant.result.ask": {
+        "before": "Le cuisinier hésite avant de parler. « Toutes ces semaines à essayer de décrocher de l'eau… Et quand les autres traitaient les consommateurs d'ordures, impossible de se taire. » Un regard vers la porte. « Ça fait des ennemis, ce genre de choses. »",
+        "after": "Le cuisinier fait mine de ne pas entendre votre question, puis pose son couteau.\n\n— Cette personne essayait d'arrêter l'eau de mycélium. Il y avait des jours où tenir une cuillère était déjà difficile.\n— Et ici, personne n'a rien dit ?\n— Si. Beaucoup de choses. Surtout ceux qui préfèrent traiter les dépendants de déchets plutôt que de les aider.\n\nIl regarde vers la porte qu'on vient de forcer.\n\n— Quand quelqu'un leur répondait, ça ne leur plaisait pas. Je ne dis pas que je sais qui a tué. Je dis que je m'en souviens."
+      },
+      "serial.restaurant.result.leave": {
+        "before": "Vous partez. La cuisine reprend son rythme autour du corps, et quelqu'un murmure à propos de la poignée de sel sec retrouvée dans sa bouche.",
+        "after": "Vous quittez la cuisine. Derrière vous, une cuisinière demande qui va sortir les bols pour le service.\n\n— Pas moi, répond le serveur. Pas tout de suite.\n\nOn parle du sel sec découvert dans la bouche de la victime. Le travail reprend par à-coups, sans que le corps ni la question de sa mort aient disparu."
+      },
+      "serial.assembly.lead": {
+        "before": "À la Maison des Assemblées, on parle fort, comme toujours, jusqu'à ce que quelqu'un écarte les tissus d'office pour ouvrir une niche de rangement. Le corps d'un adulte y est plié en deux, entre des jarres d'huile et des cordes de prière. D'un coup, tous les prêtres veulent faire reculer la foule.",
+        "after": "À la Maison des Assemblées, deux religieux se disputent pour savoir qui doit ranger les tissus d'office.\n\n— Je l'ai fait hier.\n— Tu as posé un rouleau sur une chaise, c'est pas pareil.\n\nUne main tire le rideau devant la niche des jarres d'huile. Entre les cordes de prière, on découvre le corps replié d'un adulte. La personne qui tenait le tissu le laisse tomber.\n\n— Recouvre. Tout de suite.\n— Pourquoi ? Il est mort. Il ne va pas disparaître si on regarde ailleurs.\n\nLes prêtres font reculer la foule, mais ne s'accordent pas sur qui doit rester près du corps."
+      },
+      "serial.assembly.result.inspect": {
+        "before": "Le registre public note qui prêche à chaque office. En suivant les colonnes du doigt, vous retrouvez plusieurs fois le même nom parmi les prêches de la Dernière Flamme. Dans la marge : absence ou remplacement. Vous comparez les dates : plusieurs correspondent aux jours des meurtres.",
+        "after": "Vous ouvrez le registre des offices. À plusieurs reprises, le même nom est inscrit pour les prêches de la Dernière Flamme, puis corrigé dans la marge : absence, remplacement. Plusieurs de ces dates correspondent aux jours où d'autres corps ont été découverts.\n\n— On peut vérifier les pages précédentes ? demandez-vous.\n— Vérifiez, répond un religieux. Mais ne me demandez pas de condamner quelqu'un sur une rature.\n\nVous notez le nom et les créneaux. Ils devront être recoupés avec le reste de l'enquête."
+      },
+      "serial.assembly.result.inspect_unclear": {
+        "before": "Les registres sont un fouillis de ratures. Un même nom revient pourtant parmi les absences aux prêches de la Dernière Flamme, plusieurs jours de meurtre.",
+        "after": "Le registre est plein de ratures et de corrections tardives. Impossible d'établir une chronologie complète.\n\n— Ne tire pas sur la reliure, souffle un religieux. Elle tient à peine.\n\nUn nom revient néanmoins parmi les absences aux prêches de la Dernière Flamme, à plusieurs dates de meurtre. Vous le consignez comme piste, pas comme preuve suffisante."
+      },
+      "serial.assembly.result.ask": {
+        "before": "« Ce couloir, tout le monde y passe. » Les religieux se répètent, jusqu’à ce qu’une voix hésite : « Pour les prêches de la Dernière Flamme, il y a eu plusieurs absences. Toujours le même nom. Une raison différente chaque fois. » Cette fois, on demande à regarder le registre.",
+        "after": "— Tout le monde traverse ce couloir, affirme un religieux.\n— Tout le monde, vraiment ? demande une collègue. Même pendant les offices ?\n— J'ai dit tout le monde peut. Pas que j'ai vu tout le monde.\n\nElle hésite, puis se tourne vers le registre.\n\n— Pour la Dernière Flamme, il y a eu plusieurs remplacements. La même personne manquait, chaque fois avec une excuse différente.\n\nCette fois, quelqu'un va chercher le livre au lieu de répéter qu'il n'a rien vu."
+      },
+      "serial.assembly.result.leave": {
+        "before": "Vous laissez les disputes derrière vous. Dans votre dos, le registre passe déjà de main en main, et un nom revient à voix basse, toujours le même.",
+        "after": "Vous vous éloignez de la niche. Derrière vous, deux religieux se disputent toujours, cette fois pour savoir qui a le droit de consulter le registre.\n\nLe livre finit par passer de main en main. Un même nom revient dans les conversations à voix basse, sans que personne ait encore établi ce qu'il signifie."
+      },
+      "reserve.openingResult.inspected": {
+        "before": "Vous examinez le tiroir. Certaines traces ne correspondent pas à un vol précipité. Il faudra encore comprendre qui a déplacé ces pièces.",
+        "after": "Dans la poussière du tiroir, une trace vous arrête : les pièces ont été sorties avec soin, pas arrachées en vitesse.\n\n— Ça ne prouve pas qu'elles sont encore là, dit l'artiste derrière vous.\n— Non. Mais ça vaut le coup de regarder les établis.\n\nPersonne n'aime beaucoup cette idée. L'enquête continue."
+      },
+      "reserve.openingResult.inspectedFailed": {
+        "before": "Vous retournez les pièces restantes sans trouver de trace convaincante. Les regards ne se détournent pas pour autant.",
+        "after": "Vous soulevez les pièces restantes, comparez les marques, puis recommencez. Rien ne distingue une manipulation normale d'une disparition récente.\n\n— Alors ? demande quelqu'un.\n— Je ne peux rien conclure.\n— C'est ce qu'on disait.\n\nLe ton n'est pas aimable. Les matériaux manquent toujours, et les soupçons ne sont pas levés."
+      },
+      "reserve.inspect.success": {
+        "before": "Sous le tiroir, vous trouvez des copeaux et une marque de pince. Les pièces n'ont pas quitté l'atelier : quelqu'un les a emportées vers un établi. Le registre n'en dit rien.",
+        "after": "Sous le tiroir, vous trouvez des copeaux récents et la marque nette d'une pince. La trace mène vers un établi à l'intérieur de l'atelier : les trois matériaux n'ont pas été emportés dehors.\n\n— J'ai passé la matinée à chercher dans la rue, grogne un artiste.\n— Alors cherchons ici, répond un autre.\n\nLe registre ne mentionne aucun déplacement. Vous avez une piste, pas encore le nom de la personne qui a pris les pièces."
+      },
+      "reserve.inspect.failure": {
+        "before": "Vous cherchez des traces sur le bois et dans la poussière, sans réussir à distinguer ce qui date d'hier de ce qui est plus ancien.",
+        "after": "Vous passez un doigt dans la poussière ; quelqu'un vous fait remarquer que tout le monde en laisse chaque jour.\n\n— Et les rayures ?\n— Il y en a depuis que cet établi existe.\n\nVous pourriez désigner n'importe laquelle de ces marques comme un indice. Ce serait simplement en inventer un. Vous n'avez rien de solide."
+      },
+      "reserve.question.admission": {
+        "before": "{name} regarde les marques de pince, puis son propre établi. « Attendez... C'est moi qui les ai prises. Il me fallait finir une pièce avant ce soir. Je devais le noter. » Un silence. « J'ai complètement oublié. Excusez-moi. »",
+        "after": "{name} regarde la marque de pince, puis son établi. Les yeux restent fixés dessus un peu trop longtemps.\n\n— Attendez. Les trois pièces... C'est moi. Il fallait que je finisse avant ce soir. Je comptais les noter après.\n— Et après, c'était quand ? lance quelqu'un.\n— J'ai oublié, voilà. Ça t'arrive jamais ?\n\nPersonne ne répond. La personne cherche encore dans les feuilles du registre.\n\n— J'aurais dû le dire tout de suite. Je suis désolé.\n\nL'aveu explique la disparition ; il ne fait pas disparaître la journée d'accusations."
+      },
+      "reserve.question.witness": {
+        "before": "{name} regarde du côté des établis. « J'ai vu quelqu'un prendre des pièces hier. Je pensais que c'était pour une commande. » Un bruit de marteau s'interrompt. « Tu te souviens de qui ? » demande quelqu'un derrière vous.",
+        "after": "{name} hésite près du registre.\n\n— J'ai vu quelqu'un emporter des pièces vers un établi hier. Je croyais que c'était pour une commande.\n— Qui ? demande aussitôt une voix.\n— Attends. Je sais plus. Je travaillais.\n— Alors pourquoi tu nous le dis maintenant ?\n— Parce que vous m'avez posé la question maintenant.\n\nUn marteau s'arrête. Le témoignage ouvre une piste, sans permettre encore d'accuser quelqu'un."
+      },
+      "reserve.question.uncertain": {
+        "before": "{name} secoue la tête. « Je n'ai rien vu. Ça ne veut pas dire que je vous accuse. »",
+        "after": "{name} essuie ses mains sur un tablier déjà sale.\n\n— Je n'ai vu personne prendre les pièces.\n— Tu es sûr ?\n— Non. Je suis sûr de ce que je n'ai pas vu, c'est tout.\n\nLa personne désigne le tiroir.\n\n— Et je ne t'ai pas accusé. J'aimerais qu'on évite de se parler comme si j'avais choisi un camp."
+      },
+      "reserve.warning": {
+        "before": "« Il faut que cette histoire s'éclaircisse », vous prévient un habitué. « On ne peut pas continuer à travailler ensemble comme ça. »",
+        "after": "Un habitué vous arrête alors que les autres rangent leurs outils.\n\n— Il va falloir éclaircir cette histoire. Les gens commencent à cacher jusqu'à leurs bouts de ficelle.\n— Et vous avez décidé que c'était moi ?\n— Non. Justement. Mais si on continue à se soupçonner tous, plus personne ne travaillera ici.\n\nOn approche d'une décision, alors que les matériaux restent introuvables."
+      },
+      "reserve.excluded": {
+        "before": "Faute d'explication, les artistes vous ferment leur atelier pour une semaine. La question des matériaux reste ouverte : des preuves pourront encore vous innocenter.",
+        "after": "Faute d'explication, les artistes décident de vous fermer l'atelier pendant une semaine.\n\n— Personne ne dit que tu as volé, lâche l'un d'eux.\n— Vous m'interdisez quand même de venir.\n— Je sais.\n\nIl aurait préféré une réponse plus convaincante. Les pièces ne sont toujours pas retrouvées : vous pouvez encore chercher des preuves pour faire lever cette exclusion."
+      },
+      "reserve.solved.proved": {
+        "before": "Vous refaites le trajet des matériaux avec les artistes. Derrière un établi, quelqu'un soulève une toile : les trois pièces sont là. « Ah, ben voilà ! » lâche une voix. Celui qui les avait prises reconnaît les avoir oubliées. {name} reste un moment devant le tiroir ouvert. « J'aurais dû regarder ici avant d'accuser qui que ce soit. » Les matériaux retournent à la réserve et le travail peut reprendre.",
+        "after": "Vous reprenez les traces, puis le trajet des pièces, devant les artistes réunis. Quelqu'un écarte une toile derrière un établi : les trois matériaux sont là.\n\n— Je les ai pris pour finir une commande, dit leur emprunteur. J'ai oublié de l'écrire.\n— Tu as entendu tout ce qu'on a raconté et tu n'as rien dit ?\n— Je pensais que vous parliez d'autre chose !\n\nLa personne qui tenait le registre ferme les yeux un instant.\n\n— J'aurais dû regarder ici avant de demander qui volait qui.\n\nLes pièces retournent dans la réserve. Le travail reprend ; les excuses, elles, arrivent moins facilement."
+      },
+      "reserve.solved.compensated": {
+        "before": "Vous déposez trois de vos propres matériaux pour que le travail reprenne. « Tu es sûr ? » demande quelqu'un. Plus tard, on retrouve les pièces d'origine derrière un établi. {name} les pose sur la table sans trop savoir quoi dire. « Bon... on aurait peut-être dû chercher un peu mieux. » Personne ne vous rend les trois pièces que vous avez données.",
+        "after": "Vous sortez trois de vos propres matériaux et les déposez dans la réserve pour que les autres puissent finir leur travail.\n\n— Tu n'es pas obligé de faire ça, dit quelqu'un.\n— Visiblement, si je veux qu'on avance.\n\nPlus tard, les trois pièces d'origine réapparaissent derrière un établi. Un artiste les pose près des vôtres.\n\n— Ah. Alors... on s'est trompés.\n— Et les trois que j'ai donnés ?\n\nUn silence. Personne ne vous les rend. Les deux stocks restent à l'atelier, et les soupçons contre vous tombent."
+      },
+      "artworks.openingResult.question": {
+        "before": "« Tu l'as vu, quelqu'un sortir avec les œuvres ? » demandez-vous. {name} marque un temps d'arrêt. « Non. Mais elles étaient là hier. » Un autre artiste lève la tête : « Donc on cherche d'abord, non ? »",
+        "after": "— Tu as vu quelqu'un sortir avec les œuvres ? demandez-vous.\n\nLa personne qui gardait l'étagère s'apprête à dire oui, puis s'arrête.\n\n— Non. J'ai vu qu'elles étaient là hier. C'est pas la même chose, je sais.\n— Alors commençons par chercher, dit une artiste au fond.\n— Ça fait une heure que je cherche !\n— Tu as surtout demandé qui était un voleur.\n\nLa discussion s'interrompt. Les œuvres manquent toujours, mais au moins personne ne peut plus prétendre avoir vu le coupable."
+      },
+      "artworks.inspect.success": {
+        "before": "Dans la poussière, des traces de pas maladroites vont vers la porte. Un morceau de papier froissé porte des horaires de départ et une question griffonnée : « Où est la gare ? »",
+        "after": "Dans la poussière, des empreintes maladroites vont de l'étagère jusqu'à la porte, en zigzaguant autour des établis. Près du seuil, une feuille froissée donne des horaires de départ ; au dos, quelqu'un a écrit : « Où est la gare ? »\n\n— Une gare ? répète un artiste. Ici ?\n— Quelqu'un est peut-être venu poser la question, répondez-vous.\n\nLa feuille et les pas indiquent une piste hors de l'atelier. Ils ne vous disent pas encore qui a porté les deux œuvres."
+      },
+      "artworks.inspect.failure": {
+        "before": "Le sol porte des dizaines d'empreintes. Vous n'arrivez pas à distinguer celles qui ont été laissées en emportant les œuvres.",
+        "after": "Les pas se superposent devant l'étagère. Vous essayez de retrouver une trace continue, mais à chaque fois elle rejoint celles de quelqu'un qui travaillait là.\n\n— Alors tu as trouvé ?\n— Non. Et si je te montrais une empreinte au hasard, tu dirais qu'elle est à moi ?\n\nL'autre se tait. Vous n'avez aucune preuve exploitable."
+      },
+      "artworks.question.witness": {
+        "before": "{name} se frotte le front. « Attendez... Hier, il y avait un vieux monsieur. Il demandait où partait le train. Je croyais qu'on l'avait raccompagné. » Puis, plus bas : « Mais je l'ai pas vu prendre les œuvres. »",
+        "after": "{name} se frotte le front.\n\n— Hier, un vieux monsieur demandait d'où partait le train. Il m'a demandé trois fois la même chose. Je croyais que quelqu'un l'avait raccompagné.\n— Avec un paquet ?\n— Je sais plus. Je regardais mes mains, j'avais de la colle partout.\n\nLa personne ajoute aussitôt :\n\n— Mais je l'ai pas vu prendre les œuvres. N'allez pas raconter que j'ai vu ça.\n\nVous avez un souvenir précis, pas une accusation."
+      },
+      "artworks.question.uncertain": {
+        "before": "{name} hausse les épaules. « Je n'ai vu personne emporter quoi que ce soit. Je peux seulement vous dire que je n'ai pas touché aux œuvres. »",
+        "after": "{name} regarde l'étagère vide.\n\n— J'ai rien vu sortir. Je sais que c'est décevant.\n— Tu étais là hier ?\n— Oui. À travailler. Il faudrait qu'on me prévienne quand je dois surveiller les affaires des autres.\n\nLa remarque est sèche, puis la personne soupire.\n\n— Je ne dis pas que ce n'est pas grave. Je dis juste que je n'ai rien vu."
+      },
+      "artworks.warning": {
+        "before": "« Si les œuvres ne reviennent pas, il faudra prendre une décision », vous prévient un artiste. « On ne peut pas laisser disparaître le travail des autres. »",
+        "after": "Un artiste vous rejoint près de la porte.\n\n— Si les deux œuvres ne reviennent pas, on va devoir décider quoi faire de toi.\n— Sans savoir qui les a prises ?\n— Je sais. Ça ne me plaît pas non plus. Mais les autres ne veulent plus laisser leurs pièces ici.\n\nIl jette un regard vers l'étagère vide, puis retourne à son travail. La menace d'exclusion reste entière."
+      },
+      "artworks.excluded": {
+        "before": "Les œuvres restent introuvables. Les artistes vous ferment leur atelier pendant une semaine, mais vous pouvez encore suivre la piste et revenir avec des preuves.",
+        "after": "Les œuvres ne sont pas retrouvées. Les artistes vous ferment l'atelier pendant une semaine.\n\n— Personne n'a de preuve, dites-vous.\n— Je sais, répond une voix derrière la porte. C'est bien ce qui rend ça moche.\n\nVous pouvez continuer à chercher l'origine de la disparition. Rapporter les œuvres ou des preuves peut encore faire lever la sanction."
+      },
+      "artworks.findMarek": {
+        "before": "Près d'un escalier des Bas Quartiers, vous remarquez un vieil homme qui parle à un passant. « Mais le train, il part d'où ? » L'autre secoue la tête et s'éloigne.\n\nLe vieil homme garde deux objets enveloppés dans une toile contre lui. Vous reconnaissez les œuvres disparues.\n\n« Ah, vous aussi, vous allez à la gare ? » demande-t-il. Il soulève un coin du tissu. « On m'a dit de ne rien laisser derrière. Je les ai prises pour le voyage. » Il a l'air sincèrement soulagé de rencontrer quelqu'un qui l'écoute.",
+        "after": "Au pied d'un escalier des Bas Quartiers, un vieil homme interpelle un passant.\n\n— Pardon. C'est bien par là pour la gare ?\n— Il n'y a pas de train, grand-père.\n— Tu dis ça parce que tu n'as pas d'horaire.\n\nLe passant s'en va. L'homme garde contre lui deux objets enveloppés dans une toile, comme s'il craignait de les poser. Vous reconnaissez les œuvres disparues.\n\n— Ah, toi, tu viens pour le départ ? dit-il en soulevant un coin du tissu. On m'a dit de ne rien laisser derrière. Alors j'ai pris ce qu'il fallait.\n\nIl attend votre réponse avec un soulagement si visible qu'il devient difficile de parler trop vite."
+      },
+      "artworks.recover.kind": {
+        "before": "« Ces œuvres, elles appartiennent à l'atelier. On les cherche partout depuis hier », lui expliquez-vous.\n\n« À l'atelier ? Mais... je croyais... » Il regarde son paquet. « Alors, il vaut mieux que vous les repreniez. » Il vous les tend, puis demande doucement si vous savez quand part le prochain train.\n\nDe retour à l'atelier, vous racontez ce qui s'est passé. Une voix finit par dire : « On t'a soupçonné un peu vite. » Personne n'ajoute grand-chose, mais les deux œuvres retrouvent leur place.",
+        "after": "— Ces deux œuvres viennent de l'atelier. On les cherche depuis hier, lui expliquez-vous.\n\nLe vieil homme recule un peu la toile.\n\n— Mais je les ai prises pour le voyage. On m'a dit de ne rien oublier.\n— Je comprends. Sauf qu'elles ne sont pas à toi.\n— Ah. Alors il faut les rendre.\n\nIl vous remet le paquet, à regret, puis vous demande quand passe le prochain train. Vous ne lui inventez pas d'horaire.\n\nDe retour à l'atelier, vous expliquez comment vous avez retrouvé les œuvres. Une artiste ouvre la bouche, la referme, puis dit :\n\n— On aurait dû te laisser chercher avant de t'accuser.\n\nLes deux pièces retournent à leur place. Personne ne sait vraiment comment s'occuper du vieil homme."
+      },
+      "artworks.recover.forceResult": {
+        "before": "Vous attrapez les deux œuvres. Le vieil homme serre la toile un instant, surpris, puis lâche prise. « Mais... j'en ai besoin pour partir ! » Vous vous éloignez sans répondre.\n\nLes œuvres reviennent à l'atelier. Quelqu'un vous remercie, mais un témoin de la scène regarde ailleurs. La manière dont vous les avez récupérées ne passe pas inaperçue.",
+        "after": "Vous saisissez le paquet. Le vieil homme retient le tissu des deux mains.\n\n— Attends ! C'est pour mon départ !\n— Ce n'est pas à toi.\n— Mais si je les laisse, ils vont partir sans moi.\n\nVous tirez plus fort. Il lâche prise, les mains encore refermées sur du vide.\n\nÀ l'atelier, on retrouve les deux œuvres et quelques artistes vous remercient. Celui qui a vu la scène dans la rue ne le fait pas.\n\n— Tu pouvais lui parler, dit-il. Il ne savait même pas où il était.\n\nLe travail est sauvé ; votre manière de le récupérer laisse une autre trace."
+      },
+      "artworks.recover.stash": {
+        "before": "Près des escaliers, vous retrouvez les deux œuvres enveloppées dans un morceau de toile, avec un papier couvert d’horaires de départ. L’homme qui cherchait la gare a disparu du quartier entre-temps. Vous rapportez les œuvres à l’atelier ; elles suffisent à lever les soupçons.",
+        "after": "Près des escaliers, vous trouvez les deux œuvres enveloppées dans un morceau de toile. Une feuille d'horaires de départ dépasse du paquet.\n\n— C'est à quelqu'un, ça ? demande un passant.\n— Oui. Je sais d'où elles viennent.\n— Alors prends-les. Ici, elles vont finir sous les pieds.\n\nL'homme qui cherchait la gare n'est plus dans le quartier. Vous rapportez les œuvres à l'atelier ; elles suffisent à lever les soupçons, sans vous apprendre où il est allé."
+      },
+      "reserve.openingResult.question": {
+        "before": "« D'accord, mais il manque quoi, exactement ? » demandez-vous. {name} rouvre le registre et vous montre trois lignes. « Ça. Je l'avais mis de côté hier. Et maintenant, je fais comment pour finir ? » Derrière vous, quelqu'un marmonne qu'on devrait peut-être vérifier les autres établis avant de parler de vol.",
+        "after": "— D'accord, mais qu'est-ce qui manque exactement ? demandez-vous.\n\nLa personne qui tient le registre le rouvre et vous montre trois lignes.\n\n— Ça. Je les avais mis de côté hier. Et maintenant je fais comment pour finir ma pièce ?\n\nAu fond, un artiste murmure qu'on pourrait regarder les autres établis avant de parler de vol.\n\n— J'ai entendu, répond la personne au registre. Regarde donc. Moi aussi, j'aimerais les retrouver."
+      }
+    },
+    "en": {
+      "serial.expedition.lead": {
+        "before": "Nobody is calling departures in the Expedition Yard. No crews are loading. On top of the convoy prepared for the Burners, someone has hauled up a corpse and tied it there in plain view. The yard is sealed off for the day. Scheduled departures cancelled: {cancelled}.",
+        "after": "In the Expedition Yard, a porter has been holding a crate for far too long.\n\n— Where am I supposed to put this now?\n— Nowhere. Look up there.\n\nAn adult's body has been tied high on the convoy prepared for the Burners. The person is dead. One crew member covers a colleague's mouth when she starts calling out; she pushes his hand away, furious.\n\n— I know what I saw. You go and get the guards.\n\nThe loads stay on the ground and the yard is shut for the day. Departures cancelled: {cancelled}."
+      },
+      "serial.expedition.rumours": {
+        "before": "\"The Burners. Who else?\" Another voice blames the Council, another the Patient Root. Even the dead person's loyalty is argued over. The cold ash in their mouth still has no explanation.",
+        "after": "— The Burners did it, a man says.\n— You say that every time anything happens, the woman who was meant to drive the convoy replies.\n— And you always defend them.\n\nSomeone else blames the Council, and then somebody mentions the Patient Root. The porter mostly wants to know whether to carry his crate back. A person who saw the body mentions cold ash in its mouth, smelling strongly of bitter resin. Nobody can explain it."
+      },
+      "serial.expedition.result.inspect": {
+        "before": "The ash is cold and smells of bitter resin. It was packed into the mouth after death, almost as if it were part of a ceremony.",
+        "after": "A guard lets you close enough to look inside the mouth. The ash is cold and mixed with bitter cedar resin; it was packed there after death.\n\n— Can we bring them down now? a porter asks behind you.\n— Wait for whoever's in charge.\n— That's what you always say.\n\nYou record the ash and when it was placed there. You still have no name for the person who did it."
+      },
+      "serial.expedition.result.listen": {
+        "before": "\"I'm not saying they did it. I'm saying they're capable of it.\" The accusations go round in circles. Those who saw the body agree on one detail: the ash smelled of bitter resin.",
+        "after": "— I didn't say it was them. I said it sounded like them.\n— Isn't that the same thing?\n— No. That's the point.\n\nThe argument starts again. A woman who saw the body loses patience:\n— Could you shut up for two seconds? There was ash in the mouth. It stank of resin.\n\nYou keep that detail. As for the rest, the witnesses agree neither on what happened nor on whom to blame."
+      },
+      "serial.expedition.result.leave": {
+        "before": "You leave. The convoy remains under the corpse and nothing leaves the Bastion from this yard today.",
+        "after": "You leave the yard. Behind you, somebody is still asking where to put the crates. Nobody answers.\n\nThe Burners' convoy remains stranded beneath the body. No departure will go ahead today."
+      },
+      "serial.expedition.closed": {
+        "before": "The Expedition Yard remains shut down for the rest of the day. Departures are cancelled, work crews have been sent away and the Burner convoy stays where it is under guard.",
+        "after": "The Expedition Yard remains closed for the day. The dismissed crews are still arguing about the cancelled departures; the convoy prepared for the Burners stays under guard, with the body found upon it."
+      },
+      "serial.mycelium.lead": {
+        "before": "A shout cuts across the press floor, and the machines stop one after another. A worker has been found dead, wedged in a narrow service channel beside the collection vats. The supervisors are already shouting at everyone not to touch anything.",
+        "after": "The first shout is swallowed by the noise of the presses. At the second, a worker pulls the stop; the machines fall silent one after another.\n\n— Who's down there?\n— Nobody's supposed to go down there.\n\nA body is wedged in the narrow service channel beside the collection vats. A colleague recognises the clothing and tries to get closer; the foreman blocks the way.\n\n— Let me through. I work with them!\n— Exactly. Don't touch anything.\n\nA still-hot press clicks as it cools. No one wants to start it up again."
+      },
+      "serial.mycelium.result.inspect": {
+        "before": "A concealed waxed tube leads away from the victim’s station. It was used to siphon small amounts of mycelium water before the official measurement. The tube has been cut open and emptied.",
+        "after": "Beneath the dead worker's station, a small wax-coated tube leads towards the collection line. It could siphon off small amounts of mycelium water before the official measurements. Somebody opened it and emptied it.\n\n— How long's that been there? a worker asks.\n— The tube or the body?\n\nThe first worker says nothing. You record the diversion without pretending to know who drained the tube or killed the worker."
+      },
+      "serial.mycelium.result.inspect_unclear": {
+        "before": "The service channel is chaos, but another worker eventually points out a hidden tube under the dead man's station. Somebody had been diverting mycelium water there.",
+        "after": "The service channel is too cluttered to reconstruct what happened. A worker crouches, catches your sleeve and points to a tube hidden beneath the dead person's station.\n\n— That's not a normal line. I fit these things all day. I'd know.\n\nThe tube was used to divert mycelium water. You still don't know who it went to or what happened in the channel."
+      },
+      "serial.mycelium.result.ask": {
+        "before": "\"He kept a little back. At the presses.\" Someone signals for you to lower your voice. \"He sold the water. Whoever killed him knew where to look for it.\"",
+        "after": "— They used to take a little, a woman says. From the presses. To sell.\n— You knew? a colleague demands.\n— I saw the pipe. That's not the same thing.\n\nThe colleague is about to argue, then looks back towards the channel.\n\n— So whoever killed them may have known where to look.\n\nIt's a theory, not a witness account of the murder."
+      },
+      "serial.mycelium.result.leave": {
+        "before": "You leave as the presses begin to turn again. Behind you, people are already whispering that the dead man had been selling water off the books.",
+        "after": "You leave the foremen to handle it. When the presses start up again, a man stares at the channel where his colleague was found.\n\n— Can you take that station? someone asks.\n— Not now.\n\nBehind you, the whispering has begun: the dead worker is said to have sold water off the books."
+      },
+      "serial.restaurant.lead": {
+        "before": "A server is grumbling that the pantry door has been jammed for half an hour. Two people finally force it, and an adult's body tips out from behind the stacked sacks. The kitchen does not stop. It just gets quieter.",
+        "after": "The pantry door has been stuck for half an hour.\n\n— You jammed the latch, a waiter says.\n— I haven't even touched it! Push from your side.\n\nBetween them, they force the door. An adult's body falls from behind the stacked sacks. The waiter lets go of the handle and backs away so fast that a bucket goes over.\n\n— I told you to push, not to...\n\nThe sentence dies. A pot begins to boil over; nobody moves until a cook turns down the heat. There are still people to feed, but nobody is talking about the meals."
+      },
+      "serial.restaurant.result.inspect": {
+        "before": "Someone has packed coarse dry salt under the victim's tongue. The salt did not kill them: it was added afterwards, like a signature. The message comes down to one word: dry.",
+        "after": "Someone has packed coarse, dry salt beneath the dead person's tongue. The salt did not cause the death; it was placed there deliberately afterwards.\n\n— Why salt, though? the waiter asks.\n— I don't know. Stop looking at me as if I do.\n\nYou record the gesture and the possible intention to 'dry out' the body. It tells you nothing certain about who killed this person."
+      },
+      "serial.restaurant.result.inspect_unclear": {
+        "before": "The injuries tell you little. But the salt is packed under the tongue. It did not get there through a spill in the kitchen.",
+        "after": "The injuries tell you little about how this person died. A cook brings a lamp closer and lets you look inside the mouth.\n\n— Wait. Is that salt?\n\nDry salt, packed under the tongue. It cannot have fallen there during kitchen work. You keep the fact, even if you cannot yet explain it."
+      },
+      "serial.restaurant.result.ask": {
+        "before": "The cook hesitates before speaking. \"All those weeks trying to get off the water… And when people called the users scum, keeping quiet just wasn't an option.\" A glance at the door. \"That sort of thing makes enemies.\"",
+        "after": "The cook pretends not to hear your question, then puts down the knife.\n\n— This person was trying to come off mycelium water. Some days just holding a spoon was hard.\n— And nobody here said anything?\n— Oh, people said plenty. Especially the ones who'd rather call addicts rubbish than help them.\n\nThe cook glances at the door they forced open.\n\n— They didn't like it when somebody answered back. I'm not saying I know who killed them. I'm saying I remember."
+      },
+      "serial.restaurant.result.leave": {
+        "before": "You leave. The kitchen resumes its rhythm around the corpse, and someone mutters about the handful of dry salt found in its mouth.",
+        "after": "You leave the kitchen. Behind you, a cook asks who's going to take the bowls out for service.\n\n— Not me, the waiter says. Not yet.\n\nPeople are talking about the dry salt found inside the dead person's mouth. Work resumes in fits and starts; neither the body nor the question of the death has gone away."
+      },
+      "serial.assembly.lead": {
+        "before": "The House of Assemblies is as loud as ever, until someone pulls back the service cloths to open a storage niche. An adult's body is folded double inside, between oil jars and spare prayer cords. All at once, every priest wants the crowd moved back.",
+        "after": "At the Assembly House, two clergy members are arguing over who should put the service cloths away.\n\n— I did it yesterday.\n— You left one roll on a chair. That's not the same.\n\nSomeone pulls aside the curtain over the storage niche beside the oil jars. Between the prayer cords lies an adult's body, folded in on itself. The person holding the cloth drops it.\n\n— Cover it. Now.\n— Why? They're dead. Looking away won't make them vanish.\n\nThe priests push the crowd back but cannot agree on who is supposed to stay by the body."
+      },
+      "serial.assembly.result.inspect": {
+        "before": "The public service ledger notes who preached at each service. Running a finger down the columns, you keep landing on the same Last Flame preacher: absent, or replaced. And those slots fall on the murder days a little too neatly.",
+        "after": "You open the service register. Again and again, the same name appears beside sermons for the Last Flame, then a note has been added: absent, replaced. Several dates match the days when other bodies were found.\n\n— Can I check the earlier pages? you ask.\n— Check them, a cleric says. But don't ask me to condemn someone over a crossed-out line.\n\nYou record the name and the times. They will have to be compared with the rest of your investigation."
+      },
+      "serial.assembly.result.inspect_unclear": {
+        "before": "The records are a mess of crossings-out. One thing still stands out: the same Last Flame preacher was missing on several murder days.",
+        "after": "The register is full of crossings-out and late corrections. You cannot establish a complete sequence.\n\n— Don't pull the binding, a cleric mutters. It's barely holding.\n\nStill, one name appears repeatedly among absences from Last Flame sermons on several murder days. You keep it as a lead, not sufficient proof."
+      },
+      "serial.assembly.result.ask": {
+        "before": "\"Everyone uses that corridor.\" The clergy repeat themselves until one voice hesitates. \"The Last Flame preacher missed several services. A different reason each time.\" This time, someone asks to see the register.",
+        "after": "— Everyone comes through that passage, one cleric declares.\n— Everyone? a colleague asks. Even during services?\n— I said they could. I didn't say I saw them.\n\nShe hesitates, then looks at the register.\n\n— There were several replacements for the Last Flame sermons. The same person was missing, with a different excuse each time.\n\nNow someone fetches the book rather than repeating that they saw nothing."
+      },
+      "serial.assembly.result.leave": {
+        "before": "You leave the arguing behind. At your back, the ledger is already passing from hand to hand, and one name keeps coming back in low voices, always the same one.",
+        "after": "You walk away from the niche. Behind you, two clergy members are still arguing, this time over who is allowed to consult the register.\n\nEventually the book passes from hand to hand. The same name keeps coming up in low voices, though nobody has yet proved what it means."
+      },
+      "reserve.openingResult.inspected": {
+        "before": "You check the drawer. The marks do not look like a hurried theft. You still need to find out who moved the pieces.",
+        "after": "In the drawer dust, one mark catches your eye: the pieces were lifted carefully, not snatched in a hurry.\n\n— Doesn't prove they're still here, an artist says behind you.\n— No. But it's worth checking the benches.\n\nNobody much likes that suggestion. The inquiry carries on."
+      },
+      "reserve.openingResult.inspectedFailed": {
+        "before": "You search the remaining pieces without finding convincing evidence. The others keep watching.",
+        "after": "You lift the remaining pieces, compare the marks and start again. Nothing tells you ordinary handling from something more recent.\n\n— Well? someone asks.\n— I can't tell.\n— That's what we said.\n\nThe voice is unkind. The materials are still missing, and so is any proof of your innocence."
+      },
+      "reserve.inspect.success": {
+        "before": "Beneath the drawer you find shavings and a mark left by pliers. The pieces did not leave the studio: someone carried them to a workbench. The ledger records nothing.",
+        "after": "Under the drawer you find fresh shavings and a clear plier mark. The traces lead to a bench inside the studio: the three materials never left the workshop.\n\n— I've spent all morning looking out in the street, an artist grumbles.\n— Then let's look in here, another replies.\n\nThe ledger records no transfer. You have a lead, but still no name for whoever took the pieces."
+      },
+      "reserve.inspect.failure": {
+        "before": "You study the wood and dust but cannot tell yesterday's marks from older ones.",
+        "after": "You run a finger through the dust. Someone points out that everybody leaves dust and marks behind every day.\n\n— And the scratches?\n— Those have been here as long as the bench.\n\nYou could call any one of these marks a clue. That would just mean inventing one. You have nothing solid."
+      },
+      "reserve.question.admission": {
+        "before": "{name} studies the plier marks, then glances at their own bench. “Wait... I took those. I had to finish a piece by tonight. I meant to write it down.” A pause. “I completely forgot. Sorry.”",
+        "after": "{name} studies the plier mark, then the workbench. The gaze stays there a little too long.\n\n— Wait. The three pieces... I took them. Had to finish a commission tonight. Meant to write it down afterwards.\n— And when exactly was afterwards? someone snaps.\n— I forgot, all right? Never happened to you?\n\nNobody replies. The artist keeps searching the ledger sheets.\n\n— I should have said something sooner. I'm sorry.\n\nThe admission explains the disappearance. It does not undo a day spent accusing people."
+      },
+      "reserve.question.witness": {
+        "before": "{name} looks towards the benches. “I saw somebody moving those pieces yesterday. I thought they were for a commission.” A hammer falls silent. “Do you remember who?” someone asks from behind you.",
+        "after": "{name} hesitates beside the ledger.\n\n— I saw somebody carry pieces to a workbench yesterday. I thought it was for a commission.\n— Who? a voice demands at once.\n— Wait. I can't remember. I was working.\n— Then why are you telling us now?\n— Because you only asked me now.\n\nA hammer goes quiet. The account gives you a lead, not yet a person to blame."
+      },
+      "reserve.question.uncertain": {
+        "before": "{name} shakes their head. 'I didn't see anything. That doesn't mean I'm accusing you.'",
+        "after": "{name} wipes their hands on an already dirty apron.\n\n— I didn't see anyone take the pieces.\n— Are you certain?\n— I'm certain what I didn't see. That's all.\n\nThey point towards the drawer.\n\n— And I haven't accused you. I'd like us to stop talking as if I've picked a side."
+      },
+      "reserve.warning": {
+        "before": "'We need to sort this out,' one of the regulars warns you. 'We can't keep working together like this.'",
+        "after": "A regular stops you as the others put away their tools.\n\n— We need to sort this out. People have started hiding even their scraps of string.\n— And you've decided I did it?\n— No. That's the trouble. If we all go on suspecting one another, nobody will work here.\n\nA decision is approaching, though the missing materials have not been found."
+      },
+      "reserve.excluded": {
+        "before": "Without an explanation, the artists close the studio to you for a week. The materials are still unaccounted for; evidence could yet clear your name.",
+        "after": "With no explanation forthcoming, the artists bar you from the studio for one week.\n\n— Nobody's saying you stole, one of them mutters.\n— You're still shutting me out.\n— I know.\n\nHe would have preferred a better answer. The pieces remain missing; you can still gather evidence to overturn the exclusion."
+      },
+      "reserve.solved.proved": {
+        "before": "You retrace the materials' movements with the artists. Someone lifts a cloth behind a bench: there are all three pieces. “There they are!” says a voice. The artist who borrowed them admits forgetting to make a note. {name} stands looking at the open drawer. “I should have checked here before blaming anybody.” The materials go back into shared storage, and work resumes.",
+        "after": "You retrace the marks and the pieces' movements in front of the gathered artists. Someone lifts a cloth behind a bench: all three materials are there.\n\n— I borrowed them to finish an order, the artist admits. Forgot to write it down.\n— You heard what everyone was saying and stayed quiet?\n— I thought you were talking about something else!\n\nThe person holding the ledger closes their eyes for a moment.\n\n— I should have looked here before asking who'd stolen from whom.\n\nThe pieces go back to shared storage. Work resumes; apologies come less easily."
+      },
+      "reserve.solved.compensated": {
+        "before": "You put three of your own materials into the cupboard so work can go on. “Are you sure?” someone asks. Later, the originals turn up behind a bench. {name} puts them on the table, at a loss for words. “Well... perhaps we should have looked a bit harder.” Nobody returns the three pieces you contributed.",
+        "after": "You take three of your own materials and put them in shared storage so the others can finish their work.\n\n— You don't have to do that, someone says.\n— Apparently I do if we're going to get anywhere.\n\nLater, the three originals turn up behind a bench. An artist sets them beside yours.\n\n— Oh. So... we were wrong.\n— And the three I contributed?\n\nSilence. Nobody returns them. Both sets remain at the studio, and the suspicion against you is dropped."
+      },
+      "artworks.openingResult.question": {
+        "before": "“Did you actually see anyone take the pieces out?” you ask. {name} pauses. “No. But they were here yesterday.” Another artist raises their head. “Then maybe we should look for them first?”",
+        "after": "— Did you see anyone carry the works out? you ask.\n\nThe person minding the shelf starts to say yes, then stops.\n\n— No. I saw them here yesterday. That's not the same, I know.\n— Then let's start by looking, an artist at the back says.\n— I've spent an hour looking!\n— You've mostly spent it asking who's a thief.\n\nThe argument falls silent. The works are still missing, but at least nobody can claim to have seen who took them."
+      },
+      "artworks.inspect.success": {
+        "before": "In the dust, awkward footprints lead towards the door. A crumpled sheet bears departure times and a scribbled question: 'Where is the station?'",
+        "after": "In the dust, clumsy footprints lead from the shelf to the door, weaving around the benches. Near the threshold lies a crumpled sheet of departure times. On its back somebody has written: 'Where is the station?'\n\n— A station? an artist repeats. Here?\n— Someone may have come asking, you say.\n\nThe paper and footprints give you a lead beyond the studio. They do not yet identify who carried the two works away."
+      },
+      "artworks.inspect.failure": {
+        "before": "The floor is covered in prints. You cannot tell which belong to whoever took the works.",
+        "after": "Footprints overlap in front of the shelf. You try to follow one set, but each trail joins the marks left by someone working there.\n\n— Found anything?\n— No. If I pointed to a random footprint, would you say it was mine?\n\nThe other artist falls quiet. You have no usable evidence."
+      },
+      "artworks.question.witness": {
+        "before": "{name} rubs their forehead. “Wait... Yesterday there was an old man asking where the train left from. I thought somebody had taken him home.” Then, more quietly: “I didn't actually see him take the artwork.”",
+        "after": "{name} rubs their forehead.\n\n— An old man was here yesterday asking where the train left from. He asked me three times. I thought someone had walked him home.\n— Was he carrying a parcel?\n— I don't remember. I was looking at my hands. I'd got glue everywhere.\n\nThey add quickly:\n\n— But I didn't see him take the works. Don't go telling people I did.\n\nYou have a specific memory, not an accusation."
+      },
+      "artworks.question.uncertain": {
+        "before": "{name} shrugs. 'I didn't see anyone carrying anything. I can only tell you I didn't touch them.'",
+        "after": "{name} looks at the empty shelf.\n\n— I didn't see anything leave. I know that's disappointing.\n— You were here yesterday?\n— Working, yes. Someone should tell me if I'm expected to watch everybody else's things.\n\nThe remark comes out sharply. Then they sigh.\n\n— I'm not saying it doesn't matter. I'm saying I didn't see it."
+      },
+      "artworks.warning": {
+        "before": "'If the works don't come back, we'll have to make a decision,' an artist warns you. 'We can't just lose other people's work.'",
+        "after": "An artist catches up with you by the door.\n\n— If the two works don't come back, we'll have to decide what to do about you.\n— Without knowing who took them?\n— I know. I don't like it either. But nobody wants to leave anything here now.\n\nThe artist glances at the empty shelf and goes back to work. The threat of exclusion remains."
+      },
+      "artworks.excluded": {
+        "before": "The artworks are still missing. The artists close the studio to you for a week, but you can keep following the trail and return with proof.",
+        "after": "The artworks remain missing. The artists bar you from the studio for one week.\n\n— Nobody has proof, you say.\n— I know, a voice answers from behind the door. That's what makes this ugly.\n\nYou can still follow the evidence. Returning the works or bringing proof may lift the sanction."
+      },
+      "artworks.findMarek": {
+        "before": "By a staircase in the Lower District, you notice an old man speaking to a passer-by. “But where does the train leave from?” The passer-by shakes their head and walks off.\n\nThe man holds two objects wrapped in cloth against his chest. You recognize the missing artworks.\n\n“Oh, are you going to the station too?” he asks. He lifts a corner of the cloth. “They told me not to leave anything behind. I took these for the journey.” He seems genuinely relieved to have found someone who will listen.",
+        "after": "At the foot of a staircase in the Lower District, an old man stops a passer-by.\n\n— Excuse me. Is this the way to the station?\n— There are no trains, granddad.\n— You only say that because you don't have a timetable.\n\nThe passer-by leaves. The man holds two objects wrapped in cloth tightly to his chest, as though afraid to set them down. You recognise the missing artworks.\n\n— Oh, have you come for the departure? he asks, lifting a corner. They told me not to leave anything behind. So I took what I needed.\n\nHe awaits your answer with such obvious relief that it's hard to speak too quickly."
+      },
+      "artworks.recover.kind": {
+        "before": "“Those pieces belong to the studio. Everyone's been searching for them since yesterday,” you explain.\n\n“The studio? But... I thought...” He looks down at the bundle. “Then you had better take them back.” He hands them over, then quietly asks if you know when the next train leaves.\n\nAt the studio you explain what happened. At last someone says, “We were a bit quick to blame you.” Nobody has much more to add, but the artworks return to their shelf.",
+        "after": "— These two works came from the studio. We've been looking for them since yesterday, you explain.\n\nThe old man draws back the cloth a little.\n\n— But I took them for the journey. They told me not to forget anything.\n— I understand. Only they aren't yours.\n— Oh. Then I must give them back.\n\nHe hands over the bundle reluctantly and asks when the next train will come. You do not invent a timetable for him.\n\nBack at the studio you explain how you found the works. An artist opens their mouth, closes it, then says:\n\n— We should have let you look before we started blaming you.\n\nThe pieces return to their place. Nobody quite knows who will look after the old man."
+      },
+      "artworks.recover.forceResult": {
+        "before": "You grab the two artworks. The old man clutches the cloth for a moment, startled, then lets go. “But... I need them for my journey!” You walk away without replying.\n\nThe pieces return to the studio. Someone thanks you, but a witness avoids your eyes. The way you reclaimed them has not gone unnoticed.",
+        "after": "You seize the bundle. The old man grips the cloth with both hands.\n\n— Wait! It's for my journey!\n— It isn't yours.\n— But if I leave them, they'll go without me.\n\nYou pull harder. He lets go, his hands still curled around nothing.\n\nBack at the studio, the works are returned and several artists thank you. The person who saw what happened in the street does not.\n\n— You could have spoken to him, they say. He didn't even know where he was.\n\nThe work is safe. The way you brought it back leaves another mark."
+      },
+      "artworks.recover.stash": {
+        "before": "By the stairs you find both artworks wrapped in cloth, alongside a sheet covered in departure times. The man looking for the station has since disappeared from the district. You bring the works back to the studio, and the suspicions finally ease.",
+        "after": "Near the stairs, you find the two works wrapped in cloth. A sheet of departure times sticks out of the bundle.\n\n— Does this belong to someone? a passer-by asks.\n— Yes. I know where it came from.\n— Then take it. Someone will tread on it here.\n\nThe man who was searching for the station is no longer in the district. You bring the works to the studio; that is enough to clear you, though it tells you nothing about where he went."
+      },
+      "reserve.openingResult.question": {
+        "before": "“All right, but what exactly is missing?” you ask. {name} opens the ledger again and points to three entries. “These. I put them aside yesterday. How am I supposed to finish now?” Behind you someone mutters that perhaps the other benches should be checked before anyone starts talking about thieves.",
+        "after": "— All right, but what exactly is missing? you ask.\n\nThe person with the ledger opens it again and points to three lines.\n\n— Those. I set them aside yesterday. How am I supposed to finish my piece now?\n\nAt the back, an artist mutters that they could check the other benches before calling anyone a thief.\n\n— I heard that, the ledger keeper replies. Go ahead and look. I'd like to find them too."
+      }
+    },
+    "es": {
+      "serial.expedition.lead": {
+        "before": "Nadie anuncia salidas en el Patio de Expediciones. Ninguna cuadrilla carga. Sobre el convoy preparado para los Quemadores, alguien ha subido un cadáver y lo ha atado allí arriba, bien a la vista. El patio está acordonado por hoy. Salidas previstas canceladas: {cancelled}.",
+        "after": "En el Patio de Expediciones, un porteador lleva demasiado tiempo sosteniendo una caja.\n\n— ¿Y ahora dónde la dejo?\n— En ninguna parte. Mira arriba.\n\nEn lo alto del convoy preparado para los Quemadores han atado el cadáver de una persona adulta. Un expedicionario le tapa la boca a una compañera cuando empieza a llamar a gritos; ella le aparta la mano, furiosa.\n\n— Sé perfectamente lo que he visto. Ve tú a buscar a los guardias.\n\nLas cargas se quedan en el suelo y el patio cierra por hoy. Salidas canceladas: {cancelled}."
+      },
+      "serial.expedition.rumours": {
+        "before": "«Los Quemadores. ¿Quién si no?» Una voz culpa al Consejo, otra a la Raíz Paciente. Hasta discuten la lealtad de la víctima. La ceniza fría en la boca sigue sin explicación.",
+        "after": "— Han sido los Quemadores —dice un hombre.\n— Eso lo dices cada vez que pasa algo —replica la mujer que iba a conducir el convoy.\n— Y tú siempre sales a defenderlos.\n\nOtro culpa al Consejo; después alguien menciona a la Raíz Paciente. Al porteador le preocupa más saber si tiene que devolver la caja. Una persona que vio el cuerpo habla de ceniza fría en la boca, con un fuerte olor a resina amarga. Nadie sabe explicarlo."
+      },
+      "serial.expedition.result.inspect": {
+        "before": "La ceniza está fría y huele a resina amarga. La introdujeron en la boca después de la muerte, casi como si fuera parte de una ceremonia.",
+        "after": "Un guardia te deja acercarte lo suficiente para examinar la boca. La ceniza está fría y mezclada con resina amarga de cedro; alguien la introdujo después de la muerte.\n\n— ¿Podemos bajarlo ya? —pregunta un porteador a tu espalda.\n— Espera a los responsables.\n— Siempre decís lo mismo.\n\nAnotas la ceniza y el momento en que la colocaron. Sigues sin saber quién lo hizo."
+      },
+      "serial.expedition.result.listen": {
+        "before": "«No digo que hayan sido ellos. Digo que serían capaces.» Las acusaciones dan vueltas. Quienes vieron el cuerpo coinciden en un detalle: la ceniza olía a resina amarga.",
+        "after": "— No he dicho que fueran ellos. He dicho que podrían haber sido.\n— ¿No es lo mismo?\n— Pues no.\n\nLa discusión vuelve a empezar. Una mujer que vio el cadáver pierde la paciencia:\n— ¿Podéis callaros dos segundos? Tenía ceniza en la boca. Olía muchísimo a resina.\n\nConservas ese detalle. Sobre lo demás, los testigos no se ponen de acuerdo ni en el relato ni en el culpable."
+      },
+      "serial.expedition.result.leave": {
+        "before": "Te marchas. El convoy queda inmóvil bajo el cadáver y hoy no saldrá nada de este patio.",
+        "after": "Sales del patio. A tus espaldas, alguien sigue preguntando dónde dejar las cajas. Nadie le contesta.\n\nEl convoy de los Quemadores permanece inmovilizado bajo el cuerpo. Hoy no saldrá ninguna expedición."
+      },
+      "serial.expedition.closed": {
+        "before": "El Patio de Expediciones permanece cerrado el resto del día. Se cancelan las salidas, se envía a los equipos a casa y el convoy de los Quemadores queda inmóvil bajo vigilancia.",
+        "after": "El Patio de Expediciones permanece cerrado durante el resto del día. Los equipos despedidos aún discuten por las salidas canceladas; el convoy preparado para los Quemadores sigue vigilado, con el cuerpo descubierto sobre él."
+      },
+      "serial.mycelium.lead": {
+        "before": "Un grito atraviesa la sala de prensas y las máquinas se detienen una tras otra. Han encontrado a un trabajador muerto, encajado en un estrecho canal de mantenimiento junto a las cubas de recogida. Los supervisores ya gritan a todo el mundo que no toque nada.",
+        "after": "El primer grito se pierde entre el ruido de las prensas. Al segundo, un obrero tira de la parada; las máquinas se detienen una tras otra.\n\n— ¿Quién está ahí abajo?\n— Se supone que nadie baja ahí.\n\nHay un cadáver encajado en el estrecho canal de servicio, junto a las cubas de recogida. Un compañero reconoce la ropa e intenta acercarse; el capataz le corta el paso.\n\n— ¡Déjame pasar, trabajo con él!\n— Precisamente. No toques nada.\n\nUna prensa todavía caliente cruje al enfriarse. Nadie se atreve a arrancarla."
+      },
+      "serial.mycelium.result.inspect": {
+        "before": "Un tubo encerado sale del puesto de la víctima, oculto a la vista. Se utilizaba para desviar pequeñas cantidades de agua de micelio antes de la medición oficial. El tubo ha sido abierto y vaciado.",
+        "after": "Debajo del puesto del muerto, un pequeño tubo encerado llega hasta el conducto de recogida. Servía para desviar pequeñas cantidades de agua de micelio antes de la medición oficial. Alguien lo abrió y lo vació.\n\n— ¿Cuánto tiempo lleva eso ahí? —pregunta un obrero.\n— ¿El tubo o el cuerpo?\n\nEl primero no responde. Anotas el desvío sin dar por hecho quién vació el tubo ni quién mató al trabajador."
+      },
+      "serial.mycelium.result.inspect_unclear": {
+        "before": "El canal de mantenimiento es un caos, pero otro trabajador acaba señalando un tubo oculto bajo el puesto del muerto. Alguien estaba desviando agua de micelio desde allí.",
+        "after": "El canal está demasiado abarrotado para reconstruir lo ocurrido. Un obrero se agacha, te agarra de la manga y señala un tubo escondido bajo el puesto del muerto.\n\n— Eso no es una tubería normal. Las instalo todo el día, sabría reconocerlo.\n\nEl tubo servía para desviar agua de micelio. Todavía no sabes a quién iba destinada ni qué sucedió dentro del canal."
+      },
+      "serial.mycelium.result.ask": {
+        "before": "«Se quedaba con un poco. En las prensas.» Te indican que bajes la voz. «Luego vendía el agua. Quien lo mató sabía dónde buscarla.»",
+        "after": "— Se quedaba con un poco —dice una obrera—. De las prensas. Para venderlo.\n— ¿Y tú lo sabías? —pregunta un compañero.\n— Vi el tubo. No es lo mismo.\n\nÉl está a punto de replicar, pero vuelve a mirar hacia el canal.\n\n— Entonces quizá quien lo mató sabía dónde buscar.\n\nEs una hipótesis. La mujer no afirma haber presenciado el asesinato."
+      },
+      "serial.mycelium.result.leave": {
+        "before": "Te marchas mientras las prensas empiezan a girar de nuevo. A tu espalda, la gente ya murmura que el muerto vendía agua por fuera de los registros.",
+        "after": "Dejas que los capataces se hagan cargo. Cuando las prensas vuelven a funcionar, un hombre se queda mirando el canal donde encontraron a su compañero.\n\n— ¿Puedes ocupar su puesto? —le preguntan.\n— Ahora no.\n\nA tu espalda empiezan los rumores: dicen que el muerto vendía agua fuera de los registros."
+      },
+      "serial.restaurant.lead": {
+        "before": "Un camarero refunfuña: la puerta de la despensa lleva media hora atascada. Dos personas acaban forzándola, y el cuerpo de un adulto cae desde detrás de los sacos apilados. La cocina no se detiene. Solo se vuelve más silenciosa.",
+        "after": "La puerta de la despensa lleva media hora atascada.\n\n— Tú has trabado el pestillo —dice un camarero.\n— ¡Yo ni lo he tocado! Empuja de tu lado.\n\nEntre los dos fuerzan la puerta. Un cadáver adulto cae desde detrás de los sacos. El camarero suelta el tirador y retrocede tan deprisa que vuelca un cubo.\n\n— Te he dicho que empujes, no que...\n\nNo termina la frase. Una olla empieza a rebosar; nadie se mueve hasta que una cocinera baja el fuego. Sigue habiendo gente a la que alimentar, pero ya nadie habla de la comida."
+      },
+      "serial.restaurant.result.inspect": {
+        "before": "Alguien ha embutido sal gruesa y seca bajo la lengua de la víctima. No fue la sal lo que la mató: la pusieron después, como una firma. El mensaje cabe en una palabra: secar.",
+        "after": "Alguien ha introducido sal gruesa y seca bajo la lengua de la víctima. Esa sal no causó la muerte: la colocaron allí después, deliberadamente.\n\n— Pero ¿por qué sal? —pregunta el camarero.\n— No lo sé. Y deja de mirarme como si lo supiera.\n\nAnotas el gesto y la posible intención de «secar» el cuerpo. Eso no demuestra quién cometió el asesinato."
+      },
+      "serial.restaurant.result.inspect_unclear": {
+        "before": "Las heridas no te aclaran qué ocurrió. Pero la sal está apretada bajo la lengua. No ha podido acabar ahí por un descuido mientras trabajaban en la cocina.",
+        "after": "Las heridas no bastan para saber cómo murió esa persona. Una cocinera acerca una lámpara y te deja mirar dentro de la boca.\n\n— Espera. ¿Eso es sal?\n\nSal seca, apretada bajo la lengua. No pudo caer allí mientras trabajaban en la cocina. Te quedas con el dato, aunque aún no puedas explicarlo."
+      },
+      "serial.restaurant.result.ask": {
+        "before": "El cocinero duda antes de hablar. «Tantas semanas intentando dejar el agua… Y cuando los demás llamaban basura a quienes la tomaban, no había forma de callarse.» Mira hacia la puerta. «Eso te gana enemigos.»",
+        "after": "El cocinero finge no oír tu pregunta, pero al final deja el cuchillo.\n\n— Esa persona intentaba dejar el agua de micelio. Había días en los que hasta sostener una cuchara le costaba.\n— ¿Y aquí nadie decía nada?\n— Vaya si decían cosas. Sobre todo los que preferían llamar basura a los dependientes antes que ayudarlos.\n\nMira hacia la puerta que acaban de forzar.\n\n— No soportaban que alguien les contestara. No digo que sepa quién mató a esta persona. Digo que me acuerdo."
+      },
+      "serial.restaurant.result.leave": {
+        "before": "Te marchas. La cocina recupera su ritmo alrededor del cadáver y alguien murmura sobre el puñado de sal seca que encontraron en su boca.",
+        "after": "Sales de la cocina. A tu espalda, una cocinera pregunta quién va a llevar los cuencos al comedor.\n\n— Yo no —contesta el camarero—. Todavía no.\n\nSe habla de la sal seca encontrada en la boca de la víctima. El trabajo se reanuda a trompicones; ni el cuerpo ni las preguntas sobre su muerte han desaparecido."
+      },
+      "serial.assembly.lead": {
+        "before": "En la Casa de las Asambleas se habla alto, como siempre, hasta que alguien aparta las telas de servicio para abrir un nicho de almacenamiento. Dentro está el cuerpo de un adulto, doblado entre jarras de aceite y cordones de oración. De repente, todos los sacerdotes quieren hacer retroceder a la multitud.",
+        "after": "En la Casa de Asambleas, dos religiosos discuten por ver a quién le toca guardar los tejidos del oficio.\n\n— Lo hice ayer.\n— Dejaste un rollo encima de una silla. No es lo mismo.\n\nAlguien aparta la cortina de la hornacina donde guardan las jarras de aceite. Entre las cuerdas de oración aparece el cuerpo encogido de una persona adulta. Quien sostenía la tela la deja caer.\n\n— Tápalo. Ahora mismo.\n— ¿Para qué? Está muerto. Mirar hacia otro lado no va a hacerlo desaparecer.\n\nLos sacerdotes hacen retroceder a la multitud, pero no se ponen de acuerdo sobre quién debe quedarse junto al cadáver."
+      },
+      "serial.assembly.result.inspect": {
+        "before": "El registro público anota quién predica en cada oficio. Recorres las columnas con el dedo y vuelves a encontrar el mismo nombre entre los sermones de la Última Llama: varias ausencias o sustituciones. Al comparar las fechas, ves que coinciden con los días de los asesinatos.",
+        "after": "Abres el registro de oficios. Una y otra vez aparece el mismo nombre junto a los sermones de la Última Llama, seguido de una nota al margen: ausencia, sustitución. Varias fechas coinciden con días en los que encontraron otros cadáveres.\n\n— ¿Puedo mirar las páginas anteriores? —preguntas.\n— Míralas —contesta un religioso—. Pero no me pidas que condene a alguien por una tachadura.\n\nAnotas el nombre y los turnos. Tendrás que contrastarlos con el resto de la investigación."
+      },
+      "serial.assembly.result.inspect_unclear": {
+        "before": "Los registros están llenos de tachones. Aun así, algo se distingue: entre quienes predican para la Última Llama, la misma persona faltó varios días en que hubo asesinatos.",
+        "after": "El registro está lleno de tachones y correcciones tardías. No puedes reconstruir toda la secuencia.\n\n— No tires de la encuadernación —murmura un religioso—. Apenas se aguanta.\n\nSin embargo, un mismo nombre se repite entre las ausencias a los sermones de la Última Llama en varios días de asesinato. Lo anotas como pista, no como prueba suficiente."
+      },
+      "serial.assembly.result.ask": {
+        "before": "«Por ese pasillo pasa todo el mundo.» Los religiosos se repiten hasta que una voz vacila: «Quien predica para la Última Llama faltó a varios oficios. Una razón distinta cada vez.» Esta vez piden ver el registro.",
+        "after": "— Por ese pasillo pasa todo el mundo —afirma un religioso.\n— ¿Todo el mundo? —pregunta una compañera—. ¿Incluso durante los oficios?\n— He dicho que pueden pasar. No que los haya visto.\n\nElla vacila y mira hacia el registro.\n\n— En los sermones de la Última Llama hubo varias sustituciones. Faltó siempre la misma persona, con una excusa distinta cada vez.\n\nPor fin alguien va a buscar el libro en lugar de repetir que no ha visto nada."
+      },
+      "serial.assembly.result.leave": {
+        "before": "Dejas atrás las discusiones. A tu espalda, el registro ya pasa de mano en mano y un nombre vuelve una y otra vez en voz baja, siempre el mismo.",
+        "after": "Te alejas de la hornacina. A tu espalda, dos religiosos siguen discutiendo, ahora sobre quién tiene derecho a consultar el registro.\n\nAl final el libro pasa de mano en mano. Un mismo nombre se repite en voz baja, aunque nadie ha demostrado todavía qué significa."
+      },
+      "reserve.openingResult.inspected": {
+        "before": "Examinas el cajón. Las marcas no parecen las de un robo apresurado. Aún tienes que averiguar quién movió las piezas.",
+        "after": "Entre el polvo del cajón, una marca te llama la atención: sacaron las piezas con cuidado, sin arrancarlas deprisa.\n\n— Eso no demuestra que sigan aquí —dice un artista a tu espalda.\n— No. Pero podemos mirar en los bancos.\n\nLa idea no entusiasma a nadie. La investigación sigue."
+      },
+      "reserve.openingResult.inspectedFailed": {
+        "before": "Buscas entre las piezas restantes sin encontrar pruebas convincentes. Los demás siguen observándote.",
+        "after": "Levantas las piezas que quedan, comparas las marcas y vuelves a empezar. Nada permite distinguir el uso normal de una desaparición reciente.\n\n— ¿Y bien? —pregunta alguien.\n— No puedo asegurarlo.\n— Eso decíamos.\n\nEl tono es desagradable. Los materiales siguen sin aparecer, y tampoco has logrado despejar las sospechas."
+      },
+      "reserve.inspect.success": {
+        "before": "Bajo el cajón encuentras virutas y marcas de alicates. Las piezas no salieron del taller: alguien las llevó a una mesa de trabajo. El registro no dice nada.",
+        "after": "Debajo del cajón encuentras virutas recientes y una marca clara de alicates. El rastro lleva hasta un banco dentro del estudio: los tres materiales no salieron del taller.\n\n— Me he pasado toda la mañana buscando por la calle —gruñe un artista.\n— Pues busquemos aquí —contesta otro.\n\nNo consta ningún traslado en el registro. Tienes una pista, pero aún no sabes quién se llevó las piezas."
+      },
+      "reserve.inspect.failure": {
+        "before": "Buscas marcas en la madera y el polvo, pero no distingues las de ayer de las más antiguas.",
+        "after": "Pasas un dedo por el polvo. Alguien te recuerda que todo el mundo deja marcas cada día.\n\n— ¿Y las rayaduras?\n— Ésas están desde que existe el banco.\n\nPodrías llamar indicio a cualquiera de esas señales. Solo estarías inventándote una prueba. No tienes nada sólido."
+      },
+      "reserve.question.admission": {
+        "before": "{name} observa las marcas de los alicates y luego su propia mesa. «Un momento... Fui yo quien las cogió. Tenía que acabar una pieza para esta noche. Iba a apuntarlo». Un silencio. «Se me olvidó por completo. Lo siento».",
+        "after": "{name} observa la marca de los alicates y luego mira su propio banco. Mantiene los ojos fijos allí demasiado tiempo.\n\n— Esperad. Las tres piezas... Las cogí yo. Tenía que acabar un encargo esta noche. Iba a apuntarlo después.\n— ¿Y cuándo era después? —salta alguien.\n— Se me olvidó, ¿vale? ¿A ti nunca te pasa?\n\nNadie responde. La persona sigue rebuscando entre las hojas del registro.\n\n— Tendría que haberlo dicho antes. Lo siento.\n\nLa confesión explica la desaparición, pero no borra un día entero de acusaciones."
+      },
+      "reserve.question.witness": {
+        "before": "{name} mira hacia los bancos. «Ayer vi a alguien mover esas piezas. Creí que eran para un encargo». Un martillo deja de sonar. «¿Recuerdas quién era?», pregunta alguien detrás de ti.",
+        "after": "{name} duda junto al registro.\n\n— Ayer vi a alguien llevarse unas piezas hacia un banco. Pensé que eran para un encargo.\n— ¿Quién? —pregunta una voz de inmediato.\n— Espera. No me acuerdo. Estaba trabajando.\n— ¿Y por qué lo dices ahora?\n— Porque me lo habéis preguntado ahora.\n\nUn martillo deja de sonar. El testimonio abre una pista, sin permitir todavía acusar a nadie."
+      },
+      "reserve.question.uncertain": {
+        "before": "{name} niega con la cabeza. «No vi nada. Eso no significa que te esté acusando». ",
+        "after": "{name} se limpia las manos en un delantal ya manchado.\n\n— No vi a nadie llevarse las piezas.\n— ¿Seguro?\n— Seguro de lo que no vi. Nada más.\n\nSeñala el cajón.\n\n— Y no te he acusado. Preferiría que dejáramos de hablar como si yo ya hubiese elegido bando."
+      },
+      "reserve.warning": {
+        "before": "«Tenemos que aclarar esto», te advierte un habitual. «No podemos seguir trabajando juntos así». ",
+        "after": "Un habitual te detiene mientras los demás guardan las herramientas.\n\n— Tenemos que aclarar esto. Ya hay gente escondiendo hasta los trozos de cuerda.\n— ¿Y habéis decidido que fui yo?\n— No. Precisamente. Pero si seguimos sospechando todos de todos, aquí nadie trabajará.\n\nSe acerca una decisión y los materiales siguen sin aparecer."
+      },
+      "reserve.excluded": {
+        "before": "Como no aparece ninguna explicación, los artistas te cierran el taller una semana. Aún puedes encontrar pruebas que te exoneren.",
+        "after": "Como no hay explicación, los artistas te prohíben entrar al taller durante una semana.\n\n— Nadie dice que hayas robado —masculla uno.\n— Pero me cerráis la puerta.\n— Ya lo sé.\n\nHabría preferido poder responder otra cosa. Las piezas siguen desaparecidas: todavía puedes reunir pruebas para anular la exclusión."
+      },
+      "reserve.solved.proved": {
+        "before": "Repasas con los artistas el recorrido de los materiales. Alguien levanta una tela detrás de un banco: allí están las tres piezas. «¡Pues ahí están!» El artista que las había cogido admite haberse olvidado de anotarlo. {name} contempla el cajón abierto. «Tendría que haber mirado aquí antes de acusar a nadie». Las piezas vuelven a la reserva y el trabajo continúa.",
+        "after": "Repasas las marcas y el recorrido de las piezas ante los artistas reunidos. Alguien levanta una tela detrás de un banco: ahí están los tres materiales.\n\n— Los cogí para acabar un encargo —admite quien los tomó—. Olvidé anotarlo.\n— ¿Oíste todo lo que decíamos y no dijiste nada?\n— ¡Creí que hablabais de otra cosa!\n\nLa persona que llevaba el registro cierra los ojos un instante.\n\n— Debería haber mirado aquí antes de preguntar quién robaba a quién.\n\nLas piezas vuelven a la reserva. El trabajo se reanuda; las disculpas tardan un poco más."
+      },
+      "reserve.solved.compensated": {
+        "before": "Dejas tres materiales tuyos en la reserva para que el trabajo siga. «¿Seguro?», pregunta alguien. Más tarde aparecen los originales detrás de un banco. {name} los deja sobre la mesa sin saber qué decir. «Bueno... quizá tendríamos que haber buscado mejor». Nadie te devuelve las tres piezas que aportaste.",
+        "after": "Sacas tres materiales de tu bolsa y los entregas a la reserva común para que los demás puedan acabar sus trabajos.\n\n— No estás obligado —dice alguien.\n— Parece que sí, si queremos avanzar.\n\nMás tarde aparecen los tres originales detrás de un banco. Un artista los deja junto a los tuyos.\n\n— Ah. Entonces... nos equivocamos.\n— ¿Y los tres que aporté?\n\nSilencio. Nadie te los devuelve. Ambos lotes quedan en el taller, y desaparecen las sospechas contra ti."
+      },
+      "artworks.openingResult.question": {
+        "before": "«¿Viste salir a alguien con las obras?», preguntas. {name} vacila. «No. Pero ayer estaban aquí». Otro artista alza la cabeza. «Entonces, ¿no sería mejor buscarlas primero?»",
+        "after": "— ¿Viste a alguien sacar las obras? —preguntas.\n\nLa persona encargada de la estantería está a punto de decir que sí, pero se detiene.\n\n— No. Las vi aquí ayer. Sé que no es lo mismo.\n— Entonces empecemos por buscar —dice una artista al fondo.\n— ¡Llevo una hora buscando!\n— Más bien llevas una hora preguntando quién es un ladrón.\n\nLa discusión se apaga. Las obras siguen desaparecidas, pero ya nadie puede afirmar que vio al culpable."
+      },
+      "artworks.inspect.success": {
+        "before": "En el polvo, unas huellas torpes llegan a la puerta. Un papel arrugado lleva horarios de salida y una pregunta: «¿Dónde está la estación?»",
+        "after": "En el polvo, unas huellas torpes van de la estantería a la puerta, zigzagueando entre los bancos. Cerca del umbral hay una hoja arrugada con horarios de salida; al dorso alguien escribió: «¿Dónde está la estación?»\n\n— ¿Una estación? —repite un artista—. ¿Aquí?\n— Quizá alguien vino a preguntar —respondes.\n\nEl papel y las pisadas señalan una pista fuera del taller. Todavía no identifican a quien se llevó las dos obras."
+      },
+      "artworks.inspect.failure": {
+        "before": "El suelo está lleno de huellas. No distingues cuáles dejó quien se llevó las obras.",
+        "after": "Las pisadas se superponen frente a la estantería. Intentas seguir unas, pero todas se mezclan con las de quienes trabajan allí.\n\n— ¿Has encontrado algo?\n— No. Si te señalara una huella al azar, ¿dirías que es mía?\n\nEl otro artista calla. No tienes pruebas útiles."
+      },
+      "artworks.question.witness": {
+        "before": "{name} se frota la frente. «Espera... Ayer había un anciano preguntando de dónde salía el tren. Pensé que alguien lo había acompañado a casa». Luego, en voz baja: «Pero no lo vi coger las obras».",
+        "after": "{name} se frota la frente.\n\n— Ayer vino un señor mayor preguntando de dónde salía el tren. Me lo preguntó tres veces. Creí que alguien lo había acompañado a casa.\n— ¿Llevaba un paquete?\n— No recuerdo. Me miraba las manos. Tenía pegamento por todas partes.\n\nAñade enseguida:\n\n— Pero no lo vi coger las obras. No vayas diciendo que lo vi.\n\nTienes un recuerdo concreto, no una acusación."
+      },
+      "artworks.question.uncertain": {
+        "before": "{name} se encoge de hombros. «No vi a nadie llevarse nada. Solo puedo decir que yo no las toqué». ",
+        "after": "{name} mira la estantería vacía.\n\n— No vi salir nada. Ya sé que no ayuda.\n— ¿Estabas aquí ayer?\n— Sí, trabajando. Que me avisen si además tengo que vigilar las cosas de todos.\n\nLa frase suena más brusca de lo que pretendía. Luego suspira.\n\n— No digo que no importe. Digo que no lo vi."
+      },
+      "artworks.warning": {
+        "before": "«Si las obras no vuelven, tendremos que decidir qué hacer», te advierte un artista. «No podemos dejar que desaparezca el trabajo de los demás». ",
+        "after": "Un artista te alcanza cerca de la puerta.\n\n— Si no vuelven las dos obras, tendremos que decidir qué hacer contigo.\n— ¿Sin saber quién se las llevó?\n— Ya. A mí tampoco me gusta. Pero los demás no quieren dejar nada aquí.\n\nMira la estantería vacía y vuelve a trabajar. La amenaza de expulsión sigue en pie."
+      },
+      "artworks.excluded": {
+        "before": "Las obras siguen perdidas. Los artistas te cierran el taller una semana, pero puedes seguir las pistas y regresar con pruebas.",
+        "after": "Las obras no aparecen. Los artistas te prohíben entrar en el taller durante una semana.\n\n— Nadie tiene pruebas —dices.\n— Lo sé —responde una voz tras la puerta—. Eso es lo peor.\n\nTodavía puedes seguir las pistas. Devolver las obras o aportar pruebas podría levantar la sanción."
+      },
+      "artworks.findMarek": {
+        "before": "Cerca de unas escaleras de los Barrios Bajos ves a un anciano hablando con un transeúnte. «Pero ¿de dónde sale el tren?» El otro niega con la cabeza y se aleja.\n\nEl anciano lleva dos objetos envueltos en tela contra el pecho. Reconoces las obras desaparecidas.\n\n«Ah, ¿tú también vas a la estación?», pregunta. Levanta una esquina de la tela. «Me dijeron que no dejara nada atrás. Las cogí para el viaje». Parece sinceramente aliviado de encontrar a alguien que lo escucha.",
+        "after": "Al pie de una escalera del Barrio Bajo, un anciano detiene a un transeúnte.\n\n— Disculpe. ¿Es por aquí para la estación?\n— Aquí no hay trenes, abuelo.\n— Lo dices porque no tienes horarios.\n\nEl transeúnte se marcha. El hombre aprieta contra el pecho dos objetos envueltos en tela, como si temiera dejarlos en el suelo. Reconoces las obras desaparecidas.\n\n— Ah, ¿has venido para la salida? —pregunta levantando una esquina—. Me dijeron que no dejara nada atrás. Así que cogí lo necesario.\n\nEspera tu respuesta con un alivio tan evidente que cuesta hablarle deprisa."
+      },
+      "artworks.recover.kind": {
+        "before": "«Esas obras son del taller. Las llevan buscando desde ayer», le explicas.\n\n«¿Del taller? Pero... yo creía...» Mira el paquete. «Entonces será mejor que te las lleves». Te las entrega y luego pregunta en voz baja si sabes cuándo sale el próximo tren.\n\nDe vuelta en el taller cuentas lo ocurrido. Al final alguien dice: «Te acusamos demasiado deprisa». Nadie añade mucho más, pero las obras vuelven a su sitio.",
+        "after": "— Estas dos obras son del taller. Las buscamos desde ayer —le explicas.\n\nEl anciano aparta un poco la tela.\n\n— Pero me las llevé para el viaje. Me dijeron que no olvidara nada.\n— Lo entiendo. Solo que no son tuyas.\n— Ah. Entonces hay que devolverlas.\n\nTe entrega el paquete a disgusto y pregunta cuándo sale el próximo tren. No le inventas un horario.\n\nDe vuelta al taller cuentas cómo encontraste las obras. Una artista abre la boca, vuelve a cerrarla y dice:\n\n— Tendríamos que haberte dejado buscar antes de acusarte.\n\nLas piezas vuelven a su lugar. Nadie sabe muy bien quién cuidará del anciano."
+      },
+      "artworks.recover.forceResult": {
+        "before": "Le arrancas las dos obras de las manos. El anciano aprieta la tela un instante, sorprendido, y luego la suelta. «¡Pero... las necesito para el viaje!» Te marchas sin responder.\n\nLas piezas vuelven al taller. Alguien te da las gracias, pero un testigo aparta la mirada. Tu forma de recuperarlas no ha pasado inadvertida.",
+        "after": "Agarras el paquete. El anciano se aferra a la tela con ambas manos.\n\n— ¡Espera! ¡Lo necesito para el viaje!\n— No es tuyo.\n— Pero si lo dejo, se irán sin mí.\n\nTiras más fuerte. Él lo suelta, con las manos aún cerradas sobre el vacío.\n\nDe vuelta al taller, las obras regresan y varios artistas te dan las gracias. Quien presenció la escena en la calle no lo hace.\n\n— Podías haber hablado con él —dice—. Ni siquiera sabía dónde estaba.\n\nLas obras están a salvo. Tu manera de recuperarlas deja otra huella."
+      },
+      "artworks.recover.stash": {
+        "before": "Cerca de las escaleras encuentras las dos obras envueltas en una tela, junto a un papel cubierto de horarios de salida. El hombre que buscaba la estación ha desaparecido del barrio. Devuelves las obras al taller y las sospechas se disipan.",
+        "after": "Junto a las escaleras encuentras las dos obras envueltas en una tela. Sobresale una hoja de horarios de salida.\n\n— ¿Es de alguien esto? —pregunta un transeúnte.\n— Sí. Sé de dónde viene.\n— Pues llévatelo. Aquí acabarán pisándolo.\n\nEl hombre que buscaba la estación ya no está en el barrio. Devuelves las obras al taller; basta para disipar las sospechas, aunque sigues sin saber adónde fue."
+      },
+      "reserve.openingResult.question": {
+        "before": "«Vale, pero ¿qué falta exactamente?», preguntas. {name} abre otra vez el registro y señala tres líneas. «Esto. Lo aparté ayer. ¿Cómo voy a terminar ahora?» A tu espalda alguien murmura que quizá habría que revisar las otras mesas antes de hablar de robos.",
+        "after": "— Vale, pero ¿qué falta exactamente? —preguntas.\n\nLa persona que lleva el registro vuelve a abrirlo y señala tres líneas.\n\n— Esto. Lo aparté ayer. ¿Y ahora cómo termino mi obra?\n\nAl fondo, un artista murmura que tal vez convendría revisar los otros bancos antes de hablar de ladrones.\n\n— Te he oído —responde quien lleva el registro—. Mira, pues. Yo también quiero encontrarlo."
+      }
+    },
+    "hu": {
+      "serial.expedition.lead": {
+        "before": "Az Expedíciós udvaron senki sem kiabálja az indulásokat. Egyetlen csapat sem rakodik. Az Égetőknek előkészített konvoj tetejére valaki felhúzott egy holttestet, és jól láthatóan odakötözte. Az udvart lezárták; {cancelled} tervezett indulást töröltek.",
+        "after": "Az expedíciós udvaron egy rakodó már túl régóta tart egy ládát.\n\n— Most akkor hova tegyem?\n— Sehova. Nézz fel!\n\nAz Égetőknek előkészített szállítmány tetejére egy felnőtt holttestét kötözték fel. Az egyik csapattag befogja egy társa száját, amikor az kiáltani kezd; a nő dühösen ellöki a kezét.\n\n— Tudom, mit láttam. Te inkább hozz ide egy őrt!\n\nA rakomány a földön marad, az udvart mára lezárják. Törölt indulások: {cancelled}."
+      },
+      "serial.expedition.rumours": {
+        "before": "„Az Égetők. Ki más?” Más a Tanácsot hibáztatja, megint más a Türelmes Gyökeret. Még a halott hűségén is vitatkoznak. A szájába tömött hideg hamura viszont nincs magyarázat.",
+        "after": "— Az Égetők voltak — jelenti ki egy férfi.\n— Ezt mondod mindig, ha történik valami — feleli a konvoj kijelölt vezetője.\n— Te meg mindig véded őket.\n\nValaki a Tanácsot hibáztatja, más pedig a Türelmes Gyökeret emlegeti. A rakodót leginkább az érdekli, visszavigye-e a ládáját. Aki látta a testet, hideg hamuról beszél az áldozat szájában, keserű gyantaszaggal. Magyarázatot senki sem tud adni."
+      },
+      "serial.expedition.result.inspect": {
+        "before": "A hamu hideg, és keserű gyantaszaga van. A halál után tömték a szájba, mintha valamilyen szertartás része lenne.",
+        "after": "Egy őr elég közel enged, hogy belenézz a halott szájába. A hamu hideg, keserű cédrusgyantával keveredik; csak a halál után tömték oda.\n\n— Most már levehetjük? — kérdi mögötted egy rakodó.\n— Várjatok a felelősökre.\n— Mindig ezt mondjátok.\n\nFeljegyzed a hamut és azt, mikor kerülhetett oda. Arról továbbra sincs bizonyítékod, ki tette."
+      },
+      "serial.expedition.result.listen": {
+        "before": "„Nem azt mondom, hogy ők tették. Azt mondom, kitelne tőlük.” Körbe-körbe járnak a vádak. Akik látták a testet, egyvalamiben egyetértenek: a hamunak keserű gyantaszaga volt.",
+        "after": "— Nem azt mondtam, hogy ők voltak. Csak hogy rájuk vall.\n— Az nem ugyanaz?\n— Épp ez az, hogy nem.\n\nÚjra fellángol a vita. Egy nő, aki látta a holttestet, elveszti a türelmét:\n— Két másodpercre befognátok? Hamu volt a szájában. Erős gyantaszaga volt.\n\nEzt a részletet megjegyzed. A többiben a tanúk sem a történtekről, sem a tettesről nem értenek egyet."
+      },
+      "serial.expedition.result.leave": {
+        "before": "Elmész. A konvoj a holttest alatt marad, és ma ebből az udvarból semmi sem hagyja el a Bástyát.",
+        "after": "Elhagyod az udvart. Mögötted valaki még mindig azt kérdezi, hová tegye a ládákat. Senki sem felel.\n\nAz Égetők konvoja a holttest alatt vesztegel. Ma innen már nem indul expedíció."
+      },
+      "serial.expedition.closed": {
+        "before": "Az Expedíciós udvar a nap hátralévő részében leáll. Az indulásokat törölték, a munkásokat elküldték, az Égetők konvoja őrizet alatt marad.",
+        "after": "Az expedíciós udvar a nap hátralévő részében zárva marad. A hazaküldött csapatok még a törölt indulásokon vitatkoznak; az Égetőknek szánt konvoj őrizet alatt áll, rajta a megtalált holttesttel."
+      },
+      "serial.mycelium.lead": {
+        "before": "Kiáltás hasít végig a préscsarnokon, és a gépek egymás után leállnak. Egy munkást holtan találtak, beszorulva a gyűjtőkádak melletti keskeny szervizcsatornába. A felügyelők már azt kiabálják mindenkinek, hogy semmihez ne nyúljanak.",
+        "after": "Az első kiáltást elnyeli a prések zaja. A másodiknál egy munkás meghúzza a leállítót; a gépek sorra elcsendesednek.\n\n— Ki van odalent?\n— Oda senkinek sem szabad lemennie.\n\nA gyűjtőtartályok melletti keskeny szerelőcsatornában egy holttest szorult meg. Egy kolléga felismeri a ruhát, és közelebb lépne, de a művezető elé áll.\n\n— Engedj oda! Együtt dolgoztunk!\n— Éppen ezért. Semmihez se nyúlj.\n\nEgy még forró prés hűlés közben megpattan. Senki sem akarja újraindítani."
+      },
+      "serial.mycelium.result.inspect": {
+        "before": "Egy elrejtett, viaszolt cső vezet el az áldozat munkaállomásától. Kis mennyiségű micéliumvizet szívtak le rajta a hivatalos mérés előtt. A csövet felvágták és kiürítették.",
+        "after": "A halott munkás állomása alatt egy kis viaszolt cső vezet a gyűjtőrendszerhez. A hivatalos mérés előtt kis mennyiségű micéliumvizet lehetett rajta elvezetni. Valaki felnyitotta, és kiürítette.\n\n— Mióta van az ott? — kérdi egy munkás.\n— A cső vagy a holttest?\n\nAz első nem válaszol. Feljegyzed az eltérítést, de nem állítod, hogy tudod, ki ürítette ki a csövet vagy ki ölte meg a munkást."
+      },
+      "serial.mycelium.result.inspect_unclear": {
+        "before": "A szervizcsatorna maga a káosz, de egy másik munkás végül rámutat egy rejtett csőre a halott munkaállomása alatt. Valaki innen térítette el a micéliumvizet.",
+        "after": "A szerelőcsatornában akkora a rendetlenség, hogy nem tudod rekonstruálni a történteket. Egy munkás leguggol, megragadja az ingujjadat, és a halott munkahelye alatt rejtőző csőre mutat.\n\n— Ez nem rendes vezeték. Egész nap ilyeneket szerelek, felismerem.\n\nA csövön micéliumvizet vezettek el. Egyelőre nem tudod, kihez került a víz, és mi történt a csatornában."
+      },
+      "serial.mycelium.result.ask": {
+        "before": "„Félretett belőle egy keveset. A préseknél.” Intenek, hogy halkabban beszélj. „Aztán eladta. Aki megölte, tudta, hol keresse a vizet.”",
+        "after": "— Néha félretett egy keveset — mondja egy munkásnő. — A préseknél. Eladásra.\n— Te tudtad? — kérdezi a kollégája.\n— A csövet láttam. Az nem ugyanaz.\n\nA másik már válaszolna, de inkább visszanéz a csatornára.\n\n— Akkor lehet, hogy a gyilkos tudta, hol keresse.\n\nEz csak feltételezés. A nő nem állítja, hogy látta a gyilkosságot."
+      },
+      "serial.mycelium.result.leave": {
+        "before": "Elmész, miközben a prések újra mozgásba lendülnek. Mögötted már azt suttogják, hogy a halott a könyvelésen kívül árulta a vizet.",
+        "after": "A művezetőkre hagyod az ügyet. Amikor a prések újra elindulnak, egy férfi tovább nézi a csatornát, ahol a kollégáját megtalálták.\n\n— Átveszed a helyét? — kérdezi valaki.\n— Most nem.\n\nMögötted már suttognak: a halott állítólag könyvelés nélkül árulta a vizet."
+      },
+      "serial.restaurant.lead": {
+        "before": "Egy felszolgáló morog, hogy a kamraajtó már fél órája beragadt. Végül ketten kifeszítik, és egy felnőtt teste dől ki az egymásra rakott zsákok mögül. A konyha nem áll le. Csak halkabb lesz.",
+        "after": "A kamra ajtaja már fél órája beszorult.\n\n— Te szorítottad be a reteszt — mondja egy felszolgáló.\n— Hozzá sem nyúltam! Told a te oldaladról!\n\nKetten feszítik fel az ajtót. A zsákok mögül egy felnőtt holtteste bukik elő. A felszolgáló elengedi a kilincset, és olyan hirtelen hátrál, hogy felborít egy vödröt.\n\n— Azt mondtam, told, nem azt, hogy...\n\nNem fejezi be. Egy fazék kifutni készül, de senki sem mozdul, amíg egy szakácsnő le nem veszi a tűzről. Az embereket továbbra is etetni kell, de most senki sem az ételről beszél."
+      },
+      "serial.restaurant.result.inspect": {
+        "before": "Valaki nagy szemű, száraz sót tömött az áldozat nyelve alá. Nem a só ölte meg: utólag tették oda, akár egy aláírást. Az üzenet egyetlen szó: kiszárítani.",
+        "after": "Valaki száraz, durva szemű sót tömött a halott nyelve alá. Nem a só okozta a halált; szándékosan, utólag került oda.\n\n— De miért sót? — kérdi a felszolgáló.\n— Nem tudom. Ne nézz rám úgy, mintha tudnám.\n\nFeljegyzed a mozdulatot és a test jelképes „kiszárításának” lehetőségét. A gyilkos kilétéről ez önmagában nem bizonyít semmit."
+      },
+      "serial.restaurant.result.inspect_unclear": {
+        "before": "A sérülésekből nem tudod megállapítani, mi történt. A sót viszont a nyelv alá tömték. Nem kerülhetett oda véletlenül a konyhai munka közben.",
+        "after": "A sérülésekből nem tudod megállapítani a halál okát. Egy szakácsnő közelebb tartja a lámpát, hogy belenézhess a szájba.\n\n— Várj csak. Az ott só?\n\nSzáraz só, a nyelv alá nyomva. Nem kerülhetett oda véletlenül a konyhai munka során. Ezt a tényt megőrzöd, bár egyelőre nem tudod megmagyarázni."
+      },
+      "serial.restaurant.result.ask": {
+        "before": "A szakács habozik, mielőtt megszólal. „Annyi hétig próbált leszokni a vízről… És ha valaki söpredéknek nevezte a fogyasztókat, nem bírt csendben maradni.” Az ajtó felé néz. „Az ilyesmivel ellenséget szerez az ember.”",
+        "after": "A szakács úgy tesz, mintha nem hallaná a kérdésedet, aztán leteszi a kést.\n\n— Le akart szokni a micéliumvízről. Volt, hogy még a kanalat is alig bírta megfogni.\n— És itt senki sem szólt semmit?\n— Dehogynem. Leginkább azok beszéltek, akik szívesebben nevezik szemétnek a függőket, mint hogy segítsenek rajtuk.\n\nA szakács a felfeszített ajtóra néz.\n\n— Nem tetszett nekik, ha valaki visszaszólt. Nem mondom, hogy tudom, ki ölte meg. Csak arra emlékszem, milyen volt."
+      },
+      "serial.restaurant.result.leave": {
+        "before": "Elmész. A konyha lassan visszatalál a ritmusához a holttest körül, és valaki a szájból előkerült maréknyi száraz sóról morog.",
+        "after": "Elhagyod a konyhát. Mögötted egy szakácsnő megkérdezi, ki viszi ki a tálakat.\n\n— Én nem — mondja a felszolgáló. — Még nem.\n\nAz áldozat szájában talált száraz sóról beszélnek. A munka akadozva újraindul, de sem a holttest, sem a halál kérdése nem tűnt el."
+      },
+      "serial.assembly.lead": {
+        "before": "A Gyűlések Házában a szokásos hangzavar uralkodik, amíg valaki félre nem húzza a szolgálati textileket, hogy kinyisson egy tárolófülkét. Odabent egy felnőtt teste fekszik kettéhajtva, olajos korsók és imazsinórok között. Hirtelen minden pap hátrébb akarja tolni a tömeget.",
+        "after": "A Gyűlések Házában két egyházi szolgáló azon vitázik, kinek kell elraknia a szertartási szöveteket.\n\n— Tegnap én csináltam.\n— Egy tekercset otthagytál a széken. Az nem ugyanaz.\n\nValaki félrehúzza az olajos korsók tárolófülkéje előtti függönyt. Az imakötelek között egy felnőtt összegörnyedt holtteste hever. A függönyt tartó ember elejti az anyagot.\n\n— Takarjátok le. Azonnal.\n— Minek? Meghalt. Attól nem tűnik el, hogy nem nézünk oda.\n\nA papok hátrébb terelik a tömeget, de abban sem értenek egyet, kinek kell a test mellett maradnia."
+      },
+      "serial.assembly.result.inspect": {
+        "before": "A nyilvános jegyzék rögzíti, ki prédikált az egyes szertartásokon. Végighúzod az ujjad az oszlopokon. Az Utolsó Láng egyik prédikátorának neve mellett újra meg újra hiányzást vagy helyettesítést jegyeztek fel. Összeveted a dátumokat a gyilkosságok napjaival: több egyezik.",
+        "after": "Kinyitod a szertartások nyilvántartását. Az Utolsó Láng prédikációi mellett többször ugyanaz a név szerepel, majd a margón javítás: hiányzott, helyettesítették. Több dátum egybeesik más holttestek megtalálásának napjával.\n\n— Megnézhetem a korábbi lapokat is? — kérdezed.\n— Nézd csak — feleli egy pap. — De ne kérd, hogy egy áthúzott sor miatt elítéljek valakit.\n\nFeljegyzed a nevet és az időpontokat. Össze kell vetned őket a nyomozás többi adatával."
+      },
+      "serial.assembly.result.inspect_unclear": {
+        "before": "A sok áthúzás között nehéz eligazodni. Egy nevet mégis többször is ki tudsz olvasni: az Utolsó Láng egyik prédikátora a gyilkosságok több napján is hiányzott.",
+        "after": "A nyilvántartás tele van áthúzásokkal és késői javításokkal. A teljes sorrendet nem tudod rekonstruálni.\n\n— Ne húzd a kötést — morog egy pap. — Alig tart.\n\nEgy név mégis újra meg újra feltűnik az Utolsó Láng prédikációiról hiányzók között, több gyilkosság napján is. Nyomként jegyzed fel, nem elégséges bizonyítékként."
+      },
+      "serial.assembly.result.ask": {
+        "before": "„Mindenki jár azon a folyosón.” A papok ismétlik magukat, amíg egy hang meg nem torpan. „Az Utolsó Láng prédikátora több szertartásról is hiányzott. Mindig más okkal.” Most valaki elkéri a nyilvántartást.",
+        "after": "— Ezen a folyosón mindenki megfordul — állítja egy pap.\n— Mindenki? — kérdi egy társa. — Szertartás alatt is?\n— Azt mondtam, megfordulhat. Nem azt, hogy láttam.\n\nA másik habozik, majd a nyilvántartás felé néz.\n\n— Az Utolsó Láng prédikációin több helyettesítés volt. Mindig ugyanaz az ember hiányzott, minden alkalommal más kifogással.\n\nMost végre valaki előveszi a könyvet, ahelyett hogy újra elmondaná: semmit sem látott."
+      },
+      "serial.assembly.result.leave": {
+        "before": "Magad mögött hagyod a vitát. A hátad mögött a jegyzék már kézről kézre jár, és halkan újra meg újra ugyanaz a név hangzik el.",
+        "after": "Eltávolodsz a tárolófülkétől. Mögötted két pap tovább vitatkozik, ezúttal azon, kinek szabad megnéznie a nyilvántartást.\n\nVégül a könyv kézről kézre jár. Halkan ugyanazt a nevet ismételgetik, de még senki sem bizonyította, mit jelent."
+      },
+      "reserve.openingResult.inspected": {
+        "before": "Átnézed a fiókot. A nyomok nem sietős lopásra utalnak. Még ki kell derítened, ki vitte odébb a darabokat.",
+        "after": "A fiók porában egy nyom megállít: a darabokat óvatosan emelték ki, nem sietve tépték el onnan.\n\n— Ez nem bizonyítja, hogy még itt vannak — mondja egy művész mögötted.\n— Nem. De érdemes átnézni a munkapadokat.\n\nAz ötlet senkinek sem tetszik különösebben. A nyomozás folytatódik."
+      },
+      "reserve.openingResult.inspectedFailed": {
+        "before": "Átnézed a megmaradt darabokat, de nem találsz meggyőző bizonyítékot. A többiek továbbra is figyelnek.",
+        "after": "Felemeled a megmaradt darabokat, összeveted a nyomokat, aztán elölről kezded. Nem tudod megkülönböztetni a szokásos használatot a friss eltűnéstől.\n\n— Na? — kérdi valaki.\n— Nem tudok biztosat.\n— Ezt mondtuk mi is.\n\nA hang nem barátságos. Az anyagok továbbra is hiányoznak, a gyanú pedig nem oszlott el."
+      },
+      "reserve.inspect.success": {
+        "before": "A fiók alatt forgácsot és fogónyomokat találsz. A darabok nem hagyták el a műhelyt: valaki egy munkapadhoz vitte őket. A nyilvántartásban ennek nincs nyoma.",
+        "after": "A fiók alatt friss forgácsot és egyértelmű fogónyomot találsz. A nyom a műhely egyik munkapadjához vezet: a három anyagot nem vitték ki az épületből.\n\n— Egész délelőtt az utcán kerestem — morog egy művész.\n— Akkor keressük itt — feleli egy másik.\n\nA nyilvántartásban nincs szó áthelyezésről. Van nyomod, de még nincs meg az, aki elvitte a darabokat."
+      },
+      "reserve.inspect.failure": {
+        "before": "Nyomokat keresel a fán és a porban, de nem tudod elkülöníteni a tegnap keletkezetteket a régebbiektől.",
+        "after": "Végighúzod az ujjad a porban. Valaki megjegyzi, hogy mindennap mindenki hagy maga után nyomokat.\n\n— És a karcolások?\n— Azok a pad készítése óta ott vannak.\n\nBármelyik foltot nyomnak nevezhetnéd. De attól még csak kitalálnál egy bizonyítékot. Semmi biztosat nem találtál."
+      },
+      "reserve.question.admission": {
+        "before": "{name} megnézi a fogó nyomait, aztán a saját munkapadját. „Várjatok... Én vettem el őket. Estére be kellett fejeznem egy darabot. Fel akartam írni.” Csend támad. „Teljesen elfelejtettem. Sajnálom.”",
+        "after": "{name} a fogónyomot nézi, aztán a saját padját. A tekintete túl sokáig időzik ott.\n\n— Várjatok. A három darab... Én vittem el. Estére be kellett fejeznem egy megrendelést. Utána akartam felírni.\n— És mikor lett volna az az utána? — szól közbe valaki.\n— Elfelejtettem, jó? Veled sosem történt még ilyen?\n\nSenki sem felel. A művész tovább lapozgatja a nyilvántartást.\n\n— Előbb kellett volna szólnom. Sajnálom.\n\nA vallomás megmagyarázza az eltűnést, de nem törli el az egész napos vádaskodást."
+      },
+      "reserve.question.witness": {
+        "before": "{name} a munkapadok felé néz. „Tegnap láttam valakit, ahogy arrébb teszi az anyagokat. Azt hittem, megrendeléshez kellenek.” Egy kalapács elhallgat. „Emlékszel, ki volt az?” – kérdezi valaki mögötted.",
+        "after": "{name} habozik a nyilvántartás mellett.\n\n— Tegnap láttam valakit, aki darabokat vitt az egyik padhoz. Azt hittem, megrendeléshez kellenek.\n— Kit? — kérdi rögtön valaki.\n— Várj. Nem emlékszem. Dolgoztam.\n— Akkor miért most mondod?\n— Mert most kérdeztétek.\n\nEgy kalapács elhallgat. A tanúvallomás nyomot ad, de még nem nevez meg senkit."
+      },
+      "reserve.question.uncertain": {
+        "before": "{name} megrázza a fejét. „Nem láttam semmit. Ettől még nem vádollak.”",
+        "after": "{name} a már így is foltos kötényébe törli a kezét.\n\n— Nem láttam, hogy bárki elvitte volna a darabokat.\n— Biztos vagy benne?\n— Abban vagyok biztos, amit nem láttam. Ennyi.\n\nA fiókra mutat.\n\n— És én nem vádoltalak meg. Jó volna, ha nem beszélnénk úgy, mintha már oldalt választottam volna."
+      },
+      "reserve.warning": {
+        "before": "„Ezt tisztáznunk kell” – figyelmeztet egy törzstag. „Így nem dolgozhatunk tovább együtt.”",
+        "after": "Egy törzstag megállít, miközben a többiek elpakolják a szerszámokat.\n\n— Tisztáznunk kell ezt. Már a zsinegdarabokat is rejtegetik egymás elől.\n— És eldöntöttétek, hogy én voltam?\n— Nem. Épp ez a baj. Ha mindannyian gyanúsítgatjuk egymást, itt senki sem fog dolgozni.\n\nKözeledik a döntés, az anyagok pedig továbbra sem kerültek elő."
+      },
+      "reserve.excluded": {
+        "before": "Magyarázat híján a művészek egy hétre kizárnak a műhelyből. Az anyagok ügye nincs lezárva: később is tisztázhatod magad.",
+        "after": "Mivel nincs magyarázat, a művészek egy hétre kitiltanak a műhelyből.\n\n— Senki sem mondta, hogy loptál — morogja egyikük.\n— Mégis kizártok.\n— Tudom.\n\nJobban örült volna egy másik válasznak. A darabok még mindig hiányoznak; bizonyítékot gyűjthetsz, hogy feloldják a kizárást."
+      },
+      "reserve.solved.proved": {
+        "before": "A művészekkel együtt végigköveted az anyagok útját. Valaki felemel egy vásznat az egyik munkapad mögött: mindhárom darab ott van. „Hát itt vannak!” Aki elvitte őket, elismeri, hogy elfelejtette feljegyezni. {name} a nyitott fiókot nézi. „Előbb itt kellett volna keresnem, mielőtt bárkit hibáztatok.” Az anyagok visszakerülnek a közös készletbe, a munka folytatódik.",
+        "after": "A művészek előtt végigköveted a nyomokat és az anyagok útját. Valaki felemel egy vásznat az egyik pad mögött: mindhárom darab ott van.\n\n— Elvittem őket egy megrendeléshez — ismeri el az illető. — Elfelejtettem felírni.\n— Hallottad, miket mondtunk, és nem szóltál?\n— Azt hittem, másról beszéltek!\n\nA nyilvántartást tartó ember egy pillanatra lehunyja a szemét.\n\n— Előbb itt kellett volna keresnem, mielőtt mindenkit lopással vádolok.\n\nA darabok visszakerülnek a közös készletbe. A munka folytatódik; a bocsánatkérés nehezebben megy."
+      },
+      "reserve.solved.compensated": {
+        "before": "Három saját anyagodat beteszed a készletbe, hogy folytatódhasson a munka. „Biztos vagy benne?” – kérdezi valaki. Később az eredeti darabok előkerülnek egy munkapad mögül. {name} leteszi őket az asztalra, és nemigen tud mit mondani. „Hát... talán alaposabban kellett volna keresnünk.” A három felajánlott darabot senki sem adja vissza.",
+        "after": "Három saját anyagodat beadod a közös készletbe, hogy a többiek folytathassák a munkát.\n\n— Nem muszáj ezt tenned — mondja valaki.\n— Úgy látszik, mégis, ha haladni akarunk.\n\nKésőbb az eredeti három darab előkerül egy munkapad mögül. Egy művész a tieid mellé teszi őket.\n\n— Ó. Akkor... tévedtünk.\n— És amit én adtam?\n\nCsend. Senki sem adja vissza. Mindkét készlet a műhelyben marad, a veled szembeni gyanú pedig megszűnik."
+      },
+      "artworks.openingResult.question": {
+        "before": "„Láttad, hogy valaki kivitte a műveket?” – kérdezed. {name} megtorpan. „Nem. De tegnap még itt voltak.” Egy másik művész felnéz. „Akkor nem inkább meg kellene keresni őket?”",
+        "after": "— Láttad, hogy valaki kivitte a műveket? — kérdezed.\n\nA polcra felügyelő ember már igent mondana, de megáll.\n\n— Nem. Tegnap még itt voltak. Tudom, ez nem ugyanaz.\n— Akkor kezdjük azzal, hogy megkeressük őket — szól egy művész hátulról.\n— Egy órája keresem!\n— Inkább egy órája azt kérdezgeted, ki a tolvaj.\n\nA vita elhal. A művek még mindig hiányoznak, de legalább senki sem állíthatja, hogy látta az elkövetőt."
+      },
+      "artworks.inspect.success": {
+        "before": "A porban ügyetlen lábnyomok vezetnek az ajtóhoz. Egy gyűrött papíron indulási időpontok és egy kérdés olvasható: „Merre van az állomás?”",
+        "after": "A porban ügyetlen lábnyomok vezetnek a polctól az ajtóig, a munkapadok között kanyarogva. A küszöbnél gyűrött indulási menetrend hever; hátoldalán ez áll: „Merre van az állomás?”\n\n— Állomás? — ismétli egy művész. — Itt?\n— Talán valaki útbaigazítást kért — mondod.\n\nA papír és a nyomok a műhelyen kívülre mutatnak. Azt még nem tudod, ki vitte el a két alkotást."
+      },
+      "artworks.inspect.failure": {
+        "before": "A padlón rengeteg lábnyom van. Nem tudod, melyiket hagyta az, aki a műveket elvitte.",
+        "after": "A polc előtt a lábnyomok egymásba érnek. Követni próbálod az egyiket, de mind összekeveredik a dolgozók nyomaival.\n\n— Találtál valamit?\n— Nem. Ha rámutatnék egy véletlen lábnyomra, azt mondanád, hogy az enyém?\n\nA másik művész elhallgat. Nincs használható bizonyítékod."
+      },
+      "artworks.question.witness": {
+        "before": "{name} megdörzsöli a homlokát. „Várj csak... Tegnap volt itt egy idős férfi. Azt kérdezgette, honnan indul a vonat. Azt hittem, valaki hazakísérte.” Majd halkabban hozzáteszi: „De azt nem láttam, hogy elvitte volna a műveket.”",
+        "after": "{name} megdörzsöli a homlokát.\n\n— Tegnap járt itt egy idős férfi, azt kérdezgette, honnan indul a vonat. Háromszor kérdezte meg. Azt hittem, valaki hazakísérte.\n— Volt nála csomag?\n— Nem emlékszem. A kezemet néztem, csupa ragasztó volt.\n\nGyorsan hozzáteszi:\n\n— De nem láttam, hogy elvette a műveket. Ne mondd senkinek, hogy láttam.\n\nPontos emléked van, nem vádad."
+      },
+      "artworks.question.uncertain": {
+        "before": "{name} vállat von. „Nem láttam, hogy bárki bármit kivitt volna. Csak azt mondhatom, hogy én nem nyúltam hozzájuk.”",
+        "after": "{name} az üres polcot nézi.\n\n— Nem láttam, hogy bármit kivitt volna valaki. Tudom, ez nem sokat segít.\n— Tegnap itt voltál?\n— Igen, dolgoztam. Szólhatnának előre, ha mások holmijára is vigyáznom kell.\n\nA mondat keményebbre sikerül, mint szerette volna. Aztán felsóhajt.\n\n— Nem mondom, hogy nem fontos. Csak azt, hogy nem láttam."
+      },
+      "artworks.warning": {
+        "before": "„Ha nem kerülnek vissza a művek, döntenünk kell” – figyelmeztet egy művész. „Nem tűnhet el csak úgy mások munkája.”",
+        "after": "Egy művész utolér az ajtónál.\n\n— Ha nem kerülnek elő a művek, el kell döntenünk, mi legyen veled.\n— Anélkül, hogy tudnátok, ki vitte el őket?\n— Tudom. Nekem sem tetszik. De a többiek már semmit sem mernek itt hagyni.\n\nAz üres polcra pillant, aztán visszamegy dolgozni. A kizárás veszélye továbbra is fennáll."
+      },
+      "artworks.excluded": {
+        "before": "A művek továbbra is hiányoznak. A művészek egy hétre kizárnak a műhelyből, de tovább követheted a nyomokat, és bizonyítékokkal visszatérhetsz.",
+        "after": "Az alkotások nem kerülnek elő. A művészek egy hétre kitiltanak a műhelyből.\n\n— Senkinek sincs bizonyítéka — mondod.\n— Tudom — feleli egy hang az ajtó mögül. — Ettől ilyen csúnya az egész.\n\nA nyomokat tovább követheted. A művek visszavitele vagy új bizonyíték feloldhatja a kizárást."
+      },
+      "artworks.findMarek": {
+        "before": "Az Alsó negyed egyik lépcsőjénél észreveszel egy idős férfit, aki egy járókelővel beszél. „De honnan indul a vonat?” A másik megrázza a fejét, és továbbmegy.\n\nA férfi két vászonba csavart tárgyat szorít a mellkasához. Felismered az eltűnt alkotásokat.\n\n„Ó, te is az állomásra mész?” – kérdezi. Felhajtja a vászon egyik sarkát. „Azt mondták, semmit se hagyjak itt. Ezeket is elhoztam az útra.” Őszintén megkönnyebbültnek látszik, hogy valaki meghallgatja.",
+        "after": "Az Alsó negyed egyik lépcsőjénél egy idős férfi megszólít egy járókelőt.\n\n— Elnézést. Erre van az állomás?\n— Itt nincsenek vonatok, öregapám.\n— Csak azért mondod, mert nincs menetrended.\n\nA járókelő továbbmegy. Az idős férfi két vászonba tekert tárgyat szorít a melléhez, mintha félne letenni őket. Felismered az eltűnt műveket.\n\n— Ó, te is az indulásra jöttél? — kérdezi, és felhajtja a vászon sarkát. — Azt mondták, semmit se hagyjak hátra. Elhoztam, ami kell.\n\nOlyan látható megkönnyebbüléssel várja a válaszodat, hogy nehéz gyorsan megszólalni."
+      },
+      "artworks.recover.kind": {
+        "before": "„Ezek a művek a műhelyhez tartoznak. Tegnap óta mindenki keresi őket” – magyarázod.\n\n„A műhelyhez? De... azt hittem...” Lenéz a csomagra. „Akkor inkább vidd vissza őket.” Átadja, aztán halkan megkérdezi, tudod-e, mikor indul a következő vonat.\n\nA műhelyben elmondod, mi történt. Végül valaki megszólal: „Túl gyorsan gyanúsítottunk meg.” Senki sem tesz hozzá sokat, de a művek visszakerülnek a helyükre.",
+        "after": "— Ez a két alkotás a műhelyből való. Tegnap óta keressük őket — magyarázod.\n\nAz idős férfi kicsit hátrahajtja a vásznat.\n\n— De az útra vittem őket. Azt mondták, semmit se felejtsek el.\n— Értem. Csakhogy nem a tieid.\n— Ó. Akkor vissza kell adnom.\n\nKelletlenül átadja a csomagot, és megkérdezi, mikor jön a következő vonat. Nem találsz ki neki menetrendet.\n\nVisszatérve a műhelybe elmeséled, hogyan találtad meg a műveket. Egy művész kinyitja a száját, aztán becsukja, végül megszólal:\n\n— Előbb hagynunk kellett volna keresni, mielőtt megvádolunk.\n\nA darabok visszakerülnek a helyükre. Senki sem tudja igazán, ki fog vigyázni az idős férfira."
+      },
+      "artworks.recover.forceResult": {
+        "before": "Kikapod az idős férfi kezéből a két alkotást. Meglepetten szorítja még egy pillanatig a vásznat, majd elengedi. „De... szükségem van rájuk az úthoz!” Válasz nélkül távozol.\n\nAz alkotások visszakerülnek a műhelybe. Valaki megköszöni, de az egyik szemtanú félrenéz. Nem maradt észrevétlen, ahogy visszaszerezted őket.",
+        "after": "Megragadod a csomagot. Az idős férfi mindkét kezével kapaszkodik a vászonba.\n\n— Várj! Az utazáshoz kell!\n— Nem a tied.\n— De ha itt hagyom, nélkülem mennek el.\n\nErősebben húzod. Elengedi, de keze még mindig görcsösen markol a semmibe.\n\nA műhelyben visszakerülnek a művek, és többen megköszönik. Aki látta az utcai jelenetet, nem teszi.\n\n— Beszélhettél volna vele — mondja. — Azt sem tudta, hol van.\n\nA művek megmenekültek, de a visszaszerzés módja is nyomot hagyott."
+      },
+      "artworks.recover.stash": {
+        "before": "A lépcsőnél vászonba csomagolva megtalálod a két alkotást, mellettük indulási időket tartalmazó papírral. Az állomást kereső férfi időközben eltűnt a környékről. Visszaviszed a műveket a műhelybe, és a gyanú eloszlik.",
+        "after": "A lépcsők mellett vászonba csavarva megtalálod a két alkotást. A csomagból indulási menetrend lóg ki.\n\n— Valakié ez? — kérdi egy járókelő.\n— Igen. Tudom, honnan került ide.\n— Akkor vidd el. Itt még rálépnek.\n\nAz állomást kereső férfi már nincs a környéken. Visszaviszed a műveket a műhelybe; ezzel tisztázod magad, de azt továbbra sem tudod, merre ment."
+      },
+      "reserve.openingResult.question": {
+        "before": "„Rendben, de pontosan mi hiányzik?” – kérdezed. {name} újra kinyitja a nyilvántartást, és három sorra mutat. „Ezek. Tegnap félretettem őket. Most mégis hogyan fejezzem be?” Mögötted valaki megjegyzi, hogy talán érdemes volna előbb a többi munkapadot átnézni, mielőtt lopásról beszélnek.",
+        "after": "— Rendben, de pontosan mi hiányzik? — kérdezed.\n\nA nyilvántartást vezető ember ismét kinyitja a könyvet, és három sorra mutat.\n\n— Ezek. Tegnap félretettem őket. Most mivel fejezzem be a munkámat?\n\nHátul egy művész azt morogja, talán előbb a többi munkapadot kellene átnézni, mielőtt tolvajt kiáltanak.\n\n— Hallottam — feleli a könyvet tartó ember. — Nézd csak meg. Én is szeretném megtalálni."
+      }
+    }
+  }
+}

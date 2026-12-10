@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {loadAndValidateManifest,createBundle} from '../build/javascript-tools.mjs';
+import {createRuntime} from './runtime-fixture.mjs';
+const {setup}=createRuntime(createBundle(loadAndValidateManifest()));
+const schema={version:setup.GAME_VERSION,stories:Object.fromEntries(Object.values(setup.LivingStories.STORIES).map(s=>[s.id,{start:s.start||'opening',family:s.family,stages:Object.keys(s.stages),terminal:Object.entries(s.stages).filter(([k,v])=>(v.choices||[]).every(c=>!c.next)).map(([k])=>k)}]))};
+fs.writeFileSync(path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../../results/living_schema.json'),JSON.stringify(schema,null,2)+'\n');
+console.log('AUTHOR_STORIES',Object.keys(schema.stories).length);
+process.exit(0);

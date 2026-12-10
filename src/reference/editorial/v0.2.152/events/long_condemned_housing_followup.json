@@ -1,0 +1,142 @@
+{
+  "sequence": 43,
+  "id": "long_condemned_housing_followup",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.condemned.follow.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.follow.result.demolished",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.follow.result.left",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.follow.result.seal_failure",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.follow.result.sealed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.follow.result.treatment_failure",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.condemned.follow.result.treatment_success",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 16,
+  "notes": "Sept clés relues en quatre langues contre openCondemnedFollowup. Ouverture, scellement réussi et échec du traitement déjà concrets conservés. Démolition sans passé de pauvreté ou nuit à la rue imposés ; abandon compatible avec les deux résultats du tirage de brèche, sans garantie d’absence de Rondes ni rapport servant de preuve future. Échec de scellement sans heure de sommeil imposée et sans lecture des pensées du joueur. Réussite du traitement garde le logement et stoppe la fente, sans disparition éternelle promise. Aucun effet, gain ou durée ajouté.",
+  "entries": {
+    "long.condemned.follow.result.demolished": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "On vide l'immeuble, puis on le démonte pièce par pièce avant que la fente ne s'élargisse. La faille est stoppée. Des familles qui n'avaient déjà presque rien dorment ce soir où elles peuvent, et il faudra des matériaux rares pour reconstruire ce qu'on vient d'abattre.",
+        "after": "Les familles attendent dehors avec leurs paquets pendant qu’on vide, puis démonte l’immeuble. La fente est stoppée. Devant les gravats, quelqu’un finit par demander : « Et nous, on va où ? » Il faudra aussi trouver de quoi reconstruire."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "The building is emptied, then taken apart piece by piece before the split can widen. The breach is stopped. Families who already had next to nothing sleep wherever they can tonight, and it will take scarce materials to rebuild what has just been knocked down.",
+        "after": "The families wait outside with their bundles while the building is emptied, then dismantled. The split is stopped. Facing the rubble, someone finally asks, “Where do we go, then?” Materials will have to be found to rebuild, too."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vacían el edificio y luego lo desmontan pieza a pieza antes de que la grieta se ensanche. La brecha queda detenida. Familias que ya casi no tenían nada duermen esta noche donde pueden, y harán falta materiales escasos para reconstruir lo que se acaba de derribar.",
+        "after": "Las familias esperan fuera con sus bultos mientras vacían el edificio y lo desmontan. La grieta queda detenida. Ante los escombros, alguien acaba preguntando: «¿Y ahora adónde vamos?» También habrá que encontrar materiales para reconstruir."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Kiürítik a házat, aztán darabonként szétszedik, mielőtt a hasadék kiszélesedne. A rés megáll. Családok, akiknek eddig is alig volt valamijük, ma éjjel ott alszanak, ahol tudnak, és ritka anyagok kellenek majd ahhoz, hogy újraépítsék, amit most lebontottak.",
+        "after": "A családok odakint várnak a csomagjaikkal, amíg kiürítik, majd lebontják a házat. A hasadék terjedése megáll. A törmelék előtt végül megszólal valaki: „Mi meg hová menjünk?” Az újjáépítéshez is elő kell majd teremteni az anyagot."
+      }
+    },
+    "long.condemned.follow.result.left": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous laissez l'immeuble debout, et ses habitants dedans. Personne ne dort dehors ce soir. Sous les chambres, la fente continue de souffler ; si des Rondes en sortent un jour, votre rapport sera là pour prouver qu'on savait.",
+        "after": "Vous ne faites pas évacuer l’immeuble. Une conversation reprend à l’étage ; une porte claque. Sous les chambres, la fente souffle toujours de l’air chaud et humide."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You leave the building standing, and its residents inside. Nobody sleeps on the street tonight. Under the bedrooms, the split keeps breathing; if Rondes ever come out of it, your report will be there to prove that people knew.",
+        "after": "You do not have the building evacuated. A conversation resumes upstairs; a door slams. Beneath the bedrooms, the split is still breathing warm, damp air."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Dejas el edificio en pie, con sus residentes dentro. Nadie duerme en la calle esta noche. Bajo las habitaciones, la grieta sigue exhalando; si algún día salen Rondes de ella, tu informe estará ahí para demostrar que se sabía.",
+        "after": "No ordenas evacuar el edificio. Arriba se reanuda una conversación y una puerta se cierra de golpe. Bajo las habitaciones, la grieta sigue expulsando aire cálido y húmedo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Állva hagyod a házat, a lakóit pedig benne. Ma éjjel senki sem alszik az utcán. A szobák alatt a hasadék tovább lélegzik; ha egyszer Rondék másznak ki belőle, ott lesz a jelentésed, ami bizonyítja, hogy tudtak róla.",
+        "after": "Nem ürítteted ki az épületet. Az emeleten újra beszélgetni kezdenek; becsapódik egy ajtó. A szobák alatt a hasadék továbbra is meleg, nedves levegőt fúj."
+      }
+    },
+    "long.condemned.follow.result.seal_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Le scellement cède : la pousse était plus forte que vous ne l'aviez cru. Derrière la nouvelle cloison, la fente s'ouvre, le mycélium humide envahit la cavité, et les premiers signes d'une vraie faille interne apparaissent. Dans l'autre aile, les habitants dorment encore à quelques mètres.",
+        "after": "Le scellement cède avec un craquement. Derrière la nouvelle cloison, la fente s’ouvre et le mycélium humide envahit la cavité. Une vraie faille interne se forme. Dans l’autre aile, les habitants sont toujours là, à quelques mètres."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "The seal gives way: the growth was stronger than you thought. Behind the new partition the split tears open, wet mycelium floods the cavity, and the first signs of a real internal breach appear. In the other wing, the residents are still sleeping a few metres away.",
+        "after": "The seal gives way with a crack. Behind the new partition, the split opens and wet mycelium fills the cavity. A real internal breach is forming. In the other wing, the residents are still there, only a few metres away."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "El sellado cede: el crecimiento era más fuerte de lo que creías. Detrás del nuevo tabique, la grieta se abre, el micelio húmedo invade la cavidad y aparecen las primeras señales de una verdadera brecha interna. En la otra ala, los residentes siguen durmiendo a pocos metros.",
+        "after": "El sellado cede con un crujido. Detrás del nuevo tabique, la grieta se abre y el micelio húmedo invade la cavidad. Se está formando una verdadera brecha interna. En la otra ala, los residentes siguen allí, a pocos metros."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A lezárás enged: a növedék erősebb volt, mint hitted. Az új válaszfal mögött felszakad a hasadék, nedves micélium tölti meg az üreget, és megjelennek egy valódi belső rés első jelei. A másik szárnyban a lakók néhány méterrel arrébb még mindig ott alszanak.",
+        "after": "A lezárás reccsenve enged. Az új válaszfal mögött felszakad a hasadék, és nedves micélium tölti meg az üreget. Valódi belső rés alakul ki. A másik szárnyban továbbra is ott vannak a lakók, alig néhány méterre."
+      }
+    },
+    "long.condemned.follow.result.treatment_success": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Le traitement atteint plus profond que le mur visible et tue assez de croissance active pour stopper la fente. Les habitants gardent l'essentiel de l'immeuble. Personne ne peut promettre que le mycélium a disparu pour toujours, mais le danger immédiat recule.",
+        "after": "Le traitement atteint plus profond que le mur visible et tue assez de croissance active pour stopper la fente. Les habitants gardent l’essentiel de l’immeuble. On guette encore les taches pâles, même en remettant les affaires en place."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "The treatment reaches deeper than the visible wall and kills enough active growth to stop the split. The residents keep most of the building. Nobody can promise the mycelium is gone forever, but the immediate danger recedes.",
+        "after": "The treatment reaches deeper than the visible wall and kills enough active growth to stop the split. The residents keep most of the building. Even as they put their belongings back, they keep watching for pale patches."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "El tratamiento llega más hondo que la pared visible y mata suficiente crecimiento activo para detener la grieta. Los residentes conservan la mayor parte del edificio. Nadie puede prometer que el micelio haya desaparecido para siempre, pero el peligro inmediato retrocede.",
+        "after": "El tratamiento llega más hondo que la pared visible y mata suficiente crecimiento activo para detener la grieta. Los residentes conservan la mayor parte del edificio. Incluso mientras vuelven a colocar sus cosas, siguen pendientes de las manchas pálidas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A kezelés mélyebbre ér a látható falnál, és elegendő aktív növekedést öl meg ahhoz, hogy megállítsa a hasadékot. A lakók megtarthatják az épület nagy részét. Senki sem ígérheti, hogy a micélium örökre eltűnt, de a közvetlen veszély visszahúzódik.",
+        "after": "A kezelés a látható falnál mélyebbre hat, és a burjánzó szövetből annyit elpusztít, hogy a hasadék terjedése megáll. A lakók megtarthatják az épület nagy részét. Még a holmijuk visszapakolása közben is a sápadt foltokat figyelik."
+      }
+    }
+  }
+}

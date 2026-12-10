@@ -1,0 +1,40 @@
+/* Persistent achievements gallery — an extra-diegetic surface, not Tasks. */
+body.soupir-achievements-open { overflow: hidden; }
+#menu-item-achievements[hidden] { display: none !important; }
+.soupir-achievements-overlay {
+    position: fixed; inset: 0; z-index: 100001; box-sizing: border-box;
+    display: flex; align-items: center; justify-content: center;
+    padding: max(.65rem, env(safe-area-inset-top, 0px)) max(.65rem, env(safe-area-inset-right, 0px)) max(.65rem, env(safe-area-inset-bottom, 0px)) max(.65rem, env(safe-area-inset-left, 0px));
+    background: rgba(5,8,8,.97); color: #e7e0d4; font-family: Georgia,"Palatino Linotype",serif;
+}
+.soupir-achievements-dialog {display:flex;flex-direction:column;width:min(100%,1040px);height:100%;max-height:960px;min-height:0;overflow:hidden;background:#171a19;border:1px solid rgba(198,164,119,.35);box-shadow:0 20px 80px rgba(0,0,0,.7);}
+.soupir-achievements-top {display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 1rem;background:#101312;border-bottom:1px solid rgba(208,174,124,.2);flex-shrink:0;}
+.soupir-achievements-brand {color:#d7c2a0;font-size:.86rem;font-weight:600;letter-spacing:.11em;}
+.soupir-achievements-overlay button {box-sizing:border-box;cursor:pointer;border:1px solid #705b46;border-radius:3px;background:#342c23;color:#f6e6cc;padding:.48rem .8rem;min-height:42px;font-family:inherit;font-size:.92rem;}
+.soupir-achievements-overlay button:hover,.soupir-achievements-overlay button:focus-visible {outline:2px solid #ccac80;outline-offset:2px;background:#574232;}
+.soupir-achievements-overlay .soupir-achievements-close {width:44px;font-size:1.55rem;padding:.2rem .5rem;flex-shrink:0;}
+.soupir-achievements-content {padding:1.25rem 1.45rem 1.8rem;min-height:0;overflow-y:auto;overscroll-behavior:contain;}
+.soupir-achievements-heading {font-size:clamp(1.45rem,2.5vw,2.15rem);font-weight:500;color:#f1e4ce;margin:.2rem 0 .45rem;}
+.soupir-achievements-intro {font-size:1rem;line-height:1.48;margin:.25rem 0 .85rem;color:#d9d2c7;}
+.soupir-achievements-count {font-size:1.15rem;color:#e5c796;font-weight:600;margin:.4rem 0;}
+.soupir-achievements-info {font-size:.83rem;color:#a69d8c;line-height:1.4;margin:.2rem 0 1rem;}
+.soupir-achievements-warning {color:#e9af8d;}
+.soupir-achievements-filters {display:flex;flex-wrap:wrap;gap:.45rem;margin:.3rem 0 1.2rem;}
+.soupir-achievements-overlay button.soupir-achievements-filter {background:#222722;min-height:38px;padding:.38rem .65rem;font-size:.82rem;border-color:#45483d;}
+.soupir-achievements-overlay button.soupir-achievements-filter[aria-pressed="true"] {background:#584532;border-color:#caa675;}
+.soupir-achievements-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;align-items:stretch;}
+.soupir-achievements-card {padding:1rem;min-width:0;display:flex;flex-direction:column;background:#202320;border:1px solid #45443c;}
+.soupir-achievements-card.is-unlocked {border-color:#9c8056;background:#292820;}
+.soupir-achievements-card.is-secret {border-style:dashed;opacity:.79;}
+.soupir-achievements-card-header {display:flex;align-items:center;gap:.65rem;min-width:0;}
+.soupir-achievements-icon {font-size:1.2rem;color:#c5a273;flex-shrink:0;}
+.soupir-achievements-card h2 {font-size:1.11rem;font-weight:500;line-height:1.3;margin:0;color:#eee0c9;}
+.soupir-achievements-description {font-size:.87rem;color:#c8c0b2;line-height:1.43;margin:.65rem 0 .9rem;flex:1;}
+.soupir-achievements-progress-head {display:flex;justify-content:space-between;gap:.4rem;color:#bfb1a0;font-size:.78rem;}
+.soupir-achievements-track {height:7px;overflow:hidden;border-radius:9px;background:#101412;margin-top:.4rem;border:1px solid #41463d;}
+.soupir-achievements-fill {height:100%;background:#bc925b;transition:width .16s ease;}
+.soupir-achievements-card.is-unlocked .soupir-achievements-fill {background:#d1b97e;}
+.soupir-achievements-secret-label {font-size:.78rem;color:#938c80;margin-top:auto;}
+.soupir-achievements-toast {position:fixed;bottom:1rem;right:1rem;z-index:100005;max-width:min(450px,calc(100% - 2rem));padding:.75rem 1rem;background:#28271e;border:1px solid #b7a079;color:#f2ddb8;box-shadow:0 6px 20px rgba(0,0,0,.6);font-size:.93rem;}
+@media (max-width:650px) { .soupir-achievements-overlay{padding:0;}.soupir-achievements-dialog{border:0;max-height:none;}.soupir-achievements-content{padding:1rem .75rem 1.4rem;}.soupir-achievements-grid{grid-template-columns:1fr;}.soupir-achievements-top{padding:.5rem .7rem;}.soupir-achievements-brand{font-size:.74rem;} }
+@media (prefers-reduced-motion:reduce){.soupir-achievements-fill{transition:none;}}

@@ -1,0 +1,14 @@
+{
+  "version": "v4",
+  "createdOn": "2026-11-10",
+  "files": {
+    "CONTRACT-v4.json": "1097ccbf61d33b13d2bbf14e4506ce819cbeb502212bca3d21ffd5ebf1060cb6",
+    "METHOD-v4.md": "072f52c85947e7932e68c6d8602462c5ce63dfcbeecd2529fc788c6f3e623dca",
+    "analyze-v4.py": "ff55fdadd52539bfcab00cccbeb6383e46d0c4cd6079c69dcaccfa1f941f4f93",
+    "career-bot-v4.mjs": "0dec366764422ae57af25b243cd9cc9e54ee9cf0bf1acb6ca41be6d377e00e25",
+    "career-builds-v4.mjs": "d66909f3073d9d4442a5c3f7b903b3f57b4cc9d448bc043d685b12eeaf4b8a01",
+    "matrix-v4.mjs": "1e54e94129035ca9014214c1ae5fbb023cff922fec766d93ac8b9ca544d157cd",
+    "run-matrix-v4.sh": "565ed44dfeed20fbced88f9aba1335a444d241985c233221fc8de142e052fdef",
+    "verify-contract.mjs": "c37223c3b672ba6ec81340ef1e028e1a318fda81a506db624492baa2e0940f57"
+  }
+}

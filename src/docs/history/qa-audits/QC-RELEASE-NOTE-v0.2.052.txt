@@ -1,0 +1,3 @@
+No gameplay change in v0.2.052. The v0.2.051 safety and performance changes remain.
+This release repairs QA gates, language audit selection and reference checks.
+Version 0.2.052, with current unverified items documented in QUALITY-GATES-v0.2.052.md.

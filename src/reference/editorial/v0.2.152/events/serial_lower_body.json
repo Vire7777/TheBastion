@@ -1,0 +1,47 @@
+{
+  "sequence": 63,
+  "id": "serial_lower_body",
+  "status": "reviewed_preserved",
+  "reviewed_keys": [
+    {
+      "key": "serial.lower.lead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.lower.result.buy",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.lower.result.headline",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.empty_vial_on_chest",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 0,
+  "localized_changes": 0,
+  "notes": "Quatre clés relues dans les quatre langues et conservées intégralement : crieur, réaction du quartier, article acheté et lecture entendue sont déjà concrets et naturels. Le code paie un jeton sur l’achat, désactivé si les fonds sont insuffisants ; aucun gain ni avantage d’enquête exclusif annoncé. L’indice est inscrit par recordOnOpen avant les deux choix. Victime explicitement adulte et féminine dans la fiction, fiole vide placée délibérément après la mort, bourse intacte et consommation connue préservées. Aucun ordre entre lieux, identité de meurtrier ou effet nouveau.",
+  "entries": {}
+}

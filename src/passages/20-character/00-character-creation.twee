@@ -1,0 +1,185 @@
+:: QuarantineExaminationCall
+<<if !$examinationStarted>><<set $examinationStarted = true>><<set $hour = 9>><<set $location = "medical wing">><</if>>\
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "creation.examCall.p1">></div>
+    <div><<i18n "creation.examCall.p2">></div>
+    <div><<i18n "creation.examCall.p3">></div>
+    <<dialogue>>
+    <div><<i18n "creation.examCall.q1">></div>
+    <</dialogue>>
+    <div><<i18n "creation.examCall.p4">></div>
+    <div><<i18n "creation.examCall.p5">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "creation.followGuards" "MedicalExamination">>
+</div>
+<</nobr>>
+
+:: MedicalExamination
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "creation.medical.p1">></div>
+    <div><<i18n "creation.medical.p2">></div>
+    <div><<i18n "creation.medical.p3">></div>
+    <div><<i18n "creation.medical.p4">></div>
+    <div><<i18n "creation.medical.archiveFound">></div>
+</div>
+<div class="creation-scene-note">
+<<i18n "creation.medical.modeNote">>
+</div>
+
+<div class="passage-actions">
+<<i18nlink "creation.medical.createManually" "MedicalExaminationManual">>
+<<i18nlink "creation.medical.useArchive" "ArchivedCharacterCreation">>
+</div>
+<</nobr>>
+
+:: MedicalExaminationManual
+<<nobr>>
+<div class="creation-scene-note">
+<<i18n "creation.medical.note">>
+</div>
+<<medicalprofile "InterrogationIdentity">>
+<</nobr>>
+
+:: ArchivedCharacterCreation
+<<run setup.CharacterCreation.generateRandomCharacter()>><<goto "CharacterCreationComplete">>
+
+:: InterrogationIdentity
+<<set $location = "interrogation room">>\
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "creation.identity.p1">></div>
+    <div><<i18n "creation.identity.p2">></div>
+    <div><<i18n "creation.identity.p3">></div>
+    <div><<i18n "creation.identity.p4">></div>
+    <<dialogue>>
+    <div><<i18n "creation.identity.q1">></div>
+    <</dialogue>>
+</div>
+<<identityform "InterrogationOccupation">>
+<</nobr>>
+
+:: InterrogationOccupation
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "creation.occupation.p1">></div>
+    <<dialogue>>
+    <div><<i18n "creation.occupation.q1">></div>
+    <</dialogue>>
+</div>
+<div class="creation-scene-note">
+<<i18n "creation.occupation.note">>
+</div>
+<<occupationselector "InterrogationBackground">>
+<</nobr>>
+
+:: InterrogationBackground
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "creation.background.p1">></div>
+    <<dialogue>>
+    <div><<i18n "creation.background.q1">></div>
+    <</dialogue>>
+    <div><<i18n "creation.background.p2">></div>
+</div>
+<div class="creation-scene-note">
+<<i18n "creation.background.note">>
+</div>
+<<backgroundselector "InterrogationTraits" "InterrogationCover">>
+<</nobr>>
+
+:: InterrogationCover
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "creation.cover.p1">></div>
+    <div><<i18n "creation.cover.p2">></div>
+    <div><<i18n "creation.cover.p3">></div>
+    <<dialogue>>
+    <div><<i18n "creation.cover.q1">></div>
+    <</dialogue>>
+</div>
+<<coverselector "InterrogationTraits">>
+<</nobr>>
+
+:: InterrogationTraits
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "creation.traits.p1">></div>
+    <<dialogue>>
+    <div><<i18n "creation.traits.q1">></div>
+    <</dialogue>>
+    <div><<i18n "creation.traits.p2">></div>
+</div>
+<div class="creation-scene-note">
+<<i18n "creation.traits.note">>
+</div>
+<<traitbuilder "InterrogationSkills">>
+<</nobr>>
+
+:: InterrogationSkills
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "creation.skills.p1">></div>
+    <div><<i18n "creation.skills.p2">></div>
+    <<dialogue>>
+    <div><<i18n "creation.skills.q1">></div>
+    <</dialogue>>
+    <div><<i18n "creation.skills.p3">></div>
+</div>
+<<skillbuilder "IntakeRecord">>
+<</nobr>>
+
+:: IntakeRecord
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "creation.record.p1">></div>
+    <div><<i18n "creation.record.p2">></div>
+</div>
+<<characterreview "CharacterCreationComplete">>
+<</nobr>>
+
+:: CharacterCreationComplete
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "creation.complete.p1">></div>
+
+    <<if $character.creationMode is "archive">>
+        <div><<i18n "creation.complete.archive" `({ name: $character.name })`>></div>
+    <</if>>
+
+    <<if $character.secretAllegiance>>
+        <div><<i18n "creation.complete.secret">></div>
+    <</if>>
+
+    <div><<i18n "creation.complete.p2">></div>
+
+    <<dialogue>>
+    <div><<i18n "creation.complete.q1">></div>
+    <</dialogue>>
+
+    <div><<i18n "creation.complete.p3">></div>
+
+    <<dialogue>>
+    <div><<i18n "creation.complete.q2">></div>
+    <</dialogue>>
+</div>
+
+<div class="passage-actions">
+    <<i18nlink "creation.complete.return" "PostInterrogationHolding">>
+</div>
+<</nobr>>
+
+:: PostInterrogationHolding
+<<set $location = "intake holding corridor">>\
+<<nobr>>
+<div class="story-text-block">
+    <div><<i18n "creation.holding.p1">></div>
+    <div><<i18n "creation.holding.p2">></div>
+    <div><<i18n "creation.holding.p3">></div>
+</div>
+<div class="passage-actions">
+<<i18nlink "creation.holding.wait" "BastionAdmission">>
+</div>
+<</nobr>>

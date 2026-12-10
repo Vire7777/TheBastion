@@ -1,0 +1,161 @@
+{
+  "sequence": 66,
+  "id": "serial_upper_body",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "serial.upper.lead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.upper.result.inspect",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.upper.result.inspect_unclear",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.upper.result.leave",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.upper.result.listen",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.torn_repaired_robe",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 3,
+  "localized_changes": 10,
+  "notes": "Six clés relues dans les quatre langues. Ouverture, écoute et inspection incertaine conservées. Correction de continuité nécessaire : ni une robe déjà vue par le joueur, ni la visite préalable du registre ne sont désormais supposées. Un garde présent reconnaît la couture et rapporte les absences ; les associations factuelles de l’indice restent toutes présentes, y compris la Dernière Flamme et le fil couleur cuivre. Personne recherchée sans sexe imposé en FR/ES. L’indice complet demeure inscrit à l’ouverture même sans inspection, comme auparavant. Aucun nom, coupable confirmé, tâche, gain ou ordre entre lieux ajouté.",
+  "entries": {
+    "serial.upper.result.inspect": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Le tissu provient d'une robe cérémonielle. Sur un bord court une réparation très reconnaissable, au fil couleur cuivre. Vous avez déjà vu ce raccommodage-là : il va avec le prêcheur de la Dernière Flamme dont les absences remplissent le registre.",
+        "after": "Le tissu provient d’une robe cérémonielle. Sur un bord court un raccommodage au fil couleur cuivre. Un garde le reconnaît : « La personne qui porte cette robe prêche pour la Dernière Flamme. Il y a plusieurs absences aux offices sous son nom dans le registre. »"
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "The cloth comes from a ceremonial robe. Along one edge runs a very recognisable repair in copper-coloured thread. You have seen this mending before: it goes with the Last Flame preacher whose absences fill the service ledger.",
+        "after": "The cloth comes from a ceremonial robe. Along one edge is a repair in copper-coloured thread. A guard recognises it. \"That mending is on a Last Flame preacher’s robe. The service ledger has several absences under their name.\""
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "La tela procede de una túnica ceremonial. En uno de los bordes hay un zurcido muy reconocible, con hilo color cobre. Ya has visto ese zurcido antes: va con el predicador de la Última Llama cuyas ausencias llenan el registro de servicios.",
+        "after": "La tela procede de una túnica ceremonial. En uno de los bordes hay un zurcido con hilo color cobre. Un guardia lo reconoce: «Quien lleva esa túnica predica para la Última Llama. En el registro constan varias ausencias a los oficios bajo su nombre»."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A szövet egy szertartási köntösből származik. Az egyik szélén nagyon jellegzetes, rézszínű cérnával készült javítás fut. Láttál már ilyen foltozást: az Utolsó Láng azon prédikátorához tartozik, akinek a hiányzásaival tele van a szolgálati jegyzék.",
+        "after": "A szövet egy szertartási köntösből származik. Az egyik szélén rézszínű cérnával készült javítás fut. Egy őr ráismer. „Ez az Utolsó Láng egyik prédikátorának a köntösén van. Több hiányzást is feljegyeztek a neve mellé a szertartások jegyzékében.”"
+      }
+    },
+    "serial.upper.result.leave": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Vous quittez l'attroupement. Les gardes, eux, restent plantés autour du corps ; ce bout de tissu sombre raccommodé, c'est tout ce qu'ils ont du meurtrier.",
+        "after": "Vous quittez l’attroupement. Les gardes restent plantés autour du corps ; ce morceau de tissu sombre raccommodé est leur seule piste pour retrouver qui a fait ça."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "You leave the crowd. The guards stay planted around the body; that strip of dark, mended cloth is all they have of the killer.",
+        "after": "You leave the crowd. The guards stay planted around the body; that strip of dark, mended cloth is all they have of the killer."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Te alejas del gentío. Los guardias siguen plantados alrededor del cuerpo; ese trozo de tela oscura zurcida es todo lo que tienen del asesino.",
+        "after": "Te alejas del gentío. Los guardias siguen plantados alrededor del cuerpo; ese trozo de tela oscura zurcida es la única pista que tienen para encontrar a quien lo hizo."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Otthagyod a tömeget. Az őrök továbbra is a test körül állnak; az a sötét, foltozott szövetdarab minden, ami a gyilkostól a kezükben van.",
+        "after": "Otthagyod a tömeget. Az őrök továbbra is a test körül állnak; az a sötét, foltozott szövetdarab minden, ami a gyilkostól a kezükben van."
+      }
+    },
+    "serial.clue.torn_repaired_robe": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Quartier supérieur — la victime est morte en serrant un morceau de robe cérémonielle sombre réparée au fil couleur cuivre, identique à celle du même prêcheur absent.",
+        "after": "Quartier supérieur — la victime est morte en serrant un morceau de robe cérémonielle sombre raccommodée au fil couleur cuivre. Ce raccommodage correspond à la robe d’une personne qui prêche pour la Dernière Flamme et a manqué plusieurs offices."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Upper District — the victim died clutching a strip of dark ceremonial cloth with a copper-thread repair matching the robe of the same absent Last Flame preacher.",
+        "after": "Upper District — the victim died clutching a strip of dark ceremonial cloth repaired with copper-coloured thread. The mending matches the robe of a Last Flame preacher with several absences in the service ledger."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Barrio Alto — la víctima sujetaba un trozo de túnica ceremonial oscura reparada con hilo color cobre, igual a la del mismo predicador ausente.",
+        "after": "Barrio Alto — la víctima murió sujetando un trozo de túnica ceremonial oscura reparada con hilo color cobre. El zurcido coincide con la túnica de quien predica para la Última Llama y ha faltado a varios oficios."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Felső negyed — az áldozat egy rézszínű fonallal javított sötét szertartási köntösdarabot markolt, amely ugyanahhoz a hiányzó prédikátorhoz illik.",
+        "after": "Felső negyed — az áldozat a halálakor egy rézszínű cérnával javított, sötét szertartási köntös letépett darabját markolta. A javítás megegyezik az Utolsó Láng egyik prédikátorának köntösén láthatóval; a jegyzék több hiányzást is rögzít a neve mellett."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "EN : « copper-thread repair » peut désigner un fil de cuivre, alors que l’inspection, l’inspection incertaine et les autres langues décrivent un fil couleur cuivre. Expliciter la couleur conserve précisément la nature de cet indice matériel, sans ajouter de propriété au fil.",
+      "entries": {
+        "serial.clue.torn_repaired_robe": {
+          "fr": {
+            "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+            "before": "Quartier supérieur — la victime est morte en serrant un morceau de robe cérémonielle sombre raccommodée au fil couleur cuivre. Ce raccommodage correspond à la robe d’une personne qui prêche pour la Dernière Flamme et a manqué plusieurs offices.",
+            "after": "Quartier supérieur — la victime est morte en serrant un morceau de robe cérémonielle sombre raccommodée au fil couleur cuivre. Ce raccommodage correspond à la robe d’une personne qui prêche pour la Dernière Flamme et a manqué plusieurs offices."
+          },
+          "en": {
+            "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+            "before": "Upper District — the victim died clutching a strip of dark ceremonial cloth with a copper-thread repair. The mending matches the robe of a Last Flame preacher with several absences in the service ledger.",
+            "after": "Upper District — the victim died clutching a strip of dark ceremonial cloth repaired with copper-coloured thread. The mending matches the robe of a Last Flame preacher with several absences in the service ledger."
+          },
+          "es": {
+            "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+            "before": "Barrio Alto — la víctima murió sujetando un trozo de túnica ceremonial oscura reparada con hilo color cobre. El zurcido coincide con la túnica de quien predica para la Última Llama y ha faltado a varios oficios.",
+            "after": "Barrio Alto — la víctima murió sujetando un trozo de túnica ceremonial oscura reparada con hilo color cobre. El zurcido coincide con la túnica de quien predica para la Última Llama y ha faltado a varios oficios."
+          },
+          "hu": {
+            "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+            "before": "Felső negyed — az áldozat a halálakor egy rézszínű cérnával javított, sötét szertartási köntös letépett darabját markolta. A javítás megegyezik az Utolsó Láng egyik prédikátorának köntösén láthatóval; a jegyzék több hiányzást is rögzít a neve mellett.",
+            "after": "Felső negyed — az áldozat a halálakor egy rézszínű cérnával javított, sötét szertartási köntös letépett darabját markolta. A javítás megegyezik az Utolsó Láng egyik prédikátorának köntösén láthatóval; a jegyzék több hiányzást is rögzít a neve mellett."
+          }
+        }
+      }
+    }
+  ]
+}

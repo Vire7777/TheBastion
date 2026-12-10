@@ -1,0 +1,39 @@
+{
+  "version": "0.2.170",
+  "base": "0.2.169",
+  "completed_context_events_total": 46,
+  "context_events_completed_this_version": 2,
+  "public_gathering_subtypes_completed_this_version": 8,
+  "npc_initiative_groups_completed_this_version": 6,
+  "keys_per_language": 121,
+  "localized_values_modified": 484,
+  "existing_js_files_changed": 6,
+  "gameplay_unchanged_outside_localization": true,
+  "tweego_compilation": "PASS",
+  "javascript_modules": 563,
+  "compiled_html_sha256": "ddd4fa4f067c6d090d8fff85711b58363119e40d792f805b13198d4e5ca160f1",
+  "i18n": {
+    "passed": true,
+    "keys_per_language": 12877,
+    "values_total": 51508
+  },
+  "node_targeted": {
+    "passed": 98,
+    "failed": 0,
+    "selected": 98,
+    "filter": "v040 public|aftermath|initiative|public social|autonomy"
+  },
+  "chromium": {
+    "public_community_040": "PASS",
+    "politics099": "PASS",
+    "street080": "PASS",
+    "npc_autonomy_225": "FAIL PREEXISTING - also fails on untouched 0.2.169 when transferring personal memory on click"
+  },
+  "not_tested": [
+    "entire 2852 Node test suite",
+    "all initiative branches in interactive browser",
+    "native F5 persistence",
+    "physical Android device"
+  ],
+  "base_npc_autonomy_failure_reproduced": true
+}

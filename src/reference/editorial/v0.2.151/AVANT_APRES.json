@@ -1,0 +1,1478 @@
+{
+  "base_version": "0.2.150",
+  "target_version": "0.2.151",
+  "scope": "Third contextual narrative batch: all six Lower District events, prose and selected feedback",
+  "event_ids": [
+    "lower_extortion",
+    "lower_street_provocation",
+    "lower_found_money",
+    "lower_hungry_cat",
+    "lower_children_beating",
+    "lower_children_parent_followup"
+  ],
+  "changed_keys": 65,
+  "narrative_keys": 55,
+  "feedback_keys": 10,
+  "localized_passages": 260,
+  "locales": [
+    "fr",
+    "en",
+    "es",
+    "hu"
+  ],
+  "entries": {
+    "lower.context.extortion.feedback.paid": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Ça leur suffit. Ils s’écartent.",
+        "after": "Votre offre leur convient. Le passage se libère."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "That's enough for them. They step aside.",
+        "after": "They accept what you hand over and let you through."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Con eso les basta. Se apartan.",
+        "after": "Aceptan lo que les entregas y te dejan pasar."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Ennyi elég nekik. Félreállnak.",
+        "after": "Elfogadják, amit átadsz, és utat engednek."
+      }
+    },
+    "lower.context.extortion.feedback.fight.success": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Malgré leur nombre, vous trouvez l’ouverture dont vous aviez besoin.",
+        "after": "Vous réussissez à les repousser et à passer."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Despite the numbers, you find the opening you need.",
+        "after": "You push them back far enough to get through."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Pese a su número, encuentras la abertura que necesitabas.",
+        "after": "Consigues que retrocedan y te abres paso."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A túlerő ellenére megtalálod a szükséges rést.",
+        "after": "Sikerül annyira visszaszorítanod őket, hogy átjuss."
+      }
+    },
+    "lower.context.extortion.feedback.fight.failure": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "À trois contre un, il aurait fallu savoir se battre bien mieux que ça.",
+        "after": "Vous avez pris plusieurs coups."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Three against one. You'd have needed to fight a lot better than that.",
+        "after": "You have taken several blows."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Tres contra uno. Habría hecho falta saber pelear mucho mejor.",
+        "after": "Has recibido varios golpes."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Három egy ellen. Ehhez sokkal jobban kellett volna verekedned.",
+        "after": "Több ütést is bekaptál."
+      }
+    },
+    "lower.context.extortion.feedback.intimidate.success": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Votre menace porte suffisamment pour les faire hésiter.",
+        "after": "Le groupe hésite, puis vous laisse passer."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Your threat carries enough weight to make them hesitate.",
+        "after": "They hesitate, then let you past."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Tu amenaza pesa lo suficiente para hacerlos dudar.",
+        "after": "El grupo vacila y acaba dejándote pasar."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A fenyegetésed elég súlyos ahhoz, hogy megtorpanjanak.",
+        "after": "Haboznak, aztán átengednek."
+      }
+    },
+    "lower.context.extortion.feedback.intimidate.failure": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Votre menace ne semble pas les avoir suffisamment impressionnés.",
+        "after": "Personne ne recule. La ruelle reste bloquée."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Your threat does not impress them enough.",
+        "after": "Nobody backs off. The alley is still blocked."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Tu amenaza no parece haberlos impresionado lo suficiente.",
+        "after": "Nadie retrocede. Siguen cerrándote el paso."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A fenyegetésed nem hat rájuk eléggé.",
+        "after": "Senki sem hátrál. Továbbra is elállják az utat."
+      }
+    },
+    "lower.context.extortion.feedback.persuade.success": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vos mots sèment assez de doute pour les faire changer d’avis.",
+        "after": "Ils renoncent à vous prendre quelque chose cette fois."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Your words plant enough doubt to change their minds.",
+        "after": "They give up trying to take anything from you this time."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Tus palabras siembran dudas suficientes para hacerlos cambiar de opinión.",
+        "after": "Esta vez te dejan ir sin quitarte nada."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A szavaid elég kételyt keltenek bennük ahhoz, hogy meggondolják magukat.",
+        "after": "Ezúttal lemondanak arról, hogy elvegyenek tőled valamit."
+      }
+    },
+    "lower.context.extortion.feedback.persuade.failure": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vos mots ne semblent pas avoir porté suffisamment.",
+        "after": "Ils maintiennent leur demande."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Your words do not seem to have carried far enough.",
+        "after": "They are still demanding payment."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Tus palabras no parecen haber tenido suficiente efecto.",
+        "after": "Siguen exigiendo que les des algo."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Úgy tűnik, a szavaid nem hatottak eléggé.",
+        "after": "Továbbra is követelik, hogy adj nekik valamit."
+      }
+    },
+    "lower.context.extortion.feedback.intimate.accepted": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Votre proposition est acceptée et le passage s’ouvre.",
+        "after": "Ils acceptent l'arrangement."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Your proposal is accepted, and the passage opens.",
+        "after": "They agree to the arrangement."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Aceptan tu propuesta y el paso se abre.",
+        "after": "Aceptan el arreglo."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Elfogadják az ajánlatodat, és szabaddá válik az út.",
+        "after": "Beleegyeznek az alkuba."
+      }
+    },
+    "lower.context.extortion.feedback.intimate.rejected": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Votre proposition ne suffit pas à modifier le rapport de force.",
+        "after": "Ils refusent et continuent de vous barrer la route."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Your proposal fails to change the balance of power.",
+        "after": "They refuse and keep blocking your way."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Tu propuesta no basta para cambiar la relación de fuerzas.",
+        "after": "Rechazan la propuesta y siguen impidiéndote pasar."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Az ajánlatod nem változtat az erőviszonyokon.",
+        "after": "Visszautasítják az ajánlatot, és továbbra is elállják az utad."
+      }
+    },
+    "lower.context.money.feedback.left": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous ne touchez pas à l’argent d’un autre.",
+        "after": "Les jetons sont restés sur le sol."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You don't touch someone else's money.",
+        "after": "The tokens are still on the ground."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "No tocas el dinero de otro.",
+        "after": "Las fichas siguen en el suelo."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Más pénzéhez nem nyúlsz.",
+        "after": "A zsetonok a földön maradtak."
+      }
+    },
+    "lower.context.extortion.scene": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "La ruelle se resserre entre deux parois rafistolées. {leader} se plante devant vous, une clé à molette à la main. {second} et {third} se déploient derrière vous, un bout de tuyau chacun. « Les nouvelles têtes, ça rend les gens nerveux, par ici. » La clé tapote une paume ouverte. « Un petit cadeau, et on saura que t’as compris comment ça marche. »",
+        "after": "Trois personnes discutent à l'entrée d'une ruelle, entre deux parois rafistolées. Vous attendez qu'on vous fasse une place.\n\n{leader} se décale dans le même sens que vous, une clé à molette à la main.\n\n« Pas si vite. »\n\n{second} vient se placer derrière vous, un tuyau en main ; de l'autre côté, {third} tient un bout de tuyau contre sa jambe.\n\n« Je veux juste passer. »\n\n« Oui, on a compris. Tu nous laisses un petit quelque chose et tu passes. »\n\nLa clé descend le long d'une cuisse. Personne ne s'écarte."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "The alley narrows between patched walls. {leader} plants themselves in front of you, wrench in hand. {second} and {third} fan out behind you, a length of pipe each. \"New faces make people nervous round here.\" The wrench taps an open palm. \"A little gift, and we'll know you get how things work.\"",
+        "after": "Three people are talking at the mouth of an alley between patched walls. You wait for someone to make room.\n\n{leader} moves the same way you do, a wrench in one hand.\n\n“Not so fast.”\n\n{second} steps behind you with a pipe; on the other side, {third} holds a length of pipe against one leg.\n\n“I'm just trying to get past.”\n\n“Yeah, we got that. Leave us a little something and you can.”\n\nThe wrench hangs at thigh level. Nobody moves aside."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "El callejón se estrecha entre paredes remendadas. {leader} se planta delante de ti con una llave inglesa en la mano. {second} y {third} se abren detrás de ti, con un tubo cada uno. «Las caras nuevas ponen nerviosa a la gente por aquí.» La llave golpetea una palma abierta. «Un regalito, y sabremos que has entendido cómo funciona esto.»",
+        "after": "Tres personas conversan a la entrada de un callejón, entre dos paredes remendadas. Esperas a que te hagan sitio.\n\n{leader} se mueve hacia el mismo lado que tú, con una llave inglesa en la mano.\n\n«No tan deprisa.»\n\n{second} se coloca detrás de ti con un tubo en la mano; al otro lado, {third} sostiene un trozo de tubo contra una pierna.\n\n«Solo quiero pasar.»\n\n«Sí, eso ya lo hemos entendido. Nos dejas alguna cosita y pasas.»\n\nLa llave baja hasta la altura del muslo. Nadie se aparta."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A sikátor összeszűkül a foltozott falak között. {leader} egy franciakulccsal a kezében eléd áll. {second} és {third} mögötted szóródik szét, mindegyiküknél egy csődarab. „Az új arcoktól idegesek lesznek errefelé az emberek.” A kulcs egy nyitott tenyeret ütöget. „Egy kis ajándék, és tudni fogjuk, hogy érted, hogy megy ez itt.”",
+        "after": "Hárman beszélgetnek egy sikátor bejáratánál, a foltozott falak között. Várod, hogy helyet csináljanak.\n\n{leader} ugyanarra lép, amerre te, kezében egy franciakulccsal.\n\n„Ne olyan gyorsan.”\n\n{second} egy csővel a kezében mögéd áll; a másik oldalon {third} egy csődarabot tart a lába mellett.\n\n„Csak át akarok menni.”\n\n„Igen, azt értjük. Itt hagysz valami apróságot, és mehetsz.”\n\nA franciakulcs leereszkedik combmagasságba. Senki sem áll félre."
+      }
+    },
+    "lower.context.extortion.intimidateFailed": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Votre menace tombe mal. Ils échangent un regard, puis resserrent légèrement le cercle.",
+        "after": "« Vas-y, alors. »\n\nLa personne qui tient la clé avance le menton. Derrière vous, un tuyau se relève.\n\nVous regardez de nouveau la sortie. Les trois se sont rapprochés ; il y a moins de place pour bouger qu'avant votre menace."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Your threat lands badly. They exchange a look, then close the circle a little tighter.",
+        "after": "“Go on, then.”\n\nThe person holding the wrench juts their chin at you. A pipe rises behind your shoulder.\n\nYou glance towards the exit again. All three have moved closer; there is less room to move than there was before your threat."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "La amenaza no funciona. Intercambian una mirada y cierran un poco más el círculo.",
+        "after": "«Pues venga.»\n\nLa persona de la llave inglesa alza la barbilla hacia ti. A tu espalda se levanta un tubo.\n\nVuelves a mirar la salida. Se han acercado; ahora tienes menos espacio para moverte que antes de lanzar tu amenaza."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A fenyegetés rosszul sül el. Összenéznek, majd szorosabbra zárják a kört.",
+        "after": "„Na, rajta.”\n\nA franciakulcsot tartó alak előretolja az állát. A vállad mögött megemelkedik egy csődarab.\n\nÚjra a kijárat felé pillantasz. Mindhárman közelebb húzódtak; most kevesebb helyed van mozogni, mint a fenyegetés előtt."
+      }
+    },
+    "lower.context.extortion.persuadeFailed": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Ils vous écoutent jusqu’au bout, ce qui est pire. La clé à molette cogne une fois contre le mur. « Bon. Et maintenant, tu nous donnes quoi ? »",
+        "after": "On vous laisse finir, puis la clé cogne une fois contre le mur.\n\n« Oui, on a compris. Toi, tu veux passer. Nous, on veut quelque chose. »\n\nUne main reste tendue devant vous. La personne derrière vous soupire bruyamment, comme si c'était vous qui faisiez perdre du temps à tout le monde."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "They hear you out, which is worse. The wrench knocks once against the wall. \"Right. So what are you giving us?\"",
+        "after": "They let you finish, then the wrench knocks once against the wall.\n\n“Yeah, we understand. You want to get past. We want something.”\n\nA hand stays out in front of you. Behind you, someone sighs loudly, as though you were the one wasting everybody's time."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Te escuchan hasta el final, y eso es peor. La llave inglesa golpea una vez contra la pared. «Bueno. ¿Y ahora qué nos das?»",
+        "after": "Te dejan terminar y la llave golpea una vez la pared.\n\n«Sí, lo hemos entendido. Tú quieres pasar. Queremos algo a cambio.»\n\nLa mano sigue tendida ante ti. A tu espalda alguien suspira con fuerza, como si fueras tú quien estuviera haciendo perder el tiempo a todo el mundo."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Végighallgatnak, és ez még rosszabb. A franciakulcs egyszer koppan a falon. „Jó. És most mit adsz?”",
+        "after": "Végighallgatnak, aztán a franciakulcs egyszer a falhoz koppan.\n\n„Igen, értjük. Te át akarsz menni. Mi meg akarunk valamit.”\n\nEgy kéz továbbra is ott vár előtted. Mögötted valaki hangosan sóhajt, mintha te tartanál fel mindenkit."
+      }
+    },
+    "lower.context.extortion.intimateRejected": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Votre proposition provoque un silence, puis un rire méprisant. Ils bloquent toujours la ruelle.",
+        "after": "Vous finissez votre proposition à voix basse. Un instant, plus personne ne parle.\n\n« Non. Trouve autre chose. »\n\nUn rire bref part derrière vous. La clé à molette est toujours là, à hauteur de votre ventre, et les deux autres ne vous laissent aucune place pour passer."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Your suggestion earns a silence, then a contemptuous laugh. They are still blocking the alley.",
+        "after": "You finish making your offer in a low voice. For a moment nobody speaks.\n\n“No. Think of something else.”\n\nA short laugh comes from behind you. The wrench is still there, level with your stomach, and the other two leave you no room to pass."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "La propuesta provoca un silencio y luego una risa despreciativa. Siguen bloqueando el callejón.",
+        "after": "Terminas la propuesta en voz baja. Por un momento nadie habla.\n\n«No. Piensa en otra cosa.»\n\nA tu espalda suena una risa breve. La llave inglesa sigue ahí, a la altura de tu vientre, y las otras dos personas no te dejan espacio para pasar."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Az ajánlatodra csend, majd megvető nevetés felel. Még mindig elállják az utat.",
+        "after": "Halkan fejezed be az ajánlatodat. Egy pillanatra mindenki elhallgat.\n\n„Nem. Találj ki mást.”\n\nMögötted rövid nevetés hallatszik. A franciakulcs még mindig ott van a hasad magasságában, a másik kettő pedig nem hagy helyet, hogy elmenj mellettük."
+      }
+    },
+    "lower.context.extortion.giftPrompt": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Leurs yeux font l’inventaire de tout ce que vous portez. Ce que vous lâcherez ici, vous ne le reverrez pas.",
+        "after": "« Fais voir ce que t'as. »\n\nLa main reste ouverte devant vous. Vous examinez vos affaires, en essayant de décider de quoi vous pourrez vous passer. Derrière votre épaule, quelqu'un s'impatiente.\n\n« On va pas y passer la journée. »"
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Their eyes take stock of everything you carry. Whatever you hand over here, you won't see again.",
+        "after": "“Let's see what you've got.”\n\nThe hand stays open in front of you. You look over your things, trying to decide what you can do without. Someone behind your shoulder grows impatient.\n\n“We haven't got all day.”"
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Sus ojos hacen inventario de todo lo que llevas. Lo que sueltes aquí no lo volverás a ver.",
+        "after": "«A ver qué llevas.»\n\nLa mano sigue abierta ante ti. Repasas tus cosas e intentas decidir de qué puedes prescindir. Alguien se impacienta detrás de tu hombro.\n\n«No vamos a pasar aquí todo el día.»"
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A szemük leltárt készít mindenről, amit magadnál tartasz. Amit itt odaadsz, azt többé nem látod.",
+        "after": "„Mutasd, mid van.”\n\nA tenyér nyitva marad előtted. Végignézed a holmidat, próbálod eldönteni, mi nélkül boldogulnál. A vállad mögött valaki türelmetlenkedni kezd.\n\n„Nem érünk rá egész nap.”"
+      }
+    },
+    "lower.context.extortion.result.paid": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Ils soupèsent {item}, puis s’écartent enfin. « Tu vois ? C’était pas compliqué. » Quelqu’un rit derrière vous. « À la prochaine. »",
+        "after": "« Ça vous va ? »\n\nVous montrez votre offre : {item}. Une main s'en empare avant la réponse.\n\n« Ça ira. »\n\nLes deux autres se serrent contre les parois. Vous passez de côté, en gardant les yeux sur la clé. Derrière vous, la conversation reprend, mais un rire s'interrompt quand vous vous retournez."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "They weigh {item} in their hands, then finally step aside. \"See? That wasn't hard.\" Someone laughs behind you. \"See you next time.\"",
+        "after": "“Will this do?”\n\nYou show them your offer: {item}. A hand takes it before anyone answers.\n\n“That'll do.”\n\nThe other two move against the walls. You slip past sideways, watching the wrench. Behind you, their conversation resumes, but a laugh cuts short when you look back."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Sopesan {item} y al fin se apartan. «¿Ves? No era tan difícil.» Alguien se ríe a tu espalda. «Hasta la próxima.»",
+        "after": "«¿Os vale esto?»\n\nLes muestras lo que ofreces: {item}. Una mano se lo lleva antes de que llegue la respuesta.\n\n«Valdrá.»\n\nLas otras dos personas se pegan a las paredes. Pasas de lado, sin perder de vista la llave inglesa. A tu espalda vuelve la conversación, pero una risa se corta cuando miras atrás."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Megforgatják a kezükben {item} tárgyat, aztán végre félreállnak. „Látod? Nem volt nehéz.” Valaki felnevet mögötted. „A következő alkalomig.”",
+        "after": "„Ez megfelel?”\n\nMegmutatod, mit ajánlasz: {item}. Egy kéz már el is veszi, mielőtt válaszolnának.\n\n„Jó lesz.”\n\nA másik kettő a falhoz húzódik. Oldalazva mész el mellettük, a franciakulcsot figyelve. Mögötted újra beszélgetni kezdenek, de amikor visszanézel, egy nevetés félbeszakad."
+      }
+    },
+    "lower.context.extortion.result.intimate": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "{leader} accepte l’arrangement. Les autres montent la garde pendant que le prix est prélevé à l’abri des regards. Ils vous laissent ensuite passer, mais ce marché leur a appris ce que la pression pouvait obtenir de vous.",
+        "after": "L'arrangement avec {leader} se fait à l'écart, sous la menace, pendant que les deux autres surveillent la ruelle.\n\nOn vous laisse enfin partir. Vous marchez sans vous retourner ; votre respiration met du temps à se calmer."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "{leader} accepts the arrangement. The others keep watch while the price is collected out of sight. They let you pass afterward, but the bargain has taught them something about what pressure can obtain from you.",
+        "after": "The arrangement with {leader} takes place out of sight, under threat, while the other two watch the alley.\n\nAt last they let you go. You walk away without looking back; it takes a while for your breathing to settle."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "{leader} acepta el trato. Los otros vigilan mientras cobran el precio fuera de la vista. Después te dejan pasar, pero el acuerdo les ha enseñado algo sobre lo que pueden sacarte bajo presión.",
+        "after": "El arreglo con {leader} se cumple aparte, bajo amenaza, mientras las otras dos personas vigilan el callejón.\n\nAl fin te dejan marchar. Te alejas sin mirar atrás; tu respiración tarda en calmarse."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "{leader} elfogadja az alkut. A többiek őrködnek, amíg a fizetséget félreeső helyen behajtják. Utána továbbengednek, de az alku megtanított nekik valamit arról, mit lehet nyomással kicsikarni belőled.",
+        "after": "{leader} félrevonul veled, a másik kettő a sikátort figyeli. A fenyegetés miatt mész bele az alkuba.\n\nVégül elengednek. Hátra sem nézel, miközben elindulsz; eltart egy ideig, mire megnyugszik a légzésed."
+      }
+    },
+    "lower.context.extortion.result.fight.exceptional": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous frappez avant qu’ils soient prêts. Un tuyau tombe, puis la clé. Ils reculent, sonnés et furieux, préparant déjà la version qu’ils raconteront sur vous.",
+        "after": "Vous déviez la clé et poussez en même temps. Un tuyau frappe la paroi au lieu de vous atteindre ; les trois se gênent dans l'étroitesse de la ruelle.\n\n« Bouge, merde ! »\n\nVous êtes déjà de l'autre côté. Votre coude a heurté le mur, mais vous tenez debout. Derrière vous, on se dispute à propos de qui vous a laissé passer."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You move before they are ready. One pipe hits the ground, then the wrench. They retreat, stunned and furious, already preparing the story they will tell about you.",
+        "after": "You knock the wrench aside and push at the same time. A pipe hits the wall instead of you; in the narrow alley, all three get in each other's way.\n\n“Move, damn it!”\n\nYou are already through. Your elbow caught the wall, but you are still standing. Behind you, they argue over who let you past."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Te mueves antes de que estén preparados. Primero cae al suelo una tubería, luego la llave. Retroceden, aturdidos y furiosos, preparando ya la historia que contarán sobre ti.",
+        "after": "Desvías la llave y empujas al mismo tiempo. Un tubo golpea la pared en vez de alcanzarte; en lo estrecho del callejón, se estorban entre sí.\n\n«¡Muévete, joder!»\n\nYa estás al otro lado. Te has dado con el codo contra la pared, pero sigues en pie. Detrás de ti discuten sobre quién te ha dejado pasar."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Még azelőtt mozdulsz, hogy felkészülnének. Előbb egy cső csattan a földön, aztán a villáskulcs. Döbbenten és dühösen hátrálnak, már készítve a történetet, amit majd rólad mesélnek.",
+        "after": "Félreütöd a franciakulcsot, és közben előretaszítod a támadódat. Egy cső elkerül, és a falnak csapódik; a szűk sikátorban mindhárman egymást akadályozzák.\n\n„Mozdulj már, a francba!”\n\nTe már át is jutottál. A könyököd a falnak ütődött, de talpon maradtál. Mögötted azon veszekszenek, ki engedett el."
+      }
+    },
+    "lower.context.extortion.result.fight.success": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Le combat est bref et sale. Vous forcez une ouverture et vous échappez avant que les trois armes puissent s’abattre ensemble.",
+        "after": "Vous recevez un coup dans le bras avant de réussir à repousser la personne devant vous. La clé racle le mur.\n\n« Attrape ! »\n\nVous passez dans le trou qui vient de s'ouvrir. Une main vous frôle sans vous retenir. Au bout de la ruelle, vous vérifiez que votre bras bouge encore, puis continuez à marcher."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "The fight is short and ugly. You force an opening and escape before they can bring all three weapons to bear.",
+        "after": "A blow catches your arm before you manage to shove the person in front of you aside. The wrench scrapes along the wall.\n\n“Grab them!”\n\nYou push through the gap. A hand brushes you without getting a grip. At the end of the alley, you check that your arm still moves, then keep walking."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "La pelea es corta y sucia. Abres un hueco por la fuerza y escapas antes de que puedan usar las tres armas contra ti.",
+        "after": "Recibes un golpe en el brazo antes de conseguir apartar a la persona que tienes delante. La llave raspa la pared.\n\n«¡Que no escape!»\n\nPasas por el hueco que acaba de abrirse. Una mano te roza sin sujetarte. Al final del callejón compruebas que puedes mover el brazo y sigues andando."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A verekedés rövid és mocskos. Rést kényszerítesz magadnak, és kiszabadulsz, mielőtt mindhárom fegyvert ellened fordíthatnák.",
+        "after": "Ütés éri a karodat, mire sikerül félrelöknöd az előtted állót. A franciakulcs végigsúrolja a falat.\n\n„Kapd el!”\n\nÁtpréseled magad a megnyílt résen. Egy kéz végigsúrol rajtad, de nem tud megmarkolni. A sikátor végén megmozgatod a karodat, aztán továbbmész."
+      }
+    },
+    "lower.context.extortion.result.fight.partial": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous passez, mais pas proprement. La douleur vous suit hors de la ruelle et leurs menaces vous suivent plus loin encore.",
+        "after": "Vous réussissez à passer une épaule, puis le reste du corps, entre deux adversaires. Les coups vous atteignent encore pendant que vous vous dégagez.\n\n« Reviens donc ! »\n\nVous continuez sans répondre. Au premier tournant, vous vous appuyez un instant contre le mur, le temps de retrouver votre souffle."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You break through, but not cleanly. Pain follows you out of the alley and their threats follow farther.",
+        "after": "You get one shoulder between two of them, then force the rest of your body through. Blows still reach you as you pull clear.\n\n“Come back here!”\n\nYou keep going without answering. At the first corner, you lean against a wall for a moment to catch your breath."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Consigues abrirte paso, pero no limpiamente. El dolor te sigue fuera del callejón y sus amenazas llegan todavía más lejos.",
+        "after": "Consigues meter un hombro entre dos de tus atacantes y luego pasar el resto del cuerpo. Todavía te alcanzan varios golpes mientras te zafas.\n\n«¡Vuelve aquí!»\n\nSigues sin responder. Al doblar la primera esquina te apoyas un momento en la pared para recuperar el aliento."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Áttörsz, de nem sértetlenül. A fájdalom követ ki a sikátorból, a fenyegetéseik pedig még messzebbre.",
+        "after": "Az egyik válladat sikerül két támadó közé préselned, aztán a tested többi részét is. Még akkor is ütéseket kapsz, amikor végre kiszabadulsz.\n\n„Gyere csak vissza!”\n\nVálasz nélkül mész tovább. Az első sarkon egy pillanatra a falnak támaszkodsz, hogy kifújd magad."
+      }
+    },
+    "lower.context.extortion.result.fight.failure": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Ils vous mettent à terre et cognent jusqu’à estimer la leçon apprise, puis vous laissent dans la cendre.",
+        "after": "Vous parez le coup qui vient de face et manquez celui qui arrive de côté. Votre genou touche le sol. Après cela, vous ne parvenez plus à vous relever.\n\n« C'est bon. Laisse. »\n\nLes coups s'arrêtent. Vous restez dans la cendre jusqu'à ce que les pas soient assez loin, puis cherchez un appui contre le mur."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "They put you on the ground and keep hitting until they decide the lesson has sunk in, then leave you in the ash.",
+        "after": "You block the blow from the front and miss the one from the side. Your knee hits the ground. After that, you cannot get back up.\n\n“That's enough. Leave it.”\n\nThe blows stop. You stay in the ash until their footsteps are far enough away, then reach for the wall to pull yourself up."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Te tiran al suelo y siguen golpeando hasta que dan la lección por aprendida; luego te dejan en la ceniza.",
+        "after": "Paras el golpe de frente y no ves el que llega de lado. La rodilla te da contra el suelo. Después ya no consigues levantarte.\n\n«Ya está. Basta.»\n\nLos golpes cesan. Te quedas en la ceniza hasta que los pasos se alejan lo suficiente y buscas apoyo en la pared."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Földre visznek, és addig ütnek, amíg úgy nem érzik, hogy megtanultad a leckét, aztán otthagynak a hamuban.",
+        "after": "Kivéded a szemből érkező ütést, de az oldalról jövőt már nem. A térded a földnek csapódik. Utána nem tudsz felállni.\n\n„Elég. Hagyd.”\n\nAz ütések abbamaradnak. A hamuban maradsz, amíg elég messze nem járnak, aztán támaszt keresel a falon."
+      }
+    },
+    "lower.context.extortion.result.fight.disaster": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Ils prennent leur temps. Quand les pas s'éloignent enfin, vous restez dans la cendre, à essayer de reprendre votre souffle avant de bouger.",
+        "after": "Le premier coup vous plie en deux. Vous essayez de protéger votre tête ; quelqu'un vous pousse contre la paroi et vous tombez.\n\nUne voix demande d'arrêter. Un dernier coup arrive quand même, puis les trois s'éloignent.\n\nVous gardez les yeux ouverts sur un clou rouillé au pied du mur. Il vous faut plusieurs essais avant de pouvoir prendre une respiration entière."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "They take their time. When the footsteps finally fade, you stay in the ash, trying to catch your breath before moving.",
+        "after": "The first blow doubles you over. You try to cover your head; someone shoves you against the wall and you fall.\n\nA voice says to stop. One more blow lands anyway, then all three walk away.\n\nYou keep your eyes on a rusty nail at the foot of the wall. It takes several attempts before you can draw a full breath."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Se toman su tiempo. Cuando los pasos por fin se alejan, te quedas en la ceniza, intentando recuperar el aliento antes de moverte.",
+        "after": "El primer golpe te dobla. Intentas protegerte la cabeza; alguien te empuja contra la pared y caes.\n\nUna voz pide que paren. Aun así llega otro golpe, y después se marchan.\n\nMantienes la mirada fija en un clavo oxidado al pie del muro. Necesitas varios intentos antes de conseguir respirar hondo."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Nem sietnek. Amikor végre elhalnak a léptek, a hamuban maradsz. Előbb levegőt próbálsz venni, csak aztán mozdulni.",
+        "after": "Az első ütéstől összegörnyedsz. Próbálod védeni a fejed; valaki a falnak lök, és elesel.\n\nEgy hang azt mondja, elég. Még így is kapsz egy utolsó ütést, aztán mindhárman elmennek.\n\nEgy rozsdás szeget nézel a fal tövében. Többször kell próbálkoznod, mire sikerül egy teljes lélegzetet venned."
+      }
+    },
+    "lower.context.extortion.result.fight.partial.loss": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous forcez le passage, mais pas sans casse : quelque part dans la mêlée, {item} a changé de mains.",
+        "after": "Vous passez entre deux adversaires en encaissant les coups. Quelqu'un tire sur vos affaires ; vous vous arrachez à la prise et continuez.\n\nAu premier tournant, vous vérifiez ce qui manque : {item}.\n\nLes voix portent encore depuis la ruelle. Vous remettez le reste de vos affaires en place avec des gestes précipités."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You force your way through, but not without damage: somewhere in the scuffle, {item} changed hands.",
+        "after": "You force your way between two of them, taking blows as you go. Someone grabs at your belongings; you wrench free and keep moving.\n\nAt the first corner, you check what is missing: {item}.\n\nYou can still hear their voices from the alley. You hurriedly secure the rest of your things."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Te abres paso, pero no sin daños: en algún momento del forcejeo, {item} ha cambiado de manos.",
+        "after": "Pasas entre dos de tus atacantes mientras recibes golpes. Alguien tira de tus cosas; te sueltas de un tirón y sigues.\n\nEn la primera esquina compruebas qué falta: {item}.\n\nSus voces todavía llegan desde el callejón. Te recolocas el resto de las pertenencias con movimientos apresurados."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Átverekszed magad, de nem úszod meg sérülés nélkül: valahol a dulakodásban {item} gazdát cserélt.",
+        "after": "Két támadó között törsz át, közben sorra kapod az ütéseket. Valaki megragadja a holmidat; kirántod magad a szorításból, és továbbmész.\n\nAz első sarkon megnézed, mi hiányzik: {item}.\n\nA hangjuk még kihallatszik a sikátorból. Kapkodva igazítod meg a maradék holmidat."
+      }
+    },
+    "lower.context.extortion.result.fight.failure.loss": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Ils vous mettent à terre, cognent encore un peu, et prennent {item} avant de vous laisser dans la cendre.",
+        "after": "Un coup vous met à genoux. Vous essayez de vous relever, mais les deux autres vous rabattent au sol.\n\n« Prends ça et on y va. »\n\nOn fouille parmi vos affaires. Quand les pas s'éloignent et que vous pouvez enfin vérifier, il manque une chose : {item}. Vous rassemblez ce qu'on vous a laissé sans quitter l'entrée de la ruelle des yeux."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "They put you on the ground, hit you a while longer, and take {item} before leaving you in the ash.",
+        "after": "A blow brings you to your knees. You try to get up, but the other two push you back down.\n\n“Take that and let's go.”\n\nThey go through your things. When their footsteps fade and you can finally check, you find something missing: {item}. You gather what they left without taking your eyes off the mouth of the alley."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Te tiran al suelo, te golpean un rato más y se llevan {item} antes de dejarte en la ceniza.",
+        "after": "Un golpe te hace caer de rodillas. Intentas levantarte, pero las otras dos personas vuelven a echarte al suelo.\n\n«Coge eso y vámonos.»\n\nRebuscan entre tus cosas. Cuando los pasos se alejan y por fin puedes comprobarlo, ves lo que falta: {item}. Recoges lo que te han dejado sin apartar la mirada de la entrada del callejón."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Földre visznek, még ütnek egy kicsit, aztán ezt is elviszik: {item}. A hamuban hagynak.",
+        "after": "Egy ütéstől térdre rogysz. Megpróbálsz felállni, de a másik kettő visszanyom a földre.\n\n„Vedd el, aztán menjünk.”\n\nÁtkutatják a holmidat. Amikor elhalkulnak a léptek, végre megnézheted, mi hiányzik: {item}. Összeszeded, amit meghagytak, közben a sikátor bejáratát figyeled."
+      }
+    },
+    "lower.context.extortion.result.fight.disaster.loss": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Ils prennent leur temps, puis emportent {item}. Vous restez dans la cendre à écouter leurs pas s'éloigner. Respirer vous coûte déjà ; leur courir après ne vous traverse même pas l'esprit.",
+        "after": "Vous tombez avant d'avoir réussi à les repousser. Les coups continuent pendant qu'une main tire sur vos affaires. Vous vous recroquevillez contre le mur.\n\n« Ça suffit, viens. »\n\nQuand vous pouvez enfin relever la tête, la ruelle est vide. Il manque une chose parmi vos affaires : {item}. Vous tentez de bouger, puis attendez encore, une main serrée contre votre flanc."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "They take their time, then take {item}. You lie in the ash listening to their footsteps fade. Breathing is hard enough; chasing them doesn't even cross your mind.",
+        "after": "You fall before you can push them back. The blows continue while a hand pulls at your belongings. You curl up against the wall.\n\n“Enough. Come on.”\n\nWhen you can finally lift your head, the alley is empty. Something is missing from your belongings: {item}. You try to move, then wait a little longer with one hand pressed against your side."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Se toman su tiempo y luego se llevan {item}. Te quedas en la ceniza escuchando cómo se alejan sus pasos. Ya cuesta respirar; perseguirlos ni se te pasa por la cabeza.",
+        "after": "Caes antes de conseguir que retrocedan. Los golpes siguen mientras una mano tira de tus cosas. Te encoges contra la pared.\n\n«Ya basta, vamos.»\n\nCuando por fin puedes alzar la cabeza, el callejón está vacío. Falta algo entre tus cosas: {item}. Intentas moverte y vuelves a esperar, con una mano apretada contra el costado."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Nem sietnek, aztán ezt is elviszik: {item}. A hamuban fekszel, és hallgatod, ahogy távolodnak a léptek. Már a levegővétel is nehéz; az eszedbe sem jut utánuk menni.",
+        "after": "Még azelőtt elesel, hogy sikerülne visszaszorítanod őket. Az ütések folytatódnak, miközben egy kéz a holmidat rángatja. Összegömbölyödsz a fal mellett.\n\n„Elég, gyere.”\n\nAmikor végre fel tudod emelni a fejed, a sikátor már üres. Ezt vitték el: {item}. Megpróbálsz megmozdulni, aztán még vársz egy kicsit, tenyeredet az oldaladra szorítva."
+      }
+    },
+    "lower.context.extortion.result.intimidate.exceptional": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Quelque chose dans votre voix convainc les trois hommes qu’ils ont commis une erreur. Ils s’écartent sans un mot, mais leur humiliation ne disparaîtra pas avec eux.",
+        "after": "Vous regardez la main qui tient la clé.\n\n« Tu vas t'en servir ? Alors approche. »\n\nLa clé ne monte pas. Derrière vous, un des tuyaux racle le sol.\n\n« Laisse passer. »\n\nPersonne ne conteste. Vous traversez la ruelle sans cesser de surveiller leurs gestes."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Something in your voice convinces all three that this was a mistake. They step aside without another word, but their humiliation will not vanish with them.",
+        "after": "You watch the hand holding the wrench.\n\n“Going to use that? Come closer, then.”\n\nThe wrench does not rise. Behind you, one of the pipes scrapes the ground.\n\n“Let them through.”\n\nNobody objects. You cross the alley, still ready to turn at the slightest movement."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Algo en tu voz convence a los tres de que esto ha sido un error. Se apartan sin otra palabra, pero su humillación no desaparecerá con ellos.",
+        "after": "Miras la mano que sostiene la llave.\n\n«¿Vas a usarla? Pues acércate.»\n\nLa llave no se levanta. A tu espalda un tubo roza el suelo.\n\n«Que pase.»\n\nNadie protesta. Cruzas el callejón, todavía pendiente del menor movimiento a tu espalda."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Van valami a hangodban, ami mindhármukkal megérteti, hogy hibát követtek el. Szó nélkül félreállnak, de a megaláztatásuk nem tűnik el velük együtt.",
+        "after": "A franciakulcsot tartó kezet nézed.\n\n„Használni is akarod? Akkor gyere közelebb.”\n\nA kulcs nem emelkedik fel. Mögötted az egyik cső végigsúrolja a földet.\n\n„Engedd át.”\n\nSenki sem tiltakozik. Átmész a sikátoron, készen arra, hogy a legkisebb mozdulatra is megfordulj."
+      }
+    },
+    "lower.context.extortion.result.intimidate.success": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Le meneur hésite. Cela suffit. Le groupe ouvre un passage étroit et vous laisse passer en promettant que ce n’est pas terminé.",
+        "after": "« Le premier coup, d'accord. Après, on verra. »\n\nVous ne quittez pas la clé des yeux. Derrière vous, quelqu'un s'écarte un peu.\n\n« Tu fais quoi ? »\n\n« Rien. Laisse passer. »\n\nLe passage est juste assez large. Vous vous y engagez avant que quelqu'un change d'avis ; la personne qui tient la clé vous suit du regard, sans la lever."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "The leader hesitates. That is enough. The group opens a narrow path and lets you through while promising this is not finished.",
+        "after": "“You can have the first hit. We'll see after that.”\n\nYou keep your eyes on the wrench. One of the other two moves slightly aside.\n\n“What are you doing?”\n\n“Nothing. Let them past.”\n\nThere is just enough room. You take it before anyone changes their mind; the wrench stays down as its owner watches you go."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "El cabecilla duda. Es suficiente. El grupo abre un paso estrecho y te deja pasar mientras promete que esto no ha terminado.",
+        "after": "«El primer golpe, vale. Después ya veremos.»\n\nNo apartas la vista de la llave inglesa. Una de las otras dos personas se echa un poco a un lado.\n\n«¿Qué haces?»\n\n«Nada. Deja que pase.»\n\nEl hueco es justo suficiente. Te metes por él antes de que alguien cambie de opinión; la persona de la llave te sigue con la mirada, pero no la levanta."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A vezér habozik. Ennyi elég. A csoport keskeny utat nyit és átenged, közben megígérik, hogy ennek még nincs vége.",
+        "after": "„Az első ütés a tiéd. Aztán majd meglátjuk.”\n\nNem veszed le a szemed a franciakulcsról. A másik kettő közül az egyik kissé félrehúzódik.\n\n„Mit csinálsz?”\n\n„Semmit. Engedd el.”\n\nÉpp elég hely nyílik. Belépsz a résbe, mielőtt bárki meggondolná magát; a kulcsot tartó alak végignézi, ahogy elmész, de nem emeli fel a kezét."
+      }
+    },
+    "lower.context.extortion.result.persuade.exceptional": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous trouvez la fissure entre eux et l’élargissez avec quelques mots précis. Lorsqu’ils comprennent, aucun ne veut plus être le premier à frapper.",
+        "after": "Vous leur expliquez ce qu'il vous reste pour tenir la journée. On commence par vous couper, puis on vous laisse finir.\n\n« On peut quand même laisser passer pour une fois. »\n\n« C'est bon, j'ai entendu. »\n\nLa clé s'abaisse. Vous attendez qu'on vous fasse réellement une place avant d'avancer. Cette fois, personne ne réclame rien lorsque vous passez."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You find the weakness between them and pull it open with a few careful words. By the time they understand, none of them wants to be the first to strike.",
+        "after": "You explain what you have left to get through the day. At first they interrupt, then they let you finish.\n\n“We can let someone through for once.”\n\n“All right, I heard you.”\n\nThe wrench lowers. You wait until they actually make room before moving. This time nobody demands anything as you pass."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Encuentras la grieta entre ellos y la abres con unas pocas palabras bien escogidas. Cuando lo comprenden, ninguno quiere ser el primero en golpear.",
+        "after": "Les explicas lo que te queda para pasar el día. Primero te interrumpen; después te dejan acabar.\n\n«Por una vez podemos dejar pasar a alguien.»\n\n«Vale, ya te he oído.»\n\nLa llave baja. Esperas a que de verdad te hagan sitio antes de avanzar. Esta vez nadie exige nada cuando pasas."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Megtalálod köztük a repedést, és néhány gondosan megválasztott szóval szétnyitod. Mire észbe kapnak, egyikük sem akar elsőként ütni.",
+        "after": "Elmondod, mid maradt arra, hogy kihúzd a napot. Először közbevágnak, aztán hagyják, hogy befejezd.\n\n„Egyszer azért átengedhetünk valakit.”\n\n„Jó, hallottam.”\n\nA franciakulcs leereszkedik. Megvárod, amíg valóban helyet csinálnak, és csak akkor indulsz el. Ezúttal senki sem követel semmit, miközben elhaladsz mellettük."
+      }
+    },
+    "lower.context.extortion.result.persuade.success": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous semez assez de doute pour que le racket ne vaille plus la peine. Ils vous laissent passer en ricanant, comme si tout ça n’avait été qu’une blague.",
+        "after": "« Vous allez vraiment m'empêcher de passer pour ça ? »\n\nVous reprenez patiemment. La main tendue finit par retomber.\n\n« Bon, allez. Passe. »\n\n« C'était pour discuter », ajoute une voix derrière vous.\n\nVous ne cherchez pas à savoir si c'est une plaisanterie. Vous avancez dès que la place se libère."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You sow enough doubt that the shakedown stops being worth it. They let you through with a snicker, as if the whole thing had been a joke.",
+        "after": "“Are you really going to keep me here over this?”\n\nYou patiently go over it again. At last the outstretched hand drops.\n\n“All right. Go on.”\n\n“Only having a chat,” someone adds behind you.\n\nYou do not stop to find out whether that is a joke. As soon as there is room, you move."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Siembras la duda suficiente para que el chantaje deje de merecer la pena. Te dejan pasar entre risitas, como si todo hubiera sido una broma.",
+        "after": "«¿De verdad vais a impedirme pasar por esto?»\n\nVuelves a explicarte con paciencia. Al final la mano tendida baja.\n\n«Bueno, anda. Pasa.»\n\n«Solo estábamos hablando», añade una voz a tu espalda.\n\nNo te paras a averiguar si es una broma. Avanzas en cuanto te dejan espacio."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Elég kétséget keltesz ahhoz, hogy ne érje meg nekik a zsarolás. Vihorászva továbbengednek, mintha az egész csak tréfa lett volna.",
+        "after": "„Ezért tényleg nem akartok átengedni?”\n\nTürelmesen újrakezded. A kinyújtott kéz végül leereszkedik.\n\n„Jól van. Menj.”\n\n„Csak beszélgettünk” – teszi hozzá valaki mögötted.\n\nNem állsz meg kideríteni, hogy ezt viccnek szánták-e. Amint helyet kapsz, továbbindulsz."
+      }
+    },
+    "lower.context.money.scene": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Un éclat terne entre deux plaques de métal : {amount} jetons, à moitié enfouis dans la cendre. Pas de bourse autour, et personne en vue dans la ruelle.",
+        "after": "Quelque chose brille près de votre chaussure. Des jetons ont roulé entre deux plaques de métal ; vous en distinguez {amount}, à moitié couverts de cendre.\n\nVous regardez devant vous, puis derrière. La ruelle est vide. Une porte claque plus loin, mais personne ne revient chercher quoi que ce soit.\n\nIl n'y a pas de bourse. Juste les jetons, presque à portée de la main."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "A dull glint between two sheets of metal: {amount} tokens, half buried in the ash. No pouch anywhere near, and nobody in sight down the alley.",
+        "after": "Something glints beside your shoe. Tokens have rolled between two sheets of metal; you can make out {amount}, half covered in ash.\n\nYou look ahead, then behind you. The alley is empty. A door slams somewhere nearby, but no one comes back looking for anything.\n\nThere's no pouch. Just the tokens, almost within reach."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Un brillo apagado entre dos placas de metal: {amount} fichas medio enterradas en la ceniza. Ninguna bolsa cerca, y nadie a la vista en el callejón.",
+        "after": "Algo brilla junto a tu zapato. Hay fichas entre dos planchas de metal; distingues {amount}, medio cubiertas de ceniza.\n\nMiras hacia delante y luego hacia atrás. El callejón está vacío. Más allá se cierra una puerta de golpe, pero nadie vuelve a buscar nada.\n\nNo hay bolsa. Solo las fichas, casi al alcance de la mano."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Tompa csillanás két fémlap között: {amount} zseton, félig a hamuba temetve. Erszény sehol, és a sikátorban senki sincs a közelben.",
+        "after": "Valami megcsillan a cipőd mellett. Zsetonok gurultak két fémlemez közé; {amount} darabot látsz, félig hamu borítja őket.\n\nElőrenézel, aztán magad mögé. Üres a sikátor. Valahol becsapódik egy ajtó, de senki sem jön vissza keresgélni.\n\nErszény nincs mellettük. Csak a zsetonok, szinte karnyújtásnyira."
+      }
+    },
+    "lower.context.money.result.left": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous laissez les jetons où ils sont. Au coin de la ruelle, vous ne vous retournez qu’une fois.",
+        "after": "Vous enjambez les plaques sans vous baisser. Après quelques pas, vous regardez encore par-dessus votre épaule.\n\nLes jetons sont toujours là. Vous reprenez votre chemin."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You leave the tokens where they are. At the corner of the alley, you only look back once.",
+        "after": "You step over the sheets without bending down. A few paces later, you glance over your shoulder.\n\nThe tokens are still there. You keep walking."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Dejas las fichas donde están. En la esquina del callejón, solo te das la vuelta una vez.",
+        "after": "Pasas por encima de las planchas sin agacharte. Unos pasos después vuelves a mirar por encima del hombro.\n\nLas fichas siguen allí. Continúas tu camino."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Ott hagyod a zsetonokat, ahol vannak. A sikátor sarkán csak egyszer nézel vissza.",
+        "after": "Átlépsz a lemezeken, nem hajolsz le. Pár lépés után még hátranézel.\n\nA zsetonok ugyanott vannak. Továbbmész."
+      }
+    },
+    "lower.context.money.result.taken": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous empochez les {amount} jetons. Aucune voix ne vous rappelle.",
+        "after": "Vous vous accroupissez et ramassez les {amount} jetons. La cendre colle aux doigts ; vous les essuyez sur votre pantalon avant de vous relever.\n\nVous attendez un instant. Personne ne vous interpelle. Les jetons rejoignent votre poche."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You pocket the {amount} tokens. No voice calls after you.",
+        "after": "You crouch and pick up the {amount} tokens. Ash sticks to your fingers; you wipe them on your trousers before standing.\n\nYou wait a moment. No one calls out. The tokens go into your pocket."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Te guardas las {amount} fichas. Ninguna voz te llama desde atrás.",
+        "after": "Te agachas y recoges las {amount} fichas. La ceniza se te pega a los dedos; te los limpias en el pantalón antes de levantarte.\n\nEsperas un momento. Nadie te llama. Guardas las fichas en el bolsillo."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Zsebre teszed a(z) {amount} zsetont. Senki nem kiált utánad.",
+        "after": "Leguggolsz, és felszeded a zsetonokat. Összesen {amount} darab. Hamus lett az ujjad; a nadrágodba törlöd, mielőtt felállnál.\n\nVársz egy pillanatot. Senki sem szól rád. Zsebre teszed őket."
+      }
+    },
+    "lower.context.money.accusation": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "{name} sort d’un encadrement de porte et pointe du doigt votre poing fermé. « Ces {amount} jetons, ils sont à moi. Tu les as pas trouvés, tu me les as pris ! » Assez fort pour que deux volets s’entrouvrent.",
+        "after": "« Hé ! Qu'est-ce que tu viens de ramasser ? »\n\n{name} sort d'un encadrement de porte et vous regarde la main.\n\n« {amount} jetons. Ils étaient par terre. »\n\n« Oui, les miens. Donne. »\n\nVous n'avez pas encore répondu que la voix monte.\n\n« Tu croyais que je regardais ailleurs ? »\n\nUn volet s'entrouvre au-dessus de vous. La main tendue ne bouge pas."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "{name} steps out of a doorway and points at your closed fist. \"Those {amount} tokens are mine. You didn't find them, you took them from me!\" Loud enough that two shutters creak open.",
+        "after": "\"Hey! What did you just pick up?\"\n\n{name} steps out of a doorway, looking at your hand.\n\n\"{amount} tokens. They were on the ground.\"\n\n\"Yes. Mine. Hand them over.\"\n\nBefore you can answer, the voice gets louder.\n\n\"Thought I hadn't seen you, did you?\"\n\nA shutter opens a crack above you. The outstretched hand stays where it is."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "{name} sale de un portal y señala tu puño cerrado. «Esas {amount} fichas son mías. ¡No las has encontrado, me las has quitado!» Lo bastante alto para que se entreabran dos postigos.",
+        "after": "«¡Eh! ¿Qué acabas de recoger?»\n\n{name} sale de una puerta y te mira la mano.\n\n«{amount} fichas. Estaban en el suelo.»\n\n«Sí. Las mías. Dámelas.»\n\nAntes de que puedas responder, sube el tono de voz.\n\n«¿Te creías que no te había visto?»\n\nSobre vuestras cabezas se entreabre una contraventana. La mano sigue extendida."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "{name} kilép egy kapualjból, és az ökölbe szorított kezedre mutat. „Az a {amount} zseton az enyém. Nem találtad, elvetted tőlem!” Olyan hangosan, hogy két zsalu is résnyire nyílik.",
+        "after": "„Hé! Mit vettél fel?”\n\n{name} kilép egy kapualjból, és a kezedet nézi.\n\n„Zsetonokat. {amount} darabot. Itt voltak a földön.”\n\n„Igen. Az enyémek. Add ide.”\n\nMég nem is válaszoltál, már hangosabban folytatja.\n\n„Azt hitted, nem láttalak?”\n\nFölöttetek résnyire nyílik egy zsalu. A kinyújtott kéz nem mozdul."
+      }
+    },
+    "lower.context.money.result.returned": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous remettez les jetons à {name}, qui les compte deux fois avant de les empocher. Si c’était vraiment son argent, vous ne le saurez jamais.",
+        "after": "Vous ouvrez la main au-dessus de celle de {name}. Les jetons tombent un à un.\n\n« Voilà. Ils étaient là, entre les plaques. »\n\n« Oui, bon. »\n\n{name} les compte, puis les range. Vous attendez une explication, peut-être un merci. La porte se referme."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You hand the tokens to {name}, who counts them twice before pocketing them. Whether it was really their money, you'll never know.",
+        "after": "You open your hand over the palm {name} holds out. The tokens fall one by one.\n\n\"There. They were between those sheets.\"\n\n\"Yes, all right.\"\n\n{name} counts them and puts them away. You wait for an explanation, perhaps a thank-you. The door closes."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Le das las fichas a {name}, que las cuenta dos veces antes de guardárselas. Si de verdad era su dinero, nunca lo sabrás.",
+        "after": "Abres la mano sobre la palma que te tiende {name}. Las fichas caen una a una.\n\n«Ahí tienes. Estaban entre esas planchas.»\n\n«Sí, vale.»\n\n{name} las cuenta y se las guarda. Esperas una explicación, quizá un gracias. La puerta se cierra."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Odaadod a zsetonokat {name} számára, aki kétszer is megszámolja őket, mielőtt zsebre teszi. Hogy tényleg az övé volt-e, sosem tudod meg.",
+        "after": "{name} kinyújtott tenyerébe ejted a zsetonokat, egyiket a másik után.\n\n„Tessék. Ott voltak a lemezek között.”\n\n„Jó, rendben.”\n\n{name} megszámolja, aztán elteszi őket. Vársz valami magyarázatot, vagy legalább egy köszönömöt. Becsukódik az ajtó."
+      }
+    },
+    "lower.context.money.result.walked": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous continuez votre route. {name} vous traite de [[player|voleur|voleuse]] dans votre dos, encore et encore, jusqu’à ce que des portes s’ouvrent tout le long de la ruelle.",
+        "after": "Vous rangez les jetons et vous écartez pour passer.\n\n« Hé ! Je te parle ! »\n\n{name} vous suit sur quelques pas, puis s'arrête pour prendre la ruelle à témoin.\n\n« Vous avez vu ? On me vole et ça s'en va tranquillement ! »\n\nUne porte s'ouvre. Vous entendez encore « [[player|voleur|voleuse]] ! » au moment de tourner le coin."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You keep walking. {name} shouts thief at your back, again and again, until doors start opening all along the alley.",
+        "after": "You put the tokens away and step around the outstretched hand.\n\n\"Hey! I'm talking to you!\"\n\n{name} follows for a few paces, then stops to appeal to the alley.\n\n\"Did you see that? Takes my money and just walks off!\"\n\nA door opens. You can still hear \"Thief!\" as you turn the corner."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Sigues tu camino. {name} te grita ladrón a la espalda, una y otra vez, hasta que empiezan a abrirse puertas a lo largo de todo el callejón.",
+        "after": "Guardas las fichas y te apartas para pasar.\n\n«¡Eh! ¡Te estoy hablando!»\n\n{name} te sigue unos pasos y luego se detiene para gritar al callejón.\n\n«¿Habéis visto? ¡Me roba y se va tan tranquilamente!»\n\nSe abre una puerta. Al doblar la esquina todavía oyes los gritos."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Továbbmész. {name} újra meg újra tolvajt kiált utánad, míg a sikátor hosszában ajtók kezdenek nyílni.",
+        "after": "Elteszed a zsetonokat, és félrelépsz, hogy elférj.\n\n„Hé! Hozzád beszélek!”\n\n{name} néhány lépésen át követ, aztán megáll, és a sikátor felé kiabál.\n\n„Láttátok? Elveszi a pénzem, aztán csak úgy elsétál!”\n\nKinyílik egy ajtó. Amikor befordulsz a sarkon, még mindig hallod: „Tolvaj!”"
+      }
+    },
+    "lower.context.money.result.explain.exceptional": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Votre récit est si précis que {name} perd pied. Autour, on commence à demander à voix haute comment on peut perdre des jetons sans savoir où.",
+        "after": "Vous montrez les plaques, la cendre remuée, l'endroit exact où se trouvaient les jetons.\n\n« Je les ai ramassés ici. Comment tu sais qu’ils sont à toi ? »\n\n{name} commence une réponse, s'interrompt. À la fenêtre, quelqu'un demande : « Tu les as vus tomber de ta poche, au moins ? »\n\nPersonne ne répond. Vous repartez avec les jetons tandis que le volet se referme."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Your account is so precise that {name} starts to flounder. People nearby begin asking out loud how you lose tokens without knowing where.",
+        "after": "You point out the sheets, the disturbed ash, the exact spot where the tokens lay.\n\n\"I picked them up right here. How do you know they’re yours?\"\n\n{name} starts to answer, then stops. Someone at the window asks, \"Did you actually see them fall out of your pocket?\"\n\nNo answer. You leave with the tokens as the shutter closes."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Tu relato es tan preciso que {name} pierde pie. Alrededor, la gente empieza a preguntar en voz alta cómo se pierden unas fichas sin saber dónde.",
+        "after": "Señalas las planchas, la ceniza removida, el sitio exacto donde estaban las fichas.\n\n«Las he recogido aquí. ¿Cómo sabes que son tuyas?»\n\n{name} empieza a contestar y se interrumpe. Desde la ventana alguien pregunta: «¿Al menos las has visto caerse de tu bolsillo?»\n\nNo hay respuesta. Te marchas con las fichas mientras se cierra la contraventana."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Olyan pontosan mondod el, hogy {name} elbizonytalanodik. A körülállók hangosan kérdezgetni kezdik, hogyan lehet zsetont elhagyni úgy, hogy az ember nem is tudja, hol.",
+        "after": "Megmutatod a lemezeket, a megbolygatott hamut, a helyet, ahol a zsetonok feküdtek.\n\n„Itt szedtem fel őket. Honnan tudod, hogy a tieid?”\n\n{name} belekezd a válaszba, aztán elakad. Az ablakból valaki megkérdezi: „Láttad egyáltalán, hogy kiestek a zsebedből?”\n\nNincs válasz. A zsetonokkal együtt továbbindulsz, közben becsukódik a zsalu."
+      }
+    },
+    "lower.context.money.result.explain.success": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "{name} ne vous croit pas, ça se voit. Mais personne ne prend son parti, et vous gardez les {amount} jetons.",
+        "after": "« Ils étaient par terre. Je n'ai même pas posé la main sur toi. »\n\n{name} regarde les plaques, puis votre poche.\n\n« Ça veut pas dire qu'ils sont à toi. »\n\n« Non. Mais ça veut pas dire que je te les ai volés. »\n\nUn silence. La main se baisse enfin. Vous gardez les {amount} jetons et reprenez votre route sous le regard de {name}."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "{name} doesn't believe you, that much is obvious. But nobody takes their side, and you keep the {amount} tokens.",
+        "after": "\"They were on the ground. I haven't even touched you.\"\n\n{name} looks at the sheets, then at your pocket.\n\n\"Doesn't make them yours.\"\n\n\"No. But it doesn't mean I stole them from you.\"\n\nA silence. At last, the hand drops. You keep the {amount} tokens and walk on, with {name} watching you."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "{name} no te cree, eso está claro. Pero nadie se pone de su parte, y te quedas con las {amount} fichas.",
+        "after": "«Estaban en el suelo. Ni siquiera te he tocado.»\n\n{name} mira las planchas y luego tu bolsillo.\n\n«Eso no significa que sean tuyas.»\n\n«No. Pero tampoco significa que te las haya robado.»\n\nUn silencio. Por fin baja la mano. Conservas las {amount} fichas y sigues tu camino bajo la mirada de {name}."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "{name} nem hisz neked, ez látszik. De senki sem áll mellé, így megtartod a(z) {amount} zsetont.",
+        "after": "„A földön voltak. Hozzád sem értem.”\n\n{name} a lemezekre néz, aztán a zsebedre.\n\n„Attól még nem a tieid.”\n\n„Nem. De nem is tőled loptam el őket.”\n\nCsend. Végül leereszkedik a kinyújtott kéz. Összesen {amount} zseton marad nálad. {name} végignézi, ahogy továbbmész."
+      }
+    },
+    "lower.context.money.result.explain.partial": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "La dispute se termine sans accord. Vous gardez les jetons, mais {name} repart avec une version de l’histoire qui circulera.",
+        "after": "Vous répétez que les jetons étaient par terre. {name} finit par vous laisser terminer.\n\n« D'accord. Tu les as ramassés. Mais ils sont à moi. »\n\nVous n'avez rien qui permette de trancher. Vous gardez l'argent et partez, tandis que {name} reprend toute l'histoire pour une personne sortie sur son seuil. Cette fois, personne ne vous demande votre version."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "The argument ends without agreement. You keep the tokens, but {name} leaves with a version of the story that will travel.",
+        "after": "You repeat that the tokens were on the ground. Eventually, {name} lets you finish.\n\n\"Fine. You picked them up. But they're mine.\"\n\nYou have nothing that settles it. You keep the money and leave while {name} tells the whole story again to someone standing in a doorway. This time, no one asks for your side."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "La discusión termina sin acuerdo. Conservas las fichas, pero {name} se marcha con una versión de la historia que correrá por el barrio.",
+        "after": "Repites que las fichas estaban en el suelo. Al final, {name} te deja terminar.\n\n«Vale. Las has recogido. Pero son mías.»\n\nNo tienes nada con lo que resolver la discusión. Te marchas con el dinero mientras {name} vuelve a contar toda la historia a una persona que ha salido a la puerta. Esta vez nadie te pide tu versión."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A vita megegyezés nélkül ér véget. Megtartod a zsetonokat, de {name} olyan történettel távozik, amely hamar terjedni fog.",
+        "after": "Újra elmondod, hogy a zsetonok a földön voltak. {name} végre hagyja, hogy befejezd.\n\n„Jó. Felvetted őket. De attól még az enyémek.”\n\nNem tudod eldönteni a vitát. Megtartod a pénzt, és továbbmész. {name} közben újrakezdi az egész történetet valakinek, aki kiállt a küszöbre. Ezúttal senki sem kérdezi meg a te változatodat."
+      }
+    },
+    "lower.context.money.result.explain.failure": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Plus vous expliquez, plus ça sonne comme une excuse. {name} vous traite de [[player|voleur|voleuse]] assez fort pour que toute la rue l’entende.",
+        "after": "« J’ai juste tendu la main pour... »\n\n« Pour les prendre. Oui, j'ai vu ! » coupe {name}.\n\nVous essayez encore. Chaque précision provoque une nouvelle interruption. Une tête apparaît à la fenêtre.\n\n« Qu'est-ce qui se passe ? »\n\n« [[player|Un voleur|Une voleuse]]. »\n\nVous repartez avec l'argent, sans avoir réussi à faire entendre le reste."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "The more you explain, the more it sounds like an excuse. {name} calls you a thief loudly enough for the whole street to hear.",
+        "after": "\"I only bent down to—\"\n\n\"Take them. Yes, I saw!\" {name} cuts in.\n\nYou try again. Every detail brings another interruption. A face appears at the window.\n\n\"What's going on?\"\n\n\"Caught someone stealing.\"\n\nYou leave with the money, without managing to get the rest across."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Cuanto más te explicas, más suena a excusa. {name} te llama ladrón tan alto que lo oye toda la calle.",
+        "after": "«Solo me he agachado para...»\n\n«Para cogerlas. ¡Sí, ya lo he visto!», te interrumpe {name}.\n\nVuelves a intentarlo. Cada detalle provoca otra interrupción. Alguien se asoma a la ventana.\n\n«¿Qué pasa?»\n\n«Que me han robado.»\n\nTe marchas con el dinero sin conseguir que escuchen el resto."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Minél többet magyarázkodsz, annál inkább kifogásnak hangzik. {name} olyan hangosan nevez tolvajnak, hogy az egész utca hallja.",
+        "after": "„Csak lehajoltam, hogy...”\n\n„Hogy elvedd. Igen, láttam!” — vág közbe {name}.\n\nÚjra próbálkozol. Minden részletnél félbeszakít. Egy arc jelenik meg az ablakban.\n\n„Mi történt?”\n\n„Tolvajt fogtam.”\n\nElindulsz a pénzzel. A mondandód többi részét nem sikerült elmondanod."
+      }
+    },
+    "lower.context.money.result.explain.disaster": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Chaque phrase aggrave l’accusation. À la fin, même ceux qui n’ont rien vu sont certains que vous avez volé les jetons.",
+        "after": "Vous haussez la voix pour finir votre phrase. Quelqu'un vous demande aussitôt pourquoi vous criez.\n\n« Parce qu'on ne me laisse pas... »\n\n« Rends déjà l'argent », coupe une voix derrière une porte.\n\nVous dites que personne n'a vu de vol. Une autre voix répond qu'on vous a bien vu ramasser les jetons. Vous repartez sans les rendre ; la discussion continue derrière vous, avec de nouveaux participants."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Every sentence makes the accusation worse. By the end, even people who saw nothing are certain you stole the tokens.",
+        "after": "You raise your voice to finish your sentence. Someone immediately asks why you're shouting.\n\n\"Because nobody will let me—\"\n\n\"Give the money back first,\" a voice behind a door interrupts.\n\nYou say nobody saw a theft. Another voice points out that you were seen picking up the tokens. You leave without handing them over; the argument continues behind you, with more people joining in."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Cada frase empeora la acusación. Al final, incluso quienes no vieron nada están convencidos de que robaste las fichas.",
+        "after": "Alzas la voz para terminar la frase. Enseguida alguien te pregunta por qué gritas.\n\n«Porque no me dejan...»\n\n«Primero devuelve el dinero», te corta una voz detrás de una puerta.\n\nDices que nadie ha visto ningún robo. Otra voz responde que sí te han visto recoger las fichas. Te marchas sin entregarlas; la discusión continúa a tus espaldas, y cada vez participa más gente."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Minden mondat csak súlyosbítja a vádat. A végére még azok is biztosak benne, hogy elloptad a zsetonokat, akik semmit sem láttak.",
+        "after": "Felemeled a hangod, hogy befejezhesd a mondatot. Valaki rögtön megkérdezi, miért kiabálsz.\n\n„Mert senki sem hagyja, hogy...”\n\n„Előbb add vissza a pénzt” — szól közbe valaki egy ajtó mögül.\n\nAzt mondod, senki sem látott lopást. Egy másik hang szerint azt viszont látták, ahogy felvetted a zsetonokat. Elmész, a pénzt nem adod oda. Mögötted folytatódik a vita, és egyre többen szólnak bele."
+      }
+    },
+    "lower.context.money.result.intimidate.exceptional": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Un regard suffit. {name} ravale son accusation et recule dans l’encadrement. La peur, cependant, possède une meilleure mémoire que la raison.",
+        "after": "Vous vous rapprochez de {name} et baissez la voix.\n\n« Tu m'as vu ramasser des jetons. Si tu veux raconter autre chose, regarde-moi et répète-le. »\n\nLa main tendue se replie contre la poitrine.\n\n« C'est bon. Laisse tomber. »\n\n{name} recule dans l'encadrement. À la fenêtre, personne ne dit rien. Vous rangez les jetons avant de partir."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "One look is enough. {name} swallows the accusation and backs into the doorway. Fear, however, remembers better than reason.",
+        "after": "You move closer to {name} and lower your voice.\n\n\"You saw me pick up some tokens. If you've got a different story, look at me and say it again.\"\n\nThe outstretched hand pulls back against their chest.\n\n\"All right. Forget it.\"\n\n{name} backs into the doorway. Nobody at the window says a word. You put the tokens away and leave."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Basta una mirada. {name} se traga la acusación y retrocede hacia la puerta. Sin embargo, el miedo recuerda mejor que la razón.",
+        "after": "Te acercas a {name} y bajas la voz.\n\n«Me has visto recoger unas fichas. Si quieres contar otra cosa, mírame y repítelo.»\n\nLa mano extendida se retira hacia el pecho.\n\n«Está bien. Déjalo.»\n\n{name} retrocede hasta la puerta. En la ventana nadie dice nada. Guardas las fichas y te vas."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Egyetlen pillantás elég. {name} lenyeli a vádat és visszahúzódik az ajtóba. A félelem azonban jobban emlékszik, mint az értelem.",
+        "after": "Közelebb lépsz, és lehalkítod a hangod.\n\n„Azt láttad, hogy felvettem néhány zsetont. Ha mást akarsz mesélni, nézz rám, és mondd még egyszer.”\n\nA kinyújtott kéz visszahúzódik a mellkashoz.\n\n„Jól van. Hagyjuk.”\n\n{name} hátrál a kapualjba. Az ablakban senki sem szól. Elteszed a zsetonokat, és elmész."
+      }
+    },
+    "lower.context.money.result.intimidate.success": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "{name} renonce aux {amount} jetons. Les doigts se desserrent, pas la mâchoire. Vous gardez l’argent et gagnez un regard qui promet autre chose pour plus tard.",
+        "after": "« Tu vas continuer longtemps ? » demandez-vous en faisant un pas vers {name}.\n\nLe regard passe de votre visage à vos mains.\n\n« Garde-les, tes jetons. Ça vaut pas la peine. »\n\n{name} libère le passage, les mâchoires serrées. Les {amount} jetons restent dans votre poche. Un volet se ferme brusquement à votre approche."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "{name} abandons the claim and lets you keep the {amount} tokens, but the hatred in their face is unmistakable.",
+        "after": "\"Are you going to keep this up?\" you ask, taking a step towards {name}.\n\nTheir eyes move from your face to your hands.\n\n\"Keep your tokens. Not worth it.\"\n\n{name} steps aside, jaw clenched. The {amount} tokens stay in your pocket. A shutter snaps shut as you pass."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "{name} abandona la reclamación y te deja conservar las {amount} fichas, pero el odio en su rostro es inconfundible.",
+        "after": "«¿Vas a seguir mucho rato?», preguntas, dando un paso hacia {name}.\n\nSu mirada pasa de tu cara a tus manos.\n\n«Quédate con las fichas. No vale la pena.»\n\n{name} te deja pasar, con la mandíbula apretada. Las {amount} fichas siguen en tu bolsillo. Al acercarte, alguien cierra una contraventana de golpe."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "{name} feladja a követelést, és nálad marad a(z) {amount} zseton, de az arcán ülő gyűlölet félreérthetetlen.",
+        "after": "„Sokáig akarod még ezt csinálni?” — kérdezed, és egy lépéssel közelebb mész. {name} az arcodról a kezedre néz.\n\n„Tartsd meg a zsetonjaidat. Nem ér ennyit.”\n\n{name} összeszorított állkapoccsal félreáll. A zsebedben marad a pénz: {amount} zseton. Amikor elhaladsz az egyik ablak alatt, hirtelen becsapódik a zsalu."
+      }
+    },
+    "lower.context.money.result.intimidate.partial": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "La menace réduit {name} au silence pour le moment. L’accusation reste vivante dans les regards aux fenêtres.",
+        "after": "{name} se tait quand vous vous rapprochez. Vous pensez avoir réglé la question, mais la voix reprend dès que vous vous détournez.\n\n« Vous avez entendu ? En plus, ça menace. »\n\nVous partez avec les jetons. À une fenêtre, quelqu'un se penche pour mieux voir votre visage."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "The threat silences {name} for the moment. The accusation survives in the eyes watching from nearby windows.",
+        "after": "{name} falls silent when you move closer. You think that settles it, but the voice starts up again as soon as you turn away.\n\n\"Did you hear that? Threatening me as well.\"\n\nYou leave with the tokens. Someone leans out of a window for a better look at your face."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "La amenaza hace callar a {name} por el momento. La acusación sigue viva en los ojos que observan desde las ventanas cercanas.",
+        "after": "{name} se calla cuando te acercas. Crees que el asunto está resuelto, pero en cuanto te das la vuelta vuelve a levantar la voz.\n\n«¿Habéis oído? Encima me amenaza.»\n\nTe marchas con las fichas. Desde una ventana alguien se inclina para verte mejor la cara."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A fenyegetés egy időre elhallgattatja {name} személyt. A vád tovább él a közeli ablakokból figyelő szemekben.",
+        "after": "{name} elhallgat, amikor közelebb lépsz. Azt hiszed, ennyivel vége, de amint elfordulsz, újra megszólal.\n\n„Hallottátok? Még fenyeget is.”\n\nA zsetonokkal együtt távozol. Valaki kihajol az ablakon, hogy jobban lássa az arcodat."
+      }
+    },
+    "lower.context.money.result.intimidate.failure": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "{name} refuse de céder et commence à appeler des témoins. Votre menace devient une partie de l’accusation.",
+        "after": "« Tu vas baisser d'un ton. »\n\n« Sinon quoi ? » répond {name}, plus fort encore. « Tu vas me frapper pour garder mon argent ? »\n\nUne porte s'ouvre derrière vous. Quelqu'un demande si tout va bien.\n\n{name} recommence l'accusation, en ajoutant votre menace cette fois. Vous gardez les jetons, mais personne ne vous laisse partir sans vous regarder."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "{name} refuses to bend and begins calling for witnesses. Your threat becomes part of the accusation.",
+        "after": "\"Keep your voice down.\"\n\n\"Or what?\" {name} answers, louder still. \"Going to hit me so you can keep my money?\"\n\nA door opens behind you. Someone asks if everything is all right.\n\n{name} starts the accusation again, adding your threat this time. You keep the tokens, but everyone watches you leave."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "{name} se niega a ceder y empieza a llamar a testigos. Tu amenaza pasa a formar parte de la acusación.",
+        "after": "«Baja la voz.»\n\n«¿O qué?», responde {name}, aún más fuerte. «¿Me vas a pegar para quedarte con mi dinero?»\n\nSe abre una puerta detrás de ti. Alguien pregunta si pasa algo.\n\n{name} repite la acusación, añadiendo esta vez tu amenaza. Conservas las fichas, pero todas las miradas te siguen al marcharte."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "{name} nem hajlandó meghátrálni, és tanúkat kezd hívni. A fenyegetésed a vád részévé válik.",
+        "after": "„Halkabban.”\n\n„Különben mi lesz?” — kérdezi {name}, még hangosabban. „Megversz, hogy megtarthasd a pénzem?”\n\nMögötted kinyílik egy ajtó. Valaki megkérdezi, minden rendben van-e.\n\n{name} elölről kezdi a vádat, ezúttal a fenyegetésedet is hozzáteszi. Megtartod a zsetonokat, de mindenki végignézi, ahogy elmész."
+      }
+    },
+    "lower.context.money.result.intimidate.disaster": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "La menace attire exactement l’attention que vous vouliez éviter. Lorsque vous partez, la rue a décidé que vous avez volé et tenté de faire taire le propriétaire.",
+        "after": "Votre menace porte jusqu'au bout de la ruelle. Deux personnes sortent sur leur seuil.\n\n« Qu'est-ce que tu viens de dire ? » demande l'une d'elles.\n\nVous tentez de revenir aux jetons. On vous coupe : « On parle pas de ça. »\n\nVous les gardez et vous éloignez. Derrière vous, l'accusation de vol se mêle maintenant au récit de votre menace. Quelqu'un vous désigne avant que vous tourniez le coin."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "The threat draws exactly the attention you wanted to avoid. By the time you leave, the street has decided both that you stole and that you tried to silence the owner.",
+        "after": "Your threat carries to the end of the alley. Two people step into their doorways.\n\n\"What did you just say?\" one asks.\n\nYou try to bring it back to the tokens. Someone cuts you off: \"That's not what we're asking.\"\n\nYou keep them and walk away. Behind you, the accusation of theft is now mixed with an account of your threat. Someone points you out before you turn the corner."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "La amenaza atrae exactamente la atención que querías evitar. Para cuando te marchas, la calle ha decidido tanto que robaste como que intentaste silenciar al dueño.",
+        "after": "Tu amenaza se oye hasta el final del callejón. Dos personas salen a sus puertas.\n\n«¿Qué acabas de decir?», pregunta una.\n\nIntentas volver al asunto de las fichas. Te cortan: «No estamos hablando de eso.»\n\nTe las quedas y te alejas. A tus espaldas, la acusación de robo se mezcla ahora con el relato de tu amenaza. Alguien te señala antes de que dobles la esquina."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A fenyegetés pontosan azt a figyelmet vonzza, amit el akartál kerülni. Mire elmész, az utca már eldöntötte, hogy loptál, és azt is, hogy megpróbáltad elhallgattatni a tulajdonost.",
+        "after": "A fenyegetésed a sikátor végéig elhallatszik. Két ember kiáll a küszöbre.\n\n„Mit mondtál az előbb?” — kérdezi egyikük.\n\nMegpróbálsz visszatérni a zsetonokra. Félbeszakítanak: „Most nem azt kérdeztük.”\n\nMegtartod a pénzt, és elindulsz. Mögötted már a lopás vádját és a fenyegetésedet mesélik együtt. Valaki még rád mutat, mielőtt befordulnál a sarkon."
+      }
+    },
+    "lower.context.children.scene": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Le bruit d’une tôle qu’on cogne vous arrive avant les cris. Au fond d’une impasse, trois enfants — {aggressors} — rouent {victim} de coups contre une tôle ondulée. L’enfant à terre n’essaie même plus de se relever ; ses bras ne servent plus qu’à protéger sa tête.",
+        "after": "Une tôle claque au fond d'une impasse.\n\n« Relève-toi. Allez, relève-toi ! »\n\nAu pied de la tôle, {victim} reste à terre, un bras replié devant le visage. Trois enfants lui barrent le passage : {aggressors}. Un coup de pied part encore ; la tôle vibre derrière.\n\n« Hé. Y a quelqu'un. »\n\nLes regards se tournent vers vous. Personne ne s'écarte encore."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You hear metal being pounded before you hear the shouting. At the end of a dead end, three children—{aggressors}—are kicking {victim} against a corrugated wall. The child on the ground has stopped trying to get up; both arms are just covering the head now.",
+        "after": "A sheet of metal rattles at the end of an alley.\n\n“Get up. Come on, get up!”\n\nBy the metal wall, {victim} is still on the ground, one arm across their face. Three children are blocking the way out: {aggressors}. Another kick lands; the metal wall rattles behind them.\n\n“Hey. Someone's there.”\n\nThey turn to look at you. None of them moves aside."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "El golpeteo de una chapa te llega antes que los gritos. Al fondo de un callejón sin salida, tres niños —{aggressors}— están pateando a {victim} contra una pared de chapa. El crío del suelo ya ni intenta levantarse; los brazos solo le sirven para taparse la cabeza.",
+        "after": "Una chapa retumba al fondo de un callejón sin salida.\n\n«Levántate. ¡Venga, levántate!»\n\nJunto a la chapa, {victim} sigue en el suelo, con un brazo delante de la cara. La salida está bloqueada; son tres: {aggressors}. Cae otra patada; la chapa vuelve a vibrar.\n\n«Eh. Hay alguien.»\n\nLas miradas se vuelven hacia ti. Todavía no se aparta nadie."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Előbb a döngetett bádog hangja ér el hozzád, csak aztán a kiabálás. Egy zsákutca végében három gyerek — {aggressors} — a hullámlemez falának szorítva rugdossa {victim} alakját. A földön fekvő gyerek már fel sem próbál állni; a karjával csak a fejét védi.",
+        "after": "Bádog csattan egy zsákutca végében.\n\n„Állj fel! Gyerünk már, állj fel!”\n\nA fal tövében {victim} a földön fekszik, egyik karját az arca elé húzza. Három gyerek állja el a kijáratot: {aggressors}. Újabb rúgás csattan, beleremeg a bádogfal.\n\n„Hé. Jön valaki.”\n\nFeléd fordulnak. Még egyikük sem áll félre."
+      }
+    },
+    "lower.context.children.result.left": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous détournez le regard. Les coups reprennent derrière vous avant que vous atteigniez le prochain angle.",
+        "after": "Vous reprenez votre chemin.\n\n« Tu vois ? » fait une des voix derrière vous.\n\nLa tôle claque de nouveau. Vous atteignez le bout de la rue sans vous retourner."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You turn away. The impacts resume behind you before you reach the next corner.",
+        "after": "You keep walking.\n\n“See?” one of the voices says behind you.\n\nThe metal rattles again. You reach the end of the street without looking back."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Te das la vuelta. Los golpes vuelven a sonar detrás de ti antes de que llegues a la siguiente esquina.",
+        "after": "Sigues caminando.\n\n«¿Ves?», dice una de las voces a tu espalda.\n\nLa chapa retumba otra vez. Llegas al final de la calle sin volverte."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Elfordulsz. Mielőtt a következő sarokhoz érnél, mögötted újra felhangzanak az ütések.",
+        "after": "Továbbmész.\n\n„Na látod?” — szólal meg mögötted az egyik hang.\n\nMegint csattan a bádog. Vissza sem nézel, amíg a sarokhoz érsz."
+      }
+    },
+    "lower.context.children.result.intervened": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Il suffit que vous fassiez un pas dans l’impasse : les trois agresseurs détalent. {victim} marmonne un merci entre ses lèvres fendues, puis file sans se retourner.",
+        "after": "« Ça suffit. Vous dégagez. »\n\nVous avancez entre eux. Les trois reculent, puis quittent l'impasse en courant. Une dernière insulte vous arrive de la rue.\n\n{victim} reprend son souffle, puis prend la main que vous tendez pour se relever.\n\n« Tu peux marcher ? »\n\n« Oui... Merci. »\n\nUn dernier regard vers l'entrée de l'impasse, et l'enfant s'éloigne à grands pas."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "One step into the dead end is all it takes: the three attackers bolt. {victim} mumbles a thank-you through split lips, then takes off without looking back.",
+        "after": "“Enough. Get out of here.”\n\nYou step between them. All three back away, then run out of the alley. One last insult reaches you from the street.\n\n{victim} catches their breath, then takes your offered hand and gets up.\n\n“Can you walk?”\n\n“Yes... Thanks.”\n\nThe child glances at the mouth of the alley, then hurries away."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Basta con que des un paso dentro del callejón: los tres agresores salen corriendo. {victim} masculla un gracias con los labios partidos y se va sin mirar atrás.",
+        "after": "«Ya basta. Fuera de aquí.»\n\nTe interpones. Retroceden y salen corriendo del callejón. Desde la calle te llega un último insulto.\n\n{victim} recupera el aliento y acepta la mano que le tiendes para levantarse.\n\n«¿Puedes andar?»\n\n«Sí... Gracias.»\n\nTras una última mirada hacia la entrada del callejón, se aleja a toda prisa."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Elég egy lépést tenned a zsákutcába, és a három támadó elinal. {victim} felrepedt szájjal elmotyog egy köszönömöt, aztán hátra sem nézve elszalad.",
+        "after": "„Elég volt. Tűnés.”\n\nKözéjük lépsz. Mindhárman hátrálnak, aztán kiszaladnak a zsákutcából. Az utca felől még visszaszáll egy szitok.\n\n{victim} kifújja magát, majd elfogadja a felé nyújtott kezed, és feláll.\n\n„Tudsz járni?”\n\n„Igen… Köszönöm.”\n\nA gyerek még egyszer a zsákutca bejárata felé pillant, aztán sietve elindul."
+      }
+    },
+    "lower.context.children.parent.grateful": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "{parent} vous arrête dans la rue, quelques jours après l'impasse. Il cherche un moment ses mots avant de dire qui il est : le père de l'enfant que vous avez tiré de là. « {child} m'a raconté. Ils lui font ça tout le temps. Les gens passent, d'habitude. » Une main se pose sur votre épaule. « Merci. Si t'as besoin, viens me voir. »",
+        "after": "{parent} vous rattrape dans la rue.\n\n« Attends. C'est toi qui étais dans l'impasse, l'autre jour ? Avec {child} ? »\n\nVous acquiescez. Il reprend son souffle, puis frotte une paume contre son pantalon.\n\n« Je suis son père. À la maison, c'était “laisse, c'est rien”. J'ai dû insister pour savoir. »\n\nIl regarde derrière vous.\n\n« Ils étaient trois, c'est ça ? »\n\n« Oui. »\n\nIl hoche la tête et vous serre la main.\n\n« Bon. Merci d'avoir arrêté ça. Vraiment. »"
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "{parent} stops you in the street, a few days after the dead end. He fumbles for words before saying who he is: the father of the child you pulled out of there. \"{child} told me. They do that all the time. People usually walk past.\" A hand settles on your shoulder. \"Thank you. If you need anything, come to me.\"",
+        "after": "{parent} catches up with you in the street.\n\n“Wait. You were in that alley the other day, weren't you? With {child}?”\n\nYou nod. He catches his breath and wipes a palm on his trousers.\n\n“I'm their father. All I got at home was ‘leave it, it's nothing’. Had to keep asking before I found out.”\n\nHe looks past you.\n\n“There were three of them, right?”\n\n“Yes.”\n\nHe nods and shakes your hand.\n\n“Well. Thanks for stopping it. I mean that.”"
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "{parent} te para en la calle, unos días después del callejón. Le cuesta encontrar las palabras antes de decir quién es: el padre del crío al que sacaste de allí. «{child} me lo ha contado. Se lo hacen constantemente. La gente suele pasar de largo.» Una mano se posa en tu hombro. «Gracias. Si necesitas algo, ven a verme.»",
+        "after": "{parent} te alcanza en la calle.\n\n«Espera. Tú estabas en el callejón el otro día, ¿verdad? Con {child}.»\n\nAsientes. Él recupera el aliento y se frota una palma contra el pantalón.\n\n«Soy su padre. En casa solo me decían “déjalo, no es nada”. Tuve que insistir para enterarme.»\n\nMira por encima de tu hombro.\n\n«Eran tres, ¿no?»\n\n«Sí.»\n\nAsiente y te estrecha la mano.\n\n«Bueno. Gracias por pararlo. De verdad.»"
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "{parent} megállít az utcán, néhány nappal a zsákutca után. Keresi a szavakat, mielőtt kimondja, ki ő: annak a gyereknek az apja, akit kihoztál onnan. „{child} elmondta. Folyton ezt csinálják vele. Az emberek általában továbbmennek.” Egy kéz nehezedik a válladra. „Köszönöm. Ha kell valami, keress meg.”",
+        "after": "{parent} utolér az utcán.\n\n„Várj. Te voltál ott a zsákutcában a múltkor? Amikor {child} bajba került?”\n\nBólintasz. Kifújja magát, aztán a nadrágjába törli a tenyerét.\n\n„Én vagyok az apja. Otthon csak annyit hallottam, hogy »hagyjál, nincs semmi«. Többször is rá kellett kérdeznem, mire kiderült.”\n\nElpillant melletted.\n\n„Hárman voltak, ugye?”\n\n„Igen.”\n\nBólint, és megszorítja a kezed.\n\n„Hát… Köszönöm, hogy közbeléptél. Komolyan.”"
+      }
+    },
+    "lower.context.children.parent.angry": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "{parent} vous barre la route en pleine rue, quelques jours après l'impasse. Il n'a pas besoin de se présenter : le père du gamin, c'est écrit sur sa figure. « {child} se fait cogner tout le temps, je sais ! Tu crois que tu l'aides ? Comment ce gosse va apprendre à se défendre si t'es toujours là ? » La voix monte encore. « Recommence, et la prochaine rouste, c'est pour toi. »",
+        "after": "{parent} se plante devant vous.\n\n« Je t'ai demandé de t'en mêler ? »\n\nIl ne vous laisse pas le temps de répondre.\n\n« {child}. Je suis son père. On m'a raconté l'impasse. »\n\n« Ils étaient trois. »\n\n« Et la prochaine fois ? Tu seras encore là ? Faut bien apprendre à se défendre. »\n\nIl s'approche encore. Vous reculez d'un pas pour garder de la place.\n\n« Écoute-moi bien. Tu recommences à te mêler de ça, et c'est avec moi que tu vas avoir un problème. »"
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "{parent} blocks your way in the middle of the street, a few days after the dead end. He doesn't need to introduce himself: the kid's father, it's written all over his face. \"I know {child} gets beaten up all the time! Think you're helping? How's the kid supposed to learn to fight back if you're always there?\" His voice climbs. \"Do it again and the next beating's yours.\"",
+        "after": "{parent} steps into your path.\n\n“Did I ask you to get involved?”\n\nHe gives you no time to answer.\n\n“{child}. I'm their father. I heard about the alley.”\n\n“There were three of them.”\n\n“And next time? You going to be there then? A kid has to learn to fight back.”\n\nHe comes closer. You take a step back to leave yourself some room.\n\n“Listen carefully. Stick your nose in again, and you'll have me to deal with.”"
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "{parent} te corta el paso en plena calle, unos días después del callejón. No necesita presentarse: es el padre del chaval, se le nota en la cara. «¡Ya sé que a {child} le pegan siempre! ¿Crees que ayudas? ¿Cómo va a aprender a defenderse si estás siempre ahí?» La voz sube aún más. «Hazlo otra vez y la paliza te la llevas tú.»",
+        "after": "{parent} se planta delante de ti.\n\n«¿Te he pedido yo que te metas?»\n\nNo te deja tiempo para responder.\n\n«{child}. Soy su padre. Me han contado lo del callejón.»\n\n«Eran tres.»\n\n«¿Y la próxima vez? ¿También vas a estar ahí? Hay que aprender a defenderse.»\n\nSe acerca más. Retrocedes un paso para dejar espacio.\n\n«Escúchame bien. Como vuelvas a meterte, te las vas a ver conmigo.»"
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "{parent} az utca közepén áll az utadba, néhány nappal a zsákutca után. Nem kell bemutatkoznia: a kölyök apja, az arcára van írva. „Tudom, hogy {child} folyton verést kap! Azt hiszed, segítesz? Hogy tanulja meg megvédeni magát, ha mindig ott vagy?” Egyre hangosabb. „Még egyszer, és a következő verés a tiéd.”",
+        "after": "{parent} eléd áll.\n\n„Kérte valaki, hogy beleavatkozz?”\n\nVálaszolni sem hagy.\n\n„{child} ügyében. Én vagyok az apja. Hallottam, mi volt a zsákutcában.”\n\n„Hárman voltak.”\n\n„És legközelebb? Akkor is ott leszel? Meg kell tanulni visszaütni.”\n\nKözelebb lép. Egyet hátrálsz, hogy maradjon köztetek hely.\n\n„Jól figyelj. Még egyszer beleütöd az orrod, és velem gyűlik meg a bajod.”"
+      }
+    },
+    "lower.context.children.parent.result.grateful": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Le père repart sans sortir un jeton : sa parole fera office de paiement. Le soir même, deux ruelles plus loin, quelqu'un raconte déjà l'histoire de l'impasse, avec vous dedans.",
+        "after": "Il vous lâche enfin la main.\n\n« Tu me trouveras dans le quartier. Si t'as besoin, demande-moi. »\n\nDeux passants ont ralenti près de vous. Il se tourne vers eux et raconte l'impasse, en vous désignant. Vous reprenez votre chemin ; sa voix vous suit encore un moment."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "The father leaves without handing over a single token: his word will have to do as payment. That same evening, two alleys over, someone is already telling the story of the dead end, with you in it.",
+        "after": "He finally lets go of your hand.\n\n“You'll find me around here. Need anything, just ask.”\n\nTwo passers-by have slowed down beside you. He turns to them and starts telling them about the alley, pointing you out. You move on, his voice following you for a little way."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "El padre se va sin sacar una sola ficha: su palabra tendrá que servir de pago. Esa misma noche, dos callejones más allá, alguien ya cuenta la historia del callejón sin salida, contigo en ella.",
+        "after": "Por fin te suelta la mano.\n\n«Me encontrarás por el barrio. Si necesitas algo, dímelo.»\n\nDos personas que pasaban han aflojado el paso junto a vosotros. Él se vuelve hacia ellas y cuenta lo del callejón, señalándote. Tú sigues tu camino; aún oyes su voz durante un rato."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Az apa egyetlen zseton nélkül távozik: a szava lesz a fizetség. Még aznap este, két sikátorral arrébb, valaki már meséli a zsákutcás történetet, benne veled.",
+        "after": "Végül elengedi a kezed.\n\n„Itt megtalálsz a környéken. Ha kell valami, szólj.”\n\nKét járókelő lelassított mellettetek. Feléjük fordul, és rád mutatva mesélni kezdi, mi történt a zsákutcában. Te továbbindulsz; a hangját még egy darabig hallod."
+      }
+    },
+    "lower.context.children.parent.result.angry": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Le père vous laisse avec sa menace. Les visages alentour font semblant de ne pas avoir écouté.",
+        "after": "Il vous fixe encore un moment, puis se décale juste assez pour vous laisser passer.\n\n« On s'est compris. »\n\nVous ne répondez pas. Tout près, une conversation reprend trop vite. Le père attend que vous soyez plus loin avant de partir de son côté."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "The father leaves you with the threat. Nearby faces pretend not to have listened.",
+        "after": "He stares at you a moment longer, then moves just far enough to let you pass.\n\n“We understand each other.”\n\nYou don't answer. Nearby, a conversation starts up again a little too quickly. The father waits until you've gone a few paces before heading off himself."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "El padre se marcha dejándote su amenaza. Las caras cercanas fingen no haber escuchado.",
+        "after": "Te mira fijamente un momento más y luego se aparta lo justo para dejarte pasar.\n\n«Nos hemos entendido.»\n\nNo respondes. Muy cerca, una conversación se reanuda demasiado deprisa. El padre espera a que te alejes un poco antes de irse por su lado."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Az apa egy fenyegetést hagy hátra. A környező arcok úgy tesznek, mintha semmit sem hallottak volna.",
+        "after": "Még egy darabig néz, aztán épp csak annyira lép félre, hogy elférj mellette.\n\n„Megértettük egymást.”\n\nNem válaszolsz. A közelben feltűnően gyorsan folytatódik egy beszélgetés. Az apa megvárja, amíg néhány lépésnyire eltávolodsz, csak aztán indul el ő is."
+      }
+    },
+    "lower.context.cat.scene": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Sous un escalier effondré, un petit chat vous fixe sans bouger. Le poil lui manque par plaques, de vieilles cicatrices lui zèbrent la peau, et on lui compterait les côtes de loin. Malade, peut-être, et de ceux qui contaminent. Ou juste affamé.",
+        "after": "Un miaulement vous fait regarder sous un escalier effondré. Un petit chat s'y tient, tassé entre deux marches. Il entrouvre encore la gueule, mais cette fois aucun son ne sort.\n\nSon poil manque par plaques ; des cicatrices traversent la peau nue. Quand vous approchez, il recule d'une patte, puis renifle dans votre direction.\n\nVous ne savez pas ce qu'il a. Vous voyez seulement ses côtes et la façon dont il suit vos mains des yeux."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Under a collapsed stair, a small cat stares at you without moving. Its fur is gone in patches, old scars streak its skin, and you could count its ribs from across the alley. Sick, maybe, the catching kind. Or just starving.",
+        "after": "A mew makes you look beneath a collapsed staircase. A small cat is tucked between two steps. It opens its mouth again, but this time nothing comes out.\n\nIts fur is missing in patches, scars crossing the bare skin. As you approach, it takes one step back, then sniffs towards you.\n\nYou don't know what's wrong with it. You can see its ribs, and the way its eyes follow your hands."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Bajo una escalera derrumbada, un gato pequeño te mira fijamente sin moverse. Le falta el pelo a calvas, tiene la piel surcada de cicatrices viejas y se le cuentan las costillas desde lejos. Quizá esté enfermo, y de lo que se pega. O quizá solo tenga hambre.",
+        "after": "Un maullido te hace mirar debajo de una escalera derrumbada. Un gato pequeño se acurruca entre dos peldaños. Vuelve a abrir la boca, pero esta vez no sale ningún sonido.\n\nLe falta pelo a parches y tiene cicatrices sobre la piel desnuda. Cuando te acercas, retrocede un paso y luego olfatea hacia ti.\n\nNo sabes qué le pasa. Solo ves sus costillas y cómo sigue tus manos con la mirada."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Egy összedőlt lépcső alól egy kis macska mozdulatlanul bámul rád. A szőre foltokban hiányzik, régi hegek szabdalják a bőrét, a bordáit messziről meg lehetne számolni. Talán beteg, és ragályos is. Vagy csak éhezik.",
+        "after": "Nyávogást hallasz egy beomlott lépcső alól. Egy kis macska húzódik meg két fok között. Megint kinyitja a száját, de most nem jön ki hang.\n\nFoltokban hiányzik a szőre, a csupasz bőrén hegek húzódnak. Ahogy közelebb mész, egy lépést hátrál, aztán feléd szimatol.\n\nNem tudod, mi baja. Csak a bordáit látod, meg azt, ahogy a kezedet követi a tekintetével."
+      }
+    },
+    "lower.context.cat.result.left": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous laissez l’animal sous l’escalier. Il vous regarde partir sans un miaulement.",
+        "after": "Vous contournez les marches. Le chat sort la tête, puis pose une patte dans la ruelle. Il ne vous suit pas davantage.\n\nQuand vous jetez un dernier regard, il renifle quelque chose au pied de l'escalier."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You leave the animal under the stairs. It watches you go without a single mew.",
+        "after": "You walk around the steps. The cat pokes its head out, then puts one paw into the alley. It follows no further.\n\nWhen you glance back, it's sniffing at something beneath the staircase."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Dejas al animal bajo la escalera. Te mira marcharte sin un maullido.",
+        "after": "Rodeas los peldaños. El gato asoma la cabeza y después apoya una pata en el callejón. No te sigue más allá.\n\nCuando miras por última vez, está olfateando algo al pie de la escalera."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Az állatot a lépcső alatt hagyod. Egy nyávogás nélkül nézi, ahogy elmész.",
+        "after": "Kikerülöd a lépcsőfokokat. A macska kidugja a fejét, aztán egyik mancsával kilép a sikátorba. Tovább nem követ.\n\nAmikor utoljára visszanézel, valamit szaglászik a lépcső tövében."
+      }
+    },
+    "lower.context.cat.result.place": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Depuis un seuil, de l'autre côté de la ruelle, quelqu'un n'a rien perdu de la scène. {woman} attend que le chat ait fini, puis vous fait approcher. « T'as pris un risque, avec cette bête. Mais tu l'as nourri. » {place} : c'est l'adresse qu'elle vous souffle, avec le chemin pour y aller. On ne la donne pas volontiers aux nouveaux.",
+        "after": "Vous posez la nourriture et reculez. Le chat attend que votre main soit loin, attrape un morceau, puis le traîne sous les marches.\n\n« Il fait toujours ça », dit une voix en face.\n\n{woman} est assise sur son seuil. Elle regarde le chat ressortir pour prendre la suite.\n\n« Faut pas essayer de le caresser pendant qu'il mange. »\n\nElle vous fait signe de vous approcher.\n\n« {place}. Tu connais ? »\n\nElle vous explique par où passer et vous fait répéter le dernier tournant. « Non, à gauche après la porte. Sinon tu vas chercher longtemps. »"
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "From a doorstep across the alley, someone hasn't missed a thing. {woman} waits until the cat has finished, then calls you over. \"You took a chance with that thing. But you fed it.\" {place}: that's the address she gives you, under her breath, along with the way there. It isn't something newcomers usually get told.",
+        "after": "You set the food down and move back. The cat waits until your hand is clear, grabs a piece and drags it beneath the steps.\n\n\"Always does that,\" says a voice across the alley.\n\n{woman} is sitting on her doorstep. She watches the cat come back for more.\n\n\"Don't try stroking it while it's eating.\"\n\nShe waves you closer.\n\n\"{place}. Know it?\"\n\nShe tells you the way and has you repeat the last turn. \"No, left after the door. You'll be looking for ages otherwise.\""
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Desde un umbral, al otro lado del callejón, alguien no se ha perdido detalle. {woman} espera a que el gato termine y te llama. «Te has arriesgado con ese bicho. Pero le has dado de comer.» {place}: esa es la dirección que te susurra, con el camino para llegar. No es algo que se le cuente a cualquiera que acaba de llegar.",
+        "after": "Dejas la comida en el suelo y retrocedes. El gato espera a que retires la mano, coge un trozo y lo arrastra debajo de los peldaños.\n\n«Siempre hace eso», dice una voz al otro lado.\n\n{woman} está sentada en su puerta. Observa cómo el gato vuelve a salir por más.\n\n«No intentes acariciarlo mientras come.»\n\nTe hace una seña para que te acerques.\n\n«{place}. ¿Sabes cómo llegar?»\n\nTe explica cómo llegar y te hace repetir el último giro. «No, a la izquierda después de la puerta. Si no, te vas a pasar el día buscando.»"
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A sikátor túloldalán, egy küszöbön ülve, valakinek semmi sem kerülte el a figyelmét. {woman} megvárja, míg a macska végez, aztán magához hív. „Kockáztattál ezzel a döggel. De megetetted.” {place}: ezt a helyet súgja meg, és azt is, hogyan jutsz el oda. Az újonnan jötteknek ezt nem szokás elárulni.",
+        "after": "Leteszed az ételt, és hátrébb lépsz. A macska megvárja, míg elveszed a kezed, aztán felkap egy darabot, és behúzza a lépcső alá.\n\n„Mindig ezt csinálja” — szól át valaki.\n\n{woman} a szemközti küszöbön ül. Nézi, ahogy a macska kijön a következő falatért.\n\n„Evés közben ne próbáld megsimogatni.”\n\nKözelebb int.\n\n„{place}. Ismered?”\n\nElmagyarázza az utat, és elismételteti veled az utolsó kanyart. „Nem, az ajtó után balra. Különben sokáig keresheted.”"
+      }
+    },
+    "lower.context.cat.result.food": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "De l’autre côté de la ruelle, quelqu’un a tout regardé depuis son seuil. {woman} attend que le chat ait fini, puis vous fait signe d’approcher. « Et toi, tu manges quand ? » Elle vous met deux portions dans les mains. « Tiens. Avant que tu donnes tout à cette bête. »",
+        "after": "Le chat emporte le premier morceau sous les marches et revient presque aussitôt chercher le reste. Vous attendez qu'il ait fini.\n\n« Hé. Tu comptes manger quoi, toi ? »\n\n{woman} vous appelle depuis le seuil d'en face. Elle tient deux rations, serrées contre elle.\n\n« Tiens, prends. J'en avais mis de côté. »\n\nElle vous les tend et regarde le chat lécher la poussière là où vous aviez posé la nourriture.\n\n« Pas la peine de lui donner celles-là aussi. Il en redemandera encore. »"
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Across the alley, someone has been watching from a doorstep. {woman} waits until the cat has finished, then waves you over. \"And when do you eat?\" She presses two portions into your hands. \"Here. Before you give it all to that creature.\"",
+        "after": "The cat carries the first piece under the steps and comes back almost at once for the rest. You wait until it's finished.\n\n\"Hey. What are you going to eat?\"\n\n{woman} calls from the opposite doorstep. She has two food rations held against her chest.\n\n\"Here, take these. I put some aside.\"\n\nShe hands them over and watches the cat lick the dust where you laid the food.\n\n\"Don't give it those as well. It'll only ask for more.\""
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Al otro lado del callejón, alguien lo ha visto todo desde el umbral. {woman} espera a que el gato termine y te hace una seña para que te acerques. «¿Y tú cuándo comes?» Te pone dos porciones en las manos. «Toma. Antes de que se lo des todo a ese bicho.»",
+        "after": "El gato se lleva el primer trozo debajo de los peldaños y vuelve casi enseguida a por el resto. Esperas a que termine.\n\n«Oye. ¿Y tú qué vas a comer?»\n\n{woman} te llama desde la puerta de enfrente. Lleva dos raciones apretadas contra el pecho.\n\n«Toma. Había guardado unas cuantas.»\n\nTe las entrega y observa al gato lamer el polvo donde habías dejado la comida.\n\n«No le des estas también. Te va a seguir pidiendo.»"
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A sikátor túloldalán valaki végig figyelt a küszöbéről. {woman} megvárja, míg a macska végez, aztán magához int. „Te meg mikor eszel?” Két adagot nyom a kezedbe. „Tessék. Mielőtt mindent ennek a dögnek adsz.”",
+        "after": "A macska beviszi az első falatot a lépcső alá, aztán szinte rögtön visszajön a többiért. Megvárod, míg végez.\n\n„Hé. Te mit fogsz enni?”\n\n{woman} a szemközti küszöbről szólít. Két élelmiszeradagot szorít magához.\n\n„Tessék, vedd el. Félretettem valamennyit.”\n\nÁtnyújtja őket, aztán a macskát nézi, ahogy a port nyalogatja ott, ahová az ételt tetted.\n\n„Ezeket már ne add oda neki. Úgyis kérne még.”"
+      }
+    },
+    "lower.context.provocation.scene": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Un groupe appuyé contre des tôles rafistolées se tait quand vous passez. Puis un rire part, un autre suit, et les remarques montent juste assez pour que vous les entendiez. {leader} fait un demi-pas sur votre chemin pendant que {others} guettent votre réaction.",
+        "after": "Une conversation s'arrête à votre approche. Trois personnes occupent le bord de la ruelle, le dos contre des tôles réparées.\n\n« Regarde un peu cette démarche. »\n\nUn rire part. {leader} se décale d'un demi-pas pour vous obliger à contourner le groupe.\n\n« Hé, on te parle. T'as pas entendu ? »\n\nDerrière, {others} attendent votre réponse. L'espace qui reste suffit pour continuer à marcher."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "A group leaning against patched sheet metal goes quiet as you pass. Then one laugh starts, another follows, and the comments rise just enough for you to hear them. {leader} takes half a step into your path while {others} wait to see what you'll do.",
+        "after": "A conversation stops as you approach. Three people stand at the edge of the alley, leaning against repaired sheet metal.\n\n“Look at that walk.”\n\nSomeone laughs. {leader} takes half a step sideways, making you go around the group.\n\n“Hey. Talking to you. Didn't you hear?”\n\nBehind them, {others} wait for your answer. There is still enough room to keep walking."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Un grupo apoyado contra chapas remendadas se calla al verte pasar. Luego empieza una risa, la sigue otra, y los comentarios suben justo lo bastante para que los oigas. {leader} da medio paso hacia tu camino mientras {others} esperan tu reacción.",
+        "after": "Una conversación se corta al acercarte. Tres personas ocupan el borde del callejón, apoyadas contra unas chapas reparadas.\n\n«Mira qué forma de andar.»\n\nAlguien se ríe. {leader} da medio paso a un lado y te obliga a rodear al grupo.\n\n«Eh, te estamos hablando. ¿No has oído?»\n\nDetrás, {others} esperan tu respuesta. El espacio que queda basta para seguir andando."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Egy foltozott lemezfalnak támaszkodó csoport elhallgat, amikor elhaladsz. Aztán valaki felnevet, egy másik is, és a megjegyzések épp annyira hangosodnak fel, hogy halld őket. {leader} fél lépéssel az utadba áll, miközben {others} a reakciódat lesi.",
+        "after": "Egy beszélgetés félbeszakad, amikor közelebb érsz. Hárman állnak a sikátor szélén, a javított lemezfalnak támaszkodva.\n\n„Nézd már, hogy jár.”\n\nValaki felnevet. {leader} fél lépéssel arrébb mozdul, hogy meg kelljen kerülnöd a csoportot.\n\n„Hé, hozzád beszélünk. Nem hallottad?”\n\nMögötte {others} várják a válaszodat. Marad annyi hely, hogy továbbmehess."
+      }
+    },
+    "lower.context.provocation.challenge": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Votre réponse provoque exactement le rire qu'ils attendaient. {leader} quitte la tôle et lève les deux mains. « Bien. Alors on arrête de parler. Toi et moi. Aux poings. Ici. »",
+        "after": "« Qu'est-ce que tu viens de dire ? »\n\n{leader} quitte la tôle. Les deux autres se poussent sur les côtés, déjà attentifs.\n\n« Répète, pour voir. »\n\nVous ne baissez pas les yeux. Après une hésitation, les mains se ferment devant vous.\n\n« Toi et moi, alors. Aux poings. Les autres regardent. »"
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "Your answer gets the laugh they were waiting for. {leader} pushes away from the wall and raises both hands. \"Good. Then no talking. You and me. Fists. Right here.\"",
+        "after": "“What did you just say?”\n\n{leader} steps away from the sheet metal. The other two move to either side, already watching closely.\n\n“Say it again.”\n\nYou hold their gaze. After a moment's hesitation, hands close into fists in front of you.\n\n“You and me, then. Fists. The others watch.”"
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Tu respuesta provoca justo la risa que esperaban. {leader} se separa de la pared y levanta las manos. «Bien. Entonces dejamos de hablar. Tú y yo. A puños. Aquí.»",
+        "after": "«¿Qué acabas de decir?»\n\n{leader} se separa de la chapa. Las otras dos personas se echan a los lados, pendientes de lo que pase.\n\n«Repítelo, a ver.»\n\nNo bajas la mirada. Tras una vacilación, las manos que tienes delante se cierran en puños.\n\n«Tú y yo, entonces. A puños. El resto mira.»"
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A válaszod pontosan azt a nevetést váltja ki, amire vártak. {leader} ellöki magát a faltól, és felemeli mindkét kezét. „Jó. Akkor nincs több duma. Te meg én. Puszta kézzel. Itt.”",
+        "after": "„Mit mondtál?”\n\n{leader} ellép a lemezfaltól. A másik kettő kétoldalt helyezkedik el, már figyelnek.\n\n„Mondd még egyszer.”\n\nNem kapod el a tekinteted. Rövid habozás után ökölbe zárulnak előtted a kezek.\n\n„Akkor te meg én. Puszta kézzel. A többiek nézik.”"
+      }
+    },
+    "lower.context.provocation.result.ignore": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous continuez à marcher. Les insultes vous suivent encore quelques mètres, puis trouvent quelqu'un d'autre à ronger.",
+        "after": "Vous contournez le groupe sans vous arrêter.\n\n« Ah, d'accord. Ça répond même pas. »\n\nUn rire vous suit jusqu'au tournant. Personne ne vient derrière vous. Un peu plus loin, vous entendez leur conversation reprendre au même endroit."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You keep walking. The insults follow you for several metres, then find somebody else to feed on.",
+        "after": "You walk around the group without stopping.\n\n“Oh, right. Not even going to answer.”\n\nA laugh follows you to the corner. Nobody comes after you. A little farther on, you hear their conversation starting up again in the same place."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Sigues andando. Los insultos te siguen unos metros y luego encuentran a otra persona que morder.",
+        "after": "Rodeas al grupo sin detenerte.\n\n«Ah, vale. Ni se digna contestar.»\n\nUna risa te acompaña hasta la esquina. Nadie viene detrás de ti. Un poco más lejos oyes que vuelven a conversar en el mismo sitio."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Továbbmész. A sértések még néhány méteren át követnek, aztán más célpontot találnak.",
+        "after": "Megállás nélkül kerülöd meg őket.\n\n„Ja, értem. Válaszra se méltat.”\n\nA nevetés a sarokig kísér. Senki sem jön utánad. Kicsit távolabbról hallod, ahogy ugyanott újra beszélgetni kezdenek."
+      }
+    },
+    "lower.context.provocation.result.refuse": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous avez répondu, mais vous ne leur donnez pas la bagarre qu'ils voulaient. Le groupe rit plus fort. Personne ne vous suit.",
+        "after": "« J'ai dit ce que j'avais à dire. Je vais pas me battre pour ça. »\n\nLe groupe accueille votre refus en riant.\n\n« Fallait y penser avant ! »\n\nVous vous éloignez. On vous crie encore quelque chose, mais personne ne quitte la tôle pour vous suivre."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You answered, but you do not give them the fight they wanted. The group laughs louder. Nobody follows you.",
+        "after": "“I've said what I had to say. I'm not fighting over it.”\n\nThe group laughs at your refusal.\n\n“Should've thought of that before!”\n\nYou walk away. They call something else after you, but nobody leaves the wall to follow."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Has respondido, pero no les das la pelea que querían. El grupo se ríe más fuerte. Nadie te sigue.",
+        "after": "«Ya he dicho lo que tenía que decir. No voy a pelearme por esto.»\n\nEl grupo recibe tu negativa entre risas.\n\n«¡Haberlo pensado antes!»\n\nTe alejas. Te gritan algo más, pero nadie se separa de la chapa para seguirte."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Visszaszóltál, de a bunyót nem adod meg nekik. A csoport hangosabban nevet. Senki sem követ.",
+        "after": "„Elmondtam, amit akartam. Ezért nem fogok verekedni.”\n\nA visszautasítást nevetés fogadja.\n\n„Erre előbb kellett volna gondolni!”\n\nElindulsz. Még kiáltanak valamit utánad, de senki sem mozdul el a lemezfaltól, hogy kövessen."
+      }
+    },
+    "lower.context.provocation.result.win": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "Vous mettez {name} au sol. Les autres cessent de rire. Pendant quelques secondes, les Bas Quartiers trouvent soudain autre chose à regarder.",
+        "after": "{name} perd l'équilibre et tombe. Vous reculez d'un pas, les mains encore levées.\n\n« Bon. C'est bon. »\n\nUne des deux personnes qui riaient s'approche pour aider votre adversaire à se relever ; l'autre vous surveille sans rien dire. Vous reprenez votre souffle en attendant de voir si le combat est vraiment terminé."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "You put {name} down. The others stop laughing. For a few seconds the lower district is very interested in something else.",
+        "after": "{name} loses balance and goes down. You take a step back, hands still up.\n\n“All right. That's enough.”\n\nOne of the two who were laughing moves in to help your opponent up; the other watches you without speaking. You catch your breath and wait to see whether the fight is really over."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "Derribas a {name}. Los demás dejan de reír. Durante unos segundos, el Distrito Bajo encuentra otra cosa que mirar.",
+        "after": "{name} pierde el equilibrio y cae. Retrocedes un paso, con las manos todavía en alto.\n\n«Vale. Ya está.»\n\nUna de las dos personas que se reían se acerca a ayudar a tu rival a levantarse; la otra te vigila en silencio. Recuperas el aliento y esperas a ver si la pelea ha terminado de verdad."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "Földre viszed {name} alakját. A többiek elhallgatnak. Néhány másodpercig az Alsó Negyed hirtelen máshová néz.",
+        "after": "{name} elveszíti az egyensúlyát és elesik. Hátralépsz egyet, a kezedet még mindig magad előtt tartva.\n\n„Jó. Elég.”\n\nAz előbb nevető kettő közül az egyik odalép, hogy felsegítse az ellenfeledet; a másik szótlanul figyel. Kifújod magad, és várod, tényleg vége van-e a verekedésnek."
+      }
+    },
+    "lower.context.provocation.result.mercy": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "{name} recule et vous laissez le combat s'arrêter là. Le groupe garde la bouche fermée pendant que vous partez.",
+        "after": "{name} recule, les bras ramenés devant le visage. Vous pourriez encore frapper.\n\n« Ça suffit ? »\n\nUn signe de tête vous répond. Vous baissez les mains. Les deux autres se rapprochent sans chercher à relancer la bagarre ; vous leur laissez de la place."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "{name} gives ground and you let the fight end there. The group keeps its mouth shut while you leave.",
+        "after": "{name} backs away, arms drawn up in front of their face. You could still hit them.\n\n“Enough?”\n\nA nod answers you. You lower your hands. The other two come closer without trying to restart the fight; you give them room."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "{name} retrocede y dejas que termine ahí. El grupo guarda silencio mientras te marchas.",
+        "after": "{name} retrocede con los brazos delante de la cara. Todavía podrías golpear.\n\n«¿Basta?»\n\nUn gesto de cabeza te responde. Bajas las manos. Las otras dos personas se acercan sin intentar reanudar la pelea; les dejas espacio."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "{name} hátrál, te pedig hagyod, hogy itt legyen vége. A csoport csendben marad, amíg távozol.",
+        "after": "{name} hátrál, karját az arca elé húzva. Még üthetnél.\n\n„Elég?”\n\nEgy bólintás a válasz. Leengeded a kezed. A másik kettő közelebb jön, de nem próbálják újrakezdeni a verekedést; helyet hagysz nekik."
+      }
+    },
+    "lower.context.provocation.result.loss": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "{name} vous met au sol devant les autres. Leurs rires arrivent avant la douleur.",
+        "after": "{name} vous fait tomber. Vous cherchez un appui, mais votre main glisse dans la poussière.\n\n« Alors ? T'as fini ? »\n\nLes deux autres rient. Vous attendez qu'on recule avant de vous remettre debout, lentement. Personne ne vous aide."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "{name} puts you down in front of the others. Their laughter follows before the pain does.",
+        "after": "{name} knocks you down. You reach for something to brace against, but your hand slips in the dust.\n\n“Well? Finished?”\n\nThe other two laugh. You wait for them to back off before slowly getting to your feet. Nobody helps you."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "{name} te derriba delante de los demás. Sus risas llegan antes que el dolor.",
+        "after": "{name} te derriba. Buscas dónde apoyarte, pero la mano resbala en el polvo.\n\n«¿Qué? ¿Has terminado?»\n\nLas otras dos personas se ríen. Esperas a que retrocedan antes de ponerte en pie, despacio. Nadie te ayuda."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "{name} a többiek szeme láttára visz földre. A nevetés hamarabb ér oda, mint a fájdalom.",
+        "after": "{name} a földre üt. Támaszt keresel, de a tenyered megcsúszik a porban.\n\n„Na? Befejezted?”\n\nA másik kettő nevet. Megvárod, amíg hátrébb lépnek, aztán lassan feltápászkodsz. Senki sem segít."
+      }
+    },
+    "lower.context.provocation.result.draw": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "La bagarre devient trop confuse pour finir proprement. Les autres tirent {name} en arrière pendant que vous retrouvez vos appuis.",
+        "after": "Vous restez aux prises sans réussir à placer un coup décisif. Une épaule heurte la tôle ; le fracas couvre les cris.\n\n« Arrêtez, vous allez tout défoncer ! »\n\nLes autres se mettent entre vous. {name} reprend appui contre le mur. Vous retrouvez votre équilibre à quelques pas, le souffle court, sans chercher à repartir à l'assaut."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "The brawl becomes too tangled to finish cleanly. The others drag {name} back while you recover your footing.",
+        "after": "You grapple without either of you landing a decisive blow. A shoulder hits the sheet metal; the crash drowns out the shouting.\n\n“Stop! You're going to knock it all down!”\n\nThe others get between you. {name} braces against the wall. A few steps away, you recover your balance, breathing hard, and make no move to charge in again."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "La pelea se enreda demasiado para acabar limpiamente. Los otros apartan a {name} mientras recuperas el equilibrio.",
+        "after": "Os agarráis sin que nadie consiga dar un golpe decisivo. Un hombro choca contra la chapa; el estruendo tapa los gritos.\n\n«¡Parad, que lo vais a destrozar todo!»\n\nLas otras dos personas se interponen. {name} se apoya en la pared. A unos pasos recuperas el equilibrio, sin aliento y sin intentar lanzarte otra vez al ataque."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "A bunyó túl zavarossá válik ahhoz, hogy tisztán érjen véget. A többiek visszahúzzák {name} alakját, amíg újra talpra állsz.",
+        "after": "Egymásba kapaszkodtok, de egyikőtök sem tud döntő ütést bevinni. Egy váll a lemeznek csapódik; a csattanás elnyomja a kiáltásokat.\n\n„Hagyjátok abba, mindent szétvertek!”\n\nA többiek közétek állnak. {name} a falnak támaszkodik. Néhány lépésnyire visszanyered az egyensúlyodat, kapkodod a levegőt, és nem indulsz újra támadásba."
+      }
+    },
+    "lower.context.provocation.result.overkill": {
+      "fr": {
+        "file": "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+        "before": "{name} avait déjà cédé. Vous continuez à frapper. Les rires meurent d'un coup. Quand vous vous redressez, plus personne ne vous regarde en face.",
+        "after": "{name} a cessé de riposter. Vous frappez encore.\n\n« Hé ! Ça suffit ! »\n\nOn vous saisit par le bras. Vous vous dégagez, puis vous arrêtez enfin. Une des deux personnes s'accroupit près de votre adversaire ; l'autre reste entre vous.\n\n« Qu'est-ce qui te prend ? »\n\nVous reculez. Plus personne ne rit."
+      },
+      "en": {
+        "file": "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+        "before": "{name} had already given up. You keep hitting. The laughter dies all at once. When you straighten up, nobody will look you in the eye.",
+        "after": "{name} has stopped fighting back. You keep hitting.\n\n“Hey! That's enough!”\n\nSomeone grabs your arm. You pull free, then finally stop. One of the two crouches beside your opponent; the other stays between you.\n\n“What's wrong with you?”\n\nYou step back. Nobody is laughing now."
+      },
+      "es": {
+        "file": "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+        "before": "{name} ya se había rendido. Sigues golpeando. Las risas se apagan de golpe. Cuando te incorporas, nadie se atreve a mirarte a la cara.",
+        "after": "{name} ha dejado de responder a los golpes. Tú sigues.\n\n«¡Eh! ¡Ya basta!»\n\nTe agarran del brazo. Te sueltas y al fin paras. Una de las otras dos personas se agacha junto a tu rival; la otra se queda en medio.\n\n«¿Qué te pasa?»\n\nRetrocedes. Ya nadie se ríe."
+      },
+      "hu": {
+        "file": "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+        "before": "{name} már feladta. Te tovább ütöd. A nevetés egy csapásra elhal. Amikor felegyenesedsz, senki sem néz a szemedbe.",
+        "after": "{name} már nem üt vissza. Te tovább ütöd.\n\n„Hé! Elég!”\n\nValaki megragadja a karodat. Kirántod, aztán végre abbahagyod. A másik kettő közül az egyik az ellenfeled mellé guggol; a másik köztetek marad.\n\n„Mi ütött beléd?”\n\nHátralépsz. Már senki sem nevet."
+      }
+    }
+  },
+  "editorial_notes": [
+    "37 clés : 28 pour lower_extortion (19 scènes/conclusions et 9 retours courts), 9 pour lower_street_provocation ; 148 textes localisés FR/EN/ES/HU.",
+    "Sources lues : toutes les branches des fonctions du racket et de la provocation dans javascript/81-lower-district/50-lower-district-events.js ; quatre fichiers de traduction 00/01/02/03-lower-district-texts ; cadrage v142 et dossiers éditoriaux v149/150. Aucun de ces identifiants n'est repris dans les lots v149/150.",
+    "Le casting du racket est adulte mais peut être mixte. L'ancien français imposait trois hommes dans le succès exceptionnel d'intimidation ; toutes les versions rédigées ici évitent ce présupposé.",
+    "Le racket est répétable et n'est pas réservé aux nouveaux : l'ouverture ne qualifie plus systématiquement le joueur de nouvelle tête. Pas de promesse de protection ni d'exemption permanente.",
+    "Les échecs d'intimidation et de persuasion reviennent aux choix sans blessure immédiate : les textes gardent la confrontation ouverte. Les blessures restent dans les huit branches de combat. Les trois variantes .loss décrivent exactement une perte et conservent {item}.",
+    "L'issue intime est déjà marquée coerced:true dans le moteur, réservée aux adultes éligibles et augmente le stress. Le texte reste elliptique, non graphique, sans transformer la contrainte en scène romantique ni inventer d'autres effets.",
+    "La provocation peut conduire ensuite à une invitation au club de combat. Les conclusions win/mercy/overkill n'imposent donc pas que le joueur ait déjà quitté les lieux. Overkill ne déclare ni décès ni mutilation.",
+    "Les noms sont injectés sans genre garanti. Les phrases hongroises évitent les suffixes accolés aux variables et l'ancien calque « {name} alakját ». Les variables de chaque clé et langue sont conservées à l'identique.",
+    "16 clés de prose pour les jetons trouvés, quatre pour le chat, un feedback rectifié sans supposer de propriétaire connu.",
+    "Les dix résultats sociaux de l'argent conservent les jetons, conformément au moteur ; seule la restitution les retire.",
+    "Aucune mort, infection, enquête ni rencontre future ajoutée. Le chat reste sans statut de compagnon.",
+    "Les noms aléatoires restent sans genre imposé ; la femme de la scène du chat est bien sélectionnée parmi les femmes de 55 ans et plus.",
+    "Les deux récompenses du chat restent exclusives : découverte d'un lieu ou deux rations. Aucun horaire ni coût supplémentaire raconté.",
+    "Sept clés de prose couvrent entièrement les deux types : une scène d'agression, deux résultats immédiats, deux ouvertures parentales, deux résultats parentaux. Les quatre feedbacks courts, les titres et les libellés d'action restent inchangés.",
+    "Le père est nécessairement masculin : castChildAssault exige parentOfChild(victim, 'male'). Les enfants ont 7 à 17 ans et un genre variable ; aucun fils/fille, accord ou diminutif ne leur impose un sexe ou un âge plus précis.",
+    "Intervenir disperse les agresseurs sans jet de compétence, combat ou récompense matérielle. Les textes n'ajoutent aucun de ces mécanismes, ni soin ou blessure persistante.",
+    "La suite parentale est programmée après deux à quatre jours et ne s'ouvre que si le parent et l'enfant sont vivants. Le texte ne promet pas une apparition à une date précise.",
+    "La gratitude marque une forte amélioration des relations, une amitié et un minimum de réputation dans le quartier ; le récit la matérialise par une offre d'aide et une conversation publique immédiate. Il n'annonce aucun don ni service automatiquement fourni.",
+    "La branche hostile dégrade les relations et consigne une menace. La menace est verbale, sans combat supplémentaire ni punition de l'enfant inventée.",
+    "Correction de cohérence : le père explique lui-même son lien avec l'enfant, au lieu que le joueur le reconnaisse d'après son visage. La conclusion reconnaissante ne saute plus au soir alors que le moteur n'avance pas le temps.",
+    "Les clés de ce lot n'apparaissent dans aucun des relevés AVANT_APRES de v0.2.149 ou v0.2.150. Les variables de substitution sont préservées pour chaque langue."
+  ]
+}

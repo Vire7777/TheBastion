@@ -1,0 +1,17 @@
+.bastion-weather-status {
+    margin: 0.55em 0 0;
+    padding: 0.32em 0.65em;
+    border-left: 2px solid rgba(182, 167, 131, 0.5);
+    color: #c7c0ac;
+    font-size: 0.9em;
+    letter-spacing: 0.015em;
+}
+.bastion-weather-status[data-weather="ash"] { color: #d7bda5; }
+.bastion-weather-status[data-weather="rain"] { color: #a4bbcb; }
+.bastion-map-header .bastion-weather-status {
+    display: inline-block;
+    margin: 0.4rem 0;
+    background: rgba(21, 22, 22, 0.76);
+    border: 1px solid rgba(185, 177, 157, 0.3);
+    border-radius: 0.25rem;
+}

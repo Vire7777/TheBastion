@@ -1,0 +1,495 @@
+{
+  "sequence": 1,
+  "id": "arc_ignifere_forge_followup",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "arc.ignifereFollowup.lead",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.opening.lead",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.search_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.refused",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.cool_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.cool_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.traps_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.traps_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.seal_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.seal_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.smoke_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.smoke_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.bait_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.bait_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.worker_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.worker_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.ignifereFollowup.result.reported",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 16,
+  "localized_changes": 64,
+  "notes": "17 blocs narratifs relus. L'ouverture initiale est conservée dans les quatre langues : scène, blessure et voix du contremaître déjà concrètes. Les 16 autres blocs sont repris, notamment les conclusions générales et les calques hongrois. Les six méthodes, leurs issues, les blessures du joueur ou du travailleur, et la clôture du fil restent identiques. Titres et choix conservés.",
+  "entries": {
+    "arc.ignifereFollowup.opening.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Les attaques dessinent un motif autour d'un mur très chaud. Derrière une plaque déformée s'ouvre un passage étroit vers d'anciens conduits de service, couvert de griffures et de traces minuscules. Un ouvrier recule d'un pas. « Avec cette chaleur, ces saletés vont plus vite que ta main. »",
+        "after": "Toutes les attaques vous ramènent au même mur. Il est brûlant. Vous écartez une plaque gondolée : derrière, un conduit étroit porte de petites griffures jusque dans l'obscurité. L'ouvrier à côté de vous retire sa main. « Doucement. Avec cette chaleur, ces saletés vont plus vite que toi. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "The attacks trace a pattern around one very hot wall. Behind a warped plate, a narrow gap opens into old service ducts, scored with scratches and tiny tracks. A worker takes a step back. \"In this heat, those things move faster than your hand.\"",
+        "after": "Every attack leads you back to the same wall. It is burning hot. You ease a warped plate aside: behind it, tiny scratches run along a narrow duct and disappear into the dark. The worker beside you draws his hand back. \"Easy. In this heat, those things are quicker than you.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Los ataques dibujan un patrón alrededor de una pared muy caliente. Tras una placa deformada se abre un paso estrecho hacia antiguos conductos de servicio, lleno de arañazos y huellas diminutas. Un trabajador da un paso atrás. «Con este calor, esos bichos son más rápidos que tu mano.»",
+        "after": "Todos los ataques os llevan a la misma pared. Quema. Apartas una placa combada: detrás hay un conducto estrecho con pequeños arañazos que se pierden en la oscuridad. El trabajador que tienes al lado retira la mano. «Despacio. Con este calor, esos bichos son más rápidos que tú.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "A támadások egy nagyon forró fal körül rajzolnak mintát. Egy deformálódott lemez mögött keskeny nyílás vezet régi szervizjáratokba, tele karcolásokkal és apró nyomokkal. Egy munkás hátrébb lép. „Ebben a melegben ezek a dögök gyorsabbak a kezednél.”",
+        "after": "Mindegyik támadás ugyanahhoz a falhoz vezet vissza. Szinte éget. Félrehúzol egy vetemedett lemezt: mögötte keskeny járat nyílik, apró karmolások vezetnek a sötétbe. A melletted álló munkás visszakapja a kezét. „Óvatosan. Ebben a melegben ezek a dögök gyorsabbak nálad.”"
+      }
+    },
+    "arc.ignifereFollowup.result.search_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous perdez du temps sur de mauvais indices. Avant que la recherche donne une piste, un nouveau cri traverse la Forge. L'ouverture reste cachée et les ouvriers savent maintenant que la première attaque n'était pas un accident isolé.",
+        "after": "La trace s'arrête. Vous revenez sur vos pas, cherchez encore, puis un cri vous fait relever la tête. À l'autre bout de l'atelier, les ouvriers se pressent autour de quelqu'un. Le contremaître vous regarde. Vous n'avez toujours aucun passage à lui montrer."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You spend time on the wrong signs. Before the search produces a route, another scream cuts through the Forge. The opening remains hidden and the workers now know the first attack was not an isolated accident.",
+        "after": "The trail ends. You retrace your steps and search again, until a scream makes you look up. At the far end of the workshop, workers are crowding around someone. The foreman looks at you. You still have no way in to show him."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Pierdes tiempo con las señales equivocadas. Antes de encontrar una ruta, otro grito atraviesa la Forja. La abertura sigue oculta y los trabajadores ya saben que el primer ataque no fue un accidente aislado.",
+        "after": "El rastro se acaba. Vuelves sobre tus pasos y sigues buscando, hasta que un grito te hace levantar la cabeza. Al otro extremo del taller, varios trabajadores se apiñan alrededor de alguien. El capataz te mira. Sigues sin poder enseñarle por dónde entran."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Rossz nyomokra pazarlod az időt. Mielőtt útvonalat találnál, újabb sikoly hasít a műhelybe. A nyílás rejtve marad, és a munkások már tudják, hogy az első támadás nem elszigetelt baleset volt.",
+        "after": "Itt véget ér a nyom. Visszamész, tovább keresel, aztán egy sikolyra felkapod a fejed. A műhely túlsó végén munkások gyűlnek valaki köré. A művezető rád néz. Még mindig nem tudod megmutatni neki, hol jutnak be."
+      }
+    },
+    "arc.ignifereFollowup.result.refused": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous refusez de faire de l'infestation de la Forge votre problème. Les ouvriers retournent à leur poste avec des outils plus longs, des bottes plus lourdes et aucune réponse sur l'endroit d'où viendra la prochaine morsure.",
+        "after": "« Non. Excuse-moi. » Le contremaître attend une seconde, puis se détourne. Un ouvrier échange sa pince contre une plus longue. Un autre vérifie le haut de ses bottes avant de retourner au four."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You refuse to make the Forge's infestation your problem. The workers return to their stations with longer tools, heavier boots and no answer about where the next bite will come from.",
+        "after": "\"No. Sorry.\" The foreman waits a moment, then turns away. One worker trades his tongs for a longer pair. Another checks the tops of his boots before going back to the furnace."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Te niegas a convertir la infestacion de la Forja en tu problema. Los trabajadores regresan a sus puestos con herramientas más largas, botas más pesadas y ninguna respuesta sobre de dónde vendrá la siguiente mordedura.",
+        "after": "«No. Lo siento.» El capataz espera un momento y se vuelve. Un trabajador cambia sus tenazas por otras más largas. Otro se revisa la caña de las botas antes de regresar al horno."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Nem vállalod magadra a kovácsműhely fertőzését. A munkások hosszabb szerszámokkal, nehezebb csizmával térnek vissza a helyükre, és továbbra sem tudják, honnan jön a következő harapás.",
+        "after": "„Nem. Sajnálom.” A művezető vár egy pillanatot, aztán elfordul. Az egyik munkás hosszabb fogóra cseréli a szerszámát. Egy másik megigazítja a csizmája szárát, mielőtt visszamegy a kemencéhez."
+      }
+    },
+    "arc.ignifereFollowup.result.cool_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "On coupe la zone chaude et on la laisse refroidir avant que quiconque approche. Ça change tout : les Ignifères qui jaillissent mordent toujours, mais l'œil arrive enfin à les suivre. Les ouvriers les tuent ou les piègent, puis condamnent le passage.",
+        "after": "On arrête les machines de ce côté et on attend. Quand les Ignifères sortent enfin, vous arrivez à suivre leurs mouvements. « Là ! Sous la pince ! » Cette fois, les outils les rattrapent. Les derniers sont pris au piège ; vous pouvez approcher et fermer le passage."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "The hot section is shut down and left to cool before anyone goes near. It changes everything: the Ignifères that burst out still bite, but the eye can finally follow them. The workers kill or trap them, then seal the passage.",
+        "after": "The machines on this side are stopped, and everyone waits. When the Ignifères finally emerge, you can follow their movements. \"There! Under the tongs!\" This time the tools catch them. The last few are trapped; you can get close enough to seal the passage."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Se apaga la zona caliente y se deja enfriar antes de que nadie se acerque. Eso lo cambia todo: los Igníferos que salen siguen mordiendo, pero por fin se los puede seguir con la vista. Los trabajadores los matan o los atrapan y luego sellan el paso.",
+        "after": "Se paran las máquinas de este lado y toca esperar. Cuando por fin salen los Igníferos, puedes seguir sus movimientos. «¡Ahí! ¡Debajo de las tenazas!» Esta vez, las herramientas los alcanzan. Los últimos caen en las trampas; ya podéis acercaros y cerrar el paso."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "A forró szakaszt leállítják, és hagyják kihűlni, mielőtt bárki közel menne. Ez mindent megváltoztat: a kirontó Ignifère-k még mindig harapnak, de végre követni lehet őket a szemmel. A munkások megölik vagy csapdába ejtik őket, aztán lezárják a járatot.",
+        "after": "Ezen az oldalon leállítják a gépeket, aztán vártok. Mire az Ignifère-k előbújnak, már követni tudod a mozgásukat. „Ott! A fogó alatt!” Ezúttal elérik őket a szerszámok. Az utolsók csapdába esnek; végre oda lehet menni és lezárni a járatot."
+      }
+    },
+    "arc.ignifereFollowup.result.cool_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Le refroidissement traîne, et les vibrations font sortir les bêtes trop tôt. L'une d'elles traverse la pierre comme un trait et vous entaille avant que la chaleur ait assez baissé.",
+        "after": "Vous attendez que le mur refroidisse. Une vibration court dans la tôle, puis quelque chose file entre vos pieds. Vous reculez trop tard : la morsure vous arrache un cri. La pierre est encore brûlante sous votre main."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "The cooling drags on, and the disturbance draws the creatures out too early. One flashes across the stone and cuts you before the heat has dropped enough.",
+        "after": "You wait for the wall to cool. The metal shivers, then something darts between your feet. You step back too late: the bite makes you cry out. The stone is still burning hot beneath your hand."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "El enfriamiento se alarga y las vibraciones hacen salir a los bichos antes de tiempo. Uno cruza la piedra como una flecha y te corta antes de que el calor baje lo suficiente.",
+        "after": "Esperas a que se enfríe la pared. La chapa vibra y algo cruza entre tus pies. Retrocedes demasiado tarde: la mordedura te arranca un grito. La piedra sigue quemando bajo tu mano."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "A lehűtés elhúzódik, a rezgések pedig túl korán előcsalogatják a dögöket. Az egyik nyílként suhan át a kövön, és megvág, mielőtt a hőség eléggé csökkenne.",
+        "after": "Várod, hogy lehűljön a fal. Megremeg a lemez, aztán valami átsuhan a lábad között. Későn lépsz hátra: felkiáltasz a harapástól. A kő még mindig égeti a tenyeredet."
+      }
+    },
+    "arc.ignifereFollowup.result.traps_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Plutôt que de courir après leur vitesse, vous bâtissez le piège autour d'elle. Le premier Ignifère déclenche la ligne, les autres prennent le même chemin chaud, et l'ouverture est nettoyée sans que personne approche une main de leurs mâchoires.",
+        "after": "Vous placez les pièges sur la bande de pierre chaude et faites reculer tout le monde. Un premier claquement, puis deux autres presque ensemble. Les bêtes suivent toutes le même trajet. On les retire avec de longues pinces. Personne n'a eu à y mettre les mains."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Instead of chasing their speed, you build the trap around it. The first Ignifère trips the line, the others take the same warm route, and the opening is cleared without anyone getting a hand near their jaws.",
+        "after": "You set the traps along the strip of warm stone and move everyone back. One snap, then two more almost together. The creatures all follow the same route. Long tongs lift them out. Nobody has had to put a hand in there."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "En vez de perseguir su velocidad, construyes la trampa a su alrededor. El primer Ignífero activa la línea, los demás siguen la misma ruta caliente y la abertura queda limpia sin que nadie acerque una mano a sus mandíbulas.",
+        "after": "Colocas las trampas sobre la franja de piedra caliente y haces retroceder a todo el mundo. Un chasquido, luego dos casi a la vez. Los bichos siguen todos el mismo recorrido. Los retiran con tenazas largas. Nadie ha tenido que meter la mano."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Ahelyett, hogy versenyre kelnél a gyorsaságukkal, köré építed a csapdát. Az első Ignifère beindítja, a többi ugyanazon a meleg úton követi, és a nyílás megtisztul anélkül, hogy bárki a pofájuk közelébe dugná a kezét.",
+        "after": "A meleg kősávra rakod a csapdákat, aztán mindenkit hátrébb küldesz. Egy csattanás, majd még kettő, szinte egyszerre. A dögök mind ugyanarra mennek. Hosszú fogókkal emelik ki őket. Senkinek sem kellett közéjük nyúlnia."
+      }
+    },
+    "arc.ignifereFollowup.result.traps_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Le premier piège claque sur la pierre vide. La meute change de direction plus vite que prévu et la Forge devient un mélange de pieds, de queues et de morsures tranchantes. Vous quittez la tentative en saignant.",
+        "after": "Le piège claque à vide. « Derrière ! » Vous vous retournez, mais une queue disparaît déjà sous l'établi et une autre bête vous mord. Tout le monde lève les pieds, crie, frappe trop tard. Vous vous repliez en serrant votre plaie."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "The first trap snaps on empty stone. The pack changes direction faster than expected and the Forge becomes a blur of feet, tails and cutting bites. You leave the attempt bleeding.",
+        "after": "The trap snaps shut on nothing. \"Behind you!\" You turn, but a tail is already vanishing under the bench and another creature bites you. People lift their feet, shout, strike too late. You retreat with a hand clamped over the wound."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "La primera trampa se cierra sobre piedra vacía. La manada cambia de dirección más rápido de lo previsto y la Forja se vuelve un borrón de pies, colas y mordeduras cortantes. Sales del intento sangrando.",
+        "after": "La trampa se cierra en vacío. «¡Detrás!» Te vuelves, pero una cola ya desaparece bajo el banco y otro bicho te muerde. Todo el mundo levanta los pies, grita, golpea tarde. Te retiras apretando la herida."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Az első csapda üres kövön csattan. A falka gyorsabban vált irányt, mint vártad, és a műhely lábak, farkak és metsző harapások kavargásává válik. Vérezve hagyod abba.",
+        "after": "A csapda üresen csattan össze. „Mögötted!” Megfordulsz, de egy farok már el is tűnik a munkapad alatt, egy másik dög pedig beléd harap. Mindenki felkapkodja a lábát, kiabál, elkésik az ütéssel. A sebedre szorítod a kezed, és hátrálsz."
+      }
+    },
+    "arc.ignifereFollowup.result.seal_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous condamnez le passage par son bord extérieur, sans laisser aux bêtes le moindre chemin vers l'atelier. La plaque est renforcée, les fentes bouchées. Entre la chaleur de la Forge et le nid, il y a enfin quelque chose.",
+        "after": "Vous travaillez depuis le bord, sans passer devant le trou. On cale la plaque pendant que vous bouchez les fentes. « Celle du bas aussi. » Un dernier morceau, un coup de marteau. Vous vérifiez les bords à la lumière : cette fois, plus rien ne passe."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You seal the passage from its outer edge, leaving the creatures no route into the workshop. The plate is braced, the cracks packed. Between the Forge's heat and the nest, there is finally something.",
+        "after": "You work from the side, keeping clear of the hole. Someone braces the plate while you pack the cracks. \"The bottom one too.\" One last piece, one hammer blow. You check the edges in the light: nothing is getting through now."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Sellas el paso desde el borde exterior, sin dejar a los bichos ningún camino hacia el taller. La placa queda reforzada, las grietas tapadas. Entre el calor de la Forja y el nido, por fin hay algo.",
+        "after": "Trabajas desde un lado, sin ponerte delante del agujero. Sujetan la placa mientras tapas las grietas. «La de abajo también.» Un último trozo, un golpe de martillo. Revisas los bordes a la luz: esta vez no pasa nada."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "A járatot a külső széle felől zárod le, így a dögöknek semmi útjuk nem marad a műhely felé. A lemezt megtámasztják, a réseket betömik. A kovácsműhely melege és a fészek között végre van valami.",
+        "after": "Oldalról dolgozol, nem állsz a lyuk elé. Megtámasztják a lemezt, amíg betömöd a réseket. „Az alsót is.” Még egy darab, egy kalapácsütés. Fénynél végignézed a széleket: itt már semmi sem jut át."
+      }
+    },
+    "arc.ignifereFollowup.result.seal_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "La plaque est posée trop vite. Le bruit révèle l'erreur : au moins un Ignifère était déjà dans la Forge. Il vous atteint pendant que tout le monde se félicite encore d'avoir fermé l'ouverture.",
+        "after": "La plaque tient. Quelqu'un laisse tomber son marteau avec un soupir de soulagement. Puis vous entendez gratter, de votre côté du mur. Un Ignifère était déjà sorti. Il vous mord avant que vous ayez le temps de lever le pied."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "The plate goes on too quickly. The noise reveals the mistake: at least one Ignifère was already inside the Forge. It hits you while everyone is still celebrating the sealed opening.",
+        "after": "The plate holds. Someone drops their hammer with a sigh of relief. Then you hear scratching, on your side of the wall. An Ignifère was already out. It bites before you can lift your foot."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "La placa se coloca demasiado deprisa. El ruido revela el error: al menos un Ignífero ya estaba dentro de la Forja. Te alcanza mientras todos aún celebran haber cerrado la abertura.",
+        "after": "La placa aguanta. Alguien deja caer el martillo con un suspiro de alivio. Entonces oyes arañazos, de este lado de la pared. Un Ignífero ya había salido. Te muerde antes de que puedas levantar el pie."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Túl gyorsan kerül fel a lemez. A zaj elárulja a hibát: legalább egy Ignifère már bent volt. Akkor ér el, amikor mindenki még a lezárást ünnepli.",
+        "after": "A lemez tart. Valaki megkönnyebbülten leteszi a kalapácsát. Aztán kaparászást hallasz, a fal innenső oldalán. Egy Ignifère már korábban kijutott. Beléd harap, mielőtt felemelhetnéd a lábad."
+      }
+    },
+    "arc.ignifereFollowup.result.smoke_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "La fumée envahit les anciens conduits et les Ignifères jaillissent dans un passage froid préparé à l'avance. Loin de la chaleur des fours, leurs réactions ralentissent assez pour que les ouvriers terminent le travail.",
+        "after": "La fumée disparaît dans le conduit. Vous attendez, outils levés, au bout du passage refroidi. Les Ignifères jaillissent, ralentissent sur les dalles, cherchent à revenir vers la chaleur. « Maintenant ! » Les ouvriers frappent avant qu'ils fassent demi-tour."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Smoke rolls into the old service stone and the Ignifères burst out into a prepared cold lane. Away from the furnace heat their reactions slow enough for the workers to finish the job.",
+        "after": "Smoke disappears into the duct. You wait, tools raised, at the end of the cooled passage. The Ignifères burst out, slow on the slabs, and try to get back to the heat. \"Now!\" The workers strike before they can turn."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "El humo entra en los viejos pasos y los Igníferos salen hacia un corredor frío preparado. Lejos del calor de los hornos sus reacciones bajan lo suficiente para que los trabajadores terminen el trabajo.",
+        "after": "El humo desaparece por el conducto. Esperáis con las herramientas en alto al final del pasillo enfriado. Los Igníferos salen disparados, se frenan sobre las losas y buscan volver al calor. «¡Ahora!» Los trabajadores golpean antes de que puedan darse la vuelta."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "A füst beömlik a régi járatokba, az Ignifère-k pedig egy előre lehutott folyosóra rohannak ki. A kemencék melege nélkül reakciójuk eléggé lassul ahhoz, hogy a munkások végezzenek velük.",
+        "after": "A füst eltűnik a járatban. Felemelt szerszámokkal vártok a lehűtött szakasz végén. Az Ignifère-k kirontanak, lelassulnak a kövön, majd visszaindulnának a meleg felé. „Most!” A munkások lecsapnak, mielőtt a dögök megfordulhatnának."
+      }
+    },
+    "arc.ignifereFollowup.result.smoke_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "La fumée les fait sortir, mais pas là où vous l'aviez prévu. Plusieurs traversent en même temps l'atelier brûlant. L'un d'eux vous atteint avant que les ouvriers puissent contenir la ruée.",
+        "after": "Vous surveillez le passage froid. Le premier cri vient de derrière vous. La fumée a poussé les bêtes vers une autre sortie, en plein atelier. Les ouvriers tournent leurs outils ; l'une vous atteint avant qu'ils puissent lui barrer le chemin."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "The smoke drives them out, but not where you expected. Several shoot through the hot workshop at once. One reaches you before the workers can turn the rush.",
+        "after": "You watch the cooled passage. The first shout comes from behind you. The smoke has driven the creatures out through another gap, straight into the workshop. The workers swing their tools around; one creature reaches you before they can block its path."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "El humo los hace salir, pero no por donde esperabas. Varios atraviesan a la vez el taller caliente. Uno te alcanza antes de que los trabajadores puedan contener la estampida.",
+        "after": "Vigilas el pasillo frío. El primer grito viene de detrás. El humo ha empujado a los bichos hacia otra salida, en pleno taller. Los trabajadores giran las herramientas; uno de los animales te alcanza antes de que puedan cortarle el paso."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "A füst kihajtja őket, de nem arra, amerre vártad. Többen egyszerre rohannak at a forró műhelyen. Egyikük elér, mielőtt a munkások megállítják a rohamot.",
+        "after": "A lehűtött járatot figyeled. Az első kiáltás mögüled jön. A füst egy másik résen hajtotta ki a dögöket, egyenesen a műhelybe. A munkások odafordulnak a szerszámaikkal, de az egyik állat beléd mar, mielőtt elzárhatnák az útját."
+      }
+    },
+    "arc.ignifereFollowup.result.bait_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "L'appât marche presque trop bien, mais la ligne d'abattage est prête. Les Ignifères foncent sur le mouvement chaud et tombent sur les barres et les pelles qui les attendaient. L'ouverture est nettoyée au corps à corps, sans une seule morsure.",
+        "after": "L'appât bouge à peine que le premier Ignifère est dessus. Vous tirez, les autres suivent, et les pelles s'abattent. « Encore un ! » Une barre le bloque contre la pierre. On attend un moment devant le trou. Plus rien. Chacun vérifie ses jambes : pas de morsure."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "The bait works almost too well, but the killing line is ready. The Ignifères rush the warm movement and run straight into the bars and shovels waiting for them. The opening is cleared at close quarters without a single bite.",
+        "after": "The bait barely moves before the first Ignifère is on it. You pull, the others follow, and the shovels come down. \"One more!\" A bar pins it against the stone. Everyone waits by the hole for a while. Nothing else. People check their legs: no bites."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "El cebo funciona casi demasiado bien, pero la línea de ataque está lista. Los Igníferos se lanzan hacia el movimiento caliente y se topan con las barras y palas que los esperaban. La abertura queda limpia cuerpo a cuerpo, sin una sola mordedura.",
+        "after": "El cebo apenas se mueve y el primer Ignífero ya lo ha alcanzado. Tiras, los demás lo siguen y las palas caen. «¡Uno más!» Una barra lo inmoviliza contra la piedra. Esperáis un rato frente al agujero. Nada más. Cada cual se revisa las piernas: ni una mordedura."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "A csali szinte túl jól működik, de a támadási vonal készen áll. Az Ignifère-k a meleg mozgásra rohannak, és egyenesen a rájuk váró rudakba és lapátokba futnak. A nyílást közelharcban tisztítják meg, egyetlen harapás nélkül.",
+        "after": "Alig mozdul a csali, már rajta is az első Ignifère. Meghúzod, a többi követi, és lecsapnak a lapátok. „Még egy!” Egy vasrúd a kőhöz szorítja. Vártok egy darabig a lyuk előtt. Nem jön több. Mindenki megnézi a lábát: senkit sem haraptak meg."
+      }
+    },
+    "arc.ignifereFollowup.result.bait_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Le premier lézard ignore le trajet prévu. Les autres le suivent. Ce qui devait être une embuscade devient une attaque de meute dans la partie la plus chaude de la Forge, et une morsure vous ouvre avant que vous puissiez reculer.",
+        "after": "Le premier lézard tourne trop tôt. Les autres le suivent entre le four et vous, loin des pelles qui les attendaient. Vous lâchez l'appât. Une morsure vous coupe le souffle avant que vous ayez réussi à reculer."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "The first lizard ignores the planned route. The rest follow it. What was supposed to be an ambush becomes a pack attack in the hottest part of the Forge, and one bite opens you before you can retreat.",
+        "after": "The first lizard turns too soon. The others follow it between you and the furnace, clear of the waiting shovels. You drop the bait. A bite takes your breath away before you can get back."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "El primer lagarto ignora la ruta prevista. Los demás lo siguen. Lo que debía ser una emboscada se convierte en un ataque de manada en la parte más caliente de la Forja, y una mordedura te abre antes de poder retroceder.",
+        "after": "El primer lagarto gira antes de tiempo. Los demás lo siguen entre el horno y tú, lejos de las palas que los esperaban. Sueltas el cebo. Una mordedura te deja sin aliento antes de que logres retroceder."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Az első gyík figyelmen kívül hagyja a tervezett utat. A többi követi. A csapda helyett falka támad a műhely legforróbb részén, és egy harapás felhasít, mielőtt hátraléphetnél.",
+        "after": "Az első gyík túl korán fordul. A többi is a kemence és közéd rohan, messze az előkészített lapátoktól. Elejted a csalit. Egy harapástól elakad a lélegzeted, mielőtt hátrálhatnál."
+      }
+    },
+    "arc.ignifereFollowup.result.worker_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous convainquez {worker} de prendre la place exposée pendant que les autres attendent, outils en main. Le plan marche et les Ignifères finissent dans le piège. {worker} ne dit rien, mais regarde longtemps l'endroit où vous vous teniez, à l'abri.",
+        "after": "« Juste devant. On attend derrière. » Vous insistez jusqu'à ce que {worker} accepte. Les Ignifères sortent et tombent dans le piège. Quand tout est fini, {worker} regarde l'endroit où vous étiez, bien à l'écart. Vous commencez à parler ; un geste vous arrête."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You talk {worker} into taking the exposed spot while the others wait, tools in hand. The plan works and the Ignifères end up in the trap. {worker} says nothing, but looks for a long time at the spot where you stood, out of harm's way.",
+        "after": "\"Just up front. We'll be right behind.\" You keep at it until {worker} agrees. The Ignifères come out and fall into the trap. Once it is over, {worker} looks at the spot where you stood, well out of the way. You start to speak; a raised hand stops you."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Convences a {worker} para ocupar el puesto expuesto mientras los demás esperan con las herramientas en la mano. El plan funciona y los Igníferos acaban en la trampa. {worker} no dice nada, pero mira largo rato el sitio donde tú estabas, a cubierto.",
+        "after": "«Ahí delante, nada más. Esperamos detrás.» Insistes hasta que {worker} acepta. Los Igníferos salen y caen en la trampa. Cuando todo termina, {worker} mira el sitio donde estabas, bien lejos. Empiezas a hablar; un gesto te frena."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Ráveszed {worker} arra, hogy ő álljon a veszélyes helyre, miközben a többiek szerszámmal a kézben várnak. A terv működik, az Ignifère-k csapdába kerülnek. {worker} nem szól semmit, csak hosszan nézi a helyet, ahol te biztonságban álltál.",
+        "after": "„Csak oda előre. Mi mögötted várunk.” Addig győzködöd a társadat, míg {worker} bele nem egyezik. Az Ignifère-k előjönnek, és csapdába esnek. Amikor vége, {worker} a helyet nézi, ahol te álltál, jó messze mindentől. Megszólalnál, de egy kézmozdulattal leint."
+      }
+    },
+    "arc.ignifereFollowup.result.worker_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{worker} avance parce que vous l'avez demandé. La meute frappe avant que le piège se referme. {worker} se relève en sang et ne vous regarde pas. La Forge s'en remettra ; vous deux, peut-être pas.",
+        "after": "À votre signe, {worker} avance. Les bêtes sortent avant que le piège soit prêt. Vous entendez un cri, le bruit d'un corps sur la pierre. Quand {worker} se relève, le sang traverse déjà le vêtement. Vous tendez la main. « Me touche pas. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{worker} goes forward because you asked. The pack strikes before the trap closes. {worker} gets up bleeding and won't look at you. The Forge will recover; the two of you might not.",
+        "after": "At your signal, {worker} moves forward. The creatures come out before the trap is ready. A cry, then a body hitting stone. When {worker} gets up, blood is already soaking through the clothing. You reach out. \"Don't touch me.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{worker} avanza porque tú se lo pediste. La manada ataca antes de que se cierre la trampa. {worker} se levanta sangrando y no te mira. La Forja se recuperará; lo vuestro, quizá no.",
+        "after": "A tu señal, {worker} avanza. Los bichos salen antes de que la trampa esté lista. Oyes un grito y un cuerpo que golpea la piedra. Cuando {worker} se levanta, la sangre ya empapa la ropa. Extiendes la mano. «No me toques.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{worker} azért megy előre, mert te kérted. A falka lecsap, mielőtt a csapda bezárulna. {worker} véresen tápászkodik fel, és rád se néz. A kovácsműhely kiheveri; kettőtök viszonya talán nem.",
+        "after": "A jelzésedre {worker} előrelép. A dögök kitörnek, mielőtt a csapda elkészülne. Egy kiáltás, aztán egy test csapódik a kőre. Mire {worker} feltápászkodik, a ruha már átázott a vértől. Felé nyúlsz. „Ne érj hozzám.”"
+      }
+    },
+    "arc.ignifereFollowup.result.reported": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous marquez l'ouverture à la craie, prévenez le contremaître et vous retirez. « Bon. On s'en charge. » Comment ? Ce ne sera plus à vous d'en décider.",
+        "after": "Vous entourez le trou à la craie et faites venir le contremaître. Il se penche, s'arrête à bonne distance. « Bon. Au moins, on sait où. » Vous lui laissez la place."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You chalk a mark by the opening, warn the foreman and step back. \"Right. We'll handle it.\" How, exactly, is no longer your call.",
+        "after": "You draw a chalk circle around the hole and fetch the foreman. He leans forward, keeping his distance. \"Right. At least we know where.\" You leave him to it."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Marcas la abertura con tiza, avisas al capataz y te apartas. «Bueno. Nos encargamos.» Cómo, ya no te toca decidirlo a ti.",
+        "after": "Rodeas el agujero con tiza y llamas al capataz. Se inclina, sin acercarse demasiado. «Bueno. Al menos sabemos dónde.» Le dejas sitio."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Krétával megjelölöd a nyílást, szólsz a művezetőnek, és félreállsz. „Jó. Elintézzük.” Hogy hogyan, azt már nem te döntöd el.",
+        "after": "Krétával körberajzolod a lyukat, és odahívod a művezetőt. Előrehajol, de nem megy túl közel. „Jó. Legalább tudjuk, hol.” Átadod neki a helyed."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "Le joueur a un genre variable ; désolé dans sa réplique impose le masculin.",
+      "entries": {
+        "arc.ignifereFollowup.result.refused": {
+          "fr": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "« Non, désolé. » Le contremaître attend une seconde, puis se détourne. Un ouvrier échange sa pince contre une plus longue. Un autre vérifie le haut de ses bottes avant de retourner au four.",
+            "after": "« Non. Excuse-moi. » Le contremaître attend une seconde, puis se détourne. Un ouvrier échange sa pince contre une plus longue. Un autre vérifie le haut de ses bottes avant de retourner au four."
+          },
+          "en": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "\"No. Sorry.\" The foreman waits a moment, then turns away. One worker trades his tongs for a longer pair. Another checks the tops of his boots before going back to the furnace.",
+            "after": "\"No. Sorry.\" The foreman waits a moment, then turns away. One worker trades his tongs for a longer pair. Another checks the tops of his boots before going back to the furnace."
+          },
+          "es": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "«No. Lo siento.» El capataz espera un momento y se vuelve. Un trabajador cambia sus tenazas por otras más largas. Otro se revisa la caña de las botas antes de regresar al horno.",
+            "after": "«No. Lo siento.» El capataz espera un momento y se vuelve. Un trabajador cambia sus tenazas por otras más largas. Otro se revisa la caña de las botas antes de regresar al horno."
+          },
+          "hu": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "„Nem. Sajnálom.” A művezető vár egy pillanatot, aztán elfordul. Az egyik munkás hosszabb fogóra cseréli a szerszámát. Egy másik megigazítja a csizmája szárát, mielőtt visszamegy a kemencéhez.",
+            "after": "„Nem. Sajnálom.” A művezető vár egy pillanatot, aztán elfordul. Az egyik munkás hosszabb fogóra cseréli a szerszámát. Egy másik megigazítja a csizmája szárát, mielőtt visszamegy a kemencéhez."
+          }
+        }
+      }
+    }
+  ]
+}

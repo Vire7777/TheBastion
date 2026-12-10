@@ -1,0 +1,654 @@
+{
+  "version": "0.2.167",
+  "base": "0.2.166",
+  "translations": {
+    "fr": {
+      "long.priceSilence.lead": {
+        "before": "« Une chute. » {patient} répète cela tandis que vous examinez une profonde coupure au ventre, à l'Infirmerie. Vous parlez de signalement. Une main cherche discrètement quatre jetons. « Vous pouvez laisser ça vague ? »",
+        "after": "À l'Infirmerie, {patient} maintient un linge sur une entaille profonde au ventre. Vous essayez de l'écarter pour voir la plaie.\n\n— Je suis tombé... enfin, c'est une chute, souffle-t-on aussitôt.\n— Sur quoi ?\n— Le bord d'une caisse. Je sais plus.\n\nVous annoncez qu'il faudra inscrire la blessure dans le registre. La personne fouille sa manche de la main libre et laisse quatre jetons dans le creux du drap.\n\n— Vous pourriez juste écrire « chute » ?\n\nVous regardez les jetons, puis le visage qui attend votre réponse.\n\n— Je vous demande pas de me soigner mieux, reprend-on. Juste de pas poser de questions devant tout le monde."
+      },
+      "long.priceSilence.truth.lead": {
+        "before": "« C'est {lender}. » {patient} parle si bas que vous devez vous pencher. « J'avais besoin de cet argent pour des soins. Pas pour moi. J'ai pas pu rembourser à temps. » Un regard vers l'entaille. « C'est comme ça qu'on me fait payer. Et si vous faites un signalement... la prochaine fois, où j'irai chercher l'argent ? »",
+        "after": "Quand vous insistez, {patient} finit par lâcher le drap pour vous retenir le poignet. La main est froide.\n\n— C'est {lender}. Je lui ai emprunté pour des soins. Pas les miens. Je devais rembourser avant-hier.\n— Et l'entaille ?\n— J'ai dit que je paierais. On m'a demandé avec quoi.\n\nLa main vous lâche. Le regard revient vers la porte, puis vous.\n\n— Je sais que vous allez me dire qu'il faut le dénoncer. Peut-être. Mais la prochaine fois que quelqu'un tombe malade, je vais demander de l'argent à qui ? À vous ?\n\nLa question n'a rien d'une provocation. On vous laisse enfin nettoyer la plaie."
+      },
+      "long.priceSilence.result.silenceKept": {
+        "before": "Vous notez « accident » sans plus de détails et ne posez plus de questions. {patient} range les jetons qui vous étaient destinés. « Merci. »",
+        "after": "Vous inscrivez « chute » et laissez les circonstances sans détail. {patient} regarde les quatre jetons restés sur le drap.\n\n— Vous les voulez pas ?\n— Non.\n— Ah.\n\nOn les remet péniblement dans une manche. Vous terminez le pansement. Au moment de partir, la personne se retourne.\n\n— Merci pour la blessure, dit-on d'abord. Et... oui, pour le reste aussi.\n\nLe rapport ne dira pas d'où vient l'entaille."
+      },
+      "long.priceSilence.result.bribeTaken": {
+        "before": "Vous prenez les {amount} jetons et inscrivez « chute » sur le rapport. {patient} attend de voir la suite. « Rien d'autre ? » Vous secouez la tête et repliez la feuille.",
+        "after": "Vous ramassez les {amount} jetons et inscrivez « chute » sur le rapport. {patient} suit votre main, sans chercher à la retenir.\n\n— C'est tout ?\n— Pour le registre, oui.\n\nUn petit rire nerveux échappe au patient, aussitôt coupé par la douleur.\n\n— Je sais même pas pourquoi j'ai demandé. Je voulais juste être sûr que vous aviez compris.\n\nVous repliez la feuille. Les jetons sont à vous ; l'origine de la blessure reste tue."
+      },
+      "long.priceSilence.result.patientClosed": {
+        "before": "« J'ai glissé. C'est tout. » {patient} répète la même phrase jusqu'au dernier point de suture, les yeux au plafond.",
+        "after": "— Je suis tombé, répète {patient}.\n— Vous avez déjà dit ça.\n— Alors pourquoi vous me reposez la question ?\n\nLa mâchoire se serre au moment où vous approchez l'aiguille. Après quelques points, le patient demande s'il est possible d'avoir de l'eau. Vous allez en chercher. Quand vous revenez, l'histoire n'a pas changé.\n\n— Une chute. Vous pouvez écrire ça maintenant ?"
+      },
+      "long.priceSilence.result.lenderReported": {
+        "before": "Votre signalement mène jusqu'à {lender}. Les gardes l'écartent pour environ {days} jours. Quand {patient} apprend la nouvelle, la question vient aussitôt : « Et quand ça sera fini ? »",
+        "after": "Votre signalement remonte jusqu'à {lender}. Les gardes mettent le prêteur à l'écart pour environ {days} jours.\n\nQuand {patient} l'apprend, le pansement est déjà changé. La première réaction n'est pas un remerciement.\n\n— Ils l'ont pris ?\n— Oui.\n— Pour combien de temps ?\n\nVous répondez. La personne compte les jours sur ses doigts, s'arrête avant la fin.\n\n— Et après ?\n\nVous n'avez pas de réponse qui lui convienne. Le prêt, lui, n'a pas disparu."
+      },
+      "long.priceSilence.result.truthKept": {
+        "before": "Vous connaissez maintenant le nom, mais vous ne le notez pas. {patient} demande encore : « Ça reste ici ? » Vous confirmez que vous n'en parlerez pas.",
+        "after": "Vous laissez le nom du prêteur hors du rapport. {patient} suit la pointe de votre crayon jusqu'au bout de la ligne.\n\n— Vous allez quand même écrire la blessure ?\n— Oui. Pas le nom.\n— D'accord.\n\nUn silence, puis la question revient sous une autre forme :\n\n— Et si quelqu'un d'autre vous demande ?\n\nVous répétez votre décision. La personne ne sourit pas, mais cesse enfin de surveiller le registre."
+      },
+      "long.priceSilence.result.leveraged": {
+        "before": "Vous annoncez votre prix. {lender} compte les {amount} jetons un à un, sans vous quitter des yeux. « Et après ça, tu oublies mon nom. » Vous prenez l'argent.",
+        "after": "Vous retrouvez {lender} et demandez {amount} jetons pour ne pas faire circuler ce que vous savez.\n\n— Six ? Pour ça ?\n— Vous avez bien entendu.\n\nLe prêteur sort les jetons et les compte deux fois. Au troisième, une pièce roule sous un banc ; il faut se baisser pour la reprendre.\n\n— Voilà. Il n'y a personne à qui vous rendrez service en reparlant de moi.\n\nVous prenez l'argent. Le prêteur range sa bourse avec une application exagérée. L'entaille du patient, elle, ne change pas."
+      },
+      "long.priceSilence.result.leverageFailed": {
+        "before": "{lender} écoute jusqu'au prix, puis sourit. « Tu sais ce que je fais aux gens qui me doivent de l'argent, et tu viens m'en demander ? » Pas un jeton ne change de main. Le sourire, lui, reste.",
+        "after": "Vous dites votre prix à {lender}. Le prêteur vous laisse terminer, puis pose tranquillement ce qu'il tenait sur la table.\n\n— Tu connais mon nom, et tu crois que ça te donne droit à ma bourse ?\n\nVous insistez. La personne regarde vers la porte.\n\n— Je vais te laisser sortir sans que ça devienne une scène. Profites-en.\n\nVous repartez sans un jeton. Ce qui vous inquiète, ce n'est pas tant la menace que le calme avec lequel elle a été dite."
+      },
+      "long.priceSilence.result.lost": {
+        "before": "Le brancard part avant que l'affaire soit réglée, et la vérité avec.",
+        "after": "Quand vous revenez près du lit, le brancard est parti. Il reste un linge taché, une feuille à moitié remplie et personne pour reprendre l'histoire au début. Vous posez une question au poste. On vous répond qu'il y a d'autres patients à voir."
+      },
+      "long.wrongDoor.lead": {
+        "before": "Dans un couloir des Bas Quartiers, {owner} vous interpelle devant une porte close. « {tenant} me doit le loyer de cette chambre. Ça fait des jours que je vois plus personne. » On vous tend un outil. « Tu m'aides à ouvrir ? Si c'est abandonné, je récupère ce qu'il y a. »",
+        "after": "Dans un couloir des Bas Quartiers, {owner} gratte du pouce la peinture écaillée d'une porte. Un outil dépasse de sa poche.\n\n— {tenant} me doit le loyer. Ça fait plusieurs jours que j'attends, et je ne peux pas louer la pièce à un fantôme.\n— Vous savez où cette personne est partie ?\n— Si je le savais, j'irais demander mes jetons là-bas.\n\nOn vous tend l'outil, manche en avant.\n\n— Donne-moi un coup de main. On regarde, c'est tout. Si la chambre est vide, on pourra au moins récupérer quelque chose.\n\nUne voisine entrouvre sa porte, reconnaît l'outil et la referme aussitôt. Le propriétaire attend, la main toujours tendue."
+      },
+      "long.wrongDoor.search.failure": {
+        "before": "Vous posez des questions de porte en porte. Personne n'a vu {tenant} depuis des jours, et personne ne sait dire pour combien de temps. Quand vous revenez, {owner} attend toujours, l'outil à la main.",
+        "after": "Vous frappez aux portes. Une personne dit n'avoir rien entendu ; une autre vous demande si vous venez pour les loyers. Personne ne peut vous dire où se trouve {tenant} ni quand il faudra attendre un retour.\n\nDevant la chambre, {owner} fait tourner l'outil entre ses doigts.\n\n— Alors ?\n— Personne ne sait.\n— Ça, je pouvais te le dire sans faire tout le couloir.\n\nVous n'avez obtenu aucune preuve que la chambre soit abandonnée."
+      },
+      "long.wrongDoor.search.success": {
+        "before": "Une voisine vous dit que {tenant} a trouvé du travail à la journée ailleurs dans le Bastion et doit rentrer d'ici quelques jours. Quand vous l'expliquez devant la porte, on vous répond : « Alors ? On ouvre, oui ou non ? »",
+        "after": "Une voisine vous arrête avant que vous repartiez.\n\n— {tenant} travaille à la journée, de l'autre côté du Bastion. Il fallait s'absenter quelques jours. On m'a demandé de surveiller la porte, pas de payer le loyer.\n\nQuand vous transmettez l'information, la main qui tenait l'outil ne bouge pas.\n\n— Donc ça revient, oui. Et moi, je fais quoi de ce qui manque ?\n\nLa voisine a parlé d'un retour prochain. Cela ne semble pas suffire à régler la dispute."
+      },
+      "long.wrongDoor.cache.lead": {
+        "before": "Aucun corps. Dans la chambre, des rations, de l'eau et des médicaments sont rangés ensemble. Près des jetons, une liste de noms écrite à la main. Il y a de quoi partager ; peut-être la réserve de plusieurs personnes. {owner} a déjà parlé de tout reprendre.",
+        "after": "La serrure cède. La chambre n'est pas vide : dans un coin, des rations, des fioles d'eau et quelques médicaments sont rangés sous une couverture. À côté des jetons, une feuille porte plusieurs noms et de petits chiffres.\n\n— Ah, quand même, souffle {owner} en avançant la main.\n\nVous soulevez la feuille. Un même nom revient à plusieurs lignes, avec des sommes différentes. Ce n'est pas un butin laissé à l'abandon ; plusieurs personnes semblent avoir mis quelque chose de côté.\n\n— Je vois surtout de quoi couvrir le loyer, répond le propriétaire avant même que vous ayez posé la question."
+      },
+      "long.wrongDoor.cache.alone": {
+        "before": "Vous avez passé la porte sans compagnie. Pendant quelques instants, vous pouvez regarder sans qu'on vous voie depuis le couloir.",
+        "after": "Vous êtes entré sans personne derrière vous. Le couloir continue de bruire de voix ; ici, on entend seulement une goutte tomber dans une bassine. Vous avez le temps de regarder la liste et les paquets avant que quelqu'un vienne demander ce que vous faites."
+      },
+      "long.wrongDoor.result.owner": {
+        "before": "{owner} rassemble les paquets et les jetons. « Ça couvrira une partie du loyer. » La liste de noms reste sur le sol, pendant que les réserves quittent la chambre.",
+        "after": "Vous laissez {owner} rassembler les paquets. Le propriétaire les compte avec soin, comme on compte des pièces qu'on ne s'attendait plus à revoir.\n\n— Une partie du loyer, au moins.\n— Et les noms sur la feuille ?\n— Je rendrai des comptes à celui qui me les demandera.\n\nLa feuille reste au sol. Vous entendez encore le froissement des sacs dans l'escalier. Rien n'a été rendu aux personnes qui ont constitué la réserve."
+      },
+      "long.wrongDoor.result.protected": {
+        "before": "Vous replacez les paquets hors de vue et refermez. À {owner}, vous ne lâchez qu'une phrase : « Il n'y a rien à récupérer là-dedans. » La réserve reste dans la chambre.",
+        "after": "Vous remettez les paquets sous leur couverture et refermez la porte. {owner} tend le cou pour voir derrière vous.\n\n— Il y avait quoi ?\n— Rien que vous puissiez prendre.\n— Ça, c'est pas une réponse.\n\nVous gardez l'outil un instant de plus, jusqu'à ce que la main qui le réclame cesse de pousser. La réserve reste en place. Le loyer, lui, reste en litige."
+      },
+      "long.wrongDoor.result.confiscated": {
+        "before": "La réserve part vers les stocks officiels. On joint la liste de noms au rapport. Vous jetez un dernier regard à la chambre : les places qu'occupaient les paquets sont vides.",
+        "after": "Les gardes viennent faire l'inventaire. Ils inscrivent les rations et les médicaments sur une feuille neuve, puis prennent la vieille liste de noms.\n\n— Vous allez prévenir ces gens ? demande quelqu'un dans le couloir.\n— Ce sera noté.\n— J'ai pas demandé si ce serait noté.\n\nLa réserve part dans les stocks officiels. La chambre paraît plus grande, maintenant que le coin est vide."
+      },
+      "long.wrongDoor.result.skimmed": {
+        "before": "Les {amount} jetons disparaissent dans votre poche. Vous essayez de glisser une ration parmi vos affaires, puis remettez le reste de la réserve en place.",
+        "after": "Vous glissez {amount} jetons dans votre poche et prenez une ration. Un paquet mal refermé laisse échapper quelques miettes ; vous les ramassez du bout des doigts avant de remettre la couverture.\n\nUne voix passe dans le couloir. Vous restez immobile jusqu'à ce qu'elle s'éloigne.\n\nLe reste de la réserve est toujours là. À ceux qui feront les comptes, il manquera de quoi poser au moins une question."
+      },
+      "long.wrongDoor.result.guards": {
+        "before": "Les gardes ouvrent la chambre et traitent la réserve comme un stock non enregistré. La caisse disparaît dans les mains officielles avant même que {tenant} sache que sa porte a été ouverte.",
+        "after": "Vous faites venir les gardes plutôt que d'ouvrir vous-même. Ils prennent le contrôle de la porte, puis de la réserve non enregistrée à l'intérieur.\n\n— Mais qui a décidé que c'était abandonné ? lance une voisine.\n— Circulez.\n\nLes paquets rejoignent les stocks officiels. {tenant} n'est pas là pour expliquer la liste de noms, et personne ne promet de l'attendre."
+      },
+      "long.wrongDoor.result.paymentRefused": {
+        "before": "{owner} retire sa main. « Te payer pour ouvrir ma propre porte ? Non. » L'offre s'arrête là ; la chambre reste fermée.",
+        "after": "— Trois jetons pour le coup de main, proposez-vous.\n\n{owner} regarde l'outil, puis vous.\n\n— Trois ? Pour forcer la porte que je loue moi-même ? À ce tarif-là, je vais finir par devoir le loyer à mes propres voisins.\n\nL'outil retourne dans une poche. Vous n'êtes pas payé et la porte reste fermée."
+      },
+      "long.wrongDoor.result.searchStopped": {
+        "before": "Vous revenez sans avoir appris où est {tenant}. « Alors ? » {owner} attend, l'outil à la main. Vous faites non de la tête et vous éloignez sans ouvrir.",
+        "after": "Vous revenez sans nouvelles de {tenant}. {owner} est toujours devant la porte, avec cet outil qui semble lui peser de plus en plus dans la main.\n\n— Alors, on y va ?\n— Non. Je n'ai aucune preuve que la chambre soit abandonnée.\n— On verra si tu es aussi patient quand on te devra de l'argent.\n\nVous partez sans toucher à la serrure."
+      },
+      "long.wrongDoor.result.leftClosed": {
+        "before": "Vous laissez la porte fermée : d'après la voisine, {tenant} doit revenir. Derrière vous, on proteste : « Et le loyer ? Je l'attends aussi ! » Vous vous éloignez sans toucher à la serrure.",
+        "after": "Vous rapportez que {tenant} doit revenir dans quelques jours et vous refusez d'ouvrir.\n\n— Et moi, je dois vivre en attendant ? répond le propriétaire.\n\nLa voisine qui vous a renseigné passe la tête par sa porte.\n\n— Moi aussi j'attends qu'on me paie. Je vais pas pour autant entrer chez vous.\n\nLa porte reste fermée. Personne ne semble satisfait, mais la serrure est intacte."
+      },
+      "long.wrongDoor.result.caughtAlone": {
+        "before": "{owner} vous attrape par l'épaule au moment où vous tentiez de passer devant. « [[player|Pressé|Pressée]] de voir ce qu'il y a dedans ? » Vous devez vous écarter. La main reste sur l'outil ; la porte, fermée.",
+        "after": "Vous essayez de vous glisser devant la porte sans témoin. {owner} vous surprend la main près de la serrure.\n\n— Dis donc, on peut savoir ce que tu allais faire ?\n— Vérifier quelque chose.\n— Sans moi ? Dans une chambre dont je viens de te parler ?\n\nLe propriétaire reprend l'outil et vous force à reculer. La porte reste close ; vous n'avez pas réussi à entrer seul."
+      },
+      "long.wrongDoor.result.refused": {
+        "before": "Vous refusez de toucher à cette porte. {owner} hausse les épaules : d'autres bras feront l'affaire, ou les gardes. Pour l'instant, elle reste fermée.",
+        "after": "Vous refusez de toucher à la porte. {owner} vous regarde comme si vous aviez refusé de porter une caisse.\n\n— C'est pas toi qui cours après ce loyer, après tout.\n\nL'outil disparaît dans la poche.\n\n— Je demanderai à quelqu'un d'autre. Ou aux gardes.\n\nVous poursuivez votre chemin. Pour le moment, la serrure n'a pas bougé."
+      },
+      "long.wrongDoor.result.gone": {
+        "before": "On ne vous demande plus de forcer cette porte. Vous poursuivez votre chemin.",
+        "after": "La discussion n'a plus lieu. Vous passez devant cette porte sans qu'on vous tende un outil ni qu'on vous demande de prendre parti. Elle ne vous apprend rien de plus."
+      },
+      "long.wrongDoorAfter.lead.ownerTookCache": {
+        "before": "{tenant} revient : la chambre ouverte, la réserve commune envolée. {owner} jure que c'étaient des biens abandonnés et ne rendra rien. Et tout le couloir a déjà raconté à {tenant} que vous étiez là quand la porte a cédé.",
+        "after": "Quand {tenant} rentre enfin, la porte ferme mal. Il manque les paquets, les fioles et l'argent de plusieurs personnes. {owner} apparaît dans le couloir avant qu'on ait fini d'expliquer.\n\n— J'ai repris ce qu'on me devait. Tu étais parti.\n— Parti travailler, pas mort.\n— Tu pouvais laisser le loyer.\n\n{tenant} se baisse pour ramasser la liste des dépôts, froissée près du lit. Un coin ne veut pas se remettre à plat.\n\n— Sur cette feuille, il y a des gens qui ont donné leurs médicaments. Tu vas leur expliquer comment tu t'es payé avec ça ?\n\nLe propriétaire ne répond plus. Puis le locataire vous aperçoit.\n\n— Et toi ? On m'a dit que tu étais là. Qu'est-ce qui s'est passé ?"
+      },
+      "long.wrongDoorAfter.lead.cacheConfiscated": {
+        "before": "{tenant} est de retour : la chambre ouverte, la réserve confisquée. Derrière, plusieurs des gens inscrits sur la liste demandent ce que les autorités vont en faire. « Pourquoi t'as filé ça aux autorités ? C'était à nous. »",
+        "after": "Une feuille officielle est collée de travers sur la porte. {tenant} essaie de la décoller sans la déchirer. Dans le couloir, deux personnes dont les noms figurent sur la liste attendent déjà.\n\n— Ils ont tout pris ? Même les médicaments ?\n— Ils disent que c'était pas déclaré, répond une voisine.\n— Évidemment que ça l'était pas. On s'est mis à plusieurs parce qu'on n'avait rien chacun de notre côté.\n\nLa feuille se déchire quand on tire dessus. Personne ne rit. Le locataire se tourne vers vous :\n\n— Tu étais là quand ils sont venus ? Dis-moi ce qu'ils ont emporté."
+      },
+      "long.wrongDoorAfter.lead.playerSkimmed": {
+        "before": "{tenant} recompte les jetons, puis recommence. « Il en manque. Tu étais là quand la porte a été ouverte. Qui a touché à la réserve ? »",
+        "after": "{tenant} aligne les jetons sur la table. Une première fois, puis une seconde, en écartant ceux qui viennent d'être comptés.\n\n— Non. J'en ai pas mis aussi peu.\n\nLa couverture a été remise sur les paquets, mais une ration manque aussi. Un voisin avance une hypothèse, se fait couper net.\n\n— J'accuse personne. Je demande qui est entré.\n\nOn vous regarde. Le locataire vous demande de raconter l'ouverture de la porte, et attend votre réponse sans toucher aux jetons."
+      },
+      "long.wrongDoorAfter.lead.cacheProtected": {
+        "before": "{tenant} revient et trouve la réserve intacte, toujours cachée. Les voisins ont vite fait de raconter que {owner} a voulu entrer, et que c'est vous qui avez empêché la caisse de disparaître.",
+        "after": "À son retour, {tenant} trouve la réserve sous sa couverture, la liste toujours à côté des paquets. Dans le couloir, on lui raconte comment {owner} voulait ouvrir la porte et comment vous vous y êtes opposé.\n\n— Il a vraiment dit que c'était abandonné ?\n\nUne voisine confirme. Le locataire vérifie deux fioles avant de remettre la couverture.\n\n— Il aurait fallu que je laisse un mot. J'y ai pensé, puis je me suis dit que ça ferait encore quelqu'un au courant.\n\nVous lui expliquez ce que vous avez fait. Le locataire vous regarde enfin.\n\n— Bon. Merci. Je te le dis maintenant, parce qu'après je vais encore être en colère contre tout le couloir."
+      },
+      "long.wrongDoorAfter.result.protectedThanks": {
+        "before": "{tenant} vous remercie et insiste : « Si t'as besoin de quelque chose, tu viens me voir. Sérieusement. » Vous hochez la tête. « D'accord. »",
+        "after": "{tenant} vous rattrape au bout du couloir.\n\n— Attends. J'ai rien à te donner aujourd'hui. Pas un jeton, je veux dire.\n— Je ne t'ai rien demandé.\n— Je sais. C'est pour ça que ça m'embête.\n\nLa personne tire sur sa manche, renonce à trouver autre chose à dire.\n\n— Si tu as besoin d'un coup de main, viens me voir. Un vrai service, pas juste une politesse.\n\nVous acceptez. Le locataire retourne vers sa chambre, où quelqu'un l'attend déjà pour parler des médicaments."
+      },
+      "long.wrongDoorAfter.result.protectedNoDebt": {
+        "before": "Vous refusez qu'on vous doive quoi que ce soit. {tenant} cherche une autre façon de vous remercier, n'en trouve pas, et finit par vous serrer la main un peu trop longtemps.",
+        "after": "— Non, répondrez-vous. Ne me dois rien.\n\n{tenant} plisse les yeux.\n\n— Tu peux pas juste me laisser dire merci ?\n— Tu viens de le faire.\n— Oui, mais j'aimerais bien que tu arrêtes de répondre à tout.\n\nCette fois vous riez. La personne aussi, brièvement, puis reprend son air fatigué. Vous vous serrez la main. La réserve est sauve ; personne n'a encore réglé la question du loyer."
+      },
+      "long.wrongDoorAfter.result.truth": {
+        "before": "Vous racontez tout à {tenant}, dans l'ordre, sans arranger. « Attends. Et toi, t'as fait quoi à ce moment-là ? » Vous reprenez depuis l'ouverture de la porte, en précisant votre rôle.",
+        "after": "Vous reprenez ce qui s'est passé, dans l'ordre. {tenant} vous interrompt quand vous arrivez au moment où la porte a été ouverte.\n\n— Attends. Toi, tu étais de quel côté ?\n\nVous précisez ce que vous avez fait et ce que vous avez laissé faire. Une voisine voudrait ajouter sa version ; le locataire lui demande d'attendre.\n\n— J'ai besoin de savoir. Pas de trouver quelqu'un qui parle plus fort que les autres.\n\nVous terminez. La personne ne vous remercie pas. Elle a au moins une histoire assez précise pour poser les prochaines questions."
+      },
+      "long.wrongDoorAfter.result.compensated": {
+        "before": "Vous versez {amount} jetons en compensation. {tenant} les prend et les compte, sans répondre.",
+        "after": "Vous posez {amount} jetons sur la table. {tenant} les compte, puis les pousse de côté, près de la liste.\n\n— Huit. D'accord.\n— Ça ne remplace pas tout.\n— Je sais. Je sais très bien.\n\nLa personne se lève pour aller vérifier les fioles restantes, se ravise.\n\n— Je prendrai l'argent. Ceux qui avaient mis quelque chose dans la réserve en ont besoin. Mais ne me demande pas de dire que c'est réglé.\n\nVous ne le demandez pas."
+      },
+      "long.wrongDoorAfter.result.cannotPay": {
+        "before": "Vous recomptez les jetons. Vous n'arrivez pas aux {amount} nécessaires.",
+        "after": "Vous retournez vos poches devant le locataire. Les {amount} jetons nécessaires n'y sont pas.\n\n— Tu n'as pas assez ?\n— Non.\n— Alors pourquoi tu m'as proposé de payer ?\n\nVous n'avez pas de bonne réponse. Le locataire ramasse la liste des dépôts et la plie soigneusement, comme pour occuper ses mains. La compensation n'a pas été versée."
+      },
+      "long.wrongDoorAfter.result.lieHeld": {
+        "before": "Votre version semble passer. {tenant} parle maintenant de demander des comptes à {owner}. Vous ne corrigez rien et prenez congé dès que vous le pouvez.",
+        "after": "Vous affirmez que {owner} a agi sans vous demander votre avis. {tenant} vous fait recommencer deux détails, puis regarde vers la porte.\n\n— Il va donc falloir que j'aille lui parler.\n— Oui.\n— Ça, tu le dis facilement.\n\nLa personne prend la liste des dépôts, la glisse dans une poche et ne vous retient pas. Votre version tient pour l'instant. Le locataire n'a pas renoncé à comprendre ce qui est arrivé."
+      },
+      "long.wrongDoorAfter.result.lieFailed": {
+        "before": "{tenant} vous arrête sur un détail. Vous corrigez, trop tard. « Pourquoi tu changes de version ? » Votre explication ne tient plus.",
+        "after": "{tenant} vous écoute jusqu'au bout, puis repose une question en changeant deux mots. Vous répondez autrement que la première fois.\n\n— Attends. Tu me racontes ça dans un ordre différent à chaque question.\n— J'essaie juste d'être précis.\n— Alors prends ton temps. Parce que là, j'ai toujours pas compris ce que tu as fait, mais je comprends que tu me caches quelque chose.\n\nVous tentez encore de vous expliquer. Le locataire ne veut plus vous croire et met fin à l'entretien."
+      },
+      "long.wrongDoorAfter.result.intimidated": {
+        "before": "À votre menace, {tenant} recule d'un pas et se tait. Vous attendez encore une question ; elle ne vient pas.",
+        "after": "Vous vous approchez de {tenant} et demandez que les questions cessent. Le locataire jette un regard vers le couloir, puis recule.\n\n— D'accord. J'ai compris.\n\nIl n'y a pas de défi dans la réponse. La personne baisse la voix pour ajouter :\n\n— Mais j'ai quand même des gens à qui rendre des comptes.\n\nVous partez sans autre question. Le locataire reste près de la table, la liste dans la main."
+      },
+      "long.wrongDoorAfter.result.intimidationFailed": {
+        "before": "« Non, attends. Répète ce que tu viens de dire. » {tenant} parle plus fort. Les voisins s'approchent. Votre menace n'a pas obtenu le silence.",
+        "after": "Votre menace tombe assez fort pour traverser le couloir. {tenant} n'abaisse pas la voix.\n\n— Ah non. Tu vas pas faire ça chez moi, maintenant.\n— J'ai dit qu'on avait fini.\n— Moi, j'ai pas fini.\n\nUne porte s'ouvre un peu plus loin. La personne devant vous continue, les mains tremblantes mais le regard fixe.\n\n— Tu peux me faire peur. Ça remplacera toujours pas ce qu'il manque.\n\nVous n'obtenez pas le silence."
+      },
+      "long.wrongDoorAfter.result.gone": {
+        "before": "Cette fois, personne ne vous arrête pour parler de la chambre. Vous poursuivez votre chemin.",
+        "after": "La porte est là, et personne ne vient vous demander des explications. Vous passez devant sans savoir si le locataire est revenu, si quelqu'un a récupéré la réserve ou si la discussion a simplement lieu ailleurs."
+      }
+    },
+    "en": {
+      "long.priceSilence.lead": {
+        "before": "\"A fall.\" {patient} repeats it while you examine a deep cut to the belly at the Infirmary. You mention reporting the wound. A hand quietly reaches for four tokens. \"Could you leave it vague?\"",
+        "after": "At the Infirmary, {patient} is pressing a cloth against a deep cut across the belly. You try to lift it to see the wound.\n\n\"I fell... It was a fall,\" comes the answer at once.\n\"Onto what?\"\n\"The edge of a crate. I don't remember.\"\n\nYou explain that the injury has to go in the register. With the free hand, the patient searches a sleeve and leaves four tokens in the hollow of the sheet.\n\n\"Could you just write 'fall'?\"\n\nYou look at the tokens, then at the face waiting for an answer.\n\n\"I'm not asking for better treatment,\" comes the addition. \"Just don't ask questions where everyone can hear.\""
+      },
+      "long.priceSilence.truth.lead": {
+        "before": "\"It was {lender}.\" {patient} speaks so quietly you have to lean closer. \"I needed the money for treatment. Not for me. I couldn't pay it back in time.\" A glance at the cut. \"That's how they make you pay. And if you report it... what happens when I need money again?\"",
+        "after": "When you keep asking, {patient} lets go of the sheet and catches your wrist. The hand is cold.\n\n\"It was {lender}. I borrowed money for treatment. Not mine. I was supposed to pay it back the day before yesterday.\"\n\"And the cut?\"\n\"I said I'd pay. They asked what with.\"\n\nThe hand releases you. The patient looks toward the door, then at you.\n\n\"I know you're going to say I should report it. Maybe I should. But next time someone gets sick, who am I supposed to borrow from? You?\"\n\nIt isn't meant as a challenge. At last, you're allowed to clean the wound."
+      },
+      "long.priceSilence.result.silenceKept": {
+        "before": "You write \"accident\" with no further detail and ask nothing more. {patient} puts away the tokens meant for you. \"Thank you.\"",
+        "after": "You write \"fall\" and leave the circumstances blank. {patient} looks at the four tokens still on the sheet.\n\n\"You don't want them?\"\n\"No.\"\n\"Oh.\"\n\nThey go back into a sleeve with some difficulty. You finish the bandage. Just before leaving, the patient turns back.\n\n\"Thanks for fixing the wound,\" comes the first attempt. \"And... for the other thing, too.\"\n\nThe report won't explain the cut."
+      },
+      "long.priceSilence.result.bribeTaken": {
+        "before": "You take the {amount} tokens and write \"fall\" in the report. {patient} waits to see what comes next. \"Nothing else?\" You shake your head and fold the sheet.",
+        "after": "You take the {amount} tokens and write \"fall\" on the report. {patient} watches your hand without trying to stop it.\n\n\"That's all?\"\n\"For the register, yes.\"\n\nA nervous little laugh escapes, cut short by pain.\n\n\"Don't know why I asked. I just wanted to be sure you understood.\"\n\nYou fold the sheet. The tokens are yours; the cause of the wound stays unspoken."
+      },
+      "long.priceSilence.result.patientClosed": {
+        "before": "\"I slipped. That's all.\" {patient} repeats the same line until the last stitch, eyes on the ceiling.",
+        "after": "\"I fell,\" {patient} repeats.\n\"You already said that.\"\n\"Then why do you keep asking?\"\n\nThe jaw tightens as you bring the needle closer. A few stitches in, the patient asks for water. You fetch some. When you return, the story hasn't changed.\n\n\"A fall. Can you write that down now?\""
+      },
+      "long.priceSilence.result.lenderReported": {
+        "before": "Your report leads to {lender}. The guards take them out of circulation for about {days} days. When {patient} hears the news, the question comes straight away: \"And when that's over?\"",
+        "after": "Your report leads the guards to {lender}. The lender is taken out of circulation for about {days} days.\n\nWhen {patient} hears, the bandage has already been changed. The first reaction is not gratitude.\n\n\"They took them?\"\n\"Yes.\"\n\"For how long?\"\n\nYou answer. The patient counts the days on their fingers, then stops.\n\n\"And afterwards?\"\n\nYou have no answer that will satisfy them. The debt hasn't gone away."
+      },
+      "long.priceSilence.result.truthKept": {
+        "before": "You know the name now, but you don't write it down. {patient} asks once more, \"This stays here?\" You confirm that you won't speak of it.",
+        "after": "You leave the lender's name out of the report. {patient} watches your pencil until you reach the end of the line.\n\n\"You'll still write down the injury?\"\n\"Yes. Not the name.\"\n\"All right.\"\n\nA pause. Then the same question, another way:\n\n\"And if somebody else asks you?\"\n\nYou repeat your decision. The patient doesn't smile, but finally stops watching the register."
+      },
+      "long.priceSilence.result.leveraged": {
+        "before": "You name your price. {lender} counts out {amount} tokens one by one, never taking their eyes off you. \"After this, you forget my name.\" You take the money.",
+        "after": "You find {lender} and demand {amount} tokens to keep what you know from spreading.\n\n\"Six? For that?\"\n\"You heard me.\"\n\nThe lender takes out the tokens and counts them twice. On the third, one rolls under a bench; someone has to bend down and retrieve it.\n\n\"There. You won't be helping anyone by speaking of me again.\"\n\nYou take the money. The lender puts the purse away with exaggerated care. The patient's wound, meanwhile, hasn't changed."
+      },
+      "long.priceSilence.result.leverageFailed": {
+        "before": "{lender} listens until you name the price, then smiles. \"You know what I do to people who owe me money, and you come asking me for some?\" Not a single token changes hands. The smile stays.",
+        "after": "You name your price to {lender}. The lender lets you finish, then calmly sets down what was in hand.\n\n\"You know my name, and you think that entitles you to my money?\"\n\nYou press the point. The lender glances toward the door.\n\n\"I'm going to let you walk out before this becomes a scene. Take the offer.\"\n\nYou leave without a token. It isn't so much the threat that worries you as how calmly it was delivered."
+      },
+      "long.priceSilence.result.lost": {
+        "before": "The stretcher leaves before the matter is settled, and the truth goes with it.",
+        "after": "By the time you return to the bed, the stretcher is gone. A stained cloth remains, a half-filled form, and nobody willing to go over the story from the beginning. You ask at the desk. They tell you there are other patients waiting."
+      },
+      "long.wrongDoor.lead": {
+        "before": "In a Lower District corridor, {owner} calls you over to a closed door. \"{tenant} owes me rent for this room. Haven't seen them in days.\" A tool is held out to you. \"Help me open it? If it's been abandoned, I'm taking what's inside.\"",
+        "after": "In a Lower District corridor, {owner} scratches at the flaking paint on a door with a thumb. A thin tool sticks out of a pocket.\n\n\"{tenant} owes me rent. I've been waiting days, and I can't rent the room to a ghost.\"\n\"Do you know where they went?\"\n\"If I did, I'd go and ask for my tokens there.\"\n\nThe tool is offered handle-first.\n\n\"Give me a hand. We'll just look. If the room's empty, I can at least recover something.\"\n\nA neighbor opens her door a crack, recognizes the tool and shuts it again. The landlord waits, hand still extended."
+      },
+      "long.wrongDoor.search.failure": {
+        "before": "You ask around door to door. Nobody has seen {tenant} for days, and nobody can say for how long. When you get back, {owner} is still waiting, tool in hand.",
+        "after": "You knock on doors. One person claims to have heard nothing; another asks whether you've come about rent. Nobody can say where {tenant} is or when to expect a return.\n\nBack at the room, {owner} turns the tool between their fingers.\n\n\"Well?\"\n\"Nobody knows.\"\n\"I could've told you that without walking the whole corridor.\"\n\nYou found no proof that the room has been abandoned."
+      },
+      "long.wrongDoor.search.success": {
+        "before": "A neighbour tells you that {tenant} found day work elsewhere in the Bastion and is due back within a few days. When you explain this at the door, the answer comes back: \"Well? Are we opening it or not?\"",
+        "after": "A neighbor stops you before you leave.\n\n\"{tenant} found day work on the other side of the Bastion. Only meant to be gone a few days. I was asked to watch the door, not pay the rent.\"\n\nWhen you relay the news, the hand holding the tool doesn't move.\n\n\"So they're coming back. And what am I supposed to do about what's owed?\"\n\nThe neighbor expects a return soon. That doesn't seem to settle the argument."
+      },
+      "long.wrongDoor.cache.lead": {
+        "before": "No body. Food rations, water and medicine are stored together in the room. Beside the tokens lies a handwritten list of names. There is enough to share; perhaps several people have pooled their supplies here. {owner} has already talked about taking everything.",
+        "after": "The lock gives. The room isn't empty: food rations, flasks of water and a few medicines are stored under a blanket. Beside the tokens lies a sheet of paper with several names and small figures.\n\n\"Ah, so there's something,\" {owner} breathes, reaching for it.\n\nYou lift the sheet. One name appears on several lines, beside different amounts. This isn't loot left behind; several people seem to have set supplies aside together.\n\n\"I see enough to cover the rent,\" the landlord replies before you can even ask."
+      },
+      "long.wrongDoor.cache.alone": {
+        "before": "You got through the door before the owner. For a few moments, they have no idea what's in the room. You do.",
+        "after": "You entered with nobody behind you. Voices still drift down the corridor; in here, you can only hear a drip falling into a basin. There's time to examine the list and the bundles before someone comes asking what you're doing."
+      },
+      "long.wrongDoor.result.owner": {
+        "before": "{owner} gathers up the parcels and tokens. \"This will cover some of the rent.\" The list of names stays on the floor as the supplies are carried out of the room.",
+        "after": "You let {owner} gather the packages. The landlord counts them carefully, like coins they no longer expected to see.\n\n\"Part of the rent, at least.\"\n\"And the names on the list?\"\n\"I'll answer to whoever comes asking.\"\n\nThe list stays on the floor. You can still hear bags rustling on the stairs. Nothing has been returned to the people who built up the reserve."
+      },
+      "long.wrongDoor.result.protected": {
+        "before": "You put the parcels back out of sight and close the door. To {owner}, you say only, \"There's nothing in there for you to take.\" The reserve stays in the room.",
+        "after": "You replace the packages beneath their blanket and close the door. {owner} cranes forward to see behind you.\n\n\"What was in there?\"\n\"Nothing you can take.\"\n\"That's not an answer.\"\n\nYou keep hold of the tool until the hand reaching for it stops pushing. The reserve stays where it was. The dispute over rent remains."
+      },
+      "long.wrongDoor.result.confiscated": {
+        "before": "The reserve is carried off to the official stores. The list of names is folded into the report. You look back into the room: empty spaces mark where the supplies were.",
+        "after": "The guards come to make an inventory. They write the food and medicines on a clean sheet, then take the old list of names.\n\n\"Will you tell those people?\" someone calls from the corridor.\n\"It'll be recorded.\"\n\"That's not what I asked.\"\n\nThe reserve goes into official stores. The room looks larger with that corner empty."
+      },
+      "long.wrongDoor.result.skimmed": {
+        "before": "The {amount} tokens go into your pocket. You try to fit a ration among your things, then put the rest of the reserve back in place.",
+        "after": "You pocket {amount} tokens and take one ration. A poorly closed package spills a few crumbs; you pick them up with your fingertips before pulling the blanket back.\n\nA voice passes in the corridor. You stay still until it moves away.\n\nMost of the reserve remains. Whoever checks the amounts later will be short enough to ask a question."
+      },
+      "long.wrongDoor.result.guards": {
+        "before": "The guards open the room and treat the cache as unregistered stock. The reserve disappears into official hands before {tenant} even knows the door was opened.",
+        "after": "You call the guards instead of opening the room yourself. They take control of the door, then of the unregistered cache inside.\n\n\"Who decided this was abandoned?\" a neighbor calls.\n\"Move along.\"\n\nThe packages are carried into official stores. {tenant} isn't here to explain the list of names, and nobody offers to wait."
+      },
+      "long.wrongDoor.result.paymentRefused": {
+        "before": "{owner} pulls their hand back. \"Pay you to open my own door? No.\" The offer ends there; the room stays shut.",
+        "after": "\"Three tokens for the help,\" you suggest.\n\n{owner} looks at the tool, then at you.\n\n\"Three? To force the door of a room I rent out myself? At this rate I'll end up owing rent to my own neighbors.\"\n\nThe tool goes back into a pocket. You get no payment and the door stays shut."
+      },
+      "long.wrongDoor.result.searchStopped": {
+        "before": "You return without finding out where {tenant} is. \"Well?\" {owner} waits, tool in hand. You shake your head and walk away without opening the door.",
+        "after": "You return without news of {tenant}. {owner} is still outside the room, the tool now looking heavy in their hand.\n\n\"So, are we doing it?\"\n\"No. I have no proof the room's abandoned.\"\n\"Let's see how patient you are when someone owes you money.\"\n\nYou walk away without touching the lock."
+      },
+      "long.wrongDoor.result.leftClosed": {
+        "before": "You leave the door closed: according to the neighbour, {tenant} is due back. Behind you comes a protest. \"What about the rent? I'm waiting for that too!\" You walk away without touching the lock.",
+        "after": "You explain that {tenant} should be back in a few days and refuse to open the room.\n\n\"And I'm supposed to live on waiting?\" the landlord asks.\n\nThe neighbor who told you appears in her doorway.\n\n\"I'm waiting to be paid too. Doesn't mean I come into your room.\"\n\nThe door remains shut. Nobody looks pleased, but the lock is intact."
+      },
+      "long.wrongDoor.result.caughtAlone": {
+        "before": "{owner} grabs your shoulder just as you try to slip in first. \"In a hurry to see what's inside?\" You have to step aside. Their hand stays on the tool; the door stays shut.",
+        "after": "You try to slip through the door without a witness. {owner} catches you with a hand near the lock.\n\n\"Mind telling me what you were doing?\"\n\"Checking something.\"\n\"Without me? In a room I just told you about?\"\n\nThe landlord takes back the tool and makes you step aside. The door stays closed; you didn't get in alone."
+      },
+      "long.wrongDoor.result.refused": {
+        "before": "You refuse to touch that door. {owner} shrugs: other hands will do, or the guards. For now, it stays shut.",
+        "after": "You refuse to touch the door. {owner} looks at you as if you've refused to carry a box.\n\n\"You're not the one chasing this rent, I suppose.\"\n\nThe tool slips back into a pocket.\n\n\"I'll ask someone else. Or the guards.\"\n\nYou go on your way. For now, the lock hasn't moved."
+      },
+      "long.wrongDoor.result.gone": {
+        "before": "Nobody is asking you to force this door now. You move on.",
+        "after": "The conversation no longer takes place. You pass the door without being offered a tool or asked to take sides. It tells you nothing more."
+      },
+      "long.wrongDoorAfter.lead.ownerTookCache": {
+        "before": "{tenant} comes back to an open room and the shared reserve gone. {owner} swears it was abandoned property and won't return a thing. And the whole corridor has already told {tenant} you were there when the door gave.",
+        "after": "When {tenant} finally returns, the door no longer shuts properly. The parcels, the vials and money belonging to several people are gone. {owner} appears in the corridor before anyone can finish explaining.\n\n\"I took back what I was owed. You'd left.\"\n\"Left to work. Not died.\"\n\"You could have left the rent.\"\n\n{tenant} bends to pick up the list of contributions, crumpled beside the bed. One corner refuses to lie flat.\n\n\"There are people on this sheet who gave up their medicine. Are you going to explain how you paid yourself with that?\"\n\nThe landlord has no answer. Then the tenant notices you.\n\n\"And you? Someone said you were here. What happened?\""
+      },
+      "long.wrongDoorAfter.lead.cacheConfiscated": {
+        "before": "{tenant} is back to find the room open and the reserve confiscated. Behind them, several of the people on the list want to know what the authorities will do with it. \"Why'd you hand that over to them? It was ours.\"",
+        "after": "An official notice has been stuck crookedly to the door. {tenant} tries to peel it away without tearing it. Two people whose names were on the list are already waiting in the corridor.\n\n\"They took everything? Even the medicine?\"\n\"They said it wasn't registered,\" a neighbour replies.\n\"Of course it wasn't. We pooled what we had because none of us had enough alone.\"\n\nThe notice tears anyway. Nobody laughs. The tenant turns to you.\n\n\"You were here when they came? Tell me what they carried off.\""
+      },
+      "long.wrongDoorAfter.lead.playerSkimmed": {
+        "before": "{tenant} counts the tokens, then starts over. \"Some are missing. You were there when the door was opened. Who touched the reserve?\"",
+        "after": "{tenant} lines the tokens up on the table. Counts once, then again, pushing each counted piece aside.\n\n\"No. I didn't put that little in.\"\n\nThe blanket has been pulled back over the supplies, but a ration is missing too. A neighbour offers a theory and is cut off.\n\n\"I'm not accusing anyone. I'm asking who came in.\"\n\nHeads turn towards you. The tenant asks you to describe how the door was opened, and waits without touching the money."
+      },
+      "long.wrongDoorAfter.lead.cacheProtected": {
+        "before": "{tenant} comes back to find the reserve untouched and still hidden. The neighbours are quick to tell how {owner} tried to get in, and that you were the one who kept the stash from vanishing.",
+        "after": "Back home, {tenant} finds the reserve beneath its blanket, the list still beside the packages. In the corridor, people explain how {owner} wanted the room opened and how you stopped the supplies from being taken.\n\n\"He really said it was abandoned?\"\n\nA neighbour confirms it. The tenant checks two vials before pulling the blanket back into place.\n\n\"I should've left a note. Thought about it, then decided that would be one more person who knew.\"\n\nYou explain what you did. The tenant finally looks at you.\n\n\"Right. Thank you. I'm saying it now, because in a moment I'm going to be angry at everyone on this floor again.\""
+      },
+      "long.wrongDoorAfter.result.protectedThanks": {
+        "before": "{tenant} thanks you and insists: \"If you need something, come to me. Seriously.\" You nod. \"All right.\"",
+        "after": "{tenant} catches up with you at the end of the corridor.\n\n\"Wait. I can't give you anything today. No tokens, I mean.\"\n\"I didn't ask.\"\n\"I know. That's what bothers me.\"\n\nThe tenant tugs at a sleeve, gives up on finding better words.\n\n\"If you need a hand, come to me. A real favour, not just something I say.\"\n\nYou accept. The tenant heads back towards the room, where someone is already waiting to ask about the medicine."
+      },
+      "long.wrongDoorAfter.result.protectedNoDebt": {
+        "before": "You won't have anyone owing you anything. {tenant} looks for another way to thank you, can't find one, and ends up shaking your hand a little too long.",
+        "after": "\"No,\" you say. \"You don't owe me anything.\"\n\n{tenant} narrows their eyes.\n\n\"Can't you just let me say thank you?\"\n\"You just did.\"\n\"Yes, and I'd quite like you to stop answering everything.\"\n\nThis time you laugh. So does the tenant, briefly, before the tired look returns. You shake hands. The reserve is safe; the rent is still unsettled."
+      },
+      "long.wrongDoorAfter.result.truth": {
+        "before": "You tell {tenant} everything, in order, without dressing it up. \"Wait. What did you do at that point?\" You go back to when the door was opened, making your part clear.",
+        "after": "You go back over what happened, in order. {tenant} interrupts when you reach the moment the door was opened.\n\n\"Hold on. Where were you standing?\"\n\nYou say what you did and what you allowed to happen. A neighbour tries to offer a version too; the tenant asks them to wait.\n\n\"I need to know. I don't need someone who can talk louder than everyone else.\"\n\nYou finish. You aren't thanked. At least the tenant has an account precise enough to start asking the next questions."
+      },
+      "long.wrongDoorAfter.result.compensated": {
+        "before": "You pay {amount} tokens towards what was lost. {tenant} takes them and counts them without answering.",
+        "after": "You set {amount} tokens on the table. {tenant} counts them, then pushes them beside the list.\n\n\"Eight. All right.\"\n\"It won't replace everything.\"\n\"I know. I know that perfectly well.\"\n\nThe tenant gets up to check the remaining vials, then stops.\n\n\"I'll take the money. People put things into that reserve because they need them. But don't ask me to say we're square.\"\n\nYou don't."
+      },
+      "long.wrongDoorAfter.result.cannotPay": {
+        "before": "You count the tokens again. You still can't make up the required {amount}.",
+        "after": "You turn out your pockets in front of the tenant. You don't have the {amount} tokens required.\n\n\"You haven't got enough?\"\n\"No.\"\n\"Then why did you offer to pay?\"\n\nYou have no good answer. The tenant picks up the list of contributions and folds it carefully, as if keeping their hands occupied. No compensation is paid."
+      },
+      "long.wrongDoorAfter.result.lieHeld": {
+        "before": "Your version seems to hold. {tenant} is now talking about confronting {owner}. You correct nothing and leave as soon as you can.",
+        "after": "You insist that {owner} acted without asking you. {tenant} makes you repeat two details, then looks towards the door.\n\n\"So I'll have to go and speak to him.\"\n\"Yes.\"\n\"Easy for you to say.\"\n\nThe tenant pockets the list of contributions and lets you leave. For now, your story holds. They haven't given up on finding out what happened."
+      },
+      "long.wrongDoorAfter.result.lieFailed": {
+        "before": "{tenant} stops you over a detail. You correct yourself, too late. \"Why are you changing your story?\" Your explanation no longer holds.",
+        "after": "{tenant} listens to the end, then asks the same question with a couple of words changed. Your answer is different this time.\n\n\"Hold on. You tell this in a different order every time I ask.\"\n\"I'm trying to be precise.\"\n\"Then take your time. Because I still don't know what you did, but I do know you're keeping something from me.\"\n\nYou try once more to explain. The tenant no longer wants to believe you and ends the conversation."
+      },
+      "long.wrongDoorAfter.result.intimidated": {
+        "before": "At your threat, {tenant} takes a step back and falls silent. You wait for another question. None comes.",
+        "after": "You step closer to {tenant} and demand that the questions stop. The tenant glances down the corridor, then backs away.\n\n\"All right. I understand.\"\n\nThere is no challenge in the reply. Quietly, the tenant adds:\n\n\"But I've still got people to answer to.\"\n\nYou leave without another question. The tenant stays by the table, holding the list."
+      },
+      "long.wrongDoorAfter.result.intimidationFailed": {
+        "before": "\"No, wait. Say that again.\" {tenant} raises their voice. Neighbours come closer. Your threat hasn't bought silence.",
+        "after": "Your threat is loud enough to carry down the corridor. {tenant} doesn't lower their voice.\n\n\"No. You're not doing that in my room.\"\n\"I said we're finished.\"\n\"I'm not finished.\"\n\nA door opens further down. The person facing you continues, hands shaking but eyes steady.\n\n\"You can frighten me. It still won't replace what's missing.\"\n\nYou do not get silence."
+      },
+      "long.wrongDoorAfter.result.gone": {
+        "before": "This time, nobody stops you to talk about the room. You keep walking.",
+        "after": "The door is still there, but nobody comes to demand an explanation. You walk past without knowing whether the tenant has returned, somebody has recovered the reserve, or the argument is simply happening elsewhere."
+      }
+    },
+    "es": {
+      "long.priceSilence.lead": {
+        "before": "«Una caída.» {patient} lo repite mientras examinas un corte profundo en el vientre, en la Enfermería. Mencionas que debes informar. Una mano busca discretamente cuatro fichas. «¿Puedes dejarlo sin concretar?»",
+        "after": "En la Enfermería, {patient} aprieta un paño contra una herida profunda en el vientre. Intentas apartarlo para ver el corte.\n\n— Me caí... Fue una caída —responde enseguida.\n— ¿Contra qué?\n— El borde de una caja. No me acuerdo.\n\nExplicas que hay que anotar la herida en el registro. Con la mano libre, la persona rebusca en una manga y deja cuatro fichas sobre la sábana.\n\n— ¿No podrías escribir solo «caída»?\n\nMiras las fichas y después a quien espera tu respuesta.\n\n— No te pido que me cures mejor —añade la persona herida—. Solo que no hagas preguntas delante de todo el mundo."
+      },
+      "long.priceSilence.truth.lead": {
+        "before": "«Fue {lender}.» {patient} habla tan bajo que tienes que acercarte. «Necesitaba el dinero para pagar unos cuidados. No eran para mí. No pude devolverlo a tiempo.» Mira el corte. «Así me lo han cobrado. Y si presentas una denuncia... ¿qué hago la próxima vez que necesite dinero?»",
+        "after": "Cuando insistes, {patient} suelta la sábana y te agarra la muñeca. Tiene la mano fría.\n\n— Fue {lender}. Le pedí dinero prestado para pagar unos cuidados. No eran para mí. Tenía que devolverlo anteayer.\n— ¿Y la herida?\n— Le dije que pagaría. Me preguntó con qué.\n\nTe suelta. Mira hacia la puerta y vuelve a mirarte.\n\n— Ya sé que me vas a decir que lo denuncie. A lo mejor. Pero cuando vuelva a enfermar alguien, ¿a quién voy a pedir dinero? ¿A ti?\n\nNo es una provocación. Por fin te deja limpiar la herida."
+      },
+      "long.priceSilence.result.silenceKept": {
+        "before": "Anotas «accidente» sin más detalles y no haces más preguntas. {patient} guarda las fichas que te había ofrecido. «Gracias.»",
+        "after": "Anotas «caída» sin añadir detalles. {patient} mira las cuatro fichas que siguen sobre la sábana.\n\n— ¿No las quieres?\n— No.\n— Ah.\n\nCuesta volver a guardarlas en la manga. Terminas de vendar la herida. Antes de marcharse, la persona se vuelve.\n\n— Gracias por curarme —dice primero—. Y... por lo otro también.\n\nEl informe no explicará el origen del corte."
+      },
+      "long.priceSilence.result.bribeTaken": {
+        "before": "Aceptas las {amount} fichas y escribes «caída» en el informe. {patient} espera a ver qué más añades. «¿Nada más?» Niegas con la cabeza y doblas la hoja.",
+        "after": "Coges las {amount} fichas y escribes «caída» en el informe. {patient} sigue tu mano con la mirada sin intentar impedirlo.\n\n— ¿Eso es todo?\n— Para el registro, sí.\n\nSe escapa una risita nerviosa que el dolor corta enseguida.\n\n— Ni sé por qué pregunto. Solo quería asegurarme de que me habías entendido.\n\nDoblas la hoja. Las fichas son tuyas; el origen de la herida queda sin decir."
+      },
+      "long.priceSilence.result.patientClosed": {
+        "before": "«Me resbalé. Eso es todo.» {patient} repite la misma frase hasta el último punto, con los ojos clavados en el techo.",
+        "after": "— Me caí —repite {patient}.\n— Eso ya lo has dicho.\n— Entonces, ¿por qué sigues preguntando?\n\nAprieta la mandíbula cuando acercas la aguja. Tras varios puntos, pide un poco de agua. Vas a buscarla. Cuando vuelves, la historia no ha cambiado.\n\n— Una caída. ¿Ya puedes escribirlo?"
+      },
+      "long.priceSilence.result.lenderReported": {
+        "before": "Tu denuncia conduce hasta {lender}. La guardia impide que vuelva a prestar durante unos {days} días. Cuando {patient} se entera, pregunta enseguida: «¿Y cuando todo eso termine?»",
+        "after": "Tu denuncia lleva a los guardias hasta {lender}. Apartan a esa persona durante unos {days} días.\n\nCuando {patient} se entera, ya le han cambiado el vendaje. Su primera reacción no es dar las gracias.\n\n— ¿Se lo han llevado?\n— Sí.\n— ¿Cuánto tiempo?\n\nRespondes. Empieza a contar los días con los dedos y se detiene.\n\n— ¿Y después?\n\nNo tienes una respuesta que le sirva. La deuda no ha desaparecido."
+      },
+      "long.priceSilence.result.truthKept": {
+        "before": "Ya sabes el nombre, pero no lo anotas. {patient} vuelve a preguntar: «¿Esto queda aquí?» Confirmas que no hablarás del asunto.",
+        "after": "Dejas fuera del informe el nombre de quien prestó el dinero. {patient} sigue la punta de tu lápiz hasta el final del renglón.\n\n— Pero vas a anotar la herida, ¿no?\n— Sí. El nombre no.\n— Vale.\n\nHay un silencio. Luego vuelve la misma pregunta, de otra manera:\n\n— ¿Y si te pregunta otra persona?\n\nRepites tu decisión. No sonríe, pero deja por fin de vigilar el registro."
+      },
+      "long.priceSilence.result.leveraged": {
+        "before": "Dices tu precio. {lender} cuenta las {amount} fichas una a una, sin quitarte los ojos de encima. «Después de esto, te olvidas de mi nombre.» Tomas el dinero.",
+        "after": "Buscas a {lender} y exiges {amount} fichas para no contar lo que sabes.\n\n— ¿Seis? ¿Por eso?\n— Me has oído.\n\nLa persona saca las fichas y las cuenta dos veces. A la tercera, una rueda hasta debajo de un banco y hay que agacharse a recogerla.\n\n— Toma. No vas a ayudar a nadie volviendo a hablar de mí.\n\nCoges el dinero. La persona guarda la bolsa con un cuidado exagerado. La herida de quien te lo contó sigue igual."
+      },
+      "long.priceSilence.result.leverageFailed": {
+        "before": "{lender} escucha hasta que dices el precio y sonríe. «Sabes lo que hago a quienes me deben dinero, ¿y vienes a pedirme?» No cambia de manos ni una ficha. La sonrisa, en cambio, se queda.",
+        "after": "Le dices tu precio a {lender}. La persona te deja terminar y apoya tranquilamente lo que llevaba en la mano sobre la mesa.\n\n— Sabes mi nombre y crees que eso te da derecho a mi dinero.\n\nInsistes. La persona mira hacia la puerta.\n\n— Voy a dejarte salir antes de que esto se convierta en un espectáculo. Aprovéchalo.\n\nTe marchas sin una sola ficha. Inquieta más la calma que la propia amenaza."
+      },
+      "long.priceSilence.result.lost": {
+        "before": "La camilla se va antes de que el asunto se resuelva, y la verdad con ella.",
+        "after": "Cuando vuelves junto a la cama, la camilla ya no está. Quedan un paño manchado, un formulario a medio rellenar y nadie dispuesto a contar la historia desde el principio. Preguntas en el mostrador. Te dicen que hay otros pacientes esperando."
+      },
+      "long.wrongDoor.lead": {
+        "before": "En un pasillo de los Barrios Bajos, {owner} te llama ante una puerta cerrada. «{tenant} me debe el alquiler de este cuarto. Hace días que no veo a nadie.» Te tiende una herramienta. «¿Me ayudas a abrir? Si lo han abandonado, me quedo con lo que haya.»",
+        "after": "En un pasillo de los Barrios Bajos, {owner} rasca con el pulgar la pintura desconchada de una puerta. Le asoma una herramienta del bolsillo.\n\n— {tenant} me debe el alquiler. Llevo días esperando y no puedo alquilarle la habitación a un fantasma.\n— ¿Sabes adónde ha ido?\n— Si lo supiera, iría allí a pedir mis fichas.\n\nTe ofrece la herramienta por el mango.\n\n— Échame una mano. Solo vamos a mirar. Si está vacía, al menos recuperaré algo.\n\nUna vecina entreabre su puerta, reconoce la herramienta y vuelve a cerrarla. El propietario espera, con la mano aún tendida."
+      },
+      "long.wrongDoor.search.failure": {
+        "before": "Vas preguntando de puerta en puerta. Nadie ha visto a {tenant} desde hace días, y nadie sabe decir por cuánto tiempo. Cuando vuelves, {owner} sigue esperando, herramienta en mano.",
+        "after": "Llamas a varias puertas. Alguien asegura no haber oído nada; otra persona pregunta si vienes a cobrar alquileres. Nadie sabe dónde está {tenant} ni cuándo piensa volver.\n\nAnte la habitación, {owner} da vueltas a la herramienta entre los dedos.\n\n— ¿Y bien?\n— Nadie sabe nada.\n— Eso podía habértelo dicho sin recorrer todo el pasillo.\n\nNo has encontrado pruebas de que la habitación esté abandonada."
+      },
+      "long.wrongDoor.search.success": {
+        "before": "Una vecina te cuenta que {tenant} encontró trabajo por días en otra parte del Bastión y debe volver dentro de unos días. Cuando lo explicas ante la puerta, te responden: «¿Y bien? ¿Abrimos o no?»",
+        "after": "Una vecina te detiene antes de irte.\n\n— {tenant} encontró trabajo por días al otro lado del Bastión. Solo iba a ausentarse un poco. Me pidió que vigilara la puerta, no que pagara el alquiler.\n\nCuando transmites la noticia, la mano que sostiene la herramienta no se mueve.\n\n— Así que va a volver. ¿Y qué hago yo con lo que me debe?\n\nLa vecina espera un regreso próximo. Eso no parece resolver la disputa."
+      },
+      "long.wrongDoor.cache.lead": {
+        "before": "No hay ningún cadáver. En el cuarto hay raciones, agua y medicamentos almacenados juntos. Al lado de las fichas, una lista de nombres escrita a mano. Hay para repartir; quizá sean las reservas de varias personas. {owner} ya ha hablado de llevárselo todo.",
+        "after": "La cerradura cede. La habitación no está vacía: bajo una manta hay raciones, frascos de agua y algunas medicinas. Junto a las fichas, una hoja lleva varios nombres y números pequeños.\n\n— Ah, conque hay algo —murmura {owner}, alargando la mano.\n\nLevantas la hoja. Un nombre aparece en varias líneas con cantidades distintas. No son objetos abandonados: varias personas parecen haber reunido esa reserva.\n\n— Yo veo suficiente para cubrir el alquiler —responde el propietario antes de que preguntes."
+      },
+      "long.wrongDoor.cache.alone": {
+        "before": "Has entrado antes de que pudieran seguirte. Durante unos instantes puedes examinar la habitación sin que te vean desde el pasillo.",
+        "after": "Has entrado sin compañía. En el pasillo siguen sonando voces; aquí solo se oye una gota caer en un barreño. Tienes tiempo de mirar la lista y los paquetes antes de que alguien venga a preguntar qué haces."
+      },
+      "long.wrongDoor.result.owner": {
+        "before": "{owner} reúne los paquetes y las fichas. «Esto cubrirá parte del alquiler.» La lista de nombres queda en el suelo mientras las provisiones salen del cuarto.",
+        "after": "Dejas que {owner} recoja los paquetes. Los cuenta con cuidado, como monedas que ya no esperaba recuperar.\n\n— Por lo menos, parte del alquiler.\n— ¿Y los nombres de la lista?\n— Daré explicaciones a quien venga a pedírmelas.\n\nLa lista queda en el suelo. Aún oyes el roce de los sacos en la escalera. Nada ha vuelto a manos de quienes reunieron la reserva."
+      },
+      "long.wrongDoor.result.protected": {
+        "before": "Vuelves a dejar los paquetes fuera de la vista y cierras. A {owner} solo le dices: «Ahí dentro no hay nada que puedas llevarte.» La reserva sigue en el cuarto.",
+        "after": "Vuelves a poner los paquetes bajo la manta y cierras. {owner} estira el cuello para mirar por encima de tu hombro.\n\n— ¿Qué había?\n— Nada que puedas llevarte.\n— Eso no es una respuesta.\n\nSostienes la herramienta un momento más, hasta que la mano que la reclama deja de empujar. La reserva sigue allí. El alquiler aún está pendiente."
+      },
+      "long.wrongDoor.result.confiscated": {
+        "before": "Se llevan la reserva a los almacenes oficiales. La lista de nombres se adjunta al informe. Miras una última vez el cuarto: donde estaban los paquetes, ahora hay huecos.",
+        "after": "Los guardias hacen inventario. Anotan las raciones y las medicinas en una hoja nueva y se llevan la vieja lista de nombres.\n\n— ¿Vais a avisar a esa gente? —pregunta alguien desde el pasillo.\n— Quedará registrado.\n— Eso no es lo que he preguntado.\n\nLa reserva termina en los almacenes oficiales. La habitación parece más grande ahora que aquel rincón está vacío."
+      },
+      "long.wrongDoor.result.skimmed": {
+        "before": "Te guardas las {amount} fichas. Intentas meter una ración entre tus cosas y luego vuelves a dejar el resto de la reserva en su sitio.",
+        "after": "Te guardas {amount} fichas y coges una ración. De un paquete mal cerrado caen unas migas; las recoges con la punta de los dedos antes de volver a poner la manta.\n\nUna voz atraviesa el pasillo. Te quedas inmóvil hasta que se aleja.\n\nEl resto de la reserva sigue allí. A quien haga las cuentas le faltará lo suficiente para hacer preguntas."
+      },
+      "long.wrongDoor.result.guards": {
+        "before": "Los guardias abren el cuarto y tratan la reserva como existencias no registradas. Desaparece en manos oficiales antes de que {tenant} sepa siquiera que abrieron su puerta.",
+        "after": "Llamas a los guardias en vez de abrir la puerta. Se hacen cargo de la cerradura y luego de la reserva no registrada del interior.\n\n— ¿Quién ha decidido que esto estaba abandonado? —grita una vecina.\n— Circulen.\n\nLos paquetes van a los almacenes oficiales. {tenant} no está allí para explicar la lista de nombres y nadie promete esperarle."
+      },
+      "long.wrongDoor.result.paymentRefused": {
+        "before": "{owner} retira la mano. «¿Pagarte por abrir mi propia puerta? No.» La oferta termina ahí; la habitación sigue cerrada.",
+        "after": "— Tres fichas por ayudarte —propones.\n\n{owner} mira la herramienta y luego a ti.\n\n— ¿Tres? ¿Por forzar la puerta de una habitación que alquilo yo? A este paso acabaré debiéndole alquiler a mis propios vecinos.\n\nLa herramienta vuelve al bolsillo. No te paga y la puerta sigue cerrada."
+      },
+      "long.wrongDoor.result.searchStopped": {
+        "before": "Vuelves sin haber averiguado dónde está {tenant}. «¿Y bien?» {owner} espera con la herramienta en la mano. Niegas con la cabeza y te alejas sin abrir.",
+        "after": "Regresas sin noticias de {tenant}. {owner} sigue frente a la puerta, con la herramienta cada vez más pesada en la mano.\n\n— ¿Entonces, entramos?\n— No. No tengo pruebas de que esté abandonada.\n— A ver si tienes tanta paciencia cuando te deban dinero.\n\nTe marchas sin tocar la cerradura."
+      },
+      "long.wrongDoor.result.leftClosed": {
+        "before": "Dejas la puerta cerrada: según la vecina, {tenant} debe volver. A tu espalda protestan: «¿Y el alquiler? ¡Eso también lo estoy esperando!» Te alejas sin tocar la cerradura.",
+        "after": "Explicas que {tenant} volverá en unos días y te niegas a abrir.\n\n— ¿Y yo de qué vivo mientras espero? —replica el propietario.\n\nLa vecina que te informó asoma por su puerta.\n\n— A mí también me deben dinero. Pero no por eso entro en su cuarto.\n\nLa puerta sigue cerrada. Nadie parece contento, pero la cerradura está intacta."
+      },
+      "long.wrongDoor.result.caughtAlone": {
+        "before": "{owner} te agarra del hombro justo cuando intentas colarte delante. «¿Con prisa por ver lo que hay dentro?» Debes apartarte. No suelta la herramienta, y la puerta sigue cerrada.",
+        "after": "Intentas pasar por la puerta sin testigos. {owner} te sorprende con la mano junto a la cerradura.\n\n— Oye, ¿se puede saber qué hacías?\n— Comprobar algo.\n— ¿Sin mí? ¿En la habitación de la que acabo de hablarte?\n\nEl propietario recupera la herramienta y te obliga a apartarte. La puerta sigue cerrada; no has conseguido entrar a solas."
+      },
+      "long.wrongDoor.result.refused": {
+        "before": "Te niegas a tocar esa puerta. {owner} se encoge de hombros: ya habrá otras manos, o los guardias. Por ahora, sigue cerrada.",
+        "after": "Te niegas a tocar la puerta. {owner} te mira como si te hubieras negado a cargar una caja.\n\n— Claro, tú no tienes que perseguir ese alquiler.\n\nLa herramienta desaparece en el bolsillo.\n\n— Se lo pediré a otro. O a los guardias.\n\nSigues tu camino. De momento, la cerradura no se ha movido."
+      },
+      "long.wrongDoor.result.gone": {
+        "before": "Ya no te piden que fuerces esa puerta. Sigues tu camino.",
+        "after": "La conversación ya no tiene lugar. Pasas ante esa puerta sin que nadie te ofrezca una herramienta ni te pida tomar partido. No descubres nada más."
+      },
+      "long.wrongDoorAfter.lead.ownerTookCache": {
+        "before": "{tenant} vuelve: el cuarto abierto, la reserva común desaparecida. {owner} jura que eran bienes abandonados y no piensa devolver nada. Y todo el pasillo le ha contado ya a {tenant} que estabas allí cuando cedió la puerta.",
+        "after": "Cuando {tenant} regresa por fin, la puerta ya no cierra bien. Han desaparecido los paquetes, los frascos y el dinero de varias personas. {owner} aparece en el pasillo antes de que nadie termine de explicar lo ocurrido.\n\n— Recuperé lo que me debían. Te habías ido.\n— A trabajar. No me había muerto.\n— Podrías haber dejado el alquiler.\n\n{tenant} se agacha y recoge la lista de aportaciones, arrugada junto a la cama. Una esquina se resiste a quedar lisa.\n\n— Aquí figuran personas que pusieron sus medicinas. ¿Vas a explicarles que te cobraste mi alquiler con ellas?\n\nEl propietario se queda sin respuesta. Entonces el inquilino te ve.\n\n— ¿Y tú? Me han dicho que estabas aquí. ¿Qué pasó?"
+      },
+      "long.wrongDoorAfter.lead.cacheConfiscated": {
+        "before": "{tenant} ha vuelto y se ha encontrado el cuarto abierto y la reserva confiscada. Detrás, varias de las personas de la lista preguntan qué harán las autoridades con ella. «¿Por qué se lo diste a las autoridades? Era nuestra.»",
+        "after": "Hay un aviso oficial pegado torcido en la puerta. {tenant} intenta despegarlo sin romperlo. En el pasillo esperan dos personas cuyos nombres aparecían en la lista.\n\n— ¿Se lo llevaron todo? ¿También las medicinas?\n— Dicen que no estaba declarado —responde una vecina.\n— Claro que no. Lo juntamos entre varios porque por separado no teníamos bastante.\n\nEl papel acaba rasgándose. Nadie se ríe. El inquilino se vuelve hacia ti.\n\n— ¿Tú estabas cuando vinieron? Dime qué se llevaron."
+      },
+      "long.wrongDoorAfter.lead.playerSkimmed": {
+        "before": "{tenant} cuenta las fichas y vuelve a empezar. «Faltan algunas. Tú estabas cuando abrieron la puerta. ¿Quién tocó la reserva?»",
+        "after": "{tenant} coloca los jetones en fila sobre la mesa. Los cuenta una vez y luego otra, apartando los que ya ha contado.\n\n— No. Yo no dejé tan pocos.\n\nLa manta vuelve a cubrir los paquetes, pero también falta una ración. Un vecino aventura una explicación y lo interrumpen enseguida.\n\n— No estoy acusando a nadie. Pregunto quién ha entrado.\n\nLas miradas se dirigen hacia ti. El inquilino te pide que cuentes cómo se abrió la puerta y espera sin tocar las monedas."
+      },
+      "long.wrongDoorAfter.lead.cacheProtected": {
+        "before": "{tenant} vuelve y encuentra la reserva intacta, todavía escondida. Los vecinos no tardan en contarle que {owner} intentó entrar y que fuiste tú quien impidió que desapareciera.",
+        "after": "Al volver, {tenant} encuentra intacta la reserva bajo la manta, con la lista todavía junto a los paquetes. En el pasillo le cuentan que {owner} quería abrir la habitación y que tú impediste que se llevaran las provisiones.\n\n— ¿De verdad dijo que estaba abandonada?\n\nUna vecina lo confirma. El inquilino comprueba dos frascos antes de volver a taparlos.\n\n— Tendría que haber dejado una nota. Lo pensé, pero entonces habría otra persona enterada.\n\nLe explicas lo que hiciste. Por fin te mira.\n\n— Bueno. Gracias. Te lo digo ahora porque enseguida volveré a estar enfadado con todo el pasillo."
+      },
+      "long.wrongDoorAfter.result.protectedThanks": {
+        "before": "{tenant} te da las gracias e insiste: «Si necesitas algo, ven a verme. En serio.» Asientes. «De acuerdo.»",
+        "after": "{tenant} te alcanza al final del pasillo.\n\n— Espera. Hoy no tengo nada que darte. Ningún jetón, quiero decir.\n— No te he pedido nada.\n— Lo sé. Por eso me fastidia.\n\nSe tira de la manga y desiste de buscar otras palabras.\n\n— Si algún día necesitas ayuda, ven a verme. Un favor de verdad, no una frase por quedar bien.\n\nAceptas. El inquilino vuelve a la habitación, donde ya hay alguien esperando para preguntar por las medicinas."
+      },
+      "long.wrongDoorAfter.result.protectedNoDebt": {
+        "before": "Te niegas a que te deban nada. {tenant} busca otra forma de darte las gracias, no la encuentra y acaba estrechándote la mano un poco más de la cuenta.",
+        "after": "— No —respondes—. No me debes nada.\n\n{tenant} entorna los ojos.\n\n— ¿No puedes dejarme darte las gracias?\n— Ya lo has hecho.\n— Sí, y me gustaría que no contestaras a todo.\n\nEsta vez te ríes. El inquilino también, un instante, antes de recuperar el gesto cansado. Os estrecháis la mano. La reserva está a salvo, pero el alquiler sigue pendiente."
+      },
+      "long.wrongDoorAfter.result.truth": {
+        "before": "Le cuentas todo a {tenant}, en orden, sin adornarlo. «Espera. ¿Y tú qué hiciste en ese momento?» Vuelves al momento en que abrieron la puerta y aclaras cuál fue tu papel.",
+        "after": "Repasas lo ocurrido, paso por paso. {tenant} te interrumpe cuando llegas al momento de abrir la puerta.\n\n— Espera. ¿Tú dónde estabas exactamente?\n\nExplicas qué hiciste y qué permitiste. Una vecina intenta contar su versión; el inquilino le pide que espere.\n\n— Necesito saberlo. No necesito a alguien que hable más alto que los demás.\n\nTerminas de contar. No recibes agradecimientos. Al menos el inquilino ya tiene una versión lo bastante precisa para seguir preguntando."
+      },
+      "long.wrongDoorAfter.result.compensated": {
+        "before": "Entregas {amount} fichas como compensación. {tenant} las toma y las cuenta sin responder.",
+        "after": "Dejas {amount} jetones sobre la mesa. {tenant} los cuenta y los aparta junto a la lista.\n\n— Ocho. Está bien.\n— No lo repone todo.\n— Ya lo sé. Lo sé perfectamente.\n\nEl inquilino se levanta para comprobar los frascos que quedan, pero se detiene.\n\n— Aceptaré el dinero. Quienes aportaron a la reserva lo necesitan. Pero no me pidas que diga que estamos en paz.\n\nNo se lo pides."
+      },
+      "long.wrongDoorAfter.result.cannotPay": {
+        "before": "Vuelves a contar las fichas. No alcanzas las {amount} necesarias.",
+        "after": "Vuelves los bolsillos del revés delante del inquilino. No llegas a los {amount} jetones necesarios.\n\n— ¿No tienes suficiente?\n— No.\n— Entonces ¿por qué ofreciste pagar?\n\nNo tienes una buena respuesta. El inquilino recoge la lista de aportaciones y la dobla con cuidado, como para ocupar las manos. No has podido compensarle."
+      },
+      "long.wrongDoorAfter.result.lieHeld": {
+        "before": "Tu versión parece convencer. {tenant} habla ahora de pedir cuentas a {owner}. No corriges nada y te marchas en cuanto puedes.",
+        "after": "Insistes en que {owner} actuó sin pedirte permiso. {tenant} te hace repetir dos detalles y mira hacia la puerta.\n\n— Entonces tendré que hablar con él.\n— Sí.\n— Qué fácil lo dices.\n\nEl inquilino guarda la lista de aportaciones y te deja marchar. Por ahora tu versión se sostiene, pero no ha renunciado a averiguar lo sucedido."
+      },
+      "long.wrongDoorAfter.result.lieFailed": {
+        "before": "{tenant} te detiene en un detalle. Rectificas demasiado tarde. «¿Por qué cambias de versión?» Tu explicación ya no se sostiene.",
+        "after": "{tenant} te escucha hasta el final y repite una pregunta cambiando un par de palabras. Esta vez respondes otra cosa.\n\n— Espera. Cada vez me cuentas los hechos en un orden distinto.\n— Solo intento ser preciso.\n— Pues tómate tu tiempo. Porque sigo sin saber qué hiciste, pero ya veo que me ocultas algo.\n\nIntentas explicarte una vez más. El inquilino ya no quiere creerte y da la conversación por terminada."
+      },
+      "long.wrongDoorAfter.result.intimidated": {
+        "before": "Ante tu amenaza, {tenant} retrocede un paso y se calla. Esperas otra pregunta. No llega.",
+        "after": "Te acercas a {tenant} y exiges que terminen las preguntas. El inquilino mira hacia el pasillo y retrocede.\n\n— Vale. Lo he entendido.\n\nNo hay desafío en su respuesta. Añade en voz más baja:\n\n— Pero yo también tengo que dar explicaciones a otros.\n\nTe vas sin más preguntas. El inquilino sigue junto a la mesa, con la lista en la mano."
+      },
+      "long.wrongDoorAfter.result.intimidationFailed": {
+        "before": "«No, espera. Repite lo que acabas de decir.» {tenant} alza la voz. Se acercan los vecinos. Tu amenaza no ha conseguido silencio.",
+        "after": "Tu amenaza se oye desde el pasillo. {tenant} no baja la voz.\n\n— No. Eso aquí, en mi habitación, no.\n— He dicho que hemos terminado.\n— Pues yo no he terminado.\n\nMás allá se abre una puerta. La persona que tienes delante sigue hablando, con las manos temblorosas pero la mirada fija.\n\n— Puedes asustarme. Eso no devolverá lo que falta.\n\nNo consigues que guarde silencio."
+      },
+      "long.wrongDoorAfter.result.gone": {
+        "before": "Esta vez nadie te detiene para hablar del cuarto. Sigues tu camino.",
+        "after": "La puerta sigue allí, pero nadie viene a exigirte explicaciones. Pasas sin saber si el inquilino ha regresado, si alguien recuperó la reserva o si la discusión se celebra en otro lugar."
+      }
+    },
+    "hu": {
+      "long.priceSilence.lead": {
+        "before": "„Elestem.” {patient} ezt ismétli, miközben a Gyengélkedőben a mély hasi vágást vizsgálod. Megemlíted a bejelentést. Egy kéz négy zseton után nyúl. „Nem lehetne csak általánosságban leírni?”",
+        "after": "A gyengélkedőn {patient} egy rongyot szorít a hasán tátongó mély vágásra. Megpróbálod félrehúzni, hogy megnézd a sebet.\n\n– Elestem... Csak elestem – jön rögtön a válasz.\n– Mire estél rá?\n– Egy láda szélére. Már nem emlékszem.\n\nElmondod, hogy a sérülést be kell írni a nyilvántartásba. A beteg a szabad kezével a ruhaujjában kotorászik, és négy zsetont ejt a lepedőre.\n\n– Nem lehetne csak azt írni, hogy „esés”?\n\nA zsetonokat nézed, aztán a választ váró arcot.\n\n– Nem jobb ellátást kérek – teszi hozzá a beteg. – Csak ne kérdezősködj mindenki előtt."
+      },
+      "long.priceSilence.truth.lead": {
+        "before": "„{lender} volt.” {patient} olyan halkan beszél, hogy közelebb kell hajolnod. „Kezelésre kellett a pénz. Nem nekem. Nem tudtam időben visszafizetni.” A vágásra pillant. „Így hajtották be rajtam. És ha feljelented... legközelebb honnan szerzek pénzt?”",
+        "after": "Amikor tovább kérdezed, {patient} elengedi a lepedőt, és a csuklód után kap. Hideg a keze.\n\n– {lender} volt. Kölcsönkértem tőle kezelésre. Nem magamnak. Tegnapelőtt kellett volna visszaadnom.\n– És a vágás?\n– Azt mondtam, fizetni fogok. Erre megkérdezte, miből.\n\nElengedi a kezed. A beteg az ajtó felé néz, majd rád.\n\n– Tudom, azt mondod majd, hogy jelentsem fel. Lehet. De ha legközelebb valaki beteg lesz, kitől kérek kölcsön? Tőled?\n\nNem kötözködni akar. Végre hagyja, hogy megtisztítsd a sebet."
+      },
+      "long.priceSilence.result.silenceKept": {
+        "before": "Annyit írsz be, hogy „baleset”, és nem kérdezel többet. {patient} elteszi a neked szánt zsetonokat. „Köszönöm.”",
+        "after": "A jelentésbe csak annyit írsz: „esés”. A körülményeket üresen hagyod. {patient} a lepedőn maradt négy zsetonra pillant.\n\n– Nem kéred?\n– Nem.\n– Ó.\n\nNehezen visszagyömöszöli őket a ruhaujjába. Befejezed a kötözést. Távozás előtt a beteg visszafordul.\n\n– Köszönöm, hogy elláttad a sebet – mondja először. – És... a másikat is.\n\nA jelentésből nem derül ki, honnan származik a vágás."
+      },
+      "long.priceSilence.result.bribeTaken": {
+        "before": "Elveszed a {amount} zsetont, és annyit írsz a jelentésbe: „elesett”. {patient} várja, mi következik. „Semmi más?” Megrázod a fejed, és összehajtod a lapot.",
+        "after": "Elveszed a {amount} zsetont, és „esés”-t írsz a jelentésbe. {patient} a kezedet figyeli, de nem próbál megállítani.\n\n– Ennyi?\n– A nyilvántartásban igen.\n\nIdeges kis nevetés tör fel, amit rögtön félbeszakít a fájdalom.\n\n– Azt sem tudom, miért kérdeztem. Csak biztos akartam lenni, hogy érted.\n\nÖsszehajtod a lapot. A zsetonok nálad vannak; a seb eredete kimondatlan marad."
+      },
+      "long.priceSilence.result.patientClosed": {
+        "before": "„Megcsúsztam. Ennyi.” {patient} az utolsó öltésig ugyanezt ismételgeti, a plafont bámulva.",
+        "after": "– Elestem – ismétli {patient}.\n– Ezt már mondtad.\n– Akkor miért kérdezed megint?\n\nÖsszeszorítja az állkapcsát, amikor közelebb viszed a tűt. Néhány öltés után vizet kér. Hozol neki. Mire visszatérsz, a történet ugyanaz.\n\n– Elestem. Most már beírod?"
+      },
+      "long.priceSilence.result.lenderReported": {
+        "before": "A bejelentésed nyomán {lender} kerül sorra. Az őrök nagyjából {days} napra félreállítják. Amikor {patient} meghallja a hírt, rögtön megkérdezi: „És ha ez véget ér?”",
+        "after": "A bejelentésed elvezet {lender} nyomára. Az őrök körülbelül {days} napra félreállítják a pénzkölcsönzőt.\n\nAmikor {patient} meghallja, már új kötés van a sebén. Az első reakció nem hála.\n\n– Elvitték?\n– Igen.\n– Mennyi időre?\n\nVálaszolsz. A beteg az ujjain számolja a napokat, aztán megáll.\n\n– És utána?\n\nNincs olyan válaszod, ami megnyugtatná. Az adósság ettől még megmaradt."
+      },
+      "long.priceSilence.result.truthKept": {
+        "before": "Most már tudod a nevet, de nem írod le. {patient} még egyszer megkérdezi: „Ez itt marad köztünk?” Megígéred, hogy nem mondod el másnak.",
+        "after": "A hitelező nevét kihagyod a jelentésből. {patient} a ceruzád hegyét figyeli egészen a sor végéig.\n\n– A sérülést azért beírod, ugye?\n– Igen. A nevet nem.\n– Rendben.\n\nCsend támad, aztán ugyanaz a kérdés másképp:\n\n– És ha valaki más kérdezi?\n\nMegismétled a döntésedet. A beteg nem mosolyog, de végre nem figyeli tovább a nyilvántartást."
+      },
+      "long.priceSilence.result.leveraged": {
+        "before": "Megmondod az árat. {lender} egyenként leszámol {amount} zsetont, közben le sem veszi rólad a szemét. „Ezután elfelejted a nevemet.” Elteszed a pénzt.",
+        "after": "Megkeresed {lender} személyét, és {amount} zsetont követelsz azért, hogy ne beszélj arról, amit tudsz.\n\n– Hatot? Ezért?\n– Jól hallottad.\n\nA pénzkölcsönző előveszi a zsetonokat, és kétszer is megszámolja őket. A harmadiknál egy begurul a pad alá; le kell hajolni érte.\n\n– Tessék. Senkinek sem teszel jót azzal, ha megint beszélsz rólam.\n\nElveszed a pénzt. A pénzkölcsönző feltűnő gondossággal elteszi az erszényét. A beteg sebe ettől sem lett kisebb."
+      },
+      "long.priceSilence.result.leverageFailed": {
+        "before": "{lender} végighallgat az árig, aztán elmosolyodik. „Tudod, mit teszek azokkal, akik tartoznak nekem, és te pénzt jössz kérni?” Egyetlen zseton sem cserél gazdát. A mosoly viszont marad.",
+        "after": "Megmondod az áradat {lender} személyének. Végighallgat, aztán nyugodtan leteszi az asztalra, ami a kezében volt.\n\n– Tudod a nevem, és azt hiszed, ettől már a pénzem is jár?\n\nErősködsz. A pénzkölcsönző az ajtóra pillant.\n\n– Most még hagylak elmenni, mielőtt jelenet lesz belőle. Használd ki.\n\nZseton nélkül távozol. Nem is annyira a fenyegetés nyugtalanít, mint az, milyen nyugodtan mondta."
+      },
+      "long.priceSilence.result.lost": {
+        "before": "A hordágyat elviszik, mielőtt az ügy lezárulna, és vele megy az igazság is.",
+        "after": "Mire visszaérsz az ágyhoz, a hordágy már eltűnt. Egy foltos rongy, egy félig kitöltött lap és senki sem maradt, aki az elejétől elmondaná a történetet. A pultnál érdeklődsz. Azt felelik, más betegek is várnak."
+      },
+      "long.wrongDoor.lead": {
+        "before": "Az Alsó Negyed egyik folyosóján {owner} odaint egy zárt ajtóhoz. „{tenant} tartozik a szoba bérével. Napok óta nem láttam itt senkit.” Egy szerszámot nyújt feléd. „Segítesz kinyitni? Ha elhagyták a szobát, ami bent van, az enyém.”",
+        "after": "Az Alsó Negyed egyik folyosóján {owner} a lepattogzó festéket kapargatja egy ajtón. Vékony szerszám áll ki a zsebéből.\n\n– {tenant} tartozik a lakbérrel. Napok óta várok, nem adhatom ki a szobát egy szellemnek.\n– Tudod, hová ment?\n– Ha tudnám, ott kérném a zsetonjaimat.\n\nFeléd nyújtja a szerszámot, a nyelével előre.\n\n– Segíts egy kicsit. Csak benézünk. Ha üres, legalább valamit visszakapok.\n\nEgy szomszéd résnyire nyitja az ajtaját, felismeri a szerszámot, és rögtön becsukja. A háztulajdonos tovább vár, kinyújtott kézzel."
+      },
+      "long.wrongDoor.search.failure": {
+        "before": "Ajtóról ajtóra kérdezősködsz. {tenant} napok óta senkinek sem került a szeme elé, és azt sem tudja senki, meddig marad távol. Mire visszaérsz, {owner} még mindig vár, szerszámmal a kezében.",
+        "after": "Végigkopogtatod az ajtókat. Az egyik lakó semmit sem hallott, egy másik azt kérdezi, lakbért szedsz-e. Senki sem tudja, hol van {tenant}, vagy mikor jön vissza.\n\nA szoba előtt {owner} az ujjai között forgatja a szerszámot.\n\n– Na?\n– Senki sem tud semmit.\n– Ezt az egész folyosó bejárása nélkül is megmondhattam volna.\n\nNem találtál bizonyítékot arra, hogy elhagyták a szobát."
+      },
+      "long.wrongDoor.search.success": {
+        "before": "Egy szomszédasszony elmondja, hogy {tenant} napszámos munkát talált a Bástya egy másik részén, és pár napon belül hazajön. Amikor ezt elmagyarázod az ajtónál, ennyi a válasz: „Na? Kinyitjuk, vagy sem?”",
+        "after": "Egy szomszéd megállít, mielőtt továbbmennél.\n\n– {tenant} napszámos munkát talált a Bástya másik végén. Csak néhány napra ment el. Azt kérte, figyeljek az ajtóra, nem azt, hogy helyette fizessek.\n\nAmikor elmondod a hírt, a szerszámot tartó kéz meg sem mozdul.\n\n– Tehát visszajön. És a tartozásával én mit csináljak?\n\nA szomszéd hamarosan visszavárja. Ettől még nincs vége a vitának."
+      },
+      "long.wrongDoor.cache.lead": {
+        "before": "Nincs holttest. A szobában élelmet, vizet és gyógyszereket tárolnak együtt. A zsetonok mellett kézzel írt névlista hever. Ebből többeknek is jutna; talán közösen tették félre. {owner} már mondta, hogy mindent elvinne.",
+        "after": "Enged a zár. A szoba nem üres: egy takaró alatt élelemadagok, vizes fiolák és gyógyszerek sorakoznak. A zsetonok mellett nevekkel és apró számokkal teleírt lap fekszik.\n\n– Na, hát mégis van itt valami – sóhajtja {owner}, és már nyúlna érte.\n\nFelemeled a lapot. Ugyanaz a név több sorban szerepel, különböző összegekkel. Nem elhagyott holmi ez: több ember közösen gyűjthette össze a készletet.\n\n– Én viszont annyit látok, hogy fedezi a lakbért – feleli a háztulajdonos, még mielőtt kérdeznél."
+      },
+      "long.wrongDoor.cache.alone": {
+        "before": "Előbb léptél be az ajtón, mint a tulaj. Néhány pillanatig ő nem tudja, mi van a szobában. Te igen.",
+        "after": "Egyedül léptél be. A folyosóról még behallatszanak a hangok, itt csak egy lavórba csöpögő vizet hallasz. Van időd megnézni a listát és a csomagokat, mielőtt valaki megkérdezi, mit csinálsz."
+      },
+      "long.wrongDoor.result.owner": {
+        "before": "{owner} összeszedi a csomagokat és a zsetonokat. „Ez legalább a lakbér egy részét fedezi.” A névlista a padlón marad, a készletek pedig kikerülnek a szobából.",
+        "after": "Hagyod, hogy {owner} összeszedje a csomagokat. Gondosan megszámolja őket, mint a pénzt, amit már nem remélt viszontlátni.\n\n– A lakbér egy része legalább megvan.\n– És a listán lévő nevek?\n– Majd válaszolok annak, aki megkeres.\n\nA lista a padlón marad. A lépcsőről még hallod a zsákok zörgését. A közös készletből semmi sem került vissza a befizetőkhöz."
+      },
+      "long.wrongDoor.result.protected": {
+        "before": "Visszateszed a csomagokat, hogy ne legyenek szem előtt, és becsukod az ajtót. {owner} csak ennyit hall tőled: „Nincs ott semmi, amit el lehetne vinni.” A tartalék a szobában marad.",
+        "after": "Visszateszed a csomagokat a takaró alá, és becsukod az ajtót. {owner} a vállad fölött próbál benézni.\n\n– Mi volt bent?\n– Semmi, amit elvihetnél.\n– Ez nem válasz.\n\nMég egy pillanatig magadnál tartod a szerszámot, amíg a követelő kéz vissza nem húzódik. A készlet a helyén marad, de a lakbér körüli vita nem oldódott meg."
+      },
+      "long.wrongDoor.result.confiscated": {
+        "before": "A tartalékot a hivatalos raktárakba viszik, a névlistát a jelentéshez csatolják. Még egyszer visszanézel a szobába: üresen maradt a csomagok helye.",
+        "after": "Az őrök leltárt készítenek. Új lapra írják az élelmet és a gyógyszert, majd elteszik a régi névsort.\n\n– Szólnak ezeknek az embereknek? – kérdezi valaki a folyosón.\n– Fel lesz jegyezve.\n– Nem ezt kérdeztem.\n\nA készlet a hivatalos raktárba kerül. A szoba nagyobbnak tűnik az üres sarokkal."
+      },
+      "long.wrongDoor.result.skimmed": {
+        "before": "Zsebre teszel {amount} zsetont. Megpróbálsz egy adag élelmet is eltenni a holmid közé, aztán a tartalék többi részét visszateszed a helyére.",
+        "after": "Zsebre teszed a {amount} zsetont, és elveszel egy adag élelmet. A rosszul lezárt csomagból néhány morzsa kihullik; az ujjaiddal felszeded, mielőtt visszahúzod a takarót.\n\nHang hallatszik a folyosón. Mozdulatlan maradsz, amíg el nem távolodik.\n\nA készlet java ott marad. Aki később számol, annyi hiányt talál majd, hogy kérdezni kezdjen."
+      },
+      "long.wrongDoor.result.guards": {
+        "before": "Az őrök kinyitják a szobát, és a készletet be nem jelentett tartaléknak tekintik. Hivatalos kezekbe kerül, mielőtt {tenant} megtudná, hogy feltörték az ajtaját.",
+        "after": "Nem magad nyitod ki a szobát, hanem az őröket hívod. Átveszik az ajtót, majd a bent talált, nyilvántartásba nem vett készletet is.\n\n– Ki mondta, hogy ezt elhagyták? – kiáltja egy szomszéd.\n– Oszoljanak!\n\nA csomagokat a hivatalos raktárba viszik. {tenant} nincs itt, hogy elmagyarázza a névsort, és senki sem ígéri, hogy megvárja."
+      },
+      "long.wrongDoor.result.paymentRefused": {
+        "before": "{owner} visszahúzza a kezét. „Fizessek, hogy kinyisd a saját ajtómat? Nem.” Az ajánlatnak vége; a szoba zárva marad.",
+        "after": "– Három zseton a segítségért – ajánlod.\n\n{owner} a szerszámra, majd rád néz.\n\n– Három? Azért, hogy kinyissam a saját bérbe adott szobám? Ilyen áron még én fogok lakbérrel tartozni a szomszédaimnak.\n\nA szerszám visszakerül a zsebbe. Nem kapsz pénzt, az ajtó zárva marad."
+      },
+      "long.wrongDoor.result.searchStopped": {
+        "before": "Anélkül térsz vissza, hogy megtudtad volna, hol van {tenant}. „Na?” {owner} szerszámmal a kezében vár. Megrázod a fejed, és elmész, az ajtót zárva hagyva.",
+        "after": "Hír nélkül térsz vissza {tenant} felől. {owner} még mindig az ajtó előtt áll, a szerszám mintha egyre nehezebb lenne a kezében.\n\n– Na, mehetünk?\n– Nem. Nincs bizonyítékom rá, hogy elhagyták a szobát.\n– Megnézném, milyen türelmes vagy, ha neked tartoznának.\n\nA zárhoz sem nyúlsz, úgy távozol."
+      },
+      "long.wrongDoor.result.leftClosed": {
+        "before": "Zárva hagyod az ajtót: a szomszédasszony szerint {tenant} hamarosan visszatér. Mögötted tiltakozás hallatszik. „És a lakbér? Arra én is várok!” Elmész, a zárhoz nem nyúlsz.",
+        "after": "Elmondod, hogy {tenant} néhány napon belül visszatér, és nem vagy hajlandó kinyitni a szobát.\n\n– És addig én miből éljek? – kérdezi a háztulajdonos.\n\nA szomszéd kidugja a fejét az ajtón.\n\n– Nekem is tartoznak pénzzel, mégsem megyek be más szobájába.\n\nAz ajtó zárva marad. Senki sem boldog, de a zár sértetlen."
+      },
+      "long.wrongDoor.result.caughtAlone": {
+        "before": "{owner} megragadja a válladat, épp amikor elé akarnál vágni. „Ennyire sietsz megnézni, mi van bent?” Félre kell állnod. A szerszámot nem engedi el, az ajtó pedig zárva marad.",
+        "after": "Megpróbálsz tanúk nélkül bejutni. {owner} a zár közelében kap rajta.\n\n– Megmondanád, mit műveltél?\n– Csak ellenőriztem valamit.\n– Nélkülem? Abban a szobában, amiről az imént beszéltem?\n\nA háztulajdonos visszaveszi a szerszámot, és félreállít. Az ajtó zárva marad; egyedül nem jutottál be."
+      },
+      "long.wrongDoor.result.refused": {
+        "before": "Nem vagy hajlandó hozzányúlni az ajtóhoz. {owner} vállat von: majd akad más kéz, vagy jönnek az őrök. Egyelőre zárva marad.",
+        "after": "Nem vagy hajlandó hozzányúlni az ajtóhoz. {owner} úgy néz rád, mintha egy láda cipelését tagadtad volna meg.\n\n– Persze, nem te futsz a lakbér után.\n\nA szerszám eltűnik a zsebben.\n\n– Megkérek valaki mást. Vagy az őröket.\n\nTovábbmész. Egyelőre nem nyúltak a zárhoz."
+      },
+      "long.wrongDoor.result.gone": {
+        "before": "Már nem kérik, hogy törd fel ezt az ajtót. Továbbmész.",
+        "after": "A beszélgetésre már nem kerül sor. Elhaladsz az ajtó mellett, de senki sem nyújt szerszámot, és nem kér, hogy foglalj állást. Nem tudsz meg többet."
+      },
+      "long.wrongDoorAfter.lead.ownerTookCache": {
+        "before": "{tenant} hazatér: a szoba nyitva, a közös tartalék eltűnt. {owner} esküszik, hogy elhagyott holmi volt, és semmit sem ad vissza. {tenant} pedig az egész folyosótól hallotta már, hogy te is ott voltál, amikor az ajtó engedett.",
+        "after": "Mire {tenant} végre hazaér, az ajtó már nem zár rendesen. A csomagok, a fiolák és több ember közös pénze eltűnt. {owner} megjelenik a folyosón, mielőtt bárki végigmondhatná, mi történt.\n\n– Elvettem, amivel tartoztál. Elmentél.\n– Dolgozni mentem. Nem meghalni.\n– A lakbért itt hagyhattad volna.\n\n{tenant} lehajol a gyűjtés résztvevőinek összegyűrt listájáért. A papír egyik sarka sehogy sem akar kisimulni.\n\n– Ezen a lapon olyanok is vannak, akik gyógyszert adtak bele. Nekik is azt mondod majd, hogy abból hajtottad be rajtam a lakbért?\n\nA tulajdonos erre nem felel. A lakó ekkor észrevesz téged.\n\n– És te? Azt mondták, ott voltál. Mi történt?"
+      },
+      "long.wrongDoorAfter.lead.cacheConfiscated": {
+        "before": "{tenant} hazaért, és nyitva találta a szobát, a tartalékot lefoglalva. Mögötte többen a listán szereplők közül azt kérdezik, mit kezd vele a hatóság. „Miért adtad oda nekik? A miénk volt.”",
+        "after": "Ferdén felragasztott hivatalos értesítés lóg az ajtón. {tenant} megpróbálja úgy leszedni, hogy ne szakadjon el. A folyosón már ketten várnak azok közül, akiknek a neve szerepelt a listán.\n\n– Mindent elvittek? A gyógyszert is?\n– Azt mondják, nem volt nyilvántartva – feleli egy szomszéd.\n– Persze, hogy nem. Azért adtuk össze, mert külön-külön egyikünknek sem volt elég.\n\nA papír mégis elszakad. Senki sem nevet. A lakó feléd fordul.\n\n– Ott voltál, amikor jöttek? Mondd el, mit vittek el."
+      },
+      "long.wrongDoorAfter.lead.playerSkimmed": {
+        "before": "{tenant} megszámolja a zsetonokat, majd újrakezdi. „Hiányzik belőlük. Ott voltál, amikor kinyitották az ajtót. Ki nyúlt a tartalékhoz?”",
+        "after": "{tenant} sorba rakja a zsetonokat az asztalon. Egyszer megszámolja, aztán elölről kezdi, félretolva a már számolt darabokat.\n\n– Nem. Ennél több volt itt.\n\nA takaró visszakerült a csomagokra, de egy adag étel is hiányzik. Egy szomszéd találgatni kezd, ám azonnal félbeszakítják.\n\n– Nem vádolok senkit. Azt kérdezem, ki járt bent.\n\nFeléd fordulnak a tekintetek. A lakó megkér, mondd el, hogyan nyílt ki az ajtó, és a zsetonokhoz sem nyúl, amíg válaszolsz."
+      },
+      "long.wrongDoorAfter.lead.cacheProtected": {
+        "before": "{tenant} hazatér, és érintetlenül, rejtve találja a tartalékot. A szomszédok hamar elmesélik, hogy {owner} be akart jutni, és hogy te akadályoztad meg, hogy a készlet eltűnjön.",
+        "after": "Hazatérve {tenant} a takaró alatt találja az érintetlen közös tartalékot, a lista is ott van a csomagok mellett. A folyosón elmesélik, hogyan akarta {owner} kinyittatni az ajtót, és hogy te akadályoztad meg a készlet elvitelét.\n\n– Tényleg azt mondta, hogy elhagyott holmi?\n\nEgy szomszéd megerősíti. A lakó két fiolát is megnéz, mielőtt visszahúzza a takarót.\n\n– Hagynom kellett volna egy üzenetet. Eszembe jutott, de akkor meg eggyel többen tudták volna.\n\nElmondod, mit tettél. A lakó végre rád néz.\n\n– Jó. Köszönöm. Most mondom, mert mindjárt megint az egész folyosóra haragudni fogok."
+      },
+      "long.wrongDoorAfter.result.protectedThanks": {
+        "before": "{tenant} köszönetet mond, és ragaszkodik hozzá: „Ha kell valami, keress meg. Komolyan.” Bólintasz. „Rendben.”",
+        "after": "{tenant} a folyosó végén ér utol.\n\n– Várj. Ma nincs mit adnom. Úgy értem, zsetonom nincs.\n– Nem is kértem.\n– Tudom. Pont ez bosszant.\n\nMegrántja a ruhaujját, aztán feladja, hogy jobb szavakat találjon.\n\n– Ha egyszer segítség kell, keress meg. Igazi szívességre gondolok, nem udvariasságra.\n\nElfogadod. A lakó visszamegy a szobájához; ott már valaki a gyógyszerek felől érdeklődik."
+      },
+      "long.wrongDoorAfter.result.protectedNoDebt": {
+        "before": "Nem akarod, hogy bárki tartozzon neked. {tenant} másképp próbálja megköszönni, nem talál módot rá, végül kezet fog veled, kicsit tovább a kelleténél.",
+        "after": "– Nem – feleled. – Nem tartozol semmivel.\n\n{tenant} összehúzza a szemét.\n\n– Nem hagynád, hogy egyszerűen megköszönjem?\n– Már megtetted.\n– Igen, és örülnék, ha nem felelnél mindenre.\n\nErre már nevetsz. A lakó is elneveti magát egy pillanatra, aztán visszatér a fáradt arckifejezés. Kezet fogtok. A közös tartalék megmaradt; a lakbér körüli vita még nem ért véget."
+      },
+      "long.wrongDoorAfter.result.truth": {
+        "before": "Mindent elmondasz, sorban, szépítés nélkül. {tenant} közbevág: „Várj. És te mit csináltál akkor?” Visszatérsz ahhoz, amikor kinyílt az ajtó, és pontosan elmondod, te mit tettél.",
+        "after": "Sorban elmondod a történteket. {tenant} akkor szakít félbe, amikor az ajtó kinyitásához érsz.\n\n– Várj. Te pontosan hol álltál?\n\nElmondod, mit tettél, és mit hagytál megtörténni. Egy szomszéd hozzátenné a maga változatát, de a lakó megkéri, várjon.\n\n– Tudnom kell. Nem az érdekel, ki tud hangosabban beszélni.\n\nBefejezed. Köszönetet nem kapsz. Legalább annyira pontos a beszámolód, hogy a lakó tovább tudjon kérdezősködni."
+      },
+      "long.wrongDoorAfter.result.compensated": {
+        "before": "{amount} zsetont fizetsz kárpótlásul. {tenant} szó nélkül elveszi és megszámolja őket.",
+        "after": "Leteszel {amount} zsetont az asztalra. {tenant} megszámolja, majd a lista mellé tolja őket.\n\n– Nyolc. Rendben.\n– Nem pótol mindent.\n– Tudom. Nagyon is tudom.\n\nA lakó feláll, hogy megnézze a megmaradt fiolákat, aztán megáll.\n\n– Elfogadom a pénzt. Akik beadtak a tartalékba, azoknak szükségük van rá. De ne kérd, hogy azt mondjam, ezzel minden el van intézve.\n\nNem kéred."
+      },
+      "long.wrongDoorAfter.result.cannotPay": {
+        "before": "Újraszámolod a zsetonokat. Nincs meg a szükséges {amount}.",
+        "after": "A lakó előtt kifordítod a zsebeidet. A szükséges {amount} zseton nincs meg.\n\n– Nincs elég?\n– Nincs.\n– Akkor miért ajánlottad fel, hogy fizetsz?\n\nNincs jó válaszod. A lakó felveszi a befizetők listáját, és gondosan összehajtja, mintha csak a kezét akarná lefoglalni. A kártérítést nem fizetted ki."
+      },
+      "long.wrongDoorAfter.result.lieHeld": {
+        "before": "A történeted megállja a helyét. {tenant} most már arról beszél, hogy {owner} adjon magyarázatot a történtekre. Nem javítasz ki semmit, és amint lehet, elköszönsz.",
+        "after": "Azt állítod, hogy {owner} a megkérdezésed nélkül cselekedett. {tenant} két részletet is megismételtet veled, aztán az ajtó felé néz.\n\n– Akkor vele kell beszélnem.\n– Igen.\n– Könnyű ezt mondanod.\n\nA lakó zsebre teszi a befizetők listáját, és hagy elmenni. Egyelőre hihető a történeted. De nem mondott le arról, hogy megtudja az igazat."
+      },
+      "long.wrongDoorAfter.result.lieFailed": {
+        "before": "{tenant} egy részletnél megállít. Kijavítod magad, túl későn. „Miért változtatod meg a történetet?” A magyarázatod összeomlott.",
+        "after": "{tenant} végighallgat, aztán kissé más szavakkal megismétel egy kérdést. Most másként felelsz.\n\n– Várj csak. Valahányszor megkérdezlek, más sorrendben meséled el.\n– Csak pontosítani próbálok.\n– Akkor ne siess. Mert még mindig nem tudom, mit csináltál, de azt már látom, hogy valamit eltitkolsz.\n\nMég egyszer magyarázkodni próbálsz. A lakó többé nem akar hinni neked, és lezárja a beszélgetést."
+      },
+      "long.wrongDoorAfter.result.intimidated": {
+        "before": "A fenyegetésedre {tenant} hátralép, és elhallgat. Várod, jön-e még egy kérdés. Nem jön.",
+        "after": "Közelebb lépsz {tenant} felé, és követelve kéred, hogy hagyja abba a kérdezősködést. A lakó a folyosó felé pillant, majd hátrál.\n\n– Rendben. Megértettem.\n\nA válaszban nincs kihívás. Halkabban hozzáteszi:\n\n– De nekem is el kell számolnom másokkal.\n\nTovábbi kérdés nélkül elmész. A lakó az asztal mellett marad, kezében a listával."
+      },
+      "long.wrongDoorAfter.result.intimidationFailed": {
+        "before": "„Nem, várj. Mondd el még egyszer.” {tenant} felemeli a hangját. Közelebb jönnek a szomszédok. A fenyegetéssel nem sikerült elhallgattatnod.",
+        "after": "Fenyegetésed még a folyosón is hallatszik. {tenant} nem halkítja le a hangját.\n\n– Nem. Ezt az én szobámban nem csinálod.\n– Azt mondtam, végeztünk.\n– Én még nem végeztem.\n\nTávolabb kinyílik egy ajtó. A veled szemben álló ember folytatja; a keze remeg, de állja a tekinteted.\n\n– Megijeszthetsz. Attól még nem kerül vissza, ami hiányzik.\n\nNem sikerül elhallgattatnod."
+      },
+      "long.wrongDoorAfter.result.gone": {
+        "before": "Ezúttal senki sem állít meg, hogy a szobáról beszéljen. Mész tovább.",
+        "after": "Az ajtó még ott van, de senki sem kér számon. Elmész mellette, és nem tudod, visszatért-e már a lakó, visszakerült-e a tartalék, vagy a vita egyszerűen máshol zajlik."
+      }
+    }
+  }
+}

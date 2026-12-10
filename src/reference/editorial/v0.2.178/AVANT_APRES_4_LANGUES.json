@@ -1,0 +1,394 @@
+[
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.merchant",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "{merchant} répète son accusation, mais change deux fois l’heure supposée du vol et ne sait pas dire où se trouvait exactement la pomme disparue.",
+    "after": "— Elle a pris la pomme, répète {merchant}. Vous lui demandez l'heure. Il en donne une, se reprend, puis la change encore. — Enfin, ça s'est passé pendant le service. Quand vous lui demandez où se trouvait précisément la pomme, il ne sait plus répondre. Son accusation, elle, n'a pas bougé."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.merchant",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "{merchant} repeats the accusation, but shifts the alleged theft time twice and cannot identify where the missing apple had been displayed.",
+    "after": "“She took the apple,” {merchant} repeats. You ask when. He gives a time, corrects himself, then changes it again. “Well, it was during the shift.” When you ask exactly where the apple had been, he cannot tell you. The accusation itself has not changed."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.merchant",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "{merchant} repite la acusación, pero cambia dos veces la hora del supuesto robo y no sabe precisar dónde estaba expuesta la manzana desaparecida.",
+    "after": "— Se llevó la manzana —repite {merchant}. Le preguntas a qué hora. Da una, se corrige y vuelve a cambiarla. — Bueno, fue durante el turno. Cuando le preguntas dónde estaba exactamente la manzana, ya no sabe responder. La acusación, en cambio, no ha cambiado."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.merchant",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "{merchant} megismétli a vádat, de kétszer is megváltoztatja a feltételezett lopás időpontját, és nem tudja pontosan megmondani, hol volt a hiányzó alma.",
+    "after": "– Elvitte az almát – ismétli {merchant}. Megkérdezed, mikor. Mond egy időpontot, kijavítja, aztán újra megváltoztatja. – Hát, a műszak alatt történt. Amikor azt kérdezed, pontosan hol volt az alma, már nem tud felelni. A vádja viszont változatlan."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.woman",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Le récit de {woman} ne bouge pas. {merchant} lui a proposé un arrangement qui ressemblait fort à une menace ; elle a refusé, et l’accusation est tombée juste après. Elle jure n’avoir jamais touché au stock de l’étal.",
+    "after": "{woman} attend que vous terminiez votre question. « {merchant} appelait ça un arrangement. Moi, j’ai entendu une menace. J’ai refusé, et alors il m’a accusée. » Elle affirme n’avoir jamais touché au stock de l’étal. Quand vous lui faites reprendre les faits, sa version reste la même."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.woman",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "{woman}'s account doesn't shift. {merchant} offered her an arrangement that sounded a lot like a threat; she refused, and the accusation came right after. She swears she never touched the stall's stock.",
+    "after": "{woman} waits for you to finish the question. “{merchant} called it an arrangement,” she says. “To me it sounded like a threat. I said no, and then he accused me.” She insists she never touched the stall’s stock. When you ask her to go through it again, her account stays the same."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.woman",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "El relato de {woman} no se mueve. {merchant} le propuso un arreglo que sonaba mucho a amenaza; ella se negó, y la acusación llegó justo después. Jura que nunca tocó la mercancía del puesto.",
+    "after": "{woman} espera a que termines la pregunta. — {merchant} lo llamó un arreglo —dice—. A mí me sonó a amenaza. Le dije que no y entonces me acusó. Asegura que nunca tocó la mercancía del puesto. Cuando le pides que lo cuente de nuevo, su versión no cambia."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.woman",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "{woman} vallomása nem változik. {merchant} olyan alkut ajánlott neki, ami nagyon is fenyegetésnek hangzott; a nő nemet mondott, és a vád rögtön ezután jött. Esküszik, hogy sosem nyúlt a stand készletéhez.",
+    "after": "{woman} megvárja, amíg befejezed a kérdést. – {merchant} ezt megegyezésnek nevezte – mondja. – Nekem fenyegetésnek hangzott. Nemet mondtam, és utána megvádolt. Állítja, hogy hozzá sem nyúlt a stand készletéhez. Amikor újra elmondatod vele, nem változtat a történetén."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.separate",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Interrogés séparément, ils divergent sur l’heure et l’ordre des faits. La version de {woman} correspond à la cloche du marché ; celle de {merchant}, non.",
+    "after": "Vous les interrogez séparément. Sur l'ordre des faits et sur l'heure, leurs réponses se contredisent. La version de {woman} coïncide avec la cloche du marché ; celle de {merchant} non. Une fois les dépositions rapprochées, vous ne pouvez pas faire comme si ces différences n'existaient pas."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.separate",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "Separated, they disagree on the time and sequence. {woman}'s version matches the market bell; {merchant}'s version does not.",
+    "after": "You question them separately. Their answers clash over both the order of events and the time. {woman}’s account matches the market bell; {merchant}’s does not. Once you put the statements side by side, the discrepancies cannot be wished away."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.separate",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "Interrogados por separado, discrepan sobre la hora y la secuencia. La versión de {woman} coincide con la campana del mercado; la de {merchant}, no.",
+    "after": "Los interrogas por separado. Sus respuestas chocan tanto en el orden de los hechos como en la hora. La versión de {woman} coincide con la campana del mercado; la de {merchant}, no. Al comparar las declaraciones, ya no puedes fingir que esas diferencias no existen."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.statements.separate",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "Külön kihallgatva eltérően beszélnek az időpontról és a sorrendről. {woman} változata egyezik a piaci haranggal; {merchant} változata nem.",
+    "after": "Külön hallgatod meg őket. Az események sorrendjéről és időpontjáról is ellentmondanak egymásnak. {woman} beszámolója egybevág a piaci harang idejével, {merchant} változata nem. Amikor egymás mellé teszed a vallomásokat, az eltéréseket nem lehet félresöpörni."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.witnesses",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Deux vendeurs voisins se souviennent de la dispute, mais aucun n’a vu {woman} prendre quoi que ce soit ; l’un d’eux a vu {merchant} déplacer une pomme derrière le comptoir ensuite.",
+    "after": "Deux vendeurs voisins se souviennent de la dispute. — J’ai entendu les voix, pas vu de vol — précise l’un. L’autre confirme ne pas avoir vu {woman} prendre quoi que ce soit, puis ajoute : — En revanche, j’ai vu {merchant} déplacer une pomme derrière son comptoir, après. Vous consignez les deux déclarations sans en faire davantage qu’elles ne disent."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.witnesses",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "Two nearby vendors remember the argument, but neither saw {woman} take anything; one saw {merchant} move an apple behind the counter afterward.",
+    "after": "Two neighbouring sellers remember the argument. “I heard the shouting. I didn’t see a theft,” one says. The other also says they never saw {woman} take anything, then adds, “But afterward I did see {merchant} move an apple behind his counter.” You record both accounts without making them say more than they do."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.witnesses",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "Dos vendedores cercanos recuerdan la discusión, pero ninguno vio a {woman} llevarse nada; uno vio a {merchant} mover una manzana detrás del mostrador después.",
+    "after": "Dos vendedores vecinos recuerdan la discusión. — Oí las voces; no vi ningún robo —aclara uno. El otro tampoco vio que {woman} se llevara nada, pero añade: — Después sí vi a {merchant} mover una manzana detrás del mostrador. Anotas ambos testimonios sin hacerles decir más de lo que dicen."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.witnesses",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "Két közeli árus emlékszik a vitára, de egyikük sem látta, hogy {woman} bármit elvett volna; egyikük később látta, hogy {merchant} egy almát a pult mögé tett.",
+    "after": "Két szomszédos árus emlékszik a vitára. – Hallottam a kiabálást, de lopást nem láttam – mondja az egyik. A másik sem látta, hogy {woman} bármit elvett volna, aztán hozzáteszi: – Utána viszont láttam, hogy {merchant} egy almát a pult mögé tett. Mindkét vallomást úgy jegyzed fel, ahogy elhangzott."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.pressure",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Vous haussez le ton, et eux aussi. {merchant} répète son accusation. {woman} répète que tout a commencé après son refus. Personne ne cède, et rien ne prouve le vol.",
+    "after": "Vous haussez le ton. {merchant} hausse le sien : — Je vous dis qu'elle l'a prise ! {woman} réplique aussitôt : — Et moi je vous dis que tout a commencé quand j'ai refusé ! Vous les faites répéter, plus fort encore. Personne ne cède. La colère a rempli l'étal, pas le dossier : rien ne prouve le vol."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.pressure",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "You raise your voice, and so do they. {merchant} repeats the accusation. {woman} repeats that it all started after her refusal. Nobody gives way, and nothing proves the theft.",
+    "after": "You raise your voice. {merchant} raises his: “I'm telling you, she took it!” {woman} fires back: “And I'm telling you this started when I refused!” You make them repeat themselves, louder still. Neither gives way. The stall is full of anger; the case file has no proof of a theft."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.pressure",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "Levantas la voz, y ellos también. {merchant} repite la acusación. {woman} repite que todo empezó después de su negativa. Nadie cede, y nada prueba el robo.",
+    "after": "Alzas la voz. {merchant} alza la suya: — ¡Le digo que se la llevó! {woman} replica de inmediato: — ¡Y yo le digo que todo empezó cuando me negué! Les haces repetirlo, todavía más alto. Nadie cede. El puesto se llena de rabia; el expediente, de ninguna prueba del robo."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.pressure",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "Felemeled a hangod, és ők is. {merchant} megismétli a vádat. {woman} megismétli, hogy minden a visszautasítása után kezdődött. Senki sem enged, és semmi sem bizonyítja a lopást.",
+    "after": "Felemeled a hangod. {merchant} még hangosabban felel: – Mondom, hogy elvitte! {woman} azonnal visszavág: – Én meg azt mondom, hogy minden azután kezdődött, hogy nemet mondtam! Újra elmondatod velük, még hangosabban. Egyik sem enged. A stand tele lesz haraggal, az ügyirat viszont nem kerül közelebb a lopás bizonyításához."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.stock",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Le compte de l’étal tombe juste avec le registre du matin. Il ne manque pas une pomme.",
+    "after": "Vous reprenez les comptes de l'étal à partir du registre du matin. Une pomme après l'autre, le total tombe juste. Vous recommencez pour être certain : toujours juste. L'accusation tient en quelques mots ; les chiffres, eux, ne montrent aucune pomme manquante."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.stock",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "The stall count tallies with the morning ledger. Not a single apple is missing.",
+    "after": "You recount the stall’s stock against the morning ledger. Apple by apple, the numbers match. You count again to be sure. They still match. The accusation takes only a few words; the figures show no missing apple."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.stock",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "El recuento del puesto cuadra con el registro de la mañana. No falta ni una manzana.",
+    "after": "Vuelves a contar las existencias del puesto según el registro de la mañana. Manzana por manzana, las cifras cuadran. Lo repites para asegurarte: siguen cuadrando. La acusación cabe en pocas palabras; las cuentas no muestran ninguna manzana desaparecida."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.counter.stock",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "A stand készlete egyezik a reggeli nyilvántartással. Egyetlen alma sem hiányzik.",
+    "after": "Újraszámolod a stand készletét a reggeli nyilvántartás alapján. Almáról almára minden egyezik. A biztonság kedvéért újrakezded: megint egyezik. A vád néhány szóban elfér, de a számok szerint egyetlen alma sem hiányzik."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.inspect",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Le tampon du ticket est antérieur à l’heure que donne {merchant} pour le vol. {woman} faisait donc la queue au guichet des rations au moment où il la dit devant l’étal.",
+    "after": "Vous relisez l'heure imprimée sur le ticket, puis l'heure donnée par {merchant}. Ce n'est pas un petit écart : le tampon est antérieur au vol allégué. Au moment où il place {woman} devant son étal, le ticket la situe dans la file du guichet des rations. Les deux récits ne peuvent pas tenir ensemble."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.inspect",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "The chit was stamped before the time {merchant} gives for the theft. So {woman} was queuing at the ration desk when he claims she was at the stall.",
+    "after": "You read the time stamped on the ration chit, then the time {merchant} gave. This is not a minor discrepancy: the stamp predates the alleged theft. At the moment he places {woman} at his stall, the chit places her in the ration queue. Both accounts cannot be right."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.inspect",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "El vale se selló antes de la hora que {merchant} da para el robo. Así que {woman} hacía cola en el mostrador de raciones cuando él dice que estaba en el puesto.",
+    "after": "Lees de nuevo la hora estampada en el vale y la que dio {merchant}. No es una diferencia menor: el sello es anterior al supuesto robo. Cuando él sitúa a {woman} ante su puesto, el vale la sitúa en la cola de las raciones. Las dos versiones no pueden ser ciertas a la vez."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.inspect",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "A jegyet korábban bélyegezték le, mint ahogy {merchant} szerint a lopás történt. {woman} tehát az adagpultnál állt sorban, amikor a férfi szerint a standnál volt.",
+    "after": "Újra elolvasod az adagjegyen lévő időpontot, aztán azt, amit {merchant} mondott. Ez nem apró eltérés: a pecsét korábbi, mint az állítólagos lopás. Amikor ő {woman} személyét a standjához helyezi, a jegy szerint az illető az adagolóhelyen állt sorban. A két beszámoló nem lehet egyszerre igaz."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.askClerk",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Le greffier du marché reconnaît le ticket : il est authentique, et l’heure tamponnée est la bonne. La chronologie de {merchant} ne tient pas.",
+    "after": "Le greffier du marché examine le ticket. — Oui, c'est le bon tampon. Vous lui demandez de vérifier l'heure. — Elle aussi est correcte. Pourquoi ? Vous lui exposez la chronologie de {merchant}. Le greffier vous rend le papier sans chercher à conclure à votre place : l'heure du marchand ne tient pas."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.askClerk",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "The market clerk knows the chit at once: it's genuine, and the stamped time is right. {merchant}'s timeline doesn't hold up.",
+    "after": "The market clerk examines the chit. “Yes, that's the right stamp.” You ask him to check the time. “That is correct too. Why?” You give him {merchant}’s timeline. He hands back the paper without drawing the conclusion for you: the merchant’s account does not add up."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.askClerk",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "El secretario del mercado reconoce el vale: es auténtico y la hora sellada es correcta. La cronología de {merchant} no se sostiene.",
+    "after": "El secretario del mercado examina el vale. — Sí, es el sello auténtico. Le pides que compruebe la hora. — También es correcta. ¿Por qué? Le cuentas la cronología de {merchant}. Te devuelve el papel sin sacar la conclusión por ti: la hora del comerciante no se sostiene."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.askClerk",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "A piaci írnok felismeri a jegyet: valódi, és a rábélyegzett idő is stimmel. {merchant} időrendje nem állja meg a helyét.",
+    "after": "A piaci írnok megvizsgálja a jegyet. – Igen, ez a valódi pecsét. Megkéred, ellenőrizze az időpontot is. – Az is helyes. Miért? Elmondod neki {merchant} időrendjét. Visszaadja a papírt anélkül, hogy helyetted vonna le következtetést: a kereskedő időpontja nem állja meg a helyét."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.dismiss",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Sans le ticket, le trou dans les horaires reste béant. Et rien d’autre ne vient appuyer l’accusation de {merchant}.",
+    "after": "Vous laissez le ticket de côté. Il aurait peut-être permis de trancher une question d'heure, mais vous ne le vérifiez pas. La chronologie reste trouée et aucune autre pièce n'appuie l'accusation de {merchant}. Le dossier n'est pas plus solide parce que vous avez cessé de regarder le papier."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.dismiss",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "Without the chit, the hole in the timeline stays wide open. And nothing else backs up {merchant}'s accusation.",
+    "after": "You put the chit aside. It might have helped settle the question of time, but you do not check it. The timeline still has a hole in it, and nothing else supports {merchant}’s accusation. The case is no stronger for your having stopped looking at the paper."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.dismiss",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "Sin el vale, el hueco en los horarios sigue abierto. Y nada más respalda la acusación de {merchant}.",
+    "after": "Dejas a un lado el vale. Tal vez habría permitido aclarar la cuestión de la hora, pero no lo compruebas. La cronología sigue llena de huecos y ninguna otra prueba respalda la acusación de {merchant}. El expediente no se vuelve más sólido porque hayas dejado de mirar el papel."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.finding.rationChit.dismiss",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "A jegy nélkül az időrendben tátongó lyuk megmarad. És semmi más nem támasztja alá {merchant} vádját.",
+    "after": "Félreteszed a jegyet. Talán segített volna tisztázni az időpontot, de nem ellenőrzöd. Az időrendben továbbra is rés tátong, és semmi más nem támasztja alá {merchant} vádját. Attól, hogy már nem nézed a papírt, az ügy nem lesz megalapozottabb."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.statements",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Autour de l’étal, les clients baissent la voix dès que vous leur demandez l’heure exacte de la dispute. Personne ne veut signer sa version.",
+    "after": "Quand vous demandez aux clients l'heure exacte de la dispute, les conversations baissent d'un ton. — Je me souviens de la dispute, dit quelqu'un, mais ne me faites pas signer ça. Les autres ne se montrent pas plus précis. Vous repartez sans témoignage qu'on accepte d'assumer par écrit."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.statements",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "Around the stall, customers lower their voices when you ask the exact time of the argument. Nobody will put their version in writing.",
+    "after": "When you ask the customers exactly when the argument took place, voices grow quieter. “I remember the argument,” someone says, “but don't ask me to put my name to that.” The others are no more specific. You leave without a witness willing to sign a statement."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.statements",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "Los clientes del puesto bajan la voz cuando preguntas a qué hora comenzó la disputa. Nadie quiere firmar su versión.",
+    "after": "Cuando preguntas a los clientes a qué hora exacta fue la discusión, las voces bajan. — Me acuerdo de la pelea —dice alguien—, pero no me pida que firme eso. Los demás tampoco concretan más. Te marchas sin un testigo dispuesto a firmar su versión."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.statements",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "A pult körül a vásárlók lehalkítják a hangjukat, amikor a vita pontos idejéről kérdezed őket. Senki sem írná le a vallomását.",
+    "after": "Amikor a vevőket a vita pontos idejéről kérdezed, lehalkulnak a hangok. – A veszekedésre emlékszem – mondja valaki –, de ne kérjen tőlem aláírást. A többiek sem tudnak pontosabbat mondani. Nem szerzel olyan tanúvallomást, amelyet bárki hajlandó lenne aláírni."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.counter",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Sur le bois du comptoir, une trace plus claire montre qu’un objet a été déplacé récemment. Vous ne savez ni lequel ni par qui.",
+    "after": "Une trace plus claire se détache sur le bois du comptoir. Vous regardez l'endroit, puis les objets qui l'entourent. Quelque chose a été déplacé récemment, oui. Mais quoi ? Et par qui ? Vous ne pouvez pas répondre ; la trace seule ne désigne personne."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.counter",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "A lighter mark on the counter shows something was moved recently. You cannot tell what it was or who moved it.",
+    "after": "A lighter mark stands out on the wood of the counter. You look at it, then at the objects nearby. Something was moved recently, yes. But what? And by whom? You cannot answer either question. The mark points to no one."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.counter",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "Una marca más clara en el mostrador indica que alguien movió un objeto hace poco. No sabes cuál ni quién lo movió.",
+    "after": "Una marca más clara destaca sobre la madera del mostrador. Miras el lugar y los objetos de alrededor. Algo se movió hace poco, sí. ¿Pero qué? ¿Y quién lo movió? No puedes responder a ninguna de las dos preguntas. La marca no señala a nadie."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.counter",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "A pult fáján egy világosabb folt jelzi, hogy nemrég elmozdítottak valamit. Nem tudni, mit és ki tette.",
+    "after": "Egy világosabb nyom látszik a pult fáján. Megnézed a helyét, aztán a körülötte lévő tárgyakat. Valamit nemrég elmozdítottak, ez igaz. De mit? És ki? Egyikre sem tudsz válaszolni. A nyom önmagában senkire sem mutat."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.rationChit",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Le ticket a séjourné dans une poche humide. Deux chiffres sont difficiles à lire et le préposé refuse de certifier l’heure sans son registre.",
+    "after": "L'humidité a abîmé le ticket. Deux chiffres résistent à vos efforts pour les lire. Le préposé regarde le tampon, puis secoue la tête. — Sans mon registre, je ne peux pas certifier l'heure. Vous conservez la piste, pas une preuve d'horaire."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.rationChit",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "The ration chit spent time in a wet pocket. Two digits are blurred, and the clerk will not certify the hour without his ledger.",
+    "after": "Moisture has damaged the chit. Two digits remain hard to make out. The attendant looks at the stamp and shakes his head. “Without my ledger, I can't certify the time.” You keep a lead, not a confirmed time."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.rationChit",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "El vale de ración estuvo en un bolsillo húmedo. Dos cifras son ilegibles y el empleado no confirma la hora sin consultar el registro.",
+    "after": "La humedad ha estropeado el vale. Dos cifras siguen siendo difíciles de leer. El empleado mira el sello y niega con la cabeza. — Sin mi registro no puedo certificar la hora. Conservas una pista, no un horario confirmado."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.lead.rationChit",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "Az élelmiszerjegy nedves zsebben volt. Két szám elmosódott, az írnok pedig a nyilvántartás nélkül nem igazolja az időpontot.",
+    "after": "A nedvességtől megsérült a jegy. Két számjegyet továbbra is nehéz kiolvasni. Az ügyintéző ránéz a pecsétre, majd megrázza a fejét. – A nyilvántartásom nélkül nem igazolhatom az időpontot. Nyom marad, nem bizonyított időadat."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.result.merchant",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Vous retenez l’accusation de {merchant} contre {woman}. À votre sortie du bureau, le marchand vous glisse {extra} jetons dans la main, en plus de votre paie normale de {pay}. Le soir même, tout le Bas Quartier sait de quel côté vous avez penché.",
+    "after": "Vous retenez l'accusation de {merchant} contre {woman}. À la sortie du bureau, le marchand vous glisse {extra} jetons dans la main, en plus des {pay} jetons de votre paie normale. — Voilà, dit-il simplement. Vous pourriez lui demander ce que ce mot signifie. Vous gardez les jetons. Le soir même, le Bas Quartier sait de quel côté vous avez penché."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.result.merchant",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "You uphold {merchant}'s accusation against {woman}. On your way out of the office, the merchant presses {extra} tokens into your hand, on top of your normal pay of {pay}. By evening, the whole Lower District knows which way you leaned.",
+    "after": "You uphold {merchant}’s accusation against {woman}. As you leave the office, the merchant presses {extra} tokens into your hand, on top of your regular pay of {pay}. “There,” he says. You could ask him what he means by that. You keep the tokens. By evening, the Lower District knows which side you chose."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.result.merchant",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "Aceptas la acusación de {merchant} contra {woman}. Al salir de la oficina, el comerciante te mete {extra} fichas en la mano, además de tu salario normal de {pay}. Esa misma noche, todo el distrito bajo sabe de qué lado te has puesto.",
+    "after": "Aceptas la acusación de {merchant} contra {woman}. Al salir de la oficina, el comerciante te pone {extra} fichas en la mano, además de tu paga habitual de {pay}. — Ahí tienes —dice, sin más. Podrías preguntarle qué quiere decir con eso. Te quedas con las fichas. Esa noche, el Distrito Bajo sabe de qué lado te pusiste."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.result.merchant",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "Elfogadod {merchant} vádját {woman} ellen. Amikor kilépsz az irodából, a kereskedő {extra} zsetont csúsztat a kezedbe a {pay} zsetonos rendes fizetségeden felül. Estére az egész Alsó negyed tudja, melyik oldalra álltál.",
+    "after": "Elfogadod {merchant} vádját {woman} ellen. Az irodából kilépve a kereskedő {extra} zsetont csúsztat a kezedbe a szokásos {pay} zsetonos fizetségeden felül. – Tessék – mondja egyszerűen. Megkérdezhetnéd, mit ért ez alatt. Megtartod a zsetonokat. Estére az egész Alsó negyed tudja, melyik oldalra álltál."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.result.woman",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Vous rejetez l’accusation de {merchant} et retenez la version de {woman}. Le bureau vous verse votre paie normale de {pay} jetons, pas un de plus. Le temps de traverser la place, le Bas Quartier est déjà au courant.",
+    "after": "Vous rejetez l'accusation de {merchant} et retenez la version de {woman}. Au bureau, on vous verse les {pay} jetons de votre paie habituelle, sans supplément. Le rapport tient en quelques lignes ; vous savez pourtant combien de fois il a fallu refaire le récit avant d'en arriver là. Le temps de traverser la place, le Bas Quartier a déjà appris votre décision."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.result.woman",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "You reject {merchant}'s accusation and record {woman}'s account. The office pays your normal {pay}, not a token more. By the time you've crossed the square, the Lower District already knows.",
+    "after": "You reject {merchant}’s accusation and uphold {woman}’s account. The office pays you the usual {pay} tokens, with nothing added. The report takes only a few lines, though you know how many times the story had to be gone through before you reached this decision. By the time you cross the square, the Lower District has heard what you decided."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.result.woman",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "Rechazas la acusación de {merchant} y registras la versión de {woman}. La oficina te paga tu salario normal de {pay} fichas, ni una más. Para cuando cruzas la plaza, el distrito bajo ya lo sabe.",
+    "after": "Rechazas la acusación de {merchant} y aceptas la versión de {woman}. La oficina te paga las {pay} fichas habituales, sin suplemento. El informe ocupa unas pocas líneas, aunque sabes cuántas veces tuviste que repasar lo ocurrido antes de llegar a esa decisión. Para cuando cruzas la plaza, el Distrito Bajo ya se ha enterado."
+  },
+  {
+    "key": "council.investigator.case.appleCounter.result.woman",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "Elutasítod {merchant} vádját, és {woman} vallomását rögzíted. Az iroda kifizeti a rendes {pay} zsetonodat, egyetlen zsetonnal sem többet. Mire átérsz a téren, az Alsó negyed már tud róla.",
+    "after": "Elutasítod {merchant} vádját, és {woman} beszámolóját fogadod el. Az iroda kifizeti a szokásos {pay} zsetont, semmi többet. A jelentés csak néhány sor, pedig tudod, hányszor kellett újra végigvenni a történteket, mire idáig jutottál. Mire átmész a téren, az Alsó negyedben már tudnak a döntésedről."
+  }
+]

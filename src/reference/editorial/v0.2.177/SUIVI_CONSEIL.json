@@ -1,0 +1,38 @@
+{
+  "base": "0.2.176",
+  "version": "0.2.177",
+  "target": "Council House: hearings, collective aid and medicine investigation testimony",
+  "narrativeKeys": 17,
+  "translatedValues": 68,
+  "groups": [
+    {
+      "checkpoint": 120,
+      "title": "Audiences : argent dû, autorisations et appel",
+      "narrativeKeys": 3
+    },
+    {
+      "checkpoint": 121,
+      "title": "Secours collectifs : distinguer le vote de l'aide réellement reçue",
+      "narrativeKeys": 6
+    },
+    {
+      "checkpoint": 122,
+      "title": "Enquête sur les médicaments : huit réponses de témoins, sans nouvel indice",
+      "narrativeKeys": 8
+    }
+  ],
+  "canonPolishCheckpoint": 123,
+  "releaseCheckpoint": 124,
+  "newStoryEvents": 0,
+  "newGameMechanics": 0,
+  "changedSaveFields": 0,
+  "councilCareerFinished": false,
+  "underworldRewritesPreserved": true,
+  "contextualEventsCompleted": 46,
+  "unverified": [
+    "entire 2852 Node suite",
+    "every changed branch in live browser",
+    "native F5 save roundtrip",
+    "Android physical"
+  ]
+}

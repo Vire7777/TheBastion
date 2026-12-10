@@ -1,0 +1,506 @@
+[
+  {
+    "key": "council.civic.letter.accepted",
+    "lang": "fr",
+    "file": "javascript/83-council-house/52-council-civic-copy-fr-088.js",
+    "before": "{name} accepte de vous orienter. La réponse est brève, mais une phrase a été rajoutée entre deux lignes : « N'attendez pas que je sois d'accord avec tout ce que vous ferez. » Rien n'est garanti pour la suite.",
+    "after": "La réponse de {name} commence par un oui, suivi d'une réserve : « Je peux vous aider à comprendre comment les choses se décident ici. Mais si je pense que vous vous trompez, je vous le dirai. Vous êtes d'accord ? » Le conseiller accepte de vous guider. Il ne vous promet aucun siège."
+  },
+  {
+    "key": "council.civic.letter.accepted",
+    "lang": "en",
+    "file": "javascript/83-council-house/52-council-civic-copy-en-088.js",
+    "before": "{name} agrees to advise you. The reply is short, but one sentence has been squeezed between two lines: 'Don't expect me to agree with everything you do.' Nothing is guaranteed beyond this.",
+    "after": "{name}'s reply begins with yes, followed by a qualification: ‘I can help you understand how decisions get made here. But if I think you're wrong, I'll tell you. Are we clear?’ The councillor agrees to guide you. No Council seat is promised."
+  },
+  {
+    "key": "council.civic.letter.accepted",
+    "lang": "es",
+    "file": "javascript/83-council-house/52-council-civic-copy-es-088.js",
+    "before": "{name} acepta orientarte. La respuesta es breve, pero entre dos líneas hay una frase añadida: «No esperes que esté de acuerdo con todo lo que hagas.» Nada queda garantizado para después.",
+    "after": "La respuesta de {name} empieza con un sí, seguido de una reserva: «Puedo ayudarle a entender cómo se toman las decisiones aquí. Pero, si creo que se equivoca, se lo diré. ¿Estamos de acuerdo?». El consejero acepta orientarle. No le promete ningún escaño."
+  },
+  {
+    "key": "council.civic.letter.accepted",
+    "lang": "hu",
+    "file": "javascript/83-council-house/52-council-civic-copy-hu-088.js",
+    "before": "{name} vállalja, hogy tanácsot ad. A válasz rövid, de két sor közé még odaszorult egy mondat: – Ne várd, hogy mindenben egyetértsek veled. A későbbiekre nincs garancia.",
+    "after": "{name} válasza egy igennel kezdődik, aztán jön a kikötés: „Segíthetek megérteni, hogyan születnek itt a döntések. De ha úgy látom, téved, meg fogom mondani. Ebben megegyezhetünk?” A tanácstag vállalja, hogy útba igazítja. Helyet a Tanácsban nem ígér."
+  },
+  {
+    "key": "council.civic.letter.refused.service",
+    "lang": "fr",
+    "file": "javascript/83-council-house/52-council-civic-copy-fr-088.js",
+    "before": "{name} répond sur un feuillet presque vide : « Je ne connais pas vos intentions. Je dois parler de ce que vous avez fait. Pour l’instant, j’en sais trop peu. »",
+    "after": "{name} vous répond par écrit : « Vous me demandez de vous guider. Je veux bien croire que vous êtes sincère, mais avec quoi pourrais-je appuyer votre demande ? J'ai besoin de gestes concrets, pas seulement de bonnes intentions. » La réponse est un refus, pour le moment."
+  },
+  {
+    "key": "council.civic.letter.refused.service",
+    "lang": "en",
+    "file": "javascript/83-council-house/52-council-civic-copy-en-088.js",
+    "before": "{name} replies on an almost blank slip of paper: “I don’t know your intentions. I have to speak about what you have done. Right now, I know too little.”",
+    "after": "{name} replies in writing: ‘You're asking me to guide you. I'm willing to believe you mean well, but what could I point to in support of your request? I need something you've actually done, not just good intentions.’ For now, the answer is no."
+  },
+  {
+    "key": "council.civic.letter.refused.service",
+    "lang": "es",
+    "file": "javascript/83-council-house/52-council-civic-copy-es-088.js",
+    "before": "{name} responde en una hoja casi vacía: «No conozco tus intenciones. Tengo que hablar de lo que has hecho. Por ahora sé demasiado poco».",
+    "after": "{name} responde por escrito: «Me pide que le oriente. Puedo creer que habla en serio, pero ¿qué podría señalar para respaldar su solicitud? Necesito hechos concretos, no solo buenas intenciones». Por ahora, la respuesta es negativa."
+  },
+  {
+    "key": "council.civic.letter.refused.service",
+    "lang": "hu",
+    "file": "javascript/83-council-house/52-council-civic-copy-hu-088.js",
+    "before": "{name} szinte üres cédulán válaszol: „Nem ismerem a szándékait. Arról kell beszélnem, amit tett. Egyelőre túl keveset tudok.”",
+    "after": "{name} írásban válaszol: „Azt kéri, hogy segítsem eligazodni. Elhiszem, hogy komolyan gondolja, de mire hivatkozhatnék, ha támogatnom kellene a kérését? Tettekre van szükségem, nem csupán jó szándékra.” Egyelőre elutasítja."
+  },
+  {
+    "key": "council.civic.letter.refused.confidence",
+    "lang": "fr",
+    "file": "javascript/83-council-house/52-council-civic-copy-fr-088.js",
+    "before": "La lettre de {name} a été pliée deux fois. « Les gens du guichet disent du bien de vous. Tant mieux. Cela ne veut pas dire que je vous confierais ma voix. Pas encore. »",
+    "after": "{name} ne conteste pas vos démarches. La lettre hésite pourtant au moment de conclure : « Ce que vous avez fait compte. Mais donner un avis n'est pas engager mon nom à côté du vôtre. Je n'en suis pas là. » Le conseiller refuse de vous guider pour le moment."
+  },
+  {
+    "key": "council.civic.letter.refused.confidence",
+    "lang": "en",
+    "file": "javascript/83-council-house/52-council-civic-copy-en-088.js",
+    "before": "The letter from {name} has been folded twice. “People at the counter speak well of you. Good. That does not mean I would put my vote in your hands. Not yet.”",
+    "after": "{name} doesn't dismiss what you've done. But the letter hesitates at the conclusion: ‘Your efforts matter. Still, giving an opinion isn't the same as putting my name beside yours. I'm not there yet.’ The councillor declines to guide you for now."
+  },
+  {
+    "key": "council.civic.letter.refused.confidence",
+    "lang": "es",
+    "file": "javascript/83-council-house/52-council-civic-copy-es-088.js",
+    "before": "La carta de {name} está doblada dos veces. «En la ventanilla hablan bien de ti. Me alegro. Eso no quiere decir que te confiaría mi voto. Todavía no».",
+    "after": "{name} no desmerece sus gestiones. Sin embargo, la carta vacila al llegar al final: «Lo que ha hecho cuenta. Pero opinar no es lo mismo que poner mi nombre junto al suyo. Todavía no he llegado a eso». Por ahora, el consejero rechaza orientarle."
+  },
+  {
+    "key": "council.civic.letter.refused.confidence",
+    "lang": "hu",
+    "file": "javascript/83-council-house/52-council-civic-copy-hu-088.js",
+    "before": "{name} levele kétszer is össze van hajtva. „A pultnál jókat mondanak magáról. Örülök. Ettől még nem bíznám magára a szavazatomat. Egyelőre nem.”",
+    "after": "{name} nem vitatja, amit eddig tett. A levél vége mégis tétova: „A munkája számít. De tanácsot adni nem ugyanaz, mint a nevemet a magáé mellé írni. Erre még nem állok készen.” A tanácstag egyelőre nem vállalja, hogy segíti."
+  },
+  {
+    "key": "council.affairs093.support.yes",
+    "lang": "fr",
+    "file": "javascript/83-council-house/68-council-crises-copy-fr-093.js",
+    "before": "{name} accepte de vous soutenir. « Je parlerai devant les autres. » Puis la personne regarde vers la porte du Conseil. « Mais s'ils demandent ce que vous ferez une fois dedans, je ne répondrai pas à votre place. » Aucun siège n'est promis.",
+    "after": "{name} accepte que vous inscriviez son nom parmi vos soutiens. « D'accord. Je peux dire que je vous soutiens. Mais si on me demande ce que vous ferez une fois au Conseil, je leur dirai de vous poser la question. Pas à moi. » La personne vous regarde pour vérifier que vous avez compris. Son soutien est enregistré, pas votre élection."
+  },
+  {
+    "key": "council.affairs093.support.yes",
+    "lang": "en",
+    "file": "javascript/83-council-house/68-council-crises-copy-en-093.js",
+    "before": "{name} agrees to support you. 'I'll speak in front of the others.' Then they glance toward the Council door. 'But if they ask what you'll do once you're inside, I won't answer for you.' No seat is promised.",
+    "after": "{name} agrees to have their name recorded among your supporters. ‘All right. I can say I support you. But if they ask what you'll do once you're on the Council, I'll tell them to ask you. Not me.’ The resident checks that you've understood. Their endorsement is recorded, not your election."
+  },
+  {
+    "key": "council.affairs093.support.yes",
+    "lang": "es",
+    "file": "javascript/83-council-house/68-council-crises-copy-es-093.js",
+    "before": "{name} acepta apoyarte. «Hablaré delante de los demás.» Luego mira hacia la puerta del Consejo. «Pero si preguntan qué harás una vez dentro, no contestaré por ti.» No hay promesa de asiento.",
+    "after": "{name} acepta que inscriba su nombre entre quienes le apoyan. «De acuerdo. Puedo decir que le apoyo. Pero, si me preguntan qué hará usted cuando esté en el Consejo, les diré que se lo pregunten a usted. No a mí». La persona se asegura de que lo haya entendido. Se registra su apoyo, no su elección."
+  },
+  {
+    "key": "council.affairs093.support.yes",
+    "lang": "hu",
+    "file": "javascript/83-council-house/68-council-crises-copy-hu-093.js",
+    "before": "{name} vállalja, hogy támogat. – Beszélni fogok a többiek előtt. Aztán a Tanács ajtajára pillant. – De ha azt kérdezik, mit fogsz tenni odabent, nem válaszolhatok helyetted. Széket nem ígér.",
+    "after": "{name} beleegyezik, hogy a nevét felírják a támogatói közé. „Rendben. Kimondhatom, hogy támogatom. De ha azt kérdezik, mit fog tenni a Tanácsban, azt mondom, magát kérdezzék. Ne engem.” Megvárja, amíg bólint. A támogatását rögzítik, a megválasztását nem."
+  },
+  {
+    "key": "council.affairs093.support.no.service",
+    "lang": "fr",
+    "file": "javascript/83-council-house/68-council-crises-copy-fr-093.js",
+    "before": "{name} croise les bras. « Qu'est-ce que vous avez fait, concrètement ? Je ne soutiens personne sur sa bonne mine. »",
+    "after": "{name} ne donne pas son nom. « Vous me demandez de prendre position pour vous. Mais qu'est-ce que je pourrais raconter si quelqu'un me demandait pourquoi ? Je ne vais pas inventer une réponse. » La personne préfère attendre des actes. Aucun soutien n'est enregistré."
+  },
+  {
+    "key": "council.affairs093.support.no.service",
+    "lang": "en",
+    "file": "javascript/83-council-house/68-council-crises-copy-en-093.js",
+    "before": "{name} folds their arms. “What have you actually done? I don’t back anyone on their good looks.”",
+    "after": "{name} won't put their name forward. ‘You're asking me to take your side. But what would I say if someone asked why? I'm not going to make something up.’ The resident wants to see more than words. No endorsement is recorded."
+  },
+  {
+    "key": "council.affairs093.support.no.service",
+    "lang": "es",
+    "file": "javascript/83-council-house/68-council-crises-copy-es-093.js",
+    "before": "{name} se cruza de brazos. «¿Qué has hecho, en concreto? No apoyo a nadie por su cara bonita».",
+    "after": "{name} no da su nombre. «Me pide que tome partido por usted. Pero ¿qué podría contar si alguien me preguntara por qué? No voy a inventarme una respuesta». Prefiere esperar a ver hechos. No se registra ningún apoyo."
+  },
+  {
+    "key": "council.affairs093.support.no.service",
+    "lang": "hu",
+    "file": "javascript/83-council-house/68-council-crises-copy-hu-093.js",
+    "before": "{name} összefonja a karját. „Konkrétan mit tettél? Szép szemekért nem támogatok senkit.”",
+    "after": "{name} nem adja a nevét. „Azt kéri, álljak maga mellé. De mit mondjak, ha megkérdezik, miért? Nem fogok választ kitalálni.” Előbb tetteket szeretne látni. Nem kerül be támogatás a nyilvántartásba."
+  },
+  {
+    "key": "council.affairs093.support.no.confidence",
+    "lang": "fr",
+    "file": "javascript/83-council-house/68-council-crises-copy-fr-093.js",
+    "before": "{name} suit du doigt une fissure dans la table. « Je sais ce que vous avez fait. Ce n'est pas rien. Mais si je mets mon nom à côté du vôtre, je veux savoir ce que j'aurai à défendre demain. » Pas de soutien pour l'instant.",
+    "after": "{name} vous écoute jusqu'au bout. « Je ne dis pas que vous n'avez rien fait. Je dis que mettre mon nom sur votre liste, c'est autre chose. Je ne suis pas prêt. » La réponse est polie, mais ne laisse pas de place au doute : pas de soutien aujourd'hui."
+  },
+  {
+    "key": "council.affairs093.support.no.confidence",
+    "lang": "en",
+    "file": "javascript/83-council-house/68-council-crises-copy-en-093.js",
+    "before": "{name} traces a crack in the tabletop. 'I know what you've done. It isn't nothing. But if I put my name beside yours, I need to know what I'll have to defend tomorrow.' No endorsement for now.",
+    "after": "{name} lets you finish. ‘I'm not saying you've done nothing. I'm saying that putting my name on your list is another matter. I'm not ready.’ The refusal is polite, but clear: no endorsement today."
+  },
+  {
+    "key": "council.affairs093.support.no.confidence",
+    "lang": "es",
+    "file": "javascript/83-council-house/68-council-crises-copy-es-093.js",
+    "before": "{name} sigue con un dedo una grieta de la mesa. «Sé lo que has hecho. No es poca cosa. Pero si pongo mi nombre junto al tuyo, necesito saber qué tendré que defender mañana.» De momento no te apoya.",
+    "after": "{name} le deja terminar. «No digo que no haya hecho nada. Digo que poner mi nombre en su lista es otra cosa. No estoy preparado». La negativa es cortés, pero clara: hoy no habrá apoyo."
+  },
+  {
+    "key": "council.affairs093.support.no.confidence",
+    "lang": "hu",
+    "file": "javascript/83-council-house/68-council-crises-copy-hu-093.js",
+    "before": "{name} ujjával követ egy repedést az asztalon. – Tudom, mit tettél. Nem kevés. De ha a nevemet a tied mellé teszem, tudnom kell, holnap mit kell megvédenem. Egyelőre nem támogat.",
+    "after": "{name} végighallgatja. „Nem azt mondom, hogy semmit sem tett. Csak azt, hogy a nevemet a listájára adni más dolog. Erre még nem állok készen.” Udvariasan, de egyértelműen utasítja vissza: ma nem támogatja."
+  },
+  {
+    "key": "council.affairs093.support.no.no",
+    "lang": "fr",
+    "file": "javascript/83-council-house/68-council-crises-copy-fr-093.js",
+    "before": "{name} refuse de vous soutenir pour le moment.",
+    "after": "{name} secoue doucement la tête. « Vous m'avez écouté, et je ne l'oublie pas. Mais on ne peut pas me demander de répondre de vos décisions parce qu'on a parlé ensemble. » La personne ne signe pas. Votre conversation ne vaut pas soutien public."
+  },
+  {
+    "key": "council.affairs093.support.no.no",
+    "lang": "en",
+    "file": "javascript/83-council-house/68-council-crises-copy-en-093.js",
+    "before": "{name} declines to endorse you for now.",
+    "after": "{name} shakes their head. ‘You listened to me, and I haven't forgotten. But you can't ask me to answer for your decisions just because we've talked.’ The resident doesn't sign. A conversation is not a public endorsement."
+  },
+  {
+    "key": "council.affairs093.support.no.no",
+    "lang": "es",
+    "file": "javascript/83-council-house/68-council-crises-copy-es-093.js",
+    "before": "{name} prefiere no apoyarte por ahora.",
+    "after": "{name} niega despacio con la cabeza. «Me escuchó, y no lo olvido. Pero no puede pedirme que responda por sus decisiones solo porque hayamos hablado». La persona no firma. Una conversación no equivale a un apoyo público."
+  },
+  {
+    "key": "council.affairs093.support.no.no",
+    "lang": "hu",
+    "file": "javascript/83-council-house/68-council-crises-copy-hu-093.js",
+    "before": "{name} egyelőre nem támogat.",
+    "after": "{name} lassan megrázza a fejét. „Meghallgatott, és ezt nem felejtem el. De attól, hogy beszéltünk, még nem vállalhatok felelősséget a maga döntéseiért.” Nem írja alá. Egy beszélgetés még nem nyilvános támogatás."
+  },
+  {
+    "key": "council.succession094.member",
+    "lang": "fr",
+    "file": "javascript/83-council-house/70-council-succession-copy-fr-094.js",
+    "before": "Vous occupez l'un des sept sièges. Deux conseillers se disputent encore à voix basse après la séance ; le troisième range leurs feuilles sans prendre parti. Vous avez une voix, eux aussi. Aucun ne vous doit la sienne.",
+    "after": "Vous occupez l'un des sept sièges. Votre voix compte autant que celles de vos collègues, mais pas davantage. Vous pouvez défendre une idée, protester, essayer de convaincre. Vous ne pouvez pas voter à leur place, même les jours où cela vous arrangerait."
+  },
+  {
+    "key": "council.succession094.member",
+    "lang": "en",
+    "file": "javascript/83-council-house/70-council-succession-copy-en-094.js",
+    "before": "You hold one of seven seats. Two councillors are still arguing quietly after the sitting; a third gathers their papers without taking a side. You have a vote. So do they. None owes you theirs.",
+    "after": "You hold one of the seven seats. Your vote counts as much as your colleagues' votes, but no more. You can argue for an idea, object, try to persuade. You cannot vote for them, however convenient that might sometimes be."
+  },
+  {
+    "key": "council.succession094.member",
+    "lang": "es",
+    "file": "javascript/83-council-house/70-council-succession-copy-es-094.js",
+    "before": "Ocupas uno de los siete asientos. Dos consejeros siguen discutiendo en voz baja tras la sesión; un tercero recoge sus papeles sin ponerse de parte de nadie. Tienes un voto. Los demás también. Nadie te debe el suyo.",
+    "after": "Ocupa uno de los siete escaños. Su voto cuenta tanto como el de sus colegas, pero no más. Puede defender una idea, protestar, intentar convencerlos. No puede votar por ellos, por mucho que algunos días le convenga."
+  },
+  {
+    "key": "council.succession094.member",
+    "lang": "hu",
+    "file": "javascript/83-council-house/70-council-succession-copy-hu-094.js",
+    "before": "A hét tanácsi szék egyikében ülsz. Két tanácstag az ülés után is halkan vitatkozik; egy harmadik pártfoglalás nélkül összeszedi a papírjaikat. Neked egy szavazatod van. Nekik is. Egyiket sem kapod meg ajándékba.",
+    "after": "Öné a hét tanácsi hely egyike. A szavazata éppen annyit ér, mint a többieké, de nem többet. Érvelhet, tiltakozhat, próbálhat meggyőzni másokat. Helyettük azonban nem szavazhat, bármilyen jól is jönne néha."
+  },
+  {
+    "key": "council.succession094.registered",
+    "lang": "fr",
+    "file": "javascript/83-council-house/70-council-succession-copy-fr-094.js",
+    "before": "Le greffier inscrit votre candidature. « Je ne peux pas vous promettre un siège », dit-il. Derrière vous, quelqu'un ricane : « Ça, personne ne peut. » Les autres conseillers devront se prononcer.",
+    "after": "Le greffier relit votre candidature. « Vous la maintenez ? Je vous demande ça parce qu'après, il faudra convaincre les conseillers. Moi, je ne fais qu'inscrire le nom. » Vous confirmez. La candidature est enregistrée ; aucun siège ne vous est promis."
+  },
+  {
+    "key": "council.succession094.registered",
+    "lang": "en",
+    "file": "javascript/83-council-house/70-council-succession-copy-en-094.js",
+    "before": "The clerk registers your candidacy. 'I can't promise you a seat,' they say. Someone behind you laughs. 'No one can.' The other councillors will have to decide.",
+    "after": "The clerk reads your application again. ‘You're standing by it? I ask because after this you'll have to convince the councillors. All I do is write down the name.’ You confirm. Your candidacy is registered; no seat has been promised."
+  },
+  {
+    "key": "council.succession094.registered",
+    "lang": "es",
+    "file": "javascript/83-council-house/70-council-succession-copy-es-094.js",
+    "before": "El escribiente registra tu candidatura. «No puedo prometerte un asiento», advierte. Detrás de ti alguien se ríe. «Eso no puede hacerlo nadie.» Los demás consejeros deberán decidir.",
+    "after": "El escribano vuelve a leer su candidatura. «¿La mantiene? Se lo pregunto porque después tendrá que convencer a los consejeros. Yo solo anoto el nombre». Usted confirma. La candidatura queda registrada; nadie le ha prometido un escaño."
+  },
+  {
+    "key": "council.succession094.registered",
+    "lang": "hu",
+    "file": "javascript/83-council-house/70-council-succession-copy-hu-094.js",
+    "before": "Az írnok nyilvántartásba veszi a jelöltségedet. – Nem ígérhetek széket – mondja. Mögötted valaki felnevet. – Azt senki sem ígérheti. A többi tanácstag dönt majd.",
+    "after": "Az írnok újra átolvassa a jelentkezését. „Fenntartja? Csak azért kérdezem, mert innentől a tanácstagokat kell meggyőznie. Én mindössze feljegyzem a nevét.” Megerősíti. A jelölését nyilvántartásba veszik; helyet senki sem ígért."
+  },
+  {
+    "key": "council.succession094.result",
+    "lang": "fr",
+    "file": "javascript/83-council-house/70-council-succession-copy-fr-094.js",
+    "before": "Le Conseil a retenu {name}.",
+    "after": "Le Conseil a retenu {name}. Le greffe inscrit le résultat à la ligne du siège vacant, désormais pourvu. Le vote est terminé ; les désaccords, eux, ne s'effacent pas avec une signature."
+  },
+  {
+    "key": "council.succession094.result",
+    "lang": "en",
+    "file": "javascript/83-council-house/70-council-succession-copy-en-094.js",
+    "before": "The Council selected {name}.",
+    "after": "The Council has chosen {name}. The clerk enters the result beside the vacant seat, which is now filled. The vote is over; the disagreements do not vanish with a signature."
+  },
+  {
+    "key": "council.succession094.result",
+    "lang": "es",
+    "file": "javascript/83-council-house/70-council-succession-copy-es-094.js",
+    "before": "El Consejo ha elegido a {name}.",
+    "after": "El Consejo ha elegido {name}. El escribano anota el resultado junto al escaño vacante, ahora ocupado. La votación ha terminado; las discrepancias no desaparecen con una firma."
+  },
+  {
+    "key": "council.succession094.result",
+    "lang": "hu",
+    "file": "javascript/83-council-house/70-council-succession-copy-hu-094.js",
+    "before": "A Tanács {name} mellett döntött.",
+    "after": "A Tanács {name} mellett döntött. Az írnok bevezeti az eredményt a megüresedett, most már betöltött hely mellé. A szavazás lezárult; a nézeteltérések azonban nem tűnnek el egy aláírástól."
+  },
+  {
+    "key": "council.mandate095.consult.answer",
+    "lang": "fr",
+    "file": "javascript/83-council-house/72-council-mandate-copy-fr-095.js",
+    "before": "L'intermédiaire garde les mains sur la table. « On peut vous dire par où passent les marchandises. Après, c'est à vous de décider si le Conseil peut vivre avec ce qu'il devra fermer les yeux pour les recevoir. » Aucun vote n'est offert par le réseau.",
+    "after": "L'avis transmis par le réseau clandestin reste prudent : « Nous pouvons parler des voies d'approvisionnement. Après, c'est à vous de décider ce que vous êtes prêt à défendre au Conseil. Ne nous demandez pas de voter à votre place. » Vous avez obtenu une réponse, pas des vivres ni une voix supplémentaire."
+  },
+  {
+    "key": "council.mandate095.consult.answer",
+    "lang": "en",
+    "file": "javascript/83-council-house/72-council-mandate-copy-en-095.js",
+    "before": "The intermediary keeps both hands on the table. 'We can tell you where the goods pass. Then you decide whether the Council can live with what it'll have to overlook to get them.' The network offers no vote.",
+    "after": "The clandestine network's advice is cautious: ‘We can talk about supply routes. After that, it's up to you to decide what you're willing to defend on the Council. Don't ask us to cast your vote.’ You have an answer, not provisions or an extra ballot."
+  },
+  {
+    "key": "council.mandate095.consult.answer",
+    "lang": "es",
+    "file": "javascript/83-council-house/72-council-mandate-copy-es-095.js",
+    "before": "El intermediario mantiene las manos sobre la mesa. «Podemos decirte por dónde pasan las mercancías. Después tú decides si el Consejo puede vivir con lo que tendrá que fingir no ver para recibirlas.» La red no dispone de voto.",
+    "after": "El consejo transmitido por la red clandestina es prudente: «Podemos hablar de las rutas de abastecimiento. Después, le toca decidir qué está dispuesto a defender ante el Consejo. No nos pida que votemos por usted». Ha recibido una respuesta, no provisiones ni un voto más."
+  },
+  {
+    "key": "council.mandate095.consult.answer",
+    "lang": "hu",
+    "file": "javascript/83-council-house/72-council-mandate-copy-hu-095.js",
+    "before": "A közvetítő mindkét kezét az asztalon tartja. – Megmondhatjuk, merre jár az áru. Utána nektek kell eldönteni, együtt tud-e élni a Tanács azzal, ami fölött szemet kell hunynia. A hálózatnak nincs szavazata.",
+    "after": "A titkos hálózat óvatos választ küld: „Az ellátási útvonalakról beszélhetünk. Utána magának kell eldöntenie, mit hajlandó megvédeni a Tanács előtt. Ne kérje, hogy mi szavazzunk maga helyett.” Választ kapott, nem készleteket vagy újabb szavazatot."
+  },
+  {
+    "key": "council.mandate095.consult.refused",
+    "lang": "fr",
+    "file": "javascript/83-council-house/72-council-mandate-copy-fr-095.js",
+    "before": "L’intermédiaire refuse de s’engager.",
+    "after": "La consultation n'aboutit à aucun avis du réseau clandestin. Vous n'obtenez ni indication utilisable sur les approvisionnements, ni engagement politique. Le Conseil devra trancher sans cette aide."
+  },
+  {
+    "key": "council.mandate095.consult.refused",
+    "lang": "en",
+    "file": "javascript/83-council-house/72-council-mandate-copy-en-095.js",
+    "before": "The intermediary declines to intervene.",
+    "after": "The consultation yields no advice from the clandestine network. You receive no usable guidance on supplies and no political commitment. The Council will have to decide without that help."
+  },
+  {
+    "key": "council.mandate095.consult.refused",
+    "lang": "es",
+    "file": "javascript/83-council-house/72-council-mandate-copy-es-095.js",
+    "before": "El intermediario se niega a intervenir.",
+    "after": "La consulta no obtiene ninguna respuesta útil de la red clandestina. No recibe indicaciones aprovechables sobre el abastecimiento ni compromiso político alguno. El Consejo tendrá que decidir sin esa ayuda."
+  },
+  {
+    "key": "council.mandate095.consult.refused",
+    "lang": "hu",
+    "file": "javascript/83-council-house/72-council-mandate-copy-hu-095.js",
+    "before": "A közvetítő nem kíván közreműködni.",
+    "after": "A megkeresésből nem születik használható tanács a titkos hálózat részéről. Nem kap érdemi információt az ellátásról, és politikai ígéretet sem. A Tanácsnak e segítség nélkül kell döntenie."
+  },
+  {
+    "key": "council.politics099.candidate.compassionate.support",
+    "lang": "fr",
+    "file": "javascript/83-council-house/83-council-copy-fr-099.js",
+    "before": "{name} : « Si j'obtiens ce siège, sur {axis}, je défendrai cette orientation. Et je voudrais que les gens qui attendent dehors puissent venir me dire quand elle leur fait du mal. Même si ça dérange la séance. »",
+    "after": "À votre question sur {axis}, {name} commence par dire oui, puis se reprend : « Enfin, oui, si j'obtiens le siège. Je défendrais cette orientation. Mais je voudrais aussi que les gens concernés puissent venir dire quand elle leur fait du mal. » Un sourire fatigué. « Ça compliquerait les séances ? Sans doute. »"
+  },
+  {
+    "key": "council.politics099.candidate.compassionate.support",
+    "lang": "en",
+    "file": "javascript/83-council-house/83-council-copy-en-099.js",
+    "before": "{name}: 'If I get that seat, I'll support this approach to {axis}. And I want the people waiting outside to be able to tell me when it harms them. Even if it interrupts the sitting.'",
+    "after": "Asked about {axis}, {name} starts with yes, then corrects the answer: ‘Well, yes, if I get the seat. I'd defend that direction. But I'd also want the people affected to be able to say when it hurts them.’ A weary smile. ‘Would that make meetings harder? Probably.’"
+  },
+  {
+    "key": "council.politics099.candidate.compassionate.support",
+    "lang": "es",
+    "file": "javascript/83-council-house/83-council-copy-es-099.js",
+    "before": "{name}: «Si consigo el asiento, apoyaré esta orientación sobre {axis}. Y quiero que quienes esperan fuera puedan venir a decirme cuándo les perjudica, aunque interrumpan la sesión.»",
+    "after": "Ante su pregunta sobre {axis}, {name} empieza diciendo que sí, pero se corrige: «Bueno, sí, si consigo el escaño. Defendería esa orientación. Pero también querría que los afectados pudieran venir a decir cuándo les hace daño». Sonríe con cansancio. «¿Complicaría las sesiones? Seguramente»."
+  },
+  {
+    "key": "council.politics099.candidate.compassionate.support",
+    "lang": "hu",
+    "file": "javascript/83-council-house/83-council-copy-hu-099.js",
+    "before": "{name}: – Ha megkapom a széket, {axis} ügyében ezt az irányt támogatom. És azt akarom, hogy a kint várakozók elmondhassák, ha árt nekik. Akkor is, ha félbeszakítják az ülést.",
+    "after": "Amikor {axis} ügyéről kérdezi, {name} először igennel felel, aztán pontosít: „Mármint igen, ha megkapom a helyet. Ezt az irányt támogatnám. De azt is szeretném, ha az érintettek elmondhatnák, amikor árt nekik.” Fáradtan elmosolyodik. „Nehezebbek lennének tőle az ülések? Valószínűleg.”"
+  },
+  {
+    "key": "council.politics099.candidate.compassionate.oppose",
+    "lang": "fr",
+    "file": "javascript/83-council-house/83-council-copy-fr-099.js",
+    "before": "{name} : « Si je siège, sur {axis}, je m'opposerai à cette orientation. On nous montre des tableaux. Moi, je veux voir les gens qui disparaissent entre deux colonnes. »",
+    "after": "{name} hésite avant de répondre sur {axis}. « Si j'obtiens le siège, je m'opposerai à cette orientation. Je comprends ce qu'on essaie de faire. Ce que je ne veux pas, c'est qu'on demande aux autres d'en supporter le prix sans les écouter. » Puis, moins assuré : « Et si je passe à côté de quelque chose, j'espère qu'on me le dira. »"
+  },
+  {
+    "key": "council.politics099.candidate.compassionate.oppose",
+    "lang": "en",
+    "file": "javascript/83-council-house/83-council-copy-en-099.js",
+    "before": "{name}: 'If I have a seat, I'll oppose this approach to {axis}. They show us tables of figures. I want to see the people who disappear between the columns.'",
+    "after": "{name} hesitates before answering about {axis}. ‘If I get the seat, I'll oppose that direction. I understand what people are trying to do. What I won't accept is asking others to bear the cost without hearing them.’ Then, less certain: ‘And if I'm missing something, I hope someone tells me.’"
+  },
+  {
+    "key": "council.politics099.candidate.compassionate.oppose",
+    "lang": "es",
+    "file": "javascript/83-council-house/83-council-copy-es-099.js",
+    "before": "{name}: «Si llego a sentarme, me opondré a esta orientación sobre {axis}. Nos enseñan tablas de cifras. Yo quiero ver a las personas que desaparecen entre dos columnas.»",
+    "after": "{name} duda antes de responder sobre {axis}. «Si consigo el escaño, me opondré a esa orientación. Entiendo qué se intenta hacer. Lo que no quiero es que se pida a otros que paguen el precio sin escucharlos». Luego, con menos seguridad: «Y si se me escapa algo, espero que me lo digan»."
+  },
+  {
+    "key": "council.politics099.candidate.compassionate.oppose",
+    "lang": "hu",
+    "file": "javascript/83-council-house/83-council-copy-hu-099.js",
+    "before": "{name}: – Ha tanácstag leszek, {axis} ügyében ellenezni fogom ezt az irányt. Számokat mutatnak nekünk. Én azokat az embereket akarom látni, akik eltűnnek két oszlop között.",
+    "after": "{name} habozik, mielőtt {axis} ügyéről válaszolna. „Ha bekerülök a Tanácsba, ellenezni fogom ezt az irányt. Értem, mire törekednek. De azt nem akarom, hogy mások viseljék az árát úgy, hogy meg sem hallgatják őket.” Aztán bizonytalanabbul hozzáteszi: „És ha valamit nem veszek észre, remélem, szólnak.”"
+  },
+  {
+    "key": "council.politics099.candidate.stern.support",
+    "lang": "fr",
+    "file": "javascript/83-council-house/83-council-copy-fr-099.js",
+    "before": "{name} : « Sur {axis}, je soutiendrai cette ligne si je siège. Mais que personne ne vienne ensuite demander une exception pour son cousin. Une règle qui change selon le nom n'en est pas une. »",
+    "after": "{name} répond sans détour : « Si je siège, je soutiendrai cette ligne sur {axis}. Une règle ne peut pas changer selon le nom de celui qui entre. » Vous demandez si cela vaut aussi pour les conseillers. « Pour les conseillers en premier. Sinon, à quoi bon en faire une règle ? »"
+  },
+  {
+    "key": "council.politics099.candidate.stern.support",
+    "lang": "en",
+    "file": "javascript/83-council-house/83-council-copy-en-099.js",
+    "before": "{name}: 'If I get a seat, I'll back this line on {axis}. But don't come asking for an exception for your cousin afterwards. A rule that bends for a name isn't a rule.'",
+    "after": "{name} answers directly: ‘If I take a seat, I'll support that line on {axis}. A rule cannot change depending on whose name is on the door.’ You ask whether that includes councillors. ‘Councillors first. Otherwise, why call it a rule?’"
+  },
+  {
+    "key": "council.politics099.candidate.stern.support",
+    "lang": "es",
+    "file": "javascript/83-council-house/83-council-copy-es-099.js",
+    "before": "{name}: «Si consigo un asiento, defenderé esta línea sobre {axis}. Pero luego que nadie venga a pedir una excepción para su primo. Una regla que cambia según el apellido no es una regla.»",
+    "after": "{name} responde sin rodeos: «Si ocupo un escaño, apoyaré esa línea sobre {axis}. Una norma no puede cambiar según el nombre de quien entra». Usted pregunta si también se aplica a los consejeros. «A los consejeros primero. Si no, ¿para qué llamarla norma?»."
+  },
+  {
+    "key": "council.politics099.candidate.stern.support",
+    "lang": "hu",
+    "file": "javascript/83-council-house/83-council-copy-hu-099.js",
+    "before": "{name}: – Ha széket kapok, {axis} ügyében ezt az irányt támogatom. De utána senki ne kérjen kivételt az unokatestvérének. Az a szabály, amelyet a név szerint hajlítunk, nem szabály.",
+    "after": "{name} kertelés nélkül válaszol: „Ha helyet kapok, támogatni fogom ezt az irányt {axis} ügyében. A szabály nem változhat attól függően, ki lép be az ajtón.” Megkérdezi, ez a tanácstagokra is vonatkozik-e. „Elsősorban rájuk. Máskülönben minek neveznénk szabálynak?”"
+  },
+  {
+    "key": "council.politics099.candidate.stern.oppose",
+    "lang": "fr",
+    "file": "javascript/83-council-house/83-council-copy-fr-099.js",
+    "before": "{name} : « Si je siège, je m'opposerai à cette ligne sur {axis}. On me dit qu'elle est nécessaire. Je veux qu'on m'explique qui la fera respecter, et comment, avant de me demander de signer. »",
+    "after": "« Sur {axis}, je m'y opposerais si j'étais élu », répond {name}. « Il faudra quelqu'un pour appliquer ce qu'on décide. Qui ? Et comment ? » Vous faites remarquer qu'il faudra bien choisir une direction. « Bien sûr. Mais décider n'oblige pas à faire semblant de tout savoir. »"
+  },
+  {
+    "key": "council.politics099.candidate.stern.oppose",
+    "lang": "en",
+    "file": "javascript/83-council-house/83-council-copy-en-099.js",
+    "before": "{name}: 'If I get a seat, I'll oppose this line on {axis}. I'm told it's necessary. I want to know who will enforce it, and how, before I'm asked to sign.'",
+    "after": "‘On {axis}, I'd oppose that direction if elected,’ says {name}. ‘Someone will have to carry out what we decide. Who? And how?’ You point out that a choice will have to be made. ‘Of course. But making a decision doesn't require pretending we know everything.’"
+  },
+  {
+    "key": "council.politics099.candidate.stern.oppose",
+    "lang": "es",
+    "file": "javascript/83-council-house/83-council-copy-es-099.js",
+    "before": "{name}: «Si consigo un asiento, me opondré a esta línea sobre {axis}. Me dicen que es necesaria. Antes de pedirme que firme, quiero saber quién la hará cumplir y cómo.»",
+    "after": "«Sobre {axis}, me opondría a esa orientación si me eligieran», responde {name}. «Alguien tendrá que aplicar lo que decidamos. ¿Quién? ¿Cómo?». Usted señala que habrá que elegir un rumbo. «Por supuesto. Pero decidir no obliga a fingir que lo sabemos todo»."
+  },
+  {
+    "key": "council.politics099.candidate.stern.oppose",
+    "lang": "hu",
+    "file": "javascript/83-council-house/83-council-copy-hu-099.js",
+    "before": "{name}: – Ha széket kapok, {axis} ügyében ellenezni fogom ezt az irányt. Azt mondják, szükséges. Mielőtt aláíratnák velem, tudni akarom, ki és hogyan hajtja végre.",
+    "after": "„{axis} ügyében ellenezném ezt az irányt, ha megválasztanának” – feleli {name}. „Valakinek végre kell hajtania, amit eldöntünk. Kinek? És hogyan?” Ön megjegyzi, hogy előbb-utóbb választani kell. „Persze. De a döntéshez nem kell úgy tenni, mintha mindent tudnánk.”"
+  },
+  {
+    "key": "council.politics099.candidate.cautious.support",
+    "lang": "fr",
+    "file": "javascript/83-council-house/83-council-copy-fr-099.js",
+    "before": "{name} : « Sur {axis}, je suis plutôt pour. Si je siège, je chercherai d'abord qui est prêt à travailler avec moi. J'ai vu ce qui arrive aux belles idées quand personne n'apporte les outils. »",
+    "after": "« Sur {axis}, je serais plutôt pour », commence {name}. Puis la personne soupire. « Je sais. Plutôt, ça agace. Si j'obtiens le siège, je chercherai comment mettre cette orientation en pratique avant de promettre des résultats. Je préfère qu'on me reproche d'avoir été prudent plutôt que d'avoir menti. »"
+  },
+  {
+    "key": "council.politics099.candidate.cautious.support",
+    "lang": "en",
+    "file": "javascript/83-council-house/83-council-copy-en-099.js",
+    "before": "{name}: 'On {axis}, I'm inclined to support it. If I take a seat, I'll first find out who's willing to work with me. I've seen what happens to good ideas when nobody brings the tools.'",
+    "after": "‘On {axis}, I'd lean in favour,’ {name} begins, then sighs. ‘I know. “Lean” is irritating. If I get the seat, I'd rather work out how to put that direction into practice before promising results. I'd rather be accused of caution than of lying.’"
+  },
+  {
+    "key": "council.politics099.candidate.cautious.support",
+    "lang": "es",
+    "file": "javascript/83-council-house/83-council-copy-es-099.js",
+    "before": "{name}: «Sobre {axis}, me inclino a favor. Si entro en el Consejo, primero averiguaré quién está dispuesto a trabajar conmigo. Ya he visto qué pasa con las buenas ideas cuando nadie trae las herramientas.»",
+    "after": "«Sobre {axis}, me inclinaría a favor», empieza {name}, y suspira. «Ya sé. Eso de “inclinarse” irrita. Si consigo el escaño, prefiero averiguar cómo llevarlo a la práctica antes de prometer resultados. Prefiero que me llamen prudente a que me llamen mentiroso»."
+  },
+  {
+    "key": "council.politics099.candidate.cautious.support",
+    "lang": "hu",
+    "file": "javascript/83-council-house/83-council-copy-hu-099.js",
+    "before": "{name}: – {axis} ügyében inkább támogatom. Ha tanácstag leszek, előbb megnézem, ki hajlandó velem dolgozni. Láttam már, mi lesz a szép ötletből, ha senki sem hoz szerszámot.",
+    "after": "„{axis} ügyében inkább támogatnám” – kezdi {name}, majd felsóhajt. „Tudom. Az, hogy inkább, bosszantó. Ha megkapom a helyet, előbb kitalálnám, hogyan lehet megvalósítani, és csak utána ígérnék eredményeket. Inkább nevezzenek óvatosnak, mint hazugnak.”"
+  },
+  {
+    "key": "council.politics099.candidate.cautious.oppose",
+    "lang": "fr",
+    "file": "javascript/83-council-house/83-council-copy-fr-099.js",
+    "before": "{name} : « Sur {axis}, je choisirais une autre voie. Pas une promesse pour gagner le siège : une manière de commencer sans faire payer l'erreur à ceux qui n'étaient même pas dans la salle. »",
+    "after": "{name} prend son temps. « Si je siège, je m'opposerai à cette voie sur {axis}. Pas parce que je voudrais ne rien faire. » Vous demandez ce qui lui déplaît. « C'est facile de promettre un changement. Je voudrais savoir ce qu'on fait si on constate qu'on s'est trompé. Là, je n'ai pas cette réponse. »"
+  },
+  {
+    "key": "council.politics099.candidate.cautious.oppose",
+    "lang": "en",
+    "file": "javascript/83-council-house/83-council-copy-en-099.js",
+    "before": "{name}: 'On {axis}, I'd take another path. Not a promise to win a seat — a way to begin without making people who weren't even in the room pay for our mistakes.'",
+    "after": "{name} takes time to answer. ‘If I get a seat, I'll oppose that course on {axis}. Not because I want to do nothing.’ You ask what the problem is. ‘It's easy to promise change. I want to know what happens if we find out we were wrong. Right now, I don't have that answer.’"
+  },
+  {
+    "key": "council.politics099.candidate.cautious.oppose",
+    "lang": "es",
+    "file": "javascript/83-council-house/83-council-copy-es-099.js",
+    "before": "{name}: «Sobre {axis}, buscaría otro camino. No una promesa para ganar el asiento: una forma de empezar sin hacer pagar nuestros errores a quienes ni siquiera estaban en la sala.»",
+    "after": "{name} se toma su tiempo. «Si ocupo un escaño, me opondré a esa vía sobre {axis}. No porque quiera quedarme sin hacer nada». Usted pregunta qué le preocupa. «Prometer un cambio es fácil. Quiero saber qué haremos si descubrimos que nos equivocamos. Ahora mismo no tengo esa respuesta»."
+  },
+  {
+    "key": "council.politics099.candidate.cautious.oppose",
+    "lang": "hu",
+    "file": "javascript/83-council-house/83-council-copy-hu-099.js",
+    "before": "{name}: – {axis} ügyében más utat választanék. Nem székért tett ígéretet, hanem olyan kezdetet, amelyért nem azok fizetnek, akik ott sem voltak a teremben.",
+    "after": "{name} időt hagy magának a válaszra. „Ha bejutok, ellenezném ezt az irányt {axis} ügyében. Nem azért, mert semmit sem akarok tenni.” Ön megkérdezi, mi a kifogása. „Változást ígérni könnyű. Azt szeretném tudni, mit teszünk, ha kiderül, hogy tévedtünk. Erre most nincs válaszom.”"
+  }
+]

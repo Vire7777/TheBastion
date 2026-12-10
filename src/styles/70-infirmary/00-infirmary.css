@@ -1,0 +1,47 @@
+/* Post-prologue infirmary district exceptions. */
+.infirmary-treatment-grid,
+.infirmary-job-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.infirmary-treatment-card,
+.infirmary-job-card {
+    padding: 0.85rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.infirmary-treatment-card h3,
+.infirmary-job-card h3 {
+    margin: 0 0 0.45rem;
+    color: var(--text-light);
+    font-size: 1rem;
+}
+
+.infirmary-treatment-card p,
+.infirmary-job-card p {
+    margin: 0 0 0.7rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+}
+
+.infirmary-treatment-terms {
+    color: var(--copper-light) !important;
+    font-weight: 600;
+}
+
+@media (max-width: 720px) {
+    .infirmary-treatment-grid,
+    .infirmary-job-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Visible follow-up after treatment; no new large panel or modal. */
+.infirmary-injury-followup { margin: .9rem 0; padding: .65rem .85rem; border-left: 2px solid rgba(181,120,72,.7); background: rgba(0,0,0,.24); }
+.infirmary-injury-followup h3 { font-size: 1rem; margin: 0 0 .35rem; }
+.infirmary-injury-followup p { margin: .3rem 0; }
+.infirmary-injury-followup small { display: block; opacity: .82; line-height: 1.5; margin-top: .4rem; }

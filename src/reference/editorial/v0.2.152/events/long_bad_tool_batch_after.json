@@ -1,0 +1,245 @@
+{
+  "sequence": 40,
+  "id": "long_bad_tool_batch_after",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.badBatchAfter.lead.expeditionDeath",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatchAfter.lead.expeditionInjury",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatchAfter.lead.forgeInjury",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatchAfter.lead.forgeSevere",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatchAfter.result.admitted",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatchAfter.result.blameFailed",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatchAfter.result.blameWorked",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatchAfter.result.cannotCompensate",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatchAfter.result.compensated",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatchAfter.result.gone",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatchAfter.result.silent",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatchAfter.choice.admit",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    }
+  ],
+  "changed_keys": 6,
+  "localized_changes": 19,
+  "notes": "Onze clés narratives et un libellé HU fautif relus dans les quatre langues. Les quatre accidents et leurs différences demeurent : seuls accents HU et nom ES corrigés dans le retour mortel. Réactions concrètes après aveu, compensation ou accusation ; retrait des sentences morales et du souvenir éternel garanti. Échec de compensation, silence et absence de suite conservés. {amount} et {supervisor} préservés. Correction d’affichage bad-batch-after-supervisor-name appliquée séparément par la racine au seul appel blameWorked : supervisor est fourni, cost conservé. Aucun autre changement de moteur. Test source ciblé exigé avant sauvegarde.",
+  "entries": {
+    "long.badBatchAfter.lead.expeditionDeath": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Quelques jours plus tard, une expédition revient avec une personne de moins. Un outil d'escalade forgé a cassé sous la charge à l'extérieur. Les marques de série le rattachent au lot que vous avez aidé à laisser sortir. Personne ne prononce encore votre nom.",
+        "after": "Quelques jours plus tard, une expédition revient avec une personne de moins. Un outil d'escalade forgé a cassé sous la charge à l'extérieur. Les marques de série le rattachent au lot que vous avez aidé à laisser sortir. Personne ne prononce encore votre nom."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Days later, an expedition returns one person short. A forged climbing tool snapped under load outside the Bastion. The serial marks trace it back to the batch you helped release. Nobody says your name yet.",
+        "after": "Days later, an expedition returns one person short. A forged climbing tool snapped under load outside the Bastion. The serial marks trace it back to the batch you helped release. Nobody says your name yet."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Días después, una expedición vuelve con una persona menos. Una herramienta de escalada de la Forja se rompió bajo carga fuera del Bastion. Las marcas de serie la conectan con el lote que ayudaste a liberar. Nadie dice tu nombre todavía.",
+        "after": "Días después, una expedición vuelve con una persona menos. Una herramienta de escalada de la Forja se rompió bajo carga fuera del Bastión. Las marcas de serie la conectan con el lote que ayudaste a liberar. Nadie dice tu nombre todavía."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Napokkal később egy expedíció eggyel kevesebb emberrel tér vissza. Egy kovacsolt maszoszerszám terhelés alatt eltört odakint. A jelolesek ahhoz a tételhez kötik, amelyet segítettél kiadni. Meg senki nem mondja ki a nevedet.",
+        "after": "Napokkal később egy expedíció eggyel kevesebb emberrel tér vissza. Egy kovácsolt mászószerszám terhelés alatt eltört odakint. A jelölések ahhoz a tételhez kötik, amelyet segítettél kiadni. Még senki nem mondja ki a nevedet."
+      }
+    },
+    "long.badBatchAfter.result.admitted": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous reconnaissez votre part dans la décision. Ça ne soigne personne, et la pénurie d'alors n'était pas moins réelle. Un vieil ouvrier hoche la tête, lentement, puis retourne à son poste.",
+        "after": "Vous reconnaissez votre part dans la décision. Un vieil ouvrier vous laisse finir, les yeux sur le morceau cassé. Puis il hoche lentement la tête et retourne à son poste."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You own your share of the decision. It heals no one, and the shortage back then was no less real. An old worker nods slowly, then goes back to his station.",
+        "after": "You acknowledge your part in the decision. An old worker lets you finish, his eyes on the broken piece. Then he nods slowly and goes back to his station."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Reconoces tu parte en la decisión. Eso no cura a nadie, y la escasez de entonces no era menos real. Un trabajador veterano asiente despacio y vuelve a su puesto.",
+        "after": "Reconoces tu parte en la decisión. Un trabajador veterano te deja terminar, con la mirada en el trozo roto. Luego asiente despacio y vuelve a su puesto."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Elismered a részed a döntésben. Ettől senki sem gyógyul meg, és az akkori hiány sem volt kevésbé valós. Egy öreg munkás lassan bólint, aztán visszamegy a helyére.",
+        "after": "Elismered a részed a döntésben. Egy öreg munkás hagyja, hogy végigmondd, közben a törött darabot nézi. Aztán lassan bólint, és visszamegy a helyére."
+      }
+    },
+    "long.badBatchAfter.result.blameFailed": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Votre version ne tient pas : trop d'ouvriers se souviennent de qui a dit quoi, ce jour-là. On vous reproche maintenant l'accident, et le mensonge par-dessus.",
+        "after": "« Tu étais là. Tu les as vues, les fissures. » Une voix vous coupe, puis une autre demande ce que vous avez fait en les voyant. On vous demande maintenant des comptes sur le lot, et sur la version que vous venez d’en donner."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Your version doesn't hold: too many workers remember who said what that day. Now you get the blame for the accident, with the lie on top.",
+        "after": "“You were there. You saw the cracks.” One voice cuts you off, then another asks what you did when you saw them. Now you have to answer for the batch and for the account you have just given of it."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Tu versión no se sostiene: demasiados trabajadores recuerdan quién dijo qué aquel día. Ahora te culpan del accidente, y de la mentira encima.",
+        "after": "«Estabas allí. Viste las fisuras.» Una voz te interrumpe y otra pregunta qué hiciste al verlas. Ahora te piden cuentas por el lote y por la versión que acabas de contar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "A változatod nem áll meg: túl sok munkás emlékszik, ki mit mondott aznap. Most a balesetet is rád verik, a hazugságot pedig ráadásként.",
+        "after": "„Ott voltál. Láttad a repedéseket.” Egy hang félbeszakít, aztán valaki más azt kérdezi, mit tettél, amikor megláttad őket. Most már nemcsak a tétel miatt kérnek számon, hanem az imént előadott történeted miatt is."
+      }
+    },
+    "long.badBatchAfter.result.blameWorked": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous racontez l'histoire de façon que tout retombe sur le responsable qui a signé le lot. Elle tient. {supervisor} sait très bien ce que vous venez de faire, et ne l'oubliera pas.",
+        "after": "Vous ramenez toute l’histoire à la signature qui a autorisé le départ du lot. Les questions changent de cible. {supervisor} vous fixe sans répondre, puis serre les lèvres."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You tell the story so that it all lands on the supervisor who signed off the batch. It holds. {supervisor} knows exactly what you've just done, and won't forget it.",
+        "after": "You bring the whole story back to the signature that authorised the batch to leave. The questions turn to someone else. {supervisor} stares at you without answering, then presses their lips together."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Cuentas la historia de modo que todo recaiga sobre el supervisor que firmó el lote. Se sostiene. {supervisor} sabe muy bien lo que acabas de hacer, y no lo olvidará.",
+        "after": "Llevas toda la historia a la firma que autorizó la salida del lote. Las preguntas cambian de destinatario. {supervisor} te mira fijamente sin responder y aprieta los labios."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Úgy meséled el a történetet, hogy minden a tételt jóváhagyó vezetőre essen. Megáll. {supervisor} pontosan tudja, mit tettél az imént, és nem fogja elfelejteni.",
+        "after": "Úgy adod elő, hogy minden a tétel kiadását jóváhagyó aláíráson múlt. A kérdéseket már másnak teszik fel. {supervisor} válasz nélkül mered rád, aztán összepréseli az ajkát."
+      }
+    },
+    "long.badBatchAfter.result.compensated": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous faites passer {amount} jetons, sans un mot, à ceux qui portent les suites. Ça ne rachète ni une main, ni une cicatrice, ni un mort d'expédition. Mais ça se compte, et ça se mange.",
+        "after": "Vous faites passer {amount} jetons, sans un mot, aux personnes touchées par l’accident. On les recompte, puis on les range avec précaution. La conversation sur le lot continue."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Without a word, you pass {amount} tokens to the people living with the consequences. It doesn't buy back a hand, a scar or a dead expedition member. But it can be counted, and it can be eaten.",
+        "after": "Without a word, you pass {amount} tokens to the people affected by the accident. They count them again and put them away carefully. The conversation about the batch continues."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Sin decir nada, haces llegar {amount} fichas a quienes cargan con las consecuencias. No compra de vuelta una mano, ni una cicatriz, ni un muerto de expedición. Pero se puede contar, y se puede comer.",
+        "after": "Sin decir nada, haces llegar {amount} fichas a las personas afectadas por el accidente. Las vuelven a contar y las guardan con cuidado. La conversación sobre el lote continúa."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Szó nélkül eljuttatsz {amount} zsetont azoknak, akik a következményeket viselik. Nem vásárol vissza egy kezet, egy heget vagy egy halott expedíciós társat. De meg lehet számolni, és ennivalót lehet venni belőle.",
+        "after": "Szó nélkül eljuttatsz {amount} zsetont a baleset érintettjeinek. Újraszámolják, aztán gondosan elteszik. A beszélgetés folytatódik a hibás tételről."
+      }
+    },
+    "long.badBatchAfter.choice.admit": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Admettre votre part dans la livraison du lot",
+        "after": "Admettre votre part dans la livraison du lot"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Admit your part in releasing the batch",
+        "after": "Admit your part in releasing the batch"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Admitir tu parte en la liberación del lote",
+        "after": "Admitir tu parte en la liberación del lote"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Ismerd el a részedet a tétel kiadásaban",
+        "after": "Ismerd el a részedet a tétel kiadásában"
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "La seconde voix répète des paroles que le joueur aurait prononcées lors du lot initial. Cette suite peut aussi venir de marked/markFailed, après le choix de marquer les outils en secret, sans prise de parole établie. Remplacer ce souvenir verbal imposé par une question sur ce que le joueur a fait ; la présence et la vue des fissures restent garanties par la scène initiale.",
+      "entries": {
+        "long.badBatchAfter.result.blameFailed": {
+          "fr": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "« Tu étais là. Tu les as vues, les fissures. » Une voix vous coupe, puis une autre reprend ce que vous aviez dit ce jour-là. On vous demande maintenant des comptes sur le lot, et sur la version que vous venez d’en donner.",
+            "after": "« Tu étais là. Tu les as vues, les fissures. » Une voix vous coupe, puis une autre demande ce que vous avez fait en les voyant. On vous demande maintenant des comptes sur le lot, et sur la version que vous venez d’en donner."
+          },
+          "en": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "“You were there. You saw the cracks.” One voice cuts you off, then another repeats what you said that day. Now you have to answer for the batch and for the account you have just given of it.",
+            "after": "“You were there. You saw the cracks.” One voice cuts you off, then another asks what you did when you saw them. Now you have to answer for the batch and for the account you have just given of it."
+          },
+          "es": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "«Estabas allí. Viste las fisuras.» Una voz te interrumpe y otra repite lo que dijiste aquel día. Ahora te piden cuentas por el lote y por la versión que acabas de contar.",
+            "after": "«Estabas allí. Viste las fisuras.» Una voz te interrumpe y otra pregunta qué hiciste al verlas. Ahora te piden cuentas por el lote y por la versión que acabas de contar."
+          },
+          "hu": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "„Ott voltál. Láttad a repedéseket.” Egy hang félbeszakít, aztán valaki más megismétli, mit mondtál aznap. Most már nemcsak a tétel miatt kérnek számon, hanem az imént előadott történeted miatt is.",
+            "after": "„Ott voltál. Láttad a repedéseket.” Egy hang félbeszakít, aztán valaki más azt kérdezi, mit tettél, amikor megláttad őket. Most már nemcsak a tétel miatt kérnek számon, hanem az imént előadott történeted miatt is."
+          }
+        }
+      }
+    }
+  ]
+}

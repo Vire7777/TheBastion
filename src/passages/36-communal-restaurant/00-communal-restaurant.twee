@@ -1,0 +1,14 @@
+:: BastionCommunalRestaurant [nobr]
+<<run setup.CommunalRestaurant.prepareVisit()>>
+<<run setup.World.arrive(9)>>
+<section class="district-shell bastion-location-screen communal-restaurant-screen">
+    <h1><<i18n "bastion.map.location.9">></h1>
+    <<set _restaurantDescription = setup.CommunalRestaurant.currentDescription()>>
+    <div class="district-intro story-text-block communal-restaurant-introduction">
+        <div><<print _restaurantDescription[0]>></div>
+        <div><<print _restaurantDescription[1]>></div>
+    </div>
+    <<communalrestaurantpanel>>
+    <<romancedateaction>>
+    <<assemblysabotage 9 "BastionCommunalRestaurant">>
+</section>

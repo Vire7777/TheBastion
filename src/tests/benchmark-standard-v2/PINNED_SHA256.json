@@ -1,0 +1,13 @@
+{
+  "protocol": "SOUPIR_BENCHMARK_STANDARD_V2_2026-11-10",
+  "files": {
+    "profiles-v2.mjs": "76ab6c00d450bc0137e782c4bbb86e414d2bc59cf7e45261127982c5eec00e0a",
+    "career-bot-v2.mjs": "035a67a1301044c5e8a0f3766130b87c40ee4ff22493c5a4f02a27756e7deefd",
+    "social-100d-v2.mjs": "065a90fc4716fa6f417d9c229974c8c29f75441f1f40f5fd423e43cd1f53944f",
+    "PROFILES_AND_CONTRACT.json": "54b9fc8e9f207c335b1b4d1929f465f9b8652732fadc82e9871ec7c89bebbee3",
+    "METHOD-v2.md": "93f833b14c564029c2ce10474411cdd0ef4a86917e7da3cad57eeacba89ef043",
+    "run-reference-v2.sh": "8d811939c4429283be9053f336b32aedcfa4121e0d846c8ad050bee947b592d8",
+    "analyze-v2.py": "fdf86755f00b52f57123a60cdfa6ed37849702ec2a2ab9b0918418cfd05b4325",
+    "verify-contract.mjs": "72e733a6faff6b64ac53959a7ffed548546b5c00a0b5292094affc9aebc689e9"
+  }
+}

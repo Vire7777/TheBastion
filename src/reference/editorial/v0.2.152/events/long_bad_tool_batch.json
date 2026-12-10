@@ -1,0 +1,227 @@
+{
+  "sequence": 39,
+  "id": "long_bad_tool_batch",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.badBatch.lead",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatch.result.delivered",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatch.result.markFailed",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatch.result.marked",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatch.result.reforged",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatch.result.reported",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatch.result.sortFailed",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatch.result.sorted",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    },
+    {
+      "key": "long.badBatch.choice.mark",
+      "files": [
+        "javascript/40-world/40-witcher-consequence-events.js"
+      ]
+    }
+  ],
+  "changed_keys": 6,
+  "localized_changes": 21,
+  "notes": "Huit clés narratives et un libellé HU réellement fautif relus dans les quatre langues. Le tri et le marquage déjà concrets sont conservés. Le dilemme initial passe par des répliques sans sexe imposé au duo ; présence à la Forge sans service en cours supposé. Livraison sans pronostic neuf sur dix ni files raccourcies dès le lendemain ; refonte sans garantie de survie future. Les suites restent compatibles avec les risques différenciés et influences économiques du moteur. Aucun gain, montant, durée ou mécanisme modifié.",
+  "entries": {
+    "long.badBatch.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Pendant votre service à la Forge, {worker} vous fait signe d'approcher et passe l'ongle sur une fissure fine comme un cheveu. La même court sur plusieurs outils du même lot. {supervisor} a déjà fait ses comptes à voix haute : tout refondre, c'est perdre des jours de production en pleine pénurie d'outils ; tout livrer, c'est parier que la plupart ne casseront jamais. Puis les deux se tournent vers vous.",
+        "after": "À la Forge, {worker} vous fait signe d’approcher et passe l’ongle sur une fissure fine comme un cheveu. « Celle-là aussi. Et celle-là. » Plusieurs outils du lot portent la même trace. {supervisor} soupire : « Tout refondre, c’est perdre des jours. On manque déjà d’outils. Si on livre… la plupart tiendront peut-être. » Puis le silence se fait. On attend votre réponse."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "During your Forge shift, {worker} waves you over and runs a thumbnail along a crack as fine as a hair. The same crack runs through several tools from the same batch. {supervisor} has already done the sums out loud: melt it all down and lose days of production in the middle of a tool shortage, or ship it and bet that most of them will never break. Then they both turn to you.",
+        "after": "At the Forge, {worker} waves you over and runs a thumbnail along a hairline crack. “This one too. And this one.” Several tools in the batch carry the same mark. {supervisor} sighs. “Melt it all down and we lose days. We’re already short of tools. If we ship them… most might hold.” Then it goes quiet. They wait for your answer."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Durante tu turno en la Forja, {worker} te hace una seña y pasa la uña por una fisura fina como un cabello. La misma grieta recorre varias herramientas del mismo lote. {supervisor} ya ha hecho las cuentas en voz alta: refundirlo todo es perder días de producción en plena escasez de herramientas; entregarlo es apostar a que la mayoría nunca se romperá. Luego los dos se vuelven hacia ti.",
+        "after": "En la Forja, {worker} te hace una seña y pasa la uña por una fisura fina como un cabello. «Esta también. Y esta.» Varias herramientas del lote tienen la misma marca. {supervisor} suspira: «Refundirlo todo nos cuesta días. Ya nos faltan herramientas. Si las entregamos… quizá la mayoría aguante.» Se hace el silencio. Esperan tu respuesta."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "A kovácsműhelyi műszakod alatt {worker} odaint magához, és a körmével végigköveti a hajszálvékony repedést. Ugyanez fut végig ugyanannak a tételnek több szerszámán is. {supervisor} már hangosan végigszámolta: ha mindent újraolvasztanak, napokat veszítenek a szerszámhiány kellős közepén; ha kiadják, arra fogadnak, hogy a legtöbb sosem törik el. Aztán mindketten feléd fordulnak.",
+        "after": "A Kovácsműhelyben {worker} odaint, és a körmével végigkövet egy hajszálrepedést. „Ezen is. Meg ezen.” A tételből több szerszámon ugyanaz a nyom látszik. {supervisor} felsóhajt. „Ha mindet újraolvasztjuk, napokat veszítünk. Már így is kevés a szerszám. Ha kiadjuk… a legtöbb talán kibírja.” Csend lesz. A válaszodat várják."
+      }
+    },
+    "long.badBatch.result.delivered": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Les outils quittent la Forge et, dès le lendemain, les files d'attente raccourcissent. Neuf sur dix tiendront peut-être des années. Personne ne sait dans quelle main finira le dixième.",
+        "after": "Les outils sont chargés sans nouveau tri. Les manches dépassent des paquets ; une fois les liens serrés, les fissures ne se voient plus. La première charge passe la porte de la Forge."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "The tools leave the Forge, and by the next day the queues are shorter. Nine out of ten may last for years. Nobody knows whose hand the tenth will end up in.",
+        "after": "The tools are loaded without another check. Handles stick out of the bundles; once the straps are tight, the cracks are hidden. The first load passes through the Forge doors."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Las herramientas salen de la Forja y, al día siguiente, las colas ya son más cortas. Nueve de cada diez quizá duren años. Nadie sabe en qué mano acabará la décima.",
+        "after": "Cargan las herramientas sin volver a revisarlas. Los mangos sobresalen de los fardos; una vez apretadas las correas, las fisuras quedan ocultas. La primera carga cruza la puerta de la Forja."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "A szerszámok elhagyják a Kovácsműhelyt, és másnapra rövidebbek a sorok. Tízből kilenc talán évekig kibírja. Hogy a tizedik kinek a kezébe kerül, azt senki sem tudja.",
+        "after": "Újabb válogatás nélkül felpakolják a szerszámokat. A nyelek kilógnak a kötegekből; mire meghúzzák a szíjakat, a repedések már nem látszanak. Az első rakomány áthalad a Kovácsműhely kapuján."
+      }
+    },
+    "long.badBatch.result.markFailed": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Une main se pose sur votre poignet avant que vous ayez fini. Le lot part quand même, chargé à la hâte, et le responsable sait maintenant que vous avez voulu passer par-dessus sa décision.",
+        "after": "Une main se pose sur votre poignet avant que vous ayez fini. « J’avais dit qu’il partait. » La pointe vous est retirée des doigts. Le lot est chargé à la hâte, avec les marques que vous avez eu le temps de faire."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "A hand closes on your wrist before you've finished. The batch goes out anyway, loaded in a hurry, and the supervisor now knows you tried to go over their head.",
+        "after": "A hand closes on your wrist before you finish. “I said it was going out.” The scribe is taken from your fingers. The batch is loaded in a hurry, with whatever marks you managed to make."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Una mano te sujeta la muñeca antes de que termines. El lote sale igualmente, cargado a toda prisa, y el supervisor sabe ahora que intentaste saltarte su decisión.",
+        "after": "Una mano te sujeta la muñeca antes de que termines. «He dicho que el lote sale.» Te quitan el punzón de la mano. Cargan el lote a toda prisa, con las marcas que te ha dado tiempo a hacer."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Mielőtt végeznél, egy kéz rászorul a csuklódra. A tétel így is kimegy, sietve felpakolva, a vezető pedig most már tudja, hogy át akartad lépni a döntését.",
+        "after": "Mielőtt végeznél, egy kéz rászorul a csuklódra. „Azt mondtam, kiadjuk.” Kiveszik az ujjaid közül a karcolótűt. Sietve felpakolják a tételt, azokkal a jelekkel, amelyeket még volt időd bekarcolni."
+      }
+    },
+    "long.badBatch.result.reforged": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Le lot retourne dans les fours. Pendant plusieurs jours, le Bastion manquera d'outils et la Forge brûlera des matériaux rares pour refaire un travail déjà fini. Mais personne ne tombera d'une paroi à cause de ce métal-là.",
+        "after": "Le lot retourne vers les fours. Quelqu’un pousse un soupir en vidant la caisse : « On venait de finir… » Il faut reprendre du matériau et refaire les pièces. Les commandes, elles, attendront."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "The batch goes back into the furnaces. For several days the Bastion will be short of tools, and the Forge will burn scarce materials redoing finished work. But nobody will fall off a rock face because of this metal.",
+        "after": "The batch goes back toward the furnaces. Someone sighs while emptying the crate. “We’d just finished…” More material is needed, and the pieces have to be made again. The orders will have to wait."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "El lote vuelve a los hornos. Durante varios días el Bastión andará corto de herramientas y la Forja quemará material raro rehaciendo un trabajo ya terminado. Pero nadie caerá de una pared de roca por culpa de este metal.",
+        "after": "El lote vuelve hacia los hornos. Alguien suspira al vaciar la caja: «Si acabábamos de terminar…» Hay que gastar más material y volver a fabricar las piezas. Los pedidos tendrán que esperar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "A tétel visszakerül a kemencékbe. Napokig kevesebb lesz a szerszám, és a Kovácsműhely ritka anyagot éget el, hogy újracsináljon egy már kész munkát. Ettől a fémtől viszont senki sem zuhan le egy sziklafalról.",
+        "after": "A tétel visszakerül a kemencékhez. Valaki felsóhajt, miközben kiüríti a ládát. „Most végeztünk vele…” Újabb anyag kell, a darabokat újra el kell készíteni. A megrendelések várhatnak."
+      }
+    },
+    "long.badBatch.result.reported": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Vous signalez le défaut et le lot est retiré. La production ralentit, les outils manquent un peu plus, et {supervisor} passe le reste du service à vous regarder sans rien dire.",
+        "after": "Vous signalez le défaut et le lot est retiré. Les caisses restent sur place pendant qu’on réorganise le travail. {supervisor} vous regarde revenir, puis reprend les comptes sans vous adresser la parole."
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "You report the flaw and the batch is pulled. Production slows, tools get scarcer still, and {supervisor} spends the rest of the shift watching you without a word.",
+        "after": "You report the flaw and the batch is pulled. The crates stay where they are while the work is reorganised. {supervisor} watches you return, then goes back to the tally without speaking to you."
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Informas del defecto y retiran el lote. La producción se ralentiza, las herramientas escasean un poco más y {supervisor} se pasa el resto del turno mirándote sin decir nada.",
+        "after": "Informas del defecto y retiran el lote. Las cajas se quedan donde están mientras reorganizan el trabajo. {supervisor} te observa volver y retoma las cuentas sin dirigirte la palabra."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Jelented a hibát, és a tételt visszavonják. A termelés lelassul, még kevesebb a szerszám, {supervisor} pedig a műszak hátralévő részében szó nélkül figyel téged.",
+        "after": "Jelented a hibát, és a tételt visszavonják. A ládák a helyükön maradnak, amíg átszervezik a munkát. {supervisor} nézi, ahogy visszatérsz, aztán szó nélkül folytatja a számolást."
+      }
+    },
+    "long.badBatch.choice.mark": {
+      "fr": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Marquer discrètement les outils qui semblent dangereux",
+        "after": "Marquer discrètement les outils qui semblent dangereux"
+      },
+      "en": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Secretly mark the tools you think are unsafe",
+        "after": "Secretly mark the tools you think are unsafe"
+      },
+      "es": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Marcar en secreto las herramientas que parecen inseguras",
+        "after": "Marcar en secreto las herramientas que parecen inseguras"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+        "before": "Titokban jelold meg a veszélyesnek tűnő szerszámokat",
+        "after": "Titokban jelöld meg a veszélyesnek tűnő szerszámokat"
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "ES : « Te quitan la punta de los dedos » peut se lire comme le retrait des bouts des doigts. La scène retire seulement l’outil de gravure ; nommer cet outil évite une blessure absente du moteur.",
+      "entries": {
+        "long.badBatch.result.markFailed": {
+          "fr": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Une main se pose sur votre poignet avant que vous ayez fini. « J’avais dit qu’il partait. » La pointe vous est retirée des doigts. Le lot est chargé à la hâte, avec les marques que vous avez eu le temps de faire.",
+            "after": "Une main se pose sur votre poignet avant que vous ayez fini. « J’avais dit qu’il partait. » La pointe vous est retirée des doigts. Le lot est chargé à la hâte, avec les marques que vous avez eu le temps de faire."
+          },
+          "en": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "A hand closes on your wrist before you finish. “I said it was going out.” The scribe is taken from your fingers. The batch is loaded in a hurry, with whatever marks you managed to make.",
+            "after": "A hand closes on your wrist before you finish. “I said it was going out.” The scribe is taken from your fingers. The batch is loaded in a hurry, with whatever marks you managed to make."
+          },
+          "es": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Una mano te sujeta la muñeca antes de que termines. «He dicho que el lote sale.» Te quitan la punta de los dedos. Cargan el lote a toda prisa, con las marcas que te ha dado tiempo a hacer.",
+            "after": "Una mano te sujeta la muñeca antes de que termines. «He dicho que el lote sale.» Te quitan el punzón de la mano. Cargan el lote a toda prisa, con las marcas que te ha dado tiempo a hacer."
+          },
+          "hu": {
+            "file": "src/javascript/40-world/40-witcher-consequence-events.js",
+            "before": "Mielőtt végeznél, egy kéz rászorul a csuklódra. „Azt mondtam, kiadjuk.” Kiveszik az ujjaid közül a karcolótűt. Sietve felpakolják a tételt, azokkal a jelekkel, amelyeket még volt időd bekarcolni.",
+            "after": "Mielőtt végeznél, egy kéz rászorul a csuklódra. „Azt mondtam, kiadjuk.” Kiveszik az ujjaid közül a karcolótűt. Sietve felpakolják a tételt, azokkal a jelekkel, amelyeket még volt időd bekarcolni."
+          }
+        }
+      }
+    }
+  ]
+}

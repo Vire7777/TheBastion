@@ -1,0 +1,83 @@
+{
+  "sequence": 69,
+  "id": "story_missing_crate",
+  "status": "reviewed_preserved",
+  "reviewed_keys": [
+    {
+      "key": "story.missingCrate.lead",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.missingCrate.result.deny_failure",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.missingCrate.result.deny_success",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.missingCrate.result.inspect_failure",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.missingCrate.result.inspect_success",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.missingCrate.result.paid",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.missingCrate.result.threaten_failure",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.missingCrate.result.threaten_success",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 0,
+  "localized_changes": 0,
+  "notes": "Huit clés et trente-deux valeurs relues puis conservées intégralement conformément à l’approbation antérieure et à la protection story.missingCrate. Lecture fraîche de SE.openMissingCrate, SE.takeFine et de l’éligibilité : dénégation réussie/échouée distincte, prélèvement limité aux fonds disponibles avec {paid}, inspection de trente minutes et deux issues, paiement volontaire de quatre jetons désactivé sans quatre, menace réussie/échouée distincte. Placeholders {name}/{paid} et toutes les formulations validées inchangés. Aucune nouvelle réécriture, règle, gain ou conséquence.",
+  "entries": {}
+}

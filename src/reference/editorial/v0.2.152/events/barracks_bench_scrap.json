@@ -1,0 +1,413 @@
+{
+  "sequence": 9,
+  "id": "barracks_bench_scrap",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "barracks.daily.bench.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bench.occupied",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bench.result.space",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bench.result.mocked",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bench.result.forced",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bench.result.standing_good",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bench.result.standing_bad",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bench.result.fight_win",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bench.result.fight_mercy",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bench.result.fight_loss",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bench.result.fight_draw",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.bench.result.fight_overkill",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 11,
+  "localized_changes": 38,
+  "notes": "12 blocs relus ; les deux extractions debout et le match nul sont conservés. Neuf textes repris, notamment les réactions collectives sans genre imposé et sans exiger plusieurs occupants. L'ouverture ne déclare plus impossible l'option debout réellement disponible. La blessure reste présente ; aucun soin mécanique ou objet ajouté.",
+  "entries": {
+    "barracks.daily.bench.lead": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Une douleur vive vous traverse le pied. Une lame de ferraille déchiquetée a percé votre chaussure et s'est enfoncée dans la plante. Chaque pas semble la pousser plus profondément, et impossible de l'arracher correctement en restant debout.",
+        "after": "Une douleur vous arrête net. Un morceau de ferraille a traversé votre chaussure et s'est planté dans la plante du pied. Vous essayez de lever la jambe pour l'attraper, perdez l'équilibre, reposez le pied trop vite. Il vous faudrait un endroit où vous asseoir."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "A sharp pain shoots through your foot. A jagged strip of metal has punched through your shoe and buried itself in the sole. You can feel every step drive it deeper, and there is no way to pull it out properly while standing.",
+        "after": "Pain stops you short. A scrap of metal has gone through your shoe and into the sole of your foot. You try lifting your leg to reach it, lose your balance, and put your foot down too quickly. You could do with somewhere to sit."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Un dolor agudo te atraviesa el pie. Una tira dentada de metal ha perforado el zapato y se ha hundido en la planta. Cada paso parece clavártela más, y no hay forma de sacarla bien mientras sigues de pie.",
+        "after": "Un dolor te detiene en seco. Un trozo de metal ha atravesado el zapato y se ha clavado en la planta del pie. Intentas levantar la pierna para alcanzarlo, pierdes el equilibrio y apoyas el pie demasiado deprisa. Te vendría bien un sitio donde sentarte."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Éles fájdalom hasít a lábadba. Egy recés fémdarab átszúrta a cipődet és mélyen a talpadba fúródott. Minden lépés beljebb nyomja, állva pedig nem tudod rendesen kihúzni.",
+        "after": "A fájdalomtól megtorpansz. Egy fémdarab átszúrta a cipődet, és a talpadba fúródott. Felemeled a lábad, hogy elérd, de megbillensz, és túl gyorsan teszed vissza a földre. Jó volna valahová leülni."
+      }
+    },
+    "barracks.daily.bench.occupied": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Un banc, à quelques mètres. {count} personnes s'y sont étalées avec leurs affaires ; en se poussant un peu, il y aurait de la place. On vous regarde boiter, et personne ne bouge d'un pouce.",
+        "after": "Un banc se trouve à quelques mètres. Il y a déjà du monde dessus : {count}, sans compter les sacs qui prennent le reste de la place. On vous regarde boiter. Personne ne se pousse."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "There's a bench a few metres away. {count} people have spread themselves and their belongings across it; if they shifted a little, there'd be room. They watch you limp and nobody moves an inch.",
+        "after": "There is a bench a few metres away, with {count} already sitting on it and bags taking up the rest of the space. They watch you limp. Nobody moves over."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Hay un banco a pocos metros. {count} personas se han desparramado en él con sus cosas; si se apretaran un poco, habría sitio. Te ven cojear y nadie se mueve ni un centímetro.",
+        "after": "Hay un banco a pocos metros. Ya hay {count} en él, y los sacos ocupan el resto del espacio. Te ven cojear. Nadie se aparta."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Néhány méterre van egy pad. {count} ember terpeszkedik rajta a holmijával; ha kicsit összehúzódnának, lenne hely. Nézik, ahogy sántítasz, és senki sem mozdul egy centit sem.",
+        "after": "Néhány méterre van egy pad. Már {count} ember ül rajta, a maradék helyet zsákok foglalják el. Látják, hogy sántítasz. Senki sem húzódik arrébb."
+      }
+    },
+    "barracks.daily.bench.result.space": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Votre voix porte juste assez. L'un soupire, un autre déplace un sac avec une lenteur théâtrale, et vous finissez par vous asseoir. La ferraille ressort couverte de sang, mais au moins vous pouvez vous occuper correctement de la plaie.",
+        "after": "Vous montrez votre chaussure. « Juste le temps d'enlever ça. » Un soupir, puis un sac est retiré du banc. Vous vous asseyez sur la place libérée et tirez la ferraille hors de votre pied, en serrant le bord du siège de l'autre main."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Your voice carries just enough weight. One of them sighs, another moves a sack with theatrical slowness, and you finally sit. The metal comes free with blood on it, but at least you can deal with the wound properly.",
+        "after": "You point to your shoe. \"Just long enough to get this out.\" A sigh, then a bag is lifted off the bench. You sit in the space and pull the metal from your foot, gripping the edge of the seat with your other hand."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Tu voz pesa lo suficiente. Uno suspira, otro aparta un saco con una lentitud teatral y al fin puedes sentarte. El metal sale cubierto de sangre, pero al menos puedes atender la herida como es debido.",
+        "after": "Señalas el zapato. «Solo hasta que me saque esto.» Un suspiro y retiran un saco del banco. Te sientas en el hueco y sacas el metal del pie, agarrándote al borde del asiento con la otra mano."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A hangodnak épp elég súlya van. Valaki sóhajt, más teátrális lassúsággal arrébb tesz egy zsákot, te pedig végre leülhetsz. A fém véresen jön ki, de legalább rendesen elláthatod a sebet.",
+        "after": "A cipődre mutatsz. „Csak amíg ezt kiszedem.” Valaki sóhajt, aztán lekerül egy zsák a padról. Leülsz a helyére, és kihúzod a fémet a talpadból. A másik kezeddel a pad szélét markolod."
+      }
+    },
+    "barracks.daily.bench.result.mocked": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Ils regardent votre pied, puis s'échangent un regard. Quelqu'un ricane. Personne ne bouge. Vous restez debout, la ferraille toujours plantée dans votre chaussure.",
+        "after": "« Fallait regarder où tu marchais. » Le rire vient du banc. Vous désignez encore votre pied, mais le sac posé à côté ne bouge pas. Vous restez debout, avec la ferraille dans la chaussure."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "They look at your foot, then at one another. Someone laughs. Nobody moves. You are left standing with the metal still grinding inside your shoe.",
+        "after": "\"Should've watched where you were going.\" The laugh comes from the bench. You point to your foot again, but the bag beside its owner stays put. You remain standing, with the metal in your shoe."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Miran tu pie y luego se miran entre ellos. Alguien se ríe. Nadie se mueve. Te quedas de pie con el metal todavía raspando dentro del zapato.",
+        "after": "«Haber mirado dónde pisabas.» La risa viene del banco. Vuelves a señalarte el pie, pero el saco sigue en su sitio. Te quedas de pie, con el metal dentro del zapato."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A lábadra néznek, aztán egymásra. Valaki felnevet. Senki sem mozdul. Állva maradsz, a fém továbbra is a cipődben őrli a sebet.",
+        "after": "„Néztél volna a lábad elé.” A padról jön a nevetés. Megint a lábadra mutatsz, de a zsák a helyén marad. Továbbra is állnod kell, a cipődben a fémdarabbal."
+      }
+    },
+    "barracks.daily.bench.result.forced": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Le ton suffit. Des sacs glissent, des genoux se replient. Personne ne vous aime davantage, mais vous avez enfin la place de vous asseoir et d'arracher ce bout de métal.",
+        "after": "Vous désignez le sac. « Par terre. Maintenant. » Il glisse du banc et l'on se tasse pour vous laisser une place. Vous vous asseyez sans remercier, penchez la tête et vous occupez enfin du morceau de métal."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The tone does it. Bags slide aside, knees fold in. Nobody likes you any better, but you finally have room to sit and pull out that piece of metal.",
+        "after": "You point at the bag. \"On the floor. Now.\" It slides off the bench, and room is made for you. You sit without thanking anyone, bend forward, and finally deal with the piece of metal."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "El tono basta. Los sacos se apartan, las rodillas se recogen. Nadie te aprecia más por ello, pero por fin tienes sitio para sentarte y arrancarte ese trozo de metal.",
+        "after": "Señalas el saco. «Al suelo. Ahora.» Lo bajan del banco y te hacen hueco. Te sientas sin dar las gracias, te inclinas y por fin te ocupas del trozo de metal."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A hangnem elég. Zsákok csúsznak arrébb, térdek húzódnak be. Senki sem kedvel jobban, de végre van helyed leülni és kitépni azt a fémdarabot.",
+        "after": "A zsákra mutatsz. „A földre. Most.” Lecsúszik a padról, és helyet szorítanak neked. Köszönet nélkül leülsz, előrehajolsz, és végre a fémdarabbal foglalkozhatsz."
+      }
+    },
+    "barracks.daily.bench.result.fight_win": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "La dispute tourne aux coups. Quand c'est fini, vous êtes encore debout, et le banc s'est libéré comme par miracle.",
+        "after": "Les coups cessent. Vous tenez encore debout, difficilement sur le pied blessé. Le sac a disparu du banc. Vous prenez sa place avant qu'on ait l'idée de le remettre."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The argument turns into a fight. When it's over, you're still on your feet, and the bench has cleared as if by magic.",
+        "after": "The blows stop. You are still standing, though barely on the injured foot. The bag is gone from the bench. You take its place before anyone thinks of putting it back."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "La discusión acaba a golpes. Cuando termina, sigues en pie y el banco se ha vaciado como por arte de magia.",
+        "after": "Cesan los golpes. Sigues de pie, aunque apenas puedes apoyar el que tienes herido. El saco ha desaparecido del banco. Ocupas su lugar antes de que a nadie se le ocurra volver a ponerlo."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A vitából verekedés lesz. Mire vége, te még állsz, a pad pedig mintha varázsütésre ürült volna ki.",
+        "after": "Véget érnek az ütések. Még állsz, bár a sérült lábadra alig bírsz ránehezedni. A zsák eltűnt a padról. Elfoglalod a helyét, mielőtt valaki visszatenné."
+      }
+    },
+    "barracks.daily.bench.result.fight_mercy": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Ils reculent avant que la bagarre ne dégénère. Vous les laissez faire, vous vous asseyez et retirez enfin le métal de votre pied.",
+        "after": "« Ça va, prends-la, ta place ! » Vous arrêtez de frapper. Le banc se dégage ; vous vous asseyez et retirez enfin la ferraille de votre pied."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "They back down before the fight becomes uglier. You let them, sit, and finally pull the metal from your foot.",
+        "after": "\"All right, take your bloody seat!\" You stop striking. The bench clears; you sit and finally pull the metal from your foot."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Retroceden antes de que la pelea se vuelva peor. Los dejas, te sientas y por fin sacas el metal del pie.",
+        "after": "«¡Ya está, quédate con el sitio!» Dejas de golpear. Despejan el banco; te sientas y por fin sacas el metal del pie."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Visszavonulnak, mielőtt a verekedés csúnyábbá válna. Hagyod őket, leülsz, és végre kihúzod a fémet a lábadból.",
+        "after": "„Jól van, tiéd a hely!” Abbahagyod az ütést. Felszabadul a pad; leülsz, és végre kihúzod a fémet a talpadból."
+      }
+    },
+    "barracks.daily.bench.result.fight_loss": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Ils vous mettent durement au sol. Votre pied était déjà en mauvais état ; maintenant, tout le reste vous fait mal aussi. Le banc reste à eux.",
+        "after": "Un dernier coup vous envoie au sol. Vous cherchez à vous relever sans poser le pied blessé ; le reste du corps vous fait mal aussi, maintenant. Sur le banc, les sacs ont déjà repris leur place."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "They put you down hard. The foot was already bad; now the rest of you hurts too. The bench remains theirs.",
+        "after": "One last blow puts you on the ground. You try to get up without using the injured foot; the rest of you hurts now too. On the bench, the bags are already back in place."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Te derriban con dureza. El pie ya estaba mal; ahora también te duele el resto del cuerpo. El banco sigue siendo suyo.",
+        "after": "Un último golpe te tira al suelo. Intentas levantarte sin apoyar el pie herido; ahora también te duele el resto del cuerpo. En el banco, los sacos ya han vuelto a su sitio."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Keményen földre visznek. A lábad már eleve rossz volt; most már minden más is fáj. A pad az övék marad.",
+        "after": "Az utolsó ütéstől földre kerülsz. Úgy próbálsz felállni, hogy ne terheld a sérült lábadat; most már a többi testrészed is fáj. A padon már újra ott vannak a zsákok."
+      }
+    },
+    "barracks.daily.bench.result.fight_overkill": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Ils avaient cessé de se battre. Pas vous. Quand vous finissez par vous asseoir, les gens autour du banc regardent davantage votre visage que le sang dans votre chaussure.",
+        "after": "Vous portez encore un coup alors que plus personne ne riposte. Puis vous vous asseyez. Autour du banc, on ramasse les affaires pour s'éloigner de vous. Votre pied saigne toujours dans la chaussure."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "They had stopped fighting. You do not. By the time you sit down, the people around the bench are looking at you rather than the blood in your shoe.",
+        "after": "You land another blow when no one is fighting back. Then you sit down. Around the bench, people gather their things and move away from you. Your foot is still bleeding inside the shoe."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Ellos ya habían dejado de pelear. Tú no. Cuando por fin te sientas, la gente alrededor mira más tu cara que la sangre de tu zapato.",
+        "after": "Das otro golpe cuando ya nadie responde. Luego te sientas. Alrededor del banco, la gente recoge sus cosas para alejarse de ti. El pie sigue sangrando dentro del zapato."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Ők már abbahagyták. Te nem. Mire végre leülsz, a pad körül állók inkább téged néznek, mint a cipődben gyűlő vért.",
+        "after": "Még akkor is ütsz, amikor már senki sem üt vissza. Aztán leülsz. A pad körül összeszedik a holmijukat, és távolabb húzódnak tőled. A lábad még mindig vérzik a cipőben."
+      }
+    },
+    "barracks.daily.bench.result.standing_good": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous vous calez contre le mur, serrez les dents et tirez. La lame sort d'un coup humide. Ça fait un mal de chien, mais vous évitez d'aggraver la plaie.",
+        "after": "Vous vous calez contre le mur, serrez les dents et tirez. La lame sort d'un coup humide. Ça fait un mal de chien, mais vous évitez d'aggraver la plaie."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You brace yourself against the wall, grit your teeth and pull. The strip comes free in one wet jerk. It hurts like hell, but you avoid making the wound worse.",
+        "after": "You brace yourself against the wall, grit your teeth and pull. The strip comes free in one wet jerk. It hurts like hell, but you avoid making the wound worse."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Te apoyas contra la pared, aprietas los dientes y tiras. La tira sale de un tirón húmedo. Duele como el infierno, pero evitas empeorar la herida.",
+        "after": "Te apoyas contra la pared, aprietas los dientes y tiras. La tira sale de un tirón húmedo. Duele como el infierno, pero evitas empeorar la herida."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A falnak támaszkodsz, összeszorítod a fogad és rántasz egyet. A fémdarab nedves mozdulattal kiszakad. Pokolian fáj, de legalább nem téped tovább a sebet.",
+        "after": "A falnak támaszkodsz, összeszorítod a fogad és rántasz egyet. A fémdarab egy cuppanással kiszakad. Pokolian fáj, de legalább nem téped tovább a sebet."
+      }
+    },
+    "barracks.daily.bench.result.standing_bad": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous essayez de l'arracher sans vous asseoir. Vous perdez l'équilibre, le métal tourne dans la chair et la plaie s'ouvre davantage avant qu'il ne sorte enfin.",
+        "after": "Vous essayez de l'arracher sans vous asseoir. Vous perdez l'équilibre, le métal tourne dans la chair et la plaie s'ouvre davantage avant qu'il ne sorte enfin."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You try to wrench it free without sitting. Your balance goes, the metal twists, and the wound tears wider before it finally comes out.",
+        "after": "You try to wrench it free without sitting. Your balance goes, the metal twists, and the wound tears wider before it finally comes out."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Intentas arrancarla sin sentarte. Pierdes el equilibrio, el metal gira dentro de la carne y la herida se abre más antes de salir por fin.",
+        "after": "Intentas arrancar el metal sin sentarte. Pierdes el equilibrio y la pieza se retuerce dentro de la carne, abriendo más la herida antes de que consigas sacarla."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Ülés nélkül próbálod kitépni. Megbillensz, a fém elfordul a húsban, és a seb szélesebbre szakad, mire végre kijön.",
+        "after": "Ülés nélkül próbálod kitépni. Megbillensz, a fém elfordul a húsban, és a seb szélesebbre szakad, mire végre kijön."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "The preserved phrase nedves mozdulattal is a literal wet movement rather than an idiomatic description of extracting the metal. The preserved feminine arrancarla no longer has a feminine referent in the new opening (un trozo de metal); the final antes de salir also leaves the subject unclear after la herida.",
+      "entries": {
+        "barracks.daily.bench.result.standing_good": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Vous vous calez contre le mur, serrez les dents et tirez. La lame sort d'un coup humide. Ça fait un mal de chien, mais vous évitez d'aggraver la plaie.",
+            "after": "Vous vous calez contre le mur, serrez les dents et tirez. La lame sort d'un coup humide. Ça fait un mal de chien, mais vous évitez d'aggraver la plaie."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "You brace yourself against the wall, grit your teeth and pull. The strip comes free in one wet jerk. It hurts like hell, but you avoid making the wound worse.",
+            "after": "You brace yourself against the wall, grit your teeth and pull. The strip comes free in one wet jerk. It hurts like hell, but you avoid making the wound worse."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "Te apoyas contra la pared, aprietas los dientes y tiras. La tira sale de un tirón húmedo. Duele como el infierno, pero evitas empeorar la herida.",
+            "after": "Te apoyas contra la pared, aprietas los dientes y tiras. La tira sale de un tirón húmedo. Duele como el infierno, pero evitas empeorar la herida."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "A falnak támaszkodsz, összeszorítod a fogad és rántasz egyet. A fémdarab nedves mozdulattal kiszakad. Pokolian fáj, de legalább nem téped tovább a sebet.",
+            "after": "A falnak támaszkodsz, összeszorítod a fogad és rántasz egyet. A fémdarab egy cuppanással kiszakad. Pokolian fáj, de legalább nem téped tovább a sebet."
+          }
+        },
+        "barracks.daily.bench.result.standing_bad": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Vous essayez de l'arracher sans vous asseoir. Vous perdez l'équilibre, le métal tourne dans la chair et la plaie s'ouvre davantage avant qu'il ne sorte enfin.",
+            "after": "Vous essayez de l'arracher sans vous asseoir. Vous perdez l'équilibre, le métal tourne dans la chair et la plaie s'ouvre davantage avant qu'il ne sorte enfin."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "You try to wrench it free without sitting. Your balance goes, the metal twists, and the wound tears wider before it finally comes out.",
+            "after": "You try to wrench it free without sitting. Your balance goes, the metal twists, and the wound tears wider before it finally comes out."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "Intentas arrancarla sin sentarte. Pierdes el equilibrio, el metal gira dentro de la carne y la herida se abre más antes de salir por fin.",
+            "after": "Intentas arrancar el metal sin sentarte. Pierdes el equilibrio y la pieza se retuerce dentro de la carne, abriendo más la herida antes de que consigas sacarla."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "Ülés nélkül próbálod kitépni. Megbillensz, a fém elfordul a húsban, és a seb szélesebbre szakad, mire végre kijön.",
+            "after": "Ülés nélkül próbálod kitépni. Megbillensz, a fém elfordul a húsban, és a seb szélesebbre szakad, mire végre kijön."
+          }
+        }
+      }
+    }
+  ]
+}

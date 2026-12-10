@@ -1,0 +1,3345 @@
+{
+  "version": "v246",
+  "method": "runtime_registry_and_catalogue_static_inspection",
+  "limitations": [
+    "This is a structural inventory, not 45-day browser coverage or proof of visibility.",
+    "Not every older story is a Living Story. Runtime registry is counted separately.",
+    "Living Story openings are player-first contextual encounters, not autonomous events preceding the player.",
+    "Only manually reviewed, truly public authored scenes can generate local echoes.",
+    "Existing StoryObjects pilot (plush toy) and extortion notebook are separate: no story-specific physical objects were retroactively created for the 50 stories.",
+    "Direct rumor mapping count excludes custom emitters that were not separately instrumented."
+  ],
+  "summary": {
+    "livingStories": 50,
+    "livingScenes": 119,
+    "livingWithMultipleScenes": 40,
+    "livingWithReviewedPublicEcho": 18,
+    "livingWithObjectCandidate": 26,
+    "eventDefinitions": 102,
+    "directRumourMaps": 15,
+    "storyOutcomeRumourGroups": 16,
+    "currentPlayerFirstLivingStoryCount": 50
+  },
+  "livingStories": [
+    {
+      "id": "bottle_ledger",
+      "title": "Le carnet sous les fioles",
+      "family": "relations",
+      "sceneCount": 4,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            10
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "names",
+          "locationIds": [
+            10
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "ward",
+          "locationIds": [
+            3
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "return",
+          "locationIds": [
+            10
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "borrowed_coat",
+      "title": "Le manteau à trois propriétaires",
+      "family": "relations",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            9,
+            10,
+            4
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "owner",
+          "locationIds": [
+            4
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "second_bowl",
+      "title": "Le deuxième bol",
+      "family": "relations",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            9
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "thanks",
+          "locationIds": [
+            4,
+            9,
+            10,
+            3
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "quiet_hours",
+      "title": "Les heures des autres",
+      "family": "relations",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            10,
+            4
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "arrangement",
+          "locationIds": [
+            4,
+            9,
+            10
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "unsent_letter",
+      "title": "La lettre qui ne part pas",
+      "family": "relations",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            5,
+            7,
+            9,
+            10
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "reply",
+          "locationIds": [
+            4
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "borrowed_name",
+      "title": "Un nom emprunté",
+      "family": "relations",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            4
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "office",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "return",
+          "locationIds": [
+            4
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "witness_shoes",
+      "title": "Des semelles pour témoigner",
+      "family": "relations",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            4,
+            9
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "testimony",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "shared_key",
+      "title": "La clé rendue trop propre",
+      "family": "relations",
+      "sceneCount": 4,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            8
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "missing",
+          "locationIds": [
+            8
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "guard",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "settled",
+          "locationIds": [
+            8
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "last_joke",
+      "title": "La mauvaise plaisanterie",
+      "family": "relations",
+      "sceneCount": 1,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            5,
+            7,
+            8,
+            9
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "friend_uniform",
+      "title": "L'ami en uniforme",
+      "family": "relations",
+      "sceneCount": 4,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "favor",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "injured",
+          "locationIds": [
+            4,
+            7,
+            9,
+            10
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "return",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "bedside_turn",
+      "title": "Quelqu'un doit rester",
+      "family": "relations",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            3
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "after",
+          "locationIds": [
+            3
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "little_stove",
+      "title": "Le petit poêle",
+      "family": "relations",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            10,
+            9
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "smoke",
+          "locationIds": [
+            8
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "home",
+          "locationIds": [
+            10,
+            9
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "honest_thief",
+      "title": "Le voleur qui rend la monnaie",
+      "family": "relations",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            4,
+            7,
+            9,
+            10
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "claim",
+          "locationIds": [
+            4
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "portrait",
+      "title": "Le visage au charbon",
+      "family": "relations",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            4
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "gift",
+          "locationIds": [
+            4,
+            7,
+            9,
+            10
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "old_tune",
+      "title": "Une chanson sans les paroles",
+      "family": "relations",
+      "sceneCount": 1,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            9,
+            12
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "washed_shirt",
+      "title": "La chemise sur le fil",
+      "family": "relations",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            10
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "neighbor",
+          "locationIds": [
+            4,
+            9,
+            10
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "name_for_grave",
+      "title": "Un nom pour la pierre",
+      "family": "relations",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            12
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "registry",
+          "locationIds": [
+            1,
+            11
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "empty_chair",
+      "title": "La chaise de l'autre côté",
+      "family": "power",
+      "sceneCount": 5,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "complaint",
+          "locationIds": [
+            10,
+            4,
+            7
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "record",
+          "locationIds": [
+            1,
+            11
+          ],
+          "present": [
+            "c"
+          ]
+        },
+        {
+          "id": "cover",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "reckoning",
+          "locationIds": [
+            4,
+            7,
+            10
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "weighted_scale",
+      "title": "Le poids de la ficelle",
+      "family": "power",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            4
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "customer",
+          "locationIds": [
+            4,
+            7,
+            9
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "sealed_list",
+      "title": "La liste sous le coude",
+      "family": "power",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            7,
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "delivery",
+          "locationIds": [
+            4,
+            7,
+            10
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "burner_receipt",
+      "title": "Deux fois la protection",
+      "family": "power",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            1,
+            11
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "trader",
+          "locationIds": [
+            4,
+            7
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "after",
+          "locationIds": [
+            4,
+            7
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "safe_machine",
+      "title": "Tant qu'elle tourne",
+      "family": "power",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            8
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "repair",
+          "locationIds": [
+            8
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "return",
+          "locationIds": [
+            8
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening",
+        "repair"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "quarantine_mark",
+      "title": "Une croix à la craie",
+      "family": "power",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            3
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "street",
+          "locationIds": [
+            10,
+            4,
+            7
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "election_table",
+      "title": "Les noms des généreux",
+      "family": "power",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            11
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "beds",
+          "locationIds": [
+            12
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "borrowed_stamp",
+      "title": "Le tampon prêté",
+      "family": "power",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            1,
+            11
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "audit",
+          "locationIds": [
+            1,
+            11
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "recipient",
+          "locationIds": [
+            4,
+            7,
+            9,
+            10
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "confession_copy",
+      "title": "La dernière phrase",
+      "family": "power",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            1,
+            11
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "witness",
+          "locationIds": [
+            4,
+            5,
+            7,
+            10
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "priority_bed",
+      "title": "Le lit près du poêle",
+      "family": "power",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            3
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "promise",
+          "locationIds": [
+            11
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "linen",
+          "locationIds": [
+            3
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "invisible_overtime",
+      "title": "L'heure effacée",
+      "family": "power",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            7
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "colleague",
+          "locationIds": [
+            7
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "council_stool",
+      "title": "Porter une chaise",
+      "family": "power",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            13
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "petition",
+          "locationIds": [
+            11
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "grain_of_proof",
+      "title": "De la cendre dans une poche",
+      "family": "power",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "witness",
+          "locationIds": [
+            2,
+            4,
+            7,
+            10
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "report",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "polite_search",
+      "title": "S'il vous plaît",
+      "family": "power",
+      "sceneCount": 1,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "price_of_silence",
+      "title": "Le silence à crédit",
+      "family": "power",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            12
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "complaint",
+          "locationIds": [
+            9,
+            12,
+            13
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "clean_apron",
+      "title": "Le tablier propre",
+      "family": "power",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            9
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "breeder",
+          "locationIds": [
+            5
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "settle",
+          "locationIds": [
+            9
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "mercy_tax",
+      "title": "Le prix de la souplesse",
+      "family": "power",
+      "sceneCount": 1,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "cistern_queue",
+      "title": "Le fond de la citerne",
+      "family": "community",
+      "sceneCount": 4,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            4
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "repair",
+          "locationIds": [
+            8
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "allocation",
+          "locationIds": [
+            7,
+            9,
+            10
+          ],
+          "present": [
+            "c"
+          ]
+        },
+        {
+          "id": "after",
+          "locationIds": [
+            4
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening",
+        "allocation"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "common_rope",
+      "title": "La corde commune",
+      "family": "community",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            7
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "vigil",
+          "locationIds": [
+            12
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "patched_window",
+      "title": "La fenêtre de la salle",
+      "family": "community",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            12
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "repair",
+          "locationIds": [
+            8
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "room",
+          "locationIds": [
+            12
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening",
+        "repair"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "mycelium_offcuts",
+      "title": "Les grandes chutes",
+      "family": "community",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            6
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "door",
+          "locationIds": [
+            10,
+            7,
+            9
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "stock",
+          "locationIds": [
+            6
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "escaped_insects",
+      "title": "Ce qui grouille sous la porte",
+      "family": "community",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            5
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "breeding",
+          "locationIds": [
+            5
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "buyer",
+          "locationIds": [
+            4,
+            10
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening",
+        "breeding"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "feast_salt",
+      "title": "Une pincée pour la fête",
+      "family": "community",
+      "sceneCount": 4,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            9
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "spice",
+          "locationIds": [
+            4
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "advert",
+          "locationIds": [
+            12
+          ],
+          "present": [
+            "c"
+          ]
+        },
+        {
+          "id": "evening",
+          "locationIds": [
+            9
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening",
+        "evening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "missing_bell",
+      "title": "La cloche sans langue",
+      "family": "community",
+      "sceneCount": 4,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "keeper",
+          "locationIds": [
+            12
+          ],
+          "present": [
+            "c"
+          ]
+        },
+        {
+          "id": "metal",
+          "locationIds": [
+            8
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "test",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening",
+        "test"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "soup_turn",
+      "title": "Le fond pour qui ?",
+      "family": "community",
+      "sceneCount": 1,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            9
+          ],
+          "present": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "night_watch",
+      "title": "La ronde du palier",
+      "family": "community",
+      "sceneCount": 4,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            10
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "caught",
+          "locationIds": [
+            10
+          ],
+          "present": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "id": "explanation",
+          "locationIds": [
+            4,
+            7,
+            10
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "official",
+          "locationIds": [
+            1
+          ],
+          "present": [
+            "c"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "caught"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "ronde_manifest",
+      "title": "La place sur la charrette",
+      "family": "community",
+      "sceneCount": 3,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            2
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "ledger",
+          "locationIds": [
+            1,
+            7
+          ],
+          "present": [
+            "b"
+          ]
+        },
+        {
+          "id": "return",
+          "locationIds": [
+            2
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "private_or_mixed",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "verrier_story",
+      "title": "Le récit transparent",
+      "family": "community",
+      "sceneCount": 2,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            2
+          ],
+          "present": [
+            "a"
+          ]
+        },
+        {
+          "id": "infirmary",
+          "locationIds": [
+            3
+          ],
+          "present": [
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "ignifere_box",
+      "title": "Le trou dans la boîte",
+      "family": "community",
+      "sceneCount": 1,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            2
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "sweet_panic",
+      "title": "L'odeur douce",
+      "family": "community",
+      "sceneCount": 1,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            4
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "dry_corner",
+      "title": "Sous le même auvent",
+      "family": "community",
+      "sceneCount": 1,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            4,
+            10
+          ],
+          "present": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": false,
+      "futureEditorialReview": "no_object_needed_by_default"
+    },
+    {
+      "id": "lost_spoon",
+      "title": "La cuillère tordue",
+      "family": "community",
+      "sceneCount": 1,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            9
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [],
+      "noAutomaticRumourForPrivate": true,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    },
+    {
+      "id": "rain_names",
+      "title": "Les lettres sous l'eau",
+      "family": "community",
+      "sceneCount": 1,
+      "scenes": [
+        {
+          "id": "opening",
+          "locationIds": [
+            12
+          ],
+          "present": [
+            "a"
+          ]
+        }
+      ],
+      "openingVia": "5_percent_public_event_pool",
+      "firstCauseExistsWithoutPlayer": false,
+      "otherSceneAccess": "public_5_percent_and_conversation_if_due",
+      "characterMemory": "yes_after_witnessed_episode",
+      "rumoursAfterPublicScene": [
+        "opening"
+      ],
+      "noAutomaticRumourForPrivate": false,
+      "privacyReview": "individual_public_review",
+      "uniqueObjectIntegration": "not_integrated",
+      "physicalObjectCandidate": true,
+      "futureEditorialReview": "physical_object_if_justified"
+    }
+  ],
+  "contextEvents": [
+    {
+      "id": "bastion-hum-shift",
+      "family": "hum-shift",
+      "locations": [],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "insect_brood_crate_spill",
+      "family": "insect_works_accident",
+      "locations": [
+        5
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "marek_searches_for_station",
+      "family": "marek_train",
+      "locations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "npc_spontaneous_approach",
+      "family": "npc_personal_initiative",
+      "locations": [],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "everyday_clandestine_gambling",
+      "family": "everyday_social",
+      "locations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "everyday_stupid_contest",
+      "family": "everyday_social",
+      "locations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "everyday_debt_argument",
+      "family": "everyday_social",
+      "locations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_missing_crate",
+      "family": "newcomer_scapegoat",
+      "locations": [
+        7
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_newcomer_price",
+      "family": "newcomer_exploitation",
+      "locations": [
+        4
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_bag_emptied",
+      "family": "newcomer_authority",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_soup_floor",
+      "family": "newcomer_humiliation",
+      "locations": [
+        9
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_three_tokens",
+      "family": "newcomer_exploitation",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_foreman_favor",
+      "family": "warehouse_corruption",
+      "locations": [
+        7
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_clear_water",
+      "family": "mycelium_water",
+      "locations": [
+        6
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_not_even_there",
+      "family": "workplace_social",
+      "locations": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        3,
+        11,
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_verrier_object",
+      "family": "infirmary_bestiary",
+      "locations": [
+        3
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_ignifere_forge",
+      "family": "forge_bestiary",
+      "locations": [
+        8
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_hum_stops",
+      "family": "hum_anomaly",
+      "locations": [
+        4,
+        12
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "story_next_newcomer",
+      "family": "newcomer_cycle",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "weather_rain_awning",
+      "family": "weather",
+      "locations": [
+        4,
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "weather_ash_shutters",
+      "family": "weather",
+      "locations": [
+        1,
+        2,
+        4,
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "weather_front_breaks",
+      "family": "weather",
+      "locations": [
+        2,
+        4,
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "arc_locker47",
+      "family": "locker47",
+      "locations": [
+        7
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "arc_locker47_market",
+      "family": "locker47",
+      "locations": [
+        4
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "arc_locker47_owner",
+      "family": "locker47",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "arc_small_debt",
+      "family": "small_debt",
+      "locations": [
+        4
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "arc_small_debt_repay",
+      "family": "small_debt",
+      "locations": [
+        4,
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "arc_small_debt_shark",
+      "family": "small_debt",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "arc_ignifere_forge_followup",
+      "family": "forge_bestiary",
+      "locations": [
+        8
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "lower_extortion",
+      "family": "lower_hostility",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "lower_found_money",
+      "family": "lower_street_find",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "lower_children_beating",
+      "family": "lower_children",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "lower_children_parent_followup",
+      "family": "lower_children",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "lower_hungry_cat",
+      "family": "lower_compassion",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "lower_street_provocation",
+      "family": "lower_hostility",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "investigation_case_aftermath",
+      "family": "investigation_case_aftermath",
+      "locations": [],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "assembly_nervous_young_priest",
+      "family": "assembly_public_service",
+      "locations": [
+        12
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "expedition_secret_relic_peddler",
+      "family": "expedition_secret_trade",
+      "locations": [
+        2
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "burner_world_chatter",
+      "family": "burner_world_pressure",
+      "locations": [],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "barracks_training_bump",
+      "family": "barracks_training_social",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "barracks_bench_scrap",
+      "family": "barracks_daily",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "barracks_spilled_bucket",
+      "family": "barracks_daily",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "barracks_guard_provocation",
+      "family": "barracks_daily",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "barracks_soup_scrapings",
+      "family": "barracks_daily",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "barracks_hold_this",
+      "family": "barracks_daily",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "barracks_package_return",
+      "family": "barracks_package",
+      "locations": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "barracks_package_search",
+      "family": "barracks_package",
+      "locations": [
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "barracks_mattress_sale",
+      "family": "barracks_daily",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "barracks_desperate_sister",
+      "family": "barracks_gate",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "barracks_dormitory_smell",
+      "family": "serial_killer_body",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_street_offer",
+      "family": "drug_trade_discovery",
+      "locations": [
+        4,
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_lower_bar_handoff",
+      "family": "drug_trade_discovery",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_press_diversion",
+      "family": "drug_workplace_traffic",
+      "locations": [
+        6
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_infirmary_leak",
+      "family": "drug_workplace_traffic",
+      "locations": [
+        3
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_official_resale",
+      "family": "drug_official_hypocrisy",
+      "locations": [
+        1,
+        11
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_ritual_invitation",
+      "family": "drug_ritual",
+      "locations": [
+        12
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_withdrawal_plea",
+      "family": "drug_dependence",
+      "locations": [
+        4,
+        9,
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_bad_batch",
+      "family": "drug_dependence",
+      "locations": [
+        4,
+        9,
+        10
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_debt_collection",
+      "family": "drug_debt",
+      "locations": [
+        1,
+        3,
+        4,
+        6,
+        10,
+        11,
+        12
+      ],
+      "directlyMappedRumour": true,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_debt_retaliation",
+      "family": "drug_debt_retaliation",
+      "locations": [
+        2,
+        4,
+        7,
+        8,
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_hidden_flask",
+      "family": "drug_street_find",
+      "locations": [
+        2,
+        4,
+        7,
+        8,
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "drug_player_withdrawal_wave",
+      "family": "drug_player_withdrawal",
+      "locations": [],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "serial_expedition_body",
+      "family": "serial_killer_body",
+      "locations": [
+        2
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "serial_infirmary_body",
+      "family": "serial_killer_body",
+      "locations": [
+        3
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "serial_central_body",
+      "family": "serial_killer_body",
+      "locations": [
+        4
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "serial_mycelium_body",
+      "family": "serial_killer_body",
+      "locations": [
+        6
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "serial_warehouse_body",
+      "family": "serial_killer_body",
+      "locations": [
+        7
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "serial_workshop_body",
+      "family": "serial_killer_body",
+      "locations": [
+        8
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "serial_restaurant_body",
+      "family": "serial_killer_body",
+      "locations": [
+        9
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "serial_lower_body",
+      "family": "serial_killer_body",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "serial_council_body",
+      "family": "serial_killer_body",
+      "locations": [
+        11
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "serial_assembly_body",
+      "family": "serial_killer_body",
+      "locations": [
+        12
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "serial_upper_body",
+      "family": "serial_killer_body",
+      "locations": [
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_flour_sacks",
+      "family": "long_warehouse",
+      "locations": [
+        7
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_flour_sacks_news",
+      "family": "long_warehouse",
+      "locations": [
+        7
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_infirmary_debt",
+      "family": "long_infirmary",
+      "locations": [
+        3
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_condemned_housing",
+      "family": "long_guard",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_condemned_housing_followup",
+      "family": "long_guard",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_dead_worker_wage",
+      "family": "long_moral",
+      "locations": [
+        4,
+        10,
+        9
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_hard_expedition_seat",
+      "family": "long_expedition",
+      "locations": [
+        2
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_hard_expedition_after",
+      "family": "long_expedition",
+      "locations": [
+        2
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_barracks_prisoner",
+      "family": "long_guard",
+      "locations": [
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_dying_wants_out",
+      "family": "long_moral",
+      "locations": [
+        3,
+        1
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_dying_wants_out_after",
+      "family": "long_moral",
+      "locations": [
+        1,
+        2,
+        4
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_price_of_silence",
+      "family": "long_infirmary",
+      "locations": [
+        3
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_bad_tool_batch",
+      "family": "long_forge",
+      "locations": [
+        8
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_bad_tool_batch_after",
+      "family": "long_forge",
+      "locations": [
+        8,
+        2,
+        4
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_wrong_door",
+      "family": "long_lower",
+      "locations": [
+        10
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "long_wrong_door_after",
+      "family": "long_lower",
+      "locations": [
+        10,
+        4
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "upper_mycelium_wall",
+      "family": "upper_long_story",
+      "locations": [
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "upper_mycelium_wall_follow",
+      "family": "upper_long_story",
+      "locations": [
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "upper_empty_room",
+      "family": "upper_long_story",
+      "locations": [
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "upper_empty_room_return",
+      "family": "upper_long_story",
+      "locations": [
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "upper_private_dinner",
+      "family": "upper_long_story",
+      "locations": [
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "upper_private_dinner_announcement",
+      "family": "upper_long_story",
+      "locations": [
+        4,
+        10,
+        11,
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "upper_notable_son",
+      "family": "upper_long_story",
+      "locations": [
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    },
+    {
+      "id": "living_relations",
+      "family": "living_relations",
+      "locations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "50_authored_stories_bridge"
+    },
+    {
+      "id": "living_power",
+      "family": "living_power",
+      "locations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "50_authored_stories_bridge"
+    },
+    {
+      "id": "living_community",
+      "family": "living_community",
+      "locations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "50_authored_stories_bridge"
+    },
+    {
+      "id": "living_ongoing_stories",
+      "family": "living_ongoing_stories",
+      "locations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "50_authored_stories_bridge"
+    },
+    {
+      "id": "resident_public_echo_244",
+      "family": "resident_public_echo",
+      "locations": [],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "persistent_npc_public_echo"
+    },
+    {
+      "id": "community_public_gathering_040",
+      "family": "community_gathering",
+      "locations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "directlyMappedRumour": false,
+      "mayPublishViaCustomCode": "not_audited",
+      "connectionStatus": "existing_context_event_unchanged"
+    }
+  ],
+  "eventFamilies": {
+    "hum-shift": 1,
+    "insect_works_accident": 1,
+    "marek_train": 1,
+    "npc_personal_initiative": 1,
+    "everyday_social": 3,
+    "newcomer_scapegoat": 1,
+    "newcomer_exploitation": 2,
+    "newcomer_authority": 1,
+    "newcomer_humiliation": 1,
+    "warehouse_corruption": 1,
+    "mycelium_water": 1,
+    "workplace_social": 1,
+    "infirmary_bestiary": 1,
+    "forge_bestiary": 2,
+    "hum_anomaly": 1,
+    "newcomer_cycle": 1,
+    "weather": 3,
+    "locker47": 3,
+    "small_debt": 3,
+    "lower_hostility": 2,
+    "lower_street_find": 1,
+    "lower_children": 2,
+    "lower_compassion": 1,
+    "investigation_case_aftermath": 1,
+    "assembly_public_service": 1,
+    "expedition_secret_trade": 1,
+    "burner_world_pressure": 1,
+    "barracks_training_social": 1,
+    "barracks_daily": 6,
+    "barracks_package": 2,
+    "barracks_gate": 1,
+    "serial_killer_body": 12,
+    "drug_trade_discovery": 2,
+    "drug_workplace_traffic": 2,
+    "drug_official_hypocrisy": 1,
+    "drug_ritual": 1,
+    "drug_dependence": 2,
+    "drug_debt": 1,
+    "drug_debt_retaliation": 1,
+    "drug_street_find": 1,
+    "drug_player_withdrawal": 1,
+    "long_warehouse": 2,
+    "long_infirmary": 2,
+    "long_guard": 3,
+    "long_moral": 3,
+    "long_expedition": 2,
+    "long_forge": 2,
+    "long_lower": 2,
+    "upper_long_story": 7,
+    "living_relations": 1,
+    "living_power": 1,
+    "living_community": 1,
+    "living_ongoing_stories": 1,
+    "resident_public_echo": 1,
+    "community_gathering": 1
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "sequence": 70,
+  "id": "story_newcomer_price",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "story.newcomerPrice.lead",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.newcomerPrice.result.exposed",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.newcomerPrice.result.haggle_failure",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.newcomerPrice.result.haggle_success",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.newcomerPrice.result.left",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.newcomerPrice.result.paid",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    },
+    {
+      "key": "story.newcomerPrice.result.uncertain",
+      "files": [
+        "javascript/00-languages/01-i18n-en.js",
+        "javascript/00-languages/02-i18n-fr.js",
+        "javascript/00-languages/03-i18n-es.js",
+        "javascript/00-languages/04-i18n-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 14,
+  "notes": "Sept clés relues dans les quatre langues. Ouverture et départ déjà naturels conservés. Paiement et marchandage réussi gardent exactement prix demandé/habituel et ration ; curiosité ou regret du joueur ne sont plus imposés après l’achat. Marchandage échoué décrit seulement la transaction non conclue, compatible avec le retour buy(false), sans interdiction de commercer pendant toute la journée. Demande de prix incertaine passe par des réponses et gestes plutôt que par une motivation collective déclarée ; pas de masculin imposé au vendeur ou au joueur. Deux formulations HU corrigées. Achat soumis aux fonds et à canCarry, quart d’heure de demande autour de soi, relations et montants inchangés ; aucune modification de moteur.",
+  "entries": {
+    "story.newcomerPrice.result.exposed": {
+      "fr": {
+        "file": "src/javascript/00-languages/02-i18n-fr.js",
+        "before": "Deux clients répondent avant que {name} puisse les faire taire : cette ration vaut dans les {fair} jetons, pas {ask}. L’un d’eux rigole franchement. Derrière l’étal, on bredouille un « malentendu » que personne ne fait semblant de croire.",
+        "after": "Deux clients répondent avant que {name} puisse les faire taire : cette ration vaut dans les {fair} jetons, pas {ask}. L’un d’eux rigole franchement. Derrière l’étal, on bredouille un « malentendu » que personne ne fait semblant de croire."
+      },
+      "en": {
+        "file": "src/javascript/00-languages/01-i18n-en.js",
+        "before": "Two customers answer before {name} can shut them up: that ration goes for about {fair} tokens, not {ask}. One of them laughs outright. Behind the stall comes a mumbled “misunderstanding” that nobody even pretends to believe.",
+        "after": "Two customers answer before {name} can shut them up: that ration goes for about {fair} tokens, not {ask}. One of them laughs outright. Behind the stall comes a mumbled “misunderstanding” that nobody even pretends to believe."
+      },
+      "es": {
+        "file": "src/javascript/00-languages/03-i18n-es.js",
+        "before": "Dos clientes responden antes de que {name} pueda hacerlos callar: esa ración cuesta unas {fair} fichas, no {ask}. Uno se ríe abiertamente. Desde detrás del puesto llega un «malentendido» farfullado que nadie finge creerse.",
+        "after": "Dos clientes responden antes de que {name} pueda hacerlos callar: esa ración cuesta unas {fair} fichas, no {ask}. Uno se ríe abiertamente. Desde detrás del puesto llega un «malentendido» farfullado que nadie finge creerse."
+      },
+      "hu": {
+        "file": "src/javascript/00-languages/04-i18n-hu.js",
+        "before": "Két vásárló felel, mielőtt {name} elhallgattathatná őket: ez az adag nagyjából {fair} zseton, nem {ask}. Az egyikük hangosan felnevet. A stand mögül motyogott „félreértés” hallatszik, amit senki sem tesz úgy, mintha elhinne.",
+        "after": "Két vásárló felel, mielőtt {name} elhallgattathatná őket: ez az adag nagyjából {fair} zseton, nem {ask}. Az egyikük hangosan felnevet. A stand mögül egy elmotyogott „félreértés” hallatszik. Senki sem tesz úgy, mintha elhinné."
+      }
+    },
+    "story.newcomerPrice.result.haggle_failure": {
+      "fr": {
+        "file": "src/javascript/00-languages/02-i18n-fr.js",
+        "before": "{name} ne lâche pas un jeton et se met à servir quelqu’un d’autre pendant que vous argumentez encore. « Au suivant. » Que la ration vaille {ask} jetons ou pas, vous ne l’aurez pas aujourd’hui.",
+        "after": "Pour toute réponse, {name} ramène la ration de son côté de l’étal. « Au suivant. » Au bout de la discussion sur ces {ask} jetons, vous repartez sans achat."
+      },
+      "en": {
+        "file": "src/javascript/00-languages/01-i18n-en.js",
+        "before": "{name} won't give up a single token and starts serving someone else while you are still arguing. “Next.” Whether the ration is worth {ask} tokens or not, you won't be getting it today.",
+        "after": "{name} draws the ration back across the stall. \"Next.\" The discussion over the asking price of {ask} tokens is over. You leave without buying anything."
+      },
+      "es": {
+        "file": "src/javascript/00-languages/03-i18n-es.js",
+        "before": "{name} no baja ni una ficha y se pone a atender a otra persona mientras tú sigues discutiendo. «El siguiente.» Valga o no {ask} fichas la ración, hoy no te la llevas.",
+        "after": "{name} retira la ración hacia su lado del puesto. «¡Siguiente!» La discusión sobre aquellas {ask} fichas termina sin compra."
+      },
+      "hu": {
+        "file": "src/javascript/00-languages/04-i18n-hu.js",
+        "before": "{name} egy zsetont sem enged, és már mást szolgál ki, miközben te még vitatkozol. „Következő!” Akár megér {ask} zsetont az adag, akár nem, ma nem a tiéd.",
+        "after": "{name} visszahúzza az adagot a pult túloldalára. „Következő!” Nincs tovább vita a kért {ask} zsetonról. Nem veszel semmit."
+      }
+    },
+    "story.newcomerPrice.result.haggle_success": {
+      "fr": {
+        "file": "src/javascript/00-languages/02-i18n-fr.js",
+        "before": "Vous annoncez le prix habituel avant que {name} ait le temps d’inventer une nouvelle excuse. La ration change de main pour {fair} jetons. De l’autre côté de l’étal, le sourire s’éteint, puis revient, plus petit, presque respectueux. « T’apprends vite, toi. »",
+        "after": "Vous annoncez le prix habituel avant que {name} ait le temps d’inventer une nouvelle excuse. La ration change de main pour {fair} jetons. De l’autre côté de l’étal, le sourire s’éteint, puis revient, plus petit, presque respectueux. « T’apprends vite, toi. »"
+      },
+      "en": {
+        "file": "src/javascript/00-languages/01-i18n-en.js",
+        "before": "You name the usual price before {name} can come up with another excuse. The ration changes hands for {fair} tokens. On the other side of the stall the smile goes out, then comes back smaller, almost respectful. “You learn fast.”",
+        "after": "You name the usual price before {name} can come up with another excuse. The ration changes hands for {fair} tokens. On the other side of the stall the smile goes out, then comes back smaller, almost respectful. “You learn fast.”"
+      },
+      "es": {
+        "file": "src/javascript/00-languages/03-i18n-es.js",
+        "before": "Dices el precio habitual antes de que {name} tenga tiempo de inventar otra excusa. La ración cambia de manos por {fair} fichas. Al otro lado del puesto, la sonrisa se apaga y luego vuelve, más pequeña, casi respetuosa. «Aprendes rápido, ¿eh?»",
+        "after": "Dices el precio habitual antes de que {name} tenga tiempo de inventar otra excusa. La ración cambia de manos por {fair} fichas. Al otro lado del puesto, la sonrisa se apaga y luego vuelve, más pequeña, casi respetuosa. «Aprendes rápido, ¿eh?»"
+      },
+      "hu": {
+        "file": "src/javascript/00-languages/04-i18n-hu.js",
+        "before": "Kimondod a szokásos árat, mielőtt {name} újabb kifogást találhatna ki. Az adag {fair} zsetonért gazdát cserél. A stand túloldalán a mosoly kialszik, aztán kisebben, szinte tisztelettel tér vissza. „Gyorsan tanulsz.”",
+        "after": "Kimondod a szokásos árat, mielőtt {name} újabb kifogást találhatna ki. Az adag {fair} zsetonért gazdát cserél. A stand túloldalán eltűnik a mosoly, majd újra megjelenik, visszafogottabban, némi tisztelettel. „Gyorsan tanulsz.”"
+      }
+    },
+    "story.newcomerPrice.result.paid": {
+      "fr": {
+        "file": "src/javascript/00-languages/02-i18n-fr.js",
+        "before": "Vous payez {ask} jetons et prenez la ration. {name} empoche sans un mot. Un peu plus loin, un autre étal propose la même pour {fair} jetons environ, et vous n’arrivez plus à ne pas le voir.",
+        "after": "Vous payez {ask} jetons et prenez la ration. {name} empoche sans un mot. Un peu plus loin, un autre étal propose la même pour {fair} jetons environ."
+      },
+      "en": {
+        "file": "src/javascript/00-languages/01-i18n-en.js",
+        "before": "You pay {ask} tokens and take the ration. {name} pockets the money without a word. A little further on, another stall has the same ration for about {fair} tokens, and you can't stop seeing it.",
+        "after": "You pay {ask} tokens and take the ration. {name} pockets the money without a word. A little further on, another stall offers the same ration for about {fair} tokens."
+      },
+      "es": {
+        "file": "src/javascript/00-languages/03-i18n-es.js",
+        "before": "Pagas {ask} fichas y te llevas la ración. {name} se guarda el dinero sin decir palabra. Un poco más allá, otro puesto tiene la misma ración por unas {fair} fichas, y ya no puedes dejar de verlo.",
+        "after": "Pagas {ask} fichas y te llevas la ración. {name} se guarda el dinero sin decir palabra. Un poco más allá, otro puesto ofrece la misma ración por unas {fair} fichas."
+      },
+      "hu": {
+        "file": "src/javascript/00-languages/04-i18n-hu.js",
+        "before": "Kifizetsz {ask} zsetont, és elveszed az adagot. {name} szó nélkül zsebre teszi a pénzt. Kicsit arrébb egy másik standon ugyanez az adag nagyjából {fair} zseton, és onnantól nem tudod nem észrevenni.",
+        "after": "Kifizetsz {ask} zsetont, és elveszed az adagot. {name} szó nélkül zsebre teszi a pénzt. Kicsit arrébb egy másik standon ugyanezt az adagot nagyjából {fair} zsetonért kínálják."
+      }
+    },
+    "story.newcomerPrice.result.uncertain": {
+      "fr": {
+        "file": "src/javascript/00-languages/02-i18n-fr.js",
+        "before": "D’un coup, tout le monde devient très vague sur les prix. Des haussements d’épaules, un chiffre lancé au hasard, un « ça dépend » marmonné. {name} attend derrière sa ration, patient. Personne ici n’a envie de se fâcher avec un voisin d’étal pour un inconnu.",
+        "after": "D’un coup, tout le monde devient très vague sur les prix. Des haussements d’épaules, un chiffre lancé au hasard, un « ça dépend » marmonné. {name} attend derrière la ration, sans se presser. Vous posez une autre question ; on se remet à ranger les étals."
+      },
+      "en": {
+        "file": "src/javascript/00-languages/01-i18n-en.js",
+        "before": "Suddenly everybody gets very vague about prices. Shrugs, a number thrown out at random, a muttered “depends.” {name} waits patiently behind the ration. Nobody here wants to fall out with a neighbouring stall over a stranger.",
+        "after": "Suddenly everybody gets very vague about prices. Shrugs, a number thrown out at random, a muttered \"depends.\" {name} waits behind the ration, in no hurry. You try another question. Someone turns back to straightening their stall."
+      },
+      "es": {
+        "file": "src/javascript/00-languages/03-i18n-es.js",
+        "before": "De pronto todo el mundo se vuelve muy impreciso con los precios. Encogimientos de hombros, una cifra soltada al azar, un «depende» entre dientes. {name} espera detrás de la ración, con paciencia. Nadie aquí quiere enemistarse con un vecino de puesto por un desconocido.",
+        "after": "De pronto todo el mundo se vuelve muy impreciso con los precios. Encogimientos de hombros, una cifra soltada al azar, un «depende» entre dientes. {name} espera detrás de la ración, sin ninguna prisa. Haces otra pregunta y alguien vuelve a ordenar su puesto."
+      },
+      "hu": {
+        "file": "src/javascript/00-languages/04-i18n-hu.js",
+        "before": "Hirtelen mindenki nagyon bizonytalan lesz az árakat illetően. Vállvonogatás, egy találomra bedobott szám, egy elmotyogott „attól függ”. {name} türelmesen vár az adag mögött. Itt senki sem akar összeveszni egy szomszéd árussal egy idegen miatt.",
+        "after": "Hirtelen mindenki nagyon bizonytalan lesz az árakat illetően. Vállvonogatás, egy találomra bedobott szám, egy elmotyogott „attól függ”. {name} türelmesen vár az adag mögött. Újra kérdezel, de valaki már inkább a portékáját rendezgeti."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "ES : « alguien se vuelve a ordenar su puesto » mêle la construction de se retourner et celle de recommencer à ranger. Retirer le pronom se exprime correctement la reprise du rangement, sans changer le geste ni les faits.",
+      "entries": {
+        "story.newcomerPrice.result.uncertain": {
+          "fr": {
+            "file": "src/javascript/00-languages/02-i18n-fr.js",
+            "before": "D’un coup, tout le monde devient très vague sur les prix. Des haussements d’épaules, un chiffre lancé au hasard, un « ça dépend » marmonné. {name} attend derrière la ration, sans se presser. Vous posez une autre question ; on se remet à ranger les étals.",
+            "after": "D’un coup, tout le monde devient très vague sur les prix. Des haussements d’épaules, un chiffre lancé au hasard, un « ça dépend » marmonné. {name} attend derrière la ration, sans se presser. Vous posez une autre question ; on se remet à ranger les étals."
+          },
+          "en": {
+            "file": "src/javascript/00-languages/01-i18n-en.js",
+            "before": "Suddenly everybody gets very vague about prices. Shrugs, a number thrown out at random, a muttered \"depends.\" {name} waits behind the ration, in no hurry. You try another question. Someone turns back to straightening their stall.",
+            "after": "Suddenly everybody gets very vague about prices. Shrugs, a number thrown out at random, a muttered \"depends.\" {name} waits behind the ration, in no hurry. You try another question. Someone turns back to straightening their stall."
+          },
+          "es": {
+            "file": "src/javascript/00-languages/03-i18n-es.js",
+            "before": "De pronto todo el mundo se vuelve muy impreciso con los precios. Encogimientos de hombros, una cifra soltada al azar, un «depende» entre dientes. {name} espera detrás de la ración, sin ninguna prisa. Haces otra pregunta y alguien se vuelve a ordenar su puesto.",
+            "after": "De pronto todo el mundo se vuelve muy impreciso con los precios. Encogimientos de hombros, una cifra soltada al azar, un «depende» entre dientes. {name} espera detrás de la ración, sin ninguna prisa. Haces otra pregunta y alguien vuelve a ordenar su puesto."
+          },
+          "hu": {
+            "file": "src/javascript/00-languages/04-i18n-hu.js",
+            "before": "Hirtelen mindenki nagyon bizonytalan lesz az árakat illetően. Vállvonogatás, egy találomra bedobott szám, egy elmotyogott „attól függ”. {name} türelmesen vár az adag mögött. Újra kérdezel, de valaki már inkább a portékáját rendezgeti.",
+            "after": "Hirtelen mindenki nagyon bizonytalan lesz az árakat illetően. Vállvonogatás, egy találomra bedobott szám, egy elmotyogott „attól függ”. {name} türelmesen vár az adag mögött. Újra kérdezel, de valaki már inkább a portékáját rendezgeti."
+          }
+        }
+      }
+    }
+  ]
+}

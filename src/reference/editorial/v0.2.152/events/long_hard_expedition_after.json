@@ -1,0 +1,143 @@
+{
+  "sequence": 49,
+  "id": "long_hard_expedition_after",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.hardSeat.after.injured",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.after.result.accepted",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.after.result.blamed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.after.result.bonus",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.after.result.bonus_refused",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.hardSeat.after.safe",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 3,
+  "localized_changes": 12,
+  "notes": "Six clés relues dans les quatre langues contre LSA.openHardSeatAfter, la création du contrat et les conséquences du rapport d’expédition. Trois clés déjà naturelles conservées. Le reproche est accessible avec ou sans blessure : aucune blessure n’est ajoutée dans son résultat. La branche safe ne déduit plus une santé parfaite ni un retour immédiat de la seule absence de blessure dans ce rapport. Le supplément est toujours le paiement unique de six jetons implémenté ; les paroles de clôture sont celles du PNJ, sans nouvelle règle. Genre neutre pour le casting variable. Correctifs d’affichage appliqués par la racine, sans modification du moteur par l’auteur : expedition-after-bonus-name et expedition-after-bonus-refused-name. Test source ciblé exigé avant sauvegarde.",
+  "entries": {
+    "long.hardSeat.after.safe": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{name} vous repère dès votre retour et vous inspecte de la tête aux pieds. « Ça va ? Vraiment ? » Pas une égratignure. Le merci vient ensuite, moins gêné que vous ne l'auriez cru.",
+        "after": "{name} vous retrouve dans la Cour et vous regarde de la tête aux pieds. « Ça va ? Vraiment ? » Puis la voix baisse. « Merci d'avoir pris ma place. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{name} spots you the moment you're back and looks you over from head to toe. \"You're all right? Really?\" Not a scratch. The thank-you comes after, less awkward than you'd have thought.",
+        "after": "{name} finds you in the Yard and looks you over from head to toe. \"You're all right? Really?\" Then their voice drops. \"Thank you for taking my place.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{name} te localiza nada más volver y te examina de arriba abajo. «¿Estás bien? ¿De verdad?» Ni un rasguño. Luego llegan las gracias, menos torpes de lo que habrías pensado.",
+        "after": "{name} te encuentra en el Patio y te examina de arriba abajo. «¿Estás bien? ¿De verdad?» Luego baja la voz. «Gracias por haber ido en mi lugar.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{name} rögtön kiszúr, amikor visszaérsz, és tetőtől talpig végigmér. „Jól vagy? Tényleg?” Egy karcolás sincs rajtad. Utána jön a köszönet, kevésbé zavartan, mint gondoltad volna.",
+        "after": "{name} megkeres az Udvarban, és tetőtől talpig végigmér. „Jól vagy? Tényleg?” Aztán lehalkítja a hangját. „Köszönöm, hogy elmentél helyettem.”"
+      }
+    },
+    "long.hardSeat.after.result.blamed": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous racontez à {name} ce que l'expédition vous a coûté, blessure par blessure, et vous rappelez à quoi servait son argent : à rester loin de tout ça. {name} encaisse sans lever les yeux. Le merci de tout à l'heure ne revient pas.",
+        "after": "Vous racontez à {name} ce que vous avez traversé dehors. « Tu as payé pour que j’affronte ça à ta place. » Le regard se baisse. Le merci de tout à l’heure ne revient pas."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You tell {name} what the expedition cost you, wound by wound, and point out what that money was for: staying well away from all of it. {name} takes it without looking up. The earlier thank-you doesn't come back.",
+        "after": "You tell {name} what it was like out there. \"That's what you paid me to face for you.\" Their eyes drop. The earlier thank-you doesn't come back."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Le cuentas a {name} lo que te costó la expedición, herida por herida, y le recuerdas para qué era su dinero: para quedarse lejos de todo eso. {name} lo encaja sin levantar la vista. El agradecimiento de antes no vuelve.",
+        "after": "Le cuentas a {name} por lo que has pasado ahí fuera. «Para eso me pagaste. Para ir en tu lugar.» Baja la mirada. El agradecimiento de antes no vuelve."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Sebről sebre elmondod {name} előtt, mibe került neked az expedíció, és mire volt az a pénz: hogy távol maradhasson az egésztől. {name} lesütött szemmel hallgatja. Az előbbi köszönet nem hangzik el újra.",
+        "after": "Elmondod, mi történt odakint. „Ezért fizettél. Hogy nekem kelljen odamennem helyetted.” {name} lesüti a szemét. Az előbbi köszönet nem hangzik el újra."
+      }
+    },
+    "long.hardSeat.after.result.bonus": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous faites du retour une partie du prix. {amount} jetons supplémentaires changent de main. {name} n'aime pas payer deux fois, mais avoir survécu donne à votre argument un poids qu'il n'avait pas dans la Cour.",
+        "after": "« Pour ce qui nous attendait là-bas, ça ne suffisait pas. » Vous insistez. {name} finit par ouvrir sa bourse et vous compte {amount} jetons de plus. « Voilà. Cette fois, on en reste là. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You make the return part of the price. Another {amount} tokens change hands. {name} does not like paying twice, but surviving the expedition has given your argument weight that it did not have in the Yard.",
+        "after": "\"For what was waiting out there, that wasn't enough.\" You press the point. Eventually, {name} opens the purse and counts out another {amount} tokens for you. \"There. That's the end of it.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Conviertes el regreso en parte del precio. Otras {amount} fichas cambian de manos. A {name} no le gusta pagar dos veces, pero haber sobrevivido a la expedición da a tu argumento un peso que no tenía en el Patio.",
+        "after": "«Para lo que nos esperaba ahí fuera, eso no bastaba.» Insistes. Al final, {name} abre la bolsa y te cuenta otras {amount} fichas. «Ya está. Con esto lo dejamos zanjado.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A visszatérést is az ár részévé teszed. Újabb {amount} zseton cserél gazdát. {name} nem szeret kétszer fizetni, de az expedíció túlélése olyan súlyt ad az érvednek, amellyel az Udvarban még nem rendelkezett.",
+        "after": "„Ahhoz képest, ami odakint várt ránk, ez kevés volt.” Nem engedsz. {name} végül kinyitja az erszényt, és még {amount} zsetont számol le neked. „Tessék. Ezzel el van intézve.”"
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "FR : dans la réplique du joueur, « tu m’as payé » impose le masculin au joueur, car m’ est le complément direct antéposé de payer. Employer « Tu as payé pour que j’affronte… » conserve le sens sans accord lié au sexe.",
+      "entries": {
+        "long.hardSeat.after.result.blamed": {
+          "fr": {
+            "file": "src/javascript/40-world/39-long-story-arcs.js",
+            "before": "Vous racontez à {name} ce que vous avez traversé dehors. « C'est ça que tu m'as payé pour affronter à ta place. » Le regard se baisse. Le merci de tout à l'heure ne revient pas.",
+            "after": "Vous racontez à {name} ce que vous avez traversé dehors. « Tu as payé pour que j’affronte ça à ta place. » Le regard se baisse. Le merci de tout à l’heure ne revient pas."
+          },
+          "en": {
+            "file": "src/javascript/40-world/39-long-story-arcs.js",
+            "before": "You tell {name} what it was like out there. \"That's what you paid me to face for you.\" Their eyes drop. The earlier thank-you doesn't come back.",
+            "after": "You tell {name} what it was like out there. \"That's what you paid me to face for you.\" Their eyes drop. The earlier thank-you doesn't come back."
+          },
+          "es": {
+            "file": "src/javascript/40-world/39-long-story-arcs.js",
+            "before": "Le cuentas a {name} por lo que has pasado ahí fuera. «Para eso me pagaste. Para ir en tu lugar.» Baja la mirada. El agradecimiento de antes no vuelve.",
+            "after": "Le cuentas a {name} por lo que has pasado ahí fuera. «Para eso me pagaste. Para ir en tu lugar.» Baja la mirada. El agradecimiento de antes no vuelve."
+          },
+          "hu": {
+            "file": "src/javascript/40-world/39-long-story-arcs.js",
+            "before": "Elmondod, mi történt odakint. „Ezért fizettél. Hogy nekem kelljen odamennem helyetted.” {name} lesüti a szemét. Az előbbi köszönet nem hangzik el újra.",
+            "after": "Elmondod, mi történt odakint. „Ezért fizettél. Hogy nekem kelljen odamennem helyetted.” {name} lesüti a szemét. Az előbbi köszönet nem hangzik el újra."
+          }
+        }
+      }
+    }
+  ]
+}

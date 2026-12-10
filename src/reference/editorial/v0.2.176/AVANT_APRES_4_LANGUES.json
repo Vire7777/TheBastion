@@ -1,0 +1,310 @@
+[
+  {
+    "key": "council.politics.lobby.exceptional",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "{name} interrompt l'entretien pour faire entrer un collègue. « Répète-lui ce que tu viens de me dire. » Vous reprenez. À la fin, les deux échangent un regard : vous n'êtes déjà plus la seule personne à défendre cette position.",
+    "after": "{name} vous fait répéter un passage. Vous croyez avoir été peu clair ; la personne secoue la tête. « Non, j'ai compris. C'est justement pour ça que je te demande de recommencer. » Vous reprenez l'argument, et cette fois la personne le discute point par point au lieu de l'écarter. « Je n'avais pas regardé la question ainsi. Ne me fais pas dire que mon vote est acquis. Mais tu viens de me donner une vraie raison de reconsidérer ma position. » L'entretien a nettement déplacé son avis, sans engager personne d'autre."
+  },
+  {
+    "key": "council.politics.lobby.exceptional",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "{name} pauses the meeting to bring in a colleague. 'Tell them what you just told me.' You repeat it. When you're done, the two exchange a look. You're no longer the only person advocating that position.",
+    "after": "{name} asks you to repeat a point. You think you were unclear; the councillor shakes their head. 'No, I understood. That's why I want to hear it again.' You make the case once more, and this time the councillor takes it apart point by point rather than dismissing it. 'I hadn't looked at it that way. Don't go telling people you have my vote. But you've given me a real reason to reconsider.' The conversation has substantially shifted this councillor's view, without committing anyone else."
+  },
+  {
+    "key": "council.politics.lobby.exceptional",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "{name} interrumpe la reunión para hacer entrar a un colega. «Repite lo que acabas de decirme.» Lo haces. Al terminar, se miran: ya no eres la única persona que defiende esa postura.",
+    "after": "{name} te pide que repitas una parte. Crees que no te has explicado bien, pero niega con la cabeza. «No, lo he entendido. Precisamente por eso quiero oírlo otra vez». Repites el argumento y esta vez lo examina punto por punto, en lugar de descartarlo. «No lo había mirado así. No vayas diciendo que tienes mi voto. Pero me has dado una razón de verdad para reconsiderarlo». La conversación ha cambiado notablemente su postura, sin comprometer a nadie más."
+  },
+  {
+    "key": "council.politics.lobby.exceptional",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "{name} félbeszakítja a megbeszélést, és behív egy kollégát. – Mondd el neki is, amit nekem. Megismétled. A végén a ketten összenéznek: már nem csak te képviseled ezt az álláspontot.",
+    "after": "{name} megkér, hogy ismételd meg az egyik érvedet. Azt hiszed, nem voltál világos, de a tanácstag megrázza a fejét. „Nem, értettem. Épp ezért szeretném újra hallani.” Elmondod még egyszer, és most már a tanácstag pontról pontra végiggondolja, nem söpri félre. „Eddig nem így néztem. Azért ne mondd senkinek, hogy már megvan a szavazatom. De adtál egy valódi okot, hogy átgondoljam.” A beszélgetés érezhetően elmozdítja az álláspontját, más tanácstagot nem kötelez semmire."
+  },
+  {
+    "key": "council.politics.lobby.success",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "{name} vous écoute, les bras croisés. « Je pensais surtout à ce qu'on risquait de perdre. Vous avez raison, j'ai laissé de côté ce qu'on peut sauver. » Rien n'est encore voté, mais la position du conseiller a bougé.",
+    "after": "{name} vous laisse terminer, puis revient sur votre premier argument. « Je ne suis pas d'accord avec tout. Ça, au moins, c'est clair. » Un silence. « Mais j'ai passé tellement de temps à regarder ce qu'on pouvait perdre que je n'ai pas vraiment écouté ce qu'on pourrait éviter. » Vous lui demandez ce que cela change. « Ma façon d'y réfléchir. Pour le vote, on verra. » Vous n'avez pas obtenu de promesse, mais son avis a bougé."
+  },
+  {
+    "key": "council.politics.lobby.success",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "{name} listens with arms folded. 'I kept thinking about what we might lose. You're right, I left out what we might save.' Nothing has been voted yet, but the councillor's position has moved.",
+    "after": "{name} lets you finish, then returns to your opening point. 'I don't agree with all of it. Let's get that straight.' A pause. 'But I've spent so long looking at what we might lose that I haven't really listened to what we could prevent.' You ask what that changes. 'How I'm thinking about it. The vote is another matter.' There is no promise, but the councillor's position has shifted."
+  },
+  {
+    "key": "council.politics.lobby.success",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "{name} escucha con los brazos cruzados. «Solo pensaba en lo que podíamos perder. Tienes razón: no estaba viendo lo que podemos salvar.» Aún no se ha votado, pero su postura ha cambiado.",
+    "after": "{name} te deja terminar y vuelve a tu primer argumento. «No estoy de acuerdo con todo. Que quede claro». Hace una pausa. «Pero llevo tanto tiempo pensando en lo que podríamos perder que apenas he escuchado lo que podríamos evitar». Preguntas qué cambia eso. «Mi manera de pensarlo. El voto ya se verá». No has conseguido una promesa, pero su postura ha cambiado."
+  },
+  {
+    "key": "council.politics.lobby.success",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "{name} összefont karral hallgat. – Csak azt néztem, mit veszíthetünk. Igazad van, nem vettem számba, mit menthetünk meg. Szavazás még nincs, de a tanácstag álláspontja elmozdult.",
+    "after": "{name} végighallgat, aztán visszatér az első érvedhez. „Nem értek egyet mindennel. Ezt tegyük világossá.” Kis szünetet tart. „De annyit néztem már, mit veszíthetünk, hogy alig figyeltem arra, mit előzhetnénk meg.” Megkérdezed, ez min változtat. „Azon, hogyan gondolok rá. A szavazás más kérdés.” Ígéretet nem kaptál, de az álláspontja elmozdult."
+  },
+  {
+    "key": "council.politics.lobby.partial",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "{name} vous pose trois questions et n'aime que deux réponses. « La troisième, réfléchissez-y. » La discussion vous a ouvert une porte, pas obtenu un engagement.",
+    "after": "{name} vous écoute jusqu'au bout. « Bon. Il y a une partie qui me parle. » Vous vous apprêtez à répondre, mais la personne lève la main. « Laisse-moi finir : il y a aussi une question à laquelle tu n'as pas répondu. » Vous essayez de préciser votre raisonnement. « Je vais y réfléchir. Ce n'est ni un oui ni un non. » L'échange a entrouvert la discussion, sans obtenir d'engagement."
+  },
+  {
+    "key": "council.politics.lobby.partial",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "{name} asks three questions and likes only two of your answers. 'Think about the third.' The conversation has opened a door, not secured a commitment.",
+    "after": "{name} hears you out. 'All right. Part of that makes sense to me.' You start to reply, but the councillor raises a hand. 'Let me finish: there's still something you haven't answered.' You try to clarify. 'I'll think about it. That's not a yes, and it's not a no.' The conversation has opened a little space, but secured no commitment."
+  },
+  {
+    "key": "council.politics.lobby.partial",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "{name} te hace tres preguntas y solo le gustan dos respuestas. «Piénsate la tercera.» La conversación abre una puerta, pero no consigue un compromiso.",
+    "after": "{name} te escucha hasta el final. «Bien. Hay una parte que me convence». Vas a responder, pero levanta una mano. «Déjame terminar: aún hay una pregunta que no has contestado». Intentas aclararlo. «Lo pensaré. Eso no es un sí ni un no». La conversación ha abierto una posibilidad, pero no ha conseguido ningún compromiso."
+  },
+  {
+    "key": "council.politics.lobby.partial",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "{name} három kérdést tesz fel, de csak két válaszodat fogadja jól. – A harmadikon gondolkodj még. A beszélgetés ajtót nyitott, de ígéretet nem hozott.",
+    "after": "{name} végighallgat. „Jó. Van ebben valami, amit értek.” Válaszolnál, de felemeli a kezét. „Hadd fejezzem be: egy kérdésemre még mindig nem válaszoltál.” Próbálod pontosítani az érvedet. „Átgondolom. Ez se nem igen, se nem nem.” A beszélgetés résnyire nyitott egy ajtót, de ígéretet nem hozott."
+  },
+  {
+    "key": "council.politics.lobby.failure",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "{name} attend que vous ayez terminé. Puis la personne retourne une feuille sur la table. « Vous avez parlé de ce qui vous arrange. Le reste est écrit là. » La discussion s'arrête ; votre proposition n'a pas progressé.",
+    "after": "{name} ne vous interrompt pas. Cela vous encourage jusqu'au moment où vous avez fini. « Voilà ? » demande le conseiller. Vous acquiescez. « Alors je vais te répondre franchement : ce qui te semble évident ne l'est pas pour moi. Tu as répété ta conclusion, pas répondu à mes objections. » Vous tentez de reprendre, mais le conseiller met fin à l'entretien. Sa position n'a pas changé."
+  },
+  {
+    "key": "council.politics.lobby.failure",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "{name} waits for you to finish, then turns over a sheet on the table. 'You spoke about the part that suits you. The rest is written here.' The conversation ends; your proposal has made no headway.",
+    "after": "{name} doesn't interrupt. You take that as encouragement until you finish. 'Is that everything?' the councillor asks. You nod. 'Then I'll be plain: what seems obvious to you doesn't seem obvious to me. You've repeated your conclusion, not answered my objections.' You try once more, but the councillor ends the meeting. The councillor's position is unchanged."
+  },
+  {
+    "key": "council.politics.lobby.failure",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "{name} espera a que termines y da la vuelta a una hoja. «Has hablado de la parte que te conviene. El resto está aquí.» La conversación se acaba; tu propuesta no ha avanzado.",
+    "after": "{name} no te interrumpe. Lo tomas como una buena señal, hasta que terminas. «¿Eso es todo?», pregunta. Asientes. «Pues te lo diré claro: lo que a ti te parece evidente, a mí no. Has repetido tu conclusión, pero no has respondido a mis objeciones». Intentas volver a empezar, pero el consejero pone fin a la reunión. Su postura no cambia."
+  },
+  {
+    "key": "council.politics.lobby.failure",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "{name} megvárja, míg befejezed, majd megfordít egy lapot az asztalon. – Arról beszéltél, ami neked kedvez. A többi itt van. A beszélgetés véget ér; a javaslatod nem jutott előre.",
+    "after": "{name} nem szakít félbe. Ezt biztatásnak veszed, egészen addig, amíg be nem fejezed. „Ennyi volt?” – kérdezi. Bólintasz. „Akkor őszintén megmondom: ami neked nyilvánvaló, nekem nem az. A következtetésedet ismételgetted, az ellenvetéseimre nem válaszoltál.” Újrakezdenéd, de a tanácstag lezárja a beszélgetést. Az álláspontja nem változott."
+  },
+  {
+    "key": "council.politics.lobby.disaster",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "{name} se lève avant la fin. « Vous pouvez me convaincre. Vous ne pouvez pas me parler comme si mon vote vous appartenait. » La chaise reste de travers quand vous repartez. Vous avez renforcé l'opposition du conseiller.",
+    "after": "{name} vous arrête au milieu d'une phrase. « Non. Là, ça suffit. » Vous demandez ce qui l'a contrarié. « Tu veux une réponse, mais tu ne me laisses pas la possibilité de ne pas être d'accord. À chaque objection, tu recommences comme si je n'avais rien dit. » Le malaise ne se dissipe pas. « Je vais réfléchir à cette proposition, oui. Et à cette conversation aussi. » Vous repartez avec un conseiller plus opposé qu'avant."
+  },
+  {
+    "key": "council.politics.lobby.disaster",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "{name} stands up before the end. 'You may persuade me. You may not speak as though my vote belongs to you.' The chair is left crooked as you go. You have strengthened the councillor's opposition.",
+    "after": "{name} stops you mid-sentence. 'No. That's enough.' You ask what's wrong. 'You want an answer, but you won't let me disagree. Every time I object, you start over as if I hadn't said a word.' The discomfort does not pass. 'I'll think about the proposal, all right. And about this conversation.' You leave with the councillor more opposed than before."
+  },
+  {
+    "key": "council.politics.lobby.disaster",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "{name} se levanta antes de que acabes. «Puedes intentar convencerme. Lo que no puedes es hablarme como si mi voto te perteneciera.» La silla queda torcida cuando te marchas. Has reforzado su oposición.",
+    "after": "{name} te corta a mitad de frase. «No. Ya basta». Preguntas qué le ha molestado. «Quieres una respuesta, pero no me dejas estar en desacuerdo. Cada vez que pongo una objeción, empiezas de nuevo como si no hubiera dicho nada». La incomodidad no desaparece. «Sí, pensaré en la propuesta. Y también en esta conversación». Te marchas con el consejero más contrario que antes."
+  },
+  {
+    "key": "council.politics.lobby.disaster",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "{name} még a végénél feláll. – Meggyőzhetsz. De nem beszélhetsz velem úgy, mintha a szavazatom a tiéd volna. A szék ferdén marad, amikor elmész. Erősítetted a tanácstag ellenállását.",
+    "after": "{name} a mondatod közepén félbeszakít. „Nem. Elég volt.” Megkérdezed, mi bántja. „Választ akarsz, de azt nem engeded meg, hogy ne értsek veled egyet. Minden ellenvetésem után újrakezded, mintha semmit sem mondtam volna.” A feszültség nem oldódik. „Átgondolom a javaslatot. És ezt a beszélgetést is.” Úgy távozol, hogy a tanácstag ellenállása erősebb lett."
+  },
+  {
+    "key": "council.diplomacy097.response",
+    "lang": "fr",
+    "file": "javascript/83-council-house/79-council-copy-fr-097.js",
+    "before": "L'intermédiaire du réseau clandestin ôte ses gants mais les garde à la main. « Vous nous demandez nos routes, pas nos principes. Très bien. » Du côté du Conseil, une voix rectifie : « Un avis. Pas une voix dans cette salle. » « Je sais compter jusqu'à sept », répond l'intermédiaire. La discussion peut commencer.",
+    "after": "Le réseau clandestin a accepté de répondre. Le message va droit au but : « Vous voulez savoir comment les choses circulent. Très bien. Mais ne faites pas semblant de croire qu'un renseignement, une livraison et un accord politique sont la même chose. » Vous pouvez demander des pistes d'approvisionnement, solliciter une aide matérielle si elle existe réellement, ou refuser l'échange. Le réseau ne dispose d'aucune voix au Conseil."
+  },
+  {
+    "key": "council.diplomacy097.response",
+    "lang": "en",
+    "file": "javascript/83-council-house/79-council-copy-en-097.js",
+    "before": "The network intermediary takes off the gloves but keeps hold of them. 'You're asking for our routes, not our principles. Fine.' A voice from the Council replies, 'Advice. Not a vote in this room.' 'I can count to seven,' says the intermediary. The discussion can begin.",
+    "after": "The underground network has agreed to answer. The message gets straight to it: 'You want to know how things move around. Fine. But don't pretend information, a delivery and a political agreement are the same thing.' You can ask about possible supply routes, request actual supplies if any are available, or decline the exchange. The network has no vote on the Council."
+  },
+  {
+    "key": "council.diplomacy097.response",
+    "lang": "es",
+    "file": "javascript/83-council-house/79-council-copy-es-097.js",
+    "before": "El intermediario de la red clandestina se quita los guantes, pero los conserva en la mano. «Nos piden rutas, no principios. Bien.» Desde el Consejo responden: «Consejo, sí. Voto en esta sala, no.» «Sé contar hasta siete», replica. Puede comenzar la conversación.",
+    "after": "La red clandestina ha aceptado responder. El mensaje va al grano: «Queréis saber por dónde circulan las cosas. Bien. Pero no hagáis como si una información, una entrega y un acuerdo político fueran lo mismo». Puedes pedir pistas sobre el abastecimiento, solicitar ayuda material si de verdad está disponible o rechazar el intercambio. La red no tiene voto en el Consejo."
+  },
+  {
+    "key": "council.diplomacy097.response",
+    "lang": "hu",
+    "file": "javascript/83-council-house/79-council-copy-hu-097.js",
+    "before": "A titkos hálózat közvetítője leveszi a kesztyűjét, de a kezében tartja. – Az útvonalainkat kérik, nem az elveinket. Rendben. A Tanács felől megszólal valaki: – Tanácsot kérünk, szavazatot nem adunk. – Hétig én is el tudok számolni – feleli a közvetítő. Kezdődhet a beszélgetés.",
+    "after": "Az illegális hálózat vállalta, hogy válaszol. Az üzenet rögtön a lényegre tér: „Azt akarjátok tudni, merre jutnak el a dolgok. Rendben. De ne tegyetek úgy, mintha az információ, egy szállítmány és egy politikai megállapodás ugyanaz volna.” Kérhetsz lehetséges utánpótlási útvonalakról tájékoztatást, tényleges készletet, ha van, vagy visszautasíthatod az egészet. A hálózatnak nincs szavazata a Tanácsban."
+  },
+  {
+    "key": "council.diplomacy097.refused",
+    "lang": "fr",
+    "file": "javascript/83-council-house/79-council-copy-fr-097.js",
+    "before": "La réponse arrive sans signature : « Non. » Le greffier retourne le feuillet, cherchant la suite. Il n’y en a pas. Le réseau clandestin refuse de négocier.",
+    "after": "La réponse du réseau tient en un mot : « Non. » Rien après. Vous pourriez chercher une nuance dans ce silence, mais le message ne vous en donne aucune. Le réseau refuse de négocier ; aucune aide ni aucun renseignement n'est convenu."
+  },
+  {
+    "key": "council.diplomacy097.refused",
+    "lang": "en",
+    "file": "javascript/83-council-house/79-council-copy-en-097.js",
+    "before": "The reply arrives unsigned: “No.” The clerk turns the slip over, looking for the rest. There is none. The underground network refuses to negotiate.",
+    "after": "The network's answer is one word: 'No.' Nothing follows. You could hunt for some qualification in that silence, but the message offers none. The network has refused to negotiate; no supplies or information have been agreed."
+  },
+  {
+    "key": "council.diplomacy097.refused",
+    "lang": "es",
+    "file": "javascript/83-council-house/79-council-copy-es-097.js",
+    "before": "La respuesta llega sin firma: «No». El escribiente da la vuelta al papel, buscando el resto. No hay nada más. La red clandestina se niega a negociar.",
+    "after": "La respuesta de la red cabe en una palabra: «No». No hay nada después. Podrías buscar algún matiz en ese silencio, pero el mensaje no lo ofrece. La red se niega a negociar; no se ha acordado ayuda ni información alguna."
+  },
+  {
+    "key": "council.diplomacy097.refused",
+    "lang": "hu",
+    "file": "javascript/83-council-house/79-council-copy-hu-097.js",
+    "before": "A válasz aláírás nélkül érkezik: „Nem.” Az írnok megfordítja a lapot, hátha a hátoldalon folytatódik. Nem folytatódik. Az illegális hálózat nem tárgyal.",
+    "after": "A hálózat válasza egyetlen szó: „Nem.” Semmi nem követi. Kereshetnél benne valami árnyalatot, de az üzenet nem kínál ilyet. A hálózat nem hajlandó tárgyalni; sem készletről, sem információról nincs megállapodás."
+  },
+  {
+    "key": "council.diplomacy097.agreement.information",
+    "lang": "fr",
+    "file": "javascript/83-council-house/79-council-copy-fr-097.js",
+    "before": "L’intermédiaire a indiqué des voies d’approvisionnement possibles. Dans la colonne des biens reçus, le greffier trace un zéro. « Les chemins, ce n’est pas de la nourriture », dit-il. Aucune provision n’a été remise.",
+    "after": "Le réseau a transmis des pistes d'approvisionnement possibles. « Ce sont des chemins, pas des sacs pleins », précise sa réponse. Au registre, la colonne des biens remis reste à zéro. Les renseignements peuvent peser dans la discussion du Conseil, mais personne n'a reçu de provisions à l'issue de cet échange."
+  },
+  {
+    "key": "council.diplomacy097.agreement.information",
+    "lang": "en",
+    "file": "javascript/83-council-house/79-council-copy-en-097.js",
+    "before": "The intermediary has described possible supply routes. In the goods-received column, the clerk writes a zero. “Routes aren’t food,” he says. No provisions were delivered.",
+    "after": "The network has provided possible supply routes. 'These are routes, not full sacks,' the reply cautions. The register still shows zero goods delivered. The information may carry weight in the Council's discussion, but nobody has received provisions from this exchange."
+  },
+  {
+    "key": "council.diplomacy097.agreement.information",
+    "lang": "es",
+    "file": "javascript/83-council-house/79-council-copy-es-097.js",
+    "before": "El intermediario ha indicado posibles rutas de abastecimiento. En la columna de bienes recibidos, el escribiente escribe un cero. «Los caminos no se comen», dice. No se han entregado provisiones.",
+    "after": "La red ha facilitado posibles vías de abastecimiento. «Son caminos, no sacos llenos», advierte su respuesta. En el registro, la columna de bienes entregados sigue a cero. La información puede pesar en el debate del Consejo, pero nadie ha recibido provisiones por este intercambio."
+  },
+  {
+    "key": "council.diplomacy097.agreement.information",
+    "lang": "hu",
+    "file": "javascript/83-council-house/79-council-copy-hu-097.js",
+    "before": "A közvetítő lehetséges utánpótlási útvonalakat nevezett meg. Az átvett készletek rovatába az írnok nullát ír. „Az útvonalakat nem lehet megenni” – mondja. Ellátmány nem érkezett.",
+    "after": "A hálózat lehetséges utánpótlási útvonalakról adott tájékoztatást. „Ezek útvonalak, nem tele zsákok” – figyelmeztet a válasz. A nyilvántartásban az átadott javak rovata továbbra is nulla. Az információ számíthat a Tanács vitájában, de ettől a cserétől senki nem kapott ellátmányt."
+  },
+  {
+    "key": "council.diplomacy097.agreement.delivery",
+    "lang": "fr",
+    "file": "javascript/83-council-house/79-council-copy-fr-097.js",
+    "before": "Des provisions parviennent effectivement à un habitant touché par la pénurie. L'intermédiaire attend que le paquet soit pris avant de dire : « Cette fois, personne n'a demandé d'où ça venait. » Puis il part. « On se reparlera. »",
+    "after": "Une part des réserves du réseau est effectivement remise à une personne touchée par la pénurie. Une remise : ni une distribution générale ni une promesse pour demain. La personne a reçu quelque chose de réel ; c'est important. Le registre s'en tient à ce transfert. Il ne confond pas ce geste avec un accord politique ni avec la fin de la pénurie."
+  },
+  {
+    "key": "council.diplomacy097.agreement.delivery",
+    "lang": "en",
+    "file": "javascript/83-council-house/79-council-copy-en-097.js",
+    "before": "Supplies actually reach a resident affected by the shortage. The intermediary waits until the parcel is taken, then says, 'This time nobody asked where it came from.' They leave with one more remark: 'We'll speak again.'",
+    "after": "A portion of the network's actual supplies reaches one resident affected by the shortage. One delivery: not a general distribution, and not a promise for tomorrow. Someone has received something real, and that matters. The record contains that transfer alone. It does not turn the gesture into a political agreement or an end to the shortage."
+  },
+  {
+    "key": "council.diplomacy097.agreement.delivery",
+    "lang": "es",
+    "file": "javascript/83-council-house/79-council-copy-es-097.js",
+    "before": "Las provisiones llegan a una persona afectada por la escasez. El intermediario espera a que recoja el paquete. «Esta vez nadie ha preguntado de dónde venía.» Se marcha con una última frase: «Volveremos a hablar.»",
+    "after": "Una parte de las reservas reales de la red llega a una persona afectada por la escasez. Una entrega: ni reparto general ni promesa para mañana. Alguien ha recibido algo real, y eso importa. El registro se limita a esa transferencia. No convierte el gesto en un acuerdo político ni en el fin de la escasez."
+  },
+  {
+    "key": "council.diplomacy097.agreement.delivery",
+    "lang": "hu",
+    "file": "javascript/83-council-house/79-council-copy-hu-097.js",
+    "before": "Az ellátmány valóban eljut egy hiányt szenvedő lakóhoz. A közvetítő megvárja, míg átveszik a csomagot, aztán megszólal: – Ezúttal senki sem kérdezte, honnan van. Távozóban még hozzáteszi: – Beszélünk még.",
+    "after": "A hálózat tényleges készleteiből egy adag eljut egy hiányt szenvedő lakóhoz. Egyetlen átadás: nem általános osztás, és nem ígéret a holnapi napra. Valaki valóban kapott valamit, és ez számít. A nyilvántartás csak ezt az átadást rögzíti. Nem változtatja politikai megállapodássá, és a hiánynak sem vet véget."
+  },
+  {
+    "key": "council.diplomacy097.agreement.decline",
+    "lang": "fr",
+    "file": "javascript/83-council-house/79-council-copy-fr-097.js",
+    "before": "La proposition de l’intermédiaire a été refusée. Un espace entier du procès-verbal est laissé vide : celui où l’on aurait dû inscrire les conditions de l’accord.",
+    "after": "Vous refusez la proposition. La réponse se résume à ce refus ; ni itinéraire communiqué ni provision remise dans le cadre de cet échange. Vous n'avez pas à justifier davantage votre décision, et le réseau n'a obtenu aucun engagement de votre part."
+  },
+  {
+    "key": "council.diplomacy097.agreement.decline",
+    "lang": "en",
+    "file": "javascript/83-council-house/79-council-copy-en-097.js",
+    "before": "The intermediary’s proposal was declined. A whole section of the record remains blank: the part where the terms of an agreement would have gone.",
+    "after": "You decline the offer. The exchange ends there: no route information and no supplies delivered under these terms. You do not owe a longer explanation, and the network has obtained no commitment from you."
+  },
+  {
+    "key": "council.diplomacy097.agreement.decline",
+    "lang": "es",
+    "file": "javascript/83-council-house/79-council-copy-es-097.js",
+    "before": "Se ha rechazado la propuesta del intermediario. Queda en blanco toda una sección del acta: la que habría recogido las condiciones del acuerdo.",
+    "after": "Rechazas la propuesta. El intercambio termina ahí: no se comunica ninguna ruta ni se entregan provisiones en virtud de este trato. No tienes que justificar más tu decisión, y la red no ha conseguido ningún compromiso por tu parte."
+  },
+  {
+    "key": "council.diplomacy097.agreement.decline",
+    "lang": "hu",
+    "file": "javascript/83-council-house/79-council-copy-hu-097.js",
+    "before": "A közvetítő ajánlatát elutasították. A jegyzőkönyv egy teljes rovata üresen marad: oda kerültek volna a megállapodás feltételei.",
+    "after": "Visszautasítod az ajánlatot. A csere itt véget ér: e feltételek mellett sem útvonal-információ, sem ellátmány nem kerül átadásra. Nem tartozol hosszabb magyarázattal, a hálózat pedig nem kapott tőled semmilyen vállalást."
+  },
+  {
+    "key": "council.leadership096.impeachment",
+    "lang": "fr",
+    "file": "javascript/83-council-house/74-council-leadership-copy-fr-096.js",
+    "before": "Deux conseillers disent avoir refusé des tentatives de corruption. « On me demandera pourquoi je n'ai rien dit plus tôt », reconnaît l'un. « Alors dis-le maintenant », répond l'autre. Leurs dépositions sont enregistrées ; une audience aura lieu à partir du jour {day}.",
+    "after": "Deux conseillers ont signalé des offres de corruption qu'ils disent avoir refusées. Dans l'une des dépositions, on lit : « Je pensais que refuser suffirait. Maintenant je comprends qu'on me demandera aussi pourquoi je me suis tu. » La seconde est plus brève : « Je n'ai pas à accepter qu'on essaie encore. » Les témoignages sont enregistrés, sans préjuger du vote. Une audience pourra se tenir à partir du jour {day}."
+  },
+  {
+    "key": "council.leadership096.impeachment",
+    "lang": "en",
+    "file": "javascript/83-council-house/74-council-leadership-copy-en-096.js",
+    "before": "Two councillors report attempts at bribery that they say they refused. 'They'll ask why I didn't speak sooner,' one admits. 'Then speak now,' the other answers. Their statements are recorded; a hearing is due from day {day}.",
+    "after": "Two councillors have reported bribe offers that they say they rejected. One statement reads: 'I thought saying no would be enough. Now I understand they'll ask why I stayed quiet as well.' The second is shorter: 'I shouldn't have to wait for someone to try again.' Their testimony is recorded, without deciding the vote in advance. A hearing can take place from day {day}."
+  },
+  {
+    "key": "council.leadership096.impeachment",
+    "lang": "es",
+    "file": "javascript/83-council-house/74-council-leadership-copy-es-096.js",
+    "before": "Dos consejeros denuncian intentos de soborno que aseguran haber rechazado. «Me preguntarán por qué no hablé antes», admite uno. «Pues habla ahora», responde el otro. Se registran sus declaraciones; la audiencia será a partir del día {day}.",
+    "after": "Dos consejeros han denunciado ofertas de soborno que aseguran haber rechazado. Una declaración dice: «Creía que bastaba con decir que no. Ahora entiendo que también me preguntarán por qué guardé silencio». La otra es más breve: «No tengo por qué esperar a que vuelvan a intentarlo». Se registran los testimonios, sin anticipar el resultado del voto. La audiencia podrá celebrarse a partir del día {day}."
+  },
+  {
+    "key": "council.leadership096.impeachment",
+    "lang": "hu",
+    "file": "javascript/83-council-house/74-council-leadership-copy-hu-096.js",
+    "before": "Két tanácstag olyan megvesztegetési kísérletekről számol be, amelyeket állításuk szerint visszautasítottak. – Meg fogják kérdezni, miért nem szóltam előbb – vallja be az egyik. – Akkor szólj most – feleli a másik. Jegyzőkönyvbe veszik a vallomásokat; a meghallgatás a(z) {day}. naptól esedékes.",
+    "after": "Két tanácstag megvesztegetési ajánlatokról számolt be, amelyeket állításuk szerint visszautasítottak. Az egyik vallomásban ez áll: „Azt hittem, elég nemet mondani. Most már értem, hogy azt is megkérdezik, miért hallgattam.” A másik rövidebb: „Nem kell megvárnom, hogy újra megpróbálják.” A vallomásokat rögzítik, a szavazás eredményét ez nem dönti el előre. A meghallgatás a(z) {day}. naptól tartható meg."
+  }
+]

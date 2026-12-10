@@ -1,0 +1,72 @@
+/* Contextual event presentation. */
+.context-event-modal {
+    width: min(94vw, 48rem);
+}
+
+.context-event-modal .soupir-modal-content {
+    display: grid;
+    gap: 1rem;
+}
+
+.context-event-lead,
+.context-event-text,
+.context-event-result-text {
+    margin: 0;
+    line-height: 1.65;
+    white-space: pre-line;
+}
+
+.context-event-result-feedback {
+    display: block;
+    margin: 0 0 0.85rem;
+    padding: 0.55rem 0.7rem;
+    border-left: 3px solid currentColor;
+    background: rgba(0, 0, 0, 0.2);
+    font-weight: 400;
+    line-height: 1.45;
+}
+
+.context-event-result-feedback.is-good {
+    color: #b7d8a7;
+}
+
+.context-event-result-feedback.is-bad {
+    color: #e49a8f;
+}
+
+.context-event-actions,
+.context-event-offer-list {
+    display: grid;
+    gap: 0.65rem;
+}
+
+.context-event-action {
+    width: 100%;
+    min-height: 2.8rem;
+    text-align: left;
+    line-height: 1.35;
+}
+
+.context-event-result {
+    padding: 1rem;
+    border: 1px solid rgba(205, 197, 173, 0.24);
+    background: rgba(11, 12, 12, 0.72);
+}
+
+.context-event-result.is-good {
+    border-color: rgba(157, 177, 139, 0.56);
+}
+
+.context-event-result.is-bad {
+    border-color: rgba(181, 102, 91, 0.62);
+}
+
+.context-event-result.is-neutral {
+    border-color: rgba(185, 172, 137, 0.45);
+}
+
+@media (min-width: 44rem) {
+    .context-event-offer-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

@@ -1,0 +1,64 @@
+{
+  "sequence": 80,
+  "id": "weather_rain_awning",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "rainLead",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "rainHelpResult",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "rainWaitResult",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "rainGoResult",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    },
+    {
+      "key": "resultTitle",
+      "files": [
+        "javascript/40-world/37-weather-stories.js"
+      ]
+    }
+  ],
+  "changed_keys": 1,
+  "localized_changes": 4,
+  "notes": "Quatre textes narratifs et le titre commun resultTitle relus dans les quatre langues. Ouverture, attente, départ et titre conservés intégralement. Seul le résultat d’aide est précisé : deux jetons exactement, conformément au crédit réel, et manche explicitée en HU. L’espoir que la toile tienne jusqu’au soir reste la parole incertaine de la marchande, sans garantie de météo. Aide trente minutes/réputation +1 ; attente quinze minutes/stress -1, sans paiement ni fin de pluie promise ; départ sans effet supplémentaire. Marchande figurante féminine sans personnage persistant ni nouvelle quête. Aucun changement de moteur. Dernier événement de la série : arrêt de toute écriture source après sauvegarde, avant la relecture finale et les étapes réservées à root.",
+  "entries": {
+    "rainHelpResult": {
+      "fr": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "La toile tient enfin. La femme essuie son visage du revers du bras. « Ça tiendra jusqu'à ce soir. Enfin... j'espère. » Elle te tend une poignée de jetons humides, sans chercher à savoir qui tu es.",
+        "after": "La toile tient enfin. La femme essuie son visage du revers du bras. « Ça tiendra jusqu’à ce soir. Enfin… j’espère. » Elle te tend deux jetons humides, sans chercher à savoir qui tu es."
+      },
+      "en": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "At last the canvas holds. The woman wipes her face with her sleeve. 'It should last until tonight. I hope.' She offers you a few damp tokens without asking your name.",
+        "after": "At last the canvas holds. The woman wipes her face with her sleeve. \"It should last until tonight. I hope.\" She hands you two damp tokens without asking your name."
+      },
+      "es": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "Por fin la lona aguanta. La mujer se seca la cara con la manga. «Aguantará hasta esta noche. Eso espero». Te ofrece unas fichas mojadas sin preguntar tu nombre.",
+        "after": "Por fin la lona aguanta. La mujer se seca la cara con la manga. «Aguantará hasta esta noche. Eso espero.» Te entrega dos fichas mojadas sin preguntar tu nombre."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/37-weather-stories.js",
+        "before": "A ponyva végre tart. A nő az ujjával megtörli az arcát. „Estig talán kibírja. Remélem.” Néhány nedves zsetont nyújt át, és meg sem kérdezi a neved.",
+        "after": "A ponyva végre tart. A nő a ruhaujjával megtörli az arcát. „Estig talán kibírja. Remélem.” Két nedves zsetont nyújt át, és meg sem kérdezi a neved."
+      }
+    }
+  }
+}

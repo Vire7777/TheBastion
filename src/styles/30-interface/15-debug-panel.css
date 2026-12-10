@@ -1,0 +1,600 @@
+/* Optional debug tools, enabled from SugarCube Options. */
+.sidebar-debug-menu {
+    margin: 0 0 0.8rem;
+}
+
+.sidebar-debug-menu-button {
+    appearance: none;
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 0.58rem 0.7rem;
+    color: #efc5a4;
+    background: rgba(95, 47, 31, 0.34);
+    border: 1px solid rgba(212, 154, 109, 0.55);
+    border-radius: 0;
+    font-family: inherit;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.25;
+    cursor: pointer;
+}
+
+.sidebar-debug-menu-button:hover {
+    color: #fff;
+    background: rgba(184, 117, 71, 0.3);
+    border-color: rgba(232, 178, 132, 0.78);
+}
+
+.debug-tools-modal {
+    width: min(620px, 100%);
+}
+
+.debug-tools-intro {
+    margin: 0 0 1rem;
+    color: var(--text-muted);
+}
+
+.debug-tools-actions {
+    display: grid;
+    gap: 0.65rem;
+}
+
+.debug-tools-button {
+    appearance: none;
+    width: 100%;
+    padding: 0.72rem 0.85rem;
+    color: #efc5a4;
+    background: rgba(95, 47, 31, 0.28);
+    border: 1px solid rgba(212, 154, 109, 0.5);
+    font: inherit;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.debug-tools-button:hover {
+    color: #fff;
+    background: rgba(184, 117, 71, 0.28);
+    border-color: rgba(232, 178, 132, 0.78);
+}
+
+.debug-burner-fall-modal {
+    width: min(820px, 100%);
+}
+
+.debug-burner-preview-note {
+    margin: 0 0 1rem;
+    padding: 0.65rem 0.75rem;
+    color: rgba(238, 211, 184, 0.86);
+    background: rgba(132, 68, 54, 0.15);
+    border: 1px dashed rgba(205, 126, 103, 0.48);
+    font-size: 0.78rem;
+}
+
+.debug-console-modal {
+    width: min(1000px, 100%);
+}
+
+.debug-console-intro {
+    margin: 0 0 0.8rem;
+    color: var(--text-muted);
+}
+
+.debug-console-filter-note {
+    margin: -0.35rem 0 0.8rem;
+    color: rgba(214, 207, 197, 0.62);
+    font-size: 0.76rem;
+    line-height: 1.45;
+}
+
+.debug-console-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.9rem;
+    padding: 0.6rem 0.75rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: rgba(238, 234, 227, 0.72);
+    font-size: 0.8rem;
+}
+
+.debug-console-clear {
+    appearance: none;
+    padding: 0.42rem 0.7rem;
+    color: #eeeae3;
+    background: rgba(184, 117, 71, 0.12);
+    border: 1px solid rgba(184, 117, 71, 0.35);
+    cursor: pointer;
+}
+
+.debug-console-clear:hover:not(:disabled) {
+    background: rgba(184, 117, 71, 0.28);
+}
+
+.debug-console-clear:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.debug-console-history {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.debug-console-action {
+    border: 1px solid rgba(184, 117, 71, 0.32);
+    background: rgba(6, 8, 9, 0.5);
+}
+
+.debug-console-action-header {
+    padding: 0.7rem 0.8rem;
+    background: rgba(184, 117, 71, 0.1);
+    border-bottom: 1px solid rgba(184, 117, 71, 0.24);
+}
+
+.debug-console-action-header h3 {
+    margin: 0;
+    color: var(--copper-light);
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.debug-console-action-meta {
+    margin-top: 0.25rem;
+    color: rgba(214, 207, 197, 0.56);
+    font-size: 0.68rem;
+}
+
+.debug-console-entry {
+    margin: 0.7rem;
+    padding: 0.65rem 0.75rem;
+    background: rgba(255, 255, 255, 0.025);
+    border-left: 3px solid rgba(184, 117, 71, 0.62);
+    font-size: 0.8rem;
+    line-height: 1.42;
+}
+
+.debug-console-entry + .debug-console-entry {
+    margin-top: 0;
+}
+
+.debug-console-entry-heading {
+    color: #eee3d7;
+    font-weight: 600;
+}
+
+.debug-console-result {
+    margin-top: 0.2rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.debug-console-result.debug-success {
+    color: #9bc69b;
+}
+
+.debug-console-result.debug-failure {
+    color: #e99a91;
+}
+
+.debug-console-values,
+.debug-console-score {
+    margin-top: 0.25rem;
+    color: #eeeae3;
+    font-variant-numeric: tabular-nums;
+}
+
+.debug-console-rule,
+.debug-console-channel {
+    margin-top: 0.15rem;
+    color: rgba(214, 207, 197, 0.55);
+    font-size: 0.7rem;
+}
+
+.debug-console-details {
+    margin-top: 0.35rem;
+    color: rgba(214, 207, 197, 0.76);
+}
+
+.debug-console-details summary {
+    cursor: pointer;
+    color: rgba(224, 177, 139, 0.9);
+}
+
+.debug-console-details > div {
+    padding: 0.1rem 0 0 0.5rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.debug-console-explanation {
+    margin-top: 0.45rem;
+    padding-top: 0.4rem;
+    color: rgba(214, 207, 197, 0.7);
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.debug-console-explanation strong {
+    color: rgba(224, 177, 139, 0.9);
+    font-weight: 600;
+}
+
+@media screen and (max-width: 700px) {
+    .debug-console-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
+
+
+/* DEBUG intimate encounter prototype. The visual deliberately hides bodies in shadow. */
+.debug-sex-test-modal {
+    width: min(1160px, 100%);
+}
+
+.debug-sex-note {
+    margin: 0 0 0.9rem;
+    padding: 0.6rem 0.75rem;
+    color: rgba(224, 210, 196, 0.72);
+    background: rgba(112, 70, 45, 0.09);
+    border: 1px dashed rgba(184, 117, 71, 0.3);
+    font-size: 0.75rem;
+}
+
+.debug-sex-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+    gap: 1rem;
+}
+
+.debug-sex-narrative,
+.debug-sex-side {
+    min-width: 0;
+    border: 1px solid rgba(184, 117, 71, 0.28);
+    background: rgba(4, 5, 5, 0.5);
+}
+
+.debug-sex-narrative {
+    padding: 1rem;
+}
+
+.debug-sex-narrative h3 {
+    margin: 0 0 0.8rem;
+    color: var(--copper-light);
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.debug-sex-narrative p {
+    margin: 0 0 0.8rem;
+    color: rgba(234, 229, 220, 0.82);
+    line-height: 1.58;
+}
+
+.debug-sex-prompt {
+    padding-top: 0.65rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    color: #eee7dc !important;
+    font-weight: 600;
+}
+
+.debug-sex-feedback {
+    margin: 0.75rem 0;
+    padding: 0.6rem 0.7rem;
+    color: rgba(229, 196, 168, 0.95);
+    background: rgba(184, 117, 71, 0.1);
+    border-left: 3px solid rgba(212, 154, 109, 0.6);
+    font-size: 0.78rem;
+}
+
+.debug-sex-choices {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.debug-sex-choice {
+    appearance: none;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 0.8rem;
+    width: 100%;
+    padding: 0.7rem 0.8rem;
+    color: #d9a26f;
+    background: rgba(0, 0, 0, 0.24);
+    border: 1px solid rgba(184, 117, 71, 0.38);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.debug-sex-choice:hover {
+    color: #f0c49e;
+    background: rgba(184, 117, 71, 0.12);
+    border-color: rgba(232, 178, 132, 0.65);
+}
+
+
+.debug-sex-side {
+    overflow: hidden;
+}
+
+.debug-sex-visual {
+    position: relative;
+    min-height: 315px;
+    overflow: hidden;
+    background-color: #080706;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-bottom: 1px solid rgba(184, 117, 71, 0.24);
+}
+
+.debug-sex-visual::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(7, 5, 4, 0.08), rgba(7, 5, 4, 0.22));
+}
+
+.debug-sex-meters {
+    padding: 0.85rem 0.9rem 1rem;
+}
+
+.debug-sex-partner {
+    margin-bottom: 0.7rem;
+    color: #e2b78f;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.debug-sex-meter + .debug-sex-meter {
+    margin-top: 0.55rem;
+}
+
+.debug-sex-meter-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.8rem;
+    margin-bottom: 0.25rem;
+    color: rgba(224, 216, 205, 0.78);
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.debug-sex-meter-track {
+    height: 7px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.debug-sex-meter-fill {
+    height: 100%;
+    background: rgba(196, 181, 164, 0.62);
+    transition: width 180ms ease-out;
+}
+
+.debug-sex-meter.attraction .debug-sex-meter-fill {
+    background: rgba(183, 137, 120, 0.72);
+}
+
+.debug-sex-meter.pleasure .debug-sex-meter-fill {
+    background: rgba(183, 116, 142, 0.74);
+}
+
+.debug-sex-meter.pain .debug-sex-meter-fill {
+    background: rgba(132, 83, 122, 0.72);
+}
+
+.debug-sex-ending {
+    margin-top: 1rem;
+    padding: 0.85rem;
+    border: 1px solid rgba(184, 117, 71, 0.38);
+    background: rgba(184, 117, 71, 0.08);
+}
+
+.debug-sex-ending strong {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #e2b78f;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.debug-sex-ending p {
+    margin: 0;
+}
+
+.debug-sex-ending-pain {
+    border-color: rgba(156, 73, 80, 0.5);
+    background: rgba(106, 35, 43, 0.13);
+}
+
+.debug-sex-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.55rem;
+    margin-top: 0.85rem;
+}
+
+.debug-sex-footer .debug-tools-button {
+    width: auto;
+    min-width: 150px;
+}
+
+@media screen and (max-width: 850px) {
+    .debug-sex-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .debug-sex-side {
+        order: -1;
+    }
+
+    .debug-sex-visual {
+        min-height: 230px;
+    }
+
+    .debug-sex-choice {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+.debug-sex-tension-track {
+    position: relative;
+    height: 7px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.debug-sex-tension-center {
+    position: absolute;
+    top: -2px;
+    bottom: -2px;
+    left: 50%;
+    width: 1px;
+    background: rgba(230, 220, 205, 0.4);
+}
+
+.debug-sex-tension-fill {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    transition: width 180ms ease-out, left 180ms ease-out;
+}
+
+.debug-sex-tension-fill.rage {
+    background: rgba(158, 74, 61, 0.78);
+}
+
+.debug-sex-tension-fill.stress {
+    background: rgba(148, 118, 83, 0.78);
+}
+
+.debug-sex-meter.arousal .debug-sex-meter-fill {
+    background: rgba(183, 137, 120, 0.74);
+}
+
+.debug-sex-meter.player-pleasure .debug-sex-meter-fill {
+    background: rgba(202, 156, 122, 0.74);
+}
+
+.debug-sex-profile-reveal {
+    margin-top: 0.7rem;
+    color: rgba(224, 216, 205, 0.72);
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+.debug-assault-note {
+    margin: 0 0 0.85rem;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid rgba(145, 72, 72, 0.34);
+    background: rgba(95, 32, 32, 0.12);
+    color: rgba(224, 216, 205, 0.72);
+    font-size: 0.78rem;
+}
+
+.debug-assault-visual {
+    position: relative;
+    min-height: 315px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 50% 18%, rgba(105, 76, 52, 0.11), transparent 34%),
+        linear-gradient(145deg, #080706 0%, #0d0a08 48%, #040404 100%);
+    border-bottom: 1px solid rgba(145, 72, 72, 0.28);
+}
+
+.debug-assault-visual::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.34) 100%);
+}
+
+.debug-assault-shadow {
+    position: absolute;
+    bottom: -8%;
+    width: 32%;
+    height: 82%;
+    border-radius: 46% 46% 18% 18%;
+    background: rgba(0, 0, 0, 0.86);
+    filter: blur(10px);
+    opacity: 0.74;
+}
+
+.debug-assault-shadow::before {
+    content: "";
+    position: absolute;
+    top: -12%;
+    left: 28%;
+    width: 44%;
+    height: 24%;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.94);
+}
+
+.debug-assault-shadow-1 {
+    left: 2%;
+    transform: rotate(6deg);
+}
+
+.debug-assault-shadow-2 {
+    left: 34%;
+    height: 90%;
+    opacity: 0.88;
+}
+
+.debug-assault-shadow-3 {
+    right: 1%;
+    transform: rotate(-7deg);
+}
+
+.debug-assault-choice {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.debug-assault-stage-text {
+    white-space: pre-line;
+}
+
+.debug-sex-meter.assault-panic .debug-sex-meter-fill {
+    background: rgba(174, 112, 82, 0.76);
+}
+
+.debug-sex-meter.assault-pain .debug-sex-meter-fill {
+    background: rgba(156, 73, 80, 0.78);
+}
+
+.debug-sex-meter.assault-exhaustion .debug-sex-meter-fill {
+    background: rgba(112, 103, 95, 0.74);
+}
+
+.debug-sex-meter.assault-escape .debug-sex-meter-fill {
+    background: rgba(130, 145, 114, 0.74);
+}
+
+.debug-assault-ending {
+    border-color: rgba(145, 72, 72, 0.42);
+    background: rgba(95, 32, 32, 0.1);
+}
+

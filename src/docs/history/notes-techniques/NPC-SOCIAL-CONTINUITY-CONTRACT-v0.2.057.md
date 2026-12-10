@@ -1,0 +1,10 @@
+# NPC social continuity contract — v0.2.057
+
+1. The player's experienced storyline is inferred exclusively from existing observed EventLedger records, by `kind:threadId`. No persistent shadow story registry, daily autonomous story rate change, or backfilled player knowledge.
+2. Four implemented kinds: youth (`youth209`), private (`privateLifeMoment`), material (`materialSocialEncounter`), biographical (`biographicalEncounter`). This is separate from the existing authored Living Stories `ContextEvents` family `ongoing_stories` from v056.
+3. Social conversations prefer already-known unfinished threads at the group level weight 10 versus 8 for new threads. Selection within a group is uniform across eligible story threads and uses a deterministic RNG keyed by world seed, speaker, and date. No NPC is teleported, no extra event is spawned.
+4. Existing per-speaker rendered testimony receipts remain authoritative. A player may know a thread but not yet have heard its earlier fact from a *particular witness*. Within a thread, a witness's chapters are offered chronologically.
+5. Existing NPC social incidents keep progressing or ending without player intervention. NPC chapters are offered only if the actual participant is available; a permanent death/absence is not rewritten. Existing deadlines for autonomous material decisions and biographical events remain unchanged.
+6. Once the player has actually encountered a thread, its otherwise forgettable unseen chapters cannot be pruned solely by age. Never-encountered routine stories keep the original short horizons: minor 7d / ordinary 18d / significant 28d. Permanent historical Burner facts stay permanent. The prune builds its followed-thread set once per pass.
+7. Native HTTP/F5/Android persistence not certified here. v057 saves are not supported for rollback to v056 without backup.
+8. Targets for later editorial QA: unique follow-ups heard in repeat-visiting player routes, late chapter narrative coherence across four languages, and long-game state growth with many followed stories.

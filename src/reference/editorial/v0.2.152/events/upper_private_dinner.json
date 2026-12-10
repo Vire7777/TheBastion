@@ -1,0 +1,300 @@
+{
+  "sequence": 76,
+  "id": "upper_private_dinner",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "upper.story.dinner.lead",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.result.council",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.result.noMoney",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.result.profit",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.result.silent",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.result.sold",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.result.warned",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.policy.food",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.policy.water",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.dinner.policy.tools",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 9,
+  "localized_changes": 30,
+  "notes": "Dix clés relues dans les quatre langues, dont les trois fragments nominaux policy. Alimentation/distribution et achats privés, eau privée, outils/pièces conservent leurs domaines et aucun montant de taxe n’est inventé. Deux formulations HU des fragments clarifiées, objets à l’accusatif ; douze insertions relues avant application. Dîner et réactions rendus concrets sans psychologie certaine de tout le groupe ni promesse de gain futur. Six jetons engagés maintenant, huit et service pour la vente ; aucun versement de seize avant l’annonce. Alerter et signaler ne bloquent pas la mesure, silence ne rapporte pas d’argent. Genre variable de host/buyer respecté. Correctifs d’affichage déjà appliqués par root et non réappliqués : upper-private-dinner-profit-host-name, upper-private-dinner-warned-host-name, upper-private-dinner-silent-host. Test réel exigé avant checkpoint : qa-environment152/private-dinner-display-source.json, source_under_test, douze cas.",
+  "entries": {
+    "upper.story.dinner.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "On vous a fait une place à un dîner fermé des Quartiers Hauts, sans que vous sachiez bien à qui vous le devez. {host} laisse échapper entre deux plats que le Conseil prépare {policy}. L'annonce officielle n'est attendue que dans quelques jours. Autour de la table, personne ne se demande s'il faut se servir de l'information ; on discute déjà de la manière.",
+        "after": "Vous prenez place à un dîner privé des Quartiers Hauts. Entre deux plats, {host} laisse échapper que le Conseil prépare {policy}. L’annonce officielle n’est attendue que dans quelques jours. Les couverts continuent de tinter. « Il faut acheter avant l’annonce », souffle quelqu’un à votre gauche."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You've been given a seat at a closed Upper District dinner, without being quite sure who you owe it to. {host} lets slip between courses that the Council is preparing {policy}. The official announcement is still days away. Around the table, nobody asks whether to use the information; they're already discussing how.",
+        "after": "You take a seat at a private Upper District dinner. Between courses, {host} lets slip that the Council is preparing {policy}. The official announcement is expected in a few days. The clink of cutlery continues. \"We should buy before the announcement,\" murmurs a voice to your left."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Te han hecho un hueco en una cena cerrada de los Barrios Altos, sin que sepas muy bien a quién se lo debes. {host} deja escapar entre plato y plato que el Consejo prepara {policy}. El anuncio oficial todavía tardará unos días. Alrededor de la mesa, nadie se pregunta si conviene usar la información; ya se discute cómo.",
+        "after": "Tomas asiento en una cena privada de los Barrios Altos. Entre plato y plato, {host} deja escapar que el Consejo prepara {policy}. El anuncio oficial se espera dentro de unos días. Los cubiertos siguen tintineando. «Hay que comprar antes del anuncio», susurra alguien a tu izquierda."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Helyet szorítottak neked egy zártkörű vacsorán a Felső Negyedben, és nem egészen érted, kinek köszönheted. {host} két fogás között elszólja magát: a Tanács {policy} készít elő. A hivatalos bejelentés még napokra van. Az asztalnál senki sem azt kérdezi, szabad-e kihasználni az információt; már azon vitatkoznak, hogyan.",
+        "after": "Helyet foglalsz egy zártkörű vacsorán a Felső negyedben. {host} két fogás között elárulja, mit készít elő a Tanács: {policy}. A hivatalos bejelentést néhány nap múlva várják. Az evőeszközök tovább csörögnek. „Még a bejelentés előtt kell vásárolni” – súgja valaki a bal oldaladon."
+      }
+    },
+    "upper.story.dinner.result.council": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le Conseil reçoit les noms et l'heure exacte de la fuite. En haut lieu, on vous en sait gré. Ceux qui vous avaient ouvert leur salle à manger, beaucoup moins.",
+        "after": "Le récit du dîner remonte au Conseil. On vous remercie après avoir noté les noms et l’heure. Dans les Quartiers Hauts, on vous demande surtout pourquoi vous avez parlé."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The Council gets the names and the exact timing of the leak. Higher up, they're grateful. The people who opened their dining room to you, much less so.",
+        "after": "Your account of the dinner reaches the Council. The names and the time are noted down, and you are thanked. In the Upper District, people mostly want to know why you talked."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El Consejo recibe los nombres y el momento exacto de la filtración. Arriba, te lo agradecen. Quienes te abrieron las puertas de su comedor, bastante menos.",
+        "after": "Tu relato de la cena llega al Consejo. Anotan los nombres y la hora, y te dan las gracias. En los Barrios Altos, lo que quieren saber es por qué hablaste."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A Tanács megkapja a neveket és a kiszivárogtatás pontos idejét. Odafent hálásak érte. Azok, akik megnyitották előtted az ebédlőjüket, sokkal kevésbé.",
+        "after": "Elmondod a Tanácsnál, mi hangzott el a vacsorán. Feljegyzik a neveket és az időpontot, aztán megköszönik, hogy szóltál. A Felső negyedben inkább azt kérdezik, miért kellett beszélned."
+      }
+    },
+    "upper.story.dinner.result.noMoney": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous ne pouvez pas sacrifier les {amount} jetons nécessaires pour exploiter l'information. L'occasion se referme sans vous attendre.",
+        "after": "Il faut {amount} jetons. Vous ne les avez pas ; autour de vous, la discussion continue sans attendre votre réponse."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You cannot spare the {amount} tokens needed to exploit the information. The opportunity closes without waiting for you.",
+        "after": "You need {amount} tokens. You cannot supply them, and the conversation at the table moves on."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "No puedes disponer de las {amount} fichas necesarias para aprovechar la información. La oportunidad se cierra sin esperarte.",
+        "after": "Hacen falta {amount} fichas. No las tienes y la conversación sigue en la mesa."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Nem tudsz félretenni {amount} zsetont az információ kihasználására. A lehetőség nem vár meg.",
+        "after": "{amount} zsetonra volna szükség. Nincs nálad ennyi; az asztalnál nélküled folytatják a beszélgetést."
+      }
+    },
+    "upper.story.dinner.result.profit": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous engagez discrètement {amount} jetons avant que quiconque hors du quartier n'entende la nouvelle. {host} prend votre discrétion comme la preuve que vous comprenez enfin le fonctionnement des Quartiers Hauts.",
+        "after": "Vous engagez discrètement {amount} jetons avant l’annonce. {host} vous adresse un léger signe de tête. « Inutile d’en parler plus fort. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You quietly commit {amount} tokens before anyone outside the district hears the news. {host} treats your discretion as proof that you understand how the Upper District works.",
+        "after": "You quietly commit {amount} tokens before the announcement. {host} gives you a slight nod. \"Let’s keep our voices down.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Comprometes discretamente {amount} fichas antes de que nadie fuera del distrito conozca la noticia. {host} interpreta tu discreción como prueba de que entiendes cómo funcionan los Barrios Altos.",
+        "after": "Inviertes discretamente {amount} fichas antes del anuncio. {host} asiente apenas. «Mejor no alzar la voz.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Csendben lekötsz {amount} zsetont, mielőtt a negyeden kívül bárki hallana a hírről. {host} a diszkréciódat annak bizonyítékaként kezeli, hogy érted a Felső Negyed működését.",
+        "after": "Még a bejelentés előtt csendben lekötsz {amount} zsetont. {host} alig észrevehetően bólint. „Maradjunk halkak.”"
+      }
+    },
+    "upper.story.dinner.result.silent": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous repartez sans vous servir de ce que vous savez. {host} prend ça pour de la discrétion et vous salue un peu plus chaleureusement que les autres. Vous n'y gagnez rien, sinon de savoir avant tout le monde.",
+        "after": "Vous repartez sans vous servir de ce que vous savez. {host} vous salue un peu plus chaleureusement que les autres."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You leave without using what you know. {host} takes it for discretion and says goodbye to you a little more warmly than to the others. You gain nothing from it, except knowing before everyone else.",
+        "after": "You leave without using what you know. {host} says goodbye to you a little more warmly than to the others."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Te marchas sin aprovechar lo que sabes. {host} lo toma por discreción y te despide con algo más de calidez que a los demás. No ganas nada, salvo saberlo antes que nadie.",
+        "after": "Te marchas sin aprovechar lo que sabes. {host} te despide con algo más de calidez que a los demás."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Úgy távozol, hogy nem használod fel, amit tudsz. {host} ezt diszkréciónak veszi, és kicsit melegebben búcsúzik tőled, mint a többiektől. Nem nyersz vele semmit, csak azt, hogy mindenki más előtt tudod.",
+        "after": "Úgy távozol, hogy nem használod fel, amit tudsz. {host} kicsit szívélyesebben búcsúzik tőled, mint a többi vendégtől."
+      }
+    },
+    "upper.story.dinner.result.sold": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "{buyer} paie {amount} jetons. Le plus précieux n’est peut-être pas dans votre paume : vous lui avez donné l’information avant le reste du marché, et il le sait.",
+        "after": "{buyer} vous remet {amount} jetons. « Une nouvelle comme ça, avant l’annonce… Je vous en dois une. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "{buyer} pays {amount} tokens and, more importantly, owes you for information received before the rest of the market. The secret is no longer yours alone.",
+        "after": "{buyer} hands over {amount} tokens. \"You got this to me before the announcement. I owe you one.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "{buyer} paga {amount} fichas y, más importante todavía, te debe un favor por recibir la información antes que el resto del mercado. El secreto ya no es solo tuyo.",
+        "after": "{buyer} te entrega {amount} fichas. «Que me lo digas antes del anuncio… Te debo una.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "{buyer} {amount} zsetont fizet, és ami fontosabb, szívességgel tartozik azért, hogy a piac többi része előtt kapta meg az információt. A titok már nem csak a tiéd.",
+        "after": "{buyer} átad {amount} zsetont. „Még a bejelentés előtt szóltál. Jövök neked eggyel.”"
+      }
+    },
+    "upper.story.dinner.result.warned": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "L'avertissement descend plus vite qu'une annonce officielle. Commerçants et familles pauvres commencent à se préparer ; en haut, {host} finira par comprendre que la fuite venait du dîner.",
+        "after": "L’avertissement passe de boutique en boutique, puis de porte en porte dans les Bas quartiers. On vous demande quand la mesure arrivera ; des familles commencent à préparer leurs achats. {host} vous le reproche : « Ça devait rester à table. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The warning moves downhill faster than any official notice. Traders and poor households begin preparing; upstairs, {host} will eventually realise the leak came from the dinner.",
+        "after": "The warning passes from shop to shop, then from door to door in the Lower District. People ask when the measure will arrive; some families start planning their purchases. {host} reproaches you. \"That was supposed to stay in the dining room.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El aviso baja más rápido que cualquier comunicado oficial. Comerciantes y hogares pobres empiezan a prepararse; arriba, {host} terminará comprendiendo que la filtración salió de la cena.",
+        "after": "El aviso pasa de tienda en tienda y luego de puerta en puerta por los Barrios Bajos. Te preguntan cuándo llegará la medida; algunas familias empiezan a planear sus compras. {host} te lo recrimina: «Eso no tenía que salir de aquella cena»."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A figyelmeztetés gyorsabban jut le, mint bármely hivatalos közlemény. Kereskedők és szegény háztartások felkészülnek; odafent {host} előbb-utóbb rájön, honnan indult a szivárgás.",
+        "after": "A figyelmeztetés boltról boltra, majd ajtóról ajtóra terjed az Alsó negyedben. Azt kérdezik, mikor vezetik be az intézkedést; néhány család már előre tervezi a vásárlást. {host} számonkéri rajtad, miért beszéltél. „Ennek köztünk kellett volna maradnia.”"
+      }
+    },
+    "upper.story.dinner.policy.food": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "une nouvelle taxe sur la distribution alimentaire et l'achat privé de rations",
+        "after": "une nouvelle taxe sur la distribution alimentaire et l'achat privé de rations"
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "a new levy on food distribution and private ration purchases",
+        "after": "a new levy on food distribution and private ration purchases"
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "un nuevo gravamen sobre la distribución de alimentos y las compras privadas de raciones",
+        "after": "un nuevo gravamen sobre la distribución de alimentos y las compras privadas de raciones"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "új terhet az élelmiszer-elosztásra és a magán adagvásárlásokra",
+        "after": "új adót az élelmiszer-elosztásra és a magánúton vásárolt adagokra"
+      }
+    },
+    "upper.story.dinner.policy.water": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "une hausse du tarif des allocations privées d'eau",
+        "after": "une hausse du tarif des allocations privées d'eau"
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "a higher tariff on private water allocations",
+        "after": "a higher tariff on private water allocations"
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "una subida de la tarifa de las asignaciones privadas de agua",
+        "after": "una subida de la tarifa de las asignaciones privadas de agua"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "magasabb díjat a magán vízellátási keretekre",
+        "after": "magasabb díjat a magáncélra kiutalt vízadagokra"
+      }
+    }
+  }
+}

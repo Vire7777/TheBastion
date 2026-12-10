@@ -1,0 +1,33 @@
+{
+  "base_version": "0.2.152",
+  "version": "0.2.153",
+  "edited_registered_event_definitions": 5,
+  "events": [
+    "long_condemned_housing",
+    "long_condemned_housing_followup",
+    "long_dead_worker_wage",
+    "upper_private_dinner",
+    "upper_private_dinner_announcement"
+  ],
+  "narrative_translation_keys": 31,
+  "localized_values": 124,
+  "changed_javascript_translation_modules": 5,
+  "other_javascript_modules_changed": 0,
+  "other_changes": "8 historic editorial-test version allowlists extended; game version marker changed; reference files added",
+  "display_regressions": "8 PASS in 4 languages, via v152 kit (the scenes continue to interpolate required names)",
+  "historical_editorial_audits": "9 PASS; existing criteria retained",
+  "language_parity": "i18n full PASS, 12 817 keys per language and 31 rewritten keys parity",
+  "qa_gate": "PASS",
+  "core_story_logic_tests": "4 PASS of 4 selected, including condemned housing, private dinner and wage rumor",
+  "reproducible_build_sha256": "8fc9651f8f411d4a1cbbd75456e97c763a7847843c8224ff321fd43bed45109e",
+  "full_765_targeted_suite": "not completed: kit check timed out after all nine editorial audits, i18n and eight display tests passed; no full run claimed",
+  "chromium": "not validated (sandbox browser restrictions); native F5 and Android also not validated",
+  "literary_focus": [
+    "Contradictory motives among residents and owner",
+    "Private risk and social cost of decisions",
+    "Lore through speech and fear, without invented canon conclusions",
+    "Material details rather than moralizing conclusions",
+    "No newly coded consequences or unimplemented promises"
+  ],
+  "known_limitations": "Literary quality requires user review; remaining contextual stories in v152 are unchanged."
+}

@@ -1,0 +1,361 @@
+{
+  "sequence": 19,
+  "id": "barracks_training_bump",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "barracks.context.trainingBump.lead.1",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.lead.2",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.lead.3",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.apology.exceptional",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.apology.success",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.apology.partial",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.apology.failure",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.apology.disaster",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.pay.accepted",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.pay.offended",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.result.peace",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.result.win",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.result.mercy",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.result.loss",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.result.draw",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.context.trainingBump.result.overkill",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 8,
+  "localized_changes": 32,
+  "notes": "16 clés uniques relues, dont les 7 retours de dialogue répertoriés aussi comme feedback. Ouvertures, excuse échouée, paiement accepté/refusé, clémence et défaite conservés. Huit blocs repris, avec disparition du calque hongrois alakját et des commentaires sur les points sociaux ou la réaction future de toute la salle. Les variantes de résultat restent distinctes ; overkill ne fait pas parler ou agir l'adversaire après les coups.",
+  "entries": {
+    "barracks.context.trainingBump.apology.exceptional": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous vous excusez sans vous aplatir, assez vite pour que personne n'ait le temps de compter les points. {name} vous fixe encore un moment, puis souffle par le nez. « Bon. Ça va. Regarde où tu mets les pieds, la prochaine fois. »",
+        "after": "« Pardon. Je regardais pas. Ça va ? » Vous vous arrêtez vraiment pour attendre la réponse. En face, {name} vérifie son épaule, puis laisse échapper un souffle. « Oui. Oui, ça va. Fais gaffe la prochaine fois. »"
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You apologize without grovelling, fast enough that nobody has time to keep score. {name} keeps staring at you a moment longer, then huffs through their nose. “Fine. All right. Watch where you're putting your feet next time.”",
+        "after": "\"Sorry. Wasn't looking. You all right?\" You stop and wait for the answer. Facing you, {name} checks their shoulder, then lets out a breath. \"Yes. Yeah, I'm fine. Mind out next time.\""
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Te disculpas sin arrastrarte, lo bastante rápido para que nadie tenga tiempo de llevar la cuenta. {name} te sostiene la mirada un momento más y resopla por la nariz. «Vale. Ya está. La próxima vez mira dónde pones los pies.»",
+        "after": "«Perdona. No miraba. ¿Estás bien?» Te paras de verdad a esperar la respuesta. Frente a ti, {name} se comprueba el hombro y suelta el aire. «Sí. Sí, estoy bien. Ten cuidado la próxima vez.»"
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Megalázkodás nélkül kérsz bocsánatot, olyan gyorsan, hogy senkinek sincs ideje pontokat számolni. {name} még egy darabig néz, aztán kifújja az orrán a levegőt. „Jó. Rendben. Legközelebb nézd meg, hová lépsz.”",
+        "after": "„Bocsánat. Nem néztem. Jól vagy?” Tényleg megállsz, és megvárod a választ. Előtted {name} megmozgatja a vállát, aztán kifújja a levegőt. „Igen. Igen, jól. Legközelebb figyelj.”"
+      }
+    },
+    "barracks.context.trainingBump.apology.success": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous reconnaissez votre faute et gardez la voix basse. {name} grogne encore, mais la colère perd son public. « Ouais. Bon. »",
+        "after": "Vous reconnaissez que vous auriez dû regarder avant de reculer. Un grognement vous répond, puis {name} se décale. « Ouais. Bon. » Vous pouvez reprendre votre chemin."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You admit the mistake and keep your voice down. {name} grumbles, but the anger loses its audience. “Yeah. Fine.”",
+        "after": "You admit you should have looked before stepping back. A grunt answers you, then {name} moves aside. \"Yeah. Fine.\" You can go on your way."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Admites el error y mantienes la voz baja. {name} gruñe, pero la rabia pierde a su público. «Sí. Vale.»",
+        "after": "Reconoces que deberías haber mirado antes de retroceder. La respuesta es un gruñido y luego {name} se aparta. «Sí. Bueno.» Puedes seguir tu camino."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Elismered a hibát és halkan beszélsz. {name} morog még, de a harag elveszíti a közönségét. „Jó. Rendben.”",
+        "after": "Elismered, hogy körül kellett volna nézned, mielőtt hátralépsz. Egy morgás a válasz, aztán {name} félreáll. „Jó. Rendben.” Továbbmehetsz."
+      }
+    },
+    "barracks.context.trainingBump.apology.partial": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Les excuses passent mal, puis juste assez bien. {name} marmonne une insulte, vous donne volontairement un coup d'épaule en passant et en reste là.",
+        "after": "« Je t'ai dit pardon. » Votre insistance finit par faire bouger {name}, mais le passage vous vaut un coup d'épaule en retour. « Regarde où tu vas. » Cette fois, le ton ne monte pas davantage."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The apology lands badly, then just well enough. {name} mutters something insulting, bumps your shoulder deliberately on the way past, and leaves it there.",
+        "after": "\"I said I was sorry.\" Your insistence finally gets {name} moving, but they bump your shoulder on the way past. \"Watch where you're going.\" This time, it goes no further."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "La disculpa cae mal, aunque lo bastante bien. {name} murmura un insulto, te golpea el hombro a propósito al pasar y lo deja ahí.",
+        "after": "«Te he pedido perdón.» Tu insistencia acaba haciendo que {name} se mueva, pero te devuelve el golpe de hombro al pasar. «Mira por dónde vas.» Esta vez no va más allá."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A bocsánatkérés rosszul indul, de épp eléggé működik. {name} odamorog valamit, szándékosan meglök a vállával, majd továbbmegy.",
+        "after": "„Bocsánatot kértem.” Az ismétlésre végül {name} elindul, de elhaladtában visszaadja a vállökést. „Nézz a lábad elé.” Ezúttal ennyiben marad."
+      }
+    },
+    "barracks.context.trainingBump.apology.disaster": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Les mots sortent de travers. « Ah, donc c'est ma faute, maintenant ? » {name} frappe avant que vous ayez levé la garde.",
+        "after": "Vous commencez à vous excuser. « Non. Me parle pas. » Au moment où vous ouvrez de nouveau la bouche, {name} frappe. Vous n'avez pas encore levé les mains."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The words come out crooked. “Oh, so now it's my fault?” {name} swings before you've even got your guard up.",
+        "after": "You start to apologise. \"No. Don't talk to me.\" As you open your mouth again, {name} swings. You have not raised your hands yet."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Las palabras te salen torcidas. «Ah, ¿así que ahora la culpa es mía?» {name} golpea antes de que hayas levantado la guardia.",
+        "after": "Empiezas a disculparte. «No. No me hables.» En cuanto vuelves a abrir la boca, {name} golpea. Todavía no has levantado las manos."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A szavak félresiklanak. „Á, szóval most már én vagyok a hibás?” {name} üt, mielőtt felemelhetnéd a kezed.",
+        "after": "Bocsánatot kérnél. „Nem. Ne beszélj hozzám.” Amikor újra kinyitod a szádat, {name} már üt is. A kezedet még fel sem emelted."
+      }
+    },
+    "barracks.context.trainingBump.result.peace": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "L'affrontement se termine sans bagarre. La salle retourne presque immédiatement à ses propres affaires.",
+        "after": "Le passage se libère sans coup échangé. À côté de vous, quelqu'un reprend l'exercice interrompu."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The confrontation ends without a fight. The room goes back to its own business almost immediately.",
+        "after": "The way clears without a blow being exchanged. Beside you, someone picks up their exercise where they left off."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "El enfrentamiento termina sin pelea. La sala vuelve casi de inmediato a sus asuntos.",
+        "after": "El paso queda libre sin que haya golpes. A tu lado, alguien retoma el ejercicio donde lo había dejado."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A helyzet verekedés nélkül ér véget. A terem szinte azonnal visszatér a saját dolgához.",
+        "after": "Ütés nélkül szabaddá válik az út. Melletted valaki ott folytatja a gyakorlatát, ahol abbahagyta."
+      }
+    },
+    "barracks.context.trainingBump.result.win": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous envoyez {name} au sol, et ceux qui regardent jugent que ça suffit. Personne n'applaudit, mais deux ou trois visages prennent le temps de retenir le vôtre.",
+        "after": "Vous faites tomber {name} et reculez d'un pas. « C'est bon. » Une main se tend entre vous pour empêcher la reprise. Autour, les exercices recommencent, mais vous sentez encore l'attention de quelques personnes."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You put {name} on the floor, and the people watching decide that's enough. Nobody applauds, but two or three of them take a good look at your face.",
+        "after": "You knock {name} down and step back. \"That's enough.\" A hand reaches between you to prevent another round. Around you, training starts again, though a few people are still watching you."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Derribas a {name}, y quienes miran deciden que ya basta. Nadie aplaude, pero dos o tres se toman su tiempo para quedarse con tu cara.",
+        "after": "Derribas a {name} y das un paso atrás. «Ya basta.» Una mano se interpone para impedir que la pelea continúe. A tu alrededor, el entrenamiento se reanuda, aunque algunas personas siguen pendientes de ti."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A földre küldöd {name} alakját, és a nézők úgy döntenek, ennyi elég. Senki sem tapsol, de ketten-hárman jól megnézik maguknak az arcodat.",
+        "after": "Egy ütésedtől {name} földre kerül, te pedig hátralépsz. „Elég.” Egy kéz nyúlik közétek, hogy ne kezdődjön újra a verekedés. Körülötted folytatódik az edzés, de néhányan még mindig téged figyelnek."
+      }
+    },
+    "barracks.context.trainingBump.result.draw": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Des habitués vous attrapent par les bras et vous écartent avant que l'un de vous ait pu finir. Personne n'a gagné, et le regard qu'on vous lance en partant dit assez que rien n'est réglé.",
+        "after": "Des mains vous saisissent les bras et vous écartent. « On se sépare. Allez. » Vous reprenez votre souffle sans vous rapprocher."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Regulars grab you both by the arms and pull you apart before either of you can finish it. Nobody won, and the look you get on the way out says plainly that nothing is settled.",
+        "after": "Hands catch your arms and pull you apart. \"Separate ways. Come on.\" You catch your breath, keeping your distance."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Unos habituales os agarran de los brazos y os separan antes de que ninguno pueda terminar. Nadie ha ganado, y la mirada que te lanzan al marcharse deja claro que nada está resuelto.",
+        "after": "Unas manos os agarran de los brazos y os separan. «Cada cual por su lado. Vamos.» Recuperas el aliento sin acercarte."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Néhány törzsvendég elkapja a karotokat, és szétválaszt, mielőtt bármelyikőtök befejezhetné. Senki sem nyert, és a távozó pillantás világosan elárulja, hogy semmi sincs lezárva.",
+        "after": "Kezek ragadják meg a karotokat, és szétválasztanak. „Mindenki a maga dolgára. Gyerünk.” Távolabb állva próbálsz levegőhöz jutni."
+      }
+    },
+    "barracks.context.trainingBump.result.overkill": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "{name} avait déjà reculé. Vous frappez encore. Quelqu'un crie « Ça suffit ! », et plus personne dans la salle ne vous regarde de la même façon.",
+        "after": "Vous poursuivez alors que {name} cherche déjà à s'écarter. Un coup de plus. « Ça suffit ! » Cette fois, on vous retient par le bras. Les exercices autour se sont arrêtés ; personne ne vous encourage à continuer."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "{name} had already backed off. You hit again. Someone shouts “That's enough!”, and nobody in the room looks at you the same way after that.",
+        "after": "You keep going while {name} is already trying to back away. One more blow. \"Enough!\" This time, someone catches your arm. Training around you has stopped; nobody urges you on."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "{name} ya había retrocedido. Vuelves a golpear. Alguien grita «¡Basta ya!», y nadie en la sala vuelve a mirarte igual.",
+        "after": "Continúas cuando {name} ya intenta apartarse. Un golpe más. «¡Basta!» Esta vez te sujetan del brazo. El entrenamiento se ha detenido alrededor; nadie te anima a seguir."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "{name} már hátrált. Te mégis újra ütsz. Valaki elkiáltja magát: „Elég!”, és ettől fogva senki sem néz rád ugyanúgy a teremben.",
+        "after": "Továbbmész utána, pedig {name} már hátrálni próbál. Még egy ütés. „Elég!” Ezúttal megfogják a karodat. Körülötted leállt az edzés; senki sem biztat, hogy folytasd."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "As in event 12, both combatants can be women; the shared line should avoid masculine chacun. A neutral spoken order keeps the same separation and outcome.",
+      "entries": {
+        "barracks.context.trainingBump.result.draw": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Des mains vous saisissent les bras et vous écartent. « Chacun de son côté. Allez. » Vous reprenez votre souffle sans vous rapprocher.",
+            "after": "Des mains vous saisissent les bras et vous écartent. « On se sépare. Allez. » Vous reprenez votre souffle sans vous rapprocher."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "Hands catch your arms and pull you apart. \"Separate ways. Come on.\" You catch your breath, keeping your distance.",
+            "after": "Hands catch your arms and pull you apart. \"Separate ways. Come on.\" You catch your breath, keeping your distance."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "Unas manos os agarran de los brazos y os separan. «Cada cual por su lado. Vamos.» Recuperas el aliento sin acercarte.",
+            "after": "Unas manos os agarran de los brazos y os separan. «Cada cual por su lado. Vamos.» Recuperas el aliento sin acercarte."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "Kezek ragadják meg a karotokat, és szétválasztanak. „Mindenki a maga dolgára. Gyerünk.” Távolabb állva próbálsz levegőhöz jutni.",
+            "after": "Kezek ragadják meg a karotokat, és szétválasztanak. „Mindenki a maga dolgára. Gyerünk.” Távolabb állva próbálsz levegőhöz jutni."
+          }
+        }
+      }
+    }
+  ]
+}

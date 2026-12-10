@@ -1,0 +1,67 @@
+{
+  "version": "0.2.169",
+  "base": "0.2.168",
+  "newly_completed_events": [
+    "long_barracks_prisoner",
+    "investigation_case_aftermath",
+    "expedition_secret_relic_peddler",
+    "lower_extortion"
+  ],
+  "keys_per_language": 53,
+  "translation_values_modified": 212,
+  "existing_code_files_changed": [
+    "src/javascript/40-world/39-long-story-arcs.js",
+    "src/javascript/81-lower-district/00-lower-district-texts-en.js",
+    "src/javascript/81-lower-district/01-lower-district-texts-fr.js",
+    "src/javascript/81-lower-district/02-lower-district-texts-es.js",
+    "src/javascript/81-lower-district/03-lower-district-texts-hu.js",
+    "src/javascript/83-council-house/00-council-house-texts-en.js",
+    "src/javascript/83-council-house/01-council-house-texts-fr.js",
+    "src/javascript/83-council-house/02-council-house-texts-es.js",
+    "src/javascript/83-council-house/03-council-house-texts-hu.js",
+    "src/javascript/85-expedition-yard/00-expedition-yard-texts-en.js",
+    "src/javascript/85-expedition-yard/01-expedition-yard-texts-fr.js",
+    "src/javascript/85-expedition-yard/02-expedition-yard-texts-es.js",
+    "src/javascript/85-expedition-yard/03-expedition-yard-texts-hu.js",
+    "src/version.json"
+  ],
+  "gameplay_code_unchanged_outside_localization_literals": true,
+  "tweego_compilation": "pass",
+  "js_modules_validated": 563,
+  "compiled_html_sha256": "fe2b9e5619bf853c7c003c73e8e2cd3c0cf7a5a72a0e8bdab26d0a0ee66a5117",
+  "i18n": {
+    "passed": true,
+    "keys_per_language": 12877,
+    "total_values": 51508
+  },
+  "node_tests": {
+    "relevant_regressions_99": {
+      "passed": 99,
+      "failed": 0,
+      "selected": 99
+    },
+    "council": {
+      "passed": 233,
+      "failed": 0,
+      "selected": 233
+    },
+    "domain_selector": {
+      "passed": 49,
+      "failed": 1,
+      "selected": 50,
+      "failure": "The Verrier relic and forge Ignifere scenes preserve the SOUPIR canon",
+      "preexisting_identical_on_v168": true,
+      "baseline_control": "logs/baseline-ignifere.log"
+    }
+  },
+  "chromium": {
+    "politics099": "pass",
+    "street080": "pass"
+  },
+  "not_validated": [
+    "full Node suite of 2852",
+    "four new events in actual interactive browser",
+    "native F5 save persistence",
+    "Android physical device"
+  ]
+}

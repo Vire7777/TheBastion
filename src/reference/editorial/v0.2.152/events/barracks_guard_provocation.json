@@ -1,0 +1,334 @@
+{
+  "sequence": 12,
+  "id": "barracks_guard_provocation",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "barracks.daily.guardbait.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.guardbait.result.walk",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.guardbait.result.shamed",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.guardbait.result.guard_swings",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.guardbait.result.bait_fail",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.guardbait.result.fight_win",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.guardbait.result.fight_mercy",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.guardbait.result.fight_loss",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.guardbait.result.fight_draw",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.guardbait.result.fight_overkill",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 8,
+  "localized_changes": 32,
+  "notes": "10 blocs relus ; départ et défaite conservés. Huit blocs repris. Retrait des promesses de procédure ultérieure et d'avantage futur garanti par les témoins, absentes du moteur. Le premier coup provoqué ne décrit pas une blessure ajoutée. Chaque issue de combat reste distincte ; aucun genre fixé au garde ou au joueur.",
+  "entries": {
+    "barracks.daily.guardbait.lead": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Un coup d'épaule vous fait pivoter sur place. {name}, l'uniforme de la garde sur le dos, pourrait passer son chemin, mais fait demi-tour et se plante devant vous avec un sourire sans chaleur. \"Quelque chose à dire ?\" Autour, plusieurs visages se passionnent soudain pour tout sauf vous deux.",
+        "after": "Un coup d'épaule vous fait pivoter. Dans l'uniforme de la garde, {name} s'arrête et revient vous barrer le passage. « Quelque chose à dire ? » Une personne qui arrivait par la cour change aussitôt de direction."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "A shoulder clips you hard enough to turn you round. {name}, in guard's uniform, could keep walking, but turns back and plants themself in front of you with a smile that has no warmth in it. \"Got something to say?\" Nearby faces suddenly find everything fascinating except the two of you.",
+        "after": "A shoulder catches you hard enough to turn you round. In guard's uniform, {name} stops and comes back to block your path. \"Got something to say?\" Someone approaching across the yard immediately changes direction."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Un golpe de hombro te hace girar en el sitio. {name}, con el uniforme de la guardia, podría seguir su camino, pero da media vuelta y se te planta delante con una sonrisa sin calidez. \"¿Tienes algo que decir?\" Alrededor, varias caras se interesan de pronto por cualquier cosa menos por vosotros dos.",
+        "after": "Un golpe de hombro te hace girar. Con el uniforme de la guardia, {name} se detiene y vuelve para cortarte el paso. «¿Tienes algo que decir?» Alguien que se acercaba por el patio cambia de dirección enseguida."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Egy vállütés megpördít. {name}, az őrség egyenruhájában, mehetne tovább, de megfordul, és hideg mosollyal eléd áll. \"Van valami mondanivalód?\" A körülöttetek állók hirtelen mindent érdekesnek találnak, csak titeket nem.",
+        "after": "Egy vállütéstől megfordulsz. Őregyenruhában {name} megáll, majd visszalép, hogy elállja az utadat. „Van valami mondanivalód?” Valaki a túloldalról közeledett, de rögtön másfelé indul."
+      }
+    },
+    "barracks.daily.guardbait.result.shamed": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous rendez la scène publique avant que {name} puisse la rendre personnelle. Les mots \"uniforme\" et \"témoins\" portent assez loin. {name} le sent : le petit jeu commence à coûter trop cher.",
+        "after": "Vous parlez assez fort pour que la cour entende. « C'est pour ça que vous portez cet uniforme ? Pour bousculer les gens ? » Face à vous, {name} cherche une réplique, puis se contente d'un « Circulez ». Le passage est libre."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You make the scene public before {name} can make it personal. The words \"uniform\" and \"witnesses\" carry far enough. {name} can tell: the little game is starting to cost too much.",
+        "after": "You speak loudly enough for the yard to hear. \"Is that what the uniform's for? Shoving people around?\" Facing you, {name} searches for a reply, then settles for \"Move along.\" The way is clear."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Haces pública la escena antes de que {name} pueda volverla personal. Las palabras \"uniforme\" y \"testigos\" llegan lo bastante lejos. {name} lo nota: el jueguecito empieza a salir demasiado caro.",
+        "after": "Hablas lo bastante alto como para que se oiga en el patio. «¿Para eso llevas ese uniforme? ¿Para empujar a la gente?» Frente a ti, {name} busca una réplica, pero acaba con un «Circula». El paso queda libre."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Nyilvánossá teszed a jelenetet, mielőtt {name} személyes üggyé tehetné. Az \"egyenruha\" és a \"tanúk\" szó elég messzire hallatszik. {name} is érzi: a kis játék kezd túl drága lenni.",
+        "after": "Olyan hangosan beszélsz, hogy az udvaron is hallják. „Erre van az egyenruha? Hogy lökdöss másokat?” Előtted {name} választ keres, végül csak annyit mond: „Menj tovább.” Szabad az út."
+      }
+    },
+    "barracks.daily.guardbait.result.guard_swings": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Jamais d'insulte franche, jamais de vraie menace : juste assez de corde. {name} finit par porter le premier coup devant plusieurs témoins. Quoi qu'il arrive ensuite, ça comptera.",
+        "after": "Vous répondez sans élever la voix, assez doucement pour obliger {name} à écouter. Le poing part avant l'insulte. Vous reculez ; sur le côté, quelqu'un lâche : « Hé ! On a vu ! » Vous gardez les mains ouvertes."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Never quite an insult, never quite a threat: just enough rope. {name} finally throws the first punch in front of several witnesses. Whatever happens next, that will count.",
+        "after": "You answer without raising your voice, quietly enough to make {name} listen. The fist comes before the insult. You step back; from one side, someone calls, \"Hey! We saw that!\" You keep your hands open."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Nunca un insulto claro, nunca una amenaza de verdad: solo la cuerda justa. {name} acaba dando el primer golpe delante de varios testigos. Pase lo que pase después, eso contará.",
+        "after": "Respondes sin alzar la voz, lo bastante bajo como para obligar a {name} a escuchar. El puñetazo sale antes que el insulto. Retrocedes; a un lado alguien suelta: «¡Eh! ¡Lo hemos visto!» Mantienes las manos abiertas."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Soha egy nyílt sértés, soha egy valódi fenyegetés: csak épp elég kötél. {name} végül több tanú szeme láttára üt először. Bármi jön ezután, ez számítani fog.",
+        "after": "Nem emeled fel a hangodat; olyan halkan válaszolsz, hogy {name} kénytelen figyelni. Az ököl előbb lendül, mint hogy elhangozna a szitok. Hátralépsz; oldalról valaki odakiált: „Hé! Láttuk!” Nyitva tartod a tenyered."
+      }
+    },
+    "barracks.daily.guardbait.result.bait_fail": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous cherchez à lui faire perdre son calme. Peine perdue : le sourire s'élargit. \"C'est ce que tu te racontes ?\" L'uniforme s'éloigne, et c'est sa version de l'histoire qui fera le tour de la cour.",
+        "after": "Vos petites phrases n'obtiennent qu'un rire. « C'est tout ce que t'as trouvé ? » L'uniforme vous contourne et s'éloigne. Vous avez encore une réponse sur le bout de la langue."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You try to make them lose their temper. No use: the smile only widens. \"That what you tell yourself?\" The uniform walks off, and theirs is the version that will make the rounds of the yard.",
+        "after": "Your little remarks get nothing but a laugh. \"That the best you could come up with?\" The uniform goes around you and walks away. You still have a reply on the tip of your tongue."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Intentas hacerle perder la calma. Inútil: la sonrisa se ensancha. \"¿Eso es lo que te cuentas?\" El uniforme se aleja, y será su versión la que corra por el patio.",
+        "after": "Tus pullas solo consiguen una risa. «¿No se te ocurre nada mejor?» El uniforme te rodea y se aleja. Aún tienes una respuesta en la punta de la lengua."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Megpróbálod kihozni a sodrából. Hiába: a mosoly csak szélesebb lesz. \"Ezt meséled magadnak?\" Az egyenruha elsétál, és az ő változata járja majd be az udvart.",
+        "after": "A csipkelődésedre csak nevetés a válasz. „Ennyi telt tőled?” Az egyenruhás megkerül és továbbmegy. Még ott van a nyelveden a következő válasz."
+      }
+    },
+    "barracks.daily.guardbait.result.fight_win": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous venez de mettre un membre de la garde au tapis devant tout le monde. Les coups, c'est fini. La suite se réglera à la caserne, et elle sera plus longue.",
+        "after": "Vous reculez hors de portée. L'uniforme est à terre, sous les yeux de la cour. « Sur la garde, maintenant... » Vous entendez la remarque en reprenant votre souffle ; une autre voix la répète près de la caserne."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You've just put a member of the guard on the ground in front of everyone. The fighting's over. The rest will be settled at the barracks, and it will take longer.",
+        "after": "You step out of reach. The uniform is on the ground, with the whole yard watching. \"Going after the guard now...\" You hear the remark while catching your breath; another voice repeats it near the barracks."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Acabas de tumbar a un miembro de la guardia delante de todo el mundo. Los golpes se han acabado. Lo demás se resolverá en el cuartel, y llevará más tiempo.",
+        "after": "Retrocedes hasta quedar fuera de alcance. El uniforme está en el suelo, a la vista del patio. «Ahora contra la guardia...» Oyes el comentario mientras recuperas el aliento; otra voz lo repite junto al cuartel."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Mindenki szeme láttára földre vittél egy őrt. A verekedésnek vége. A többit a laktanyában intézik el, és az tovább fog tartani.",
+        "after": "Hátralépsz ütőtávolságon kívülre. Az egyenruhás a földön van, az egész udvar látta. „Most már az őrségre is...” Hallod a megjegyzést, miközben kifújod magad; a laktanya mellett valaki megismétli."
+      }
+    },
+    "barracks.daily.guardbait.result.fight_mercy": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Dès que l'autre lâche prise, vous arrêtez. Les témoins vous en sauront peut-être gré. {name}, non : cette raclée-là ne s'oubliera pas.",
+        "after": "Vous vous arrêtez dès que {name} cesse de riposter. Une main levée vous tient encore à distance. « Ça change rien. » Vous reculez sans répondre, devant les témoins qui vous suivent des yeux."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "As soon as they give way, you stop. The witnesses may give you credit for that. {name} won't: that beating will not be forgotten.",
+        "after": "You stop as soon as {name} stops fighting back. A raised hand still keeps you at a distance. \"Doesn't change anything.\" You back away without answering while the witnesses watch."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "En cuanto cede, te detienes. Puede que los testigos te lo agradezcan. {name}, no: esa paliza no se olvidará.",
+        "after": "Te detienes en cuanto {name} deja de responder a los golpes. Una mano alzada sigue marcando distancia. «Eso no cambia nada.» Retrocedes sin contestar, bajo la mirada de los testigos."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Amint a másik feladja, abbahagyod. A tanúk talán értékelik. {name} nem: ezt a verést nem fogja elfelejteni.",
+        "after": "Abbahagyod, amint {name} nem üt vissza. Egy felemelt kéz még távol tart. „Ez nem változtat semmin.” Válasz nélkül hátrálsz, a szemtanúk végignézik."
+      }
+    },
+    "barracks.daily.guardbait.result.fight_draw": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Des gens interviennent avant que l'un de vous puisse terminer. Un match nul contre un garde reste le genre d'histoire qui se répand toute seule.",
+        "after": "Des mains s'interposent et vous séparent. « Ça suffit ! » Vous cherchez à voir par-dessus les épaules, mais on vous éloigne encore. La cour a repris du bruit autour de vous."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "People intervene before either of you can finish it. A draw against a guard is still the sort of story that grows legs.",
+        "after": "Hands come between you and push you apart. \"Enough!\" You try to see over the intervening shoulders, but are pushed farther away. Noise fills the yard around you again."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "La gente interviene antes de que alguno pueda terminar la pelea. Un empate contra un guardia sigue siendo el tipo de historia que aprende a caminar sola.",
+        "after": "Unas manos se interponen y os separan. «¡Ya basta!» Intentas mirar por encima de los hombros, pero vuelven a alejarte. El ruido regresa al patio a tu alrededor."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Mások közbelépnek, mielőtt bármelyikőtök befejezhetné. Egy döntetlen egy őrrel is olyan történet, amely gyorsan lábra kap.",
+        "after": "Kezek nyúlnak közétek, szétlöknek benneteket. „Elég!” A vállak fölött próbálsz átnézni, de még távolabb tolnak. Körülötted újra megtelik zajjal az udvar."
+      }
+    },
+    "barracks.daily.guardbait.result.fight_overkill": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "L'autre est déjà à terre et vous frappez encore. Le peu de sympathie que les témoins avaient pour vous s'évapore d'un coup.",
+        "after": "L'uniforme est déjà à terre. Vous frappez encore. « Arrête ! » Le cri vous parvient d'au-delà du cercle ; quand vous relevez enfin la tête, les personnes autour ont reculé."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "They're already down and you keep hitting. What little sympathy the witnesses had for you is gone in an instant.",
+        "after": "The uniform is already down. You keep hitting. \"Stop!\" The shout reaches you from beyond the circle; when you finally lift your head, the people around you have backed away."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Ya está en el suelo y sigues golpeando. La poca simpatía que los testigos sentían por ti se evapora de golpe.",
+        "after": "El uniforme ya está en el suelo. Sigues golpeando. «¡Para!» El grito llega desde fuera del círculo; cuando por fin levantas la cabeza, la gente de alrededor ha retrocedido."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A másik már a földön van, te mégis ütöd tovább. A tanúk maradék rokonszenve egy csapásra elpárolog.",
+        "after": "Az egyenruhás már a földön van. Te még mindig ütöd. „Hagyd abba!” A kiáltás a körön túlról ér el hozzád; amikor végre felemeled a fejed, a körülötted állók már hátrébb húzódtak."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "Correction de relecture immédiate : formulation française sans participe entendu accordé implicitement au masculin pour le joueur.",
+      "entries": {
+        "barracks.daily.guardbait.result.shamed": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Vous parlez assez fort pour être entendu dans la cour. « C'est pour ça que vous portez cet uniforme ? Pour bousculer les gens ? » Face à vous, {name} cherche une réplique, puis se contente d'un « Circulez ». Le passage est libre.",
+            "after": "Vous parlez assez fort pour que la cour entende. « C'est pour ça que vous portez cet uniforme ? Pour bousculer les gens ? » Face à vous, {name} cherche une réplique, puis se contente d'un « Circulez ». Le passage est libre."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "You speak loudly enough for the yard to hear. \"Is that what the uniform's for? Shoving people around?\" Facing you, {name} searches for a reply, then settles for \"Move along.\" The way is clear.",
+            "after": "You speak loudly enough for the yard to hear. \"Is that what the uniform's for? Shoving people around?\" Facing you, {name} searches for a reply, then settles for \"Move along.\" The way is clear."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "Hablas lo bastante alto como para que se oiga en el patio. «¿Para eso llevas ese uniforme? ¿Para empujar a la gente?» Frente a ti, {name} busca una réplica, pero acaba con un «Circula». El paso queda libre.",
+            "after": "Hablas lo bastante alto como para que se oiga en el patio. «¿Para eso llevas ese uniforme? ¿Para empujar a la gente?» Frente a ti, {name} busca una réplica, pero acaba con un «Circula». El paso queda libre."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "Olyan hangosan beszélsz, hogy az udvaron is hallják. „Erre van az egyenruha? Hogy lökdöss másokat?” Előtted {name} választ keres, végül csak annyit mond: „Menj tovább.” Szabad az út.",
+            "after": "Olyan hangosan beszélsz, hogy az udvaron is hallják. „Erre van az egyenruha? Hogy lökdöss másokat?” Előtted {name} választ keres, végül csak annyit mond: „Menj tovább.” Szabad az út."
+          }
+        }
+      }
+    },
+    {
+      "reason": "The two combatants can both be women; chacun then needs feminine agreement. Remove the distributive pronoun to keep the shared line valid for every player/guard pairing.",
+      "entries": {
+        "barracks.daily.guardbait.result.fight_draw": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Des mains s'interposent et vous repoussent chacun d'un côté. « Ça suffit ! » Vous cherchez à voir par-dessus les épaules, mais on vous éloigne encore. La cour a repris du bruit autour de vous.",
+            "after": "Des mains s'interposent et vous séparent. « Ça suffit ! » Vous cherchez à voir par-dessus les épaules, mais on vous éloigne encore. La cour a repris du bruit autour de vous."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "Hands come between you and push you apart. \"Enough!\" You try to see over the intervening shoulders, but are pushed farther away. Noise fills the yard around you again.",
+            "after": "Hands come between you and push you apart. \"Enough!\" You try to see over the intervening shoulders, but are pushed farther away. Noise fills the yard around you again."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "Unas manos se interponen y os separan. «¡Ya basta!» Intentas mirar por encima de los hombros, pero vuelven a alejarte. El ruido regresa al patio a tu alrededor.",
+            "after": "Unas manos se interponen y os separan. «¡Ya basta!» Intentas mirar por encima de los hombros, pero vuelven a alejarte. El ruido regresa al patio a tu alrededor."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "Kezek nyúlnak közétek, szétlöknek benneteket. „Elég!” A vállak fölött próbálsz átnézni, de még távolabb tolnak. Körülötted újra megtelik zajjal az udvar.",
+            "after": "Kezek nyúlnak közétek, szétlöknek benneteket. „Elég!” A vállak fölött próbálsz átnézni, de még távolabb tolnak. Körülötted újra megtelik zajjal az udvar."
+          }
+        }
+      }
+    }
+  ]
+}

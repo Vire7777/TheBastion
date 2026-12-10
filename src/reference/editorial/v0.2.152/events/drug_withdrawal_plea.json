@@ -1,0 +1,212 @@
+{
+  "sequence": 34,
+  "id": "drug_withdrawal_plea",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.event.drug_withdrawal_plea.result.leave",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_withdrawal_plea.result.source",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_withdrawal_plea.scene",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.withdrawal.contactUnknown",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.addict.given",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.addict.sold",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.addict.noDose",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.addict.noLonger",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.sale.buyerNoCapacity",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.sale.buyerCannotPay",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 17,
+  "notes": "Dix clés relues en quatre langues : trois narratives, contact de repli et six retours réellement utilisés par giveDoseToNPC. Scène conservée hormis le froid non conditionné par la météo. Le départ respecte la manche déjà lâchée. La source devient un échange bref compatible avec un nom ou un contact anonyme ; HU sans cas accusatif ni postposition après le placeholder. NoLonger ne conclut plus à une guérison ou à une autre dose reçue : ce garde-fou couvre aussi l’inventaire joueur vide ou un destinataire indisponible. Les cinq autres retours de don/vente/échec, déjà naturels et précis, sont conservés. Aucun paiement, dose ou effet nouveau.",
+  "entries": {
+    "drugs.event.drug_withdrawal_plea.scene": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Quelqu'un vous suit depuis le coin de la rue. {name} finit par agripper votre manche de doigts tremblants, puis la lâche comme si même ce contact faisait mal. La mâchoire travaille sans arrêt. De la sueur brille à la naissance des cheveux malgré le froid. « Juste de l'eau. Une dose. Je te la rendrai, promis. »",
+        "after": "Quelqu'un vous suit depuis le coin de la rue. {name} finit par agripper votre manche de doigts tremblants, puis la lâche comme si même ce contact faisait mal. La mâchoire travaille sans arrêt. De la sueur brille à la naissance des cheveux. « Juste de l'eau. Une dose. Je te la rendrai, promis. »"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Someone has been following you since the street corner. {name} finally grabs your sleeve with trembling fingers, then lets go as though even that contact hurts. Their jaw works constantly. Sweat shines at the hairline despite the cold. “Just water. One dose. I'll pay you back, I swear.”",
+        "after": "Someone has been following you since the street corner. {name} finally grabs your sleeve with trembling fingers, then lets go as though even that contact hurts. Their jaw works constantly. Sweat shines at the hairline. “Just water. One dose. I'll pay you back, I swear.”"
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Alguien te sigue desde la esquina. {name} acaba agarrándote de la manga con dedos temblorosos y la suelta como si hasta ese contacto doliera. La mandíbula no para de moverse. El sudor le brilla en el nacimiento del pelo a pesar del frío. «Solo agua. Una dosis. Te la devolveré, te lo juro.»",
+        "after": "Alguien te sigue desde la esquina. {name} acaba agarrándote de la manga con dedos temblorosos y la suelta como si hasta ese contacto doliera. La mandíbula no para de moverse. El sudor le brilla en el nacimiento del pelo. «Solo agua. Una dosis. Te la devolveré, te lo juro.»"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Valaki az utcasarok óta követ. {name} végül remegő ujjakkal elkapja a kabátujjadat, aztán elengedi, mintha már ez az érintés is fájna. Az állkapcsa megállás nélkül dolgozik. A hideg ellenére izzadság csillog a hajtövénél. „Csak víz. Egy adag. Megadom, esküszöm.”",
+        "after": "Valaki az utcasarok óta követ. {name} végül remegő ujjakkal elkapja a kabátujjadat, aztán elengedi, mintha már ez az érintés is fájna. Az állkapcsa megállás nélkül dolgozik. Izzadság csillog a hajtövénél. „Csak víz. Egy adag. Megadom, esküszöm.”"
+      }
+    },
+    "drugs.event.drug_withdrawal_plea.result.leave": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous vous dégagez. Pas un juron. Le regard est déjà parti chercher un autre visage, une autre manche.",
+        "after": "Vous vous éloignez. Pas un juron. Le regard est déjà parti chercher un autre visage, une autre manche."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You pull free. Not a single curse. Their eyes have already gone looking for another face, another sleeve.",
+        "after": "You step away. Not a single curse. Their eyes have already gone looking for another face, another sleeve."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Te sueltas. Ni una maldición. La mirada ya se ha ido a buscar otra cara, otra manga.",
+        "after": "Te alejas. Ni una maldición. La mirada ya se ha ido a buscar otra cara, otra manga."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Kiszabadítod magad. Egy káromkodás sem. A tekintete már egy másik arcot keres, egy másik kabátujjat.",
+        "after": "Elindulsz tovább. Egy káromkodás sem. A tekintete már egy másik arcot keres, egy másik kabátujjat."
+      }
+    },
+    "drugs.event.drug_withdrawal_plea.result.source": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Le manque l'emporte sur la prudence. Entre deux souffles hachés, on vous indique les vendeurs de rue : il faut demander {contact}. Puis la silhouette repart, sans un merci.",
+        "after": "Vous obtenez une réponse entre deux souffles : {contact}. « Dans la rue. » Puis la demande revient : « Tu n’as vraiment rien ? »"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "The craving beats caution. Between ragged breaths, you're pointed toward the street sellers: ask for {contact}. Then the figure moves off without a thank-you.",
+        "after": "The answer comes between ragged breaths: {contact}. \"On the street.\" Then the plea comes back: \"Are you sure you haven’t got any?\""
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "El mono puede más que la prudencia. Entre jadeos, te señala a los vendedores callejeros: hay que preguntar por {contact}. Luego la figura se aleja sin dar las gracias.",
+        "after": "Entre jadeos te llega una respuesta: {contact}. «En la calle.» Y vuelve la súplica: «¿De verdad no tienes nada?»"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "A sóvárgás legyőzi az óvatosságot. Szaggatott lélegzetek között az utcai árusokhoz irányít: {contact} után kell kérdezned. Aztán köszönés nélkül továbbáll.",
+        "after": "Szaggatott lélegzetek között kapsz választ: {contact}. „Az utcán.” Aztán újra könyörög: „Tényleg nincs nálad semmi?”"
+      }
+    },
+    "drugs.event.withdrawal.contactUnknown": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "un contact de rue dont le nom reste secret",
+        "after": "un contact de rue dont le nom reste secret"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "a street contact whose name they refuse to say",
+        "after": "a street contact whose name they refuse to say"
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "un contacto de la calle cuyo nombre se niega a dar",
+        "after": "un contacto de la calle cuyo nombre se niega a dar"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "egy utcai kapcsolatot, akinek a nevét nem hajlandó kimondani",
+        "after": "egy utcai kapcsolat, akinek a nevét nem hajlandó kimondani"
+      }
+    },
+    "drugs.addict.noLonger": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Le regard affamé de tout à l’heure s’est éteint. La crise est passée, ou quelqu’un d’autre y a pourvu.",
+        "after": "Aucune dose n’est échangée."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "The hungry look from a moment ago has gone out. The craving has passed, or someone else has seen to it.",
+        "after": "No dose changes hands."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "La mirada hambrienta de hace un momento se ha apagado. La crisis ha pasado, o alguien más se ha ocupado de ella.",
+        "after": "No se intercambia ninguna dosis."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Az iménti éhes tekintet kialudt. Vagy elmúlt a roham, vagy valaki más gondoskodott róla.",
+        "after": "Nem kerül sor az adag átadására."
+      }
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "sequence": 47,
+  "id": "long_flour_sacks",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.flour.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.result.accepted",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.result.cut_failure",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.result.cut_success",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.result.refused",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.result.refused_verified",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.result.reported",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.result.verify_failure",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.verify.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 6,
+  "localized_changes": 24,
+  "notes": "Neuf clés relues dans les quatre langues. Acceptation, échec de négociation et vérification infructueuse déjà concrets conservés ; trente minutes de vérification inchangées. L’ouverture porte la justification dans la bouche du personnage sans conclure à la place du joueur. Refus sans mépris ni secours alternatif supposé ; signalement sans interrogatoire de deux jours inventé. La part payée reste amount=4, mais son origine n’est pas certifiée avant la suite. Vérification réussie confirme les familles et leurs exclusions, pas les comptes du réseau. Aucun calcul, gain, durée ou acteur modifié.",
+  "entries": {
+    "long.flour.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Pendant votre service aux Entrepôts, une grille grince derrière vous : on vient de fermer l'allée. {name} vous montre trois sacs du menton. « Ceux-là, on ne les compte pas ce soir. » Ils iraient à des familles rayées des rations. « Elles ont pas arrêté de manger parce qu'un bureau a barré leurs noms. » Dit autrement, on vous demande de voler.",
+        "after": "Aux Entrepôts, une grille grince derrière vous : on vient de fermer l’allée. {name} vous montre trois sacs du menton. « Ceux-là, on ne les compte pas. C’est pour des familles qu’on a rayées des rations. » Une main reste posée sur la toile. « Elles ont pas arrêté de manger parce qu’un bureau a barré leurs noms. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "During your Warehouse shift, a gate creaks shut behind you: someone has just closed off the aisle. {name} points out three sacks with a jerk of the chin. \"We don't count those tonight.\" They'd go to families struck off the ration list. \"Crossing out a name doesn't stop someone needing food.\" Put plainly, you're being asked to steal.",
+        "after": "At the Warehouses, a gate creaks shut behind you: someone has closed off the aisle. {name} points out three sacks with a jerk of the chin. “We don’t count those. They’re for families struck off the ration list.” A hand stays on the sacking. “Crossing out a name doesn’t stop someone needing food.”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Durante tu turno en los Almacenes, una reja chirría a tu espalda: alguien acaba de cerrar el pasillo. {name} te señala tres sacos con la barbilla. «Estos no se cuentan esta noche.» Irían a familias excluidas de las raciones. «Tachar un nombre no quita el hambre.» Dicho de otro modo: te están pidiendo que robes.",
+        "after": "En los Almacenes, una reja chirría a tu espalda: alguien acaba de cerrar el pasillo. {name} te señala tres sacos con la barbilla. «Estos no se cuentan. Son para familias a las que han quitado las raciones.» Una mano permanece sobre la tela. «Tachar un nombre no quita el hambre.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Raktári műszakod alatt megnyikordul mögötted egy rács: valaki lezárta a folyosót. {name} az állával három zsákra bök. „Ezeket ma este nem számoljuk.” Az ellátási listáról törölt családoknak vinnék. „Attól, hogy kihúzták a nevüket, még éhesek.” Magyarán: lopásra kérnek.",
+        "after": "A Raktáraknál megnyikordul mögötted egy rács: valaki lezárta a folyosót. {name} az állával három zsákra bök. „Ezeket nem számoljuk. Olyan családoknak lesz, akiket töröltek az ellátási listáról.” Egy kéz a zsákvásznon marad. „Attól, hogy kihúzták a nevüket, még éhesek.”"
+      }
+    },
+    "long.flour.result.cut_success": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous faites payer le risque. {name} compte {amount} jetons dans votre paume sans un mot, puis vous déplacez les trois sacs comme convenu. Ces jetons sortent de la même caisse noire qui fait vivre tout le détournement.",
+        "after": "{name} compte {amount} jetons dans votre paume sans un mot. Vous les rangez, puis déplacez les trois sacs comme convenu. Le passage est libre ; il faut avancer."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You make them pay for the risk. {name} counts {amount} tokens into your palm without a word, then you move the three sacks as agreed. Those tokens come out of the same slush fund that keeps the whole diversion going.",
+        "after": "{name} counts {amount} tokens into your palm without a word. You put them away, then move the three sacks as agreed. The way is clear; it is time to move."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Haces pagar el riesgo. {name} te cuenta {amount} fichas en la palma sin decir nada, y luego mueves los tres sacos como acordasteis. Esas fichas salen de la misma caja negra que mantiene vivo todo el desvío.",
+        "after": "{name} te cuenta {amount} fichas en la palma sin decir nada. Las guardas y mueves los tres sacos como habíais acordado. El paso está libre; toca avanzar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Megfizetteted a kockázatot. {name} szó nélkül a tenyeredbe számol {amount} zsetont, te pedig a megbeszéltek szerint elviszed a három zsákot. Ezek a zsetonok ugyanabból a fekete kasszából jönnek, amely az egész eltérítést életben tartja.",
+        "after": "{name} szó nélkül a tenyeredbe számol {amount} zsetont. Elteszed, majd a megbeszéltek szerint elviszed a három zsákot. Szabad az út, indulni kell."
+      }
+    },
+    "long.flour.result.refused": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous refusez sans chercher à savoir si l'histoire tient debout. {name} hausse les épaules et retourne à ses caisses. D'ici la fin du service, quelqu'un d'autre aura sans doute dit oui.",
+        "after": "Vous dites non. {name} hausse les épaules et retourne à ses caisses. La grille grince de nouveau quand vous quittez l’allée."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You refuse without bothering to find out whether the story holds up. {name} shrugs and goes back to the crates. By the end of the shift, someone else will probably have said yes.",
+        "after": "You say no. {name} shrugs and goes back to the crates. The gate creaks again as you leave the aisle."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Te niegas sin molestarte en averiguar si la historia se sostiene. {name} se encoge de hombros y vuelve a sus cajas. Antes de que acabe el turno, seguramente otra persona habrá dicho que sí.",
+        "after": "Dices que no. {name} se encoge de hombros y vuelve a sus cajas. La reja vuelve a chirriar cuando sales del pasillo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Visszautasítod, és meg sem próbálod kideríteni, igaz-e a történet. {name} vállat von, és visszamegy a ládáihoz. A műszak végére valószínűleg valaki más igent mond.",
+        "after": "Nemet mondasz. {name} vállat von, és visszamegy a ládákhoz. Újra megnyikordul a rács, amikor elhagyod a folyosót."
+      }
+    },
+    "long.flour.result.refused_verified": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Les familles existent, vous l'avez vérifié. Vous refusez quand même de prendre les sacs. En sortant de l'allée, vous n'avez pas davantage de solution à leur proposer.",
+        "after": "Les familles existent, vous l’avez vérifié. Vous refusez néanmoins de déplacer les sacs. « D’accord. » La réponse est courte. Les sacs restent en place pendant que vous vous dirigez vers la grille."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "The families are real; you checked. You still refuse to take the sacks. As you leave the aisle, you have no other solution to offer them.",
+        "after": "The families are real; you checked. You still refuse to move the sacks. “All right.” The reply is short. The sacks stay where they are as you head for the gate."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Las familias existen; lo has comprobado. Aun así, te niegas a llevarte los sacos. Sales del pasillo sin tener otra solución que ofrecerles.",
+        "after": "Las familias existen; lo has comprobado. Aun así, te niegas a mover los sacos. «De acuerdo.» La respuesta es breve. Los sacos siguen en su sitio mientras te diriges a la reja."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A családok léteznek, ellenőrizted. Mégsem veszed el a zsákokat. Úgy lépsz ki a folyosóról, hogy más megoldást sem tudsz ajánlani nekik.",
+        "after": "A családok léteznek, ellenőrizted. Mégsem vállalod a zsákok elvitelét. „Rendben.” Rövid a válasz. A zsákok a helyükön maradnak, te pedig a rács felé indulsz."
+      }
+    },
+    "long.flour.result.reported": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous signalez la demande avant que les sacs ne bougent. Le comptage reste juste. {name} passe deux jours dans un bureau à répondre à des questions posées très poliment. Les familles rayées des rations devront attendre autre chose, ou rien.",
+        "after": "Vous signalez la proposition avant que les sacs ne bougent. On recompte le chargement, registre ouvert. {name} répond aux questions sans plus vous regarder. Les trois sacs restent avec les autres."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You report the request before the sacks move. The count stays clean. {name} spends two days in an office answering very politely worded questions. The families struck off the rations will have to wait for something else, or for nothing.",
+        "after": "You report the offer before the sacks move. The load is counted again against the open register. {name} answers the questions without looking at you any more. The three sacks stay with the rest."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Denuncias la petición antes de que se muevan los sacos. El recuento queda limpio. {name} pasa dos días en un despacho respondiendo a preguntas formuladas con mucha cortesía. Las familias excluidas de las raciones tendrán que esperar otra cosa, o nada.",
+        "after": "Denuncias la propuesta antes de que se muevan los sacos. Vuelven a contar la carga con el registro abierto. {name} responde a las preguntas sin volver a mirarte. Los tres sacos se quedan con los demás."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Még azelőtt jelented a kérést, hogy a zsákok megmozdulnának. A leltár tiszta marad. {name} két napot tölt egy irodában, nagyon udvariasan feltett kérdésekre válaszolgatva. A listáról törölt családoknak valami másra kell várniuk, vagy semmire.",
+        "after": "Jelented az ajánlatot, mielőtt megmozdulnának a zsákok. Nyitott nyilvántartás mellett újraszámolják a rakományt. {name} úgy felel a kérdésekre, hogy már rád sem néz. A három zsák a többi mellett marad."
+      }
+    },
+    "long.flour.verify.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Il ne vous faut pas longtemps pour trouver les familles : elles existent, et elles ont bien été rayées des rations. Ça ne rend pas le détournement plus légal. Et personne ne vous a dit d'où vient l'argent qui fait tourner le reste. {name} attend votre réponse, les bras croisés sur un sac.",
+        "after": "Vous avez retrouvé les familles : elles existent, et leurs noms ont bien été rayés des listes de rationnement. Les comptes de cette affaire, en revanche, vous ne les avez pas vus. {name} attend votre réponse, les bras croisés sur un sac."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "It doesn't take long to find the families: they exist, and they really were struck off the rations. That doesn't make the diversion any more legal. And nobody has told you where the money that keeps the rest running comes from. {name} waits for your answer, arms folded on a sack.",
+        "after": "You found the families: they are real, and their names really were crossed off the ration lists. The accounts behind this business, though, are something you have not seen. {name} waits for your answer, arms folded on a sack."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "No tardas mucho en encontrar a las familias: existen, y de verdad las excluyeron de las raciones. Eso no hace el desvío más legal. Y nadie te ha dicho de dónde sale el dinero que mueve todo lo demás. {name} espera tu respuesta, con los brazos cruzados sobre un saco.",
+        "after": "Has encontrado a las familias: existen y sus nombres fueron tachados de las listas de racionamiento. Las cuentas de este asunto, en cambio, no las has visto. {name} espera tu respuesta, con los brazos cruzados sobre un saco."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Nem tart sokáig megtalálni a családokat: léteznek, és tényleg törölték őket az ellátásból. Ettől az eltérítés nem lesz törvényesebb. Azt pedig senki sem mondta meg, miből megy a többi. {name} a válaszodra vár, karba tett kézzel egy zsákra támaszkodva.",
+        "after": "Megtaláltad a családokat: léteznek, és tényleg kihúzták a nevüket az ellátási listákról. Az ügy pénzügyeibe viszont nem láttál bele. {name} a válaszodra vár, karba tett kézzel egy zsákra támaszkodva."
+      }
+    }
+  }
+}

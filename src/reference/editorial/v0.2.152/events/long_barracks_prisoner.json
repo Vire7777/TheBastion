@@ -1,0 +1,271 @@
+{
+  "sequence": 41,
+  "id": "long_barracks_prisoner",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.prisoner.cache.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.prisoner.cache.result.all",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.prisoner.cache.result.promise",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.prisoner.cache.result.protected",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.prisoner.cache.result.skimmed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.prisoner.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.prisoner.result.closed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.prisoner.result.resisted",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.prisoner.result.threat_failed",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 8,
+  "localized_changes": 30,
+  "notes": "Neuf clés relues dans les quatre langues, y compris la seconde scène de cache. Les deux acteurs sont choisis parmi des adultes sans filtre de sexe : sister reste le même placeholder, mais le récit parle de la personne proche qui compte sur la personne détenue, sans lui imposer sœur/femme. Aucun service actuellement en cours supposé. Les quatre choix de réserve gardent leurs effets et leurs conditions ; skimmed affiche le gain effectif même s’il est nul. Suppression des émotions imposées au joueur, des garanties sur la prochaine pénurie et des justifications morales. Refus de persuasion déjà naturel conservé. Aucun mécanisme ni montant changé.",
+  "entries": {
+    "long.prisoner.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Pendant votre service à la Caserne, on vous fait entrer dans une cellule d'interrogatoire. {prisoner} sait où se trouve une cache de nourriture volée ; à vous d'obtenir l'endroit. « Je vous dis où, si ma sœur en reçoit une part avant vos gens. » Il s'agit de {sister}, sa sœur, une adulte qui se débrouille comme elle peut. « Alors, vous me le promettez ou pas ? »",
+        "after": "À la Caserne, on vous confie un interrogatoire. {prisoner} garde les mains posées sur la table. « Je sais où est la nourriture. Mais je veux une part pour {sister}, avant que vos gens emportent tout. Quelqu’un de ma famille compte sur moi. » Les mains se serrent l’une contre l’autre. « Alors, vous me le promettez ou pas ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "During your shift at the Barracks, you're shown into an interrogation cell. {prisoner} knows where a stolen-food cache is; your job is to get the location. \"I'll tell you where if my sister gets a share before your people take it.\" The sister is {sister}, an adult getting by however she can. \"So, will you promise me or not?\"",
+        "after": "At the Barracks, you are given an interrogation to handle. {prisoner} keeps both hands on the table. “I know where the food is. But I want a share for {sister}, before your people take it all. Someone in my family is counting on me.” The hands clasp together. “So, will you promise me or not?”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Durante tu servicio en la Caserna, te hacen pasar a una celda de interrogatorio. {prisoner} sabe dónde hay un escondite de comida robada; te toca a ti sacarle el lugar. «Diré dónde si mi hermana recibe una parte antes que los vuestros.» La hermana es {sister}, una adulta que se las arregla como puede. «Entonces, ¿me lo prometes o no?»",
+        "after": "En la Caserna te encargan un interrogatorio. {prisoner} mantiene las manos sobre la mesa. «Sé dónde está la comida. Pero quiero una parte para {sister}, antes de que los vuestros se lo lleven todo. Alguien de mi familia cuenta conmigo.» Las manos se aprietan entre sí. «Entonces, ¿me lo prometes o no?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Szolgálatod alatt a Kaszárnyában bevezetnek egy kihallgatószobába. {prisoner} tudja, hol van egy lopott élelemmel teli rejtekhely; a te dolgod kiszedni belőle a helyet. „Megmondom, ha a testvérem kap belőle, mielőtt maguk elviszik.” A testvére neve {sister}; felnőtt nő, aki boldogul, ahogy tud. „Szóval megígéri, vagy nem?”",
+        "after": "A Kaszárnyában rád bíznak egy kihallgatást. {prisoner} az asztalon tartja a kezét. „Tudom, hol az élelem. De előbb részt kérek belőle valakinek: {sister}. Mielőtt maguk elviszik az egészet. A családomhoz tartozik. Számít rám.” A két kéz összekulcsolódik. „Szóval megígéri, vagy nem?”"
+      }
+    },
+    "long.prisoner.cache.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "La cache est bien plus grosse que prévu : des caisses de rations, des sacs, de quoi nourrir des dizaines de gens pendant des semaines. Personne ne garde autant pour soi. Des habitants remplissent là une réserve secrète, en prévision de la prochaine pénurie. Le vol de {prisoner} a servi à la grossir. {sister} fait partie de ceux qui comptent dessus.",
+        "after": "Il faut se glisser entre les caisses de rations et les sacs pour voir le fond de la cache. De quoi nourrir des dizaines de gens pendant des semaines. Cette réserve, des habitants la remplissent en prévision de la prochaine pénurie ; le vol de {prisoner} est venu s’y ajouter. {sister} compte aussi sur ces sacs."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "The cache is far bigger than expected: crates of rations, sacks, enough to feed dozens of people for weeks. Nobody hoards that much for themselves. Residents have been filling a secret reserve here, against the next shortage. {prisoner}'s theft went into it. {sister} is one of the people counting on it.",
+        "after": "You have to squeeze between ration crates and sacks to see the back of the cache. There is enough to feed dozens of people for weeks. Residents have been filling this reserve against the next shortage; what {prisoner} stole was added to it. {sister} is counting on these sacks too."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "El escondite es mucho mayor de lo esperado: cajas de raciones, sacos, comida para decenas de personas durante semanas. Nadie guarda tanto para sí. Aquí hay vecinos llenando una reserva secreta, por si llega la próxima escasez. El robo de {prisoner} sirvió para engordarla. {sister} es una de las personas que cuentan con ella.",
+        "after": "Tienes que pasar entre las cajas de raciones y los sacos para ver el fondo del escondite. Hay comida para decenas de personas durante semanas. Varios habitantes llevan llenando esta reserva para la próxima escasez; lo que robó {prisoner} vino a sumarse. {sister} también cuenta con estos sacos."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A rejtekhely sokkal nagyobb a vártnál: adagokkal teli ládák, zsákok, annyi, hogy több tucat embert hetekig etetni lehessen belőle. Ennyit senki sem halmoz fel magának. Itt lakók töltenek fel egy titkos tartalékot a következő ínségre. {prisoner} lopása is ide került. {sister} is azok közé tartozik, akik számítanak rá.",
+        "after": "Az adagokkal teli ládák és zsákok között kell átpréselődnöd, hogy a rejtekhely végébe láss. Több tucat embernek hetekre elég élelem. Lakók töltik fel ezt a tartalékot a következő ínségre; {prisoner} zsákmánya is ide került. {sister} is számít ezekre a zsákokra."
+      }
+    },
+    "long.prisoner.cache.result.all": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous remettez toute la réserve à la Caserne. Le stock officiel gonfle d'un coup, et le réseau qui la remplissait est démantelé. Le jour où une vraie pénurie arrivera, ceux qui avaient mis de côté n'auront plus une ration d'avance.",
+        "after": "Vous remettez toute la réserve à la Caserne. Les caisses sont comptées et emportées, puis les sacs. Quand les porteurs repartent, il ne reste que des marques dans la poussière."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You hand the entire reserve over to the Barracks. Official stock swells overnight, and the network that kept it filled is broken up. When a real shortage comes, the people who had put food aside won't have a single ration in hand.",
+        "after": "You hand the entire reserve over to the Barracks. The crates are counted and carried out, then the sacks. When the porters leave, only marks in the dust remain."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Entregas toda la reserva a la Caserna. Las existencias oficiales se hinchan de golpe y la red que la llenaba queda desmantelada. El día que llegue una escasez de verdad, quienes habían ahorrado no tendrán ni una ración guardada.",
+        "after": "Entregas toda la reserva a la Caserna. Cuentan las cajas y se las llevan; después, los sacos. Cuando se marchan quienes cargaban con ellos, solo quedan las marcas en el polvo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Az egész tartalékot átadod a Kaszárnyának. A hivatalos készlet egy csapásra megnő, a hálózatot, amely feltöltötte, felszámolják. Ha egyszer valódi ínség jön, akik félretettek, egyetlen tartalék adagot sem találnak majd.",
+        "after": "Az egész tartalékot átadod a Kaszárnyának. Megszámolják és elviszik a ládákat, aztán a zsákokat. Mire a hordárok elmennek, csak a nyomok maradnak a porban."
+      }
+    },
+    "long.prisoner.cache.result.promise": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Avant qu'on touche au reste de la cache, vous faites remettre une part à {sister}. C'était le marché, même s'il vous gêne maintenant. Dans le rapport, la ligne figure en toutes lettres.",
+        "after": "Avant qu’on touche au reste de la cache, vous faites remettre une part à {sister}. Les sacs sont mis à l’écart pour cette livraison. Dans le rapport, vous inscrivez la part remise, en toutes lettres."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Before anyone touches the rest of the cache, you have a share delivered to {sister}. That was the deal, even if it's awkward now. In the report, the line is there in black and white.",
+        "after": "Before anyone touches the rest of the cache, you have a share delivered to {sister}. The sacks for that delivery are set apart. You record the share handed over in full in your report."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Antes de que nadie toque el resto del escondite, haces llegar una parte a {sister}. Ese era el trato, aunque ahora te incomode. En el informe, la línea aparece negro sobre blanco.",
+        "after": "Antes de que nadie toque el resto del escondite, haces llegar una parte a {sister}. Separan los sacos destinados a esa entrega. En el informe dejas por escrito qué parte se ha entregado."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Mielőtt bárki hozzányúlna a rejtekhely többi részéhez, gondoskodsz róla, hogy {sister} megkapja a részét. Ez volt az alku, még ha most kényelmetlen is. A jelentésben feketén-fehéren ott a sor.",
+        "after": "Mielőtt bárki hozzányúlna a többihez, gondoskodsz róla, hogy {sister} megkapja a részét. A szállításhoz különrakják a zsákokat. A jelentésben pontosan feltünteted az átadott részt."
+      }
+    },
+    "long.prisoner.cache.result.protected": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous déclarez une trouvaille plus petite et laissez l'essentiel de la réserve en place. Les stocks officiels restent plus maigres qu'ils ne devraient, mais un groupe d'habitants garde de quoi tenir à la prochaine pénurie. Votre rapport parle de quelques sacs ; pour l'instant, personne ne vient vérifier.",
+        "after": "Vous déclarez une trouvaille plus petite. Quelques sacs partent vers les stocks officiels ; l’essentiel reste derrière les caisses du fond. Dans le rapport, vous vous en tenez aux sacs emportés."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You declare a smaller find and leave most of the reserve where it is. Official stores stay leaner than they should be, but a group of residents keeps enough to get through the next shortage. Your report mentions a few sacks; for now, nobody comes to check.",
+        "after": "You declare a smaller find. A few sacks go to the official stores; most of the reserve stays behind the crates at the back. Your report lists only what was taken out."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Declaras un hallazgo menor y dejas la mayor parte de la reserva donde está. Las existencias oficiales siguen más flacas de lo que deberían, pero un grupo de vecinos conserva con qué aguantar la próxima escasez. Tu informe habla de unos cuantos sacos; de momento, nadie viene a comprobarlo.",
+        "after": "Declaras un hallazgo menor. Unos cuantos sacos van a los almacenes oficiales; la mayor parte de la reserva queda detrás de las cajas del fondo. Tu informe solo recoge lo que se ha retirado."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Kisebb leletet jelentesz, és a tartalék nagy részét a helyén hagyod. A hivatalos raktárak soványabbak maradnak a kelleténél, de egy lakócsoportnak lesz miből kihúznia a következő ínséget. A jelentésed néhány zsákról szól; egyelőre senki sem jön ellenőrizni.",
+        "after": "Kisebb leletet jelentesz. Néhány zsák a hivatalos raktárakba kerül; a tartalék nagy része a hátsó ládák mögött marad. A jelentésbe csak az elszállított zsákokat írod be."
+      }
+    },
+    "long.prisoner.cache.result.skimmed": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous mettez {amount} ration(s) de côté avant de rédiger le rapport. La nourriture avait déjà été volée une fois, la réserve était déjà illégale ; votre sac n'est qu'un maillon de plus. Le rapport, lui, sera impeccable.",
+        "after": "Vous ouvrez votre sac avant de rédiger le rapport. Votre prélèvement : {amount} ration(s). Vous refermez le sac et reprenez le compte des caisses."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You set aside {amount} ration unit(s) before writing the report. The food had already been stolen once, the reserve was already illegal; your bag is just one more link. The report, for its part, will be spotless.",
+        "after": "You open your bag before writing the report. Rations taken: {amount}. You close the bag and return to counting the crates."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Apartas {amount} unidad(es) de ración antes de redactar el informe. La comida ya había sido robada una vez, la reserva ya era ilegal; tu bolsa solo es otro eslabón. El informe, eso sí, será impecable.",
+        "after": "Abres tu bolsa antes de redactar el informe. Raciones que te llevas: {amount}. Cierras la bolsa y vuelves a contar las cajas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A jelentés megírása előtt félreteszel {amount} adagnyi élelmet. Az ételt egyszer már ellopták, a tartalék eleve illegális volt; a te zsákod csak még egy láncszem. A jelentés viszont makulátlan lesz.",
+        "after": "A jelentés megírása előtt kinyitod a zsákodat. A kivett élelem: {amount} adag. Bezárod a zsákot, és folytatod a ládák számolását."
+      }
+    },
+    "long.prisoner.result.closed": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous arrêtez l'interrogatoire. La nourriture volée reste quelque part dans le Bastion, hors du contrôle officiel et hors du vôtre.",
+        "after": "Vous mettez fin à l’interrogatoire. La porte se referme sans qu’on vous ait donné d’adresse. Vous repartez avec vos questions."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You end the questioning. The stolen food remains somewhere in the Bastion, outside official control and outside yours.",
+        "after": "You end the questioning. The door closes without anyone giving you an address. You leave with your questions unanswered."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Terminas el interrogatorio. La comida robada sigue en algún lugar del Bastión, fuera del control oficial y fuera del tuyo.",
+        "after": "Das por terminado el interrogatorio. La puerta se cierra sin que te hayan dado una dirección. Te marchas con tus preguntas sin respuesta."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Lezárod a kihallgatást. Az ellopott élelem valahol a Bástyában marad, a hivatalos ellenőrzésen és a te hatalmadon kívül.",
+        "after": "Lezárod a kihallgatást. Az ajtó becsukódik, de címet nem kaptál. A kérdéseid megválaszolatlanul maradnak."
+      }
+    },
+    "long.prisoner.result.threat_failed": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{prisoner} ne baisse pas les yeux. « Faites donc. Vous ne serez pas les seuls à m'en vouloir. » La menace ne vous rapporte aucun emplacement.",
+        "after": "{prisoner} ne baisse pas les yeux. « Faites donc. D’autres m’en veulent déjà. » La menace ne vous rapporte aucun emplacement."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{prisoner} doesn't look away. \"Go on, then. You won't be the only ones with a grudge.\" The threat gets you no location.",
+        "after": "{prisoner} doesn't look away. \"Go on, then. You won't be the only ones with a grudge.\" The threat gets you no location."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{prisoner} no baja la mirada. «Adelante. No seréis los únicos que me la tengan jurada.» La amenaza no te da ningún escondite.",
+        "after": "{prisoner} no baja la mirada. «Adelante. Ya hay quien me la tiene jurada.» La amenaza no te da ningún escondite."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "{prisoner} nem süti le a szemét. „Hát rajta. Nem maguk lesznek az egyetlenek, akik haragszanak rám.” A fenyegetéssel nem jutsz közelebb a rejtekhelyhez.",
+        "after": "{prisoner} nem süti le a szemét. „Hát rajta. Nem maguk lesznek az egyetlenek, akik haragszanak rám.” A fenyegetéssel nem jutsz közelebb a rejtekhelyhez."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "Précision demandée par la racine : conserver le lien familial qui motive la scène, avec une formulation sans sexe imposé. Le casting technique ne vérifie pas la parenté (deux adultes sans filtre de sexe) ; le lien reste une donnée du dialogue déjà présente dans la scène originale. Seules les quatre phrases de parenté changent ; aucun nouveau macro ni mécanisme.",
+      "entries": {
+        "long.prisoner.lead": {
+          "fr": {
+            "file": "src/javascript/40-world/39-long-story-arcs.js",
+            "before": "À la Caserne, on vous confie un interrogatoire. {prisoner} garde les mains posées sur la table. « Je sais où est la nourriture. Mais je veux une part pour {sister}, avant que vos gens emportent tout. Il y a quelqu’un qui compte sur moi. » Les mains se serrent l’une contre l’autre. « Alors, vous me le promettez ou pas ? »",
+            "after": "À la Caserne, on vous confie un interrogatoire. {prisoner} garde les mains posées sur la table. « Je sais où est la nourriture. Mais je veux une part pour {sister}, avant que vos gens emportent tout. Quelqu’un de ma famille compte sur moi. » Les mains se serrent l’une contre l’autre. « Alors, vous me le promettez ou pas ? »"
+          },
+          "en": {
+            "file": "src/javascript/40-world/39-long-story-arcs.js",
+            "before": "At the Barracks, you are given an interrogation to handle. {prisoner} keeps both hands on the table. “I know where the food is. But I want a share for {sister}, before your people take it all. Someone is counting on me.” The hands clasp together. “So, will you promise me or not?”",
+            "after": "At the Barracks, you are given an interrogation to handle. {prisoner} keeps both hands on the table. “I know where the food is. But I want a share for {sister}, before your people take it all. Someone in my family is counting on me.” The hands clasp together. “So, will you promise me or not?”"
+          },
+          "es": {
+            "file": "src/javascript/40-world/39-long-story-arcs.js",
+            "before": "En la Caserna te encargan un interrogatorio. {prisoner} mantiene las manos sobre la mesa. «Sé dónde está la comida. Pero quiero una parte para {sister}, antes de que los vuestros se lo lleven todo. Hay alguien que cuenta conmigo.» Las manos se aprietan entre sí. «Entonces, ¿me lo prometes o no?»",
+            "after": "En la Caserna te encargan un interrogatorio. {prisoner} mantiene las manos sobre la mesa. «Sé dónde está la comida. Pero quiero una parte para {sister}, antes de que los vuestros se lo lleven todo. Alguien de mi familia cuenta conmigo.» Las manos se aprietan entre sí. «Entonces, ¿me lo prometes o no?»"
+          },
+          "hu": {
+            "file": "src/javascript/40-world/39-long-story-arcs.js",
+            "before": "A Kaszárnyában rád bíznak egy kihallgatást. {prisoner} az asztalon tartja a kezét. „Tudom, hol az élelem. De előbb részt kérek belőle valakinek: {sister}. Mielőtt maguk elviszik az egészet. Számít rám.” A két kéz összekulcsolódik. „Szóval megígéri, vagy nem?”",
+            "after": "A Kaszárnyában rád bíznak egy kihallgatást. {prisoner} az asztalon tartja a kezét. „Tudom, hol az élelem. De előbb részt kérek belőle valakinek: {sister}. Mielőtt maguk elviszik az egészet. A családomhoz tartozik. Számít rám.” A két kéz összekulcsolódik. „Szóval megígéri, vagy nem?”"
+          }
+        }
+      }
+    }
+  ]
+}

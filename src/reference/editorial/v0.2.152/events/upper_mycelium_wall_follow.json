@@ -1,0 +1,185 @@
+{
+  "sequence": 74,
+  "id": "upper_mycelium_wall_follow",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "upper.story.wall.follow.result.breach",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.follow.result.contained",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.follow.result.evacuated",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.follow.result.gone",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.follow.result.hiddenBreach",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.follow.warned",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.wall.follow.worse",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 20,
+  "notes": "Sept clés relues dans les quatre langues. worse, compatible avec paidSilence comme failedRepair, et gone conservés. warned rappelle seulement l’alerte réelle aux voisins. Les quatre suites restent distinctes : évacuation avec logements vidés et chantier, confinement réussi avec maintien des habitants, échec nécessitant du renfort/matériel, dissimulation qui ne contient pas la pousse. Jugements collectifs et contrefactuels remplacés par gestes, appels et réactions ponctuelles ; aucune unanimité garantie. Aucun décès, destruction totale du quartier, relogement décidé, paiement, blessure ou gain ajouté. Influences temporaires et clôture de fil inchangées.",
+  "entries": {
+    "upper.story.wall.follow.result.breach": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le confinement échoue. Les ouvriers ouvrent une section plus large et découvrent de la pousse au-delà de la tache visible. Ce qui aurait pu rester une réparation privée devient une urgence coûteuse pour tout le quartier.",
+        "after": "Le confinement ne tient pas. Les ouvriers ouvrent une section plus large du mur et trouvent des filaments au-delà de la tache. On appelle du renfort et on réclame davantage de matériaux. Dans le couloir, les voix montent."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The containment fails. Workers tear open a larger section and find growth beyond the visible stain. What could have been a private repair has become an expensive district emergency.",
+        "after": "The containment does not hold. Workers open up more of the wall and find filaments beyond the stain. Calls go up for extra hands and more materials. Voices rise in the corridor."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "La contención falla. Los trabajadores abren una sección mayor y encuentran crecimiento más allá de la mancha visible. Lo que pudo ser una reparación privada se convierte en una emergencia costosa para el distrito.",
+        "after": "La contención no aguanta. Los trabajadores abren una sección mayor del muro y encuentran filamentos más allá de la mancha. Piden refuerzos y más materiales. Las voces se alzan en el pasillo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Az elszigetelés kudarcot vall. A munkások nagyobb szakaszt bontanak fel, és a látható folton túl is növedéket találnak. Ami magánjavítás lehetett volna, drága negyedbeli vészhelyzetté válik.",
+        "after": "Az elszigetelés nem állítja meg a micéliumot. A munkások nagyobb szakaszt bontanak fel a falból, és a folton túl is szálakat találnak. Segítséget és még több anyagot kérnek. Egyre hangosabb a folyosó."
+      }
+    },
+    "upper.story.wall.follow.result.contained": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous isolez la matière atteinte avant qu'elle ne gagne la structure profonde. Le couloir reste habité et même ceux qui critiquaient votre intervention doivent reconnaître qu'elle a fonctionné.",
+        "after": "Vous isolez la matière atteinte avant qu’elle ne gagne la structure profonde. Les voisins peuvent rester dans leurs pièces. Au passage, quelqu’un vous arrête juste le temps de vous dire merci."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You isolate the affected material before it reaches the deeper structure. The corridor remains inhabited, and even people who disliked your involvement admit the solution worked.",
+        "after": "You isolate the affected material before it reaches the deeper structure. The neighbours can stay in their rooms. As you pass, someone stops you just long enough to say thank you."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Aíslas el material afectado antes de que alcance la estructura profunda. El pasillo sigue habitado y hasta quienes criticaban tu intervención reconocen que funcionó.",
+        "after": "Aíslas el material afectado antes de que alcance la estructura profunda. Los vecinos pueden quedarse en sus habitaciones. Al pasar, alguien te detiene solo para darte las gracias."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Elszigeteled az érintett anyagot, mielőtt elérné a mélyebb szerkezetet. A folyosó lakható marad, és még azok is elismerik a megoldást, akik ellenezték a beavatkozásodat.",
+        "after": "Elszigeteled a fertőzött anyagot, mielőtt elérné a mélyebb szerkezetet. A szomszédok a szobáikban maradhatnak. Ahogy elhaladsz, valaki megállít egy pillanatra, hogy megköszönje."
+      }
+    },
+    "upper.story.wall.follow.result.evacuated": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Les pièces sont vidées et une partie du mur est ouverte sous surveillance. Le quartier perd des logements et des matériaux, mais la contamination n'est plus dissimulée.",
+        "after": "Les pièces se vident. Des sacs et des paquets passent dans le couloir pendant que les ouvriers ouvrent une partie du mur sous surveillance. « On va où, maintenant ? » La question revient d’une porte à l’autre."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The rooms are emptied and part of the wall is opened under supervision. The district loses housing and materials, but the contamination is no longer concealed.",
+        "after": "The rooms are emptied. Bags and bundles pass through the corridor while workers open part of the wall under supervision. \"Where do we go now?\" The question travels from one doorway to the next."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Las habitaciones son vaciadas y parte del muro se abre bajo supervisión. El distrito pierde vivienda y materiales, pero la contaminación ya no está escondida.",
+        "after": "Las habitaciones se vacían. Bolsas y bultos pasan por el pasillo mientras los trabajadores abren parte del muro bajo supervisión. «¿Y ahora adónde vamos?» La pregunta se repite de una puerta a otra."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A szobákat kiürítik, a fal egy részét felügyelet mellett felnyitják. A negyed lakóteret és anyagokat veszít, de a fertőzést többé nem rejtik el.",
+        "after": "Kiürítik a szobákat. Zsákokat és batyukat cipelnek végig a folyosón, miközben a munkások felügyelet mellett felbontják a fal egy részét. „Most hová menjünk?” Ajtóról ajtóra ugyanaz a kérdés hallatszik."
+      }
+    },
+    "upper.story.wall.follow.result.hiddenBreach": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "L'armoire et la tapisserie dissimulent les dégâts un peu plus longtemps. Lorsque la brèche devient enfin impossible à cacher, tout le monde se souvient que quelqu'un savait déjà.",
+        "after": "L’armoire et la tapisserie cachent les dégâts encore un temps. Puis les filaments apparaissent autour du tissu. Dans le couloir, on vous arrête : « Depuis quand vous savez ? »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The cabinet and tapestry hide the damage for a little longer. When the breach finally becomes impossible to conceal, everyone remembers that someone knew beforehand.",
+        "after": "The wardrobe and tapestry hide the damage for a while longer. Then filaments begin to show around the cloth. Someone stops you in the corridor. \"How long have you known?\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El armario y el tapiz esconden el daño un poco más. Cuando la brecha finalmente ya no puede ocultarse, todos recuerdan que alguien lo sabía de antemano.",
+        "after": "El armario y el tapiz ocultan el daño durante un tiempo más. Luego los filamentos aparecen por los bordes de la tela. Te detienen en el pasillo: «¿Desde cuándo lo sabes?»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A szekrény és a kárpit még egy ideig eltakarja a kárt. Amikor a bajt végül már lehetetlen rejtegetni, mindenki emlékszik rá, hogy valaki korábban tudott róla.",
+        "after": "A szekrény és a kárpit még egy ideig eltakarja a kárt. Aztán a szövet széleinél is megjelennek a micéliumszálak. A folyosón megállítanak. „Mióta tudsz erről?”"
+      }
+    },
+    "upper.story.wall.follow.warned": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Les voisins que vous aviez prévenus viennent vous chercher. La tache s'est étendue malgré leurs efforts pour garder le mur sec, et ils veulent que la personne qui l'a remarquée la première décide de la suite.",
+        "after": "Les voisins que vous aviez prévenus viennent vous chercher. « On essaie de garder le mur au sec, mais ça continue. Venez voir. » La tache a encore grandi. On attend votre avis."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The neighbours who were warned come looking for you. The stain has spread despite their attempts to keep it dry, and they want the person who first noticed it to decide what happens next.",
+        "after": "The neighbours you warned come looking for you. \"We’re trying to keep the wall dry, but it keeps spreading. Come and look.\" The stain has grown again. They wait to hear what you think."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Los vecinos a los que avisaste vienen a buscarte. La mancha se ha extendido pese a sus esfuerzos por mantenerla seca, y quieren que quien la detectó primero decida qué hacer.",
+        "after": "Los vecinos a los que avisaste vienen a buscarte. «Intentamos mantener seca la pared, pero sigue extendiéndose. Ven a verlo.» La mancha ha vuelto a crecer. Esperan a que digas qué te parece."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A figyelmeztetett szomszédok megkeresnek. A folt a szárazon tartás ellenére terjedt, és azt akarják, hogy az döntsön a folytatásról, aki először észrevette.",
+        "after": "A szomszédok, akiket figyelmeztettél, megkeresnek. „Próbáljuk szárazon tartani a falat, de csak terjed. Gyere, nézd meg.” A folt megint nagyobb lett. Arra várnak, mit javasolsz."
+      }
+    }
+  }
+}

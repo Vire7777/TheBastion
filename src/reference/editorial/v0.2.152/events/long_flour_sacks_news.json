@@ -1,0 +1,152 @@
+{
+  "sequence": 48,
+  "id": "long_flour_sacks_news",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.flour.news.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.news.result.covered",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.news.result.reported",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.news.result.stopped",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.flour.news.result.took_cut",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 20,
+  "notes": "Cinq clés relues dans les quatre langues. Explication du financement gardée dans la voix du responsable : familles, ventes, transport, pots-de-vin et prochaine sortie. Couverture et arrêt se montrent dans le travail ; dénonciation retire cette filière sans prétendre que les familles n’ont plus aucune ressource. Took_cut verse les six jetons prévus, sans qualifier de première part un gain précédé éventuellement de quatre jetons et sans revenu récurrent inventé. Aucun sexe, montant, durée, paramètre ou calcul modifié.",
+  "entries": {
+    "long.flour.news.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Les stocks baissent et les plaintes montent aux Entrepôts. Vous découvrez ce que {name} n'avait pas expliqué : une partie des sacs nourrit les familles, l'autre se vend. Cet argent paie le transport, les pots-de-vin et la prochaine sortie. Sans les ventes, le réseau ne tient pas. Avec elles, le vol continue.",
+        "after": "Les stocks baissent et les plaintes montent aux Entrepôts. {name} finit par détailler les comptes : « Les familles reçoivent leur part. Le reste, on le vend. Le transport, les pots-de-vin… tu crois que ça se paie comment ? Et il faut financer la prochaine sortie. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Stocks fall and complaints rise at the Warehouses. You learn what {name} left out: some sacks feed the families; others are sold. The money pays for transport, bribes and the next shipment. Without the sales the network fails. With them, the theft continues.",
+        "after": "Stocks fall and complaints rise at the Warehouses. {name} finally spells out the accounts. “The families get their share. We sell the rest. Transport, bribes… how do you think we pay for those? And we have to fund the next shipment.”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Bajan las existencias y aumentan las quejas en los Almacenes. Descubres lo que {name} omitió: unos sacos alimentan a las familias; otros se venden. El dinero paga transportes, sobornos y la siguiente salida. Sin ventas, la red no aguanta. Con ellas, los robos continúan.",
+        "after": "Bajan las existencias y aumentan las quejas en los Almacenes. {name} acaba explicando las cuentas: «Las familias reciben su parte. El resto lo vendemos. El transporte, los sobornos… ¿cómo crees que se pagan? Y hay que financiar la siguiente salida.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Fogynak a készletek, sokasodnak a panaszok. Kiderül, amit {name} nem mondott el: egyes zsákok a családokhoz kerülnek, másokat eladnak. Ebből fizetik a szállítást, a kenőpénzt, a következő fordulót. Eladás nélkül nincs hálózat. Eladással viszont folytatódik a lopás.",
+        "after": "Fogynak a készletek, sokasodnak a panaszok a Raktáraknál. {name} végül elmagyarázza a számadást. „A családok megkapják a részüket. A többit eladjuk. Szállítás, kenőpénz… szerinted miből fizetjük? És a következő fordulóra is kell pénz.”"
+      }
+    },
+    "long.flour.news.result.covered": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous continuez à couvrir l'opération. Des familles rayées des listes mangent encore, et les stocks des Entrepôts continuent de fuir vers un réseau que personne n'a élu ni contrôlé. {name} vous adresse désormais un petit signe de tête quand vous vous croisez, comme entre collègues.",
+        "after": "Vous continuez à couvrir l’opération. Une part pour les familles, une pour la vente : les sacs continuent de sortir. {name} vous adresse un petit signe de tête avant de reprendre le travail."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You keep covering for the operation. Families struck off the lists are still eating, and Warehouse stock keeps leaking into a network nobody elected and nobody audits. {name} now gives you a small nod when you pass, like one colleague to another.",
+        "after": "You keep covering for the operation. Some for the families, some for sale: the sacks keep going out. {name} gives you a small nod before getting back to work."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Sigues encubriendo la operación. Familias tachadas de las listas siguen comiendo, y las existencias de los Almacenes siguen filtrándose hacia una red que nadie eligió ni controla. Ahora, cuando te cruzas con {name}, te ganas un leve gesto con la cabeza, como entre colegas.",
+        "after": "Sigues encubriendo la operación. Una parte para las familias y otra para vender: los sacos siguen saliendo. {name} te dedica un leve gesto con la cabeza antes de volver al trabajo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Továbbra is fedezed a műveletet. A listáról törölt családok még mindig esznek, a raktári készlet pedig tovább szivárog egy hálózatba, amelyet senki sem választott és senki sem ellenőriz. Ha mostanában összefutsz vele, {name} biccent egyet, mint egyik kolléga a másiknak.",
+        "after": "Továbbra is fedezed a műveletet. Egy rész a családoknak, egy rész eladásra: a zsákok továbbra is kijutnak. {name} biccent feléd, aztán folytatja a munkát."
+      }
+    },
+    "long.flour.news.result.reported": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous dénoncez le réseau. Les Entrepôts colmatent la fuite et reprennent leurs registres en main. Mais l'enquête remonte aussi jusqu'aux familles, dont les noms finissent dans un dossier. Elles étaient déjà rayées des rations ; maintenant, elles n'ont plus rien du tout.",
+        "after": "Vous dénoncez le réseau. Les sorties sont contrôlées et les registres repris ligne par ligne. Les noms des familles apparaissent aussi dans le dossier. Les livraisons clandestines dont elles dépendaient s’arrêtent."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You expose the network. The Warehouses plug the leak and take their books back in hand. But the investigation also reaches the families, whose names end up in a file. They were already off the ration list; now they have nothing at all.",
+        "after": "You expose the network. Outgoing loads are checked and the registers examined line by line. The families’ names appear in the file too. The clandestine deliveries they relied on stop."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Denuncias la red. Los Almacenes tapan la fuga y retoman el control de sus registros. Pero la investigación llega también a las familias, cuyos nombres acaban en un expediente. Ya estaban excluidas de las raciones; ahora no tienen nada de nada.",
+        "after": "Denuncias la red. Controlan las salidas y revisan los registros línea por línea. Los nombres de las familias también aparecen en el expediente. Se interrumpen las entregas clandestinas de las que dependían."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Leleplezed a hálózatot. A Raktárak betömik a rést, és újra kézbe veszik a nyilvántartást. A vizsgálat azonban a családokig is elér, a nevük egy aktába kerül. Eddig is lekerültek az adaglistáról; most már semmijük sincs.",
+        "after": "Leleplezed a hálózatot. Ellenőrzik a kimenő rakományokat, sorról sorra átnézik a nyilvántartásokat. A családok neve is bekerül az aktába. Megszűnnek a titkos szállítmányok, amelyekre számítottak."
+      }
+    },
+    "long.flour.news.result.stopped": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "« C'était les derniers. » Vous le dites clairement à {name}. Le détournement ralentit et les comptes se stabilisent. Les familles qui attendaient la prochaine livraison devront se débrouiller autrement.",
+        "after": "« C’étaient les derniers. » Vous le dites clairement à {name}. Le registre se referme. Les sacs préparés pour la prochaine sortie sont remis avec le stock ordinaire."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "\"Those were the last ones.\" You make it clear to {name}. The diversion slows and the accounts settle. The families waiting for the next delivery will have to find another way.",
+        "after": "“Those were the last ones.” You make it clear to {name}. The register closes. The sacks prepared for the next shipment are put back with the ordinary stock."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "«Eran los últimos.» Se lo dejas claro a {name}. Se frena el desvío y se estabilizan las cuentas. Las familias que esperaban la siguiente entrega tendrán que buscar otra solución.",
+        "after": "«Eran los últimos.» Se lo dejas claro a {name}. El registro se cierra. Los sacos preparados para la siguiente salida vuelven a colocarse con las existencias normales."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "„Ezek voltak az utolsók.” Világosan közlöd: {name} nem számíthat több zsákra. Lassul a sikkasztás, rendeződik a készlet. A következő szállítmányt váró családoknak más megoldás kell.",
+        "after": "„Ezek voltak az utolsók.” Világosan közlöd: {name} nem számíthat több zsákra. Becsukódik a nyilvántartás. A következő szállítmányhoz előkészített zsákokat visszateszik a rendes készlethez."
+      }
+    },
+    "long.flour.news.result.took_cut": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous arrêtez de faire semblant que tout ça ne sert qu'à nourrir des familles, et vous prenez {amount} jetons : votre première part. {name} accepte sans discuter, comme si on attendait que vous le demandiez. Désormais, chaque sac qui disparaît vous rapporte aussi.",
+        "after": "Les {amount} jetons tombent sur un couvercle de caisse. {name} les pousse vers vous. « Voilà ta part. » Vous les rangez pendant que le comptage des sacs reprend."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You stop pretending this is only about feeding families and take {amount} tokens: your first cut. {name} agrees without arguing, as if your asking had been expected all along. From now on, every sack that goes missing pays you too.",
+        "after": "The {amount} tokens land on a crate lid. {name} pushes them toward you. “There’s your share.” You put them away as the counting of sacks resumes."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Dejas de fingir que todo esto solo sirve para alimentar familias y te quedas {amount} fichas: tu primera parte. {name} acepta sin discutir, como si ya contaran con que lo pedirías. A partir de ahora, cada saco que desaparece también te deja algo a ti.",
+        "after": "Las {amount} fichas caen sobre la tapa de una caja. {name} las empuja hacia ti. «Ahí tienes tu parte.» Las guardas mientras se reanuda el recuento de sacos."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Nem teszel tovább úgy, mintha csak családok etetéséről volna szó, és elteszel {amount} zsetont: az első részedet. {name} vita nélkül beleegyezik, mintha csak erre vártak volna. Mostantól minden eltűnő zsákból neked is jut.",
+        "after": "{amount} zseton koppan egy láda fedelén. {name} feléd tolja őket. „Itt a részed.” Elteszed, miközben újra számolni kezdik a zsákokat."
+      }
+    }
+  }
+}

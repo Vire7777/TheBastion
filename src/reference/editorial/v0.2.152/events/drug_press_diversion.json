@@ -1,0 +1,92 @@
+{
+  "sequence": 31,
+  "id": "drug_press_diversion",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.event.drug_press_diversion.result.ask",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_press_diversion.result.ignore",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_press_diversion.result.warn",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_press_diversion.scene",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 2,
+  "localized_changes": 8,
+  "notes": "Quatre clés relues dans les quatre langues. Scène et demande discrète conservées. Ignore reste à la presse et au décompte visible, sans prétendre que la dose entre de l’extérieur dans le Bastion. Warn tient compte de la fiole déjà cachée dans la scène : la main quitte la poche au lieu de cacher une seconde fois la même fiole. Confiance locale et découverte du réseau inchangées ; aucune dose, rémunération ou sanction ajoutée.",
+  "entries": {
+    "drugs.event.drug_press_diversion.result.ignore": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "La presse continue de gémir. Une ligne du registre reste propre tandis qu'une dose de plus entre dans le Bastion par une autre voie.",
+        "after": "La presse reprend sa course dans un grincement. Personne ne mentionne la petite fiole, et le nombre inscrit au mur reste le même."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "The press keeps groaning. A line in a ledger stays clean while one more dose enters the Bastion by another route.",
+        "after": "The press moves again with a groan. Nobody mentions the little flask, and the number on the wall stays the same."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "La prensa sigue gimiendo. Una línea del registro permanece limpia mientras otra dosis entra en el Bastión por una ruta diferente.",
+        "after": "La prensa vuelve a moverse con un chirrido. Nadie menciona el frasquito, y la cifra escrita en la pared sigue igual."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "A prés tovább nyög. A nyilvántartás egyik sora tiszta marad, miközben egy újabb adag más úton jut be a Bástyába.",
+        "after": "A prés nyikorogva újra megmozdul. Senki sem említi a kis üveget, és a falra írt szám sem változik."
+      }
+    },
+    "drugs.event.drug_press_diversion.result.warn": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Un mot, à peine : « Attention. » La fiole disparaît une seconde avant qu'un autre ouvrier ne tourne au coin. {name} ne dit rien, mais le regard que vous recevez vaut une poignée de main.",
+        "after": "Un mot, à peine : « Attention. » {name} retire la main de sa poche juste avant qu’un autre ouvrier ne tourne au coin. Le regard que vous recevez vaut une poignée de main."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "One word, barely: “Careful.” The flask vanishes a second before another worker rounds the corner. {name} says nothing, but the look you get is as good as a handshake.",
+        "after": "One word, barely: \"Careful.\" {name} pulls a hand out of their pocket just before another worker rounds the corner. The look you get is as good as a handshake."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Una palabra, apenas: «Cuidado.» El frasco desaparece un segundo antes de que otro trabajador doble la esquina. {name} no dice nada, pero la mirada que recibes vale tanto como un apretón de manos.",
+        "after": "Una palabra, apenas: «Cuidado.» {name} saca la mano del bolsillo justo antes de que otro trabajador doble la esquina. La mirada que recibes vale tanto como un apretón de manos."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Egyetlen szó, alig hallhatóan: „Vigyázz.” Az üveg egy pillanattal azelőtt tűnik el, hogy egy másik munkás befordulna a sarkon. {name} nem szól, de a pillantása felér egy kézfogással.",
+        "after": "Egyetlen szó, alig hallhatóan: „Vigyázz.” {name} kihúzza a kezét a zsebéből, épp mielőtt egy másik munkás befordulna a sarkon. A pillantás, amit kapsz, felér egy kézfogással."
+      }
+    }
+  }
+}

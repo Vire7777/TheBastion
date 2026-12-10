@@ -1,0 +1,198 @@
+{
+  "sequence": 45,
+  "id": "long_dying_wants_out",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "long.dying.lead",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.result.caught",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.result.family",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.result.legal",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.result.legal_refused",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.result.paid",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.result.payment_refused",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.result.refused",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    },
+    {
+      "key": "long.dying.result.smuggled",
+      "files": [
+        "javascript/40-world/39-long-story-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 6,
+  "localized_changes": 24,
+  "notes": "Neuf clés relues dans les quatre langues. Demande et refus gardent leur voix ; départ légal possible malgré le refus initial exprimé par la personne malade. Caught ne crée plus de surveillance permanente. Family prévient le proche sans inventer mois d’absence, disputes anciennes ou lendemain. Legal ne fixe plus l’heure. Paid montre le départ réellement enregistré, sans supposer l’origine de l’argent ; amount vaut toujours six. Smuggled conserve le départ sans juger quel côté est bon/sûr et évite le marqueur HU személyt après un nom. Aucun gain, effet ou durée modifié.",
+  "entries": {
+    "long.dying.lead": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Une main sans force vous retient par la manche. {patient}, adulte et gravement malade, parle bas pour économiser son souffle : « Aide-moi à sortir du Bastion. Je sais ce qu'il y a dehors. On me le répète assez. » Une pause. « Je veux pas guérir. Je veux pas finir ici. » L'Infirmerie n'autorisera pas ce départ.",
+        "after": "Une main sans force vous retient par la manche. La maladie a épuisé {patient}, qui parle bas pour économiser son souffle. « Aide-moi à sortir du Bastion. Je sais ce qu’il y a dehors. On me le répète assez. » Il faut une pause avant la suite. « Je veux pas guérir. Je veux pas finir ici. À l’Infirmerie, ils veulent pas me laisser partir. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A hand with no strength left catches your sleeve. {patient}, a seriously ill adult, keeps their voice low to save breath. \"Help me get out of the Bastion. I know what's out there. People keep telling me.\" A pause. \"I'm not asking to get better. I don't want to end here.\" The Infirmary won't authorise the departure.",
+        "after": "A hand with no strength left catches your sleeve. Illness has worn {patient} down; they speak quietly to save breath. “Help me get out of the Bastion. I know what’s out there. People keep telling me.” There is a pause before the rest. “I’m not asking to get better. I don’t want to end here. The Infirmary won’t let me leave.”"
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Una mano sin fuerzas te retiene por la manga. {patient}, una persona adulta gravemente enferma, habla bajo para ahorrar aliento: «Ayúdame a salir del Bastión. Sé lo que hay fuera. Me lo repiten bastante.» Una pausa. «No pido curarme. No quiero terminar aquí.» La Enfermería no autorizará la salida.",
+        "after": "Una mano sin fuerzas te retiene por la manga. La enfermedad ha agotado a {patient}, que habla bajo para ahorrar aliento. «Ayúdame a salir del Bastión. Sé lo que hay fuera. Me lo repiten bastante.» Hace falta una pausa antes de continuar. «No pido curarme. No quiero terminar aquí. En la Enfermería no quieren dejarme salir.»"
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Egy erőtlen kéz megfogja a ruhaujjadat. {patient}, egy súlyos beteg felnőtt, halkan beszél, hogy kímélje a lélegzetét. „Segíts kijutni a Bástyából. Tudom, mi van odakint. Eleget mondják.” Szünet. „Nem meggyógyulni akarok. Nem itt akarom befejezni.” A Gyengélkedő nem engedélyezi az indulást.",
+        "after": "Egy erőtlen kéz megfogja a ruhaujjadat. {patient} alig bírja a betegséget, halkan beszél, hogy jusson levegő. „Segíts kijutni a Bástyából. Tudom, mi van odakint. Eleget mondják.” Szünetet tart, mielőtt folytatná. „Nem meggyógyulni akarok. Nem itt akarom befejezni. A Gyengélkedőről nem akarnak elengedni.”"
+      }
+    },
+    "long.dying.result.caught": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Tout s'arrête à la Porte. {patient} repart vers l'Infirmerie entre deux gardes, et votre nom finit sur un rapport pour tentative de sortie non autorisée. Le souhait n'a pas changé. Mais désormais, quelqu'un surveille la porte de sa salle.",
+        "after": "Tout s’arrête à la Porte. {patient} repart vers l’Infirmerie entre deux gardes. Au guichet, on vous demande votre nom, puis on le note à côté des mots « tentative de sortie non autorisée »."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "It all ends at the Gate. {patient} is walked back to the Infirmary between two guards, and your name ends up on a report for an unauthorised departure attempt. The wish hasn't changed. But now someone watches the door of their ward.",
+        "after": "It all stops at the Gate. {patient} is escorted back to the Infirmary between two guards. At the desk, they ask your name and write it beside the words “attempted unauthorised departure”."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Todo se acaba en la Puerta. {patient} vuelve a la Enfermería entre dos guardias, y tu nombre acaba en un informe por intento de salida no autorizada. El deseo no ha cambiado. Pero ahora alguien vigila la puerta de su sala.",
+        "after": "Todo se detiene en la Puerta. {patient} vuelve a la Enfermería entre dos guardias. En la ventanilla te piden el nombre y lo escriben junto a las palabras «intento de salida no autorizada»."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A Kapunál vége az egésznek. {patient} két őr között megy vissza a Gyengélkedőre, a te neved pedig bekerül egy jelentésbe engedély nélküli távozási kísérlet miatt. A kívánság nem változott. De mostantól valaki őrzi a kórterme ajtaját.",
+        "after": "A Kapunál vége az egésznek. {patient} két őr között tér vissza a Gyengélkedőre. Az ablaknál elkérik a nevedet, majd az „engedély nélküli távozási kísérlet” szavak mellé írják."
+      }
+    },
+    "long.dying.result.family": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous prévenez {family}. Dès le lendemain, il y a du monde autour de {patient} : des proches qu'on n'avait pas vus depuis des mois, de vieilles disputes qu'on rouvre à voix trop haute. Que le malade parte ou non, ce n'est plus vous qui en déciderez.",
+        "after": "Vous prévenez {family}. « Partir ? Dans cet état ? » Les questions s’enchaînent, puis viennent les silences. Vous répétez ce que {patient} vous a demandé, mot pour mot."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You tell {family}. By the next day there are people all around {patient}: relatives nobody had seen in months, old arguments reopened too loudly. Whether the patient leaves or not is no longer your call.",
+        "after": "You tell {family}. “Leave? In that state?” The questions come one after another, then the silences. You repeat what {patient} asked you, word for word."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Avisas a {family}. Al día siguiente hay gente alrededor de {patient}: parientes a los que nadie veía desde hacía meses, viejas discusiones reabiertas en voz demasiado alta. Que el enfermo se vaya o no ya no lo decides tú.",
+        "after": "Avisas a {family}. «¿Irse? ¿En ese estado?» Las preguntas se suceden y después llegan los silencios. Repites lo que te pidió {patient}, palabra por palabra."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Elmondod {family} személynek. Másnapra már tömeg van {patient} körül: rokonok, akiket hónapok óta senki sem látott, és régi viták, amelyeket túl hangosan nyitnak újra. Hogy a beteg elmegy-e vagy sem, az már nem a te döntésed.",
+        "after": "A hírt {family} is megtudja tőled. „El akar menni? Ilyen állapotban?” Egymást követik a kérdések, aztán a csendek. Szóról szóra elmondod, mit kért tőled {patient}."
+      }
+    },
+    "long.dying.result.legal": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Contre toute attente, le tampon tombe. {patient} franchit la Porte en plein jour, à pas lents, faible mais libre. Le garde qui a signé reste un moment à regarder la cendre se refermer derrière la silhouette.",
+        "after": "Le tampon frappe le papier. « Laissez passer. » {patient} franchit la Porte à petits pas. Derrière la guérite, on suit du regard la silhouette qui s’éloigne dans la cendre."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Against all odds, the stamp comes down. {patient} walks out through the Gate in broad daylight, slowly, weak but free. The guard who signed stays a while, watching the ash close in behind the figure.",
+        "after": "The stamp hits the paper. “Let them through.” {patient} takes small steps through the Gate. From behind the guard post, someone watches the figure recede into the ash."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Contra todo pronóstico, cae el sello. {patient} cruza la Puerta a plena luz del día, despacio, débil pero libre. El guardia que firmó se queda un rato mirando cómo la ceniza se cierra tras la silueta.",
+        "after": "El sello golpea el papel. «Dejad paso.» {patient} cruza la Puerta con pasos cortos. Desde la garita siguen con la mirada la silueta que se aleja entre la ceniza."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Minden várakozás ellenére lecsap a pecsét. {patient} fényes nappal lép ki a Kapun, lassan, gyengén, de szabadon. Az őr, aki aláírta, még egy darabig nézi, ahogy a hamu összezárul az alak mögött.",
+        "after": "A pecsét lecsap a papírra. „Engedjék át.” {patient} apró léptekkel halad át a Kapun. Az őrbódé mögül tekintetek követik a hamuban távolodó alakot."
+      }
+    },
+    "long.dying.result.paid": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous prenez les {amount} jetons, comptés d'une main qui tremble, et vous acceptez d'aider. {patient} aura le départ voulu. Ces jetons-là, on les gardait sans doute pour la fin.",
+        "after": "Vous prenez les {amount} jetons qu’une main tremblante vient de compter. Vous les rangez avant d’aider {patient} à franchir la Porte. La silhouette s’éloigne ; les jetons restent dans votre poche."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You take the {amount} tokens, counted out by a shaking hand, and agree to help. {patient} will get the departure they wanted. Those tokens had probably been put aside for the end.",
+        "after": "You take the {amount} tokens a shaking hand has just counted out. You put them away before helping {patient} through the Gate. The figure moves away; the tokens stay in your pocket."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Tomas las {amount} fichas, contadas por una mano temblorosa, y aceptas ayudar. {patient} tendrá la salida que quería. Seguramente esas fichas estaban guardadas para el final.",
+        "after": "Tomas las {amount} fichas que una mano temblorosa acaba de contar. Las guardas antes de ayudar a {patient} a cruzar la Puerta. La silueta se aleja; las fichas siguen en tu bolsillo."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Elveszed a {amount} zsetont, amit egy remegő kéz számol le neked, és vállalod a segítséget. {patient} megkapja a távozást, amit akart. Azokat a zsetonokat valószínűleg a végére tették félre.",
+        "after": "Elveszed a {amount} zsetont, amelyet egy remegő kéz számolt le. Elteszed, aztán segítesz, hogy {patient} átjusson a Kapun. Az alak távolodik; a zsetonok a zsebedben maradnak."
+      }
+    },
+    "long.dying.result.smuggled": {
+      "fr": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Vous faites passer {patient} par la Porte sans les papiers qu'il faudrait. Pas de promesse de retour, pas d'adieu non plus : un signe de la main, le visage déjà tourné vers la cendre. Les portes extérieures se referment, et vous restez du bon côté.",
+        "after": "Vous faites passer {patient} par la Porte sans les papiers qu’il faudrait. Pas de promesse de retour : un signe de la main, le visage déjà tourné vers la cendre. Les portes extérieures se referment. Vous restez à l’intérieur."
+      },
+      "en": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "You get {patient} through the Gate without the papers it would take. No promise to come back, no goodbye either: a wave of the hand, face already turned to the ash. The outer doors close, and you stay on the safe side.",
+        "after": "You get {patient} through the Gate without the required papers. There is no promise to return, just a wave of the hand, face already turned toward the ash. The outer doors close. You stay inside."
+      },
+      "es": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "Haces pasar a {patient} por la Puerta sin los papeles necesarios. Ni promesa de volver ni despedida: un gesto con la mano, la cara ya vuelta hacia la ceniza. Las puertas exteriores se cierran, y tú te quedas del lado seguro.",
+        "after": "Haces pasar a {patient} por la Puerta sin los papeles necesarios. No hay promesa de volver: solo un gesto con la mano, la cara ya vuelta hacia la ceniza. Las puertas exteriores se cierran. Tú te quedas dentro."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/39-long-story-arcs.js",
+        "before": "A szükséges papírok nélkül juttatod át {patient} személyt a Kapun. Se ígéret a visszatérésről, se búcsú: egy intés, az arc már a hamu felé fordul. A külső kapuk bezárulnak, te pedig a biztonságos oldalon maradsz.",
+        "after": "A szükséges papírok nincsenek meg, de {patient} a segítségeddel átjut a Kapun. Nincs ígéret a visszatérésre: csak egy intés, az arc már a hamu felé fordul. A külső kapuk bezárulnak. Te bent maradsz."
+      }
+    }
+  }
+}

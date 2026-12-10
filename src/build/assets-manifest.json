@@ -1,0 +1,920 @@
+{
+  "manifestVersion": 1,
+  "assetRoot": "assets",
+  "assets": [
+    {
+      "path": "audio/ash-storm-wind.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/assembly-cathedral.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/bourdon-vibration.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-barracks.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-cough-2.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-cough.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-expedition-unloading.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-lower-bar.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-lower-restaurant-lunch.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-market.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-press.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-refectory.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-square.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-upper-casino.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/field-warehouses.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/gramophone-new-orleans-nights.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/gramophone-night-jazz.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/industrial-workshop.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/insect-hatchery.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/jail-cell.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/music-bleeding-out.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/music-cavern.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/music-empty-city.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/music-ghost-piano.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/music-healer-ritual.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/music-insistent.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/music-shadows.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/music-title.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/music-upper-organ.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/rain-on-roof.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-bar-brawl.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-casino-roulette.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-council-chair.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-council-footsteps.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-council-gavel.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-council-library-pages.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-council-paper.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-dealer-door.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-district-concrete-steps.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-door-latch.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-expedition-chain.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-glass-bottles.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-healer-mortar.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-home-drips.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-home-squeak.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-home-wind.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-hospital-cart.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-hospital-drip-trolley.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-infirmary-flapping.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-infirmary-groan.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-infirmary-pain-man.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-infirmary-pain-woman.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-insect-boxing.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-junk-toolbox.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-junk-tools.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-library-shush.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-lower-cart.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-lower-footsteps.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-lower-running.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-restaurant-glass.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-root-whisper-echo.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-root-whisper-evil.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-root-whispers.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-shop-bell.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-shop-drawer-open.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-shop-drawer-slam.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-truck-idle.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "audio/spot-writing.ogg",
+      "kind": "audio",
+      "required": true
+    },
+    {
+      "path": "backgrounds/assembly-house.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/assembly-root-cell.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/barracks-training-room.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/boss-residence.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/central-square.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/communal-restaurant.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/ash-desert.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/convoy-truck.webp",
+      "kind": "image",
+      "required": false
+    },
+    {
+      "path": "backgrounds/convoy/forest-abyss.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/forest-dense.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/forest-highlands.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/forest-sparse.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/forest-tunnel.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/forest-very-dense.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/lake.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/marsh.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/mountain-high.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/mountains.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/rail-viaduct.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/convoy/ruins.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/copper-ledger-gambling-hall.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/council-house.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/council-investigations-office.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/council-library.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/entrance-barracks.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/expedition-yard.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/infirmary.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/insect-works-arena.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/insect-works.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/lower-district-artist-studio.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/lower-district-home.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/lower-district.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/lower_district_bar.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/lower_district_clandestine_healer.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/lower_district_fence_lender.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/lower_district_flea_market.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/lower_district_illegal_restaurant.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/lower_district_material_vendor.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/mycelium-works.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/quarantine.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/upper-district.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/warehouses.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "backgrounds/workshops-forge.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "bastion-map.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "books/covers/soupir-1.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "books/covers/soupir-2.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "books/covers/soupir-3.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "erotics/backgrounds/shadow_room_01.webp",
+      "required": true
+    },
+    {
+      "path": "intro.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/backpack.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/blanket.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/bowl.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/canteen.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/crate.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/document.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/filter_mask.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/gear.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/gloves.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/hammer.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/knife.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/lantern.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/medkit.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/pass.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/patched_coat.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/powder_sachet.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/ration.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/rope.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/scrap.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/sleeves.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/smoked_roll.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/tokens.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/utility_belt.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/items/wrench.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/agility.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/appraisal.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/combat.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/commerce.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/composure.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/cooking.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/crafting.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/deception.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/empathy.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/endurance.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/fire_handling.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/food_preservation.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/instinct.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/intimidation.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/learning.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/mechanics.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/medicine.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/metalworking.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/mycology.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/navigation.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/observation.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/oratory.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/persuasion.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/pharmacology.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/reasoning.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/scavenging.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/stealth.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/streetwise.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/strength.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/survival.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/trapping_gathering.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/profile_skills/willpower.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/ui/bag.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/ui/food.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/ui/heart.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/ui/journal.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/ui/paper_doll.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/ui/person_blank.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/ui/profile.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/ui/relations.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/ui/water.png",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "ui-pilot/ui/work.png",
+      "kind": "image",
+      "required": true
+    }
+  ]
+}

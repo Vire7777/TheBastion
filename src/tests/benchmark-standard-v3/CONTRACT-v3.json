@@ -1,0 +1,18 @@
+{
+  "protocol": "SOUPIR_BENCHMARK_STANDARD_V3_2026-11-10",
+  "previous": "SOUPIR_BENCHMARK_STANDARD_V2_2026-11-10",
+  "worlds": ["A", "B", "C", "D", "E"],
+  "personalities": ["habitue", "a-lecoute", "explorateur-fidele"],
+  "careerCount": 26,
+  "matrixCountPerWorld": 78,
+  "horizons": [30, 100, 300],
+  "rules": {
+    "axes": "career and personality are independent",
+    "socialBehavior": "each personality proactively converses and follows up; no isolated/passive/discreet profiles",
+    "jobs": "real API applications and career actions only, with refusals and failures recorded",
+    "mafia": "multiple public locations and times; only current co-presence may identify a target",
+    "ethics": "no child criminal targets, no fabricated private knowledge, no automatic grades",
+    "observer": "synthetic observation clock, not a survival/economic campaign",
+    "coverage": "unsupported jobs explicitly reported, never silently counted as successful"
+  }
+}

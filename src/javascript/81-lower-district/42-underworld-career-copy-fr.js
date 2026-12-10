@@ -1,0 +1,107 @@
+"use strict";
+/* Underworld career v0.2.069 — localized fiction and UI. */
+setup.translations = setup.translations || {};
+setup.translations.fr = setup.translations.fr || {};
+Object.assign(setup.translations.fr, {
+    "underworld.rank.-1": "Non affilié",
+    "underworld.rank.0": "Guetteur",
+    "underworld.rank.1": "Passeur",
+    "underworld.rank.2": "Opérateur",
+    "underworld.rank.3": "Chef d’activité",
+    "underworld.rank.4": "Lieutenant de branche",
+    "underworld.rank.5": "Patron",
+    "underworld.bar.heading": "LE RÉSEAU DE L’OMBRE",
+    "underworld.bar.unknown": "Au bar des Bas Quartiers, une dispute s'éteint quand le serveur approche. « Tu lui as promis combien ? » demande une voix. « Pas ici. » Les dés roulent de nouveau. Personne ne vous dira spontanément qui décide de ces dettes.",
+    "underworld.bar.known": "À votre arrivée, le portier regarde vers l'arrière-salle. « On m'a dit de te laisser demander. Pas de te laisser entrer. » Derrière la porte, quelqu'un proteste contre une collecte. Votre nom circule, mais c'est encore le chef qui décide de vous recevoir.",
+    "underworld.bar.leader": "L'arrière-salle est à vous. Un membre apporte les comptes et attend debout. « Avant, on réglait ça entre nous », finit-il par dire. Puis il pousse le carnet vers vous : « Enfin, maintenant c'est toi qui tranches. » Il n'a pas l'air soulagé.",
+    "underworld.bar.exiled": "Le portier barre la porte de l'arrière-salle. « Ne m'oblige pas à le répéter. » Il baisse la voix : « J'ai travaillé avec toi, je sais. Mais si je te laisse passer, c'est moi qu'on viendra chercher demain. » Il reste devant la porte.",
+    "underworld.bar.resigned": "Vous avez quitté le réseau de votre plein gré. Au comptoir, un ancien camarade vous salue comme avant, puis se tait lorsqu'un collecteur s'approche. « On se voit dehors », murmure-t-il. Vous pouvez encore boire ici ; les affaires de l'arrière-salle ne vous regardent plus.",
+    "underworld.bar.listen": "Écouter discrètement les rumeurs sur le chef (30 min)",
+    "underworld.bar.meet": "Entrer dans l’arrière-salle et rencontrer le chef",
+    "underworld.bar.run": "Recevoir les membres dans l’arrière-salle",
+    "underworld.bar.wait": "Une présentation pourra avoir lieu à partir du {date}.",
+    "underworld.bar.status": "Position : {grade} · Affaires conclues : {jobs} · Argent remis : {tribute} jetons",
+    "underworld.rumour.found": "À la table voisine, on se dispute à propos d'une collecte. « Porte donc l'argent toi-même, si tu tiens tant à {name}. » Un coude frappe son voisin. « Moins fort. » Vous avez un nom, et la possibilité d'obtenir plus tard une entrevue ici.",
+    "underworld.rumour.refused": "À la table voisine, quelqu'un commence un nom. Son voisin lui marche sur le pied sous la table. « Quoi ? » « Rien. Bois. » Les dés repartent et personne ne reprend la phrase. Vous n'apprendrez rien de plus ce soir.",
+    "underworld.contact.ask": "Demander qui dirige les affaires clandestines",
+    "underworld.contact.refused": "« Vous croyez que je vais vous donner un nom comme ça ? » Votre interlocuteur secoue la tête. « J'ai encore une porte où rentrer ce soir. » Son regard descend vers vos mains, puis revient à son verre.",
+    "underworld.contact.found": "— {name}, finit par dire la personne.\n— Pardon ?\n— Tu as très bien entendu. Ne me fais pas répéter ce nom plus fort.\nVous demandez où aller.\n— Au bar, après minuit. Après, tu te débrouilles pour parler. Et ne me cite pas.",
+    "underworld.contact.already": "Vous savez déjà qui chercher.",
+    "underworld.contact.boss": "Évoquer les affaires du réseau",
+    "underworld.contact.bossMeet": "— Les affaires du réseau ? Pas ici.\nVous commencez à préciser votre demande.\n— J'ai compris, vous coupe le chef. Au bar, après minuit. Là, tu me diras ce que tu as à me dire. Ici, on s'arrête là.",
+    "underworld.join.employed": "Vous ne pouvez pas exercer une deuxième carrière permanente tant que vous travaillez ailleurs.",
+    "underworld.join.accepted": "{name} pousse un petit carnet vers vous, puis le reprend avant que vous puissiez le toucher. « Un paquet, une course, une dette. Commencez par une seule affaire. Et ne racontez pas que je vous connais si ça tourne mal. » Vous devenez [[player|guetteur|guetteuse]].",
+    "underworld.mission.courier": "Transporter un paquet scellé jusqu’à son destinataire",
+    "underworld.mission.water": "Vendre une dose d’eau de mycélium",
+    "underworld.mission.pickpocket": "Voler des jetons à un habitant désigné",
+    "underworld.mission.burglary": "Cambrioler le logement d’un habitant désigné",
+    "underworld.mission.anyBuyer": "un acheteur adulte qui paie",
+    "underworld.mission.noTarget": "Le chef parcourt la liste, s'arrête sur un nom, puis le barre. « Non. Pas cette fois. » Vous lui demandez s'il n'y a vraiment personne. « Il y a du monde. Ce n'est pas la même chose que quelqu'un à qui je peux t'envoyer. » Il referme le carnet. Aucune mission n'est confiée.",
+    "underworld.mission.accepted": "Le chef tourne une fiche vers vous. On y lit : {task}. En marge figure le contact : {name}. « Lis bien avant de dire oui. » Vous posez une question sur la personne. « C'est justement pour ça que je t'envoie. Tu me rapporteras ce que tu auras fait, pas une histoire inventée pour que ça sonne mieux. Et garde de quoi payer la part du réseau. » Vous repartez avec l'affaire.",
+    "underworld.mission.cancelled": "Le chef reprend la fiche inachevée et la garde ouverte pendant que vous vous expliquez. « Donc je ne peux plus compter sur toi pour celle-là. » Vous confirmez. Il frotte la trace laissée par son crayon. « Bon. Je vais devoir trouver quelqu'un d'autre. » La mission est abandonnée ; le travail, lui, n'a pas disparu.",
+    "underworld.mission.ready": "L’affaire est réglée. Faites votre rapport dans l’arrière-salle avec {due} jetons pour le réseau.",
+    "underworld.mission.failed": "La tentative tourne mal. Une question de trop, un geste mal interprété, et la personne en face cesse de vous faire confiance. « Non. On arrête là. » Vous n'insistez pas davantage. Vous avez attiré l'attention sans obtenir le résultat attendu ; l'affaire reste inachevée.",
+    "underworld.mission.dailyLimit": "Vous avez déjà tenté cette affaire aujourd’hui. Réessayez un autre jour.",
+    "underworld.action.unavailable": "Cette livraison n’est pas pour cette personne ou l’arrangement a pris fin.",
+    "underworld.courier.give": "Remettre discrètement le paquet scellé",
+    "underworld.courier.completed": "Le destinataire garde un doigt sur le sceau. « C'est bien tout ? Pas un autre paquet qui va arriver derrière toi ? » Vous lui dites que non. « Tant mieux. J'ai déjà passé la matinée à mentir à quelqu'un. » Il rentre le paquet sans l'ouvrir. Vous recevez {money} jetons, dont {due} reviendront au réseau.",
+    "underworld.courier.failed": "La porte s'entrebâille juste assez pour laisser voir un visage. « Pas aujourd'hui. » Vous rappelez qu'on vous attend. « Moi aussi, j'attendais qu'on me prévienne. Maintenant, il y a quelqu'un à ma table qui ne doit pas te voir. » Le paquet revient dans vos mains. La livraison n'est pas faite ; vous pourrez réessayer un autre jour.",
+    "underworld.burglary.action": "Tenter de cambrioler le logement de {name} (90 min)",
+    "underworld.burglary.success": "Vous ramenez doucement la porte de {name} contre son cadre. Vous prenez garde à ne pas la faire claquer. Les {money} jetons pris dans le logement pèsent dans votre poche ; vous faites attention à ne pas les laisser s'entrechoquer. Vous partez.",
+    "underworld.burglary.failure": "Une latte craque sous votre pied. Dans l'obscurité, quelqu'un bouge. Vous restez immobile un instant — beaucoup trop tard — puis quittez le logement de {name} en courant. On vous a peut-être aperçu. Vous ne savez pas si cette personne saurait vous reconnaître.",
+    "underworld.report.noMoney": "Le chef laisse votre rapport ouvert, puis tend la main. « Et les {due} jetons ? » Vous n'avez pas la somme. Il se recule contre le dossier de sa chaise. « Je ne te demande pas d'aimer la règle. Je te demande de ne pas venir solder une affaire avec des mots. » Le rapport attendra ; vous devez encore réunir la part du réseau.",
+    "underworld.report.accepted": "Vous posez {paid} jetons devant le chef. Il compte, s'arrête, reprend à partir du troisième. « Excuse-moi. On vient de me raconter trois versions de la même collecte. » Cette fois, le total est bon. Il inscrit l'affaire au registre : {count} missions terminées. « Va manger quelque chose. Demain, on recommence. »",
+    "underworld.promotion": "Le chef annonce votre nouveau grade : {grade}. Vous n'avez pas encore répondu qu'un ancien lève son verre. « Alors, c'est toi qu'il faut embêter, maintenant ? » Un autre ne rit pas. Il veut savoir si les affaires en cours changent de responsable. Le chef lui répond que non, pas ce soir. On vous a promu ; personne n'a promis de vous faciliter la tâche.",
+    "underworld.coup.ambush": "Essayer de tuer le chef et de prendre sa place",
+    "underworld.coup.mutiny": "Retourner le réseau contre le chef, sans le tuer",
+    "underworld.coup.ambushWin": "{name} ne se relèvera pas. Un membre se baisse pour fermer ses yeux ; un autre lui retient le poignet. « Laisse. » On vous fait de la place à la table. Personne n'applaudit. Vous commandez désormais le réseau.",
+    "underworld.coup.mutinyWin": "{name} regarde les membres assis contre le mur. Personne ne prend sa défense. « Vous auriez pu me le dire en face », lâche le chef déchu. Quelqu'un lui répond : « On a essayé. » Il quitte la pièce vivant ; vous prenez sa place.",
+    "underworld.coup.failed": "Votre tentative contre {name} échoue. « J'aurais préféré que tu viennes me parler », dit le chef, sans que vous sachiez s'il ment. La porte s'ouvre derrière vous. Il n'y a plus de place pour vous dans le réseau.",
+    "underworld.meeting.title": "Entretien privé avec {name}",
+    "underworld.meeting.leaderTitle": "L’arrière-salle du réseau",
+    "underworld.meeting.intro": "Derrière le rideau, une voix proteste : « Deux jours, tu m'avais dit deux jours. » Une chaise racle le sol. {name} relève les yeux vers vous. « Cette affaire attendra demain. Toi, entre. » La personne qui sort cherche son manteau sans le trouver tout de suite. Le chef attend que la porte retombe avant de demander ce que vous voulez.",
+    "underworld.meeting.offer": "Le chef garde une main sur son carnet. « Tu veux travailler ? Il y a des paquets à remettre, des gens à trouver, des sommes à rentrer. » Vous demandez ce qu'il arrive quand quelqu'un refuse. « Ça dépend. Tu peux insister. Tu peux revenir me dire que tu n'as rien obtenu. Ce que je ne veux pas, c'est apprendre par quelqu'un d'autre ce que tu as fait en mon nom. » Il ouvre enfin le carnet.",
+    "underworld.meeting.join": "Demander à travailler pour le réseau",
+    "underworld.meeting.status": "Grade : {grade} · Missions accomplies : {jobs} · Jetons remis : {tribute} · Affaires criminelles : {crimes}",
+    "underworld.meeting.exiled": "On ne vous laissera plus reprendre cette conversation.",
+    "underworld.meeting.resigned": "Vous avez rendu votre place. Personne ne vous a mis dehors, mais les affaires du réseau se font désormais sans vous.",
+    "underworld.meeting.leader": "La place du chef est à vous. Un ancien du réseau attend devant la table sans s'asseoir. « L'autre nous écoutait, au moins », dit-il, puis il serre les lèvres. Il attend vos ordres malgré tout.",
+    "underworld.meeting.current": "Mission en cours : {mission}. Personne concernée : {target}. Allez faire le travail, puis revenez en rendre compte.",
+    "underworld.meeting.reportReady": "L’affaire « {mission} » est conclue. Le chef attend {due} jetons.",
+    "underworld.meeting.report": "Remettre les recettes et faire son rapport",
+    "underworld.meeting.cancel": "Rendre la mission inachevée",
+    "underworld.meeting.choose": "Le chef déplie plusieurs notes. L'une est tachée de graisse, une autre porte un nom rayé trois fois. « Celle-là, je la reprendrais pas à ta place », dit une voix derrière vous. Le chef ne répond pas. À vous de choisir une affaire, ou aucune.",
+    "underworld.meeting.deputy": "Vous êtes le bras droit. Vous pouvez continuer à faire tourner les affaires… ou tout risquer pour prendre la place du chef. Personne ne vous y oblige.",
+    "underworld.meeting.progress": "Pour le prochain grade : {jobs}/{goalJobs} missions accomplies, {tribute}/{goalTribute} jetons remis, {crimes}/{goalCrimes} affaires criminelles.",
+    "underworld.meeting.progressNoCrime": "Pour le prochain grade : {jobs}/{goalJobs} missions accomplies et {tribute}/{goalTribute} jetons remis. Aucun acte criminel supplémentaire n’est requis.",
+    "underworld.meeting.promote": "Demander une promotion",
+    "underworld.career.summary": "Grade au sein du réseau : {grade} · {jobs} missions rapportées · {tribute} jetons remis. L’arrière-salle du bar des Bas Quartiers reste votre point de contact.",
+    "underworld102.audience.title": "Rencontrer le parrain",
+    "underworld102.audience.description": "Un membre du réseau a organisé une présentation avec {name}. À partir du {date}, rejoignez le bar des Bas Quartiers le soir et demandez à suivre le contact jusqu’au domicile du parrain, dans les Hauts Quartiers. La tâche s’achève lors de cette audience. Aucun délai, ni emploi garanti.",
+    "underworld.task.title": "Se faire une place dans le réseau de l’ombre",
+    "underworld.task.description": "Vous faites partie du réseau, avec ses grades et ses chefs. Les affaires conclues, l’argent remis et les bonnes relations vous feront monter. Tout se décide dans l’arrière-salle du bar. Aucun délai."
+});
+
+Object.assign(setup.translations.fr, {
+  "underworld089.contract.noFunds": "La caisse du réseau est vide. Le parrain ne peut pas payer les {reward} jetons promis.",
+  "underworld089.courier.noFunds": "La caisse du réseau ne contient pas les {reward} jetons nécessaires à cette livraison."
+});
+
+Object.assign(setup.translations.fr, {
+  "underworld089.unknownPerson": "une personne",
+  "upper.access.underworld074": "Laissez-passer du réseau",
+  "everyday.gambling.result.leave": "Vous refusez l'invitation.\n\n« Tant pis. Plus de chance pour nous ! »\n\nAu moment où vous vous éloignez, quelqu'un proteste contre un dé qui aurait touché le bord de la table. La dispute reprend exactement là où elle s'était arrêtée.\n\nVous continuez votre route avec vos deux jetons. Personne ne vous suit."
+});
+
+/* v0.2.092: former-occupation recognition and discreet colleague leads. */
+Object.assign(setup.translations.fr, {
+  "people.mark.dealer092": "Dealer reconnu gr\u00e2ce \u00e0 votre ancien m\u00e9tier",
+  "people.mark.fence092": "Receleur reconnu gr\u00e2ce \u00e0 votre ancien m\u00e9tier",
+  "people.mark.escort092": "Travailleuse du sexe reconnue gr\u00e2ce \u00e0 votre ancien m\u00e9tier",
+  "underworld092.escort.ask": "Lui demander discr\u00e8tement ce qu\u2019elle sait de la p\u00e8gre",
+  "underworld092.escort.unavailable": "Cette personne ne peut pas vous renseigner \u00e0 ce sujet.",
+  "underworld092.escort.cautious": "— Tu connais quelqu'un dans ce milieu ?\n— Je connais des gens. Ça ne veut pas dire que je distribue leurs noms.\nVous essayez de préciser votre question.\n— J'ai compris. Mais si quelqu'un a des ennuis parce que j'ai voulu te rendre service, c'est moi qui devrai vivre avec. Alors non.",
+  "underworld092.escort.boss": "— {name}.\nLa personne attend que vous ayez bien entendu.\n— Oui, je sais de qui tu parles. Non, je ne vais pas répéter.\nVous tentez une autre question.\n— Je viens de te donner un nom. N'essaie pas de m'en faire donner davantage. Et tu ne le tiens pas de moi.",
+  "underworld092.escort.contact": "— Essaie de parler à {name}.\nVous demandez si l'on vous recevra.\n— J'en sais rien. Je te donne une personne à qui t'adresser, pas une promesse faite en son nom. Si elle ne veut pas te parler, n'insiste pas en disant que c'est moi qui t'envoie.",
+  "underworld092.escort.noLead": "— Pour ce genre d'affaires, on finit toujours par parler du bar des Bas Quartiers.\n— Et à qui faut-il s'adresser ?\n— C'est justement là que je ne peux pas t'aider. Je n'ai pas de nom en qui j'aie assez confiance pour te le donner. Je préfère te le dire plutôt que d'en inventer un."
+});

@@ -1,0 +1,806 @@
+@@ night_watch|opening|TEXT|
+== fr
+Dans l'escalier d'un immeuble des Bas Quartiers, trois voisins se sont rassemblés autour d'une porte forcée. La serrure pend au bout d'une vis.
+
+« Deuxième fois cette semaine », dit quelqu'un. « Hier, c'était au-dessus. »
+
+« Et on n'a plus rien à manger jusqu'à la prochaine distribution », répond une voix derrière la porte.
+
+{a} descend quelques marches avec une planche dans les mains.
+
+« Écoutez, cette nuit on va faire des tours de veille. Une heure chacun. Pas question de laisser une seule personne debout jusqu'au matin. »
+
+« Et qui décide qui passe ? »
+
+« On écrira les noms, voilà tout. »
+
+Quelqu'un désigne la planche.
+
+« C'est pour quoi, ça ? »
+
+{a} la pose contre le mur.
+
+« Pour faire peur si quelqu'un revient. Pas pour ouvrir les crânes. »
+
+Les voisins ne semblent pas tous rassurés. {a} vous aperçoit dans l'escalier.
+
+« Tu pourrais prendre un tour ? Ou aider à payer quelqu'un pour ce soir ? Je vends pas une protection, hein. Moi aussi je dors derrière une de ces portes. »
+== en
+In the stairwell of a Lower District building, three neighbours have gathered around a forced door. Its lock dangles from a single screw.
+
+“Second time this week,” someone says. “Yesterday it was upstairs.”
+
+“And we've got nothing left to eat until the next distribution,” a voice answers from behind the door.
+
+{a} comes down a few steps carrying a wooden plank.
+
+“Listen, we'll take turns keeping watch tonight. An hour each. Nobody's staying up alone till morning.”
+
+“And who decides whose turn it is?”
+
+“We'll write down the names. That's all.”
+
+Someone points at the plank.
+
+“What's that for?”
+
+{a} props it against the wall.
+
+“To scare someone off if they come back. Not to crack heads open.”
+
+Not everyone looks reassured. {a} spots you on the stairs.
+
+“Could you take a turn? Or help pay someone to cover tonight? I'm not selling protection. I sleep behind one of these doors too.”
+== es
+En la escalera de un edificio de los Barrios Bajos, tres vecinos se han reunido ante una puerta forzada. La cerradura cuelga de un solo tornillo.
+
+«Es la segunda vez esta semana», dice alguien. «Ayer fue arriba».
+
+«Y no nos queda comida hasta el próximo reparto», responde una voz desde dentro.
+
+{a} baja unos escalones con una tabla en la mano.
+
+«Escuchad, esta noche haremos turnos de vigilancia. Una hora cada uno. Nadie va a quedarse solo hasta la mañana».
+
+«¿Y quién decide los turnos?»
+
+«Apuntaremos los nombres. Ya está».
+
+Alguien señala la tabla.
+
+«¿Y eso para qué es?»
+
+{a} la apoya contra la pared.
+
+«Para asustar a quien vuelva. No para abrirle la cabeza».
+
+No todos parecen tranquilos. {a} te ve en la escalera.
+
+«¿Podrías hacer un turno? ¿O ayudar a pagar a alguien para esta noche? No vendo protección, ¿eh? Yo también duermo detrás de una de estas puertas».
+== hu
+Az Alsó negyed egyik házának lépcsőházában három szomszéd áll egy felfeszített ajtó előtt. A zár egyetlen csavaron lóg.
+
+„Ezen a héten már másodszor” – mondja valaki. „Tegnap az emeleten történt.”
+
+„És a következő osztásig nincs mit ennünk” – feleli egy hang az ajtó mögül.
+
+{a} néhány lépcsőt lefelé jön, kezében egy deszkával.
+
+„Figyeljetek, ma éjjel felváltva őrködünk. Mindenki egy órát. Senki sem marad egyedül ébren reggelig.”
+
+„És ki osztja be a műszakokat?”
+
+„Felírjuk a neveket. Ennyi.”
+
+Valaki a deszkára mutat.
+
+„Az meg minek?”
+
+{a} a falhoz támasztja.
+
+„Elijeszteni, aki visszajön. Nem koponyákat betörni.”
+
+Nem mindenki nyugszik meg. {a} észrevesz a lépcsőn.
+
+„Beállnál egy órára? Vagy segítenél fizetni valakinek a mai éjszakáért? Nem védelmet árulok, érted. Én is ezek mögött az ajtók mögött alszom.”
+@@ night_watch|opening|RESULT|join
+== fr
+Vous acceptez le premier tour. {a} vous donne l'heure et vous montre les portes à surveiller.
+
+« Celle-là grince. Celle du haut, il faut soulever la poignée. Et si tu entends quelqu'un, tu m'appelles avant de faire quoi que ce soit. »
+
+Le couloir se vide peu à peu. Dans le silence, chaque craquement des marches vous paraît plus proche qu'il ne l'est.
+
+{a} vient vérifier une fois, en chaussettes.
+
+« Ça va ? Bon. Encore un peu, et je te relève. »
+== en
+You agree to take the first watch. {a} gives you the hour and points out the doors.
+
+“That one's creaky. The top one needs the handle lifted. And if you hear anyone, call me before you do anything.”
+
+The hall gradually empties. In the quiet, every creak of the stairs sounds closer than it is.
+
+{a} comes to check on you once, in socks.
+
+“All right? Good. Not much longer, and I'll take over.”
+== es
+Aceptas el primer turno. {a} te dice la hora y te señala las puertas.
+
+«Esa chirría. La de arriba se abre levantando el tirador. Y si oyes a alguien, llámame antes de hacer nada».
+
+El pasillo se va vaciando. En el silencio, cada crujido de la escalera suena más cerca de lo que está.
+
+{a} viene a comprobar cómo estás, en calcetines.
+
+«¿Todo bien? Vale. Un poco más y te relevo».
+== hu
+Elvállalod az első őrséget. {a} megmondja az időt, és megmutatja az ajtókat.
+
+„Az nyikorog. A felsőnél fel kell emelni a kilincset. És ha bárkit hallasz, szólj nekem, mielőtt csinálsz valamit.”
+
+A folyosó lassan kiürül. A csendben minden lépcsőreccsenés közelebbinek tűnik, mint amilyen.
+
+{a} egyszer zokniban kijön megnézni, minden rendben van-e.
+
+„Jól vagy? Rendben. Már nem sok, és leváltalak.”
+@@ night_watch|opening|RESULT|pay
+== fr
+Vous donnez trois jetons pour payer une relève.
+
+{a} les regarde, puis les fait disparaître dans une poche.
+
+« Bon. Je vais demander à ceux du deuxième. Ils ont proposé de descendre si quelqu'un pouvait leur compenser leur nuit. »
+
+La première porte reste fermée. À la deuxième, on accepte.
+
+« Ça couvrira ce soir », vous dit {a}. « Demain, on trouvera autre chose. »
+== en
+You hand over three tokens to pay for a replacement watcher.
+
+{a} looks at them, then pockets them.
+
+“All right. I'll ask the people on the second floor. They offered to come down if somebody could make up for their lost sleep.”
+
+The first door stays shut. At the second, someone agrees.
+
+“That covers tonight,” {a} tells you. “We'll find another way tomorrow.”
+== es
+Entregas tres fichas para pagar un relevo.
+
+{a} las mira y se las guarda.
+
+«Vale. Preguntaré a los del segundo piso. Dijeron que bajarían si alguien les compensaba la noche perdida».
+
+La primera puerta permanece cerrada. En la segunda, alguien acepta.
+
+«Esto cubre esta noche», te dice {a}. «Mañana buscaremos otra cosa».
+== hu
+Három zsetont adsz egy váltás kifizetésére.
+
+{a} megnézi őket, majd zsebre teszi.
+
+„Rendben. Megkérdezem a másodikon lakókat. Azt mondták, lejönnek, ha valaki kárpótolja őket az elmaradt alvásért.”
+
+Az első ajtó csukva marad. A másodiknál valaki igent mond.
+
+„Mára meglesz” – mondja {a}. „Holnap kitalálunk valami mást.”
+@@ night_watch|opening|RESULT|decline
+== fr
+« Non. Je ne peux pas me charger de la sécurité de cet immeuble. »
+
+{a} ne vous retient pas.
+
+« Je comprends. Personne n'a demandé à se retrouver là-dedans. »
+
+Un voisin commence à réparer la serrure avec un fil de métal. {a} reprend sa planche.
+
+« Ferme bien derrière toi, au moins. »
+== en
+“No. I can't take responsibility for keeping this building safe.”
+
+{a} doesn't stop you.
+
+“I understand. None of us asked to be in this mess.”
+
+A neighbour starts fixing the lock with a piece of wire. {a} picks up the plank again.
+
+“Just make sure you close the door behind you.”
+== es
+«No. No puedo hacerme cargo de la seguridad de este edificio».
+
+{a} no te detiene.
+
+«Lo entiendo. Ninguno pidió verse en esto».
+
+Un vecino empieza a arreglar la cerradura con un alambre. {a} vuelve a coger la tabla.
+
+«Al menos cierra bien al salir».
+== hu
+„Nem. Nem vállalhatom ennek a háznak a biztonságát.”
+
+{a} nem tart vissza.
+
+„Értem. Egyikünk sem akarta ezt az egészet.”
+
+Egy szomszéd dróttal próbálja megjavítani a zárat. {a} újra felveszi a deszkát.
+
+„Legalább csukd be rendesen magad mögött az ajtót.”
+@@ night_watch|caught|TEXT|
+== fr
+Au bas de l'escalier, quelqu'un crie. Quand vous arrivez, {b} est adossé au mur, du sang sous le nez. Un sac de rations gît à ses pieds.
+
+{a} tient encore la planche.
+
+« Je l'ai trouvé avec ça ! Regarde la marque sur le sac. C'est chez nous que ça a disparu ! »
+
+{b} garde une main sur son visage.
+
+« Je l'ai pas volé. On m'a payé pour le porter. »
+
+« Et moi, on me paie pour me faire vider les placards ? »
+
+Une voisine se penche dans l'escalier.
+
+« On peut au moins entendre ce qu'il dit ? »
+
+{a} désigne le sac.
+
+« Tu vois bien ce qu'il a ! »
+
+La marque ressemble effectivement à celle des rations du palier. Mais le sac a pu passer entre plusieurs mains. {b} regarde la planche avant de regarder qui lui pose des questions.
+== en
+Someone shouts at the foot of the stairs. When you arrive, {b} is leaning against the wall, blood beneath their nose. A bag of rations lies at their feet.
+
+{a} is still holding the plank.
+
+“I found them with this! Look at the mark on the bag. That's what went missing from here!”
+
+{b} keeps one hand against their face.
+
+“I didn't steal it. Someone paid me to carry it.”
+
+“And who's paying me for having my cupboards emptied?”
+
+A neighbour leans over the stair railing.
+
+“Can we at least hear what they have to say?”
+
+{a} points to the bag.
+
+“Look at what they've got!”
+
+The mark does resemble the rations from this landing. But the bag could have passed through several hands. {b} looks at the plank before looking at whoever asks a question.
+== es
+Al pie de la escalera alguien grita. Cuando llegas, {b} está contra la pared, con sangre debajo de la nariz. Un saco de raciones yace a sus pies.
+
+{a} todavía sujeta la tabla.
+
+«¡Lo he encontrado con esto! ¡Mira la marca del saco! ¡Eso es lo que desapareció de aquí!»
+
+{b} mantiene una mano en la cara.
+
+«No lo he robado. Me pagaron por transportarlo».
+
+«¿Y a mí quién me paga por vaciarme los armarios?»
+
+Una vecina se asoma a la escalera.
+
+«¿Podemos al menos escuchar lo que dice?»
+
+{a} señala el saco.
+
+«¡Pero si ves lo que lleva!»
+
+La marca se parece a la de las raciones del rellano. Pero el saco puede haber pasado por varias manos. {b} mira la tabla antes de mirar a quien le hace preguntas.
+== hu
+Valaki felkiált a lépcső alján. Mire odaérsz, {b} a falnak támaszkodik, vér folyik az orrából. Egy adagokkal teli zsák hever a lábánál.
+
+{a} még mindig a deszkát tartja.
+
+„Ezzel kaptam el! Nézd a jelet a zsákon! Pont ez tűnt el innen!”
+
+{b} a kezét az arcán tartja.
+
+„Nem loptam el. Fizettek, hogy elvigyem.”
+
+„És nekem ki fizet azért, hogy kipakolják a szekrényemet?”
+
+Egy szomszéd lehajol a lépcsőkorlát fölött.
+
+„Legalább meghallgathatnánk?”
+
+{a} a zsákra mutat.
+
+„Hát nem látod, mi van nála?”
+
+A jel valóban hasonlít az itt eltűnt adagok jelére. De a zsák több kézen is átmehetett. {b} előbb a deszkára néz, és csak utána arra, aki kérdez.
+@@ night_watch|caught|RESULT|question
+== fr
+Vous vous placez entre {a} et {b}.
+
+« Pose ça un instant. On va lui demander d'où vient le sac. »
+
+« Et s'il se tire ? »
+
+« Il a déjà du mal à tenir debout. »
+
+{a} recule d'un pas, mais garde le sac. {b} essuie son nez avec sa manche.
+
+« La livraison, c'était vers les entrepôts. C'est tout ce que je peux dire ici. »
+
+Son regard revient sans cesse vers la planche.
+== en
+You step between {a} and {b}.
+
+“Put that down for a moment. Let's ask where the bag came from.”
+
+“And if they run?”
+
+“They can barely stand.”
+
+{a} takes a step back but keeps hold of the bag. {b} wipes their nose on a sleeve.
+
+“The delivery was towards the warehouses. That's all I can say here.”
+
+Their eyes keep returning to the plank.
+== es
+Te colocas entre {a} y {b}.
+
+«Baja eso un momento. Vamos a preguntar de dónde salió el saco».
+
+«¿Y si sale corriendo?»
+
+«Si apenas se mantiene en pie».
+
+{a} retrocede un paso, pero conserva el saco. {b} se limpia la nariz con la manga.
+
+«La entrega era hacia los almacenes. Es todo lo que puedo decir aquí».
+
+Su mirada vuelve una y otra vez a la tabla.
+== hu
+{a} és {b} közé lépsz.
+
+„Tedd le azt egy pillanatra. Kérdezzük meg, honnan van a zsák.”
+
+„És ha elfut?”
+
+„Alig áll a lábán.”
+
+{a} hátralép, de a zsákot magánál tartja. {b} a ruhaujjával törli meg az orrát.
+
+„A raktárak felé kellett szállítani. Itt többet nem mondhatok.”
+
+A tekintete újra és újra a deszkára téved.
+@@ night_watch|caught|RESULT|take
+== fr
+« C'est notre sac. Il paie l'amende et il part. »
+
+{a} vous regarde, puis hoche la tête.
+
+{b} sort les jetons d'une poche en tremblant. Vous ne savez pas s'ils viennent de la livraison ou d'ailleurs.
+
+« Voilà. Vous êtes contents ? »
+
+Personne ne répond. {b} descend les dernières marches sans regarder en arrière.
+
+{a} vous donne deux jetons pris sur l'amende.
+
+« Pour ta part de la veille. »
+
+Plus haut, des portes s'entrouvrent. Ce soir, certains voisins vous saluent d'un signe de tête.
+== en
+“It's our bag. They pay the landing's fine and they leave.”
+
+{a} looks at you, then nods.
+
+{b} pulls out the tokens with shaking hands. You don't know whether the money came from the delivery or somewhere else.
+
+“There. Happy now?”
+
+Nobody answers. {b} goes down the remaining steps without looking back.
+
+{a} hands you two tokens from the fine.
+
+“For your share of the watch.”
+
+Above you, doors open a crack. Tonight, some neighbours nod as you pass.
+== es
+«Es nuestro saco. Que pague la multa del rellano y se vaya».
+
+{a} te mira y asiente.
+
+{b} saca las fichas con manos temblorosas. No sabes si vienen del transporte o de otra parte.
+
+«Ya está. ¿Contentos?»
+
+Nadie contesta. {b} baja los últimos escalones sin mirar atrás.
+
+{a} te entrega dos fichas de la multa.
+
+«Por tu parte de la vigilancia».
+
+Más arriba se entreabren algunas puertas. Esta noche, varios vecinos te saludan con la cabeza al pasar.
+== hu
+„Ez a mi zsákunk. Fizesse ki a lépcsőház bírságát, és menjen.”
+
+{a} rád néz, aztán bólint.
+
+{b} remegő kézzel zsetonokat vesz elő. Nem tudod, a szállításból származnak-e vagy máshonnan.
+
+„Tessék. Most boldogok vagytok?”
+
+Senki sem felel. {b} hátranézés nélkül lemegy az utolsó lépcsőkön.
+
+{a} két zsetont ad neked a bírságból.
+
+„Az őrségben végzett részedért.”
+
+Fent ajtók nyílnak résnyire. Ma este néhány szomszéd biccent, amikor elhaladsz mellettük.
+@@ night_watch|caught|RESULT|guard
+== fr
+« On arrête là. Si le sac vient d'ici, la garde pourra l'enregistrer. Et les coups aussi. »
+
+{a} tourne lentement la tête vers vous.
+
+« Les coups ? Tu plaisantes ? Après ce qu'on nous a pris ? »
+
+« Il saigne. Tu l'as frappé avant de savoir. »
+
+{b} reste muet. Le sac et vos noms sont finalement consignés au poste.
+
+En repartant, vous entendez {a} marmonner : « On voulait juste pouvoir dormir tranquilles. »
+== en
+“That's enough. If the bag came from here, the guard can record it. And the beating too.”
+
+{a} turns slowly towards you.
+
+“The beating? Are you joking? After everything they took from us?”
+
+“They're bleeding. You hit before asking.”
+
+{b} says nothing. The bag and your names are eventually entered at the guard post.
+
+On the way out, you hear {a} mutter, “We just wanted to sleep without being afraid.”
+== es
+«Basta. Si el saco salió de aquí, la guardia puede registrarlo. Y los golpes también».
+
+{a} gira lentamente la cabeza hacia ti.
+
+«¿Los golpes? ¿Estás de broma? ¿Después de todo lo que nos han quitado?»
+
+«Está sangrando. Pegaste antes de preguntar».
+
+{b} no dice nada. Al final, el saco y vuestros nombres quedan registrados en el puesto de guardia.
+
+Al salir, oyes murmurar a {a}: «Solo queríamos dormir tranquilos».
+== hu
+„Elég. Ha innen van a zsák, az őrség feljegyezheti. Az ütéseket is.”
+
+{a} lassan feléd fordul.
+
+„Az ütéseket? Viccelsz? Azután, amit elvittek tőlünk?”
+
+„Vérzik. Előbb ütöttél, mint kérdeztél.”
+
+{b} hallgat. Végül a zsák és a neveitek bekerülnek az őrposzt nyilvántartásába.
+
+Távozáskor hallod, ahogy {a} morog: „Csak nyugodtan akartunk aludni.”
+@@ night_watch|explanation|TEXT|
+== fr
+Vous retrouvez {b} plus loin, près d'un mur à l'abri des regards. La lèvre a gonflé. {b} tient un morceau de tissu contre son nez.
+
+« Je savais que c'était pas une livraison ordinaire », commence {b}. « Mais on m'a dit : tu prends le sac, tu le portes, on te paie. J'ai pas posé de questions. »
+
+« Tu savais qu'on avait volé des rations ? »
+
+« Je savais que ça sentait mauvais. Je savais pas à qui elles manquaient. »
+
+La main qui tient le tissu retombe.
+
+« Je peux te donner le nom de la personne qui m'a payé. Sauf qu'après, elle saura très vite qui a parlé. Et les autres porteurs aussi. »
+
+Un long silence.
+
+« Tu voulais que je dise la vérité. Voilà ce que je peux dire. Le reste, ça va retomber sur des gens qui portent des sacs pour manger. »
+== en
+You find {b} farther on, by a wall out of sight. Their lip is swollen. They hold a piece of cloth against their nose.
+
+“I knew it wasn't an ordinary delivery,” {b} begins. “But they said, take the bag, carry it, get paid. I didn't ask questions.”
+
+“Did you know the rations were stolen?”
+
+“I knew it was shady. I didn't know who was going without them.”
+
+{b} lowers the hand holding the cloth.
+
+“I can give you the name of the person who paid me. Except they'll know who talked. So will the other carriers.”
+
+A long silence.
+
+“You wanted the truth. That's what I can tell you. The rest is going to land on people who carry bags so they can eat.”
+== es
+Encuentras a {b} más adelante, junto a una pared apartada de las miradas. Tiene el labio hinchado y se aprieta un trozo de tela contra la nariz.
+
+«Sabía que no era un transporte normal», empieza {b}. «Pero me dijeron: coge el saco, llévalo y te pagamos. No pregunté».
+
+«¿Sabías que habían robado las raciones?»
+
+«Sabía que olía mal. No sabía a quién se las habían quitado».
+
+{b} baja la mano que sostiene la tela.
+
+«Puedo darte el nombre de quien me pagó. Pero se enterará enseguida de quién habló. Los demás porteadores también».
+
+Se hace un largo silencio.
+
+«Querías la verdad. Es lo que puedo contarte. Lo demás caerá sobre gente que carga sacos para poder comer».
+== hu
+Odébb, a tekintetek elől védett falnál találod meg {b} alakját. Az ajka feldagadt, az orrához egy rongyot szorít.
+
+„Tudtam, hogy ez nem szokványos szállítás” – kezdi {b}. „De azt mondták: fogd a zsákot, vidd el, fizetünk. Nem kérdeztem.”
+
+„Tudtad, hogy az adagokat ellopták?”
+
+„Tudtam, hogy bűzlik az ügy. Azt nem, hogy kitől vették el.”
+
+{b} leengedi a rongyot tartó kezét.
+
+„Megmondhatom, ki fizetett. Csakhogy rögtön tudni fogja, ki beszélt. A többi hordár is.”
+
+Hosszú csend következik.
+
+„Az igazságot akartad. Ennyit tudok elmondani. A többi olyan emberekre fog visszaütni, akik azért cipelnek zsákokat, hogy ehessenek.”
+@@ night_watch|explanation|RESULT|settle
+== fr
+« Tu pourrais rendre ce que tu as gagné sur le transport. Pas pour t'acheter le silence des voisins. Pour qu'ils récupèrent au moins quelque chose. »
+
+{b} réfléchit, puis accepte.
+
+Vous remontez ensemble jusqu'au palier. {a} prend les jetons sans sourire.
+
+« Et le sac ? »
+
+« Je peux pas le faire revenir », répond {b}.
+
+Personne n'est satisfait. Mais cette fois, la planche reste contre le mur pendant qu'on parle.
+== en
+“You could return what you earned carrying it. Not to buy the neighbours' silence. So they at least get something back.”
+
+{b} thinks, then agrees.
+
+You walk back to the landing together. {a} takes the tokens without smiling.
+
+“And the bag?”
+
+“I can't make it come back,” {b} says.
+
+Nobody's satisfied. But this time the plank stays against the wall while people talk.
+== es
+«Podrías devolver lo que ganaste llevando el saco. No para comprar el silencio de los vecinos. Para que al menos recuperen algo».
+
+{b} lo piensa y acepta.
+
+Volvéis juntos al rellano. {a} toma las fichas sin sonreír.
+
+«¿Y el saco?»
+
+«No puedo hacerlo aparecer», responde {b}.
+
+Nadie queda satisfecho. Pero esta vez la tabla sigue apoyada contra la pared mientras hablan.
+== hu
+„Visszaadhatnád, amit a szállításért kaptál. Nem azért, hogy megvedd a szomszédok hallgatását. Hanem hogy legalább valami visszakerüljön hozzájuk.”
+
+{b} gondolkodik, majd beleegyezik.
+
+Együtt mentek vissza a lépcsőházba. {a} mosoly nélkül veszi át a zsetonokat.
+
+„És a zsák?”
+
+„Azt nem tudom visszavarázsolni” – feleli {b}.
+
+Senki sem elégedett. De ezúttal a deszka a fal mellett marad, amíg beszélgetnek.
+@@ night_watch|explanation|RESULT|leverage
+== fr
+« Je garde ton nom pour moi. En échange, tu me devras un service. »
+
+{b} vous fixe un moment.
+
+« Tu parles comme la personne qui m'a donné le sac. »
+
+Vous ne répondez pas. {b} essuie encore son nez.
+
+« D'accord. Un service. Un seul. Après ça, tu me laisses tranquille. »
+
+L'accord est conclu, mais {b} s'éloigne sans vous remercier.
+== en
+“I'll keep your name to myself. In return, you'll owe me a favour.”
+
+{b} stares at you for a while.
+
+“You sound like the person who gave me the bag.”
+
+You don't answer. {b} wipes their nose again.
+
+“All right. One favour. Just one. After that, leave me alone.”
+
+The deal is made, but {b} walks away without thanking you.
+== es
+«Me guardaré tu nombre. A cambio, me deberás un favor».
+
+{b} te observa un rato.
+
+«Hablas igual que quien me dio el saco».
+
+No respondes. {b} vuelve a limpiarse la nariz.
+
+«Vale. Un favor. Uno solo. Después me dejas en paz».
+
+El trato queda cerrado, pero {b} se marcha sin darte las gracias.
+== hu
+„Nem adom ki a neved. Cserébe tartozol nekem egy szívességgel.”
+
+{b} egy ideig rád mered.
+
+„Pont úgy beszélsz, mint aki a zsákot adta.”
+
+Nem felelsz. {b} újra megtörli az orrát.
+
+„Jó. Egy szívesség. Egyetlenegy. Utána békén hagysz.”
+
+Az alku megköttetett, de {b} köszönet nélkül távozik.
+@@ night_watch|official|TEXT|
+== fr
+Au poste de garde, vous attendez devant un comptoir presque vide. Une horloge au mur ne fonctionne plus. {c} finit par venir avec votre déposition.
+
+« Alors. Un sac de rations disparu. Une personne retrouvée avec le sac. »
+
+{c} tourne la page.
+
+« Et un coup de planche donné par {a}. C'est vous qui l'avez écrit ? »
+
+Vous confirmez.
+
+« Très bien. Je pose la question parce que les voisins demandent toujours qu'on note les vols, mais beaucoup moins souvent ce qu'ils ont fait à celui qu'ils ont attrapé. »
+
+{c} trace deux lignes sur le formulaire.
+
+« Je peux noter les deux. Ou je peux enregistrer que vous retirez votre déposition. Mais je ne vais pas faire comme si la moitié de la scène n'avait pas eu lieu. »
+
+La plume reste suspendue au-dessus de la première ligne.
+== en
+At the guard post, you wait by an almost empty counter. A clock on the wall has stopped. {c} eventually comes over with your statement.
+
+“So. A missing bag of rations. Someone found carrying it.”
+
+{c} turns the page.
+
+“And {a} hitting someone with a wooden plank. You wrote that?”
+
+You confirm it.
+
+“Right. I ask because neighbours always want thefts written down, but aren't quite so eager to record what they did to the person they caught.”
+
+{c} draws two lines on the form.
+
+“I can record both. Or I can record that you're withdrawing your statement. But I won't pretend half the scene didn't happen.”
+
+The pen hangs above the first line.
+== es
+En el puesto de guardia esperas ante un mostrador casi vacío. Un reloj de pared lleva tiempo parado. {c} aparece por fin con tu declaración.
+
+«Bien. Un saco de raciones desaparecido. Una persona encontrada con el saco».
+
+{c} pasa la página.
+
+«Y un golpe con una tabla dado por {a}. ¿Eso lo has escrito tú?»
+
+Lo confirmas.
+
+«Bien. Pregunto porque los vecinos siempre quieren que anotemos los robos, pero no tanto lo que hicieron con la persona a la que atraparon».
+
+{c} traza dos líneas en el formulario.
+
+«Puedo registrar las dos cosas. O puedo dejar constancia de que retiras la declaración. Pero no voy a fingir que la mitad de la escena no ocurrió».
+
+La pluma queda suspendida sobre la primera línea.
+== hu
+Az őrposzton egy majdnem üres pultnál vársz. A falióra rég megállt. {c} végül a vallomásoddal a kezében megjelenik.
+
+„Tehát. Eltűnt egy adagokkal teli zsák. Valakinél megtalálták.”
+
+{c} lapoz.
+
+„És egy ütés, amelyet {a} mért rá egy deszkával. Ezt te írtad?”
+
+Megerősíted.
+
+„Rendben. Csak azért kérdezem, mert a szomszédok mindig fel akarják jegyeztetni a lopást, de azt már kevésbé, mit tettek azzal, akit elkaptak.”
+
+{c} két sort húz az űrlapon.
+
+„Mindkettőt beírhatom. Vagy rögzíthetem, hogy visszavonod a vallomást. De nem fogok úgy tenni, mintha az eset fele meg sem történt volna.”
+
+A toll az első sor fölött vár.
+@@ night_watch|official|RESULT|both
+== fr
+« Note les deux. Le sac et les coups. »
+
+{c} remplit les lignes, puis tourne le formulaire vers vous.
+
+« Lis avant de signer. Surtout celle-là. »
+
+Vous signez. Une copie partira au palier.
+
+En sortant, vous pensez aux voisins derrière les portes. Ils voulaient qu'on reconnaisse le vol. Il faudra aussi leur expliquer pourquoi vous n'avez pas effacé les coups.
+== en
+“Record both. The bag and the beating.”
+
+{c} fills in both lines and turns the form towards you.
+
+“Read it before signing. Especially that line.”
+
+You sign. A copy will go to the landing.
+
+On your way out, you think of the neighbours behind their doors. They wanted the theft acknowledged. You'll also have to explain why you didn't erase the beating.
+== es
+«Anota las dos cosas. El saco y los golpes».
+
+{c} rellena ambas líneas y gira el formulario hacia ti.
+
+«Lee antes de firmar. Sobre todo esa línea».
+
+Firmas. Enviarán una copia al rellano.
+
+Al salir, piensas en los vecinos detrás de sus puertas. Querían que se reconociera el robo. También tendrás que explicar por qué no borraste los golpes.
+== hu
+„Írd be mindkettőt. A zsákot és az ütéseket is.”
+
+{c} kitölti a két sort, majd eléd fordítja az űrlapot.
+
+„Olvasd el, mielőtt aláírod. Főleg azt a sort.”
+
+Aláírod. Egy másolat a lépcsőházba kerül.
+
+Távozáskor a zárt ajtók mögött élő szomszédokra gondolsz. A lopást el akarták ismertetni. Azt is meg kell majd magyaráznod, miért nem törölted ki az ütéseket.
+@@ night_watch|official|RESULT|withdraw
+== fr
+« Alors je retire ma déposition. »
+
+{c} vous regarde un instant, puis remplit la case correspondante.
+
+« Très bien. Mais les autres personnes présentes peuvent encore parler, si elles le veulent. »
+
+Vous rendez la plume. {c} pose le dossier dans une pile qui ne semble pas près d'être vidée.
+
+« Ça ne s'efface pas parce que vous partez », ajoute {c}, sans lever les yeux.
+== en
+“Then I'm withdrawing my statement.”
+
+{c} looks at you for a moment, then ticks the relevant box.
+
+“Very well. But the other people who were there can still speak, if they choose.”
+
+You return the pen. {c} places the file on a stack that doesn't look likely to shrink soon.
+
+“It doesn't vanish just because you leave,” {c} adds without looking up.
+== es
+«Entonces retiro mi declaración».
+
+{c} te mira un momento y marca la casilla correspondiente.
+
+«Muy bien. Pero las demás personas que estuvieron allí aún pueden hablar, si quieren».
+
+Devuelves la pluma. {c} coloca el expediente en una pila que no parece que vaya a bajar pronto.
+
+«No desaparece solo porque te marches», añade {c} sin levantar la vista.
+== hu
+„Akkor visszavonom a vallomásomat.”
+
+{c} egy pillanatig rád néz, aztán bejelöli a megfelelő rubrikát.
+
+„Rendben. De a többi jelenlévő még beszélhet, ha akar.”
+
+Visszaadod a tollat. {c} egy olyan halom tetejére teszi az aktát, amely aligha fog hamar elfogyni.
+
+„Attól nem tűnik el, hogy te elmész” – teszi hozzá {c} fel sem nézve.

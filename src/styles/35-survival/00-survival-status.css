@@ -1,0 +1,190 @@
+/* =========================================================
+   SOUPIR: THE BASTION — SIDEBAR SURVIVAL STATUS
+   ========================================================= */
+
+.sidebar-survival-status {
+    display: flex;
+    flex-direction: column;
+    gap: 0.48rem;
+    margin: 0 0 0.72rem;
+    padding: 0.62rem 0.72rem;
+    background: rgba(7, 8, 9, 0.52);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.sidebar-need-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.45rem;
+    margin-bottom: 0.18rem;
+}
+
+.sidebar-need-label {
+    color: #ded8cf;
+    font-size: 0.69rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.sidebar-need-state {
+    overflow: hidden;
+    color: #aaa39a;
+    font-size: 0.64rem;
+    line-height: 1.15;
+    text-align: right;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.sidebar-need-track {
+    position: relative;
+    height: 0.38rem;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-need-fill {
+    display: block;
+    height: 100%;
+    min-width: 0;
+    transition: width 180ms ease;
+}
+
+.sidebar-need-thirst .sidebar-need-fill {
+    background: #5d8792;
+}
+
+.sidebar-need-hunger .sidebar-need-fill {
+    background: #a87852;
+}
+
+.sidebar-need-fatigue .sidebar-need-fill {
+    background: #847a6f;
+}
+
+.sidebar-need-stress .sidebar-need-fill {
+    background: #8b6f86;
+}
+
+.sidebar-need.need-level-3 .sidebar-need-fill {
+    background: #b56d42;
+}
+
+.sidebar-need.need-level-4 .sidebar-need-fill,
+.sidebar-need.need-level-5 .sidebar-need-fill {
+    background: #a83f32;
+}
+
+.sidebar-need.need-level-3 .sidebar-need-state,
+.sidebar-need.need-level-4 .sidebar-need-state,
+.sidebar-need.need-level-5 .sidebar-need-state {
+    color: #e1b08f;
+}
+
+.sidebar-injury-status {
+    display: flex;
+    flex-direction: column;
+    gap: 0.18rem;
+    margin-top: 0.12rem;
+    padding: 0.48rem 0.52rem;
+    color: #e5c5b6;
+    background: rgba(92, 25, 20, 0.3);
+    border-left: 3px solid #9d4b3e;
+    font-size: 0.68rem;
+    line-height: 1.3;
+}
+
+.sidebar-injury-status strong {
+    color: #efc4ae;
+    font-size: 0.67rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.sidebar-injury-status.injury-critical {
+    background: rgba(115, 20, 16, 0.42);
+    border-left-color: #c75d4d;
+}
+
+.inventory-consume-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.75rem;
+}
+
+.inventory-consume-actions button {
+    appearance: none;
+    padding: 0.48rem 0.65rem;
+    color: #eeeae3;
+    background: rgba(184, 117, 71, 0.12);
+    border: 1px solid rgba(184, 117, 71, 0.32);
+    font: inherit;
+    cursor: pointer;
+}
+
+.inventory-consume-actions button:hover:not(:disabled) {
+    background: rgba(184, 117, 71, 0.26);
+}
+
+.inventory-consume-actions button:disabled {
+    opacity: 0.42;
+    cursor: not-allowed;
+}
+
+.inventory-consume-result {
+    margin: 0.65rem 0 0;
+    padding: 0.5rem 0.6rem;
+    color: #d6d0c7;
+    background: rgba(255, 255, 255, 0.04);
+    border-left: 2px solid rgba(184, 117, 71, 0.65);
+}
+
+.sidebar-health-status {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.45rem;
+    margin-top: 0.08rem;
+    padding-top: 0.42rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.67rem;
+}
+
+.sidebar-health-status strong {
+    color: #ded8cf;
+    font-size: 0.67rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.sidebar-health-status span {
+    color: #aaa39a;
+    text-align: right;
+}
+
+.sidebar-health-status.health-poor span,
+.sidebar-health-status.health-critical span {
+    color: #e1b08f;
+}
+
+.sidebar-health-status.health-critical {
+    padding: 0.42rem 0.48rem;
+    background: rgba(115, 20, 16, 0.28);
+    border-top-color: rgba(199, 93, 77, 0.45);
+}
+
+.survival-activity-warning {
+    margin: 0 0 0.75rem;
+    padding: 0.68rem 0.75rem;
+    color: #e6d5c8;
+    background: rgba(112, 48, 31, 0.22);
+    border-left: 3px solid rgba(184, 117, 71, 0.78);
+}
+
+.survival-warning-reasons {
+    margin-bottom: 0.85rem;
+}

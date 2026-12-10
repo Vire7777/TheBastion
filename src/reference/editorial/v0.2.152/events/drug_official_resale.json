@@ -1,0 +1,168 @@
+{
+  "sequence": 29,
+  "id": "drug_official_resale",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.event.drug_official_resale.result.callout",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_official_resale.result.gone",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_official_resale.result.leave",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_official_resale.scene",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.denied",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.noMoney",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.noCapacity",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.soldOut",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.success",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.trade.caught",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 3,
+  "localized_changes": 9,
+  "notes": "Dix clés relues en quatre langues : quatre textes propres à official_resale et six retours communs drugs.trade. Les quatre textes de scène/résultat déjà naturels sont conservés, ainsi que denied/noMoney/noCapacity. SoldOut reste valable si le commerce est bloqué sans stock réellement épuisé ; success EN accepte toutes les qualités, y compris adulterated, sans article incorrect. Caught montre la confiscation sans commentaire général sur le réseau ; aucune affirmation sur les jetons, car ce retour commun sert aussi à un achat à crédit. Achat, saisie, prix, qualité et effets inchangés.",
+  "entries": {
+    "drugs.trade.soldOut": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Il ne reste rien aujourd’hui. Tout ce qui pouvait circuler a déjà changé de mains.",
+        "after": "« Je n’ai rien à te vendre pour le moment. »"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Nothing is left for today. Whatever stock existed has already changed hands.",
+        "after": "\"Nothing to sell you right now.\""
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Hoy no queda nada. Todo lo que podía circular ya ha cambiado de manos.",
+        "after": "«Ahora mismo no tengo nada que venderte.»"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Mára nem maradt semmi. Ami forgalomba kerülhetett, már gazdát cserélt.",
+        "after": "„Most nincs mit eladnom neked.”"
+      }
+    },
+    "drugs.trade.success": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Une dose {quality} contre {price} jetons. L’échange dure le temps d’une poignée de main.",
+        "after": "Une dose {quality} contre {price} jetons. L’échange dure le temps d’une poignée de main."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "A {quality} dose for {price} tokens. The exchange takes as long as a handshake.",
+        "after": "You receive the {quality} dose for {price} tokens. The exchange takes as long as a handshake."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Una dosis {quality} por {price} fichas. El intercambio dura lo que un apretón de manos.",
+        "after": "Una dosis {quality} por {price} fichas. El intercambio dura lo que un apretón de manos."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Egy {quality} adag {price} zsetonért. Az egész nem tart tovább egy kézfogásnál.",
+        "after": "Egy {quality} adag {price} zsetonért. Az egész nem tart tovább egy kézfogásnál."
+      }
+    },
+    "drugs.trade.caught": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Un garde vous arrête avant que vous ayez fait trois pas. La dose est confisquée. Le reste du réseau, lui, ne semble presser personne.",
+        "after": "Un garde vous arrête avant que vous ayez fait trois pas. La fiole passe dans sa main. « Confisquée. »"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "A guard stops you before you've gone three steps. The dose is confiscated. The rest of the network, meanwhile, doesn't seem to be anybody's priority.",
+        "after": "A guard stops you before you have gone three steps. The flask is taken from you. \"Confiscated.\""
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Un guardia te para antes de que hayas dado tres pasos. Confiscan la dosis. El resto de la red, en cambio, no parece correrle prisa a nadie.",
+        "after": "Un guardia te para antes de que hayas dado tres pasos. El frasco pasa a su mano. «Confiscado.»"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Egy őr megállít, mielőtt három lépést tehetnél. Az adagot elkobozzák. A hálózat többi része viszont láthatóan senkit sem sürget.",
+        "after": "Egy őr megállít, mielőtt három lépést tehetnél. Elveszi tőled az üveget. „Elkobozva.”"
+      }
+    }
+  }
+}

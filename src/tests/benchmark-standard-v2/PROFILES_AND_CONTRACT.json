@@ -1,0 +1,36 @@
+{
+  "protocolId": "SOUPIR_BENCHMARK_STANDARD_V2_2026-11-10",
+  "immutable": true,
+  "previousBenchmark": "SOUPIR_BENCHMARK_STANDARD_V1_2026-11-04",
+  "worldSeeds": [
+    "auditv2:A",
+    "auditv2:B",
+    "auditv2:C",
+    "auditv2:D",
+    "auditv2:E"
+  ],
+  "profileIds": [
+    "habitue",
+    "explorateur-fidele",
+    "a-lecoute",
+    "artiste",
+    "mafieux",
+    "politique"
+  ],
+  "rules": {
+    "lanes": [
+      "social-careers"
+    ],
+    "maxConversations": 3,
+    "allowedDays": [
+      30,
+      100,
+      300
+    ],
+    "roleActions": "real gameplay APIs only; never auto-join, auto-win, auto-promote, fabricate stock or council vacancy",
+    "narrativeObservation": "player knowledge only after rendered conversations",
+    "socialClock": "fixed daily observations; time and travel here are NOT a survival simulation",
+    "survival": "not validated by social-careers lane; separate survival campaign required",
+    "comparability": "V2 only against V2 with same game version, seed, profile, horizon and lane; never compare V1 numbers directly"
+  }
+}

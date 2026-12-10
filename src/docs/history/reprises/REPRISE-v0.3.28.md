@@ -1,0 +1,3 @@
+# REPRISE — SOUPIR: The Bastion v0.3.28
+
+Version officielle issue exclusivement de v0.3.27: correction de `dossier.employment.underworld` + 105 descriptions contextuelles d'objets dans les quatre langues; boutons d'aide consultatifs accessibles dans inventaire, marchés, entrepôts, logement. 567 modules JS, 13 quartiers, 103 assets, 68 licences audio contrôlées. Suite complète: 2885 tests Node réussis, 16 tranches; 1287 assertions additionnelles de descriptions, compilation Tweego 2.1.1, audit i18n 52520 valeurs. Parcours Chromium des infobulles, de l'inventaire, des actions, des Hauts Quartiers et du manoir. La longue simulation de Chronique est connue comme lente et ne fait pas partie de cette certification navigateur. Aucun changement de mécanique ni de recettes.

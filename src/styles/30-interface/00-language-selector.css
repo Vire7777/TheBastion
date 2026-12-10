@@ -1,0 +1,55 @@
+/* =========================================================
+   SOUPIR: THE BASTION — MULTILINGUAL INTERFACE
+   ========================================================= */
+
+html[lang="fr"] #story-title::after {
+    content: "LE BASTION";
+}
+
+html[lang="es"] #story-title::after {
+    content: "EL BASTIÓN";
+}
+
+html[lang="hu"] #story-title::after {
+    content: "A BÁSTYA";
+}
+
+.language-selector {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-top: 1.15rem;
+}
+
+.language-button {
+    appearance: none;
+    padding: 0.42rem 0.85rem;
+    color: #d8d2c9;
+    background: rgba(8, 9, 10, 0.72);
+    border: 1px solid rgba(211, 159, 111, 0.42);
+    border-radius: 2px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.language-button:hover,
+.language-button.selected {
+    color: #fff;
+    background: rgba(145, 83, 45, 0.78);
+    border-color: #d59a69;
+}
+
+@media screen and (max-width: 700px) {
+    .language-selector {
+        margin-top: 0.85rem;
+    }
+
+    .language-button {
+        font-size: 0.72rem;
+    }
+}

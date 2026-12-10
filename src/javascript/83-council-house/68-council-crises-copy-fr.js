@@ -1,0 +1,30 @@
+"use strict";
+setup.translations = setup.translations || {};
+setup.translations.fr = setup.translations.fr || {};
+Object.assign(setup.translations.fr, {
+  "council.affairs093.title": "Affaires collectives",
+  "council.affairs093.crisis": "Un dossier est ouvert au Conseil : {kind}. {count} habitants concernés depuis le {date}.",
+  "council.affairs093.none": "Aucun dossier collectif n’est actuellement ouvert.",
+  "council.affairs093.kind.water": "eau potable",
+  "council.affairs093.kind.food": "nourriture",
+  "council.affairs093.petition": "Demander l’examen de ce dossier (30 min)",
+  "council.affairs093.pending": "Le Conseil examinera la demande à partir du {date}.",
+  "council.affairs093.recent": "Dernier dossier ({kind}) : {result}. Mesures effectuées : {count}.",
+  "council.affairs093.result.approved": "accepté",
+  "council.affairs093.result.declined": "refusé",
+  "council.affairs093.support.title": "Soutiens nominatifs : {count}",
+  "council.affairs093.support.intro": "Chaque jour, vous pouvez demander l’appui d’un habitant présent au Conseil. Une aide dont il se souvient et la confiance qu’il vous porte comptent davantage que votre réputation.",
+  "council.affairs093.support.ask": "Demander le soutien public de {name} (30 min)",
+  "council.affairs093.support.yes": "{name} accepte que vous inscriviez son nom parmi vos soutiens. « D'accord. Je peux dire que je vous soutiens. Mais si on me demande ce que vous ferez une fois au Conseil, je leur dirai de vous poser la question. Pas à moi. » La personne vous regarde pour vérifier que vous avez compris. Son soutien est enregistré, pas votre élection.",
+  "council.affairs093.support.no": "{name} préfère ne pas vous soutenir.",
+  "council.affairs093.support.no.service": "{name} ne donne pas son nom. « Vous me demandez de prendre position pour vous. Mais qu'est-ce que je pourrais raconter si quelqu'un me demandait pourquoi ? Je ne vais pas inventer une réponse. » La personne préfère attendre des actes. Aucun soutien n'est enregistré.",
+  "council.affairs093.support.no.confidence": "{name} vous écoute jusqu'au bout. « Je ne dis pas que vous n'avez rien fait. Je dis que mettre mon nom sur votre liste, c'est autre chose. Je ne suis pas prêt. » La réponse est polie, mais ne laisse pas de place au doute : pas de soutien aujourd'hui.",
+  "council.affairs093.support.no.no": "{name} secoue doucement la tête. « Vous m'avez écouté, et je ne l'oublie pas. Mais on ne peut pas me demander de répondre de vos décisions parce qu'on a parlé ensemble. » La personne ne signe pas. Votre conversation ne vaut pas soutien public.",
+  "council.affairs093.petition.accepted": "Votre demande est enregistrée. Le Conseil l’examinera à partir du {date}.",
+  "council.affairs093.decision.approved": "Le Conseil a autorisé une redistribution. Le relevé fait état de {count} remises réellement effectuées ; il ne dit pas combien de personnes sont reparties les mains vides.",
+  "council.affairs093.decision.declined": "Le Conseil n’a pas autorisé la redistribution. La requête reste classée avec la décision. Aucune remise n’a été ordonnée.",
+  "council.affairs093.decision.water.approved": "Le Conseil a autorisé une redistribution d’eau. Le relevé dénombre {count} remises effectives. À côté du chiffre, quelqu’un a noté : « Gourdes, pas promesses. »",
+  "council.affairs093.decision.water.declined": "La demande d’eau a été rejetée. Un greffier a barré la case « distribution » sans remplir celle des noms. Aucune gourde n’a été remise par cette décision.",
+  "council.affairs093.decision.food.approved": "Le Conseil a approuvé le partage de nourriture. Le relevé enregistre {count} remises effectives. Les signatures occupent une petite colonne ; les discussions qui ont précédé le vote n’y figurent pas.",
+  "council.affairs093.decision.food.declined": "Le Conseil a refusé le partage des vivres. Le nombre d’interventions reste à zéro. Le procès-verbal tient sur quelques lignes ; les repas manquants, eux, ne disparaissent pas du dossier.",
+});

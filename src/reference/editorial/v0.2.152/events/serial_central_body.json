@@ -1,0 +1,110 @@
+{
+  "sequence": 59,
+  "id": "serial_central_body",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "serial.central.lead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.central.result.inspect",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.central.result.inspect_unclear",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.central.result.leave",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.central.result.listen",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.water_destroyed_after_death",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 2,
+  "localized_changes": 2,
+  "notes": "Six clés relues dans les quatre langues, dont l’indice partagé. Scène, témoignages et issues déjà concrets conservés ; seules une référence genrée à la personne responsable en français et une tournure hongroise ont été retouchées. Le porteur d’eau reste le corps masculin établi dans la fiction, sans casting variable. Fiole détruite volontairement après le meurtre et argent intact inchangés. Indice inscrit dès l’ouverture, y compris si la foule a piétiné les traces ou si le joueur part. Aucun effet ni ordre entre lieux ajouté.",
+  "entries": {
+    "serial.central.lead": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Derrière la citerne commune, des gens se sont attroupés et parlent bas. Au milieu, un porteur d'eau gît entre deux renforts métalliques, sa bourse encore pleine de jetons à la ceinture. Près de sa main, une fiole d'eau de mycélium a été écrasée sous un talon. Exprès.",
+        "after": "Derrière la citerne commune, des gens se sont attroupés et parlent bas. Au milieu, un porteur d'eau gît entre deux renforts métalliques, sa bourse encore pleine de jetons à la ceinture. Près de sa main, une fiole d'eau de mycélium a été écrasée sous un talon. Exprès."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Behind the communal cistern, people have gathered and are talking quietly. In the middle, a water-runner lies dead between two support braces, his pouch still full of tokens at his belt. Near his hand, a mycelium-water vial has been ground under a heel. On purpose.",
+        "after": "Behind the communal cistern, people have gathered and are talking quietly. In the middle, a water-runner lies dead between two support braces, his pouch still full of tokens at his belt. Near his hand, a mycelium-water vial has been ground under a heel. On purpose."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Detrás de la cisterna comunal se ha reunido gente que habla en voz baja. En medio, un aguador yace muerto entre dos soportes metálicos, con la bolsa aún llena de fichas en el cinturón. Junto a su mano, alguien ha aplastado con el talón una ampolla de agua de micelio. A propósito.",
+        "after": "Detrás de la cisterna comunal se ha reunido gente que habla en voz baja. En medio, un aguador yace muerto entre dos soportes metálicos, con la bolsa aún llena de fichas en el cinturón. Junto a su mano, alguien ha aplastado con el talón una ampolla de agua de micelio. A propósito."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A közös víztartály mögött emberek gyűltek össze, és halkan beszélnek. Középen egy vízhordó fekszik holtan két fém merevítő között, övén a zsetonokkal még mindig teli erszény. A keze mellett valaki egy sarokkal széttaposott egy micéliumvizes fiolát. Szándékosan.",
+        "after": "A közös víztartály mögött emberek gyűltek össze, és halkan beszélnek. Középen egy vízhordó fekszik holtan két fém merevítő között, övén a zsetonokkal még mindig teli erszény. A keze mellett valaki cipősarokkal zúzott szét egy micéliumvizes fiolát. Szándékosan."
+      }
+    },
+    "serial.central.result.inspect": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Personne n'a touché aux jetons. La fiole, elle, a été brisée quand le sang commençait déjà à sécher : après coup, donc. Celui qui a fait ça voulait détruire l'eau, pas dépouiller un mort.",
+        "after": "Personne n’a touché aux jetons. La fiole, elle, a été brisée quand le sang commençait déjà à sécher : après coup, donc. Quelqu’un voulait détruire l’eau, pas dépouiller ce mort."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Nobody touched the tokens. The vial, though, was broken when the blood had already begun to dry: afterwards, then. Whoever did this wanted to destroy the water, not rob a dead man.",
+        "after": "Nobody touched the tokens. The vial, though, was broken when the blood had already begun to dry: afterwards, then. Whoever did this wanted to destroy the water, not rob a dead man."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Nadie ha tocado las fichas. La ampolla, en cambio, se rompió cuando la sangre ya empezaba a secarse: después, por tanto. Quien hizo esto quería destruir el agua, no desvalijar a un muerto.",
+        "after": "Nadie ha tocado las fichas. La ampolla, en cambio, se rompió cuando la sangre ya empezaba a secarse: después, por tanto. Quien hizo esto quería destruir el agua, no desvalijar a un muerto."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A zsetonokhoz senki sem nyúlt. A fiolát viszont akkor törték össze, amikor a vér már száradni kezdett: utólag tehát. Aki ezt tette, a vizet akarta elpusztítani, nem egy halottat kifosztani.",
+        "after": "A zsetonokhoz senki sem nyúlt. A fiolát viszont akkor törték össze, amikor a vér már száradni kezdett: utólag tehát. Aki ezt tette, a vizet akarta elpusztítani, nem egy halottat kifosztani."
+      }
+    }
+  }
+}

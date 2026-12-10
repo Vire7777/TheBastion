@@ -1,0 +1,130 @@
+{
+  "sequence": 15,
+  "id": "barracks_package_return",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "barracks.daily.packageReturn.result.harmless",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.packageReturn.result.returned",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 2,
+  "localized_changes": 8,
+  "notes": "Deux résultats relus et repris. Le retard réel d'au moins une heure rend possible la remarque sur les deux minutes promises. Variante inoffensive : sangles et pièces visibles ; autre variante : paquet rendu fermé, contenu non révélé. Aucun paiement ou service supplémentaire promis.",
+  "entries": {
+    "barracks.daily.packageReturn.result.harmless": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "{name} revient et entrouvre le paquet en le reprenant : des sangles, quelques pièces de réparation. Rien d'autre. « Merci. » Cela aurait été plus simple de commencer par là.",
+        "after": "Quand {name} revient, vous lui tendez le paquet. « Deux minutes, hein ? » L'emballage s'entrouvre et laisse voir des sangles et quelques pièces de réparation. « J'ai fait au plus vite. Merci. » Vous auriez tout de même aimé savoir ce que vous gardiez."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "{name} returns and opens the parcel a little while taking it back: straps, a few repair parts. Nothing else. \"Thanks.\" That would have been simpler to explain at the start.",
+        "after": "When {name} returns, you hold out the parcel. \"Two minutes, was it?\" As they take it, a gap reveals straps and a few repair parts. \"As quick as I could. Thanks.\" You would still have liked to know what you were holding."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "{name} vuelve y entreabre el paquete al recogerlo: correas, unas piezas de reparación. Nada más. «Gracias.» Habría sido más sencillo explicarlo al principio.",
+        "after": "Cuando vuelve {name}, le tiendes el paquete. «Dos minutos, ¿no?» El envoltorio se entreabre y deja ver correas y unas piezas de reparación. «He ido lo más rápido que he podido. Gracias.» Aun así, te habría gustado saber qué estabas guardando."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "{name} visszatér, és visszavéve kicsit kinyitja a csomagot: szíjak, néhány javítóalkatrész. Semmi más. „Kösz.” Egyszerűbb lett volna ezzel kezdeni.",
+        "after": "Amikor {name} visszajön, odanyújtod a csomagot. „Két perc, mi?” Átvétel közben szétnyílik annyira, hogy szíjakat és néhány javítóalkatrészt láss benne. „Siettem, ahogy tudtam. Kösz.” Azért jó lett volna előre tudni, mit őrzöl."
+      }
+    },
+    "barracks.daily.packageReturn.result.returned": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "{name} vous retrouve plus tard, reprend le paquet sans l'ouvrir et vous adresse un regard qui ressemble presque à de la gratitude. Ce qu'il contenait n'est plus votre problème.",
+        "after": "Vous avez encore le paquet quand {name} vous retrouve. « Tu l'as pas ouvert ? » Vous le rendez tel quel. Les doigts vérifient aussitôt l'emballage, puis la voix se détend. « Merci. J'en avais besoin. »"
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "{name} finds you later, takes the bundle without opening it and gives you a look that is almost gratitude. Whatever was inside is no longer your problem.",
+        "after": "You still have the parcel when {name} finds you. \"You didn't open it?\" You hand it back as it was. Fingers check the wrapping at once, then the voice relaxes. \"Thanks. That really helped.\""
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "{name} te encuentra más tarde, recupera el paquete sin abrirlo y te dirige una mirada que casi parece gratitud. Lo que hubiera dentro ya no es problema tuyo.",
+        "after": "Aún llevas el paquete cuando {name} te encuentra. «¿No lo has abierto?» Lo devuelves tal como estaba. Sus dedos comprueban el envoltorio enseguida y luego la voz se relaja. «Gracias. Me has hecho un favor.»"
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "{name} később megtalál, bontatlanul átveszi a csomagot, és majdnem hálás pillantást vet rád. Bármi volt benne, többé nem a te problémád.",
+        "after": "Még nálad van a csomag, amikor {name} megtalál. „Nem nyitottad ki?” Ugyanúgy adod vissza, ahogy kaptad. Az ujjai rögtön ellenőrzik a csomagolást, aztán oldódik a hangja. „Kösz. Sokat segítettél.”"
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "Accord implicite du bénéficiaire évité dans la réplique française : « Merci. J’en avais besoin. »",
+      "entries": {
+        "barracks.daily.packageReturn.result.returned": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Vous avez encore le paquet quand {name} vous retrouve. « Tu l'as pas ouvert ? » Vous le rendez tel quel. Les doigts vérifient aussitôt l'emballage, puis la voix se détend. « Merci. Ça m'a bien aidé. »",
+            "after": "Vous avez encore le paquet quand {name} vous retrouve. « Tu l'as pas ouvert ? » Vous le rendez tel quel. Les doigts vérifient aussitôt l'emballage, puis la voix se détend. « Merci. J'en avais besoin. »"
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "You still have the parcel when {name} finds you. \"You didn't open it?\" You hand it back as it was. Fingers check the wrapping at once, then the voice relaxes. \"Thanks. That really helped.\"",
+            "after": "You still have the parcel when {name} finds you. \"You didn't open it?\" You hand it back as it was. Fingers check the wrapping at once, then the voice relaxes. \"Thanks. That really helped.\""
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "Aún llevas el paquete cuando {name} te encuentra. «¿No lo has abierto?» Lo devuelves tal como estaba. Sus dedos comprueban el envoltorio enseguida y luego la voz se relaja. «Gracias. Me has hecho un favor.»",
+            "after": "Aún llevas el paquete cuando {name} te encuentra. «¿No lo has abierto?» Lo devuelves tal como estaba. Sus dedos comprueban el envoltorio enseguida y luego la voz se relaja. «Gracias. Me has hecho un favor.»"
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "Még nálad van a csomag, amikor {name} megtalál. „Nem nyitottad ki?” Ugyanúgy adod vissza, ahogy kaptad. Az ujjai rögtön ellenőrzik a csomagolást, aztán oldódik a hangja. „Kösz. Sokat segítettél.”",
+            "after": "Még nálad van a csomag, amikor {name} megtalál. „Nem nyitottad ki?” Ugyanúgy adod vissza, ahogy kaptad. Az ujjai rögtön ellenőrzik a csomagolást, aztán oldódik a hangja. „Kösz. Sokat segítettél.”"
+          }
+        }
+      }
+    },
+    {
+      "reason": "In FR, « En le reprenant, une ouverture laisse voir… » grammatically makes une ouverture the agent taking the parcel. ES « Al recogerlo, una abertura deja ver… » has the same dangling-agent ambiguity. Give the opening/wrapping its own finite action; EN already explicitly names they as the agent, and HU uses a neutral nominal construction.",
+      "entries": {
+        "barracks.daily.packageReturn.result.harmless": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "Quand {name} revient, vous lui tendez le paquet. « Deux minutes, hein ? » En le reprenant, une ouverture laisse voir des sangles et quelques pièces de réparation. « J'ai fait au plus vite. Merci. » Vous auriez tout de même aimé savoir ce que vous gardiez.",
+            "after": "Quand {name} revient, vous lui tendez le paquet. « Deux minutes, hein ? » L'emballage s'entrouvre et laisse voir des sangles et quelques pièces de réparation. « J'ai fait au plus vite. Merci. » Vous auriez tout de même aimé savoir ce que vous gardiez."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "When {name} returns, you hold out the parcel. \"Two minutes, was it?\" As they take it, a gap reveals straps and a few repair parts. \"As quick as I could. Thanks.\" You would still have liked to know what you were holding.",
+            "after": "When {name} returns, you hold out the parcel. \"Two minutes, was it?\" As they take it, a gap reveals straps and a few repair parts. \"As quick as I could. Thanks.\" You would still have liked to know what you were holding."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "Cuando vuelve {name}, le tiendes el paquete. «Dos minutos, ¿no?» Al recogerlo, una abertura deja ver correas y unas piezas de reparación. «He ido lo más rápido que he podido. Gracias.» Aun así, te habría gustado saber qué estabas guardando.",
+            "after": "Cuando vuelve {name}, le tiendes el paquete. «Dos minutos, ¿no?» El envoltorio se entreabre y deja ver correas y unas piezas de reparación. «He ido lo más rápido que he podido. Gracias.» Aun así, te habría gustado saber qué estabas guardando."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "Amikor {name} visszajön, odanyújtod a csomagot. „Két perc, mi?” Átvétel közben szétnyílik annyira, hogy szíjakat és néhány javítóalkatrészt láss benne. „Siettem, ahogy tudtam. Kösz.” Azért jó lett volna előre tudni, mit őrzöl.",
+            "after": "Amikor {name} visszajön, odanyújtod a csomagot. „Két perc, mi?” Átvétel közben szétnyílik annyira, hogy szíjakat és néhány javítóalkatrészt láss benne. „Siettem, ahogy tudtam. Kösz.” Azért jó lett volna előre tudni, mit őrzöl."
+          }
+        }
+      }
+    }
+  ]
+}

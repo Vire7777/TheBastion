@@ -1,0 +1,107 @@
+"use strict";
+/* Underworld career v0.2.069 — localized fiction and UI. */
+setup.translations = setup.translations || {};
+setup.translations.hu = setup.translations.hu || {};
+Object.assign(setup.translations.hu, {
+    "underworld.rank.-1": "Nem tag",
+    "underworld.rank.0": "Figyelő",
+    "underworld.rank.1": "Futár",
+    "underworld.rank.2": "Ügyintéző",
+    "underworld.rank.3": "Részlegvezető",
+    "underworld.rank.4": "Ágazati hadnagy",
+    "underworld.rank.5": "Főnök",
+    "underworld.bar.heading": "AZ ÁRNYÉKHÁLÓZAT",
+    "underworld.bar.unknown": "Az Alsó Negyed bárjában elhallgat egy vita, amikor a felszolgáló közelebb lép. – Mennyit ígértél neki? – kérdezi valaki. – Ne itt. A kockák újra gurulnak. Senki sem fogja magától elárulni, ki dönt ezekről a tartozásokról.",
+    "underworld.bar.known": "Amikor megérkezel, az ajtónálló a hátsó szoba felé pillant. „Azt mondták, kérdezhetsz. Azt nem, hogy be kell engedjelek.” Az ajtó mögül egy behajtás miatti vita hallatszik. A nevedet már ismerik, de még mindig a főnök dönti el, fogad-e.",
+    "underworld.bar.leader": "A hátsó szoba most a tiéd. Egy tag behozza az elszámolást, és állva marad. „Régen ezt egymás közt intéztük” – szólal meg végül. Aztán eléd tolja a könyvet. „Most már te döntesz.” Nem látszik megkönnyebbültnek.",
+    "underworld.bar.exiled": "Az ajtónálló elállja a hátsó szoba bejáratát. „Ne mondd, hogy kétszer kell elismételnem.” Lehalkítja a hangját. „Dolgoztunk együtt, tudom. De ha beengedlek, holnap értem jönnek.” Nem mozdul.",
+    "underworld.bar.resigned": "Saját döntésedből távoztál a hálózatból. A pultnál egy régi társad ugyanúgy köszön, mint korábban, de elhallgat, amikor egy behajtó közeledik. „Kint találkozunk” – súgja. Itt még ihatsz, de a hátsó szoba ügyei már nem tartoznak rád.",
+    "underworld.bar.listen": "Diszkréten érdeklődsz a vezetőről (30 perc)",
+    "underworld.bar.meet": "Belépsz a hátsó szobába a főnökhöz",
+    "underworld.bar.run": "Embereket fogadsz a hátsó szobában",
+    "underworld.bar.wait": "A bemutatkozás {date} dátumtól lehetséges.",
+    "underworld.bar.status": "Rang: {grade} · Elvégzett munkák: {jobs} · Befizetett zsetonok: {tribute}",
+    "underworld.rumour.found": "A szomszéd asztalnál két ember a beszedett pénzen vitatkozik. – Akkor vidd el te {name} részére, ha annyira fontos! – Az egyik könyökkel oldalba böki a másikat. – Halkabban. Most már van egy neved, és talán egy későbbi találkozó esélye is.",
+    "underworld.rumour.refused": "A szomszéd asztalnál valaki belekezd egy névbe. A mellette ülő az asztal alatt rálép a lábára. „Mi van?” „Semmi. Igyál.” Újra gurulnak a kockák, és senki sem fejezi be a mondatot. Ma este nem tudsz meg többet.",
+    "underworld.contact.ask": "Megkérdezed, ki irányítja az alvilági üzleteket",
+    "underworld.contact.refused": "– Azt hiszed, csak úgy mondok egy nevet? – A másik megrázza a fejét. – Ma este még szeretnék hazajutni. A kezedre néz, aztán visszanyúl az italáért.",
+    "underworld.contact.found": "– {name} – mondja ki végül az illető.\n– Tessék?\n– Jól hallottad. Ne mondd, hogy hangosabban is ki kell ejtenem a nevét.\nMegkérdezed, hová menj.\n– A bárba, éjfél után. Onnantól magadnak kell beszélned. És engem ne említs.",
+    "underworld.contact.already": "Már tudod, kit keress.",
+    "underworld.contact.boss": "Az alvilági ügyekről beszélsz",
+    "underworld.contact.bossMeet": "– A hálózat ügyei? Ne itt.\nElkezded pontosítani, mit szeretnél.\n– Értettem – vág közbe a főnök. – A bárban, éjfél után. Ott elmondhatod, amit akarsz. Itt ennyi volt.",
+    "underworld.join.employed": "Másik állandó állás mellett nem vállalhatsz új karriert.",
+    "underworld.join.accepted": "{name} eléd tol egy kis füzetet, de mielőtt hozzáérhetnél, visszahúzza. – Egy csomag, egy küldetés, egy tartozás. Kezdj egyetlen üggyel. És ha balul sül el, ne hivatkozz rám. Mostantól megfigyelőként dolgozol a hálózatnak.",
+    "underworld.mission.courier": "Lepecsételt csomag átadása valódi kapcsolatnak",
+    "underworld.mission.water": "Egy adag micéliumvíz tényleges eladása",
+    "underworld.mission.pickpocket": "Zsetonok ellopása egy megnevezett lakostól",
+    "underworld.mission.burglary": "Betörés egy megnevezett lakos otthonába",
+    "underworld.mission.anyBuyer": "egy fizető felnőtt vásárló",
+    "underworld.mission.noTarget": "A főnök végigfut a listán, megáll egy névnél, majd áthúzza. «Nem. Most nem.» Megkérdezed, tényleg nincs-e senki. «Ember van elég. Olyan, akihez elküldhetlek, már kevesebb.» Becsukja a könyvet. Nem kapsz megbízást.",
+    "underworld.mission.accepted": "A főnök eléd tol egy lapot. Ez áll rajta: {task}. A szélén a kapcsolattartó: {name}. «Olvasd el rendesen, mielőtt igent mondasz.» Rákérdezel az emberre. «Pont ezért küldelek. Azt mondd el, amit tényleg csináltál, ne valami szebb mesét. És maradjon elég a hálózat részére.» Elvállalod az ügyet.",
+    "underworld.mission.cancelled": "A főnök visszaveszi a befejezetlen megbízás lapját, és nyitva hagyja, amíg magyarázkodsz. «Szóval ebben nem számíthatok rád.» Megerősíted. Megdörzsöl egy ceruzanyomot. «Rendben. Mást kell keresnem.» A megbízást feladod, de a munka nem tűnt el.",
+    "underworld.mission.ready": "A feladat kész. A hátsó szobában {due} zsetont kell leadnod.",
+    "underworld.mission.failed": "A próbálkozás rosszul sül el. Egy kérdéssel több, egy félreértett mozdulat, és a másik ember elveszíti a bizalmát. «Nem. Ezt itt befejeztük.» Nem erőlteted tovább. Feltűnést keltettél, de nem jártál sikerrel; a feladat befejezetlen marad.",
+    "underworld.mission.dailyLimit": "Ma már próbálkoztál ezzel. Várj egy másik napig.",
+    "underworld.action.unavailable": "Ez a csomag nem ennek az embernek szól.",
+    "underworld.courier.give": "Diszkréten átadod a csomagot",
+    "underworld.courier.completed": "A címzett a pecséten tartja az ujját. «Ennyi? Nem jön utánad még egy csomag?» Azt mondod, nem. «Jó. Egész délelőtt valakinek hazudtam.» Felbontatlanul viszi be a csomagot. {money} zsetont kapsz, ebből {due} a hálózaté.",
+    "underworld.courier.failed": "Az ajtó csak résnyire nyílik. «Ma nem.» Mondod, hogy várják a küldeményt. «Én meg azt vártam, hogy szólnak. Valaki ül az asztalomnál, aki nem láthat téged.» A csomag visszakerül hozzád. Nem sikerült átadni; másik nap megpróbálhatod.",
+    "underworld.burglary.action": "Betörési kísérlet {name} otthonába (90 perc)",
+    "underworld.burglary.success": "Óvatosan visszahúzod {name} ajtaját a keretbe. Ügyelsz, hogy ne csapódjon be. A lakásból elvett {money} zseton ott lapul a zsebedben; vigyázol, hogy ne csörögjenek össze. Távozol.",
+    "underworld.burglary.failure": "Megreccsen egy padlódeszka a lábad alatt. Valaki megmozdul a sötétben. Egy pillanatra megdermedsz – már túl későn –, aztán kirohansz {name} lakásából. Lehet, hogy láttak. Azt nem tudod, felismernének-e.",
+    "underworld.report.noMoney": "A főnök nyitva hagyja a jelentésedet, és kinyújtja a kezét. «És a {due} zseton?» Nincs nálad elég. Hátradől. «Nem kell szeretned a szabályt. De szavakkal nem egyenlítesz ki számlát.» A jelentés vár, amíg össze nem szeded a hálózat részét.",
+    "underworld.report.accepted": "{paid} zsetont teszel a főnök elé. Számolni kezd, megáll, majd a harmadiktól újrakezdi. «Bocsánat. Most meséltek el nekem háromféleképp egy beszedést.» Ezúttal stimmel az összeg. Beírja a munkát: {count} befejezett megbízás. «Menj, egyél valamit. Holnap folytatjuk.»",
+    "underworld.promotion": "A főnök kihirdeti az új rangodat: {grade}. Mielőtt válaszolnál, egy régi tag felemeli a poharát. «Akkor most téged kell nyaggatni?» Valaki más nem nevet. Azt kérdezi, máshoz kerülnek-e a futó ügyek. «Ma este nem», mondja a főnök. Előléptél, de ettől még senki nem könnyíti meg a dolgod.",
+    "underworld.coup.ambush": "Megpróbálod megölni a főnököt és átvenni a helyét",
+    "underworld.coup.mutiny": "A hálózatot a főnök ellen fordítod, gyilkosság nélkül",
+    "underworld.coup.ambushWin": "{name} többé nem kel fel. Egy tag lehajol, hogy lezárja a halott szemét, de egy másik elkapja a csuklóját. – Hagyd. Helyet csinálnak neked az asztalnál. Senki sem tapsol. Mostantól te vezeted a hálózatot.",
+    "underworld.coup.mutinyWin": "{name} végignéz a fal mellett ülő tagokon. Senki sem áll ki mellette. – A szemembe is mondhattátok volna – veti oda a leváltott főnök. – Próbáltuk – feleli valaki. Élve távozik; te foglalod el a helyét.",
+    "underworld.coup.failed": "A {name} elleni akciód kudarcba fullad. – Jobban szerettem volna, ha inkább beszélsz velem – mondja a főnök. Nem tudod, hazudik-e. Mögötted kinyílik az ajtó. A hálózatban többé nincs helyed.",
+    "underworld.meeting.title": "Titkos találkozó: {name}",
+    "underworld.meeting.leaderTitle": "A hálózat hátsó szobája",
+    "underworld.meeting.intro": "A függöny mögül tiltakozó hang hallatszik: «Két napot mondtál. Kettőt.» Megcsikordul egy szék. {name} felpillant rád. «Azzal majd holnap foglalkozom. Te gyere be.» A távozó ember egy darabig a kabátját keresi. A főnök megvárja, míg becsukódik az ajtó, aztán megkérdezi, mit akarsz.",
+    "underworld.meeting.offer": "A főnök a könyvelésen tartja a kezét. «Munkát akarsz? Csomagokat kell vinni, embereket megkeresni, pénzt beszedni.» Megkérdezed, mi van, ha valaki nemet mond. «Attól függ. Erősködhetsz. Visszajöhetsz azzal, hogy nem sikerült. De ne mástól tudjam meg, mit műveltél a nevemben.» Csak ezután nyitja ki a könyvet.",
+    "underworld.meeting.join": "Munkát kérsz a hálózatban",
+    "underworld.meeting.status": "Rang: {grade} · Munkák: {jobs} · Befizetés: {tribute} · Bűnügyek: {crimes}",
+    "underworld.meeting.exiled": "Többé nem engednek az üzletről beszélni.",
+    "underworld.meeting.resigned": "Lemondtál a helyedről. Senki sem dobott ki, de a hálózat ügyei mostantól nélküled mennek tovább.",
+    "underworld.meeting.leader": "A főnök helye a tiéd. A hálózat egyik régi tagja az asztal előtt áll, nem ül le. – A másik legalább meghallgatott minket – mondja, majd összeszorítja a száját. Ettől még az utasításodra vár.",
+    "underworld.meeting.current": "Jelenlegi megbízásod: {mission}. Érintett személy: {target}. Végezd el a munkát, aztán gyere vissza jelenteni.",
+    "underworld.meeting.reportReady": "A(z) {mission} kész. A főnök {due} zsetont vár.",
+    "underworld.meeting.report": "Bevétel leadása és jelentés",
+    "underworld.meeting.cancel": "Feladat visszaadása",
+    "underworld.meeting.choose": "A főnök több jegyzetet terít szét. Az egyiken zsíros folt van, a másikon háromszor áthúzott név. – Azt a helyedben nem vállalnám – szól valaki mögötted. A főnök nem válaszol. Választhatsz egy megbízást, vagy egyet sem.",
+    "underworld.meeting.deputy": "Te vagy a főnök jobbkeze. Viheted tovább az ügyeket… vagy mindent kockára tehetsz, hogy átvedd a helyét. Egyikre sem kötelez senki.",
+    "underworld.meeting.progress": "Következő rang: {jobs}/{goalJobs} munka, {tribute}/{goalTribute} zseton, {crimes}/{goalCrimes} bűnügy.",
+    "underworld.meeting.progressNoCrime": "A következő ranghoz: {jobs}/{goalJobs} teljesített munka és {tribute}/{goalTribute} leadott zseton. További bűnügy nem szükséges.",
+    "underworld.meeting.promote": "Előléptetés kérése",
+    "underworld.career.summary": "A hálózaton belüli rangod: {grade}. Jelentett munkák száma: {jobs}; a közös kasszába befizetett zsetonok: {tribute}. Kapcsolattartási pontod továbbra is az alsó negyedi bár hátsó szobája.",
+    "underworld102.audience.title": "Találkozz a főnökkel",
+    "underworld102.audience.description": "A hálózat egyik tagja bemutatást szervezett neked {name} előtt. {date} dátumtól térj vissza este az Alsónegyed bárjába, és kérd, hogy a kapcsolatod kísérjen el a főnök Felsőnegyedben lévő otthonába. A feladatot maga a találkozó zárja le. Nincs határidő, sem garantált állás.",
+    "underworld.task.title": "Helyet szerezni az alvilágban",
+    "underworld.task.description": "Mostantól a hálózat tagja vagy, a maga rangjaival és főnökeivel. Az elvégzett munkák, a beadott pénz és a jó kapcsolatok visznek feljebb. Minden a bár hátsó szobájában dől el. Nincs határidő."
+});
+
+Object.assign(setup.translations.hu, {
+  "underworld089.contract.noFunds": "A hálózat kasszája üres. A főnök nem tudja kifizetni az ígért {reward} zsetont.",
+  "underworld089.courier.noFunds": "A hálózat kasszájában nincs elég pénz a {reward} zsetonos futárbérre."
+});
+
+Object.assign(setup.translations.hu, {
+  "underworld089.unknownPerson": "egy ismeretlen ember",
+  "upper.access.underworld074": "A hálózat belépője",
+  "everyday.gambling.result.leave": "Visszautasítod a meghívást.\n\n„Ahogy akarod. Annál több szerencse jut nekünk!”\n\nAmikor távolodni kezdesz, valaki tiltakozik, hogy egy kocka az asztal széléhez ért. A vita pontosan ott folytatódik, ahol abbamaradt.\n\nA két zsetonoddal mész tovább. Senki sem követ."
+});
+
+/* v0.2.092: former-occupation recognition and discreet colleague leads. */
+Object.assign(setup.translations.hu, {
+  "people.mark.dealer092": "Kor\u00e1bbi foglalkoz\u00e1sod alapj\u00e1n felismert drogkeresked\u0151",
+  "people.mark.fence092": "Kor\u00e1bbi foglalkoz\u00e1sod alapj\u00e1n felismert orgazda",
+  "people.mark.escort092": "Kor\u00e1bbi foglalkoz\u00e1sod alapj\u00e1n felismert szexmunk\u00e1s",
+  "underworld092.escort.ask": "Diszkr\u00e9ten megk\u00e9rdezed, mit tud az alvil\u00e1gr\u00f3l",
+  "underworld092.escort.unavailable": "Ez a szem\u00e9ly ebben nem tud seg\u00edteni.",
+  "underworld092.escort.cautious": "– Ismersz valakit azok közül?\n– Ismerek embereket. Attól még nem adom ki a nevüket.\nMegpróbálod pontosabban feltenni a kérdést.\n– Értem én. De ha valaki bajba kerül csak azért, mert szívességet akartam tenni neked, azzal nekem kell együtt élnem. Úgyhogy nem.",
+  "underworld092.escort.boss": "– {name}.\nAz illető megvárja, hogy biztosan meghalld.\n– Igen, tudom, kiről beszélsz. Nem, nem fogom megismételni.\nÚjabb kérdéssel próbálkozol.\n– Egy nevet kaptál. Többet ne akarj kiszedni belőlem. És nem tőlem hallottad.",
+  "underworld092.escort.contact": "– Keress fel valakit: {name}.\nMegkérdezed, vajon fogad-e majd.\n– Nem tudom. Valakit ajánlok, akihez fordulhatsz, nem ígérek semmit a nevében. Ha nem akar veled beszélni, ne hivatkozz rám.",
+  "underworld092.escort.noLead": "– Az ilyen ügyeknél végül mindig szóba kerül az Alsó Negyed bárja.\n– És kivel beszéljek ott?\n– Ebben nem tudok segíteni. Nem ismerek olyan nevet, akiben eléggé megbíznék ahhoz, hogy hozzá küldjelek. Inkább ezt mondom, mint hogy kitaláljak valakit."
+});

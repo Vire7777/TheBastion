@@ -1,0 +1,9 @@
+# QA v0.3.88
+
+- Compilation commerciale Tweego : PASS, 576 modules, 1437 dépendances, 0 erreur de validation ; audit des routes d'événements sans issue ; contrôle des licences audio conservé.
+- 40/40 tests ciblés sur 2939 (y compris les 5 grades × 5 résultats de service sans provisions garanties, pharmacie et interruption, prix, limites, les deux sauvetages à toutes les tranches, factures anciennes, 4 promotions, répétition, rechargement JSON, sac plein et récupération, interface dans les quatre langues).
+- 13/13 régressions `audit-corrections-v0361.mjs` : soins, interruptions, factures et états terminaux. Rejouées après la correction du tarif de soin profond ; les modifications ultérieures sont limitées à l'affichage des avantages. Ne pas additionner ces résultats comme s'ils étaient nécessairement des cas indépendants de toute autre suite.
+- 53 124 traductions, 13 281 clés, quatre langues, parité, placeholders et rendu contrôlés.
+- Chromium isolé sur le HTML final : clic CDP réel sur soin profond puis promotion, débit exact du prix affiché, grade obtenu, un cadeau réel, aucune exception JS. Fiche sans promesse de ration ; distinction remise commerciale / soins médicaux. Capture d'écran de la fiche contrôlée visuellement. Stockage émulé et médias neutralisés ; aucun test de persistance native/F5 ni Android physique.
+- Benchmark : 50 jours terminés au J51 02h45, aucune erreur du moteur ni hook, aucun arrêt, aucun avertissement du contrôleur. Modifications finales postérieures au chargement du benchmark limitées aux libellés de la fiche et au masquage de l'avantage ration ; aucun changement supplémentaire dans le calcul des prix, des salaires, des cadeaux ou des promotions. Pas de nouvelle exécution complète après cette correction exclusivement d'affichage.
+- Suite intégrale non exécutée. Ne pas confondre benchmark Node (DOM et temps UI émulés, prologue médical exclu) et test par joueur humain.

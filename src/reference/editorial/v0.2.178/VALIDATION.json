@@ -1,0 +1,33 @@
+{
+  "version": "0.2.178",
+  "base": "0.2.177",
+  "sourceArchiveSHA256": "72473eaff3c2f2620aadc95953b139351fe336ec25d5909c16ebb7a93367c239",
+  "distinctNarrativeKeys": 14,
+  "localizedValues": 56,
+  "translationJSPatched": 4,
+  "unrelatedKeysChanged": 0,
+  "javascriptLogicChanged": false,
+  "placeholdersPreserved": true,
+  "jsModules": 563,
+  "jsSyntax": "PASS",
+  "i18nKeysPerLanguage": 12877,
+  "i18nValues": 51508,
+  "i18nAudit": "PASS",
+  "tweegoBuild": "PASS",
+  "targetedNode": {
+    "passed": 217,
+    "failed": 0,
+    "selectedFrom": 2852
+  },
+  "browser": {
+    "politics099": "PASS",
+    "politics098": "PASS",
+    "civic088": "PASS"
+  },
+  "notExecuted": [
+    "entire 2852-test Node suite",
+    "all 14 branches in live Chromium",
+    "F5 native reload",
+    "Android physical"
+  ]
+}

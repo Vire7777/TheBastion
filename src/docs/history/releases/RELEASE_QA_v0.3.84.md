@@ -1,0 +1,3 @@
+# QA v0.3.84
+
+Three kitchen career benchmarks: A 50 days, 68 tokens, preparator; B 48 completed days, death by thirst on day 49 (inventory saturation), cook; C 50 days, 125 tokens, cook, 100% health, no rescue or debt, no engine/hook error. C is the reference scenario, not a proof of human balance or all ranks. Real core engine with simulated DOM/timers; post-medical entry. Forge salary and benchmark retained. No gameplay changes from v0.3.83. Commercial build passes; 7/7 targeted regression tests (2925 total registered, full suite not run). Compiled HTML identical except the two version strings. No physical browser/Android/storage rerun. See QA logs and detailed French report in the QA delivery.

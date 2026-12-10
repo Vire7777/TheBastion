@@ -1,0 +1,132 @@
+{
+  "sequence": 23,
+  "id": "drug_bad_batch",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.event.drug_bad_batch.result.helpFailure",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_bad_batch.result.helpSuccess",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_bad_batch.result.leave",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_bad_batch.result.searchFound",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_bad_batch.result.searchFull",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_bad_batch.scene",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 3,
+  "localized_changes": 12,
+  "notes": "Six clés narratives relues dans les quatre langues, choix et moteur vérifiés. Ouverture, aide réussie et inventaire plein conservés. Échec décrit par la respiration persistante et le relais, sans sentence sur ce que le joueur saura un jour ni pronom masculin espagnol. Le départ n’ajoute pas une longue attente non décomptée. La fiole récupérée montre son dépôt sans présenter le risque comme une probabilité exacte de moitié. Aucun gain, dégât, décès ou changement de mécanique ajouté.",
+  "entries": {
+    "drugs.event.drug_bad_batch.result.helpFailure": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous essayez d'aider, mais la réaction change sans cesse sous vos mains. Quelqu'un finit par prendre le relais. {name} respire encore quand on l'emporte. Vous ne saurez jamais si vous y êtes pour quelque chose.",
+        "after": "{name} respire toujours par à-coups. Quelqu’un s’agenouille près de vous. « Laisse, je prends le relais. » Vous retirez vos mains pour laisser de la place."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You try to help, but the reaction keeps shifting under your hands. Someone eventually takes over. {name} is still breathing when they're carried off. You'll never know if that was any of your doing.",
+        "after": "{name} is still breathing in uneven gasps. Someone kneels beside you. \"Let me take over.\" You draw your hands back to give them room."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Intentas ayudar, pero la reacción cambia sin parar bajo tus manos. Alguien acaba tomando el relevo. {name} sigue respirando cuando se lo llevan. Nunca sabrás si tuviste algo que ver.",
+        "after": "{name} sigue respirando a trompicones. Alguien se arrodilla a tu lado. «Deja, sigo yo.» Te apartas para dejar sitio."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Próbálsz segíteni, de a reakció folyton változik a kezed alatt. Végül más veszi át. {name} még lélegzik, amikor elviszik. Sosem tudod meg, volt-e ebben részed.",
+        "after": "{name} még mindig szaggatottan lélegzik. Valaki melléd térdel. „Hagyd, átveszem.” Visszahúzod a kezed, hogy helyet adj."
+      }
+    },
+    "drugs.event.drug_bad_batch.result.leave": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous continuez votre chemin. Derrière vous, après un long moment, quelqu'un s'agenouille enfin et crie qu'on aille chercher de l'aide.",
+        "after": "Vous poursuivez votre chemin. Derrière vous, une voix crie qu’on aille chercher de l’aide."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You walk on. Behind you, after a long while, someone finally kneels down and shouts for help.",
+        "after": "You walk on. Behind you, a voice shouts for someone to fetch help."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Sigues caminando. A tu espalda, al cabo de un buen rato, alguien por fin se arrodilla y pide ayuda a gritos.",
+        "after": "Sigues caminando. A tu espalda, una voz grita que alguien vaya a buscar ayuda."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Továbbmész. Mögötted hosszú idő után végre letérdel valaki, és segítségért kiált.",
+        "after": "Továbbmész. Mögötted valaki azt kiáltja, hogy hozzanak segítséget."
+      }
+    },
+    "drugs.event.drug_bad_batch.result.searchFound": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Parmi les affaires éparpillées, vous trouvez une seconde fiole du même lot, et vous la gardez. Le dépôt huileux au fond du verre en dit assez : la boire, ce serait jouer à pile ou face.",
+        "after": "Vous récupérez une seconde fiole parmi les affaires éparpillées et la rangez dans vos affaires. Le même dépôt huileux colle au fond du verre."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Among the scattered things you find a second flask from the same batch, and you keep it. The oily residue at the bottom says enough: drinking it would be a coin toss.",
+        "after": "You find a second flask among the scattered belongings and put it away with your things. The same oily residue clings to the bottom of the glass."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Entre las cosas desperdigadas encuentras un segundo frasco del mismo lote, y te lo quedas. El poso aceitoso del fondo lo dice todo: bebérselo sería jugárselo a cara o cruz.",
+        "after": "Encuentras un segundo frasco entre las cosas desperdigadas y lo guardas con tus pertenencias. El mismo poso aceitoso se pega al fondo del cristal."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "A szétszóródott holmik között találsz egy második üveget ugyanabból a tételből, és megtartod. Az alján lévő olajos üledék mindent elárul: meginni olyan lenne, mint pénzt feldobni.",
+        "after": "A szétszóródott holmik között találsz egy második üveget, és elteszed a saját holmid közé. Ugyanaz az olajos üledék tapad az aljához."
+      }
+    }
+  }
+}

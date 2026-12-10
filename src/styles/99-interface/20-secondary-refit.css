@@ -1,0 +1,189 @@
+/* v0.3.77: finish secondary screens, using the established copper/charcoal palette. */
+:root {
+  --refit-cards: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%224%22%20width%3D%2213%22%20height%3D%2217%22%20rx%3D%222%22%20transform%3D%22rotate%28-10%209%2012%29%22%2F%3E%3Crect%20x%3D%229%22%20y%3D%223%22%20width%3D%2212%22%20height%3D%2217%22%20rx%3D%222%22%20fill%3D%22%23252019%22%2F%3E%3Cpath%20d%3D%22m15%207%203%204-3%204-3-4z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-roulette: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2210%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%226%22%2F%3E%3Cpath%20d%3D%22M12%202v4m0%2012v4M2%2012h4m12%200h4M5%205l3%203m8%208%203%203M5%2019l3-3m8-8%203-3%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%221.7%22%20fill%3D%22currentColor%22%2F%3E%3C%2Fsvg%3E");
+  --refit-circle: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%224%22%2F%3E%3Cpath%20d%3D%22M12%203v5m0%208v5M3%2012h5m8%200h5%22%2F%3E%3C%2Fsvg%3E");
+  --refit-ash: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2020h18M5%2017l3-3%204%203%204-5%204%205M8%209l2-2m4%202%202-3m-5-3%201-1%22%2F%3E%3Ccircle%20cx%3D%226%22%20cy%3D%225%22%20r%3D%22.8%22%20fill%3D%22currentColor%22%2F%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%228%22%20r%3D%22.8%22%20fill%3D%22currentColor%22%2F%3E%3C%2Fsvg%3E");
+  --refit-hum: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M2%2012h3l2-5%203%2011%203-14%203%2014%202-8%202%202h2%22%2F%3E%3C%2Fsvg%3E");
+  --refit-flame: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%202c1%206-4%207-3%2010%201-1%203-2%204-5%203%204%206%206%206%2010a7%207%200%200%201-14%200c0-4%203-8%207-15z%22%2F%3E%3Cpath%20d%3D%22M12%2015c-3%203-3%206%200%207%203-1%203-4%200-7z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-root: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%202v9m0%200-5%204-3%206m8-10%205%204%203%206M7%2015l-4%201m5%202%201%204m8-7%204%201m-5%202-1%204M12%207c-5%200-7-2-8-4%205-1%208%202%208%204zm0%200c5%200%207-2%208-4-5-1-8%202-8%204z%22%2F%3E%3C%2Fsvg%3E");
+  --refit-bottle: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%202h6v4h-1v4l4%204v7H6v-7l4-4V6H9zM6%2015h12m-12%203h12%22%2F%3E%3C%2Fsvg%3E");
+  --refit-bowl: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2012h18c0%205-3%208-9%208s-9-3-9-8zM7%2022h10M8%209c-2-3%203-4%201-7m4%207c-2-3%203-4%201-7m4%207c-2-3%203-4%201-7%22%2F%3E%3C%2Fsvg%3E");
+  --refit-smoke: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2016h15v4H3zm12%200v4M19%2011c-2-2%202-3%200-6m3%208c-3-3%201-5-1-9%22%2F%3E%3C%2Fsvg%3E");
+  --refit-briefcase: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%227%22%20width%3D%2218%22%20height%3D%2214%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M8%207V3h8v4M3%2013h18m-11%200v3h4v-3%22%2F%3E%3C%2Fsvg%3E");
+  --refit-rank: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m3%205%209%206%209-6M3%2011l9%206%209-6M3%2017l9%206%209-6%22%2F%3E%3C%2Fsvg%3E");
+  --refit-gift: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20color%3D%22%23d9a775%22%20fill%3D%22none%22%20stroke%3D%22%23d9a775%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%229%22%20width%3D%2218%22%20height%3D%225%22%20rx%3D%221%22%2F%3E%3Cpath%20d%3D%22M5%2014v8h14v-8M12%209v13M12%209C5%209%204%203%208%203c3%200%204%206%204%206zm0%200c7%200%208-6%204-6-3%200-4%206-4%206z%22%2F%3E%3C%2Fsvg%3E");
+}
+[data-ui-icon="cards"] { --refit-icon: var(--refit-cards); }
+[data-ui-icon="roulette"] { --refit-icon: var(--refit-roulette); }
+[data-ui-icon="circle"] { --refit-icon: var(--refit-circle); }
+[data-ui-icon="ash"] { --refit-icon: var(--refit-ash); }
+[data-ui-icon="hum"] { --refit-icon: var(--refit-hum); }
+[data-ui-icon="flame"] { --refit-icon: var(--refit-flame); }
+[data-ui-icon="root"] { --refit-icon: var(--refit-root); }
+[data-ui-icon="bottle"] { --refit-icon: var(--refit-bottle); }
+[data-ui-icon="bowl"] { --refit-icon: var(--refit-bowl); }
+[data-ui-icon="smoke"] { --refit-icon: var(--refit-smoke); }
+[data-ui-icon="briefcase"] { --refit-icon: var(--refit-briefcase); }
+[data-ui-icon="rank"] { --refit-icon: var(--refit-rank); }
+[data-ui-icon="gift"] { --refit-icon: var(--refit-gift); }
+
+/* The residence is a direct child now. Later gaming extensions create sibling
+   sections rather than children of the initial panel: give them the same gutter. */
+.district-shell.boss-residence-screen > .boss-residence-panel { width:auto; }
+.district-shell.assembly-cell-screen { --refit-icon:var(--refit-root); }
+.district-shell.upper-gaming-screen > .central-action-group {
+    position:relative; margin-top:.85rem; --section-icon:var(--refit-icon,var(--refit-dice));
+}
+@media (min-width:1150px) {
+    .district-shell.upper-gaming-screen > .central-action-group,
+    .district-shell:is(.boss-residence-screen,.upper-gaming-screen,.assembly-cell-screen,.lower-venue-screen,.council-office-screen) > .passage-actions {
+        margin-left:clamp(5rem,24%,18.5rem); margin-right:clamp(0rem,5%,4rem); width:auto;
+    }
+    .district-shell.upper-gaming-screen > .central-action-group:has(>h2)::before {
+        content:""; position:absolute; box-sizing:border-box; left:-5rem; top:0;
+        width:4.6rem; height:4.25rem; border:1px solid var(--refit-border); border-radius:6px;
+        background:var(--section-icon) center/2.75rem 2.75rem no-repeat,linear-gradient(150deg,#30251d,#171614);
+        box-shadow:inset 0 0 12px #e9ae7420,0 4px 14px #0006; pointer-events:none;
+    }
+}
+/* Distinct casino tables, not a row of identical generic dice. */
+.upper-gaming-screen .upper-gaming-bets { align-items:stretch; }
+.upper-gaming-screen .upper-gaming-bets > button { flex:0 1 auto; }
+.upper-gaming-screen :is(.upper-gaming-odds,.underworld-club-section-090) {
+    min-width:0; max-width:100%; box-sizing:border-box; background:#151615;
+    border:1px solid #6c513b; border-radius:4px; padding:.65rem .8rem;
+}
+.underworld-club-section-090 > summary { color:#e7bb8d; line-height:1.4; }
+.underworld-club-section-090[data-ui-icon] > summary::before {
+    content:""; display:inline-block; width:1.2rem; height:1.2rem;
+    margin-right:.45rem; vertical-align:-.22rem; background:var(--refit-icon) center/contain no-repeat;
+}
+/* Shared offer cards for both district pages and secondary windows. The opaque
+   surface keeps long descriptions readable over bright or complicated scenes. */
+:is(.district-shell,.soupir-modal) :is(.lower-venue-offer-card,.lower-venue-person-card,.housing-material-card,.housing-track-card,.central-market-card,.workshop-service-card,.workshop-order-status,.restaurant-job-card,.warehouse-job-card,.warehouse-stock-card,.expedition-relic-card) {
+    box-sizing:border-box; min-width:0; max-width:100%; display:flex; flex-direction:column;
+    padding:.85rem .95rem; gap:.3rem; background:linear-gradient(140deg,#24221e,#151615);
+    border:1px solid #78583d; border-radius:5px;
+    box-shadow:inset 0 1px 0 #e6bc8610,0 3px 9px #0004; overflow-wrap:anywhere;
+}
+:is(.district-shell,.soupir-modal) :is(.lower-venue-offer-card,.lower-venue-person-card,.housing-material-card,.housing-track-card,.central-market-card,.workshop-service-card,.restaurant-job-card,.warehouse-job-card,.warehouse-stock-card,.expedition-relic-card) > :is(h3,h4) {
+    color:#e6bc91; font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+    font-weight:600; font-size:1.04rem; line-height:1.35; letter-spacing:.035em;
+    margin:0 0 .4rem; padding:0 0 .5rem; border-bottom:1px solid #6b523a80;
+}
+:is(.district-shell,.soupir-modal) :is(.lower-venue-offer-card,.housing-material-card,.central-market-card)[data-ui-icon] > h3::before {
+    content:""; display:inline-block; width:1.8rem; height:1.8rem; margin-right:.55rem;
+    vertical-align:-.45rem; background:var(--refit-icon) center/contain no-repeat;
+}
+:is(.district-shell,.soupir-modal) :is(.lower-venue-offer-card,.lower-venue-person-card,.housing-material-card,.housing-track-card,.central-market-card,.workshop-service-card,.restaurant-job-card,.warehouse-job-card,.warehouse-stock-card,.expedition-relic-card) > p {
+    color:#e0dcd5; line-height:1.48; margin:0 0 .45rem;
+}
+:is(.district-shell,.soupir-modal) :is(.lower-venue-offer-card,.housing-material-card,.central-market-card,.workshop-service-card,.restaurant-job-card,.warehouse-job-card,.warehouse-stock-card,.expedition-relic-card) > .central-inline-actions { margin-top:auto; padding-top:.35rem; }
+:is(.district-shell,.soupir-modal) :is(.lower-venue-offer-grid,.lower-venue-people-grid,.housing-material-shop-grid,.central-market-grid,.workshop-modal-grid) {
+    align-items:stretch; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; min-width:0;
+}
+.lower-venue-page-panel .lower-venue-introduction { margin:0; padding:.85rem 1rem; border-left:2px solid #aa7e52; background:#141412e6; border-radius:3px; }
+.lower-venue-page-panel > :is(.lower-venue-owner-actions,.lower-venue-main-actions,.lower-venue-status,.lower-bar-drink-warning,.lower-material-vendor-section) {
+    min-width:0; box-sizing:border-box; margin:0; padding:.8rem .95rem;
+    background:var(--refit-panel); border:1px solid var(--refit-border); border-radius:4px;
+}
+.lower-venue-page-panel > .lower-bar-drink-warning { border-left:3px solid #b88d5a; color:#e6ceb1; opacity:1; }
+.lower-venue-page-panel .lower-bar-drink-effects { color:#d5c6b5; opacity:1; padding:.45rem .6rem; margin:.1rem 0 .35rem; background:#111312; border:1px solid #534539; border-radius:3px; }
+.lower-material-vendor-section > h2 { color:var(--refit-heading); font-size:1.22rem; padding-bottom:.6rem; border-bottom:1px solid #6b523a; }
+.lower-material-vendor-section[data-ui-icon] > h2::before { content:"";display:inline-block;width:1.6rem;height:1.6rem;vertical-align:-.35rem;margin-right:.55rem;background:var(--refit-icon) center/contain no-repeat; }
+.refit-shop-heading-377 { display:flex; align-items:center; gap:.55rem; min-width:0; }
+.refit-shop-icon-377 { flex:0 0 2.2rem; width:2.2rem; height:2.2rem; object-fit:contain; }
+.refit-shop-heading-377 > :not(img) { min-width:0; }
+.soupir-modal :is(.central-modal-lead,.central-market-supply-pressure,.housing-wallet) { color:#e0d6c9; }
+.soupir-modal .central-modal-section { background:#171817; border:1px solid #6c513b; border-radius:4px; padding:.85rem; }
+.soupir-modal .central-modal-section > h3 { color:var(--refit-heading); }
+.soupir-modal :is(.central-sell-row,.central-stall-row) { min-width:0; flex-wrap:wrap; }
+.soupir-modal :is(.central-sell-row,.central-stall-row) > * { min-width:0; max-width:100%; }
+/* Secondary professional panels use the same material as the personal record,
+   but do not override the validated dimensions of the four principal modals. */
+.soupir-modal .work-modal-layout > .record-modal-section {
+    border:1px solid #78583d; border-radius:4px; background:linear-gradient(145deg,#22211e,#171817);
+    padding:.85rem .95rem; box-sizing:border-box;
+}
+.soupir-modal .work-modal-layout .record-modal-section > :is(h2,h3) {
+    color:var(--refit-heading); border-bottom:1px solid #6b523a80; padding-bottom:.45rem; margin-bottom:.65rem;
+}
+.soupir-modal .work-card-overview { --work-icon:var(--refit-work); }
+.soupir-modal .work-card-terms { --work-icon:var(--refit-coins); }
+.soupir-modal .work-card-skills { --work-icon:var(--refit-book); }
+.soupir-modal .work-card-advancement { --work-icon:var(--refit-rank); }
+.soupir-modal .work-card-offer { --work-icon:var(--refit-clipboard); }
+.soupir-modal .work-card-team { --work-icon:var(--refit-people); }
+.soupir-modal .work-modal-layout .record-modal-section > :is(h2,h3)::before {
+    content:"";display:inline-block;width:1.45rem;height:1.45rem;margin-right:.5rem;vertical-align:-.32rem;background:var(--work-icon,var(--refit-work)) center/contain no-repeat;
+}
+.soupir-modal :is(.work-application-terms,.work-terms,.work-promotion-note,.work-promotion-offer) { background:#1b1b19; border:1px solid #78583d; border-left:3px solid #b78a5f; border-radius:3px; }
+.soupir-modal .work-team-grid { align-items:stretch; }
+.soupir-modal .work-person-card { display:flex; flex-direction:column; }
+.soupir-modal .work-person-card > .central-inline-actions { margin-top:auto; }
+.soupir-modal .work-person-card.is-supervisor { border-color:#bc9367; }
+/* Dialogue retains the original ordering and semantic tones. A readable compact
+   list of choices replaces the old naked text links; the handlers are unchanged. */
+.soupir-modal.conversation-modal .conversation-person-name { color:var(--refit-heading); }
+.soupir-modal.conversation-modal :is(.conversation-opening,.conversation-response) {
+    background:#1b1b18; border:1px solid #78583d; border-left:3px solid #b78a5f;
+    border-radius:4px; color:#e9e3da;
+}
+.soupir-modal.conversation-modal .conversation-actions { gap:.35rem; align-items:stretch; margin-top:1rem; }
+.soupir-modal.conversation-modal .conversation-action-group-title {
+    color:#e3b887; font-size:.8rem; padding:.45rem 0 .35rem; border-bottom:1px solid #78583d;
+}
+.soupir-modal.conversation-modal .conversation-actions > button {
+    box-sizing:border-box; width:100%; max-width:100%; min-height:2.25rem;
+    display:flex; align-items:center; gap:.6rem; text-align:left; padding:.45rem .65rem;
+    color:#e6c19a; background:linear-gradient(130deg,#30261d,#1b1917); border:1px solid #735438;
+    border-radius:4px; line-height:1.35; white-space:normal; overflow-wrap:anywhere;
+    --conversation-icon:var(--refit-arrow);
+}
+.soupir-modal.conversation-modal .conversation-actions > button::before {
+    content:""; display:block; flex:0 0 1.25rem; width:1.25rem;height:1.25rem;margin:0;
+    background:var(--conversation-icon) center/contain no-repeat;
+}
+.soupir-modal.conversation-modal .conversation-actions > button.is-discussion { --conversation-icon:var(--refit-chat); }
+.soupir-modal.conversation-modal .conversation-actions > button.is-friendly { --conversation-icon:var(--refit-handshake); color:#ddd1ac; }
+.soupir-modal.conversation-modal .conversation-actions > button.is-gift { --conversation-icon:var(--refit-gift); }
+.soupir-modal.conversation-modal .conversation-actions > button.is-romantic { --conversation-icon:var(--refit-heart); color:#e0b0ab; }
+.soupir-modal.conversation-modal .conversation-actions > button.is-devious { --conversation-icon:var(--refit-eye); color:#c7bddb; }
+.soupir-modal.conversation-modal .conversation-actions > button.is-hostile { --conversation-icon:var(--refit-warning);color:#e5a89d;border-color:#985e50;background:linear-gradient(130deg,#422923,#241c19); }
+.soupir-modal.conversation-modal .conversation-actions > button:is(.is-leave,.is-cancel) { background:#1a1b19; border-color:#686154; color:#d9cdbf; }
+.soupir-modal.conversation-modal .conversation-actions > button.is-debug { border-style:dashed; }
+.soupir-modal.conversation-modal .conversation-actions > button:disabled { opacity:.62; cursor:default; }
+.soupir-modal.conversation-modal .conversation-actions > button:hover:not(:disabled) { background:#48321f; border-color:#c08d5f; text-decoration:none; }
+.soupir-modal.conversation-modal .conversation-actions > button:focus-visible { outline:2px solid #e3b27e; outline-offset:2px; text-decoration:none; }
+@media (max-width:760px) {
+    :is(.district-shell,.soupir-modal) :is(.lower-venue-offer-grid,.lower-venue-people-grid,.housing-material-shop-grid,.central-market-grid,.workshop-modal-grid) { grid-template-columns:minmax(0,1fr); }
+    .lower-venue-page-panel .lower-venue-summary { grid-template-columns:minmax(0,1fr); }
+    .upper-gaming-screen .upper-gaming-bets > button { flex:1 1 7rem; }
+    .soupir-modal .work-modal-layout > .record-modal-section { padding:.65rem; }
+}
+@media (prefers-reduced-motion:reduce) {
+    .conversation-modal .conversation-actions > button { transition:none; }
+}
+
+/* The reading room uses the same book cards as the other shops. */
+.council-learning-library .central-action-group > .central-action-list {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch; gap:.7rem;
+}
+.council-learning-library .learning-book-card {
+    display:flex; flex-direction:column; min-width:0; width:auto; max-width:none;
+    box-sizing:border-box; margin:0; padding:.75rem .85rem;
+    border:1px solid #735438; border-radius:4px; background:linear-gradient(145deg,#22211e,#171817);
+    overflow-wrap:anywhere;
+}
+.council-learning-library .learning-book-card > h4 {
+    color:var(--refit-heading); border-bottom:1px solid #6b523a80; padding-bottom:.4rem;
+}
+.council-learning-library .learning-book-card > h4::before {
+    content:""; display:inline-block; width:1.35rem; height:1.35rem; vertical-align:-.3rem;
+    margin-right:.45rem; background:var(--refit-book) center/contain no-repeat;
+}
+.council-learning-library .learning-book-card > .central-inline-actions { margin-top:auto; padding-top:.45rem; }
+@media (max-width:760px) {
+    .council-learning-library .central-action-group > .central-action-list { grid-template-columns:minmax(0,1fr); }
+}

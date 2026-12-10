@@ -1,0 +1,36 @@
+{
+  "version": "0.3.34",
+  "base": "0.3.33 candidate",
+  "baselineCareerContract": "CAREER-ACTIVE-TOOLS-v0.3.32.json",
+  "additionalActiveToolBonuses": {
+    "peddlerCompass": {
+      "navigation": 2
+    },
+    "scavengerProbe": {
+      "scavenging": 2
+    },
+    "learningSlate": {
+      "learning": 2
+    },
+    "listeningCone": {
+      "instinct": 2
+    },
+    "forgedPasses": {
+      "deception": 2
+    },
+    "worryStone": {
+      "willpower": 1,
+      "composure": 1
+    }
+  },
+  "itemIds": [
+    "peddlerCompass",
+    "scavengerProbe",
+    "learningSlate",
+    "listeningCone",
+    "forgedPasses",
+    "worryStone"
+  ],
+  "noPermanentExperience": true,
+  "compassChangedFromPassiveToEquipped": true
+}

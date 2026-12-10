@@ -1,0 +1,25 @@
+"use strict";
+setup.translations.hu = setup.translations.hu || {};
+Object.assign(setup.translations.hu, {
+  "council.leadership096.coalition.needSupport": "Az elnöki tisztséghez a tanácstagok valódi szavazatait kell megszerezni. A jó kapcsolat önmagában nem elég: építs szövetségeket és képviselj közös javaslatokat.",
+  "council.leadership096.title": "Tanácsvezetés, szövetségek és viták",
+  "council.leadership096.you": "te",
+  "council.leadership096.unfilled": "betöltetlen",
+  "council.leadership096.chair": "A Tanács vezetője: {name}.",
+  "council.leadership096.vote.pending": "A Tanács {date} dátumtól választ vezetőt.",
+  "council.leadership096.vote.choice": "{name} támogatása vezetőként (15 perc)",
+  "council.leadership096.challenge": "A vezető újraválasztásának kérése (45 perc)",
+  "council.leadership096.coalition": "Megállapodás keresése tanácstagokkal",
+  "council.leadership096.coalition.ask": "{name} megkérése, hogy {stance} a javaslatot (45 perc)",
+  "council.leadership096.stance.support": "támogassa",
+  "council.leadership096.stance.oppose": "ellenezze",
+  "council.leadership096.resign": "Lemondani a tanácsi helyről (30 perc)",
+  "council.leadership096.impeachment": "Két tanácstag megvesztegetési ajánlatokról számolt be, amelyeket állításuk szerint visszautasítottak. Az egyik vallomásban ez áll: „Azt hittem, elég nemet mondani. Most már értem, hogy azt is megkérdezik, miért hallgattam.” A másik rövidebb: „Nem kell megvárnom, hogy újra megpróbálják.” A vallomásokat rögzítik, a szavazás eredményét ez nem dönti el előre. A meghallgatás {date} dátumtól tartható meg.",
+  "council.leadership096.defend": "Válaszolni a Tanács előtt a vádra (45 perc)",
+  "council.leadership096.coalition.result.compassionate.support": "{name} válasza megerősíti, hogy támogatja a közös álláspontot {axis} ügyében. A lap majdnem teljesen tisztázat, csak két sort írtak hozzá kézzel: \n\n„Kiállok mellette. De mondja már meg valaki, hogyan magyarázzam el azoknak, akik semmit sem nyernek vele. Ne csak azt mondjuk, hogy várjanak. Ezt már túl sokszor mondtuk nekik.”\n\nA margón újabb megjegyzés: „Ha megtalálod a jó szavakat, szólj. Nekem nincsenek meg.”\n\nAz egyezséget rögzítik. A magyarázat még hiányzik.",
+  "council.leadership096.coalition.result.compassionate.oppose": "{name} elfogadja, hogy veled együtt ellenezze a {axis} ügyében javasolt irányt. A válaszban egy mondatot olyan erősen áthúztak, hogy majdnem kiszakadt a papír. Alatta ez olvasható: \n\n„Nem. Nem mondom, hogy a másik oldalon mindenki gazember. Van, aki tényleg segíteni akar. De menjenek oda, és magyarázzák el a döntést azoknak, akik viselni fogják. Legalább nézzenek a szemükbe.”\n\nA nyilvántartás rögzíti a közös ellenkezést. A harag nem tesz minden ellenfélből szörnyeteget.",
+  "council.leadership096.coalition.result.stern.support": "{name} elfogadja a közös álláspont támogatását {axis} ügyében. A válasz nem udvariaskodással kezdődik: \n\n„Támogatom. De a biztos eredményről szóló részt húzd ki. Attól, hogy van merszünk megszavazni valamit, még nem kell úgy tennünk, mintha biztosan beválna.”\n\nA visszaküldött lapon a „biztos” szót kétszer is áthúzták. A megállapodás egyértelmű, de nem terjed ki betarthatatlan ígéretekre.",
+  "council.leadership096.coalition.result.stern.oppose": "{name} vállalja, hogy veled együtt ellenezze a {axis} ügyében javasolt irányt. Az iratokban három változat maradt: az első szemrehányásokkal teli, a második javításokkal, a harmadik jóval rövidebb.\n\n„Na. Ezt adjuk be. Mára elég ostobaságot írtam már dühömben.”\n\nA végső feljegyzés pontos kifogásokat sorol. A harag megmaradt, de már nem az érvek helyett beszél.",
+  "council.leadership096.coalition.result.cautious.support": "{name} elfogadja a közös álláspont támogatását {axis} ügyében, de javítást kér a szövegben. A „végleges” szót áthúzta. Aztán lejjebb újra leírta. Majd másodszor is áthúzta.\n\n„Nem arról van szó, hogy holnap magadra hagylak. De ha megváltoznak a körülmények, hadd mondhassam ki, hogy megváltoztak, anélkül hogy olyan ígéret megszegésével vádolnának, amelyet sosem tettem.”\n\nA közös álláspontot nyilvántartásba veszik. A jövő összes szavazását nem köti.",
+  "council.leadership096.coalition.result.cautious.oppose": "{name} vállalja, hogy veled együtt ellenezze a {axis} ügyében tett javaslatot. Mielőtt véglegesítené, egy kérdést ír a lap aljára: „És utána?”\n\nA válasz így folytatódik: \n\n„Veled együtt nemet mondok. De ne állítsd, hogy a semmittevés elég lesz. Az emberek megkérdezik majd, mit ajánlunk helyette, és igazuk lesz. Nekem még nincs válaszom. Neked?”\n\nA közös elutasítást rögzítik. Ellenjavaslat még nem született.",
+});

@@ -1,0 +1,92 @@
+{
+  "sequence": 28,
+  "id": "drug_lower_bar_handoff",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.event.drug_lower_bar_handoff.result.approach",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_lower_bar_handoff.result.leave",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_lower_bar_handoff.result.watch",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_lower_bar_handoff.scene",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 2,
+  "localized_changes": 6,
+  "notes": "Quatre clés relues en quatre langues. Approche et départ conservés ; scène FR/EN conservée. Correction de l’accord espagnol de fichas et du début hongrois mal rattaché. L’observation montre les gestes du passage de fiole sans commenter un apprentissage du système ; découverte de filière seule, aucun achat ni dose remis au joueur.",
+  "entries": {
+    "drugs.event.drug_lower_bar_handoff.scene": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "À l'écart du bar du Quartier inférieur, des jetons glissent sous deux doigts. {name} passe une fiole bouchée sous la table sans regarder l'acheteur. Celui-ci boit, fait mine de partir, puis reste assis quelques secondes, les yeux mi-clos.",
+        "after": "À l'écart du bar du Quartier inférieur, des jetons glissent sous deux doigts. {name} passe une fiole bouchée sous la table sans regarder l'acheteur. Celui-ci boit, fait mine de partir, puis reste assis quelques secondes, les yeux mi-clos."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Away from the Lower District bar's bustle, tokens slide under two fingers. {name} passes a stoppered vial under the table without looking at the buyer. The buyer drinks, starts to leave, then sits for a few more seconds, eyes half closed.",
+        "after": "Away from the Lower District bar's bustle, tokens slide under two fingers. {name} passes a stoppered vial under the table without looking at the buyer. The buyer drinks, starts to leave, then sits for a few more seconds, eyes half closed."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Apartados del ruido del bar del Barrio Bajo, unos fichas se deslizan bajo dos dedos. {name} pasa un frasco tapado bajo la mesa sin mirar a quien lo compra. Bebe, hace ademán de irse y se queda unos segundos más, con los ojos entrecerrados.",
+        "after": "Lejos del ruido del bar del Barrio Bajo, unas fichas se deslizan bajo dos dedos. {name} pasa un frasco tapado bajo la mesa sin mirar a quien lo compra. Bebe, hace ademán de irse y se queda unos segundos más, con los ojos entrecerrados."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Az Alsó Negyed kocsmájának zajától félrehúzódva zsetonok csúsznak két ujj alá. {name} egy bedugaszolt fiolát ad át az asztal alatt, rá sem nézve a vevőre. Az iszik, indulna, aztán még néhány másodpercig ülve marad, félig lehunyt szemmel.",
+        "after": "Az Alsó Negyed kocsmájának egy félreeső asztalán zsetonok csúsznak két ujj alá. {name} egy bedugaszolt fiolát ad át az asztal alatt, rá sem nézve a vevőre. Az iszik, indulna, aztán még néhány másodpercig ülve marad, félig lehunyt szemmel."
+      }
+    },
+    "drugs.event.drug_lower_bar_handoff.result.watch": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous gardez vos distances et apprenez plutôt le rituel : le regard vers la porte, le jeton sous le doigt, la fiole qui ne touche jamais la table. Le bar a sa filière à lui, et maintenant, vous savez comment elle marche.",
+        "after": "Vous restez à distance. Un regard vers la porte, un jeton retenu sous un doigt : la fiole passe ensuite d’une main à l’autre sans toucher la table."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You keep your distance and learn the routine instead: the glance at the door, the token under a finger, the flask that never touches the table. The bar has its own pipeline, and now you know how it works.",
+        "after": "You stay back. A glance at the door, a token pinned under a finger; then the flask passes from one hand to the other without touching the table."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Mantienes la distancia y aprendes el patrón: la mirada hacia la puerta, el ficha bajo el dedo, el frasco que nunca toca la mesa. El bar tiene su propia ruta de agua de micelio.",
+        "after": "Mantienes la distancia. Una mirada hacia la puerta, una ficha sujeta bajo un dedo: después, el frasco pasa de una mano a otra sin tocar la mesa."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Távol maradsz, és inkább a rituálét lesed el: pillantás az ajtóra, zseton az ujj alatt, az üveg sosem ér az asztalhoz. A bárnak megvan a maga csatornája, és most már tudod, hogyan működik.",
+        "after": "Távolabbról figyelsz. Egy pillantás az ajtóra, egy ujjal leszorított zseton; aztán úgy adják át az üveget, hogy egyszer sem ér az asztalhoz."
+      }
+    }
+  }
+}

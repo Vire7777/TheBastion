@@ -1,0 +1,478 @@
+[
+  {
+    "key": "council.hearings.result.fine.partial",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Pour {charge}, l’amende s’élève à {total} jetons. Vous en versez {amount}. Le greffier écrit {remaining} dans la colonne des sommes dues et pousse le registre vers vous pour que vous puissiez vérifier.",
+    "after": "Pour {charge}, le Conseil fixe l'amende à {total} jetons. Vous en versez {amount} ; {remaining} restent dus.\n\nLe greffier tourne le registre vers vous.\n— Regardez la dernière colonne.\n— Je la vois.\n— Alors vous savez ce qu'il reste à payer. Je préférerais vous annoncer autre chose, mais je n'ai pas d'autre chiffre à écrire."
+  },
+  {
+    "key": "council.hearings.result.fine.partial",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "The fine for {charge} is {total} tokens. You pay {amount}. The clerk writes {remaining} in the outstanding balance column and turns the register so you can check it.",
+    "after": "For {charge}, the Council sets the fine at {total} tokens. You pay {amount}; {remaining} remain due.\n\nThe clerk turns the ledger toward you.\n'Look at the last column.'\n'I can see it.'\n'Then you know what's still owed. I'd rather have better news for you, but I haven't another figure to write down.'"
+  },
+  {
+    "key": "council.hearings.result.fine.partial",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "La multa por {charge} asciende a {total} jetones. Pagas {amount}. El escribiente anota {remaining} en la columna de deuda y gira el libro para que puedas comprobarlo.",
+    "after": "Por {charge}, el Consejo fija una multa de {total} fichas. Pagas {amount}; quedan {remaining} por abonar.\n\nEl escribiente gira el registro hacia ti.\n— Mira la última columna.\n— Ya la veo.\n— Entonces sabes lo que queda por pagar. Preferiría darte otra noticia, pero no tengo otra cifra que apuntar."
+  },
+  {
+    "key": "council.hearings.result.fine.partial",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "A {charge} ügyében kiszabott bírság {total} zseton. Ebből {amount} zsetont fizet be. Az írnok a fennmaradó {remaining} zsetont tartozásként jegyzi fel, majd maga felé fordítja a nyilvántartást, hogy ellenőrizhesse.",
+    "after": "A {charge} ügyében a Tanács {total} zseton bírságot szab ki. Ebből {amount} zsetont befizet, {remaining} még hátravan.\n\nAz írnok Ön felé fordítja a nyilvántartást.\n– Nézze az utolsó oszlopot.\n– Látom.\n– Akkor tudja, mennyi maradt. Szívesebben mondanék jobb hírt, de nincs más összeg, amit beírhatnék."
+  },
+  {
+    "key": "council.hearings.result.fineAndRestriction.partial",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Pour {charge}, l’amende est de {total} jetons. {amount} sont prélevés, {remaining} restent dus et vos autorisations sensibles sont révoquées. « L’argent pourra attendre », dit le greffier. Il vous tend d’abord la liste des permis perdus.",
+    "after": "Pour {charge}, la sanction est de {total} jetons et s'accompagne de la révocation des autorisations sensibles. {amount} jetons sont prélevés ; {remaining} restent à payer.\n\nLe greffier vous tend d'abord la liste des permis concernés.\n— Et la dette ? demandez-vous.\n— Je viens de l'écrire. Elle ne disparaîtra pas pendant que vous lisez le reste.\nIl garde le registre ouvert devant vous."
+  },
+  {
+    "key": "council.hearings.result.fineAndRestriction.partial",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "The fine for {charge} is {total} tokens. {amount} are taken, {remaining} remain unpaid, and your sensitive permits are revoked. “The money can wait,” says the clerk, handing you the cancelled-permit list first.",
+    "after": "For {charge}, the penalty is {total} tokens, along with the revocation of sensitive permits. {amount} tokens are taken; {remaining} remain unpaid.\n\nThe clerk hands you the permit list first.\n'And the debt?' you ask.\n'I've just entered it. It won't go away while you're reading the rest.'\nThe ledger stays open in front of you."
+  },
+  {
+    "key": "council.hearings.result.fineAndRestriction.partial",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "La multa por {charge} es de {total} jetones. Se cobran {amount}, quedan {remaining} pendientes y se revocan tus permisos sensibles. «El dinero puede esperar», dice el escribiente, entregándote primero la lista de permisos anulados.",
+    "after": "Por {charge}, la sanción asciende a {total} fichas e incluye la revocación de los permisos especiales. Se cobran {amount}; quedan {remaining} pendientes.\n\nEl escribiente te entrega primero la lista de permisos.\n— ¿Y la deuda? —preguntas.\n— Acabo de anotarla. No desaparecerá mientras lees lo demás.\nDeja el registro abierto frente a ti."
+  },
+  {
+    "key": "council.hearings.result.fineAndRestriction.partial",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "A {charge} ügyében kiszabott bírság {total} zseton. Ebből {amount} zsetont levonnak, {remaining} zseton még hátravan, és a különleges engedélyeit visszavonják. „A pénz várhat” – mondja az írnok, és előbb a visszavont engedélyek listáját adja át.",
+    "after": "A {charge} ügyében {total} zseton bírságot szabnak ki, és visszavonják a különleges engedélyeket. {amount} zsetont levonnak, {remaining} továbbra is tartozás.\n\nAz írnok előbb az engedélyek listáját nyújtja át.\n– És a tartozás? – kérdezi.\n– Most írtam be. Nem fog eltűnni attól, hogy közben a többit olvassa.\nA nyilvántartást nyitva hagyja maga előtt."
+  },
+  {
+    "key": "council.hearings.result.appealRefunded",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Le Conseil revient sur sa décision. Le greffier vous rend les {amount} jetons encaissés, sans un mot d’excuse.",
+    "after": "Le Conseil revient sur sa décision. Le greffier compte les {amount} jetons précédemment encaissés et les repousse vers vous.\n\n— C'est tout ? demandez-vous.\n— C'est la somme qu'on vous devait.\n— Ce n'est pas ce que je demandais.\n\nLe greffier baisse les yeux vers son registre. L'argent vous est rendu. Il ne présente pas d'excuses."
+  },
+  {
+    "key": "council.hearings.result.appealRefunded",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "The Council reverses its decision. The clerk pushes {amount} tokens back across the table, but offers no apology.",
+    "after": "The Council reverses its decision. The clerk counts out the {amount} tokens previously collected and pushes them back toward you.\n\n'Is that all?' you ask.\n'It's the amount you were owed.'\n'That isn't what I meant.'\n\nThe clerk looks down at the ledger. Your money is returned. There is no apology."
+  },
+  {
+    "key": "council.hearings.result.appealRefunded",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "El Consejo revoca su decisión. El escribano te devuelve las {amount} fichas cobradas, sin una palabra de disculpa.",
+    "after": "El Consejo revoca su decisión. El escribiente cuenta las {amount} fichas que habían cobrado y las empuja hacia ti.\n\n— ¿Eso es todo? —preguntas.\n— Es lo que se te debía.\n— No preguntaba por eso.\n\nEl escribiente baja la vista al registro. Te devuelven el dinero, pero no llega ninguna disculpa."
+  },
+  {
+    "key": "council.hearings.result.appealRefunded",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "A Tanács visszavonja a döntését. A jegyző visszaadja a korábban beszedett {amount} zsetont, de bocsánatot nem kér.",
+    "after": "A Tanács visszavonja a döntését. Az írnok megszámolja a korábban beszedett {amount} zsetont, és Ön elé tolja.\n\n– Ennyi az egész? – kérdezi.\n– Ennyivel tartoztunk magának.\n– Nem erre gondoltam.\n\nAz írnok a nyilvántartásba néz. A pénzét visszakapja. Bocsánatkérés nem hangzik el."
+  },
+  {
+    "key": "council.affairs097.decision.housing.approved",
+    "lang": "fr",
+    "file": "javascript/83-council-house/79-council-copy-fr-097.js",
+    "before": "Le Conseil a reconnu la détresse de ces foyers. {count} aides en jetons sont réellement parvenues aux personnes concernées, prélevées sur d’autres habitants volontaires. Aucun nouveau logement n’a été créé.",
+    "after": "Le Conseil a reconnu les difficultés de ces foyers. Des habitants ont accepté de contribuer, et {count} aides en jetons sont réellement arrivées aux personnes concernées.\n\nIl faut être précis : des jetons ont changé de mains, pas des logements. Aucun nouveau toit n'a été créé par cette décision. Mais, cette fois, l'aide ne s'est pas arrêtée à une signature."
+  },
+  {
+    "key": "council.affairs097.decision.housing.approved",
+    "lang": "en",
+    "file": "javascript/83-council-house/79-council-copy-en-097.js",
+    "before": "The Council acknowledged these households’ hardship. {count} token transfers actually reached the affected residents, supplied by willing neighbours. No new home was created.",
+    "after": "The Council has acknowledged these households' hardship. Some residents contributed willingly, and {count} token transfers actually reached those in need.\n\nThe distinction matters: tokens changed hands, not homes. This decision created no new shelter. But this time the assistance did not end with a signature."
+  },
+  {
+    "key": "council.affairs097.decision.housing.approved",
+    "lang": "es",
+    "file": "javascript/83-council-house/79-council-copy-es-097.js",
+    "before": "El Consejo reconoció la precariedad de esos hogares. Se realizaron {count} ayudas en jetones aportadas por vecinos voluntarios. No se creó ninguna vivienda nueva.",
+    "after": "El Consejo ha reconocido las dificultades de estos hogares. Algunos habitantes aportaron fichas voluntariamente, y {count} ayudas llegaron de verdad a quienes las necesitaban.\n\nConviene decirlo bien: cambiaron de manos fichas, no viviendas. Esta decisión no creó ningún techo nuevo. Pero esta vez la ayuda no se quedó en una firma."
+  },
+  {
+    "key": "council.affairs097.decision.housing.approved",
+    "lang": "hu",
+    "file": "javascript/83-council-house/79-council-copy-hu-097.js",
+    "before": "A Tanács elismerte a háztartások nehéz helyzetét. {count} önkéntes lakóktól származó zsetonos segítség jutott el az érintettekhez. Új lakás nem jött létre.",
+    "after": "A Tanács elismerte ezeknek a háztartásoknak a nehéz helyzetét. Néhány lakos önként adott zsetonokat, és {count} segítség valóban eljutott az érintettekhez.\n\nNem mindegy, mit írunk le: zsetonok cseréltek gazdát, nem otthonok. A döntéstől egyetlen új lakás sem létesült. De ezúttal a segítség nem állt meg az aláírásnál."
+  },
+  {
+    "key": "council.affairs097.decision.housing.declined",
+    "lang": "fr",
+    "file": "javascript/83-council-house/79-council-copy-fr-097.js",
+    "before": "Le Conseil n’a pas accepté de solliciter d’aide en jetons pour ces foyers. La demande reste au registre ; aucune contribution n’a été transférée.",
+    "after": "Le Conseil refuse de solliciter des contributions en jetons pour ces foyers. Le greffe conserve la demande et la décision.\n\nIl y a donc une réponse dans le dossier. Mais pas de versement : aucun habitant concerné n'a reçu de jetons au titre de cette mesure. Dire « affaire traitée » ne changerait rien à cette dernière ligne."
+  },
+  {
+    "key": "council.affairs097.decision.housing.declined",
+    "lang": "en",
+    "file": "javascript/83-council-house/79-council-copy-en-097.js",
+    "before": "The Council declined to seek token assistance for these households. The petition remains on file; no contribution was transferred.",
+    "after": "The Council declines to seek voluntary token contributions for these households. The clerk's office keeps both the request and the ruling.\n\nThere is an answer in the file now. But no payment: none of the affected residents received tokens through this measure. Calling the matter 'dealt with' would not change that last line."
+  },
+  {
+    "key": "council.affairs097.decision.housing.declined",
+    "lang": "es",
+    "file": "javascript/83-council-house/79-council-copy-es-097.js",
+    "before": "El Consejo no aceptó solicitar ayuda en jetones para esos hogares. La petición permanece en el registro; no se transfirió ninguna contribución.",
+    "after": "El Consejo rechaza solicitar aportaciones de fichas para estos hogares. El registro conserva la petición y la decisión.\n\nAhora hay una respuesta en el expediente. Pero no hay ningún pago: ningún hogar afectado recibió fichas por esta medida. Llamarlo «asunto resuelto» no cambiaría esa última línea."
+  },
+  {
+    "key": "council.affairs097.decision.housing.declined",
+    "lang": "hu",
+    "file": "javascript/83-council-house/79-council-copy-hu-097.js",
+    "before": "A Tanács nem járult hozzá, hogy zsetonos segítséget kérjen ezeknek a háztartásoknak. A kérelem az irattárban marad; átadás nem történt.",
+    "after": "A Tanács nem kér önkéntes zsetonhozzájárulást ezeknek a háztartásoknak. Az írnoki hivatal megőrzi a kérelmet és a döntést is.\n\nA dossziéban tehát már van válasz. Kifizetés azonban nincs: az érintettek közül senki sem kapott zsetont e döntés nyomán. Attól, hogy az ügyre ráírják: „lezárva”, az utolsó sor nem változik."
+  },
+  {
+    "key": "council.affairs097.decision.housing.blocked",
+    "lang": "fr",
+    "file": "javascript/83-council-house/79-council-copy-fr-097.js",
+    "before": "Le Conseil a accepté le principe d’une aide aux foyers, mais aucune contribution n’a pu être transférée au moment de l’exécution. Pas de jetons reçus. La décision reste inscrite.",
+    "after": "Sur le principe, le Conseil a dit oui à une aide pour ces foyers. Quand il a fallu passer des mots aux jetons, aucune contribution n'a pu être transférée.\n\nLa décision favorable demeure inscrite. Aucun jeton, pourtant, n'est arrivé aux personnes concernées par cette mesure. Sur le papier, un accord ; dans les faits, pas de versement."
+  },
+  {
+    "key": "council.affairs097.decision.housing.blocked",
+    "lang": "en",
+    "file": "javascript/83-council-house/79-council-copy-en-097.js",
+    "before": "The Council agreed in principle to household assistance, but no contribution could be transferred when the order was carried out. No tokens were received. The ruling remains on record.",
+    "after": "In principle, the Council agreed to help these households. But when words had to become tokens, no contribution could be transferred.\n\nThe favourable decision remains on record. Not a single token reached the affected residents through this measure. An agreement on paper; no payment in practice."
+  },
+  {
+    "key": "council.affairs097.decision.housing.blocked",
+    "lang": "es",
+    "file": "javascript/83-council-house/79-council-copy-es-097.js",
+    "before": "El Consejo aceptó en principio ayudar a esos hogares, pero no se pudo realizar ninguna transferencia al ejecutar la medida. No se recibieron jetones. La decisión sigue registrada.",
+    "after": "En principio, el Consejo aceptó ayudar a estos hogares. Pero cuando hubo que convertir las palabras en fichas, no se pudo transferir ninguna aportación.\n\nLa decisión favorable sigue escrita. Sin embargo, nadie recibió una sola ficha por esta medida. Un acuerdo sobre el papel; ningún pago en la práctica."
+  },
+  {
+    "key": "council.affairs097.decision.housing.blocked",
+    "lang": "hu",
+    "file": "javascript/83-council-house/79-council-copy-hu-097.js",
+    "before": "A Tanács elvben elfogadta a háztartások támogatását, de a végrehajtáskor nem lehetett hozzájárulást átadni. Nem érkezett zseton. A határozat a nyilvántartásban marad.",
+    "after": "Elvben a Tanács igent mondott a háztartások megsegítésére. Amikor azonban a szavakból zsetonoknak kellett volna lenniük, egyetlen hozzájárulást sem tudtak átadni.\n\nA kedvező döntés megmaradt a nyilvántartásban. Az érintettekhez mégsem jutott el egyetlen zseton sem ezzel az intézkedéssel. Papíron megállapodás, a valóságban semmi kifizetés."
+  },
+  {
+    "key": "council.affairs097.decision.labor.approved",
+    "lang": "fr",
+    "file": "javascript/83-council-house/79-council-copy-fr-097.js",
+    "before": "Le Conseil est intervenu dans les retenues de salaire documentées. {count} blocages ont été levés. Le greffe note la fin des retenues, sans prétendre que les salaires manquants ont déjà été versés.",
+    "after": "Le Conseil est intervenu dans des retenues de salaire documentées. {count} retenues encore actives ont été levées.\n\nLe greffe peut écrire « retenue terminée » dans les dossiers concernés. Pas « salaire remboursé ». Ce ne sont pas les mêmes mots, et pour les travailleurs concernés, ce ne sont pas les mêmes jetons."
+  },
+  {
+    "key": "council.affairs097.decision.labor.approved",
+    "lang": "en",
+    "file": "javascript/83-council-house/79-council-copy-en-097.js",
+    "before": "The Council intervened in documented wage holds. {count} holds were lifted. The registry records their end without claiming the missing pay has already been delivered.",
+    "after": "The Council intervened in documented wage holds. {count} active holds were lifted.\n\nThe registry can now write 'hold ended' on the affected files. Not 'wages repaid'. Those are different words, and for the workers involved they are very different tokens."
+  },
+  {
+    "key": "council.affairs097.decision.labor.approved",
+    "lang": "es",
+    "file": "javascript/83-council-house/79-council-copy-es-097.js",
+    "before": "El Consejo intervino en retenciones salariales documentadas. Se levantaron {count} bloqueos. El registro anota el fin de las retenciones, sin afirmar que ya se hayan pagado los salarios pendientes.",
+    "after": "El Consejo intervino en retenciones salariales documentadas. Se levantaron {count} retenciones que seguían activas.\n\nEl registro ya puede anotar «retención terminada» en esos expedientes. No «salario devuelto». Son palabras distintas y, para los trabajadores afectados, también son fichas distintas."
+  },
+  {
+    "key": "council.affairs097.decision.labor.approved",
+    "lang": "hu",
+    "file": "javascript/83-council-house/79-council-copy-hu-097.js",
+    "before": "A Tanács intézkedett az igazolt bérvisszatartások ügyében. {count} visszatartást megszüntettek. A nyilvántartás a zárolás végét rögzíti, nem állítja, hogy az elmaradt béreket már kifizették.",
+    "after": "A Tanács dokumentált bérvisszatartások ügyében lépett közbe. {count} még érvényben lévő visszatartást megszüntettek.\n\nA nyilvántartásba most beírható: „a visszatartás véget ért”. Az nem, hogy „a bért visszafizették”. Nem ugyanaz a két mondat, és az érintett dolgozóknak nem ugyanazt a zsetont jelenti."
+  },
+  {
+    "key": "council.affairs097.decision.labor.declined",
+    "lang": "fr",
+    "file": "javascript/83-council-house/79-council-copy-fr-097.js",
+    "before": "Le Conseil a refusé d’intervenir sur les pertes de revenus. Aucune retenue documentée n’est levée par cette décision. Le dossier revient au registre.",
+    "after": "Le Conseil refuse d'intervenir dans les pertes de revenus signalées. Aucune retenue de salaire documentée n'est levée par cette décision.\n\nLe dossier retourne au registre avec une réponse officielle. Il serait facile de confondre la fin de la procédure avec la fin du problème. Pour les revenus perdus, rien n'a changé ici."
+  },
+  {
+    "key": "council.affairs097.decision.labor.declined",
+    "lang": "en",
+    "file": "javascript/83-council-house/79-council-copy-en-097.js",
+    "before": "The Council declined to intervene in the income losses. No documented wage hold was lifted by this decision. The file returns to the registry.",
+    "after": "The Council refuses to intervene in the reported loss of income. No documented wage hold is lifted by this decision.\n\nThe file returns to the registry with an official answer. It would be easy to confuse the end of the procedure with the end of the problem. As far as those lost earnings go, nothing has changed here."
+  },
+  {
+    "key": "council.affairs097.decision.labor.declined",
+    "lang": "es",
+    "file": "javascript/83-council-house/79-council-copy-es-097.js",
+    "before": "El Consejo se negó a intervenir ante la pérdida de ingresos. Esta decisión no levantó ninguna retención salarial documentada. El expediente vuelve al registro.",
+    "after": "El Consejo se niega a intervenir en las pérdidas de ingresos denunciadas. Esta decisión no levanta ninguna retención salarial documentada.\n\nEl expediente vuelve al registro con una respuesta oficial. Sería fácil confundir el fin del trámite con el fin del problema. Respecto a los ingresos perdidos, aquí no ha cambiado nada."
+  },
+  {
+    "key": "council.affairs097.decision.labor.declined",
+    "lang": "hu",
+    "file": "javascript/83-council-house/79-council-copy-hu-097.js",
+    "before": "A Tanács nem intézkedett a jövedelemkiesések ügyében. E döntés egyetlen igazolt bérvisszatartást sem oldott fel. Az ügy visszakerül az iktatóba.",
+    "after": "A Tanács nem avatkozik be a bejelentett jövedelemkiesések ügyébe. Ez a döntés egyetlen dokumentált bérvisszatartást sem old fel.\n\nA dosszié hivatalos válasszal kerül vissza a nyilvántartásba. Könnyű volna összekeverni az eljárás végét a probléma végével. Az elveszett jövedelem ügyében itt semmi sem változott."
+  },
+  {
+    "key": "council.affairs097.decision.labor.blocked",
+    "lang": "fr",
+    "file": "javascript/83-council-house/79-council-copy-fr-097.js",
+    "before": "Le Conseil a voté une intervention, mais aucune retenue salariale encore active ne pouvait être levée au moment de l’exécution. Les pertes de revenus constatées ne sont pas réparées par un vote.",
+    "after": "Le Conseil vote une intervention sur les retenues de salaire. Au moment de l'exécuter, aucune retenue encore active ne peut être levée.\n\nLa mesure a été approuvée. Elle n'a pas débloqué de salaire. C'est embarrassant à écrire en toutes lettres ; le greffe doit pourtant distinguer ce qui a été voté de ce qui a réellement changé."
+  },
+  {
+    "key": "council.affairs097.decision.labor.blocked",
+    "lang": "en",
+    "file": "javascript/83-council-house/79-council-copy-en-097.js",
+    "before": "The Council voted to intervene, but no active wage hold could be lifted when the order was carried out. A vote alone cannot repair recorded income losses.",
+    "after": "The Council votes to intervene in withheld wages. When the decision is carried out, there is no longer an active hold that can be lifted.\n\nThe measure was approved. It released no wages. That is an uncomfortable thing to write plainly, but the registry must distinguish a vote from something that actually changed."
+  },
+  {
+    "key": "council.affairs097.decision.labor.blocked",
+    "lang": "es",
+    "file": "javascript/83-council-house/79-council-copy-es-097.js",
+    "before": "El Consejo votó intervenir, pero al ejecutar la orden ya no había ninguna retención salarial activa que levantar. Un voto por sí solo no repara las pérdidas de ingresos registradas.",
+    "after": "El Consejo vota intervenir en las retenciones salariales. Pero, al ejecutar la decisión, ya no queda ninguna retención activa que pueda levantarse.\n\nLa medida fue aprobada. No desbloqueó ningún salario. Es incómodo escribirlo así, pero el registro debe distinguir entre lo votado y lo que de verdad cambió."
+  },
+  {
+    "key": "council.affairs097.decision.labor.blocked",
+    "lang": "hu",
+    "file": "javascript/83-council-house/79-council-copy-hu-097.js",
+    "before": "A Tanács megszavazta a beavatkozást, de a végrehajtáskor már nem volt feloldható, aktív bérvisszatartás. A megállapított jövedelemkiesést egy szavazás önmagában nem pótolja.",
+    "after": "A Tanács megszavazza a bérvisszatartások ügyében való beavatkozást. A végrehajtáskor azonban már nincs olyan aktív visszatartás, amelyet meg lehetne szüntetni.\n\nAz intézkedést elfogadták. Bér ettől nem szabadult fel. Kényelmetlen ezt ilyen egyszerűen leírni, de a nyilvántartásnak különbséget kell tennie a szavazás és a valódi változás között."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.medic.parcel",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "« Le paquet, oui, c'est moi qui l'ai fait. » Les mains reviennent se poser sur les genoux. « Pour qui ? Ça, vous ne l'aurez pas. »",
+    "after": "— Le paquet ? Oui, c'est moi qui l'ai préparé.\nVous demandez pour qui.\n— Voilà. C'est toujours là que vous revenez.\nLe soignant s'interrompt, puis reprend plus calmement :\n— Écrivez que je l'ai préparé. C'est vrai. Le nom, je ne vous le donnerai pas."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.medic.parcel",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "\"The parcel, yes, I made it up.\" Both hands settle back in the lap. \"Who for? That, you won't get.\"",
+    "after": "'The parcel? Yes. I put it together.'\nYou ask who it was for.\n'There. That's the part you always come back to.'\nThe medic stops, then speaks more quietly.\n'Write that I made the parcel. That's true. I won't give you the name.'"
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.medic.parcel",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "\"El paquete, sí, lo preparé yo.\" Las manos vuelven a posarse en el regazo. \"¿Para quién? Eso no se lo voy a decir.\"",
+    "after": "— ¿El paquete? Sí, lo preparé yo.\nPreguntas para quién era.\n— Ahí está. Siempre vuelves a lo mismo.\nEl sanitario se interrumpe y retoma la respuesta con más calma.\n— Escribe que yo preparé el paquete. Es verdad. El nombre no te lo voy a dar."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.medic.parcel",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "\"A csomagot, igen, én raktam össze.\" A kezek visszahúzódnak az ölbe. \"Hogy kinek? Azt nem fogja megtudni tőlem.\"",
+    "after": "– A csomag? Igen, én készítettem össze.\nMegkérdezi, kinek szánta.\n– Na, tessék. Mindig ide lyukadunk ki.\nAz ápoló elhallgat, majd nyugodtabban folytatja.\n– Írja le, hogy én készítettem. Ez igaz. A nevet nem fogom megmondani."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.medic.patient",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Un long moment passe, les yeux sur le registre. « Oui. J'ai donné le traitement. Je savais que ce nom n'était pas sur la liste. Alors, vous allez écrire quoi ? »",
+    "after": "Le soignant garde les yeux sur le registre.\n— Oui, j'ai donné ce traitement. Je savais que le nom du patient n'était pas sur la liste.\nVous demandez s'il souhaite corriger sa réponse.\n— Corriger quoi ? Ce que j'ai fait, ou ce que je viens de vous dire ?\nUn silence.\n— Non. Notez-le comme ça."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.medic.patient",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "A long moment passes, eyes on the ledger. \"Yes. I gave the treatment. I knew that name wasn't on the list. So, what are you going to write?\"",
+    "after": "The medic keeps looking at the register.\n'Yes, I gave the treatment. I knew the patient's name wasn't on the list.'\nYou ask whether they want to revise their answer.\n'Revise what? What I did, or what I've just told you?'\nA pause.\n'No. Write it as it is.'"
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.medic.patient",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "Pasa un largo rato con los ojos en el registro. \"Sí. Di el tratamiento. Sabía que ese nombre no estaba en la lista. Y ahora, ¿qué va a escribir?\"",
+    "after": "El sanitario no aparta la vista del registro.\n— Sí, administré el tratamiento. Sabía que el nombre del paciente no figuraba en la lista.\nPreguntas si quiere rectificar su respuesta.\n— ¿Rectificar qué? ¿Lo que hice o lo que acabo de decir?\nHay un silencio.\n— No. Escríbelo así."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.medic.patient",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "Hosszú csend, a tekintet a nyilvántartáson. \"Igen. Én adtam a kezelést. Tudtam, hogy az a név nincs a listán. Na, most mit fog leírni?\"",
+    "after": "Az ápoló a nyilvántartást nézi.\n– Igen, odaadtam a kezelést. Tudtam, hogy a beteg neve nincs a listán.\nMegkérdezi, kívánja-e módosítani a válaszát.\n– Mit módosítsak? Amit tettem, vagy amit most mondtam?\nCsend.\n– Nem. Írja le így."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.porter.shift",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "« Un petit paquet. Emballé. J'ai pas regardé dedans. Ça sortait de la réserve médicale. » Le regard suit votre plume. « Écrivez aussi que j'ai pas regardé. »",
+    "after": "— Un petit paquet. Emballé. Il sortait de la réserve médicale.\n— Vous savez ce qu'il contenait ?\n— Non. Je l'ai transporté, pas ouvert. Ça fait une différence, non ?\nLe porteur suit votre plume pendant que vous notez sa réponse.\n— Et écrivez que je n'ai pas regardé dedans. Pas seulement que j'avais le paquet."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.porter.shift",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "\"A small parcel. Wrapped. Didn't look inside. It came out of the medical store.\" Eyes follow your pen. \"Put down that I didn't look, too.\"",
+    "after": "'A small parcel. Wrapped. It came from the medical store.'\n'Do you know what was in it?'\n'No. I carried it, didn't open it. There's a difference, isn't there?'\nThe porter watches your pen as you write.\n'And put down that I didn't look inside. Not just that I had the parcel.'"
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.porter.shift",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "\"Un paquete pequeño. Envuelto. No miré dentro. Salía de la reserva médica.\" La mirada sigue su pluma. \"Apunte también que no miré.\"",
+    "after": "— Un paquete pequeño, envuelto. Salió del almacén médico.\n— ¿Sabes qué llevaba dentro?\n— No. Lo transporté, no lo abrí. Hay diferencia, ¿no?\nEl porteador sigue tu pluma mientras anotas.\n— Y escribe que no miré dentro. No pongas solo que llevaba el paquete."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.porter.shift",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "\"Egy kis csomag. Becsomagolva. Nem néztem bele. A gyógyszerraktárból jött.\" A tekintet követi a tollát. \"Azt is írja le, hogy nem néztem bele.\"",
+    "after": "– Egy kis csomag. Becsomagolva. A gyógyszerraktárból jött.\n– Tudja, mi volt benne?\n– Nem. Vittem, nem bontottam ki. Azért van különbség, nem?\nA hordár a tollát figyeli, miközben ír.\n– Azt is írja le, hogy nem néztem bele. Ne csak azt, hogy nálam volt a csomag."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.porter.sale",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "« De la revente ? J'ai vu ni acheteur ni rendez-vous. Et au marché, rien, pas un bruit. » Un haussement d'épaules. « J'dis pas que c'est impossible. J'dis que j'ai rien. »",
+    "after": "— De la revente ? Je n'ai vu ni acheteur ni rendez-vous. Au marché, personne ne m'en a parlé.\nVous demandez si cela aurait pu se faire à son insu.\n— Ça aurait pu, oui. Vous voulez que je dise quoi ? Que c'est impossible ? Je n'en sais rien.\nLe porteur hausse les épaules.\n— Mais de preuve, je n'en ai pas. Ça, vous pouvez l'écrire."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.porter.sale",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "\"Resale? Haven't seen a buyer or a meet. And at the market, nothing, not a whisper.\" A shrug. \"Not saying it can't happen. Saying I've got nothing.\"",
+    "after": "'Resale? I saw no buyer, no meeting. Nobody mentioned anything to me at the market.'\nYou ask whether it might have happened without the porter knowing.\n'It might have, yes. What do you want me to say? That it's impossible? I don't know.'\nThe porter shrugs.\n'But I have no evidence. You can write that down.'"
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.porter.sale",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "\"¿Reventa? No he visto ni compradores ni citas. Y en el mercado, nada, ni un rumor.\" Se encoge de hombros. \"No digo que sea imposible. Digo que no tengo nada.\"",
+    "after": "— ¿Reventa? No vi compradores ni reuniones. En el mercado nadie me dijo nada.\nPreguntas si pudo ocurrir sin que lo supiera.\n— Pues sí, pudo. ¿Qué quieres que diga? ¿Que es imposible? Yo qué sé.\nEl porteador se encoge de hombros.\n— Lo que no tengo son pruebas. Eso sí puedes apuntarlo."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.porter.sale",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "\"Eladás? Se vevőt, se találkozót nem láttam. A piacon meg semmi, egy pisszenés se.\" Vállrándítás. \"Nem mondom, hogy lehetetlen. Csak azt, hogy nekem nincs semmim.\"",
+    "after": "– Továbbértékesítés? Se vevőt, se találkozót nem láttam. A piacon sem beszélt nekem róla senki.\nMegkérdezi, történhetett-e mindez a tudta nélkül.\n– Persze, történhetett. Mit mondjak? Hogy lehetetlen? Nem tudom.\nA hordár vállat von.\n– De bizonyítékom nincs. Ezt nyugodtan leírhatja."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.patient.debt",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "« On m'a dit que je pouvais travailler. Et que j'avais déjà trop de dettes pour les médicaments rares. » Les mains restent serrées entre les genoux. « Les dettes, ça, ils les ont bien regardées. »",
+    "after": "— On m'a dit que je pouvais encore travailler. Que mon état n'était pas assez grave pour les médicaments rares.\nVous demandez si c'était la seule raison.\n— Non. Il y avait aussi ma dette.\nLe patient serre les mains entre ses genoux.\n— Ça, ils l'ont trouvée tout de suite dans le registre. Je vous la laisse, ma dette. Vous pouvez la regarder autant que vous voulez."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.patient.debt",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "\"They said I could work. And that I owed too much already to get the scarce medicine.\" The patient's hands stay clenched between their knees. \"They certainly had a good look at what I owed.\"",
+    "after": "'They said I could still work. That my condition wasn't serious enough for the scarce medicine.'\nYou ask whether that was the only reason.\n'No. There was my debt too.'\nThe patient clasps both hands between their knees.\n'They found that straight away in the ledger. You can look at my debt all you like. It's right there.'"
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.patient.debt",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "\"Dijeron que podía trabajar. Y que ya debía demasiado para darme medicamentos escasos.\" Mantiene las manos apretadas entre las rodillas. \"Las deudas sí que las miraron bien.\"",
+    "after": "— Me dijeron que todavía podía trabajar. Que mi estado no era lo bastante grave para recibir medicinas escasas.\nPreguntas si esa fue la única razón.\n— No. También estaba mi deuda.\nEl paciente aprieta las manos entre las rodillas.\n— Esa sí la encontraron enseguida en el registro. Puedes mirarla cuanto quieras. Ahí está."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.patient.debt",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "\"Azt mondták, tudok dolgozni. És már így is túl sokkal tartozom ahhoz, hogy a ritka gyógyszerből kapjak.\" A beteg a térde között szorítja a kezét. \"A tartozásomat, azt alaposan megnézték.\"",
+    "after": "– Azt mondták, még tudok dolgozni. Hogy az állapotom nem elég súlyos a ritka gyógyszerhez.\nMegkérdezi, ez volt-e az egyetlen ok.\n– Nem. Ott volt a tartozásom is.\nA beteg a térdei közé szorítja a kezét.\n– Azt rögtön megtalálták a nyilvántartásban. Azt nézegetheti, ameddig akarja. Ott van."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.patient.treatment",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "« Cette nuit-là, oui. On m'en a apporté, sans passer par le bureau. » La voix baisse. « Il fallait que je les refuse ? »",
+    "after": "— Après le refus ? Cette nuit-là, on m'a apporté des médicaments sans passer par le bureau.\nLe patient baisse la voix.\n— Vous me demandez ce que j'ai fait. Je ne les ai pas refusés.\nPuis, sans vous laisser reprendre :\n— Il fallait que je refuse le traitement aussi ? C'est ça que vous vouliez entendre ?"
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.patient.treatment",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "\"That night, yes. Someone brought me medicine, without going through the office.\" The voice drops. \"Was I supposed to turn it down?\"",
+    "after": "'After the refusal? That night, someone brought me medicine without going through the office.'\nThe patient lowers their voice.\n'You're asking what I did. I did not turn it away.'\nThen, before you can speak again: 'Was I supposed to turn down the treatment too? Is that what you wanted to hear?'"
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.patient.treatment",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "\"Esa noche, sí. Me trajeron medicamentos sin pasar por la oficina.\" Baja la voz. \"¿Tenía que rechazarlos?\"",
+    "after": "— ¿Después del rechazo? Aquella noche alguien me trajo medicinas sin pasar por la oficina.\nEl paciente baja la voz.\n— Me preguntas qué hice. No las rechacé.\nY, antes de que puedas replicar:\n— ¿También tenía que rechazar el tratamiento? ¿Eso querías oír?"
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.patient.treatment",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "\"Aznap éjjel, igen. Hoztak gyógyszert, az iroda tudta nélkül.\" Lehalkul a hangja. \"Vissza kellett volna utasítanom?\"",
+    "after": "– Az elutasítás után? Aznap éjjel hoztak nekem gyógyszert anélkül, hogy az irodán átment volna.\nA beteg lehalkítja a hangját.\n– Azt kérdezi, mit tettem. Nem utasítottam vissza.\nAztán, mielőtt közbeszólhatna:\n– A kezelést is vissza kellett volna utasítanom? Ezt akarta hallani?"
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.clerk.ledger",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "« Là. Cette ligne a été reprise après le comptage. » L'ongle suit les chiffres. « Proprement. Quelqu'un a pris son temps. On ne fait pas ça d'un coup de plume maladroit. »",
+    "after": "Le commis vous montre une ligne du registre.\n— Elle a été reprise après le comptage. Regardez l'écriture : c'est propre.\n— Une erreur corrigée ?\n— Peut-être. Mais pas une plume qui a glissé. Quelqu'un s'y est appliqué.\nIl vous laisse examiner les chiffres sans désigner de coupable."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.clerk.ledger",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "\"There. This line was redone after the count.\" A fingernail follows the figures. \"Neatly. Someone took their time. You don't do that with a careless stroke of the pen.\"",
+    "after": "The clerk points to a line in the register.\n'It was rewritten after the count. Look at the handwriting. It's neat.'\n'A corrected mistake?'\n'Maybe. But it wasn't a pen slipping. Someone took care over it.'\nThe clerk leaves you to examine the figures without naming a culprit."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.clerk.ledger",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "\"Ahí. Esta línea se rehízo después del recuento.\" La uña sigue las cifras. \"Con limpieza. Alguien se tomó su tiempo. Eso no se hace con un descuido de pluma.\"",
+    "after": "El empleado señala una línea del registro.\n— La reescribieron después del recuento. Mira la letra: está muy cuidada.\n— ¿Corrigieron un error?\n— Puede ser. Pero la pluma no resbaló por accidente. Alguien se tomó su tiempo.\nTe deja examinar las cifras sin señalar a ningún culpable."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.clerk.ledger",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "\"Itt. Ezt a sort a leltár után átírták.\" Egy köröm követi a számokat. \"Szépen. Valaki rászánta az időt. Ilyet nem csinál az ember egy elcsúszott tollvonással.\"",
+    "after": "Az írnok a nyilvántartás egyik sorára mutat.\n– A számlálás után újraírták. Nézze az írást: milyen gondos.\n– Talán csak hibát javítottak?\n– Lehet. De ez nem egy megcsúszott toll. Valaki időt szánt rá.\nHagyja, hogy megvizsgálja a számokat, de senkit nem nevez meg tettesként."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.clerk.priority",
+    "lang": "fr",
+    "file": "javascript/83-council-house/01-council-house-texts-fr.js",
+    "before": "Quelques pages suffisent pour retrouver le nom de l'ouvrier. « Dette en cours. État jugé non critique. D'où le refus. » Le doigt reste posé sur la ligne, comme si vous alliez contester la lecture.",
+    "after": "Le commis retrouve le nom de l'ouvrier après quelques pages.\n— Dette en cours. État jugé non critique. Traitement refusé.\nVous lui demandez si ces mots suffisent à expliquer la décision.\n— Je vous lis ce qui est écrit. Je ne vous dis pas que c'est juste.\nSon doigt reste posé sur la ligne."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.clerk.priority",
+    "lang": "en",
+    "file": "javascript/83-council-house/00-council-house-texts-en.js",
+    "before": "It takes only a few pages to find the worker's name. \"Outstanding debt. Condition judged non-critical. Hence the refusal.\" The finger stays on the line, as though you might dispute the reading.",
+    "after": "The clerk finds the worker's name after a few pages.\n'Outstanding debt. Condition judged non-critical. Treatment denied.'\nYou ask whether those words are enough to explain the decision.\n'I'm reading what's written. I'm not telling you it's right.'\nThe clerk keeps a finger on the line."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.clerk.priority",
+    "lang": "es",
+    "file": "javascript/83-council-house/02-council-house-texts-es.js",
+    "before": "Bastan unas pocas páginas para encontrar el nombre del trabajador. \"Deuda pendiente. Estado considerado no crítico. De ahí la negativa.\" El dedo se queda sobre la línea, como si usted fuera a discutir la lectura.",
+    "after": "El empleado encuentra el nombre del obrero tras pasar unas páginas.\n— Deuda pendiente. Estado considerado no crítico. Tratamiento denegado.\nPreguntas si esas palabras bastan para explicar la decisión.\n— Te leo lo que está escrito. No te digo que sea justo.\nMantiene el dedo sobre la línea."
+  },
+  {
+    "key": "council.investigator.advanced.borrowedMedicine.answer.clerk.priority",
+    "lang": "hu",
+    "file": "javascript/83-council-house/03-council-house-texts-hu.js",
+    "before": "Néhány lapozás, és meglesz a munkás neve. \"Fennálló tartozás. Nem kritikus állapot. Ezért az elutasítás.\" Az ujj a soron marad, mintha maga vitatni akarná, mi áll ott.",
+    "after": "Az írnok néhány lapozás után megtalálja a munkás nevét.\n– Fennálló tartozás. Nem kritikusnak ítélt állapot. Kezelés megtagadva.\nMegkérdezi, ezek a szavak megmagyarázzák-e a döntést.\n– Azt olvasom fel, ami ide van írva. Nem mondom, hogy igazságos.\nAz ujját a soron tartja."
+  }
+]

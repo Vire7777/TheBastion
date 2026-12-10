@@ -1,0 +1,4218 @@
+{
+  "version": "0.2.152",
+  "base_version": "0.2.151",
+  "registry_count": 104,
+  "registry_count_correction": "Prior reports stated 102 registered types. The module-initialized registry contains 104; no documented exclusion justifies the former number.",
+  "repeat_policies": {
+    "once": 65,
+    "repeatable": 39
+  },
+  "campaign_completed_types": 98,
+  "campaign_releases": {
+    "0.2.149": [
+      "story_soup_floor",
+      "story_bag_emptied",
+      "story_foreman_favor",
+      "story_not_even_there",
+      "story_next_newcomer",
+      "story_verrier_object"
+    ],
+    "0.2.150": [
+      "story_three_tokens",
+      "story_clear_water",
+      "story_ignifere_forge",
+      "story_hum_stops",
+      "everyday_clandestine_gambling",
+      "everyday_stupid_contest"
+    ],
+    "0.2.151": [
+      "lower_extortion",
+      "lower_street_provocation",
+      "lower_found_money",
+      "lower_hungry_cat",
+      "lower_children_beating",
+      "lower_children_parent_followup"
+    ],
+    "0.2.152": [
+      "arc_ignifere_forge_followup",
+      "arc_locker47",
+      "arc_locker47_market",
+      "arc_locker47_owner",
+      "arc_small_debt",
+      "arc_small_debt_repay",
+      "arc_small_debt_shark",
+      "assembly_nervous_young_priest",
+      "barracks_bench_scrap",
+      "barracks_desperate_sister",
+      "barracks_dormitory_smell",
+      "barracks_guard_provocation",
+      "barracks_hold_this",
+      "barracks_mattress_sale",
+      "barracks_package_return",
+      "barracks_package_search",
+      "barracks_soup_scrapings",
+      "barracks_spilled_bucket",
+      "barracks_training_bump",
+      "bastion-hum-shift",
+      "burner_world_chatter",
+      "community_public_gathering_040",
+      "drug_bad_batch",
+      "drug_debt_collection",
+      "drug_debt_retaliation",
+      "drug_hidden_flask",
+      "drug_infirmary_leak",
+      "drug_lower_bar_handoff",
+      "drug_official_resale",
+      "drug_player_withdrawal_wave",
+      "drug_press_diversion",
+      "drug_ritual_invitation",
+      "drug_street_offer",
+      "drug_withdrawal_plea",
+      "everyday_debt_argument",
+      "expedition_secret_relic_peddler",
+      "insect_brood_crate_spill",
+      "investigation_case_aftermath",
+      "long_bad_tool_batch",
+      "long_bad_tool_batch_after",
+      "long_barracks_prisoner",
+      "long_condemned_housing",
+      "long_condemned_housing_followup",
+      "long_dead_worker_wage",
+      "long_dying_wants_out",
+      "long_dying_wants_out_after",
+      "long_flour_sacks",
+      "long_flour_sacks_news",
+      "long_hard_expedition_after",
+      "long_hard_expedition_seat",
+      "long_infirmary_debt",
+      "long_price_of_silence",
+      "long_wrong_door",
+      "long_wrong_door_after",
+      "marek_searches_for_station",
+      "npc_spontaneous_approach",
+      "resident_public_echo_244",
+      "serial_assembly_body",
+      "serial_central_body",
+      "serial_council_body",
+      "serial_expedition_body",
+      "serial_infirmary_body",
+      "serial_lower_body",
+      "serial_mycelium_body",
+      "serial_restaurant_body",
+      "serial_upper_body",
+      "serial_warehouse_body",
+      "serial_workshop_body",
+      "story_missing_crate",
+      "story_newcomer_price",
+      "upper_empty_room",
+      "upper_empty_room_return",
+      "upper_mycelium_wall",
+      "upper_mycelium_wall_follow",
+      "upper_notable_son",
+      "upper_private_dinner",
+      "upper_private_dinner_announcement",
+      "weather_ash_shutters",
+      "weather_front_breaks",
+      "weather_rain_awning"
+    ]
+  },
+  "status_counts": {
+    "reviewed_in_contextual_campaign": 98,
+    "router_to_reviewed_persistent_stories": 4,
+    "studio_investigation_reviewed_previously": 2
+  },
+  "counting_note": "104 registered contextual event definitions. 80 definitions reviewed in v152; 24 already reviewed or routed to previously reviewed persistent stories. Counts describe coverage, not a claim that every pre-existing sentence was replaced. Each event is saved before the next begins.",
+  "entries": [
+    {
+      "id": "arc_ignifere_forge_followup",
+      "family": "forge_bestiary",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 18,
+      "trigger": {
+        "locationIds": [
+          8
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/38-story-event-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/38-story-event-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 17,
+      "changed_keys": 16,
+      "evidence": "src/reference/editorial/v0.2.152/events/arc_ignifere_forge_followup.json"
+    },
+    {
+      "id": "arc_locker47",
+      "family": "locker47",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 13,
+      "trigger": {
+        "locationIds": [
+          7
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/38-story-event-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/38-story-event-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 9,
+      "changed_keys": 6,
+      "evidence": "src/reference/editorial/v0.2.152/events/arc_locker47.json"
+    },
+    {
+      "id": "arc_locker47_market",
+      "family": "locker47",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 16,
+      "trigger": {
+        "locationIds": [
+          4
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/38-story-event-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/38-story-event-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/arc_locker47_market.json"
+    },
+    {
+      "id": "arc_locker47_owner",
+      "family": "locker47",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 16,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/38-story-event-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/38-story-event-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 8,
+      "changed_keys": 7,
+      "evidence": "src/reference/editorial/v0.2.152/events/arc_locker47_owner.json"
+    },
+    {
+      "id": "arc_small_debt",
+      "family": "small_debt",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 14,
+      "trigger": {
+        "locationIds": [
+          4
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/38-story-event-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/38-story-event-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 4,
+      "evidence": "src/reference/editorial/v0.2.152/events/arc_small_debt.json"
+    },
+    {
+      "id": "arc_small_debt_repay",
+      "family": "small_debt",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 18,
+      "trigger": {
+        "locationIds": [
+          4,
+          10
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/38-story-event-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/38-story-event-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 4,
+      "evidence": "src/reference/editorial/v0.2.152/events/arc_small_debt_repay.json"
+    },
+    {
+      "id": "arc_small_debt_shark",
+      "family": "small_debt",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 18,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/38-story-event-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/38-story-event-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 6,
+      "evidence": "src/reference/editorial/v0.2.152/events/arc_small_debt_shark.json"
+    },
+    {
+      "id": "assembly_nervous_young_priest",
+      "family": "assembly_public_service",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 9,
+      "trigger": {
+        "locationIds": [
+          12
+        ],
+        "passages": [
+          "BastionAssemblyHouse"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/84-assembly-house/50-assembly-house-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/84-assembly-house/50-assembly-house-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 57,
+      "changed_keys": 29,
+      "evidence": "src/reference/editorial/v0.2.152/events/assembly_nervous_young_priest.json"
+    },
+    {
+      "id": "barracks_bench_scrap",
+      "family": "barracks_daily",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 13,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 12,
+      "changed_keys": 11,
+      "evidence": "src/reference/editorial/v0.2.152/events/barracks_bench_scrap.json"
+    },
+    {
+      "id": "barracks_desperate_sister",
+      "family": "barracks_gate",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 14,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 14,
+      "changed_keys": 11,
+      "evidence": "src/reference/editorial/v0.2.152/events/barracks_desperate_sister.json"
+    },
+    {
+      "id": "barracks_dormitory_smell",
+      "family": "serial_killer_body",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 11,
+      "changed_keys": 9,
+      "evidence": "src/reference/editorial/v0.2.152/events/barracks_dormitory_smell.json"
+    },
+    {
+      "id": "barracks_guard_provocation",
+      "family": "barracks_daily",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 10,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 10,
+      "changed_keys": 8,
+      "evidence": "src/reference/editorial/v0.2.152/events/barracks_guard_provocation.json"
+    },
+    {
+      "id": "barracks_hold_this",
+      "family": "barracks_daily",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 11,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 5,
+      "changed_keys": 3,
+      "evidence": "src/reference/editorial/v0.2.152/events/barracks_hold_this.json"
+    },
+    {
+      "id": "barracks_mattress_sale",
+      "family": "barracks_daily",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 10,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 9,
+      "changed_keys": 4,
+      "evidence": "src/reference/editorial/v0.2.152/events/barracks_mattress_sale.json"
+    },
+    {
+      "id": "barracks_package_return",
+      "family": "barracks_package",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 55,
+      "trigger": {
+        "locationIds": [
+          1,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 2,
+      "changed_keys": 2,
+      "evidence": "src/reference/editorial/v0.2.152/events/barracks_package_return.json"
+    },
+    {
+      "id": "barracks_package_search",
+      "family": "barracks_package",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 70,
+      "trigger": {
+        "locationIds": [
+          1,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 5,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/barracks_package_search.json"
+    },
+    {
+      "id": "barracks_soup_scrapings",
+      "family": "barracks_daily",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 11,
+      "changed_keys": 8,
+      "evidence": "src/reference/editorial/v0.2.152/events/barracks_soup_scrapings.json"
+    },
+    {
+      "id": "barracks_spilled_bucket",
+      "family": "barracks_daily",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 13,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 8,
+      "changed_keys": 6,
+      "evidence": "src/reference/editorial/v0.2.152/events/barracks_spilled_bucket.json"
+    },
+    {
+      "id": "barracks_training_bump",
+      "family": "barracks_training_social",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 14,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "training"
+        ],
+        "passages": [
+          "BarracksTrainingRoom"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/86-entrance-barracks/50-entrance-barracks-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 16,
+      "changed_keys": 8,
+      "evidence": "src/reference/editorial/v0.2.152/events/barracks_training_bump.json"
+    },
+    {
+      "id": "bastion-hum-shift",
+      "family": "hum-shift",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 0.9,
+      "trigger": {
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionExpeditionYard",
+          "BastionInfirmaryArrival",
+          "BastionCentralSquare",
+          "BastionInsectWorks",
+          "BastionMyceliumWorks",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionCommunalRestaurant",
+          "BastionLowerDistrict",
+          "BastionCouncilHouse",
+          "BastionAssemblyHouse",
+          "BastionUpperDistrict"
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": false,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/36-hum-activity-system.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/36-hum-activity-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 12,
+      "changed_keys": 6,
+      "evidence": "src/reference/editorial/v0.2.152/events/bastion-hum-shift.json"
+    },
+    {
+      "id": "burner_world_chatter",
+      "family": "burner_world_pressure",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 2,
+      "trigger": {
+        "sources": [
+          "time",
+          "travel",
+          "wait",
+          "training",
+          "sleep"
+        ],
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionExpeditionYard",
+          "BastionInfirmaryArrival",
+          "BastionCentralSquare",
+          "BastionInsectWorks",
+          "BastionMyceliumWorks",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionCommunalRestaurant",
+          "BastionLowerDistrict",
+          "BastionCouncilHouse",
+          "BastionAssemblyHouse",
+          "BastionUpperDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": true
+      },
+      "source": "src/javascript/85-expedition-yard/50-expedition-yard-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/85-expedition-yard/50-expedition-yard-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 9,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/burner_world_chatter.json"
+    },
+    {
+      "id": "community_public_gathering_040",
+      "family": "community_gathering",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 1,
+      "trigger": {
+        "locationIds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": true
+      },
+      "source": "src/javascript/40-world/42-public-community-life-040.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/42-public-community-life-040.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 140,
+      "changed_keys": 63,
+      "evidence": "src/reference/editorial/v0.2.152/events/community_public_gathering_040.json"
+    },
+    {
+      "id": "drug_bad_batch",
+      "family": "drug_dependence",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 8,
+      "trigger": {
+        "locationIds": [
+          4,
+          9,
+          10
+        ],
+        "passages": [
+          "BastionLowerDistrict",
+          "BastionCentralSquare",
+          "BastionCommunalRestaurant"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 3,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_bad_batch.json"
+    },
+    {
+      "id": "drug_debt_collection",
+      "family": "drug_debt",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 20,
+      "trigger": {
+        "locationIds": [
+          1,
+          3,
+          4,
+          6,
+          10,
+          11,
+          12
+        ],
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionExpeditionYard",
+          "BastionInfirmaryArrival",
+          "BastionCentralSquare",
+          "BastionInsectWorks",
+          "BastionMyceliumWorks",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionCommunalRestaurant",
+          "BastionLowerDistrict",
+          "BastionCouncilHouse",
+          "BastionAssemblyHouse",
+          "BastionUpperDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 11,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_debt_collection.json"
+    },
+    {
+      "id": "drug_debt_retaliation",
+      "family": "drug_debt_retaliation",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 36,
+      "trigger": {
+        "locationIds": [
+          2,
+          4,
+          7,
+          8,
+          10
+        ],
+        "passages": [
+          "BastionExpeditionYard",
+          "BastionCentralSquare",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionLowerDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 12,
+      "changed_keys": 12,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_debt_retaliation.json"
+    },
+    {
+      "id": "drug_hidden_flask",
+      "family": "drug_street_find",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 6,
+      "trigger": {
+        "locationIds": [
+          2,
+          4,
+          7,
+          8,
+          10
+        ],
+        "passages": [
+          "BastionLowerDistrict",
+          "BastionCentralSquare",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionExpeditionYard"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": false,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 5,
+      "changed_keys": 3,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_hidden_flask.json"
+    },
+    {
+      "id": "drug_infirmary_leak",
+      "family": "drug_workplace_traffic",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 9,
+      "trigger": {
+        "locationIds": [
+          3
+        ],
+        "passages": [
+          "BastionInfirmaryArrival"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 4,
+      "changed_keys": 2,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_infirmary_leak.json"
+    },
+    {
+      "id": "drug_lower_bar_handoff",
+      "family": "drug_trade_discovery",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 11,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "passages": [
+          "BastionLowerBar"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 4,
+      "changed_keys": 2,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_lower_bar_handoff.json"
+    },
+    {
+      "id": "drug_official_resale",
+      "family": "drug_official_hypocrisy",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 8,
+      "trigger": {
+        "locationIds": [
+          1,
+          11
+        ],
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionCouncilHouse"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 10,
+      "changed_keys": 3,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_official_resale.json"
+    },
+    {
+      "id": "drug_player_withdrawal_wave",
+      "family": "drug_player_withdrawal",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 18,
+      "trigger": {
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionExpeditionYard",
+          "BastionInfirmaryArrival",
+          "BastionCentralSquare",
+          "BastionInsectWorks",
+          "BastionMyceliumWorks",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionCommunalRestaurant",
+          "BastionLowerDistrict",
+          "BastionCouncilHouse",
+          "BastionAssemblyHouse",
+          "BastionUpperDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 11,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_player_withdrawal_wave.json"
+    },
+    {
+      "id": "drug_press_diversion",
+      "family": "drug_workplace_traffic",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 10,
+      "trigger": {
+        "locationIds": [
+          6
+        ],
+        "passages": [
+          "BastionMyceliumWorks"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 4,
+      "changed_keys": 2,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_press_diversion.json"
+    },
+    {
+      "id": "drug_ritual_invitation",
+      "family": "drug_ritual",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 9,
+      "trigger": {
+        "locationIds": [
+          12
+        ],
+        "passages": [
+          "BastionAssemblyHouse"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 4,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_ritual_invitation.json"
+    },
+    {
+      "id": "drug_street_offer",
+      "family": "drug_trade_discovery",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 10,
+      "trigger": {
+        "locationIds": [
+          4,
+          10
+        ],
+        "passages": [
+          "BastionLowerDistrict",
+          "BastionCentralSquare"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 10,
+      "changed_keys": 3,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_street_offer.json"
+    },
+    {
+      "id": "drug_withdrawal_plea",
+      "family": "drug_dependence",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 10,
+      "trigger": {
+        "locationIds": [
+          4,
+          9,
+          10
+        ],
+        "passages": [
+          "BastionLowerDistrict",
+          "BastionCentralSquare",
+          "BastionCommunalRestaurant"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/52-drugs/16-drug-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/52-drugs/16-drug-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 10,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/drug_withdrawal_plea.json"
+    },
+    {
+      "id": "everyday_clandestine_gambling",
+      "family": "everyday_social",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 9,
+      "trigger": {
+        "locationIds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.150"
+    },
+    {
+      "id": "everyday_debt_argument",
+      "family": "everyday_social",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 9,
+      "trigger": {
+        "locationIds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "evidence": "src/reference/editorial/v0.2.152/events/everyday_debt_argument.json",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 11,
+      "changed_keys": 4
+    },
+    {
+      "id": "everyday_stupid_contest",
+      "family": "everyday_social",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 9,
+      "trigger": {
+        "locationIds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.150"
+    },
+    {
+      "id": "expedition_secret_relic_peddler",
+      "family": "expedition_secret_trade",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 8,
+      "trigger": {
+        "locationIds": [
+          2
+        ],
+        "passages": [
+          "BastionExpeditionYard"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/85-expedition-yard/50-expedition-yard-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/85-expedition-yard/50-expedition-yard-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 51,
+      "changed_keys": 40,
+      "evidence": "src/reference/editorial/v0.2.152/events/expedition_secret_relic_peddler.json"
+    },
+    {
+      "id": "insect_brood_crate_spill",
+      "family": "insect_works_accident",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 9,
+      "trigger": {
+        "locationIds": [
+          5
+        ],
+        "passages": [
+          "BastionInsectWorks"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/47-insect-works/50-insect-works-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/47-insect-works/50-insect-works-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/insect_brood_crate_spill.json"
+    },
+    {
+      "id": "investigation_case_aftermath",
+      "family": "investigation_case_aftermath",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 16,
+      "trigger": {
+        "sources": [
+          "time",
+          "travel",
+          "wait",
+          "training",
+          "sleep"
+        ],
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionExpeditionYard",
+          "BastionInfirmaryArrival",
+          "BastionCentralSquare",
+          "BastionInsectWorks",
+          "BastionMyceliumWorks",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionCommunalRestaurant",
+          "BastionLowerDistrict",
+          "BastionCouncilHouse",
+          "BastionAssemblyHouse",
+          "BastionUpperDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/83-council-house/55-council-house-investigation-system.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/83-council-house/55-council-house-investigation-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 8,
+      "changed_keys": 6,
+      "evidence": "src/reference/editorial/v0.2.152/events/investigation_case_aftermath.json"
+    },
+    {
+      "id": "living_community",
+      "family": "living_community",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 8,
+      "trigger": {
+        "locationIds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient"
+        ],
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionExpeditionYard",
+          "BastionInfirmaryArrival",
+          "BastionCentralSquare",
+          "BastionInsectWorks",
+          "BastionMyceliumWorks",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionCommunalRestaurant",
+          "BastionLowerDistrict",
+          "BastionCouncilHouse",
+          "BastionAssemblyHouse",
+          "BastionUpperDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/88-living-stories/00-living-stories.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/88-living-stories/00-living-stories.js"
+      ],
+      "editorial_status": "router_to_reviewed_persistent_stories",
+      "reviewed_version": "0.2.148",
+      "evidence": "50 persistent stories / 432 TEXT-RESULT records documented in v148; router itself is not counted as a new rewritten story"
+    },
+    {
+      "id": "living_ongoing_stories",
+      "family": "living_ongoing_stories",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 20,
+      "trigger": {
+        "locationIds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient"
+        ],
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionExpeditionYard",
+          "BastionInfirmaryArrival",
+          "BastionCentralSquare",
+          "BastionInsectWorks",
+          "BastionMyceliumWorks",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionCommunalRestaurant",
+          "BastionLowerDistrict",
+          "BastionCouncilHouse",
+          "BastionAssemblyHouse",
+          "BastionUpperDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": true,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/88-living-stories/00-living-stories.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/88-living-stories/00-living-stories.js"
+      ],
+      "editorial_status": "router_to_reviewed_persistent_stories",
+      "reviewed_version": "0.2.148",
+      "evidence": "50 persistent stories / 432 TEXT-RESULT records documented in v148; router itself is not counted as a new rewritten story"
+    },
+    {
+      "id": "living_power",
+      "family": "living_power",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 8,
+      "trigger": {
+        "locationIds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient"
+        ],
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionExpeditionYard",
+          "BastionInfirmaryArrival",
+          "BastionCentralSquare",
+          "BastionInsectWorks",
+          "BastionMyceliumWorks",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionCommunalRestaurant",
+          "BastionLowerDistrict",
+          "BastionCouncilHouse",
+          "BastionAssemblyHouse",
+          "BastionUpperDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/88-living-stories/00-living-stories.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/88-living-stories/00-living-stories.js"
+      ],
+      "editorial_status": "router_to_reviewed_persistent_stories",
+      "reviewed_version": "0.2.148",
+      "evidence": "50 persistent stories / 432 TEXT-RESULT records documented in v148; router itself is not counted as a new rewritten story"
+    },
+    {
+      "id": "living_relations",
+      "family": "living_relations",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 8,
+      "trigger": {
+        "locationIds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient"
+        ],
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionExpeditionYard",
+          "BastionInfirmaryArrival",
+          "BastionCentralSquare",
+          "BastionInsectWorks",
+          "BastionMyceliumWorks",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionCommunalRestaurant",
+          "BastionLowerDistrict",
+          "BastionCouncilHouse",
+          "BastionAssemblyHouse",
+          "BastionUpperDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/88-living-stories/00-living-stories.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/88-living-stories/00-living-stories.js"
+      ],
+      "editorial_status": "router_to_reviewed_persistent_stories",
+      "reviewed_version": "0.2.148",
+      "evidence": "50 persistent stories / 432 TEXT-RESULT records documented in v148; router itself is not counted as a new rewritten story"
+    },
+    {
+      "id": "long_bad_tool_batch",
+      "family": "long_forge",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          8
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/40-witcher-consequence-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/40-witcher-consequence-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 9,
+      "changed_keys": 6,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_bad_tool_batch.json"
+    },
+    {
+      "id": "long_bad_tool_batch_after",
+      "family": "long_forge",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 20,
+      "trigger": {
+        "locationIds": [
+          8,
+          2,
+          4
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/40-witcher-consequence-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/40-witcher-consequence-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 12,
+      "changed_keys": 6,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_bad_tool_batch_after.json"
+    },
+    {
+      "id": "long_barracks_prisoner",
+      "family": "long_guard",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/39-long-story-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/39-long-story-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 9,
+      "changed_keys": 8,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_barracks_prisoner.json"
+    },
+    {
+      "id": "long_condemned_housing",
+      "family": "long_guard",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/39-long-story-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/39-long-story-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_condemned_housing.json"
+    },
+    {
+      "id": "long_condemned_housing_followup",
+      "family": "long_guard",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 20,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/39-long-story-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/39-long-story-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 4,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_condemned_housing_followup.json"
+    },
+    {
+      "id": "long_dead_worker_wage",
+      "family": "long_moral",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 10,
+      "trigger": {
+        "locationIds": [
+          4,
+          10,
+          9
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/39-long-story-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/39-long-story-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_dead_worker_wage.json"
+    },
+    {
+      "id": "long_dying_wants_out",
+      "family": "long_moral",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 10,
+      "trigger": {
+        "locationIds": [
+          3,
+          1
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/39-long-story-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/39-long-story-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 9,
+      "changed_keys": 6,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_dying_wants_out.json"
+    },
+    {
+      "id": "long_dying_wants_out_after",
+      "family": "long_moral",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 18,
+      "trigger": {
+        "locationIds": [
+          1,
+          2,
+          4
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/39-long-story-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/39-long-story-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 4,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_dying_wants_out_after.json"
+    },
+    {
+      "id": "long_flour_sacks",
+      "family": "long_warehouse",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          7
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/39-long-story-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/39-long-story-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 9,
+      "changed_keys": 6,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_flour_sacks.json"
+    },
+    {
+      "id": "long_flour_sacks_news",
+      "family": "long_warehouse",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 18,
+      "trigger": {
+        "locationIds": [
+          7
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/39-long-story-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/39-long-story-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 5,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_flour_sacks_news.json"
+    },
+    {
+      "id": "long_hard_expedition_after",
+      "family": "long_expedition",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 18,
+      "trigger": {
+        "locationIds": [
+          2
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/39-long-story-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/39-long-story-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 3,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_hard_expedition_after.json"
+    },
+    {
+      "id": "long_hard_expedition_seat",
+      "family": "long_expedition",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          2
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/39-long-story-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/39-long-story-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 9,
+      "changed_keys": 4,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_hard_expedition_seat.json"
+    },
+    {
+      "id": "long_infirmary_debt",
+      "family": "long_infirmary",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          3
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/39-long-story-arcs.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/39-long-story-arcs.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 11,
+      "changed_keys": 9,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_infirmary_debt.json"
+    },
+    {
+      "id": "long_price_of_silence",
+      "family": "long_infirmary",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          3
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/40-witcher-consequence-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/40-witcher-consequence-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 10,
+      "changed_keys": 8,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_price_of_silence.json"
+    },
+    {
+      "id": "long_wrong_door",
+      "family": "long_lower",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 11,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/40-witcher-consequence-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/40-witcher-consequence-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 24,
+      "changed_keys": 21,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_wrong_door.json"
+    },
+    {
+      "id": "long_wrong_door_after",
+      "family": "long_lower",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 19,
+      "trigger": {
+        "locationIds": [
+          10,
+          4
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/40-witcher-consequence-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/40-witcher-consequence-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 19,
+      "changed_keys": 15,
+      "evidence": "src/reference/editorial/v0.2.152/events/long_wrong_door_after.json"
+    },
+    {
+      "id": "lower_children_beating",
+      "family": "lower_children",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 9,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "passages": [
+          "BastionLowerDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/81-lower-district/50-lower-district-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/81-lower-district/50-lower-district-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.151"
+    },
+    {
+      "id": "lower_children_parent_followup",
+      "family": "lower_children",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 34,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "passages": [
+          "BastionLowerDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/81-lower-district/50-lower-district-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/81-lower-district/50-lower-district-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.151"
+    },
+    {
+      "id": "lower_extortion",
+      "family": "lower_hostility",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 11,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "passages": [
+          "BastionLowerDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/81-lower-district/50-lower-district-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/81-lower-district/50-lower-district-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.151"
+    },
+    {
+      "id": "lower_found_money",
+      "family": "lower_street_find",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 13,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "passages": [
+          "BastionLowerDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": false,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/81-lower-district/50-lower-district-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/81-lower-district/50-lower-district-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.151"
+    },
+    {
+      "id": "lower_hungry_cat",
+      "family": "lower_compassion",
+      "repeatPolicy": "once",
+      "difficultyTone": "good",
+      "weight": 8,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "passages": [
+          "BastionLowerDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/81-lower-district/50-lower-district-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/81-lower-district/50-lower-district-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.151"
+    },
+    {
+      "id": "lower_street_provocation",
+      "family": "lower_hostility",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 10,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "passages": [
+          "BastionLowerDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/81-lower-district/50-lower-district-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/81-lower-district/50-lower-district-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.151"
+    },
+    {
+      "id": "marek_searches_for_station",
+      "family": "marek_train",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 11,
+      "trigger": {
+        "locationIds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionExpeditionYard",
+          "BastionInfirmaryArrival",
+          "BastionCentralSquare",
+          "BastionInsectWorks",
+          "BastionMyceliumWorks",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionCommunalRestaurant",
+          "BastionLowerDistrict",
+          "BastionCouncilHouse",
+          "BastionAssemblyHouse",
+          "BastionUpperDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/50-npc/41-marek-train-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/50-npc/41-marek-train-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 29,
+      "changed_keys": 29,
+      "evidence": "src/reference/editorial/v0.2.152/events/marek_searches_for_station.json"
+    },
+    {
+      "id": "npc_spontaneous_approach",
+      "family": "npc_personal_initiative",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 5,
+      "trigger": {
+        "sources": [
+          "time",
+          "travel",
+          "wait"
+        ],
+        "passages": [
+          "BastionEntranceDistrict",
+          "BastionExpeditionYard",
+          "BastionInfirmaryArrival",
+          "BastionCentralSquare",
+          "BastionInsectWorks",
+          "BastionMyceliumWorks",
+          "BastionWarehouses",
+          "BastionWorkshopsForge",
+          "BastionCommunalRestaurant",
+          "BastionLowerDistrict",
+          "BastionCouncilHouse",
+          "BastionAssemblyHouse",
+          "BastionUpperDistrict"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/50-npc/44-npc-initiative-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/50-npc/44-npc-initiative-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 116,
+      "changed_keys": 75,
+      "evidence": "src/reference/editorial/v0.2.152/events/npc_spontaneous_approach.json"
+    },
+    {
+      "id": "resident_public_echo_244",
+      "family": "resident_public_echo",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 2,
+      "trigger": {},
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": true,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/38-public-social-244.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/38-public-social-244.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 12,
+      "changed_keys": 9,
+      "evidence": "src/reference/editorial/v0.2.152/events/resident_public_echo_244.json"
+    },
+    {
+      "id": "serial_assembly_body",
+      "family": "serial_killer_body",
+      "repeatPolicy": "once",
+      "difficultyTone": "bad",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          12
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/53-serial-killer/10-serial-killer-system.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/53-serial-killer/10-serial-killer-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 4,
+      "evidence": "src/reference/editorial/v0.2.152/events/serial_assembly_body.json"
+    },
+    {
+      "id": "serial_central_body",
+      "family": "serial_killer_body",
+      "repeatPolicy": "once",
+      "difficultyTone": "bad",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          4
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/53-serial-killer/10-serial-killer-system.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/53-serial-killer/10-serial-killer-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 2,
+      "evidence": "src/reference/editorial/v0.2.152/events/serial_central_body.json"
+    },
+    {
+      "id": "serial_council_body",
+      "family": "serial_killer_body",
+      "repeatPolicy": "once",
+      "difficultyTone": "bad",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          11
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/53-serial-killer/10-serial-killer-system.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/53-serial-killer/10-serial-killer-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 3,
+      "evidence": "src/reference/editorial/v0.2.152/events/serial_council_body.json"
+    },
+    {
+      "id": "serial_expedition_body",
+      "family": "serial_killer_body",
+      "repeatPolicy": "once",
+      "difficultyTone": "bad",
+      "weight": 14,
+      "trigger": {
+        "locationIds": [
+          2
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/53-serial-killer/10-serial-killer-system.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/53-serial-killer/10-serial-killer-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 3,
+      "evidence": "src/reference/editorial/v0.2.152/events/serial_expedition_body.json"
+    },
+    {
+      "id": "serial_infirmary_body",
+      "family": "serial_killer_body",
+      "repeatPolicy": "once",
+      "difficultyTone": "bad",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          3
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/53-serial-killer/10-serial-killer-system.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/53-serial-killer/10-serial-killer-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 4,
+      "evidence": "src/reference/editorial/v0.2.152/events/serial_infirmary_body.json"
+    },
+    {
+      "id": "serial_lower_body",
+      "family": "serial_killer_body",
+      "repeatPolicy": "once",
+      "difficultyTone": "bad",
+      "weight": 13,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/53-serial-killer/10-serial-killer-system.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/53-serial-killer/10-serial-killer-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "reviewed_preserved",
+      "reviewed_keys_count": 4,
+      "changed_keys": 0,
+      "evidence": "src/reference/editorial/v0.2.152/events/serial_lower_body.json"
+    },
+    {
+      "id": "serial_mycelium_body",
+      "family": "serial_killer_body",
+      "repeatPolicy": "once",
+      "difficultyTone": "bad",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          6
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/53-serial-killer/10-serial-killer-system.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/53-serial-killer/10-serial-killer-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 3,
+      "evidence": "src/reference/editorial/v0.2.152/events/serial_mycelium_body.json"
+    },
+    {
+      "id": "serial_restaurant_body",
+      "family": "serial_killer_body",
+      "repeatPolicy": "once",
+      "difficultyTone": "bad",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          9
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/53-serial-killer/10-serial-killer-system.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/53-serial-killer/10-serial-killer-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 4,
+      "evidence": "src/reference/editorial/v0.2.152/events/serial_restaurant_body.json"
+    },
+    {
+      "id": "serial_upper_body",
+      "family": "serial_killer_body",
+      "repeatPolicy": "once",
+      "difficultyTone": "bad",
+      "weight": 13,
+      "trigger": {
+        "locationIds": [
+          13
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/53-serial-killer/10-serial-killer-system.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/53-serial-killer/10-serial-killer-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 3,
+      "evidence": "src/reference/editorial/v0.2.152/events/serial_upper_body.json"
+    },
+    {
+      "id": "serial_warehouse_body",
+      "family": "serial_killer_body",
+      "repeatPolicy": "once",
+      "difficultyTone": "bad",
+      "weight": 14,
+      "trigger": {
+        "locationIds": [
+          7
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/53-serial-killer/10-serial-killer-system.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/53-serial-killer/10-serial-killer-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/serial_warehouse_body.json"
+    },
+    {
+      "id": "serial_workshop_body",
+      "family": "serial_killer_body",
+      "repeatPolicy": "once",
+      "difficultyTone": "bad",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          8
+        ],
+        "sources": [
+          "travel",
+          "time",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/53-serial-killer/10-serial-killer-system.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/53-serial-killer/10-serial-killer-system.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 4,
+      "evidence": "src/reference/editorial/v0.2.152/events/serial_workshop_body.json"
+    },
+    {
+      "id": "story_bag_emptied",
+      "family": "newcomer_authority",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 20,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.149"
+    },
+    {
+      "id": "story_clear_water",
+      "family": "mycelium_water",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 16,
+      "trigger": {
+        "locationIds": [
+          6
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.150"
+    },
+    {
+      "id": "story_foreman_favor",
+      "family": "warehouse_corruption",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 14,
+      "trigger": {
+        "locationIds": [
+          7
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.149"
+    },
+    {
+      "id": "story_hum_stops",
+      "family": "hum_anomaly",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 7,
+      "trigger": {
+        "locationIds": [
+          4,
+          12
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.150"
+    },
+    {
+      "id": "story_ignifere_forge",
+      "family": "forge_bestiary",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 14,
+      "trigger": {
+        "locationIds": [
+          8
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.150"
+    },
+    {
+      "id": "story_missing_crate",
+      "family": "newcomer_scapegoat",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 24,
+      "trigger": {
+        "locationIds": [
+          7
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "reviewed_preserved",
+      "reviewed_keys_count": 8,
+      "changed_keys": 0,
+      "evidence": "src/reference/editorial/v0.2.152/events/story_missing_crate.json"
+    },
+    {
+      "id": "story_newcomer_price",
+      "family": "newcomer_exploitation",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 22,
+      "trigger": {
+        "locationIds": [
+          4
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/story_newcomer_price.json"
+    },
+    {
+      "id": "story_next_newcomer",
+      "family": "newcomer_cycle",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 10,
+      "trigger": {
+        "locationIds": [
+          1
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.149"
+    },
+    {
+      "id": "story_not_even_there",
+      "family": "workplace_social",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 14,
+      "trigger": {
+        "locationIds": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          3,
+          11,
+          1
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.149"
+    },
+    {
+      "id": "story_soup_floor",
+      "family": "newcomer_humiliation",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 18,
+      "trigger": {
+        "locationIds": [
+          9
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.149"
+    },
+    {
+      "id": "story_three_tokens",
+      "family": "newcomer_exploitation",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 20,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.150"
+    },
+    {
+      "id": "story_verrier_object",
+      "family": "infirmary_bestiary",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 12,
+      "trigger": {
+        "locationIds": [
+          3
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-everyday-context-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-everyday-context-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.149"
+    },
+    {
+      "id": "studio_artworks_141",
+      "family": "studio_investigations",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 14,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "passages": [
+          "BastionLowerArtStudio"
+        ],
+        "sources": [
+          "time"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/45-central-square/73-art-studio-incidents-141.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/45-central-square/73-art-studio-incidents-141.js"
+      ],
+      "editorial_status": "studio_investigation_reviewed_previously",
+      "reviewed_version": "0.2.142",
+      "evidence": "src/build/CHANGELOG-v0.2.142.md ; art141 source texts preserved"
+    },
+    {
+      "id": "studio_reserve_141",
+      "family": "studio_investigations",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 14,
+      "trigger": {
+        "locationIds": [
+          10
+        ],
+        "passages": [
+          "BastionLowerArtStudio"
+        ],
+        "sources": [
+          "time"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/45-central-square/73-art-studio-incidents-141.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/45-central-square/73-art-studio-incidents-141.js"
+      ],
+      "editorial_status": "studio_investigation_reviewed_previously",
+      "reviewed_version": "0.2.142",
+      "evidence": "src/build/CHANGELOG-v0.2.142.md ; art141 source texts preserved"
+    },
+    {
+      "id": "upper_empty_room",
+      "family": "upper_long_story",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 4,
+      "trigger": {
+        "locationIds": [
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/41-upper-district-story-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/41-upper-district-story-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 8,
+      "changed_keys": 6,
+      "evidence": "src/reference/editorial/v0.2.152/events/upper_empty_room.json"
+    },
+    {
+      "id": "upper_empty_room_return",
+      "family": "upper_long_story",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 65,
+      "trigger": {
+        "locationIds": [
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction",
+          "sleep"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/41-upper-district-story-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/41-upper-district-story-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 8,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/upper_empty_room_return.json"
+    },
+    {
+      "id": "upper_mycelium_wall",
+      "family": "upper_long_story",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 10,
+      "trigger": {
+        "locationIds": [
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/41-upper-district-story-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/41-upper-district-story-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "evidence": "src/reference/editorial/v0.2.152/events/upper_mycelium_wall.json",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 8,
+      "changed_keys": 3
+    },
+    {
+      "id": "upper_mycelium_wall_follow",
+      "family": "upper_long_story",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "bad",
+      "weight": 70,
+      "trigger": {
+        "locationIds": [
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/41-upper-district-story-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/41-upper-district-story-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 7,
+      "changed_keys": 5,
+      "evidence": "src/reference/editorial/v0.2.152/events/upper_mycelium_wall_follow.json"
+    },
+    {
+      "id": "upper_notable_son",
+      "family": "upper_long_story",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 10,
+      "trigger": {
+        "locationIds": [
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/41-upper-district-story-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/41-upper-district-story-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 10,
+      "changed_keys": 9,
+      "evidence": "src/reference/editorial/v0.2.152/events/upper_notable_son.json"
+    },
+    {
+      "id": "upper_private_dinner",
+      "family": "upper_long_story",
+      "repeatPolicy": "once",
+      "difficultyTone": "neutral",
+      "weight": 8,
+      "trigger": {
+        "locationIds": [
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/41-upper-district-story-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/41-upper-district-story-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 10,
+      "changed_keys": 9,
+      "evidence": "src/reference/editorial/v0.2.152/events/upper_private_dinner.json"
+    },
+    {
+      "id": "upper_private_dinner_announcement",
+      "family": "upper_long_story",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 75,
+      "trigger": {
+        "locationIds": [
+          4,
+          10,
+          11,
+          13
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient",
+          "smallAction"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/41-upper-district-story-events.js",
+      "sourceEvidence": "id declaration",
+      "sourceCandidates": [
+        "src/javascript/40-world/41-upper-district-story-events.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 9,
+      "changed_keys": 6,
+      "evidence": "src/reference/editorial/v0.2.152/events/upper_private_dinner_announcement.json"
+    },
+    {
+      "id": "weather_ash_shutters",
+      "family": "weather",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 8,
+      "trigger": {
+        "locationIds": [
+          1,
+          2,
+          4,
+          10
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-weather-stories.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-weather-stories.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 5,
+      "changed_keys": 2,
+      "evidence": "src/reference/editorial/v0.2.152/events/weather_ash_shutters.json"
+    },
+    {
+      "id": "weather_front_breaks",
+      "family": "weather",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 8,
+      "trigger": {
+        "locationIds": [
+          2,
+          4,
+          10
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-weather-stories.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-weather-stories.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 6,
+      "changed_keys": 2,
+      "evidence": "src/reference/editorial/v0.2.152/events/weather_front_breaks.json"
+    },
+    {
+      "id": "weather_rain_awning",
+      "family": "weather",
+      "repeatPolicy": "repeatable",
+      "difficultyTone": "neutral",
+      "weight": 8,
+      "trigger": {
+        "locationIds": [
+          4,
+          10
+        ],
+        "sources": [
+          "travel",
+          "wait",
+          "ambient"
+        ]
+      },
+      "ignoreRecencyPenalties": false,
+      "hooks": {
+        "isEligible": true,
+        "weightModifier": false,
+        "createInstance": true,
+        "open": true,
+        "forceTrigger": false
+      },
+      "source": "src/javascript/40-world/37-weather-stories.js",
+      "sourceEvidence": "matching open function source",
+      "sourceCandidates": [
+        "src/javascript/40-world/37-weather-stories.js"
+      ],
+      "editorial_status": "reviewed_in_contextual_campaign",
+      "reviewed_version": "0.2.152",
+      "review_disposition": "rewritten",
+      "reviewed_keys_count": 5,
+      "changed_keys": 1,
+      "evidence": "src/reference/editorial/v0.2.152/events/weather_rain_awning.json"
+    }
+  ],
+  "current_campaign": {
+    "ordered_events": [
+      "arc_ignifere_forge_followup",
+      "arc_locker47",
+      "arc_locker47_market",
+      "arc_locker47_owner",
+      "arc_small_debt",
+      "arc_small_debt_repay",
+      "arc_small_debt_shark",
+      "assembly_nervous_young_priest",
+      "barracks_bench_scrap",
+      "barracks_desperate_sister",
+      "barracks_dormitory_smell",
+      "barracks_guard_provocation",
+      "barracks_hold_this",
+      "barracks_mattress_sale",
+      "barracks_package_return",
+      "barracks_package_search",
+      "barracks_soup_scrapings",
+      "barracks_spilled_bucket",
+      "barracks_training_bump",
+      "bastion-hum-shift",
+      "burner_world_chatter",
+      "community_public_gathering_040",
+      "drug_bad_batch",
+      "drug_debt_collection",
+      "drug_debt_retaliation",
+      "drug_hidden_flask",
+      "drug_infirmary_leak",
+      "drug_lower_bar_handoff",
+      "drug_official_resale",
+      "drug_player_withdrawal_wave",
+      "drug_press_diversion",
+      "drug_ritual_invitation",
+      "drug_street_offer",
+      "drug_withdrawal_plea",
+      "everyday_debt_argument",
+      "expedition_secret_relic_peddler",
+      "insect_brood_crate_spill",
+      "investigation_case_aftermath",
+      "long_bad_tool_batch",
+      "long_bad_tool_batch_after",
+      "long_barracks_prisoner",
+      "long_condemned_housing",
+      "long_condemned_housing_followup",
+      "long_dead_worker_wage",
+      "long_dying_wants_out",
+      "long_dying_wants_out_after",
+      "long_flour_sacks",
+      "long_flour_sacks_news",
+      "long_hard_expedition_after",
+      "long_hard_expedition_seat",
+      "long_infirmary_debt",
+      "long_price_of_silence",
+      "long_wrong_door",
+      "long_wrong_door_after",
+      "marek_searches_for_station",
+      "npc_spontaneous_approach",
+      "resident_public_echo_244",
+      "serial_assembly_body",
+      "serial_central_body",
+      "serial_council_body",
+      "serial_expedition_body",
+      "serial_infirmary_body",
+      "serial_lower_body",
+      "serial_mycelium_body",
+      "serial_restaurant_body",
+      "serial_upper_body",
+      "serial_warehouse_body",
+      "serial_workshop_body",
+      "story_missing_crate",
+      "story_newcomer_price",
+      "upper_empty_room",
+      "upper_empty_room_return",
+      "upper_mycelium_wall",
+      "upper_mycelium_wall_follow",
+      "upper_notable_son",
+      "upper_private_dinner",
+      "upper_private_dinner_announcement",
+      "weather_ash_shutters",
+      "weather_front_breaks",
+      "weather_rain_awning"
+    ],
+    "reviewed": 80,
+    "rewritten": 78,
+    "reviewed_preserved": 2,
+    "skipped": 0,
+    "changed_unique_keys": 646,
+    "localized_changes": 2189
+  }
+}

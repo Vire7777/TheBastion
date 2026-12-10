@@ -1,0 +1,338 @@
+{
+  "sequence": 11,
+  "id": "barracks_dormitory_smell",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "barracks.daily.smell.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.smell.result.ordinary",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.smell.result.unclear",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.smell.result.refuse",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.smell.under.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.smell.result.noticed_ground",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.smell.accused.lead",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.smell.result.body_found",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.smell.result.body_cleared",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "barracks.daily.smell.result.body_suspected",
+      "files": [
+        "javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.braided_wick_cord",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 9,
+  "localized_changes": 36,
+  "notes": "10 scènes/résultats et l'indice de chronique serial.clue.braided_wick_cord relus. L'échec d'examen et l'indice factuel sont conservés. Neuf blocs repris. Retrait de la promesse de jetons absents du moteur et de la référence mécanique médecine/survie, puisque nettoyer suffit aussi à trouver le passage. Conservation exacte de l'indice : lien plat à trois brins de mèche de lampe tressée. Le résultat ordinary est dormant dans ce moteur, mais a également été relu.",
+  "entries": {
+    "barracks.daily.smell.lead": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Une puanteur sort par vagues d'une chambrée des baraquements. {name} se tient sur le seuil, un chiffon plaqué sur le nez, et vous fait signe d'approcher. \"Tu veux gagner quelques jetons ? Trouve ce qui a crevé là-dedans et nettoie-moi ça.\"",
+        "after": "Une puanteur sort par vagues d'une chambrée. Sur le seuil, {name} garde un chiffon plaqué sur le nez. « Y a quelque chose qui a crevé là-dedans. Tu peux m'aider à trouver ? On va pas pouvoir dormir ici. »"
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "A stench rolls out of one of the barracks rooms in waves. {name} stands in the doorway, a rag pressed to their nose, and waves you over. \"Want to earn a few tokens? Find whatever died in there and clean it up for me.\"",
+        "after": "A stench rolls out of one of the dormitory rooms. In the doorway, {name} keeps a rag pressed to their nose. \"Something's died in there. Can you help me find it? We can't sleep in this.\""
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "El hedor sale de una habitación de los barracones en oleadas. {name} está en la puerta con un trapo sobre la nariz. \"¿Quieres un par de fichas? Averigua qué ha muerto ahí dentro y límpialo.\"",
+        "after": "El hedor sale en oleadas de una habitación. En la puerta, {name} se aprieta un trapo contra la nariz. «Algo ha muerto ahí dentro. ¿Me ayudas a encontrarlo? Así no se puede dormir.»"
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Az egyik barakkszobából hullámokban árad a bűz. {name} az ajtóban áll, rongyot szorít az orrára, és odaint magához. \"Kell pár zseton? Keresd meg, mi döglött meg odabent, és takarítsd ki.\"",
+        "after": "Hullámokban árad a bűz az egyik hálóteremből. Az ajtóban {name} rongyot szorít az orrára. „Valami megdöglött odabent. Segítesz megkeresni? Így nem lehet itt aludni.”"
+      }
+    },
+    "barracks.daily.smell.result.ordinary": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous raclez de vieux restes, une literie immonde et un seau oublié hors de la pièce. L'odeur diminue assez pour que tout le monde décide que le problème est réglé.",
+        "after": "Vous sortez les vieux restes de nourriture, la literie sale et un seau oublié. On vient renifler à la porte. « Bon. C'est déjà mieux. » Personne ne vous demande de chercher plus loin."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You scrape old food, foul bedding and a forgotten bucket out of the room. The smell improves enough that everyone decides the problem is solved.",
+        "after": "You carry out old food, dirty bedding and a forgotten bucket. Someone comes to sniff at the doorway. \"Right. That's better.\" Nobody asks you to look any further."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Sacas restos viejos, ropa de cama inmunda y un cubo olvidado. El olor mejora lo suficiente para que todos decidan que el problema está resuelto.",
+        "after": "Sacas los restos de comida, la ropa de cama sucia y un cubo olvidado. Alguien se acerca a olfatear desde la puerta. «Bueno. Ya está mejor.» Nadie te pide que sigas buscando."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Régi ételmaradékot, mocskos ágyneműt és egy elfelejtett vödröt hordasz ki. A szag annyira javul, hogy mindenki késznek nyilvánítja a munkát.",
+        "after": "Kihordod a régi ételmaradékot, a koszos ágyneműt és egy elfelejtett vödröt. Valaki az ajtóhoz jön, és beleszagol a levegőbe. „Jó. Ez már jobb.” Senki sem kéri, hogy keress tovább."
+      }
+    },
+    "barracks.daily.smell.result.refuse": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous décidez que ce qui produit cette odeur peut rester le problème de quelqu'un d'autre.",
+        "after": "« Non. Excuse-moi. » Vous reculez du seuil et respirez enfin par le nez. Derrière vous, le chiffon se remet en place."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You decide that whatever is making that smell can remain somebody else's problem.",
+        "after": "\"No. Sorry.\" You step back from the doorway and can finally breathe through your nose. Behind you, the rag goes back up."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Decides que lo que sea que produzca ese olor puede seguir siendo problema de otro.",
+        "after": "«No. Lo siento.» Retrocedes desde la puerta y por fin puedes respirar por la nariz. A tu espalda, el trapo vuelve a su sitio."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Úgy döntesz, bármi okozza ezt a bűzt, maradjon valaki más problémája.",
+        "after": "„Nem. Sajnálom.” Hátralépsz az ajtótól, és végre az orrodon is tudsz levegőt venni. Mögötted újra felemelik a rongyot."
+      }
+    },
+    "barracks.daily.smell.under.lead": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "La médecine comme l'instinct de survie vous disent la même chose : l'odeur ne vient pas de la literie. Elle remonte par une fente au pied du mur, sous la terre tassée et les planches déformées. Quelque chose d'assez gros se décompose dessous.",
+        "after": "Près du mur, l'odeur vous prend à la gorge. Elle vient de la fente entre les planches gondolées ; en vous baissant, vous sentez qu'elle remonte de la terre tassée dessous. Les couvertures ne sont pas en cause. Quelque chose de bien plus gros pourrit sous vos pieds."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Medicine and survival instinct agree on one thing: the smell is not coming from the bedding. It rises through a narrow gap at the wall, from beneath packed earth and warped floorboards. Something substantial is decomposing below.",
+        "after": "Beside the wall, the smell catches in your throat. It comes through a gap between warped boards; when you bend down, you can tell it rises from the packed earth below. The blankets are not the cause. Something much larger is rotting beneath your feet."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "La medicina y el instinto de supervivencia coinciden: el olor no sale de la cama. Sube por una grieta junto a la pared, desde debajo de tierra compactada y tablones deformados. Algo grande se está descomponiendo ahí abajo.",
+        "after": "Junto a la pared, el olor te agarra la garganta. Sale de una rendija entre los tablones combados; al agacharte, notas que sube de la tierra compactada de abajo. No son las mantas. Algo mucho más grande se pudre bajo tus pies."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Az orvosi tudás és a túlélőösztön ugyanazt mondja: a szag nem az ágyneműből jön. A fal melletti résen át, a döngölt föld és a görbe padlódeszkák alól szivárog. Valami nagyobb dolog bomlik odalent.",
+        "after": "A fal mellett kaparja a torkodat a szag. A vetemedett deszkák közti résből jön; amikor lehajolsz, érzed, hogy az alattuk lévő döngölt földből szivárog fel. Nem a takarókkal van baj. Valami sokkal nagyobb rohad a lábad alatt."
+      }
+    },
+    "barracks.daily.smell.result.noticed_ground": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Vous gravez l'endroit dans votre mémoire et laissez le sol fermé. L'odeur continue de respirer par la fente.",
+        "after": "Vous vous redressez sans toucher aux planches. La fente reste bien visible au pied du mur. En quittant la pièce, vous gardez une manche devant la bouche."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "You mark the place in your memory and leave it closed. The smell continues to breathe through the gap.",
+        "after": "You straighten up without touching the boards. The gap remains plain to see at the foot of the wall. You leave the room with a sleeve held over your mouth."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Memorizas el lugar y lo dejas cerrado. El olor sigue respirando por la grieta.",
+        "after": "Te incorporas sin tocar los tablones. La rendija sigue a la vista, al pie de la pared. Sales de la habitación con una manga delante de la boca."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Megjegyzed a helyet, de zárva hagyod. A szag tovább lélegzik a résen keresztül.",
+        "after": "Felegyenesedsz, a deszkákhoz nem nyúlsz. A rés jól látszik a fal tövében. A szád elé húzod a ruhaujjadat, úgy mész ki a szobából."
+      }
+    },
+    "barracks.daily.smell.accused.lead": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "C'est bien un corps humain. Un homme, enterré à peine sous le sol des baraquements. Quand les autres accourent, une question circule plus vite que les faits : pourquoi c'était vous, justement, qui creusiez là ?",
+        "after": "Sous une mince couche de terre, vous dégagez un corps. Un homme. Le bruit attire du monde, puis quelqu'un vous désigne. « Attends. Comment t'as su qu'il fallait creuser là ? » On cesse de regarder le trou pour vous regarder, vous."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "It is a human body, no doubt about it. A man, buried barely below the barracks floor. When the others come running, one question travels faster than the facts: why were you, of all people, the one digging there?",
+        "after": "Under a thin layer of earth, you uncover a body. A man. The commotion brings people over, then someone points at you. \"Hang on. How did you know to dig there?\" Faces turn away from the hole and towards you."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Es un cuerpo humano, sin duda. Un hombre, enterrado apenas bajo el suelo de los barracones. Cuando los demás llegan corriendo, una pregunta corre más rápido que los hechos: ¿por qué eras tú, precisamente, quien cavaba ahí?",
+        "after": "Bajo una capa fina de tierra, descubres un cuerpo. Un hombre. El alboroto atrae gente y alguien te señala. «Espera. ¿Cómo sabías que había que cavar ahí?» Dejan de mirar el agujero para mirarte a ti."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Kétségtelenül emberi test. Egy férfi, alig a barakk padlója alá elásva. Amikor a többiek odaszaladnak, egy kérdés gyorsabban terjed a tényeknél: miért épp te ástál ott?",
+        "after": "Vékony földréteg alatt egy testet találsz. Egy férfiét. A zajra odagyűlnek, aztán valaki rád mutat. „Várj. Honnan tudtad, hogy pont ott kell ásni?” Már nem a gödröt nézik, hanem téged."
+      }
+    },
+    "barracks.daily.smell.result.body_found": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "On sort le mort de la terre et on jette un drap dessus. Personne ne parle plus d'accident : quelqu'un l'a enterré ici. Reste à savoir qui. Les poignets sont encore liés par une corde plate à trois brins faite de mèche de lampe tressée plutôt que de corde ordinaire.",
+        "after": "On sort le mort de la terre. Avant qu'un drap le recouvre, vous voyez ses poignets : ils sont liés par un cordon plat à trois brins, fait de mèche de lampe tressée. Quelqu'un près de vous demande qui a pu l'enterrer là. La question reste sans réponse."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "They pull the dead man out of the earth and throw a sheet over him. Nobody talks about an accident any more: someone buried him here. The question is who. The wrists are still bound with a flat three-strand cord made from braided lamp wick rather than ordinary rope.",
+        "after": "The dead man is pulled from the earth. Before a sheet covers him, you see his wrists: they are bound with a flat, three-strand cord made from braided lamp wick. Someone beside you asks who could have buried him there. Nobody answers."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Sacan al muerto de la tierra y le echan una sábana encima. Ya nadie habla de accidente: alguien lo enterró aquí. Queda saber quién. Las muñecas siguen atadas con una cuerda plana de tres hebras hecha con mecha de lámpara trenzada, no con cuerda normal.",
+        "after": "Sacan al muerto de la tierra. Antes de cubrirlo con una sábana, ves las muñecas: están atadas con un cordón plano de tres hebras de mecha de lámpara trenzada. Alguien a tu lado pregunta quién pudo enterrarlo allí. Nadie responde."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Kihúzzák a halottat a földből, és lepedőt dobnak rá. Balesetről már senki sem beszél: valaki itt ásta el. Csak az a kérdés, ki. A csuklókat még mindig lapos, háromszálú, fonott lámpakanócból készült zsinór köti, nem közönséges kötél.",
+        "after": "Kiemelik a halottat a földből. Mielőtt lepedőt terítenének rá, meglátod a csuklóját: lapos, háromszálú, fonott lámpakanócból készült zsinór köti össze. Valaki melletted megkérdezi, ki áshatta el itt. Nem érkezik válasz."
+      }
+    },
+    "barracks.daily.smell.result.body_cleared": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "La chronologie tient. On vous a envoyé nettoyer la pièce, vous avez suivi l'odeur et découvert ce que quelqu'un d'autre avait enterré. La suspicion ne disparaît pas, mais elle s'éloigne de vous. Les poignets sont encore liés par une corde plate à trois brins faite de mèche de lampe tressée plutôt que de corde ordinaire.",
+        "after": "Vous reprenez depuis le début : la demande d'aide, l'odeur, la fente dans le sol. « Oui, ça, c'est vrai », confirme une voix. Les questions se tournent peu à peu vers la chambrée. Sur le corps, les poignets restent liés par un cordon plat à trois brins de mèche de lampe tressée."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "The chronology holds. You were sent into the room, found the smell and uncovered what someone else buried. Suspicion does not disappear, but it moves away from you. The wrists are still bound with a flat three-strand cord made from braided lamp wick rather than ordinary rope.",
+        "after": "You start from the beginning: the request for help, the smell, the gap in the floor. \"Yes, that's true,\" a voice confirms. The questions gradually turn towards the dormitory. On the body, the wrists remain bound with a flat, three-strand cord of braided lamp wick."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "La cronología encaja. Te mandaron limpiar la habitación, seguiste el olor y encontraste lo que otra persona había enterrado. La sospecha no desaparece, pero se aleja de ti. Las muñecas siguen atadas con una cuerda plana de tres hebras hecha con mecha de lámpara trenzada, no con cuerda normal.",
+        "after": "Empiezas por el principio: la petición de ayuda, el olor, la rendija en el suelo. «Sí, eso es verdad», confirma una voz. Poco a poco, las preguntas se centran en la habitación. Las muñecas del cuerpo siguen atadas con un cordón plano de tres hebras de mecha de lámpara trenzada."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "Az időrend megáll. Takarítani küldtek, követted a szagot, és megtaláltad, amit valaki más elásott. A gyanú nem tűnik el, de távolodik tőled. A csuklókat még mindig lapos, háromszálú, fonott lámpakanócból készült zsinór köti, nem közönséges kötél.",
+        "after": "Az elejétől elmondod: segítséget kértek, érezted a szagot, megtaláltad a rést. „Igen, ez igaz” – szól közbe valaki. A kérdések lassan a hálóteremre terelődnek. A test csuklóit még mindig lapos, háromszálú, fonott lámpakanócból készült zsinór köti össze."
+      }
+    },
+    "barracks.daily.smell.result.body_suspected": {
+      "fr": {
+        "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+        "before": "Votre explication ne suffit pas à calmer les gens. Personne ne vous arrête, mais l'histoire acquiert une seconde version venimeuse : peut-être saviez-vous exactement où creuser. Les poignets sont encore liés par une corde plate à trois brins faite de mèche de lampe tressée plutôt que de corde ordinaire.",
+        "after": "Vous avez beau expliquer l'odeur et la fente, on revient à la même question : « Et tu savais pas ce qu'il y avait dessous ? » On vous laisse partir. Derrière vous, la question recommence. Vous avez pourtant eu le temps de voir le lien aux poignets : un cordon plat à trois brins de mèche de lampe tressée."
+      },
+      "en": {
+        "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+        "before": "Your explanation does not settle the crowd. Nobody arrests you, but the story acquires a poisonous second version: perhaps you knew exactly where to dig. The wrists are still bound with a flat three-strand cord made from braided lamp wick rather than ordinary rope.",
+        "after": "You explain the smell and the gap, but the same question keeps coming back: \"And you didn't know what was under there?\" They let you leave. Behind you, it starts again. You did have time to see what bound the wrists: a flat, three-strand cord of braided lamp wick."
+      },
+      "es": {
+        "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+        "before": "Tu explicación no convence a la gente. Nadie te detiene, pero la historia adquiere una segunda versión venenosa: quizá sabías exactamente dónde cavar. Las muñecas siguen atadas con una cuerda plana de tres hebras hecha con mecha de lámpara trenzada, no con cuerda normal.",
+        "after": "Por mucho que expliques el olor y la rendija, vuelve la misma pregunta: «¿Y no sabías lo que había debajo?» Te dejan marcharte. A tu espalda, la pregunta se repite. Al menos has visto qué ataba las muñecas: un cordón plano de tres hebras de mecha de lámpara trenzada."
+      },
+      "hu": {
+        "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+        "before": "A magyarázatod nem nyugtatja meg az embereket. Senki sem tartóztat le, de a történet kap egy mérgező második változatot: talán pontosan tudtad, hol kell ásni. A csuklókat még mindig lapos, háromszálú, fonott lámpakanócból készült zsinór köti, nem közönséges kötél.",
+        "after": "Hiába magyarázod a szagot és a rést, újra ugyanazt kérdezik: „És nem tudtad, mi van alatta?” Elengednek. Mögötted megint elhangzik a kérdés. A csuklón lévő köteléket azért láttad: lapos, háromszálú, fonott lámpakanócból készült zsinór."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "The player says « désolé » although player sex is variable. Replace only this adjective with a neutral apology.",
+      "entries": {
+        "barracks.daily.smell.result.refuse": {
+          "fr": {
+            "file": "src/javascript/86-entrance-barracks/01-entrance-barracks-texts-fr.js",
+            "before": "« Non, désolé. » Vous reculez du seuil et respirez enfin par le nez. Derrière vous, le chiffon se remet en place.",
+            "after": "« Non. Excuse-moi. » Vous reculez du seuil et respirez enfin par le nez. Derrière vous, le chiffon se remet en place."
+          },
+          "en": {
+            "file": "src/javascript/86-entrance-barracks/00-entrance-barracks-texts-en.js",
+            "before": "\"No. Sorry.\" You step back from the doorway and can finally breathe through your nose. Behind you, the rag goes back up.",
+            "after": "\"No. Sorry.\" You step back from the doorway and can finally breathe through your nose. Behind you, the rag goes back up."
+          },
+          "es": {
+            "file": "src/javascript/86-entrance-barracks/02-entrance-barracks-texts-es.js",
+            "before": "«No. Lo siento.» Retrocedes desde la puerta y por fin puedes respirar por la nariz. A tu espalda, el trapo vuelve a su sitio.",
+            "after": "«No. Lo siento.» Retrocedes desde la puerta y por fin puedes respirar por la nariz. A tu espalda, el trapo vuelve a su sitio."
+          },
+          "hu": {
+            "file": "src/javascript/86-entrance-barracks/03-entrance-barracks-texts-hu.js",
+            "before": "„Nem. Sajnálom.” Hátralépsz az ajtótól, és végre az orrodon is tudsz levegőt venni. Mögötted újra felemelik a rongyot.",
+            "after": "„Nem. Sajnálom.” Hátralépsz az ajtótól, és végre az orrodon is tudsz levegőt venni. Mögötted újra felemelik a rongyot."
+          }
+        }
+      }
+    }
+  ]
+}

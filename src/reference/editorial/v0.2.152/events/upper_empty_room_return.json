@@ -1,0 +1,194 @@
+{
+  "sequence": 72,
+  "id": "upper_empty_room_return",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "upper.story.room.return.lead",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.return.result.caughtLying",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.return.result.denied",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.return.result.dismissed",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.return.result.gone",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.return.result.lettersReturned",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.return.result.lettersSold",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    },
+    {
+      "key": "upper.story.room.return.result.truthTold",
+      "files": [
+        "javascript/40-world/42-upper-district-story-texts-en.js",
+        "javascript/40-world/43-upper-district-story-texts-fr.js",
+        "javascript/40-world/44-upper-district-story-texts-es.js",
+        "javascript/40-world/45-upper-district-story-texts-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 5,
+  "localized_changes": 18,
+  "notes": "Huit clés relues dans les quatre langues. Ouverture, dénégation réussie et restitution avec service dû conservées intégralement. truthTold accepte désormais council/destroyed/unknown : aucune découverte ni destination des lettres imposée. Les réactions restent compatibles avec une relation légèrement dégradée ou améliorée, sans pardon promis. Mensonge démasqué et porte fermée montrent des gestes sans attribuer une pensée certaine ; logement inchangé. Vente uniquement si kept, même {amount}=9 et aucune restitution ultérieure promise ; acheteur et ancien occupant sans sexe fixé. gone reste une absence de nouvelles si fil absent, sans biographie ni disparition définitive. Aucun effet, délai ou mécanisme ajouté.",
+  "entries": {
+    "upper.story.room.return.result.caughtLying": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Le mensonge cède sur un détail : l'endroit exact où les lettres étaient cachées. {former} s'en va sans un mot de plus, en sachant très bien que vous avez profité de sa fuite.",
+        "after": "Le mensonge cède sur un détail : l’endroit exact où les lettres étaient cachées. {former} vous regarde longuement, puis s’en va sans un mot de plus."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The lie gives way on one detail: exactly where the letters were hidden. {former} leaves without another word, knowing full well you took advantage of their flight.",
+        "after": "The lie gives way on one detail: exactly where the letters were hidden. {former} looks at you for a long moment, then leaves without another word."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "La mentira cede por un detalle: el sitio exacto donde estaban escondidas las cartas. {former} se marcha sin decir nada más, sabiendo muy bien que te aprovechaste de su huida.",
+        "after": "La mentira cede por un detalle: el sitio exacto donde estaban escondidas las cartas. {former} te mira un buen rato y luego se marcha sin decir nada más."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A hazugság egyetlen részleten bukik el: hol voltak pontosan elrejtve a levelek. {former} szó nélkül távozik, pontosan tudva, hogy kihasználtad a menekülését.",
+        "after": "A hazugság egyetlen részleten bukik el: hol voltak pontosan elrejtve a levelek. {former} hosszan rád néz, aztán szó nélkül távozik."
+      }
+    },
+    "upper.story.room.return.result.dismissed": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous fermez la porte devant {former}. Un moment, vous entendez encore une respiration de l'autre côté. Puis les pas s'éloignent. Le logement reste à vous ; la rancune aussi.",
+        "after": "Vous fermez la porte devant {former}. Un moment, vous entendez encore une respiration de l’autre côté. Puis les pas s’éloignent."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You close the door on {former}. For a moment, you can still hear breathing on the other side. Then the footsteps move away. You keep the rooms, and the resentment that goes with them.",
+        "after": "You close the door on {former}. For a moment, you can still hear breathing on the other side. Then the footsteps move away."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Cierras la puerta ante {former}. Durante un momento aún oyes una respiración al otro lado. Luego los pasos se alejan. Conservas la vivienda, y el rencor que la acompaña.",
+        "after": "Cierras la puerta ante {former}. Durante un momento aún oyes una respiración al otro lado. Luego los pasos se alejan."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Becsukod az ajtót {former} előtt. Egy darabig még hallod a lélegzetét a túloldalról. Aztán távolodó léptek. A lakást megtartod; a haragját is megkaptad mellé.",
+        "after": "Becsukod az ajtót {former} előtt. Egy darabig még hallod a lélegzetét a túloldalról. Aztán távolodó léptek."
+      }
+    },
+    "upper.story.room.return.result.gone": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "L'ancien locataire ne parvient jamais jusqu'à vous ; ce qu'il voulait se perd dans les mouvements du quartier.",
+        "after": "Vous n’avez pas de nouvelles des anciens occupants."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The former tenant never reaches you; whatever they wanted is lost in the district's movement.",
+        "after": "You hear nothing from the former occupants."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "El antiguo inquilino nunca llega hasta ti; lo que quería se pierde entre los movimientos del distrito.",
+        "after": "No tienes noticias de quienes ocupaban la vivienda."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A korábbi lakó végül nem jut el hozzád; amit akart, elveszik a negyed mozgásában.",
+        "after": "Nem érkezik hír a korábbi lakóktól."
+      }
+    },
+    "upper.story.room.return.result.lettersSold": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Les lettres changent de mains contre {amount} jetons. L'acheteur vérifie chaque feuillet avant de les ranger. Vous ne pourrez plus rendre à l'ancien locataire les copies qu'il cherchait ici.",
+        "after": "Les lettres changent de mains contre {amount} jetons. La personne qui les achète vérifie chaque feuillet avant de tout ranger. Vous n’avez plus les copies qu’on vous réclamait."
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "The letters change hands for {amount} tokens. The buyer checks every sheet before putting them away. You can no longer return the copies the former tenant came here to find.",
+        "after": "The letters change hands for {amount} tokens. The buyer checks every sheet before putting them away. You can no longer return the copies the former tenant came here to find."
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Las cartas cambian de manos por {amount} fichas. Quien las compra revisa cada hoja antes de guardarlas. Ya no podrás devolver al antiguo inquilino las copias que vino a buscar.",
+        "after": "Las cartas cambian de manos por {amount} fichas. Quien las compra revisa cada hoja antes de guardarlas. Ya no podrás devolver estas copias a quien vino a buscarlas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "A levelek {amount} zsetonért cserélnek gazdát. A vevő minden lapot ellenőriz, mielőtt elteszi őket. A korábbi bérlőnek már nem adhatod vissza az itt keresett példányokat.",
+        "after": "A levelek {amount} zsetonért cserélnek gazdát. A vevő minden lapot ellenőriz, mielőtt elteszi őket. A korábbi bérlőnek már nem adhatod vissza az itt keresett példányokat."
+      }
+    },
+    "upper.story.room.return.result.truthTold": {
+      "fr": {
+        "file": "src/javascript/40-world/43-upper-district-story-texts-fr.js",
+        "before": "Vous racontez tout à {former}. Ça ne plaît pas, ça se voit. Mais vous avez dit où sont parties les preuves, et qui l'a décidé.",
+        "after": "Vous expliquez à {former} ce que vous savez du logement et des lettres. Vous dites aussi ce que vous ignorez. Après un silence, la réponse vient : « Je vois. »"
+      },
+      "en": {
+        "file": "src/javascript/40-world/42-upper-district-story-texts-en.js",
+        "before": "You tell {former} everything. It doesn't go down well, and it shows. But you've said where the evidence went, and who decided it.",
+        "after": "You tell {former} what you know about the apartment and the letters, and what you do not know. There is a pause before the reply. \"I see.\""
+      },
+      "es": {
+        "file": "src/javascript/40-world/44-upper-district-story-texts-es.js",
+        "before": "Se lo cuentas todo a {former}. No le gusta, se le nota. Pero le has dicho adónde fueron las pruebas, y quién lo decidió.",
+        "after": "Le cuentas a {former} lo que sabes sobre la vivienda y las cartas, y también lo que no sabes. Tras un silencio llega la respuesta: «Ya veo»."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/45-upper-district-story-texts-hu.js",
+        "before": "Mindent elmondasz; {former} hallgat. Nem tetszik neki, látszik rajta. De megtudja tőled, hová kerültek a bizonyítékok, és ki döntött így.",
+        "after": "Elmondod, amit a lakásról és a levelekről tudsz, és azt is, amiről nincs tudomásod. {former} egy darabig hallgat, aztán válaszol. „Értem.”"
+      }
+    }
+  }
+}

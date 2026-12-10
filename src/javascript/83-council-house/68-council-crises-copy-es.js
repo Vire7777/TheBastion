@@ -1,0 +1,30 @@
+"use strict";
+setup.translations = setup.translations || {};
+setup.translations.es = setup.translations.es || {};
+Object.assign(setup.translations.es, {
+  "council.affairs093.title": "Asuntos colectivos",
+  "council.affairs093.crisis": "Se abre un expediente ante el Consejo: {kind}. {count} personas afectadas desde el {date}.",
+  "council.affairs093.none": "No hay ningún expediente colectivo abierto en este momento.",
+  "council.affairs093.kind.water": "agua potable",
+  "council.affairs093.kind.food": "alimentos",
+  "council.affairs093.petition": "Solicitar que el Consejo examine este expediente (30 min)",
+  "council.affairs093.pending": "El Consejo examinará la solicitud a partir del {date}.",
+  "council.affairs093.recent": "Último caso ({kind}): {result}. Medidas realizadas: {count}.",
+  "council.affairs093.result.approved": "aceptado",
+  "council.affairs093.result.declined": "rechazado",
+  "council.affairs093.support.title": "Apoyos identificados: {count}",
+  "council.affairs093.support.intro": "Cada día puedes pedir el apoyo de un habitante presente en el Consejo. Importan la ayuda que recuerde y la confianza que te tenga.",
+  "council.affairs093.support.ask": "Pedir el apoyo público de {name} (30 min)",
+  "council.affairs093.support.yes": "{name} acepta que inscriba su nombre entre quienes le apoyan. «De acuerdo. Puedo decir que le apoyo. Pero, si me preguntan qué hará usted cuando esté en el Consejo, les diré que se lo pregunten a usted. No a mí». La persona se asegura de que lo haya entendido. Se registra su apoyo, no su elección.",
+  "council.affairs093.support.no": "{name} prefiere no respaldarte.",
+  "council.affairs093.support.no.service": "{name} no da su nombre. «Me pide que tome partido por usted. Pero ¿qué podría contar si alguien me preguntara por qué? No voy a inventarme una respuesta». Prefiere esperar a ver hechos. No se registra ningún apoyo.",
+  "council.affairs093.support.no.confidence": "{name} le deja terminar. «No digo que no haya hecho nada. Digo que poner mi nombre en su lista es otra cosa. No estoy preparado». La negativa es cortés, pero clara: hoy no habrá apoyo.",
+  "council.affairs093.support.no.no": "{name} niega despacio con la cabeza. «Me escuchó, y no lo olvido. Pero no puede pedirme que responda por sus decisiones solo porque hayamos hablado». La persona no firma. Una conversación no equivale a un apoyo público.",
+  "council.affairs093.petition.accepted": "Tu solicitud queda registrada. El Consejo la examinará a partir del {date}.",
+  "council.affairs093.decision.approved": "El Consejo autorizó un reparto. El registro indica {count} entregas efectivamente realizadas; no dice cuántas personas se marcharon con las manos vacías.",
+  "council.affairs093.decision.declined": "El Consejo no autorizó el reparto. La petición queda archivada junto a la decisión. No se ordenó ninguna entrega.",
+  "council.affairs093.decision.water.approved": "El Consejo autorizó un reparto de agua. El registro recoge {count} entregas efectivas. Junto a la cifra, alguien ha escrito: «Cantimploras, no promesas».",
+  "council.affairs093.decision.water.declined": "Se rechazó la petición de agua. Un escribiente tachó la casilla «reparto» sin escribir ningún nombre. Esta decisión no entregó ninguna cantimplora.",
+  "council.affairs093.decision.food.approved": "El Consejo aprobó el reparto de comida. El registro recoge {count} entregas efectivas. Las firmas ocupan una columna estrecha; las discusiones previas a la votación no figuran en ella.",
+  "council.affairs093.decision.food.declined": "El Consejo rechazó repartir víveres. El número de entregas sigue en cero. El acta ocupa unas pocas líneas; las comidas que faltan no desaparecen por ello.",
+});

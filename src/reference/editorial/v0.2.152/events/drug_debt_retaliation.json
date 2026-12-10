@@ -1,0 +1,384 @@
+{
+  "sequence": 25,
+  "id": "drug_debt_retaliation",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "drugs.event.drug_debt_retaliation.result.draw",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_retaliation.result.gone",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_retaliation.result.loss",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_retaliation.result.mercy",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_retaliation.result.overkill",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_retaliation.result.win",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_retaliation.scene",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.retaliation.fightIntro",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_retaliation.title",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.drug_debt_retaliation.result.title",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.retaliation.fight",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    },
+    {
+      "key": "drugs.event.retaliation.groupName",
+      "files": [
+        "javascript/52-drugs/00-drugs-copy-en.js",
+        "javascript/52-drugs/01-drugs-copy-fr.js",
+        "javascript/52-drugs/02-drugs-copy-es.js",
+        "javascript/52-drugs/03-drugs-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 12,
+  "localized_changes": 48,
+  "notes": "Douze clés relues dans quatre langues, intro et quatre labels associés compris. Les acteurs sont filtrés vivants à l’ouverture du combat : aucun nombre fixe ni retour obligatoire du premier collecteur. Les quatre labels qui imposaient un trio ou un retour pluriel sont adaptés pour la même raison. Chaque issue reste distincte ; draw ne place pas le joueur au sol, mercy arrête les coups, overkill ne suppose ni survie ni parole ultérieure des adversaires. Le montant de dette est maintenu sans inventer une nouvelle échéance, sanction ou attaque. Le repli gone ne prétend pas connaître la disparition des personnes.",
+  "entries": {
+    "drugs.event.drug_debt_retaliation.scene": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous remarquez le premier trop tard. Là où le passage se resserre, le collecteur de l’autre fois sort de l’ombre. Derrière vous, deux autres se décollent du mur : plus larges, plus lourds, choisis pour ça. Personne n’est assez près pour s’en mêler. « Je t’avais dit qu’on serait plusieurs. »",
+        "after": "Là où le passage se resserre, quelqu’un vous barre la route. « Tu croyais qu’on allait en rester là ? » Vous cherchez un espace pour passer. On vous le ferme aussitôt."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You notice the first one too late. Where the passage narrows, the collector from last time steps out of the shadows. Behind you, two more peel away from the wall: broader, heavier, picked for this. Nobody’s close enough to get involved. ‘I told you there’d be more of us.’",
+        "after": "Where the passage narrows, someone blocks your way. \"Thought that was the end of it?\" You look for a gap to get through. It is blocked at once."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Ves al primero demasiado tarde. Donde el pasillo se estrecha, el cobrador de la otra vez sale de la sombra. Detrás de ti, otros dos se despegan de la pared: más anchos, más pesados, elegidos para esto. No hay nadie lo bastante cerca para meterse. «Te dije que seríamos más.»",
+        "after": "Donde el paso se estrecha, alguien te corta el camino. «¿Creías que la cosa iba a quedar así?» Buscas un hueco para pasar. Te lo cierran enseguida."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Az elsőt túl későn veszed észre. Ott, ahol a járat beszűkül, előlép az árnyékból a múltkori behajtó. Mögötted még ketten válnak le a falról: szélesebbek, nehezebbek, pont erre válogatva. Senki sincs elég közel, hogy beleavatkozzon. „Mondtam, hogy többen leszünk.”",
+        "after": "Ahol beszűkül az átjáró, valaki elállja az utadat. „Azt hitted, ennyiben marad?” Rést keresel, ahol elférnél. Rögtön elzárják előled."
+      }
+    },
+    "drugs.event.retaliation.fightIntro": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Ils ne se jettent pas sur vous tous en même temps. L’un vous occupe pendant que les deux autres tournent, à l’affût d’une ouverture. Ils ont déjà fait ça.",
+        "after": "À peine le temps de prendre vos appuis : les coups arrivent, rapides, dans un passage où vous avez peu de place pour reculer."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "They don't rush you all at once. One keeps you busy while the other two circle, waiting for an opening. They've done this before.",
+        "after": "You barely have time to find your footing before the blows come, fast, in a passage with little room to back away."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "No se lanzan los tres a la vez. Uno te mantiene ocupado mientras los otros dos dan vueltas, esperando un hueco. No es la primera vez que lo hacen.",
+        "after": "Apenas tienes tiempo de afirmarte antes de que lleguen los golpes, rápidos, en un paso con poco espacio para retroceder."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Nem egyszerre rohannak rád. Egyikük lefoglal, a másik kettő köröz, rést keresve. Nem először csinálják.",
+        "after": "Alig van időd megvetni a lábad, máris záporoznak az ütések. A szűk átjáróban nincs sok hely hátrálni."
+      }
+    },
+    "drugs.event.drug_debt_retaliation.result.draw": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous ne pouvez pas les battre tous les trois, mais eux non plus n’arrivent pas à vous mettre au sol. Des voix approchent, ou peut-être sont-ils simplement à bout : ils décrochent. La dette reste de {debt} jetons. Personne ne croit que c’est fini.",
+        "after": "Une distance finit par s’ouvrir. Vous gardez les mains hautes, le souffle court ; en face, personne ne tente de la refermer. La dette reste de {debt} jetons."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You can't beat all three of them, but they can't put you down either. Voices are coming closer, or maybe they're just spent: they break off. The debt remains {debt} tokens. Nobody thinks this is over.",
+        "after": "At last, some space opens between you. You keep your hands up, short of breath; no one facing you moves to close the gap. The debt remains {debt} tokens."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "No puedes con los tres, pero ellos tampoco consiguen tumbarte. Se acercan voces, o quizá simplemente están agotados: se retiran. La deuda sigue siendo de {debt} fichas. Nadie cree que esto haya terminado.",
+        "after": "Por fin se abre un espacio. Mantienes las manos en alto, sin aliento; enfrente, nadie intenta volver a acercarse. La deuda sigue siendo de {debt} fichas."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Mindhármukat nem tudod legyőzni, de ők sem tudnak leteríteni. Hangok közelednek, vagy talán csak kifulladtak: abbahagyják. Az adósság továbbra is {debt} zseton. Senki sem hiszi, hogy vége.",
+        "after": "Végre némi távolság nyílik köztetek. Fent tartod a kezed, kapkodod a levegőt; szemből senki sem lép közelebb. Az adósság továbbra is {debt} zseton."
+      }
+    },
+    "drugs.event.drug_debt_retaliation.result.loss": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Trois paires de poings, et des bottes chaque fois que vous vous repliez : à trois contre un, ça finit comme prévu. Ils vous laissent au sol avec un dernier rappel. La dette reste de {debt} jetons.",
+        "after": "Les coups cessent enfin. Vous restez au sol, les bras devant le visage, à attendre le suivant. Quand vous osez regarder, le passage se vide. La dette reste de {debt} jetons."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Three sets of fists, and boots every time you curl up: three against one ends the way it was meant to. They leave you on the ground with a last reminder. The debt remains {debt} tokens.",
+        "after": "The blows finally stop. You stay on the ground, arms over your face, waiting for the next one. When you dare to look, the passage is clearing. The debt remains {debt} tokens."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Tres pares de puños, y botas cada vez que te encoges: tres contra uno acaba como estaba previsto. Te dejan en el suelo con un último recordatorio. La deuda sigue siendo de {debt} fichas.",
+        "after": "Los golpes cesan por fin. Sigues en el suelo, con los brazos delante de la cara, esperando el siguiente. Cuando te atreves a mirar, el paso se está vaciando. La deuda sigue siendo de {debt} fichas."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Három pár ököl, és bakancs, valahányszor összegömbölyödsz: három egy ellen úgy végződik, ahogy tervezték. A földön hagynak egy utolsó emlékeztetővel. Az adósság továbbra is {debt} zseton.",
+        "after": "Végre abbamaradnak az ütések. A földön maradsz, karoddal véded az arcod, és várod a következőt. Amikor fel mersz nézni, az átjáró már ürül. Az adósság továbbra is {debt} zseton."
+      }
+    },
+    "drugs.event.drug_debt_retaliation.result.mercy": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous les dispersez, et vous vous arrêtez quand plus aucun ne tient assez debout pour continuer. Ils repartent en se soutenant les uns les autres, le meurtre dans les yeux. La dette reste de {debt} jetons.",
+        "after": "Une main ouverte se lève devant vous. Vous arrêtez de frapper et reculez. Le passage se dégage, sans un mot de remerciement. La dette reste de {debt} jetons."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You scatter them, and stop once none of them can stand well enough to go on. They leave holding each other up, murder in their eyes. The debt remains {debt} tokens.",
+        "after": "An open hand rises in front of you. You stop hitting and step back. The passage clears, without a word of thanks. The debt remains {debt} tokens."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Los dispersas, y te detienes cuando ninguno se tiene en pie lo suficiente para seguir. Se van sosteniéndose unos a otros, con el asesinato en la mirada. La deuda sigue siendo de {debt} fichas.",
+        "after": "Una mano abierta se alza ante ti. Dejas de golpear y retrocedes. El paso se despeja, sin una palabra de agradecimiento. La deuda sigue siendo de {debt} fichas."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Szétvered őket, és megállsz, amikor már egyikük sem áll elég biztosan a lábán a folytatáshoz. Egymásba kapaszkodva távoznak, gyilkos tekintettel. Az adósság továbbra is {debt} zseton.",
+        "after": "Nyitott tenyér emelkedik eléd. Nem ütsz tovább, hátralépsz. Szabaddá válik az átjáró, köszönet nélkül. Az adósság továbbra is {debt} zseton."
+      }
+    },
+    "drugs.event.drug_debt_retaliation.result.overkill": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Vous ne vous contentez pas de survivre. Quand vous vous arrêtez enfin, aucun des trois ne se relève vite, et tous ont compris ce que coûte une visite chez vous. La dette reste de {debt} jetons. La haine aussi, désormais.",
+        "after": "Vous continuez à frapper après les premiers gestes d’abandon. Quand vous vous arrêtez enfin, vos mains tremblent encore. Vous les ouvrez lentement. La dette reste de {debt} jetons."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "You don't settle for surviving. When you finally stop, none of the three gets up quickly, and all of them have learned what a visit to you costs. The debt remains {debt} tokens. So does the hatred, now.",
+        "after": "You keep hitting after the first gestures of surrender. When you finally stop, your hands are still shaking. You slowly uncurl them. The debt remains {debt} tokens."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "No te conformas con sobrevivir. Cuando por fin paras, ninguno de los tres se levanta deprisa, y todos han entendido lo que cuesta venir a por ti. La deuda sigue siendo de {debt} fichas. Y el odio también, ahora.",
+        "after": "Sigues golpeando después de los primeros gestos de rendición. Cuando por fin paras, aún te tiemblan las manos. Las abres despacio. La deuda sigue siendo de {debt} fichas."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Nem éred be azzal, hogy túléled. Mire végre megállsz, a három közül egyik sem tápászkodik fel gyorsan, és mind megértették, mibe kerül hozzád jönni. Az adósság továbbra is {debt} zseton. Mostantól a gyűlölet is.",
+        "after": "Az első megadó mozdulatok után is tovább ütsz. Amikor végre abbahagyod, még remeg a kezed. Lassan kinyitod az öklöd. Az adósság továbbra is {debt} zseton."
+      }
+    },
+    "drugs.event.drug_debt_retaliation.result.win": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Contre toute logique, c’est vous qui êtes encore debout quand eux ne le sont plus. Ils battent en retraite séparément, boitant et jurant. La dette reste de {debt} jetons, mais la leçon qu’ils voulaient vous donner a très mal tourné.",
+        "after": "Quand les coups cessent, vous êtes encore debout. Vous reprenez votre souffle avant de quitter le passage. La dette reste de {debt} jetons."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Against every sensible expectation, you are still standing when the three of them are not. They retreat separately, limping and swearing. The debt remains {debt} tokens, but the lesson they meant to teach you has gone badly wrong.",
+        "after": "When the blows stop, you are still standing. You catch your breath before leaving the passage. The debt remains {debt} tokens."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Contra toda lógica, tú sigues en pie cuando ellos ya no. Se retiran por separado, cojeando y maldiciendo. La deuda sigue siendo de {debt} fichas, pero la lección que querían darte ha salido muy mal.",
+        "after": "Cuando cesan los golpes, sigues en pie. Recuperas el aliento antes de salir del paso. La deuda sigue siendo de {debt} fichas."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Minden ésszerű várakozás ellenére te állsz még, amikor ők már nem. Külön-külön vonulnak vissza, sántítva és káromkodva. Az adósság továbbra is {debt} zseton, de a leckéjük nagyon rosszul sült el.",
+        "after": "Amikor véget ér az ütésváltás, még talpon vagy. Kifújod magad, mielőtt elhagyod az átjárót. Az adósság továbbra is {debt} zseton."
+      }
+    },
+    "drugs.event.drug_debt_retaliation.result.gone": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Le passage est vide. Ceux qui devaient vous attendre ne sont pas venus, ou ne sont plus là. Pour l’instant, la menace s’est fondue dans le Bastion.",
+        "after": "Le passage est vide. Vous n’entendez plus que vos propres pas."
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "The passage is empty. Whoever was supposed to be waiting for you never came, or is long gone. For now, the threat has melted back into the Bastion.",
+        "after": "The passage is empty. All you can hear now is your own footsteps."
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "El pasillo está vacío. Quienes debían esperarte no vinieron, o ya no están. Por ahora, la amenaza se ha diluido en el Bastión.",
+        "after": "El paso está vacío. Ya solo oyes tus propios pasos."
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "A járat üres. Akiknek itt kellett volna várniuk rád, nem jöttek el, vagy már nincsenek itt. Egyelőre a fenyegetés beleolvadt a Bastionba.",
+        "after": "Az átjáró üres. Már csak a saját lépteidet hallod."
+      }
+    },
+    "drugs.event.drug_debt_retaliation.title": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Ils sont revenus",
+        "after": "La dette vous rattrape"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "They came back",
+        "after": "The debt catches up"
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Han vuelto",
+        "after": "La deuda te alcanza"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Visszajöttek",
+        "after": "Utolér az adósság"
+      }
+    },
+    "drugs.event.drug_debt_retaliation.result.title": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Trois contre un",
+        "after": "L’embuscade"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Three against one",
+        "after": "The ambush"
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Tres contra uno",
+        "after": "La emboscada"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Három egy ellen",
+        "after": "A rajtaütés"
+      }
+    },
+    "drugs.event.retaliation.fight": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "Affronter les trois",
+        "after": "Faire face"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "Face the three of them",
+        "after": "Stand and fight"
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "Enfrentarte a los tres",
+        "after": "Hacer frente"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "Szembeszállsz mindhármukkal",
+        "after": "Szembeszállsz"
+      }
+    },
+    "drugs.event.retaliation.groupName": {
+      "fr": {
+        "file": "src/javascript/52-drugs/01-drugs-copy-fr.js",
+        "before": "les trois collecteurs",
+        "after": "l’équipe de recouvrement"
+      },
+      "en": {
+        "file": "src/javascript/52-drugs/00-drugs-copy-en.js",
+        "before": "the three collectors",
+        "after": "the collection crew"
+      },
+      "es": {
+        "file": "src/javascript/52-drugs/02-drugs-copy-es.js",
+        "before": "los tres cobradores",
+        "after": "el equipo de cobro"
+      },
+      "hu": {
+        "file": "src/javascript/52-drugs/03-drugs-copy-hu.js",
+        "before": "a három behajtó",
+        "after": "a behajtócsapat"
+      }
+    }
+  }
+}

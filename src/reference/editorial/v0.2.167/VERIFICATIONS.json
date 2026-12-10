@@ -1,0 +1,39 @@
+{
+  "version": "0.2.167",
+  "base": "0.2.166",
+  "changed_translation_keys_per_language": 40,
+  "changed_values": 160,
+  "unchanged_nontranslation_logic": true,
+  "placeholder_counts_preserved": true,
+  "build_tweego": true,
+  "javascript_modules_validated": 563,
+  "i18n_languages": 4,
+  "i18n_keys_per_language": 12877,
+  "i18n_values_validated": 51508,
+  "node_targeted": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4
+  },
+  "node_broad_long_story": {
+    "passed": 20,
+    "failed": 1,
+    "total": 21,
+    "reason": "Pre-existing fr count mismatch for long.flour.news.result.stopped, source unchanged by v167"
+  },
+  "chromium": {
+    "street080": "passed",
+    "politics099": "passed"
+  },
+  "not_run": [
+    "suite Node integrale 2852",
+    "F5 native browser",
+    "android physique",
+    "parcours interactif de toutes les issues des 3 histoires"
+  ],
+  "checkpoint_restore": {
+    "status": "passed",
+    "tracked_files": 8,
+    "base_source_sha256": "a0fe81e99e5b9d6bc4e683d2eec0c8fd5d2ec6c2f66052d9b9e702b88ef1e026"
+  }
+}

@@ -1,0 +1,9 @@
+:: InfirmaryFinished [nobr]
+<<set _housing = setup.Housing.ensure()>>
+<<if $infirmaryAssessmentComplete and $bastionMapSeen and _housing.assigned>>
+    <<infirmarydistrictpanel>>
+<<else>>
+    <div class="story-text-block">
+        <div><<i18n "location.description.3">></div>
+    </div>
+<</if>>

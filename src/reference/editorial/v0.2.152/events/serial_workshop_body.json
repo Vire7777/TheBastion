@@ -1,0 +1,154 @@
+{
+  "sequence": 68,
+  "id": "serial_workshop_body",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "serial.workshops.lead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.workshops.result.ask",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.workshops.result.inspect",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.workshops.result.inspect_unclear",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.workshops.result.leave",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    },
+    {
+      "key": "serial.clue.black_prayer_bead",
+      "files": [
+        "javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "javascript/53-serial-killer/03-serial-killer-copy-hu.js"
+      ]
+    }
+  ],
+  "changed_keys": 4,
+  "localized_changes": 7,
+  "notes": "Six clés relues dans les quatre langues. Ouverture et inspection incertaine conservées intégralement ; dialogue du forgeron conservé hors désignation neutre de la personne de la Dernière Flamme. Perle noire fendue, petite réparation récente et précise en cuivre, souvenir du forgeron et refus de remplacer les pièces originales inchangés. Article et syntaxe hongrois corrigés, sans couleur ou matière différente. Aucun passé du joueur, ordre de visite, nom du coupable ou effet nouveau. Indice toujours enregistré dès l’ouverture, indépendamment de la réussite du test à neuf.",
+  "entries": {
+    "serial.workshops.result.ask": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "« Le cuivre, là, c'est moi. » Le forgeron reconnaît la perle : elle appartenait à un prêcheur de la Dernière Flamme. « J'avais proposé de la remplacer. Rien à faire : il fallait garder toutes les pièces d'origine. Toutes. »",
+        "after": "« Le cuivre, là, c’est moi. » Le forgeron reconnaît la perle : elle appartenait à quelqu’un qui prêche pour la Dernière Flamme. « J’avais proposé de la remplacer. Rien à faire : il fallait garder toutes les pièces d’origine. Toutes. »"
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "\"That copper there? My work.\" The smith recognises the bead: it belonged to a Last Flame preacher. \"I offered to replace it. No chance. Every original piece had to stay. Every one.\"",
+        "after": "\"That copper there? My work.\" The smith recognises the bead: it belonged to a Last Flame preacher. \"I offered to replace it. No chance. Every original piece had to stay. Every one.\""
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "«Ese cobre de ahí es mío.» El herrero reconoce la cuenta: era de un predicador de la Última Llama. «Propuse cambiarla. Ni hablar: había que conservar todas las piezas originales. Todas.»",
+        "after": "«Ese cobre de ahí es mío.» El herrero reconoce la cuenta: era de alguien que predica para la Última Llama. «Propuse cambiarla. Ni hablar: había que conservar todas las piezas originales. Todas.»"
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "„Az a réz ott? Az én munkám.” A kovács felismeri a gyöngyöt: az Utolsó Láng egyik prédikátoráé volt. „Mondtam, kicserélem. Szó sem lehetett róla: minden eredeti darabnak maradnia kellett. Mindnek.”",
+        "after": "„Az a réz ott? Az én munkám.” A kovács felismeri a gyöngyöt: az Utolsó Láng egyik prédikátoráé volt. „Mondtam, kicserélem. Szó sem lehetett róla: minden eredeti darabnak maradnia kellett. Mindnek.”"
+      }
+    },
+    "serial.workshops.result.inspect": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Dans le poing se trouve une perle de prière noire, fendue autrefois puis réparée avec une minuscule tige de cuivre. La réparation est précise et récente.",
+        "after": "Dans le poing se trouve une perle de prière noire, fendue autrefois puis réparée avec une minuscule tige de cuivre. La réparation est précise et récente."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Inside the fist is a black prayer bead, cracked once and repaired with a tiny copper pin. The repair is unusually precise and recent.",
+        "after": "Inside the fist is a black prayer bead, cracked once and repaired with a tiny copper pin. The repair is unusually precise and recent."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Dentro del puño hay una cuenta negra de oración, rota en otro tiempo y reparada con un minúsculo pasador de cobre. La reparación es extraordinariamente precisa y reciente.",
+        "after": "Dentro del puño hay una cuenta negra de oración, rota en otro tiempo y reparada con un minúsculo pasador de cobre. La reparación es extraordinariamente precisa y reciente."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "A ökölben egy fekete imagyöngy van, amely egyszer eltört, majd egy apró réztűvel megjavították. A javítás szokatlanul pontos és friss.",
+        "after": "Az ökölben egy fekete imagyöngy lapul. Megrepedt, majd egy apró réztűvel megjavították. A javítás szokatlanul pontos és friss."
+      }
+    },
+    "serial.workshops.result.leave": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Vous partez, mais derrière vous un forgeron reconnaît la réparation au cuivre et commence à demander quel prêcheur de l'Assemblée a perdu une perle.",
+        "after": "Vous partez, mais derrière vous un forgeron reconnaît la réparation au cuivre et commence à demander qui, à la Maison des Assemblées, a perdu une perle de prière."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "You leave, but behind you a smith recognises the copper repair and starts asking who from the House of Assemblies has lost a prayer bead.",
+        "after": "You leave, but behind you a smith recognises the copper repair and starts asking who from the House of Assemblies has lost a prayer bead."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Te marchas, pero detrás de ti un herrero reconoce la reparación de cobre y empieza a preguntar quién de la Casa de las Asambleas ha perdido una cuenta de oración.",
+        "after": "Te marchas, pero detrás de ti un herrero reconoce la reparación de cobre y empieza a preguntar quién de la Casa de las Asambleas ha perdido una cuenta de oración."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Elmész, de mögötted egy kovács felismeri a rézjavítást, és már azt kérdezgeti, ki vesztett el egy imagyöngyöt a Gyűlések Házából.",
+        "after": "Elmész, de mögötted egy kovács felismeri a rézjavítást, és már azt kérdezgeti, ki vesztett el egy imagyöngyöt a Gyűlések Házából."
+      }
+    },
+    "serial.clue.black_prayer_bead": {
+      "fr": {
+        "file": "src/javascript/53-serial-killer/01-serial-killer-copy-fr.js",
+        "before": "Ateliers — une perle de prière noire réparée avec une petite tige de cuivre se trouvait dans la main du mort ; un forgeron se souvient d'avoir réparé précisément cette perle pour un prêcheur de la Dernière Flamme.",
+        "after": "Ateliers — une perle de prière noire réparée avec une petite tige de cuivre se trouvait dans la main du mort ; un forgeron se souvient d’avoir réparé précisément cette perle pour une personne qui prêche pour la Dernière Flamme."
+      },
+      "en": {
+        "file": "src/javascript/53-serial-killer/00-serial-killer-copy-en.js",
+        "before": "Workshops — a black prayer bead with a distinctive copper repair pin was found in the corpse's hand; a smith remembers repairing that exact bead for a Last Flame preacher.",
+        "after": "Workshops — a black prayer bead with a distinctive copper repair pin was found in the corpse's hand; a smith remembers repairing that exact bead for a Last Flame preacher."
+      },
+      "es": {
+        "file": "src/javascript/53-serial-killer/02-serial-killer-copy-es.js",
+        "before": "Talleres — una cuenta negra de oración reparada con un pequeño pasador de cobre estaba en la mano del muerto; un herrero recuerda haber reparado esa cuenta para un predicador de la Última Llama.",
+        "after": "Talleres — una cuenta negra de oración reparada con un pequeño pasador de cobre estaba en la mano del muerto; un herrero recuerda haber reparado esa cuenta para alguien que predica para la Última Llama."
+      },
+      "hu": {
+        "file": "src/javascript/53-serial-killer/03-serial-killer-copy-hu.js",
+        "before": "Műhelyek — a halott kezében fekete imagyöngy volt réz javítótűvel; egy kovács emlékszik, hogy ezt egy Utolsó Láng prédikátorának javította.",
+        "after": "Műhelyek — a halott kezében egy apró réztűvel javított fekete imagyöngy volt. Egy kovács emlékszik rá, hogy éppen ezt a gyöngyöt javította meg az Utolsó Láng egyik prédikátorának."
+      }
+    }
+  }
+}

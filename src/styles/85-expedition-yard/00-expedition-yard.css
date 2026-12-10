@@ -1,0 +1,198 @@
+.expedition-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.expedition-summary span,
+.expedition-manifest-meta,
+.expedition-wallet,
+.expedition-relic-price,
+.expedition-levy-countdown {
+    color: var(--text-muted);
+}
+
+.expedition-manifest-card {
+    margin: 0.7rem 0;
+    padding: 0.85rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+    border-left-width: 4px;
+}
+
+.expedition-manifest-card h3 {
+    margin: 0 0 0.35rem;
+    color: var(--text-light);
+}
+
+.expedition-manifest-card p {
+    margin: 0.35rem 0;
+    line-height: 1.5;
+}
+
+.expedition-manifest-card.is-today {
+    background: rgba(116, 66, 38, 0.18);
+    border-color: rgba(212, 154, 109, 0.48);
+}
+
+.expedition-manifest-card.risk-extreme,
+.expedition-manifest-card.risk-lethal,
+.expedition-manifest-card.risk-coercion {
+    border-left-color: rgba(168, 93, 85, 0.9);
+}
+
+.expedition-manifest-card.risk-high {
+    border-left-color: rgba(212, 154, 109, 0.8);
+}
+
+.expedition-manifest-card.risk-medium {
+    border-left-color: rgba(141, 164, 111, 0.75);
+}
+
+.expedition-manifest-card.risk-low {
+    border-left-color: rgba(129, 151, 126, 0.58);
+}
+
+.expedition-manifest-condition {
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+.expedition-manifest-meta {
+    font-size: 0.92em;
+}
+
+.expedition-relic-list {
+    display: grid;
+    gap: 0.8rem;
+}
+
+.expedition-relic-card {
+    padding: 0.85rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.expedition-relic-card h3 {
+    margin: 0 0 0.35rem;
+}
+
+.expedition-relic-card p {
+    line-height: 1.5;
+}
+
+.expedition-yard-panel .central-action.is-dangerous {
+    border-color: rgba(168, 93, 85, 0.78);
+    background: rgba(79, 35, 30, 0.42);
+}
+
+.expedition-departure-introduction {
+    margin: 0 0 1rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+}
+
+.expedition-departure-list {
+    display: grid;
+    gap: 0.65rem;
+}
+
+.expedition-departure-modal .expedition-manifest-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1rem;
+    margin: 0;
+}
+
+.expedition-departure-copy {
+    min-width: 0;
+}
+
+.expedition-departure-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.expedition-departure-actions button {
+    min-width: 13rem;
+}
+
+.expedition-departure-actions button:disabled {
+    cursor: not-allowed;
+    opacity: 0.48;
+}
+
+@media (max-width: 720px) {
+    .expedition-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .expedition-departure-modal .expedition-manifest-card {
+        grid-template-columns: 1fr;
+    }
+
+    .expedition-departure-actions,
+    .expedition-departure-actions button {
+        width: 100%;
+    }
+}
+
+.expedition-manifest-details,
+.expedition-manifest-skills,
+.expedition-enrolled-note {
+    margin-top: 0.35rem;
+    line-height: 1.45;
+}
+
+.expedition-manifest-skills,
+.expedition-enrolled-note {
+    color: var(--text-muted);
+    font-size: 0.92em;
+}
+
+.expedition-enrolled-note {
+    font-style: italic;
+}
+
+.expedition-report-list,
+.expedition-choice-list {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.expedition-report-card {
+    padding: 0.85rem;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(202, 176, 150, 0.18);
+}
+
+.expedition-report-card h3 {
+    margin: 0 0 0.35rem;
+}
+
+.expedition-report-card p {
+    margin: 0.3rem 0;
+    line-height: 1.5;
+}
+
+.expedition-run-intro,
+.expedition-run-narrative {
+    line-height: 1.6;
+}
+
+.expedition-run-narrative {
+    margin: 0.85rem 0;
+    padding: 0.75rem 0.85rem;
+    background: rgba(255, 255, 255, 0.025);
+    border-left: 3px solid rgba(202, 176, 150, 0.32);
+}
+
+.expedition-choice {
+    width: 100%;
+    text-align: left;
+}
+
+.expedition-return-button {
+    width: 100%;
+    margin-top: 1rem;
+}

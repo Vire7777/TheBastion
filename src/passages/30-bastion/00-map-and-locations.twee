@@ -1,0 +1,54 @@
+:: BastionFirstEntry
+<<bastionmap>>
+
+:: BastionEntranceDistrict [nobr]
+<<run setup.EntranceBarracks.prepareVisit()>>
+<<set _barracksDescription = setup.EntranceBarracks.currentDescription()>>
+<section class="district-shell bastion-location-screen entrance-barracks-screen">
+    <h1><<i18n "bastion.map.location.1">></h1>
+    <div class="district-intro story-text-block entrance-barracks-introduction">
+        <<textlines _barracksDescription>>
+    </div>
+    <<entrancebarrackspanel>>
+</section>
+    <<assemblysabotage 1 "BastionEntranceDistrict">>
+
+:: BarracksTrainingRoom [nobr]
+<<run setup.EntranceBarracks.prepareVisit()>>
+<<run setup.FightClub && setup.FightClub.onTrainingRoomVisit()>>
+<section class="district-shell bastion-location-screen entrance-barracks-screen barracks-training-screen">
+    <h1><<i18n "barracks.training.title">></h1>
+    <div class="district-intro story-text-block">
+        <div><<i18n "barracks.training.intro.1">></div>
+        <div><<i18n "barracks.training.intro.2">></div>
+    </div>
+    <<barrackstraining>>
+    <div class="passage-actions"><<i18nlink "barracks.training.return" "BastionEntranceDistrict">></div>
+</section>
+
+:: BastionExpeditionYard [nobr]
+<<run setup.ExpeditionYard.prepareVisit()>>
+<<set _expeditionDescription = setup.ExpeditionYard.currentDescription()>>
+<section class="district-shell bastion-location-screen expedition-yard-screen">
+    <h1><<i18n "bastion.map.location.2">></h1>
+    <div class="district-intro story-text-block expedition-yard-introduction">
+        <<textlines _expeditionDescription>>
+    </div>
+    <<expeditionyardpanel>>
+    <<assemblysabotage 2 "BastionExpeditionYard">>
+</section>
+:: BastionWarehouses [nobr]
+<<run setup.Warehouses.prepareVisit()>>
+<<run setup.World.arrive(7)>>
+<section class="district-shell bastion-location-screen warehouses-screen">
+    <h1><<i18n "bastion.map.location.7">></h1>
+    <<set _warehouseDescription = setup.Warehouses.currentDescription()>>
+    <div class="district-intro story-text-block warehouses-introduction">
+        <div><<print _warehouseDescription[0]>></div>
+        <div><<print _warehouseDescription[1]>></div>
+    </div>
+    <<warehousespanel>>
+    <<assemblysabotage 7 "BastionWarehouses">>
+</section>
+
+

@@ -1,0 +1,189 @@
+{
+  "version": "0.3.35",
+  "careers": {
+    "marchand": {
+      "item": "magnifyingLens",
+      "skills": {
+        "appraisal": 1,
+        "commerce": 1
+      }
+    },
+    "coursier": {
+      "item": "courierRouteMap",
+      "skills": {
+        "navigation": 2
+      }
+    },
+    "forgeron": {
+      "item": "smithingHammer",
+      "skills": {
+        "metalworking": 2
+      }
+    },
+    "reparateur": {
+      "item": "toolRoll",
+      "skills": {
+        "mechanics": 1,
+        "crafting": 1
+      }
+    },
+    "eleveur-insectes": {
+      "item": "insectTongs",
+      "skills": {
+        "trapping": 2
+      }
+    },
+    "presse-myc": {
+      "item": "measuringSpoon",
+      "skills": {
+        "mycology": 2
+      }
+    },
+    "coupe-ronde": {
+      "item": "hookedKnife",
+      "skills": {
+        "trapping": 1,
+        "agility": 1
+      }
+    },
+    "cuisinier": {
+      "item": "skinningKnife",
+      "skills": {
+        "cooking": 1,
+        "preservation": 1
+      }
+    },
+    "reserve-restaurant": {
+      "item": "waxedPouch",
+      "skills": {
+        "preservation": 2
+      }
+    },
+    "manutentionnaire": {
+      "item": "ropeCoil",
+      "skills": {
+        "strength": 1,
+        "endurance": 1
+      }
+    },
+    "magasinier": {
+      "item": "notebook",
+      "skills": {
+        "observation": 1,
+        "reasoning": 1
+      }
+    },
+    "soignant": {
+      "item": "carePouch",
+      "skills": {
+        "medicine": 1,
+        "empathy": 1
+      }
+    },
+    "pharmacien": {
+      "item": "medicineVials",
+      "skills": {
+        "pharmacology": 2
+      }
+    },
+    "garde": {
+      "item": "shortClub",
+      "skills": {
+        "combat": 2
+      }
+    },
+    "inspecteur": {
+      "item": "notebook",
+      "skills": {
+        "observation": 1,
+        "reasoning": 1
+      }
+    },
+    "artiste": {
+      "item": "sketchbook",
+      "skills": {
+        "crafting": 1,
+        "appraisal": 1
+      }
+    },
+    "marchand-independant": {
+      "item": "magnifyingLens",
+      "skills": {
+        "appraisal": 1,
+        "commerce": 1
+      }
+    },
+    "expeditionnaire": {
+      "item": "fireStriker",
+      "skills": {
+        "survival": 1,
+        "fireHandling": 1
+      }
+    },
+    "mafieux-livraison": {
+      "item": "ropeCoil",
+      "skills": {
+        "strength": 1,
+        "endurance": 1
+      }
+    },
+    "mafieux-recouvrement": {
+      "item": "debtLedger",
+      "skills": {
+        "streetwise": 1,
+        "intimidation": 1
+      }
+    },
+    "mafieux-protection": {
+      "item": "foldingKnife",
+      "skills": {
+        "combat": 1,
+        "survival": 1
+      }
+    },
+    "mafieux-escort": {
+      "item": "escortBadge",
+      "skills": {
+        "willpower": 1,
+        "composure": 1
+      }
+    },
+    "mafieux-eau": {
+      "item": "medicineVials",
+      "skills": {
+        "pharmacology": 2
+      }
+    },
+    "conseiller": {
+      "item": "speechNotes",
+      "skills": {
+        "oratory": 1,
+        "persuasion": 1
+      }
+    },
+    "jeux-pegre": {
+      "item": "markedDice",
+      "skills": {
+        "commerce": 1,
+        "streetwise": 1
+      }
+    },
+    "fosse-insectes": {
+      "item": "insectTongs",
+      "skills": {
+        "trapping": 2
+      }
+    }
+  },
+  "activities": {
+    "underworldBurglary": {
+      "item": "pryBar",
+      "skills": {
+        "stealth": 1,
+        "agility": 1
+      }
+    }
+  },
+  "rule": "One active tool at a time; skill bonuses sum to exactly +2, temporary, no XP.",
+  "balance_note": "Six redundant ordinary active tools retired. 26 ordinary active tools cover all 32 character skills, with 1 or 2 ordinary tools per skill. Old World relics (including the equippable compass) are entirely excluded from this quota and their mechanics are unchanged."
+}

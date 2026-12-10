@@ -1,0 +1,19 @@
+{
+  "protocol":"SOUPIR_BENCHMARK_STANDARD_V4_2026-11-10",
+  "previous":"SOUPIR_BENCHMARK_STANDARD_V3_2026-11-10",
+  "personalities":["habitue","a-lecoute","explorateur-fidele"],
+  "careerCount":26,
+  "combinationsPerWorld":78,
+  "worlds":["A","B","C","D","E"],
+  "horizons":[30,100,300],
+  "rules":{
+    "independentAxes":"profession x socially active personality",
+    "build":"every profession has legal age, prior occupation, background, skill point allocation and relevant trait choices",
+    "noCheating":"no free skill levels, salary, promotion, council seat, gang rank, client, target position or event",
+    "housing":"professional recruitment requires completed infirmary assessment, not residential housing",
+    "guard":"completed shift returns true; interrupted or unavailable shift returns false",
+    "social":"only events actually displayed in conversations count",
+    "observation":"synthetic clock, not a complete survival playthrough",
+    "historical":"V1/V2/V3 pinned contracts preserved byte for byte"
+  }
+}

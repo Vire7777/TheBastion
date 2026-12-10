@@ -1,0 +1,579 @@
+@@ patched_window|opening|TEXT|
+== fr
+Une toile claque contre la fenêtre du dortoir, dans la salle commune. À chaque rafale, une pluie froide traverse la fente et tombe sur les paillasses.
+
+{a} traîne un matelas vers le seul mur resté sec.
+
+« Pas celui-là ! » lance quelqu'un du fond de la pièce. « Cette place, c'est pour ceux qui entretiennent la salle. »
+
+« Je sais ! » répond {a}. « Mais je vais pas laisser les autres dormir dans l'eau ! »
+
+Deux personnes se mettent à pousser leurs paillasses. Une troisième protège déjà ses affaires sous une couverture.
+
+« On a nettoyé ici toute la semaine », rappelle une voix. « Si on nous enlève même les places sèches... »
+
+{a} s'arrête, une bassine à la main.
+
+« Je comprends les deux. Je sais juste pas comment faire tenir tout ce monde dans ce coin. »
+
+Une nouvelle rafale fait déborder la bassine.
+
+{a} vous regarde.
+
+« On peut se disputer les places toute la nuit, ou essayer de réparer cette fichue fenêtre. Tu ferais quoi ? »
+== en
+A sheet of cloth slaps against the dormitory window in the common hall. Each gust sends cold rain through the gap and onto the sleeping mats.
+
+{a} drags a mattress towards the only dry wall.
+
+“Not that one!” someone calls from the back. “That space is for the people who clean this hall.”
+
+“I know!” {a} calls back. “But I'm not leaving the others to sleep in water!”
+
+Two people start moving their mats. A third is already wrapping belongings in a blanket.
+
+“We've cleaned this place all week,” another voice says. “If we can't even keep the dry spots...”
+
+{a} stops, holding a basin.
+
+“I see both sides. I just don't know how to fit everyone into that corner.”
+
+Another gust fills the basin until it spills over.
+
+{a} looks at you.
+
+“We can fight over sleeping places all night, or try fixing that damned window. What would you do?”
+== es
+Una tela golpea la ventana del dormitorio de la sala común. Cada ráfaga deja entrar lluvia fría que cae sobre las esterillas.
+
+{a} arrastra un colchón hacia la única pared seca.
+
+«¡Ese no!» grita alguien desde el fondo. «¡Ese sitio es para quienes limpian la sala!»
+
+«¡Ya lo sé!» responde {a}. «¡Pero tampoco voy a dejar a los demás durmiendo sobre el agua!»
+
+Dos personas empiezan a mover sus esterillas. Una tercera ya protege sus cosas con una manta.
+
+«Llevamos toda la semana limpiando», recuerda otra voz. «Si encima nos quitan los sitios secos...»
+
+{a} se detiene con una palangana en la mano.
+
+«Entiendo a unos y a otros. Lo que no sé es cómo meter a todo el mundo en ese rincón».
+
+Otra ráfaga hace rebosar la palangana.
+
+{a} te mira.
+
+«Podemos pasarnos la noche peleando por los sitios, o intentar arreglar esta maldita ventana. ¿Tú qué harías?»
+== hu
+A közös terem hálórészében egy ponyva csapkod az ablakon. Minden széllökéssel hideg eső jut be a résen, egyenesen a fekvőhelyekre.
+
+{a} egy matracot húz az egyetlen száraz fal felé.
+
+„Azt ne!” – kiált valaki hátulról. „Az a hely azoké, akik takarítják a termet!”
+
+„Tudom!” – feleli {a}. „De a többieket sem hagyhatom vízben aludni!”
+
+Ketten arrébb tolják a fekhelyüket. Egy harmadik már takaróba csomagolja a holmiját.
+
+„Egész héten mi takarítottunk” – szól egy hang. „Ha még a száraz helyeket is elveszik...”
+
+{a} megáll, kezében egy lavórral.
+
+„Mindkét oldalt értem. Csak azt nem tudom, hogy fér el mindenki abban a sarokban.”
+
+Újabb széllökés nyomán a lavór túlcsordul.
+
+{a} rád néz.
+
+„Veszekedhetünk egész éjjel a helyeken, vagy megpróbálhatjuk kijavítani azt az átkozott ablakot. Te mit tennél?”
+@@ patched_window|opening|RESULT|share
+== fr
+« On pourrait alterner les places sèches. Au moins le temps de réparer. »
+
+Une personne proteste aussitôt : « Donc demain, je dors dans la flaque ? »
+
+{a} lève la bassine.
+
+« Personne dormira dans une flaque si on trouve de quoi boucher cette fenêtre. En attendant, on tourne. Une nuit chacun. »
+
+Les protestations continuent, mais les paillasses commencent à changer de place.
+== en
+“We could take turns in the dry spots. At least until the window's fixed.”
+
+Someone objects at once. “So tomorrow I sleep in the puddle?”
+
+{a} lifts the basin.
+
+“Nobody's sleeping in a puddle if we find something to seal that window. Till then, we rotate. One night each.”
+
+The grumbling continues, but the sleeping mats start moving.
+== es
+«Podríamos turnarnos los sitios secos. Al menos hasta arreglar la ventana».
+
+Alguien protesta enseguida: «¿O sea que mañana duermo en el charco?»
+
+{a} levanta la palangana.
+
+«Nadie dormirá en un charco si encontramos con qué tapar la ventana. Mientras tanto, nos turnamos. Una noche cada uno».
+
+Siguen las quejas, pero las esterillas empiezan a cambiar de sitio.
+== hu
+„Felváltva használhatnák a száraz helyeket. Legalább amíg megjavítjuk az ablakot.”
+
+Valaki azonnal tiltakozik: „Vagyis holnap én alszom a tócsában?”
+
+{a} felemeli a lavórt.
+
+„Senki sem alszik tócsában, ha találunk valamit az ablakra. Addig váltjuk egymást. Mindenkinek jut egy éjszaka.”
+
+A morgolódás folytatódik, de a fekhelyek lassan helyet cserélnek.
+@@ patched_window|opening|RESULT|earned
+== fr
+« Ceux qui nettoient ont aussi besoin de dormir. Gardons leurs places et trouvons de quoi réparer. »
+
+{a} acquiesce, mais une personne près de la fenêtre croise les bras.
+
+« Facile à dire. Moi, je dors où ? »
+
+« Pas sous la fuite, j'espère », répond {a}. « Laisse-moi au moins trouver une plaque. »
+
+{a} écarte les mains pour vous montrer la largeur du trou. La place au sec reste réservée, pour le moment.
+== en
+“The cleaners need sleep too. Keep their places and let's find something to fix the window.”
+
+{a} nods, but someone near the window folds their arms.
+
+“Easy for you to say. Where do I sleep?”
+
+“Not under the leak, I hope,” {a} says. “Let me at least find a patch.”
+
+{a} spreads both hands to show you how wide the hole is. The dry spots stay reserved, for now.
+== es
+«Quienes limpian también tienen que dormir. Dejémosles sus sitios y busquemos cómo arreglarlo».
+
+{a} asiente, pero alguien junto a la ventana se cruza de brazos.
+
+«Muy fácil decirlo. ¿Yo dónde duermo?»
+
+«Espero que no debajo de la gotera», responde {a}. «Déjame al menos buscar una placa».
+
+{a} separa las manos para enseñarte el ancho del agujero. Los sitios secos siguen reservados, de momento.
+== hu
+„A takarítóknak is aludniuk kell. Maradjon meg a helyük, mi pedig keressünk valamit az ablakhoz.”
+
+{a} bólint, de az ablak mellett valaki karba fonja a kezét.
+
+„Könnyű ezt mondani. Én hol alszom?”
+
+„Remélem, nem a beázás alatt” – feleli {a}. „Hadd szerezzek legalább egy lemezt.”
+
+{a} széttárja a karját, hogy megmutassa a lyuk szélességét. A száraz helyek egyelőre a takarítóké maradnak.
+@@ patched_window|opening|RESULT|leave
+== fr
+« Je ne vais pas décider qui dort où. »
+
+{a} repose la paillasse.
+
+« Bon. Tant pis. »
+
+Une personne apporte une bassine supplémentaire. Une autre pousse ses chaussures sous le lit pour les garder au sec.
+
+La toile claque encore. Cette nuit, chacun trouvera une place comme il pourra.
+== en
+“I'm not going to decide who sleeps where.”
+
+{a} puts the mat back down.
+
+“All right. Never mind.”
+
+Someone brings another basin. Someone else pushes their shoes under a bed to keep them dry.
+
+The cloth keeps flapping. Tonight, everyone will find a place as best they can.
+== es
+«No voy a decidir quién duerme dónde».
+
+{a} vuelve a dejar la esterilla.
+
+«Vale. Qué remedio».
+
+Alguien trae otra palangana. Otra persona mete los zapatos debajo de una cama para que no se mojen.
+
+La tela sigue golpeando. Esta noche cada cual buscará sitio como pueda.
+== hu
+„Nem én fogom eldönteni, ki hol alszik.”
+
+{a} visszateszi a fekhelyet.
+
+„Jó. Akkor mindegy.”
+
+Valaki újabb lavórt hoz. Más a cipőjét tolja az ágy alá, hogy száraz maradjon.
+
+A ponyva tovább csapkod. Ma éjjel mindenki ott keres helyet, ahol tud.
+@@ patched_window|repair|TEXT|
+== fr
+Aux Ateliers, {b} lime le bord d'une plaque de métal. Des copeaux tombent sur les bottes.
+
+« Une fenêtre ? Combien de large ? »
+
+Vous montrez la taille du trou avec les mains.
+
+« Ah oui. Pas un petit courant d'air, alors. »
+
+{b} pose la lime, fouille dans les chutes et en sort une plaque bosselée.
+
+« Ça, je peux le fixer vite. Ça arrêtera la pluie. Par contre, ça condamne la seule fenêtre qui s'ouvre sur ce mur. »
+
+« Et si on veut encore pouvoir l'ouvrir ? »
+
+{b} sort deux charnières d'une boîte.
+
+« Là, c'est du vrai travail. Six jetons pour un cadre qui ferme correctement. Sinon, j'ai des chutes et des outils. Si tu sais bricoler, je peux te montrer. »
+
+La lime attend sur l'établi. {b} aussi.
+== en
+At the Workshops, {b} is filing the edge of a metal sheet. Shavings fall onto a pair of boots.
+
+“A window? How wide?”
+
+You show the size of the hole with your hands.
+
+“Oh, right. More than a little draught, then.”
+
+{b} puts down the file, rummages through the scrap and pulls out a dented plate.
+
+“I can fit this quickly. It'll keep the rain out. But it'll seal up the only window on that wall that still opens.”
+
+“And if we want it to open?”
+
+{b} takes two hinges out of a box.
+
+“That's proper work. Six tokens for a frame that'll shut properly. Or I've got scraps and tools. If you can make things, I'll show you.”
+
+The file waits on the bench. So does {b}.
+== es
+En los Talleres, {b} lima el borde de una chapa. Las virutas caen sobre las botas.
+
+«¿Una ventana? ¿De qué ancho?»
+
+Le enseñas el tamaño del agujero con las manos.
+
+«Ah, ya veo. No es una corrientita de aire».
+
+{b} deja la lima, rebusca entre los restos y saca una placa abollada.
+
+«Esto lo puedo colocar rápido. Parará la lluvia. Pero también tapará la única ventana de esa pared que todavía se abre».
+
+«¿Y si queremos que se abra?»
+
+{b} saca dos bisagras de una caja.
+
+«Eso ya es un trabajo en condiciones. Seis fichas por un marco que cierre bien. O puedo dejarte restos y herramientas. Si sabes hacer chapuzas, te enseño».
+
+La lima espera en el banco. {b} también.
+== hu
+A Műhelyekben {b} egy fémlemez szélét reszeli. A forgács a csizmákra hullik.
+
+„Egy ablak? Milyen széles?”
+
+A kezeddel mutatod a lyuk méretét.
+
+„Ó, értem. Akkor nem csak egy kis huzat.”
+
+{b} leteszi a reszelőt, a hulladékok között keresgél, és előhúz egy horpadt lemezt.
+
+„Ezt gyorsan fel tudom tenni. Nem jut be az eső. De ezzel elzárjuk az egyetlen ablakot azon a falon, amelyet még ki lehet nyitni.”
+
+„És ha nyithatónak kell maradnia?”
+
+{b} két zsanért vesz elő egy dobozból.
+
+„Az már rendes munka. Hat zseton egy jól záródó keretért. Vagy itt vannak a maradékok meg a szerszámok. Ha értesz a barkácsoláshoz, megmutatom.”
+
+A reszelő az asztalon vár. {b} is.
+@@ patched_window|repair|RESULT|pay
+== fr
+Vous comptez six jetons sur l'établi. {b} en pousse deux de côté pour placer les charnières à leur place.
+
+« C'est rare que quelqu'un paie d'avance pour un dortoir. »
+
+« C'est rare qu'un dortoir ait les moyens. »
+
+{b} sourit et note la commande à la craie.
+
+« Je vais faire en sorte que ça tienne. »
+== en
+You count six tokens onto the bench. {b} pushes two aside to set the hinges in place.
+
+“Not often someone pays up front for a dormitory.”
+
+“Not often a dormitory has the money.”
+
+{b} smiles and chalks the order onto a board.
+
+“I'll make sure it holds.”
+== es
+Cuentas seis fichas sobre el banco. {b} aparta dos para poner las bisagras en su sitio.
+
+«No es habitual que alguien pague por adelantado para un dormitorio».
+
+«Tampoco es habitual que un dormitorio tenga dinero».
+
+{b} sonríe y anota el encargo con tiza.
+
+«Me aseguraré de que aguante».
+== hu
+Hat zsetont számolsz az asztalra. {b} kettőt félretol, hogy odaférjenek a zsanérok.
+
+„Ritkán fizet valaki előre egy hálóteremért.”
+
+„Ritkán van egy hálóteremnek pénze rá.”
+
+{b} elmosolyodik, és krétával felírja a megrendelést.
+
+„Megcsinálom rendesen.”
+@@ patched_window|repair|RESULT|plate
+== fr
+« On prendra la plaque. On ouvrira la porte pour aérer. »
+
+{b} mesure la tôle avec les doigts, puis marque deux traits au charbon.
+
+« Ça coupera l'eau, oui. Mais dis-leur bien pour l'air. Si la salle est pleine et que personne n'ouvre... »
+
+{b} ne termine pas sa phrase. La plaque est mise de côté pour le dortoir.
+== en
+“We'll take the plate. They can open the door for air.”
+
+{b} measures the sheet with fingers, then makes two charcoal marks.
+
+“It'll keep the water out, yes. But tell them about the air. If the room's full and nobody opens anything...”
+
+{b} doesn't finish. The plate is set aside for the dormitory.
+== es
+«Nos quedamos con la chapa. Abriremos la puerta para ventilar».
+
+{b} mide la placa con los dedos y hace dos marcas con carbón.
+
+«Quitará el agua, sí. Pero diles lo del aire. Si la sala está llena y nadie abre nada...»
+
+{b} no termina la frase. La chapa queda apartada para el dormitorio.
+== hu
+„A lemezt visszük. Szellőztetéshez majd kinyitják az ajtót.”
+
+{b} ujjaival megméri a lemezt, aztán két széncsíkot húz rá.
+
+„A vizet megállítja, igen. De szólj nekik a levegőről. Ha tele van a terem, és senki sem nyit ki semmit...”
+
+{b} nem fejezi be. A lemezt félreteszi a hálóteremnek.
+@@ patched_window|repair|RESULT|craft
+== fr
+Vous essayez d'assembler un cadre avec les chutes. Au premier essai, il reste coincé à moitié ouvert.
+
+« Attends, tiens ce côté. Non, l'autre ! »
+
+{b} vous montre comment placer la cale. Au troisième essai, le battant ferme sans vous pincer les doigts.
+
+« C'est pas beau », reconnaît {b}.
+
+« Mais ça s'ouvre. »
+
+« Et ça se ferme. Franchement, pour aujourd'hui, c'est déjà du luxe. »
+== en
+You try to make a frame out of scraps. On the first attempt, it gets stuck halfway open.
+
+“Wait, hold this side. No, the other one!”
+
+{b} shows you where to put a wedge. On the third try, the frame closes without trapping your fingers.
+
+“Not pretty,” {b} admits.
+
+“But it opens.”
+
+“And shuts. Frankly, today that's luxury.”
+== es
+Intentas montar un marco con restos. A la primera, se atasca a medio abrir.
+
+«Espera, sujeta este lado. ¡No, el otro!»
+
+{b} te enseña dónde poner la cuña. Al tercer intento, el marco se cierra sin pillarte los dedos.
+
+«Bonito no es», reconoce {b}.
+
+«Pero se abre».
+
+«Y se cierra. Francamente, hoy eso ya es un lujo».
+== hu
+Maradékokból próbálsz keretet összerakni. Elsőre félig nyitva beszorul.
+
+„Várj, ezt az oldalt tartsd! Nem, a másikat!”
+
+{b} megmutatja, hova kell az ék. Harmadik próbálkozásra már úgy csukódik, hogy nem csípi be az ujjadat.
+
+„Szépnek nem szép” – ismeri el {b}.
+
+„De nyílik.”
+
+„És csukódik. Ma már ez is luxus.”
+@@ patched_window|room|TEXT|
+== fr
+Quand vous revenez, l'eau ne coule plus par la fenêtre. Quelqu'un a même pris le temps de vider les bassines.
+
+{a} vous fait signe d'approcher.
+
+« Regarde. On peut enfin poser une paillasse là sans avoir besoin d'un bateau. »
+
+Près du mur sec, deux personnes se disputent déjà.
+
+« J'étais là avant ! »
+
+« Oui, quand il pleuvait ! Tu voulais pas de cette place hier ! »
+
+{a} ferme les yeux une seconde.
+
+« Tu sais quoi ? Je crois qu'on vient de remplacer un problème par un autre. »
+
+L'ambiance a changé. La pièce sent encore l'humidité, mais les couvertures ne trempent plus.
+== en
+When you return, water no longer comes through the window. Someone has even emptied the basins.
+
+{a} waves you over.
+
+“Look. You can finally put a mat there without needing a boat.”
+
+Near the dry wall, two people are already arguing.
+
+“I was here first!”
+
+“Yeah, when it was raining! You didn't want this spot yesterday!”
+
+{a} closes their eyes for a second.
+
+“You know what? I think we've traded one problem for another.”
+
+The tone isn't quite the same now. The room still smells damp, but the blankets are no longer soaked.
+== es
+Cuando vuelves, el agua ya no entra por la ventana. Alguien incluso ha vaciado las palanganas.
+
+{a} te hace señas.
+
+«Mira. Por fin puedes poner ahí una esterilla sin necesitar una barca».
+
+Junto a la pared seca ya están discutiendo dos personas.
+
+«¡Yo estaba antes!»
+
+«¡Sí, cuando llovía! ¡Ayer ni querías ese sitio!»
+
+{a} cierra los ojos un segundo.
+
+«¿Sabes qué? Creo que hemos cambiado un problema por otro».
+
+El tono ya no es el mismo. La habitación sigue oliendo a humedad, pero las mantas ya no están empapadas.
+== hu
+Mire visszaérsz, az ablakon már nem folyik be a víz. Valaki a lavórokat is kiürítette.
+
+{a} int, hogy gyere közelebb.
+
+„Nézd. Ide végre le lehet tenni egy fekhelyet csónak nélkül is.”
+
+A száraz fal mellett már ketten vitatkoznak.
+
+„Én voltam itt előbb!”
+
+„Igen, amikor esett! Tegnap még nem kellett ez a hely!”
+
+{a} egy pillanatra lehunyja a szemét.
+
+„Tudod mit? Azt hiszem, az egyik gondot lecseréltük egy másikra.”
+
+A hangulat azért már más. A szoba még mindig nyirkos szagú, de a takarók legalább nem áznak.
+@@ patched_window|room|RESULT|laugh
+== fr
+« C'est quand même une meilleure dispute que de savoir qui dormira dans une flaque. »
+
+{a} éclate de rire.
+
+« Parle moins fort ! Ils vont te demander de tirer au sort les matelas ! »
+
+Quelqu'un appelle depuis le fond : « On t'entend, tu sais ! »
+
+Le rire gagne quelques paillasses. La querelle continue, mais les bassines peuvent enfin être rangées.
+== en
+“At least it's a better argument than who gets to sleep in a puddle.”
+
+{a} bursts out laughing.
+
+“Keep your voice down! They'll ask you to draw lots for the mattresses!”
+
+Someone calls from the back: “We can hear you, you know!”
+
+A few more mats join in the laughter. The quarrel goes on, but at least the basins can be put away.
+== es
+«Por lo menos es mejor discutir por un sitio que por quién duerme en un charco».
+
+{a} suelta una carcajada.
+
+«¡Habla más bajo! ¡Te van a pedir que sortees los colchones!»
+
+Alguien grita desde el fondo: «¡Que te oímos, eh!»
+
+La risa se contagia a otras esterillas. La pelea sigue, pero al menos ya se pueden guardar las palanganas.
+== hu
+„Még mindig jobb vita ez, mint hogy ki alszik majd a tócsában.”
+
+{a} hangosan felnevet.
+
+„Halkabban! Még téged kérnek meg, hogy sorsold ki a matracokat!”
+
+Hátulról valaki odakiált: „Halljuk ám!”
+
+Néhány fekhely körül mások is nevetnek. A vita folytatódik, de a lavórokat végre el lehet pakolni.
+@@ patched_window|room|RESULT|claim
+== fr
+« Sans mon aide, vous dormiriez encore sous la fuite. Je pourrais peut-être décider qui s'installe ici. »
+
+{a} cesse de sourire.
+
+« Attends. Tu nous as aidés, et je t'ai remercié. Mais cette salle n'est pas à vendre. »
+
+{a} se place entre vous et les paillasses.
+
+« On va se débrouiller entre nous pour les places. »
+
+Le remerciement n'est pas retiré. La limite, elle, est claire.
+== en
+“Without my help you'd still be sleeping under the leak. Maybe I should decide who gets this spot.”
+
+{a} stops smiling.
+
+“Hang on. You helped us, and I thanked you. But this hall isn't for sale.”
+
+{a} steps between you and the sleeping mats.
+
+“We'll work out the sleeping places ourselves.”
+
+The thanks hasn't been taken back. The boundary is clear.
+== es
+«Sin mi ayuda seguiríais durmiendo bajo la gotera. Quizá debería decidir yo quién se queda aquí».
+
+{a} deja de sonreír.
+
+«Un momento. Nos has ayudado y te he dado las gracias. Pero esta sala no está en venta».
+
+{a} se coloca entre tú y las esterillas.
+
+«Los sitios los decidiremos nosotros».
+
+No retira su agradecimiento. Pero el límite ha quedado claro.
+== hu
+„A segítségem nélkül még mindig a beázás alatt aludnátok. Talán én dönthetném el, ki kerül ide.”
+
+{a} arcáról eltűnik a mosoly.
+
+„Várj csak. Segítettél, és megköszöntem. De ez a terem nem eladó.”
+
+{a} közéd és a fekhelyek közé áll.
+
+„A helyeket majd mi elrendezzük egymás között.”
+
+A köszönet nem vész el. A határ viszont világos.

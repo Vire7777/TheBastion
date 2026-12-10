@@ -1,0 +1,243 @@
+{
+  "sequence": 4,
+  "id": "arc_locker47_owner",
+  "status": "rewritten",
+  "reviewed_keys": [
+    {
+      "key": "arc.locker47.owner.lead",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.owner.result.name_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.owner.result.name_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.owner.result.lie_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.owner.result.lie_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.owner.result.paid",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.owner.result.threaten_success",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    },
+    {
+      "key": "arc.locker47.owner.result.threaten_failure",
+      "files": [
+        "javascript/40-world/38-story-event-arcs.js"
+      ]
+    }
+  ],
+  "changed_keys": 7,
+  "localized_changes": 28,
+  "notes": "8 blocs narratifs relus ; introduction conservée, 7 résultats repris. Les dettes gardent explicitement les valeurs paid/owed, y compris lorsque l'une vaut zéro. Aucun genre imposé au joueur ou aux deux PNJ. Aucun changement du fil, des tests sociaux ou des effets.",
+  "entries": {
+    "arc.locker47.owner.result.name_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous donnez à {owner} le nom et assez de détails pour que votre récit tienne. Sa colère se détourne de vous, sans disparaître complètement. {thief} comprendra très vite qui l'a redirigée.",
+        "after": "« C'était {thief}. » Vous racontez l'outil, la serrure, le sac. À mesure que vous parlez, {owner} pose des questions plus précises. « Bon. Je vais vérifier. Mais toi, t'étais là. » Vous pouvez passer."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You give {owner} the name and enough details to make the account hold together. Their anger turns away from you, though not completely. {thief} will understand very quickly who redirected it.",
+        "after": "\"It was {thief}.\" You describe the tool, the lock, the bag. As you speak, {owner}'s questions get more specific. \"Right. I'll check. But you were there.\" You can go."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Das a {owner} el nombre y suficientes detalles para que tu relato se sostenga. Su rabia se aparta de ti, aunque no del todo. {thief} comprenderá muy pronto quién la redirigió.",
+        "after": "«Fue {thief}.» Describes la herramienta, la cerradura, el saco. Mientras hablas, las preguntas de {owner} se vuelven más concretas. «Bueno. Lo comprobaré. Pero tú estabas allí.» Ya puedes pasar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Megadod {owner} számára a nevet és elég részletet ahhoz, hogy a történet összeálljon. A haragja elfordul rólad, bár nem teljesen. {thief} hamar megérti majd, ki irányította rá.",
+        "after": "„Ő volt az: {thief}.” Elmondod, milyen volt a szerszám, a zár, a zsák. Ahogy beszélsz, {owner} egyre pontosabb részletekre kérdez rá. „Jó. Utánajárok. De te is ott voltál.” Elmehetsz."
+      }
+    },
+    "arc.locker47.owner.result.name_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "« Donc c'est {thief}, et toi tu passais juste par là ? » {owner} n'attend pas votre réponse et vous regarde désormais comme un second suspect.",
+        "after": "« Donc c'est {thief}, et toi tu passais juste par là ? » Vous essayez de reprendre votre récit. « Non, ça, tu l'as déjà dit. » Avec {owner}, vous n'avancez plus : chaque détail vous ramène à votre présence devant le casier."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "\"So it was {thief}, and you just happened to be passing?\" {owner} doesn't wait for your answer, and is now looking at you like a second suspect.",
+        "after": "\"So it was {thief}, and you just happened to be passing?\" You try to explain again. \"No, you've said that already.\" You get nowhere with {owner}: every detail brings you back to being there in front of the locker."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "«Entonces fue {thief}, y tú pasabas por allí, ¿no?» {owner} no espera tu respuesta y ahora te mira como a un segundo sospechoso.",
+        "after": "«Entonces fue {thief}, y tú pasabas por allí, ¿no?» Intentas explicarlo otra vez. «No, eso ya lo has dicho.» Con {owner} no avanzas: cada detalle vuelve a situarte delante de la taquilla."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "„Szóval {thief} volt, te meg csak arra jártál?” {owner} meg sem várja a válaszodat, és mostantól második gyanúsítottként néz rád.",
+        "after": "„Szóval {thief} volt, te meg csak arra jártál?” Újra megpróbálod elmagyarázni. „Nem, ezt már mondtad.” Hiába beszélsz, {owner} minden részletnél ugyanoda tér vissza: te is ott álltál a szekrény előtt."
+      }
+    },
+    "arc.locker47.owner.result.lie_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous gardez le mensonge petit et banal. {owner} insiste deux fois, ne trouve rien de solide à saisir et vous laisse finalement passer. Les outils manquants restent son problème ; votre part dans le vol reste la vôtre.",
+        "after": "Vous dites que vous n'avez rien vu, sans ajouter d'histoire autour. Deux fois, {owner} revient à la même question. Deux fois, vous donnez la même réponse. « Bon. Passe. » Vous repartez avant qu'une troisième question arrive."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You keep the lie small and boring. {owner} pushes twice, finds nothing solid to catch, and finally lets you pass. The missing tools remain their problem; your part in the theft remains yours.",
+        "after": "You say you saw nothing, without building a story around it. Twice, {owner} comes back to the same question. Twice, you give the same answer. \"Fine. Go.\" You leave before a third question comes."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Mantienes la mentira pequeña y aburrida. {owner} insiste dos veces, no encuentra nada firme a lo que agarrarse y finalmente te deja pasar. Las herramientas perdidas siguen siendo su problema; tu parte en el robo sigue siendo tuya.",
+        "after": "Dices que no viste nada, sin adornarlo con una historia. Dos veces, {owner} vuelve a la misma pregunta. Dos veces, das la misma respuesta. «Bueno. Pasa.» Te marchas antes de que llegue una tercera pregunta."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Kicsi és unalmas hazugságot mondasz. {owner} kétszer megpróbál sarokba szorítani, de semmi szilárdat nem talál, végül elenged. A hiányzó szerszámok az ő problémája maradnak; a lopásban való részed a tiéd.",
+        "after": "Azt mondod, nem láttál semmit. Nem költesz köré történetet. Kétszer is ugyanazt kérdezi {owner}, és kétszer ugyanazt válaszolod. „Jó. Menj.” Elmész, mielőtt harmadszor is megkérdezhetné."
+      }
+    },
+    "arc.locker47.owner.result.lie_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Le mensonge se brise sur un détail que vous auriez dû connaître. {owner} cesse de discuter et transforme l'accusation en dette. Vous perdez {paid} jeton(s) maintenant et en devez encore {owed}.",
+        "after": "« Tout à l'heure, tu disais le contraire. » Vous tentez de corriger, mais {owner} vous coupe. « Six jetons. On va pas y passer la journée. » Vous payez {paid} jeton(s) ; il vous reste {owed} à régler."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "The lie catches on a detail you should have known. {owner} stops arguing and turns the accusation into a debt. You lose {paid} token(s) now and still owe {owed}.",
+        "after": "\"A moment ago, you said the opposite.\" You try to correct yourself, but {owner} cuts you off. \"Six tokens. We're not spending all day on this.\" You pay {paid} token(s); {owed} remain owed."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "La mentira tropieza con un detalle que deberías conocer. {owner} deja de discutir y convierte la acusación en deuda. Pierdes {paid} ficha(s) ahora y todavía debes {owed}.",
+        "after": "«Hace un momento decías lo contrario.» Intentas corregirte, pero {owner} te corta. «Seis fichas. No vamos a pasarnos aquí el día.» Pagas {paid} ficha(s); quedan {owed} por pagar."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "A hazugság fennakad egy részleten, amit tudnod kellett volna. {owner} abbahagyja a vitát és adósságga változtatja a vádat. Most {paid} zsetont veszítesz, és még {owed} marad.",
+        "after": "„Az előbb még az ellenkezőjét mondtad.” Javítanád, de {owner} közbevág. „Hat zseton. Nem fogunk egész nap erről beszélni.” Fizetsz {paid} zsetont; még {owed} marad hátra."
+      }
+    },
+    "arc.locker47.owner.result.paid": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous payez ce que {owner} exige plutôt que de laisser le casier 47 vous suivre davantage. {paid} jeton(s) quittent votre main ; {owed} restent dus si vous ne pouviez pas couvrir les six.",
+        "after": "Vous acceptez de payer. Avec {owner}, vous faites le compte : {paid} jeton(s) versés, {owed} encore dus sur les six. « Pour les outils. Qu'on soit bien d'accord. » Vous pouvez enfin reprendre votre chemin."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You pay what {owner} demands rather than let locker 47 follow you any further. {paid} token(s) leave your hand; {owed} remain recorded if you could not cover the full six.",
+        "after": "You agree to pay. You and {owner} count it out: {paid} token(s) paid, {owed} still owed out of the six. \"For the tools. Let's be clear about that.\" At last, you can go on your way."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Pagas lo que exige {owner} para que la taquilla 47 deje de perseguirte. {paid} ficha(s) salen de tu mano; {owed} quedan pendientes si no podías cubrir las seis.",
+        "after": "Aceptas pagar. Haces cuentas con {owner}: {paid} ficha(s) entregadas y {owed} pendientes de las seis. «Por las herramientas. Que quede claro.» Por fin puedes seguir tu camino."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Kifizeted, amit {owner} követel, csak ne kövessen tovább a 47-es szekrény. {paid} zseton kikerül a kezedből; ha nem tudtad a teljes hat zsetont fizetni, {owed} marad adósságban.",
+        "after": "Beleegyezel a fizetésbe. Most már {owner} is a pénzzel foglalkozik: a hat zsetonból {paid} kifizetve, {owed} még hátravan. „A szerszámokért. Csak hogy világos legyen.” Végre továbbmehetsz."
+      }
+    },
+    "arc.locker47.owner.result.threaten_success": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Vous faites comprendre à {owner} que poursuivre l'accusation coûtera plus cher que les outils perdus. Un pas de côté. Rien n'est pardonné ; le casier 47 ne vaut simplement pas la peine de vous tester aujourd'hui.",
+        "after": "« Tu veux vraiment continuer ? » Vous avancez jusqu'à obliger {owner} à reculer. Cette fois, le passage reste libre. « Garde-les, tes jetons. » Vous passez sans répondre."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "You make {owner} understand that pushing the accusation will cost more than the lost tools. A step aside. Nothing is forgiven; locker 47 just isn't worth testing you over today.",
+        "after": "\"You really want to keep going?\" You advance until {owner} has to back up. This time, the way stays clear. \"Keep your tokens.\" You pass without answering."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Le haces entender a {owner} que seguir con la acusación le costará más que las herramientas perdidas. Un paso a un lado. No hay nada perdonado; simplemente, lo de la taquilla 47 no merece ponerte a prueba hoy.",
+        "after": "«¿De verdad quieres seguir?» Avanzas hasta obligar a {owner} a retroceder. Esta vez, el paso queda libre. «Quédate con tus fichas.» Pasas sin responder."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "Megérteted vele, hogy a vádaskodás többe fog kerülni, mint az elveszett szerszámok. {owner} félreáll. Semmit sem bocsátott meg; a 47-es szekrény egyszerűen nem éri meg, hogy ma próbára tegyen.",
+        "after": "„Biztos, hogy folytatni akarod?” Közelebb lépsz, míg {owner} hátrébb nem húzódik. Most már szabad az út. „Tartsd meg a zsetonjaidat.” Szó nélkül elmész mellette."
+      }
+    },
+    "arc.locker47.owner.result.threaten_failure": {
+      "fr": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{owner} ne se laisse pas impressionner. Votre menace devient une histoire de plus à raconter, et autour, les gens commencent à tendre l'oreille. Le casier 47 n'est plus une affaire entre vous deux.",
+        "after": "« Répète. » Face à vous, {owner} n'a pas bougé. « Mes outils ont disparu. Je te demande de les payer et tu me menaces ? » Un passant s'arrête, puis un autre. Votre prochaine phrase sera pour tout le monde."
+      },
+      "en": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{owner} doesn't scare easily. Your threat becomes one more story to tell, and people nearby start to listen in. Locker 47 is no longer just between the two of you.",
+        "after": "\"Say that again.\" Facing you, {owner} has not moved. \"My tools are gone. I ask you to pay for them and you threaten me?\" One passer-by stops, then another. Whatever you say next, everyone will hear it."
+      },
+      "es": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{owner} no se deja intimidar. Tu amenaza se convierte en una historia más que contar, y alrededor la gente empieza a aguzar el oído. Lo de la taquilla 47 ya no es cosa de dos.",
+        "after": "«Repítelo.» Frente a ti, {owner} no se ha movido. «Mis herramientas han desaparecido. Te pido que las pagues y me amenazas.» Se para una persona, luego otra. Lo siguiente que digas lo oirán todas."
+      },
+      "hu": {
+        "file": "src/javascript/40-world/38-story-event-arcs.js",
+        "before": "{owner} nem ijed meg könnyen. A fenyegetésed csak egy újabb történet, amit el lehet mesélni, és a közelben állók fülelni kezdenek. A 47-es szekrény már nem kettőtök ügye.",
+        "after": "„Ezt mondd még egyszer.” Előtted {owner} meg sem mozdult. „Eltűntek a szerszámaim. Megkérlek, hogy fizesd ki őket, erre megfenyegetsz?” Megáll egy járókelő, aztán még egy. A következő mondatodat már mind hallani fogják."
+      }
+    }
+  },
+  "amendments": [
+    {
+      "reason": "Correction linguistique issue de la seconde relecture : Az volt, akit úgy hívnak, hogy {thief} is circumlocutory and incorrectly treats a possible unknown-person descriptor as a proper name.",
+      "entries": {
+        "arc.locker47.owner.result.name_success": {
+          "fr": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "« C'était {thief}. » Vous racontez l'outil, la serrure, le sac. À mesure que vous parlez, {owner} pose des questions plus précises. « Bon. Je vais vérifier. Mais toi, t'étais là. » Vous pouvez passer.",
+            "after": "« C'était {thief}. » Vous racontez l'outil, la serrure, le sac. À mesure que vous parlez, {owner} pose des questions plus précises. « Bon. Je vais vérifier. Mais toi, t'étais là. » Vous pouvez passer."
+          },
+          "en": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "\"It was {thief}.\" You describe the tool, the lock, the bag. As you speak, {owner}'s questions get more specific. \"Right. I'll check. But you were there.\" You can go.",
+            "after": "\"It was {thief}.\" You describe the tool, the lock, the bag. As you speak, {owner}'s questions get more specific. \"Right. I'll check. But you were there.\" You can go."
+          },
+          "es": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "«Fue {thief}.» Describes la herramienta, la cerradura, el saco. Mientras hablas, las preguntas de {owner} se vuelven más concretas. «Bueno. Lo comprobaré. Pero tú estabas allí.» Ya puedes pasar.",
+            "after": "«Fue {thief}.» Describes la herramienta, la cerradura, el saco. Mientras hablas, las preguntas de {owner} se vuelven más concretas. «Bueno. Lo comprobaré. Pero tú estabas allí.» Ya puedes pasar."
+          },
+          "hu": {
+            "file": "src/javascript/40-world/38-story-event-arcs.js",
+            "before": "„Az volt, akit úgy hívnak, hogy {thief}.” Elmondod, milyen volt a szerszám, a zár, a zsák. Ahogy beszélsz, {owner} egyre pontosabb részletekre kérdez rá. „Jó. Utánajárok. De te is ott voltál.” Elmehetsz.",
+            "after": "„Ő volt az: {thief}.” Elmondod, milyen volt a szerszám, a zár, a zsák. Ahogy beszélsz, {owner} egyre pontosabb részletekre kérdez rá. „Jó. Utánajárok. De te is ott voltál.” Elmehetsz."
+          }
+        }
+      }
+    }
+  ]
+}

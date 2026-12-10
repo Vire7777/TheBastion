@@ -1,0 +1,1400 @@
+{
+ "npc.autonomy.rumour.loan": {
+  "fr": "{actor} aurait prêté {amount} jetons à {target}. Prêté, insiste-t-on au comptoir, pas donné.",
+  "en": "{actor} reportedly lent {target} {amount} tokens. Lent, people at the counter insist, not given.",
+  "es": "Dicen que {actor} le prestó {amount} fichas a {target}. Prestó, insisten en el mostrador, no regaló.",
+  "hu": "Állítólag {actor} {amount} zsetont adott kölcsön {target} részére. Kölcsön, hangsúlyozzák a pultnál, nem ajándékba."
+ },
+ "npc.autonomy.rumour.refusal": {
+  "fr": "{target} aurait demandé de l'aide à {actor} et n'aurait rien obtenu. Pourquoi ? Chacun a sa théorie, et personne n'était là.",
+  "en": "{target} reportedly asked {actor} for help and got nothing. Why? Everyone has a theory, and nobody was there.",
+  "es": "{target} habría pedido ayuda a {actor} sin conseguir nada. ¿Por qué? Cada cual tiene su teoría, y nadie estaba allí.",
+  "hu": "Állítólag {target} segítséget kért, de {actor} nem adott semmit. Hogy miért? Mindenkinek van elmélete, csak ott nem volt senki."
+ },
+ "npc.autonomy.rumour.reconcile": {
+  "fr": "On dit que {actor} et {target} se reparlent. Quant à savoir si c'est pardonné, ceux qui le racontent haussent les épaules.",
+  "en": "They say {actor} and {target} are talking again. Whether anything's forgiven, the people telling it just shrug.",
+  "es": "Dicen que {actor} y {target} vuelven a hablarse. Si hay perdón o no, quienes lo cuentan se encogen de hombros.",
+  "hu": "Azt mondják, {actor} és {target} megint szóba állnak egymással. Hogy megbocsátottak-e, arra a mesélők csak vállat vonnak."
+ },
+ "npc.autonomy.account.aid.target": {
+  "fr": "« {actor} m'a donné {amount} jetons. Moi, j'attendais la facture, tu vois ? [[actor|Il|Elle]] n'a rien demandé. Rien. Ça me travaille encore. »",
+  "en": "\"{actor} gave me {amount} tokens. I kept waiting for the bill, you know? Nothing was asked. Nothing. Still gnaws at me.\"",
+  "es": "«{actor} me dio {amount} fichas. Yo esperaba la factura, ¿sabes? No pidió nada. Nada. Todavía le doy vueltas.»",
+  "hu": "„{actor} adott nekem {amount} zsetont. Vártam a számlát, érted? Nem kért semmit. Semmit. Azóta is ez jár a fejemben.”"
+ },
+ "npc.autonomy.account.refusal.actor": {
+  "fr": "« J'ai dit non à {target}. J'avais mes raisons, je peux te les donner. Mais je sais ce que ça fait, un non, quand on vient demander de l'aide. J'en ai reçu. »",
+  "en": "\"I said no to {target}. I had my reasons, I can give you them. But I know what a no feels like when you've come asking for help. I've had a few.\"",
+  "es": "«Le dije que no a {target}. Tenía mis razones, te las puedo dar. Pero sé lo que es un no cuando vienes a pedir ayuda. Me han dado unos cuantos.»",
+  "hu": "„{target} segítséget kért, én nemet mondtam. Megvoltak az okaim, elmondhatom őket. De tudom, milyen nemet hallani, amikor segítségért mész. Kaptam már párat.”"
+ },
+ "npc.autonomy.account.repayment.actor": {
+  "fr": "« J'ai rendu {amount} jetons à {target}. Ça fait toujours ça de moins à devoir. C'est ce que je me répète quand je regarde ma bourse. »",
+  "en": "\"I paid {target} back {amount} tokens. That's that much less owed. It's what I tell myself when I look in my purse.\"",
+  "es": "«Le devolví {amount} fichas a {target}. Eso que ya no debo. Es lo que me repito cuando miro la bolsa.»",
+  "hu": "„Visszaadtam {amount} zsetont; {target} kapta. Ennyivel kevesebbel tartozom. Ezt mondogatom magamnak, valahányszor belenézek az erszényembe.”"
+ },
+ "npc.autonomy.rumour.solidarity": {
+  "fr": "{actor} aurait soutenu {target}. Quelqu'un parle d'un coup de main qui remonterait au jour {reasonDay}. Pour savoir, il faudrait le leur demander.",
+  "en": "{actor} reportedly backed {target}. Someone mentions an old favour going back to day {reasonDay}. To know for sure, you'd have to ask them.",
+  "es": "Dicen que {actor} apoyó a {target}. Alguien habla de un favor que vendría del día {reasonDay}. Para saberlo, habría que preguntarles.",
+  "hu": "Állítólag {actor} kiállt {target} mellett. Valaki egy régi szívességet emleget a {reasonDay}. napról. Biztosat csak tőlük lehetne megtudni."
+ },
+ "npc.autonomy.account.solidarity.actor": {
+  "fr": "« J'ai soutenu {target}. Au jour {reasonDay}, quelqu'un l'avait fait pour moi. J'allais pas trouver ça normal quand c'est moi qui reçois, et compliqué quand c'est mon tour. »",
+  "en": "\"I backed {target}. On day {reasonDay}, someone did the same for me. Couldn't call it normal when I'm the one getting help and complicated when it's my turn.\"",
+  "es": "«Apoyé a {target}. El día {reasonDay}, alguien lo hizo por mí. No iba a verlo normal cuando me toca recibir y complicado cuando me toca dar.»",
+  "hu": "„Kiálltam {target} mellett. A {reasonDay}. napon valaki értem is megtette. Nem mondhatom, hogy természetes, amikor én kapok, és bonyolult, amikor rajtam a sor.”"
+ },
+ "npc.autonomy.rumour.bedThreat": {
+  "fr": "On dit que {actor} menace de reprendre la couche prêtée à {target}. Dur de dire non à quelqu'un qui peut vous mettre dehors avant la nuit.",
+  "en": "They say {actor} is threatening to take back the bunk lent to {target}. Hard to say no to someone who can put you out before nightfall.",
+  "es": "Dicen que {actor} amenaza con retirarle a {target} el catre prestado. Cuesta decir que no a quien puede echarte antes de que anochezca.",
+  "hu": "Azt mondják, {actor} azzal fenyeget, hogy visszaveszi {target} kölcsönkapott fekhelyét. Nehéz nemet mondani annak, aki még éjszaka előtt az utcára tehet."
+ },
+ "npc.autonomy.account.offerBunk.actor": {
+  "fr": "« J'ai laissé à {target} un coin pour dormir. Pourvu qu'on se mette pas à compter qui balaie et qui ronfle. »",
+  "en": "\"I gave {target} a corner to sleep in. As long as we don't start keeping score of who sweeps and who snores.\"",
+  "es": "«Le dejé a {target} un rincón para dormir. Mientras no empecemos a contar quién barre y quién ronca.»",
+  "hu": "„Adtam egy sarkot {target} számára, hogy aludjon. Csak el ne kezdjük számolni, ki söpör és ki horkol.”"
+ },
+ "npc.autonomy.rumour.offerProtection": {
+  "fr": "On raconte que {actor} s'est [[actor|interposé|interposée]] pour {target}. Ce qui s'est dit exactement change chaque fois qu'on le raconte.",
+  "en": "They say {actor} stepped in for {target}. What was actually said changes every time someone tells it.",
+  "es": "Dicen que {actor} se interpuso por {target}. Lo que se dijo exactamente cambia cada vez que alguien lo cuenta.",
+  "hu": "Azt beszélik, {actor} kiállt {target} mellett. Hogy pontosan mi hangzott el, az minden elmeséléskor változik."
+ },
+ "npc.autonomy.account.offerProtection.target": {
+  "fr": "« {actor} a pris ma défense. Au moins, je n'étais plus la seule personne à trouver que ça allait trop loin. Ça fait du bien. »",
+  "en": "\"{actor} stood up for me. At least I wasn't the only one who thought it had gone too far. That felt good.\"",
+  "es": "«{actor} me defendió. Al menos ya no era la única persona que pensaba que aquello iba demasiado lejos. Eso sienta bien.»",
+  "hu": "„{actor} megvédett. Legalább már nem csak én gondoltam, hogy ez túl messzire ment. Jólesett.”"
+ },
+ "npc.autonomy.account.reportPressure.target": {
+  "fr": "« {actor} a raconté l'histoire. Sa version, évidemment. » Un temps. « La mienne ? Pas aujourd'hui. »",
+  "en": "\"{actor} went and told the story. Their version, obviously.\" A pause. \"Mine? Not today.\"",
+  "es": "«{actor} fue a contar la historia. Su versión, claro.» Una pausa. «¿La mía? Hoy no.»",
+  "hu": "„{actor} elment, és elmesélte a történetet. A saját változatát, persze.” Szünet. „Az enyémet? Ma nem.”"
+ },
+ "npc.autonomy.rumour.rationTheft": {
+  "fr": "Une ration aurait été prise à {target}. Le nom de {actor} circule, de table en table. Personne n'a rien vu, mais tout le monde le répète.",
+  "en": "A ration was reportedly taken from {target}. {actor}'s name is going round, table to table. Nobody saw anything, but everyone repeats it.",
+  "es": "Dicen que le quitaron una ración a {target}. El nombre de {actor} pasa de mesa en mesa. Nadie vio nada, pero todos lo repiten.",
+  "hu": "Állítólag eltűnt egy adag; {target} maradt nélküle. {actor} neve asztalról asztalra jár. Senki sem látott semmit, de mindenki ismételgeti."
+ },
+ "npc.autonomy.rumour.familyParcel": {
+  "fr": "{actor} aurait apporté de l'aide à {target}, de sa famille. « C'est la famille », disent les gens, comme si ça remplissait les poches tout seul.",
+  "en": "{actor} reportedly brought help to {target}, a relative. 'That's family,' people say, as if that filled pockets by itself.",
+  "es": "Dicen que {actor} ayudó a {target}, de su familia. «Es la familia», dice la gente, como si eso llenara los bolsillos solo.",
+  "hu": "Állítólag {actor} segítséget vitt egy rokonának; {target} kapta. „Család az család”, mondják, mintha ettől megtelne a zseb."
+ },
+ "npc.autonomy.account.familyParcel.actor": {
+  "fr": "« J'ai apporté de quoi aider {target}. C'est ma famille. » {actor} lève un doigt. « La famille, hein. Ça veut pas dire qu'on s'entend. »",
+  "en": "\"I brought something to help {target}. Family.\" {actor} raises a finger. \"Family, mind. Doesn't mean we get along.\"",
+  "es": "«Llevé algo para ayudar a {target}. Es mi familia.» {actor} levanta un dedo. «Familia, ojo. No quiere decir que nos llevemos bien.»",
+  "hu": "„Vittem segítséget. {target} a családomhoz tartozik.” {actor} felemeli az ujját. „Család, ugye. Attól még nem jövünk ki egymással.”"
+ },
+ "npc.autonomy.account.familyParcel.target": {
+  "fr": "« {actor} a apporté de l'aide. La famille, oui. Ça veut pas dire que ça allait de soi. » {target} baisse les yeux sur ses mains. « J'espère que je l'ai dit. Merci, je veux dire. »",
+  "en": "\"{actor} brought help. Family, yes. Doesn't mean it went without saying.\" {target} looks down at their hands. \"I hope I said it. Thank you, I mean.\"",
+  "es": "«{actor} trajo ayuda. Es familia, sí. No significa que fuera algo obvio.» {target} se mira las manos. «Espero habérselo dicho. Gracias, quiero decir.»",
+  "hu": "„{actor} segítséget hozott. Család, igen. Attól még nem volt magától értetődő.” {target} a kezére néz. „Remélem, megmondtam neki. Hogy köszönöm.”"
+ },
+ "npc.autonomy.account.tendInjury.actor": {
+  "fr": "« J'ai aidé pour la blessure de {target}. Je voulais servir à quelque chose, pas me faire remarquer. » {actor} regarde ses mains. « Et puis, quand on tient une plaie fermée, on pense pas à grand-chose d'autre. »",
+  "en": "\"I helped with {target}'s injury. Wanted to be of use, not to show off.\" {actor} looks at their hands. \"Besides, when you're holding a wound shut, you don't think about much else.\"",
+  "es": "«Ayudé con la herida de {target}. Quería servir de algo, no lucirme.» {actor} se mira las manos. «Y cuando estás sujetando una herida para que no se abra, no piensas en mucho más.»",
+  "hu": "„Segítettem ellátni a sebet. {target} megsérült. Hasznos akartam lenni, nem feltűnni.” {actor} a kezére néz. „Amikor egy sebet szorítasz össze, másra nem nagyon gondolsz.”"
+ },
+ "npc.autonomy.account.tendInjury.target": {
+  "fr": "« {actor} m'a donné un coup de main pour la blessure. J'aime pas qu'on s'occupe de moi. » {target} hésite. « Enfin, j'aime pas en avoir besoin. C'est pas pareil. »",
+  "en": "\"{actor} gave me a hand with the injury. I don't like being looked after.\" {target} hesitates. \"Or needing it. That's not the same thing.\"",
+  "es": "«{actor} me echó una mano con la herida. No me gusta que me cuiden.» {target} vacila. «Bueno, no me gusta necesitarlo. No es lo mismo.»",
+  "hu": "„{actor} segített ellátni a sebemet. Nem szeretem, ha gondoskodnak rólam.” {target} habozik. „Vagyis azt nem szeretem, hogy szükségem van rá. Az más.”"
+ },
+ "npc.autonomy.rumour.withdrawalCare": {
+  "fr": "{actor} aurait payé des soins pour aider {target} pendant le manque d'eau de mycélium. Ceux qui en parlent se gardent bien de dire que c'est fini.",
+  "en": "{actor} reportedly paid for care to help {target} through mycelium-water withdrawal. Those who talk about it are careful not to say it's over.",
+  "es": "Dicen que {actor} pagó cuidados para ayudar a {target} con la abstinencia de agua de micelio. Quienes lo cuentan se cuidan mucho de decir que ya pasó.",
+  "hu": "Állítólag {actor} ellátást fizetett, hogy segítsen {target} micéliumvíz-elvonásán. Akik beszélnek róla, vigyáznak, nehogy azt mondják, vége van."
+ },
+ "npc.autonomy.account.withdrawalCare.target": {
+  "fr": "« {actor} a payé des soins pour moi. Je vais pas te dire que c'est fini, ce serait mentir. » {target} choisit ses mots. « Mais ça a compté. »",
+  "en": "\"{actor} paid for care for me. I won't tell you it's over, that'd be a lie.\" {target} chooses their words. \"But it mattered.\"",
+  "es": "«{actor} pagó cuidados para mí. No te voy a decir que se acabó, sería mentira.» {target} elige las palabras. «Pero importó.»",
+  "hu": "„{actor} fizette az ellátásomat. Nem mondom, hogy vége, az hazugság lenne.” {target} keresi a szavakat. „De számított.”"
+ },
+ "npc.autonomy.rumour.rankChallenge": {
+  "fr": "{actor} aurait contesté l'autorité de {target} devant des collègues. L'affront, tout le monde le raconte. La suite, personne ne veut parier dessus.",
+  "en": "{actor} reportedly challenged {target}'s authority in front of colleagues. Everyone tells the part about the affront. What comes next, nobody wants to bet on.",
+  "es": "Dicen que {actor} cuestionó la autoridad de {target} ante sus compañeros. La afrenta, la cuenta todo el mundo. Lo que vendrá después, nadie quiere apostarlo.",
+  "hu": "Állítólag {actor} a munkatársak előtt kérdőjelezte meg {target} tekintélyét. A sértést mindenki elmeséli. Hogy mi jön utána, arra senki sem fogadna."
+ },
+ "npc.autonomy.account.rankChallenge.actor": {
+  "fr": "« J'ai tenu tête à {target} devant les autres. Sur le moment, ça paraissait simple. » {actor} souffle par le nez. « Le lendemain, faut quand même se croiser à l'atelier. »",
+  "en": "\"I stood up to {target} in front of the others. Seemed simple at the time.\" {actor} breathes out through the nose. \"Next morning you still have to pass each other in the workshop.\"",
+  "es": "«Le planté cara a {target} delante de los demás. En el momento parecía sencillo.» {actor} resopla por la nariz. «Al día siguiente hay que cruzarse igual en el taller.»",
+  "hu": "„Szembeszálltam vele, {target} volt az, a többiek előtt. Akkor egyszerűnek tűnt.” {actor} kifújja a levegőt az orrán. „Másnap meg ugyanúgy el kell menni egymás mellett a műhelyben.”"
+ },
+ "npc.autonomy.rumour.bondedShift": {
+  "fr": "{actor} aurait fait travailler {target} pour éponger une dette. « Rembourser », dit-on. Personne ne sait si refuser était possible.",
+  "en": "{actor} reportedly put {target} to work to clear a debt. 'Repaying', people call it. Nobody knows whether saying no was an option.",
+  "es": "Dicen que {actor} puso a trabajar a {target} para saldar una deuda. «Pagar», lo llaman. Nadie sabe si negarse era posible.",
+  "hu": "Állítólag {actor} munkát követelt, hogy {target} így törlessze a tartozást. „Törlesztés”, mondják. Hogy lehetett-e nemet mondani, azt senki sem tudja."
+ },
+ "npc.autonomy.rumour.bondedResistance": {
+  "fr": "{actor} aurait refusé le travail imposé par {target}. La dette, elle, serait toujours là. Certains applaudissent ; d'autres demandent comment ça va finir.",
+  "en": "{actor} reportedly refused work imposed by {target}. The debt's apparently still there, though. Some cheer; others ask how it's going to end.",
+  "es": "Dicen que {actor} rechazó el trabajo impuesto por {target}. La deuda, eso sí, seguiría ahí. Unos aplauden; otros preguntan cómo va a acabar.",
+  "hu": "Állítólag {actor} megtagadta a munkát, amit {target} követelt. A tartozás viszont a hírek szerint megmaradt. Van, aki tapsol, más azt kérdezi, mi lesz ennek a vége."
+ },
+ "npc.autonomy.account.bondedResistance.target": {
+  "fr": "« {actor} a refusé. Pour le travail, c'est réglé. Pour ce qu'on me doit, rien ne l'est. » {target} tapote la table du bout des doigts, comme on fait un calcul.",
+  "en": "\"{actor} refused. That settles the work. What I'm owed, not so much.\" {target} taps the table with a fingertip, like someone doing sums.",
+  "es": "«{actor} se negó. Lo del trabajo, resuelto. Lo que me deben, de eso nada.» {target} tamborilea en la mesa con la punta de los dedos, como quien hace cuentas.",
+  "hu": "„{actor} nemet mondott. A munka kérdése ezzel lezárult, a tartozásé nem.” {target} az ujjával kopogtat az asztalon, mintha számolna."
+ },
+ "npc.autonomy.account.wagePressure.actor.repeat": {
+  "fr": "« {other}, encore. Oui. On en parlait déjà la dernière fois. C'est pas parce que la question revient que je vais changer d'avis. »",
+  "en": "\"{other} again. Yes. We were already on about it last time. The question coming back won't change my mind.\"",
+  "es": "«{other}, otra vez. Sí. Ya lo hablábamos la otra vez. Que vuelva la pregunta no me va a hacer cambiar de opinión.»",
+  "hu": "„Megint {other}. Igen. Legutóbb már beszéltünk róla. Attól, hogy újra előkerül a kérdés, nem fogom meggondolni magam.”"
+ },
+ "npc.autonomy.account.serviceDemand.actor.repeat": {
+  "fr": "« J'en ai déjà parlé à {other}, de ce service. Je vais pas passer ma vie à rappeler aux gens que j'attends. »",
+  "en": "\"I already told {other} about that favour. I'm not spending my life reminding people I'm waiting.\"",
+  "es": "«Ya le hablé a {other} de ese favor. No me voy a pasar la vida recordándole a la gente que espero.»",
+  "hu": "„Szóltam már a szívességről. {other} tud róla. Nem fogom egész életemben azt hajtogatni, hogy várok.”"
+ },
+ "npc.autonomy.account.quarrel.target.repeat": {
+  "fr": "« {other} et moi, ça recommence. Maintenant, je le sens venir, le moment où ça dérape. J'y vais quand même, des fois. »",
+  "en": "\"{other} and me, here we go again. I can feel it coming now, the moment it tips over. Sometimes I go there anyway.\"",
+  "es": "«{other} y yo, otra vez lo mismo. Ahora ya lo noto venir, el momento en que todo se tuerce. A veces voy igual.»",
+  "hu": "„Megint összevesztünk, {other} meg én. Most már érzem, mikor fordul át. Néha akkor is belemegyek.”"
+ },
+ "npc.autonomy.rumour.suspectedFood": {
+  "fr": "{actor} a été malade après un repas et soupçonne {target}. Pour l'instant, personne n'a examiné les restes.",
+  "en": "{actor} fell ill after a meal and suspects {target}. So far, nobody has examined the leftovers.",
+  "es": "{actor} enfermó después de una comida y sospecha de {target}. De momento, nadie ha examinado las sobras.",
+  "hu": "{actor} megbetegedett egy étkezés után, és {target} személyre gyanakszik. Egyelőre senki sem vizsgálta meg a maradékot."
+ },
+ "npc.autonomy.rumour.misplacedObject": {
+  "fr": "{actor} a perdu quelque chose et soupçonne {target}. Pour l'instant, on n'a retrouvé ni l'objet ni la moindre preuve.",
+  "en": "{actor} has lost something and suspects {target}. So far, neither the object nor any proof has turned up.",
+  "es": "{actor} ha perdido algo y sospecha de {target}. De momento no han aparecido ni el objeto ni ninguna prueba.",
+  "hu": "{actor} elvesztett valamit, és {target} személyre gyanakszik. Egyelőre sem a tárgy, sem bizonyíték nem került elő."
+ },
+ "assembly.sermon.circle.8": {
+  "fr": "« Avec le feu, on voit la limite. C'est propre, dans la tête. » Le sermon oppose cette netteté à l'Humus qui se mêle aux choses. Là où d'autres parlent de contamination, le Cercle veut entendre communion.",
+  "en": "\"With fire, you see the boundary. Tidy, in your head.\" The sermon contrasts that neatness with the Humus mingling with things. Where others say contamination, the Circle wants to hear communion.",
+  "es": "«Con el fuego se ve el límite. Queda limpio, en la cabeza.» El sermón contrapone esa claridad al Humus que se mezcla. Donde otros dicen contaminación, el Círculo quiere oír comunión.",
+  "hu": "„A tűzzel látjátok a határt. Rend van a fejben.” A beszéd ezt a rendet az elkeveredő Humusszal állítja szembe. Ahol más fertőzést mond, a Kör közösséget akar hallani."
+ },
+ "assembly.sermon.circle.13": {
+  "fr": "Le sermon aborde les malades et la fin de vie. « Tant qu'une personne veut qu'on la porte, on ne la laisse pas tomber. » Le Cercle évoque ensuite un dernier retour volontaire. Le prêcheur appuie sur le mot choix ; dans les bancs, personne ne bouge pendant un long moment.",
+  "en": "The sermon turns to illness and the end of life. \"While someone wants to be carried, we don't let them fall.\" The Circle then speaks of a final voluntary return. The preacher leans on the word choice; on the benches, nobody moves for a long while.",
+  "es": "El sermón aborda la enfermedad y el final de la vida. «Mientras alguien quiera que lo sostengamos, no lo dejamos caer.» El Círculo habla después de un último regreso voluntario. El predicador insiste en la palabra elección; en los bancos, nadie se mueve durante un largo rato.",
+  "hu": "A beszéd a betegségről és az élet végéről szól. „Amíg valaki azt kéri, hogy tartsuk, nem engedjük elesni.” A Kör ezután egy végső, önkéntes visszatérést említ. A prédikátor a választás szót hangsúlyozza; a padokban sokáig senki sem mozdul."
+ },
+ "assembly.sermon.ashWitnesses.10": {
+  "fr": "Le prêcheur évoque une maison détruite, son seuil, son sol balayé chaque matin. « Pas un symbole. Une maison. Quelqu'un râlait quand on y entrait avec des chaussures sales. »",
+  "en": "The preacher evokes a ruined house: its threshold, its floor swept every morning. \"Not a symbol. A house. Someone grumbled when you came in with dirty shoes.\"",
+  "es": "El predicador evoca una casa destruida: su umbral, su suelo barrido cada mañana. «No un símbolo. Una casa. Alguien protestaba cuando entraban con los zapatos sucios.»",
+  "hu": "A prédikátor egy elpusztult házat idéz fel: a küszöbét, a minden reggel felsöpört padlót. „Nem jelkép. Ház. Valaki morgott, ha sáros cipővel léptek be.”"
+ },
+ "assembly.sermon.ashWitnesses.11": {
+  "fr": "« Avouer vous soulage, peut-être. La personne qui est morte, elle, n'en profite pas. » Le prêcheur ne laisse pas la confession tourner autour du coupable. « Commencez par dire à qui vous avez fait du tort. Le reste peut attendre. »",
+  "en": "\"Confessing may make you feel better. The person who died gets nothing out of it.\" The preacher won't let confession revolve around the culprit. \"Start by saying who you wronged. The rest can wait.\"",
+  "es": "«Confesar quizá os alivie. La persona que murió no saca nada de eso.» El predicador no deja que la confesión gire en torno al culpable. «Empezad por decir a quién hicisteis daño. Lo demás puede esperar.»",
+  "hu": "„A vallomástól talán megkönnyebbültök. Aki meghalt, annak ebből semmi haszna.” A prédikátor nem hagyja, hogy a vallomás az elkövető körül forogjon. „Kezdjétek azzal, kinek ártottatok. A többi ráér.”"
+ },
+ "assembly.sermon.humListeners.12": {
+  "fr": "« Votre corps vous réveille parfois avant que vous sachiez pourquoi. Cela ne fait pas de vous un prophète. Cela mérite quand même qu'on regarde. » Le sermon accorde une place au malaise sans lui donner raison d'office.",
+  "en": "\"Your body sometimes wakes you before you know why. That doesn't make you a prophet. It's still worth checking.\" The sermon makes room for unease without declaring it right by default.",
+  "es": "«A veces el cuerpo os despierta antes de saber por qué. Eso no os convierte en profetas. Aun así, merece la pena mirar.» El sermón deja sitio al malestar sin darle la razón de entrada.",
+  "hu": "„A testetek néha hamarabb felébreszt, mint tudnátok, miért. Ettől nem lesztek próféták. De azért érdemes körülnézni.” A beszéd helyet ad a rossz érzésnek, de nem ad neki eleve igazat."
+ },
+ "assembly.sermon.lastFlame.3": {
+  "fr": "Le bois, l'huile et la graisse sont du temps de chaleur qu'on a mis de côté. « Un beau brasier fait de belles ombres. Ensuite il fait de belles excuses, quand on n'a plus rien pour la nuit. »",
+  "en": "Wood, oil and fat are time spent warm, put aside. \"A grand blaze makes lovely shadows. Then lovely excuses when nothing's left for the night.\"",
+  "es": "La madera, el aceite y la grasa son horas de calor guardadas. «Una gran hoguera hace sombras preciosas. Luego excusas preciosas, cuando no queda nada para la noche.»",
+  "hu": "A fa, olaj és zsír félretett meleg idő. „A nagy máglya szép árnyékokat ad. Aztán szép kifogásokat, amikor éjszakára semmi sem marad.”"
+ },
+ "assembly.sermon.lastFlame.4": {
+  "fr": "Le sermon parle des murs perdus après une tache pâle négligée. « Vous ne vouliez pas détruire ce coin. Je comprends. Et les gens qui dormaient de l'autre côté, qu'est-ce qu'ils voulaient ? »",
+  "en": "The sermon recalls walls lost after a pale patch was ignored. \"You didn't want to destroy that corner. I understand. What did the people sleeping on the other side want?\"",
+  "es": "El sermón recuerda muros perdidos por ignorar una mancha pálida. «No queríais destruir ese rincón. Lo entiendo. ¿Y qué querían quienes dormían al otro lado?»",
+  "hu": "A beszéd egy elhanyagolt sápadt folt miatt elveszett falakat idéz fel. „Nem akartátok elpusztítani azt a sarkot. Értem. És mit akartak azok, akik a túloldalán aludtak?”"
+ },
+ "location.description.1": {
+  "fr": "La porte, la caserne et la cour des admissions forment le seul passage entre les terres mortes et {bastionName}. Les gardes posent leurs questions, prennent leur temps et notent tout. Avoir passé la porte ne veut pas encore dire qu'on vous a laissé entrer.",
+  "en": "The gate, the barracks and the admissions yard are the only way between the dead lands and {bastionName}. The guards ask their questions, take their time and write everything down. Getting through the gate doesn't mean you've been let in yet.",
+  "es": "La puerta, el cuartel y el patio de admisión son el único paso entre las tierras muertas y {bastionName}. Los guardias hacen sus preguntas, se toman su tiempo y lo apuntan todo. Haber cruzado la puerta no significa todavía que te hayan dejado entrar.",
+  "hu": "A kapu, a laktanya és a felvételi udvar az egyetlen átjáró a holt vidék és {bastionName} között. Az őrök ráérősen kérdeznek, és mindent felírnak. Attól, hogy átjutottál a kapun, még nem engedtek be."
+ },
+ "location.description.2": {
+  "fr": "La cour des expéditions sent la graisse d'essieu et la toile mouillée. Charrettes, chasseurs, coupeurs de Rondes et collecteurs y côtoient les reliques de l'Avant-Monde et les cages du tribut. Les départs s'inscrivent à la craie sur un tableau ; pour les retours, on attend de voir.",
+  "en": "The expedition yard smells of axle grease and wet canvas. Carts, hunters, Ronde cutters and collectors rub shoulders there with Old World relics and tribute cages. Departures are chalked up on a board; as for returns, people wait and see.",
+  "es": "El patio de expediciones huele a grasa de eje y a lona mojada. Carretas, cazadores, cortadores de Rondes y recolectores conviven allí con reliquias del Antiguo Mundo y jaulas del tributo. Las salidas se apuntan con tiza en una pizarra; los regresos, ya se verá.",
+  "hu": "Az expedíciós udvaron tengelyzsír- és nedves ponyvaszag terjeng. Szekerek, vadászok, Ronde-vágók és gyűjtögetők szoronganak itt az óvilági ereklyék és az adó ketrecei között. Az indulásokat krétával írják fel egy táblára; a visszatérésekről majd kiderül."
+ },
+ "location.description.3": {
+  "fr": "Des tentes blanches prolongent les salles de soins. On y vient avec une blessure, une fièvre, ou ce « rien du tout » qu'on a laissé durer. Les bancs sont durs, et on y reste longtemps.",
+  "en": "White tents extend the treatment rooms. People come with wounds, fevers, or that \"nothing at all\" they left too long. The benches are hard, and you sit on them a long time.",
+  "es": "Las tiendas blancas prolongan las salas de curas. Se llega con heridas, fiebre o ese «no es nada» que se dejó durar. Los bancos son duros, y en ellos se espera mucho.",
+  "hu": "Fehér sátrak nyújtják meg a kezelőtermeket. Sebbel, lázzal jönnek ide, vagy azzal a túl sokáig halogatott „semmiséggel”. A padok kemények, és sokáig kell rajtuk ülni."
+ },
+ "location.description.8": {
+  "fr": "Les fourneaux chauffent, les marteaux résonnent, les machines attendent en morceaux. On vient ici pour que quelque chose remarche, et il faut crier pour se faire entendre.",
+  "en": "Furnaces heat, hammers ring, machines wait in pieces. You come here to get something working again, and you have to shout to be heard.",
+  "es": "Los hornos calientan, los martillos resuenan, las máquinas esperan desmontadas. Se viene para que algo vuelva a funcionar, y hay que gritar para hacerse oír.",
+  "hu": "Kemencék fűtenek, kalapácsok csengenek, gépek várnak darabokban. Azért jön ide az ember, hogy valami újra működjön, és kiabálni kell, hogy meghallják."
+ },
+ "location.description.10": {
+  "fr": "Les abris rapiécés laissent entre eux des ruelles où l'on ne passe pas à deux. La Mort Blanche revient dans les joints humides qu'on vient de gratter. Sur un rebord de fenêtre, quelqu'un a quand même posé un pot avec trois pousses dedans.",
+  "en": "The patched shelters leave lanes between them too narrow for two. The White Death creeps back into the damp joints people have just scraped clean. On one windowsill, someone has still set out a pot with three shoots in it.",
+  "es": "Entre los refugios remendados quedan callejones por los que no caben dos personas. La Muerte Blanca vuelve a las juntas húmedas recién raspadas. En el alféizar de una ventana, alguien ha puesto aun así una maceta con tres brotes.",
+  "hu": "A foltozott menedékek között olyan szűk sikátorok maradnak, hogy ketten nem férnek el egymás mellett. A Fehér Halál visszakúszik a frissen lekapart nedves résekbe. Az egyik ablakpárkányon valaki mégis kitett egy cserepet, benne három hajtással."
+ },
+ "location.description.12": {
+  "fr": "Les salles publiques de la Maison des Assemblées accueillent des cultes qui n'ont pas la même idée du salut. Le Cercle se réunit ouvertement. D'autres croyances se suivent plus discrètement, par des noms, des fils et des interprétations du Bourdon. Derrière certaines portes, on prie à voix haute ; derrière d'autres, on se tait quand vous entrez.",
+  "en": "The Assembly House's public rooms host faiths that disagree about salvation. The Circle meets openly. Other beliefs are followed more quietly, through names, threads and interpretations of the Hum. Behind some doors, people pray out loud; behind others, they fall silent when you walk in.",
+  "es": "Las salas públicas de la Casa de Asambleas acogen cultos que discrepan sobre la salvación. El Círculo se reúne abiertamente. Otras creencias se siguen con discreción, entre nombres, hilos e interpretaciones del Zumbido. Tras algunas puertas se reza en voz alta; tras otras, se callan cuando entras.",
+  "hu": "A Gyűlések Házának nyilvános termeiben a megváltásról vitázó hitek kapnak helyet. A Kör nyíltan gyűlésezik. Más hiteket csendesebben követnek, neveken, szálakon és a Zúgás értelmezésein keresztül. Egyes ajtók mögött hangosan imádkoznak, mások mögött elhallgatnak, amikor belépsz."
+ },
+ "location.description.13": {
+  "fr": "Les quartiers hauts ont leurs propres murs. Les passages sont plus propres, le bruit plus lointain. On pourrait presque oublier le reste du bastion. Presque : quand le vent tourne, la cendre passe quand même par-dessus.",
+  "en": "The upper quarters have walls of their own. The passages are cleaner, the noise farther away. You could almost forget the rest of the bastion. Almost: when the wind turns, the ash still comes over the top.",
+  "es": "Los barrios altos tienen sus propios muros. Los pasos están más limpios, el ruido queda más lejos. Casi se podría olvidar el resto del bastión. Casi: cuando cambia el viento, la ceniza pasa igualmente por encima.",
+  "hu": "A felső negyednek saját falai vannak. Tisztábbak az átjárók, távolabbi a zaj. Majdnem el lehet felejteni az erőd többi részét. Majdnem: ha megfordul a szél, a hamu így is átjön a falon."
+ },
+ "conversation.mentor.declined": {
+  "fr": "Vous remettez la leçon à plus tard. « Comme tu veux. Si l'envie te reprend, tu sais où me trouver. »",
+  "en": "You put the lesson off. \"Suit yourself. If you change your mind, you know where to find me.\"",
+  "es": "Pospones la lección. «Como quieras. Si te vuelven las ganas, ya sabes dónde encontrarme.»",
+  "hu": "Későbbre halasztod az órát. „Ahogy akarod. Ha mégis kedved támad, tudod, hol találsz.”"
+ },
+ "npc.initiative.aid.scene": {
+  "fr": "{name} vous rattrape dans le passage, à bout de souffle. « Tiens. Non, c'est pas un prêt. Prends, si ça te sert. » La main reste tendue, et rien d'autre ne vient avec.",
+  "en": "{name} catches up with you in the passage, out of breath. \"Here. No, it's not a loan. Take it, if it helps.\" The hand stays held out, and nothing else comes with it.",
+  "es": "{name} te alcanza en el pasaje, sin aliento. «Toma. No, no es un préstamo. Si te sirve, es tuyo.» La mano sigue tendida, y no viene nada más con ella.",
+  "hu": "{name} utolér a folyosón, kifulladva. „Tessék. Nem, nem kölcsön. Vedd el, ha segít.” A keze kinyújtva marad, és semmi más nem jár vele."
+ },
+ "npc.initiative.aid.result.accept": {
+  "fr": "Vous acceptez {gift}. {name} balaie vos remerciements d'un geste : rien à rendre, pas d'ardoise. Pour une fois, vous n'avez rien à calculer.",
+  "en": "You accept {gift}. {name} waves your thanks away: nothing to pay back, no tab. For once, there's nothing to work out.",
+  "es": "Aceptas {gift}. {name} le quita importancia a tus gracias con un gesto: nada que devolver, ninguna cuenta pendiente. Por una vez, no tienes nada que calcular.",
+  "hu": "Elfogadod: {gift}. {name} egy kézlegyintéssel elhárítja a köszönetet: nincs mit visszaadni, nincs adósság. Most az egyszer nem kell semmit számolgatnod."
+ },
+ "npc.initiative.aid.result.decline": {
+  "fr": "« Comme tu veux. » {name} n'insiste pas, et ne vous demande même pas pourquoi. Ça repose.",
+  "en": "\"As you like.\" {name} doesn't push, doesn't even ask why. It makes a nice change.",
+  "es": "«Como quieras.» {name} no insiste, ni siquiera te pregunta por qué. Se agradece.",
+  "hu": "„Ahogy gondolod.” {name} nem erőlteti, és azt sem kérdezi, miért. Ez jólesik."
+ },
+ "npc.initiative.favorOffer.result.accept": {
+  "fr": "Vous prenez {gift}. {name} ne veut pas de jetons. « Un service. Plus tard. Je te dirai quoi. » Services encore dus : {favors}.",
+  "en": "You take {gift}. {name} doesn't want tokens. \"A favour. Later. I'll tell you what.\" Favours still owed: {favors}.",
+  "es": "Aceptas {gift}. {name} no quiere fichas. «Un favor. Más adelante. Ya te diré cuál.» Favores pendientes: {favors}.",
+  "hu": "Elfogadod: {gift}. {name} nem kér zsetont. „Egy szívesség. Később. Majd megmondom, mi.” Hátralévő szívességek: {favors}."
+ },
+ "npc.initiative.favorOffer.result.decline": {
+  "fr": "Vous refusez. {name} range l'offre avec un petit haussement d'épaules. « Comme tu veux. Tu me dois rien, alors. »",
+  "en": "You refuse. {name} puts the offer away with a small shrug. \"Suit yourself. You owe me nothing, then.\"",
+  "es": "Rechazas. {name} retira la oferta encogiéndose de hombros. «Como quieras. Entonces no me debes nada.»",
+  "hu": "Visszautasítod. {name} egy kis vállrándítással elteszi, amit kínált. „Ahogy gondolod. Akkor nem tartozol semmivel.”"
+ },
+ "npc.initiative.callFavor.result.refuse": {
+  "fr": "« D'accord. Je m'en souviendrai. » {name} ne vous le redemandera pas, et ne comptera plus beaucoup sur vous non plus. Services encore dus : {favors}.",
+  "en": "\"All right. I'll remember that.\" {name} won't ask again, and won't be counting on you much from now on either. Favours still owed: {favors}.",
+  "es": "«De acuerdo. Lo tendré en cuenta.» {name} no te lo volverá a pedir, y tampoco contará mucho contigo a partir de ahora. Favores pendientes: {favors}.",
+  "hu": "„Rendben. Észben tartom.” {name} többé nem kéri, és ezentúl nem is nagyon számít rád. Hátralévő szívességek: {favors}."
+ },
+ "npc.initiative.debtDemand.result.gone": {
+  "fr": "{name} vérifie ses comptes, fronce les sourcils, recompte. La dette n'existe plus. « Bon. Erreur de ma part. Passe. »",
+  "en": "{name} checks the accounts, frowns, counts again. The debt is gone. \"Fine. My mistake. Go on.\"",
+  "es": "{name} revisa sus cuentas, frunce el ceño, vuelve a contar. La deuda ya no existe. «Bueno. Error mío. Pasa.»",
+  "hu": "{name} átnézi a számláit, összeráncolja a homlokát, újraszámol. A tartozás már nem létezik. „Jó. Az én hibám. Mehetsz.”"
+ },
+ "npc.initiative.debtDemand.result.partial": {
+  "fr": "{name} prend les {paid} jetons et les fait sauter dans sa paume. « C'est un début. » Reste à rendre : {remaining}.",
+  "en": "{name} takes the {paid} tokens and bounces them in one palm. \"It's a start.\" Still owed: {remaining}.",
+  "es": "{name} recoge las {paid} fichas y las hace saltar en la palma. «Es un comienzo.» Queda por devolver: {remaining}.",
+  "hu": "{name} elveszi a {paid} zsetont, és megdobálja a tenyerében. „Kezdetnek jó.” Még hátravan: {remaining}."
+ },
+ "npc.initiative.debtDemand.result.paid": {
+  "fr": "Vous remettez {paid} jetons à {name}, qui les compte deux fois. « C'est bon. On est quittes. »",
+  "en": "You hand {paid} tokens to {name}, who counts them twice. \"That's it. We're square.\"",
+  "es": "Entregas {paid} fichas a {name}, que las cuenta dos veces. «Está bien. Estamos en paz.»",
+  "hu": "Átadsz {paid} zsetont; {name} kétszer is megszámolja. „Rendben. Kvittek vagyunk.”"
+ },
+ "npc.initiative.debtDemand.result.refuse": {
+  "fr": "Vous refusez de payer {name}. La dette ne bouge pas d'un jeton. La rancune, elle, vient de grossir.",
+  "en": "You refuse to pay {name}. The debt doesn't shrink by a single token. The grudge just got bigger.",
+  "es": "Te niegas a pagar a {name}. La deuda no baja ni una ficha. El rencor, en cambio, acaba de crecer.",
+  "hu": "Nem fizetsz: {name} ezt a választ kapja. A tartozás egy zsetonnal sem lesz kevesebb. A harag viszont most nőtt meg."
+ },
+ "npc.initiative.grudge.result.dismiss": {
+  "fr": "Vous lui dites de passer à autre chose. {name} se tait, mais la mâchoire reste serrée, et le regard ne vous lâche pas.",
+  "en": "You tell them to move on. {name} goes quiet, but the jaw stays clenched and the eyes don't leave you.",
+  "es": "Le dices que pase página. {name} se calla, pero sigue con la mandíbula apretada y sin quitarte los ojos de encima.",
+  "hu": "Azt mondod, lépjen túl rajta. {name} elhallgat, de az állkapcsa feszes marad, és le sem veszi rólad a szemét."
+ },
+ "council.investigator.advanced.borrowedMedicine.answer.medic.parcel": {
+  "fr": "« Le paquet, oui, c'est moi qui l'ai fait. » Les mains reviennent se poser sur les genoux. « Pour qui ? Ça, vous ne l'aurez pas. »",
+  "en": "\"The parcel, yes, I made it up.\" Both hands settle back in the lap. \"Who for? That, you won't get.\"",
+  "es": "\"El paquete, sí, lo preparé yo.\" Las manos vuelven a posarse en el regazo. \"¿Para quién? Eso no se lo voy a decir.\"",
+  "hu": "\"A csomagot, igen, én raktam össze.\" A kezek visszahúzódnak az ölbe. \"Hogy kinek? Azt nem fogja megtudni tőlem.\""
+ },
+ "council.investigator.advanced.borrowedMedicine.answer.medic.patient": {
+  "fr": "Un long moment passe, les yeux sur le registre. « Oui. J'ai donné le traitement. Je savais que ce nom n'était pas sur la liste. Alors, vous allez écrire quoi ? »",
+  "en": "A long moment passes, eyes on the ledger. \"Yes. I gave the treatment. I knew that name wasn't on the list. So, what are you going to write?\"",
+  "es": "Pasa un largo rato con los ojos en el registro. \"Sí. Di el tratamiento. Sabía que ese nombre no estaba en la lista. Y ahora, ¿qué va a escribir?\"",
+  "hu": "Hosszú csend, a tekintet a nyilvántartáson. \"Igen. Én adtam a kezelést. Tudtam, hogy az a név nincs a listán. Na, most mit fog leírni?\""
+ },
+ "council.investigator.advanced.borrowedMedicine.answer.porter.shift": {
+  "fr": "« Un petit paquet. Emballé. J'ai pas regardé dedans. Ça sortait de la réserve médicale. » Le regard suit votre plume. « Écrivez aussi que j'ai pas regardé. »",
+  "en": "\"A small parcel. Wrapped. Didn't look inside. It came out of the medical store.\" Eyes follow your pen. \"Put down that I didn't look, too.\"",
+  "es": "\"Un paquete pequeño. Envuelto. No miré dentro. Salía de la reserva médica.\" La mirada sigue su pluma. \"Apunte también que no miré.\"",
+  "hu": "\"Egy kis csomag. Becsomagolva. Nem néztem bele. A gyógyszerraktárból jött.\" A tekintet követi a tollát. \"Azt is írja le, hogy nem néztem bele.\""
+ },
+ "council.investigator.advanced.borrowedMedicine.answer.porter.sale": {
+  "fr": "« De la revente ? J'ai vu ni acheteur ni rendez-vous. Et au marché, rien, pas un bruit. » Un haussement d'épaules. « J'dis pas que c'est impossible. J'dis que j'ai rien. »",
+  "en": "\"Resale? Haven't seen a buyer or a meet. And at the market, nothing, not a whisper.\" A shrug. \"Not saying it can't happen. Saying I've got nothing.\"",
+  "es": "\"¿Reventa? No he visto ni compradores ni citas. Y en el mercado, nada, ni un rumor.\" Se encoge de hombros. \"No digo que sea imposible. Digo que no tengo nada.\"",
+  "hu": "\"Eladás? Se vevőt, se találkozót nem láttam. A piacon meg semmi, egy pisszenés se.\" Vállrándítás. \"Nem mondom, hogy lehetetlen. Csak azt, hogy nekem nincs semmim.\""
+ },
+ "council.investigator.advanced.borrowedMedicine.answer.clerk.ledger": {
+  "fr": "« Là. Cette ligne a été reprise après le comptage. » L'ongle suit les chiffres. « Proprement. Quelqu'un a pris son temps. On ne fait pas ça d'un coup de plume maladroit. »",
+  "en": "\"There. This line was redone after the count.\" A fingernail follows the figures. \"Neatly. Someone took their time. You don't do that with a careless stroke of the pen.\"",
+  "es": "\"Ahí. Esta línea se rehízo después del recuento.\" La uña sigue las cifras. \"Con limpieza. Alguien se tomó su tiempo. Eso no se hace con un descuido de pluma.\"",
+  "hu": "\"Itt. Ezt a sort a leltár után átírták.\" Egy köröm követi a számokat. \"Szépen. Valaki rászánta az időt. Ilyet nem csinál az ember egy elcsúszott tollvonással.\""
+ },
+ "council.investigator.advanced.borrowedMedicine.answer.clerk.priority": {
+  "fr": "Quelques pages suffisent pour retrouver le nom de l'ouvrier. « Dette en cours. État jugé non critique. D'où le refus. » Le doigt reste posé sur la ligne, comme si vous alliez contester la lecture.",
+  "en": "It takes only a few pages to find the worker's name. \"Outstanding debt. Condition judged non-critical. Hence the refusal.\" The finger stays on the line, as though you might dispute the reading.",
+  "es": "Bastan unas pocas páginas para encontrar el nombre del trabajador. \"Deuda pendiente. Estado considerado no crítico. De ahí la negativa.\" El dedo se queda sobre la línea, como si usted fuera a discutir la lectura.",
+  "hu": "Néhány lapozás, és meglesz a munkás neve. \"Fennálló tartozás. Nem kritikus állapot. Ezért az elutasítás.\" Az ujj a soron marad, mintha maga vitatni akarná, mi áll ott."
+ },
+ "council.investigator.advanced.falseRationSeal.answer.clerk.numbers": {
+  "fr": "« Pas ces numéros-là. Enfin, pas dans cet ordre... » On vous reprend sur une date, puis sur un mot. Sur les doublons, toujours rien.",
+  "en": "\"Not those numbers. Well, not in that order...\" You get corrected on a date, then on a word. On the duplicates, still nothing.",
+  "es": "\"Esos números no. Bueno, no en ese orden...\" Le corrigen una fecha, luego una palabra. Sobre los duplicados, sigue sin haber nada.",
+  "hu": "\"Nem azok a számok. Vagyis nem abban a sorrendben...\" Kijavítják egy dátumban, aztán egy szóban. A duplikátumokról továbbra sem mond semmit."
+ },
+ "council.investigator.advanced.falseRationSeal.answer.clerk.sibling": {
+  "fr": "« Oui. Pour la personne que vous venez de nommer. C'est ma famille. Quelques bons, de quoi manger. » La mâchoire se serre. « Il n'y avait pas de commerce. »",
+  "en": "\"Yes. For the person you just named. That's my family. A few chits, enough to eat.\" The jaw tightens. \"There was no trade.\"",
+  "es": "\"Sí. Para quien acaba de nombrar. Es mi familia. Unos pocos vales, para comer.\" La mandíbula se tensa. \"No hubo ningún negocio.\"",
+  "hu": "\"Igen. Annak, akit az előbb megnevezett. A családom. Néhány jegy, hogy legyen mit enni.\" Megfeszül az állkapocs. \"Semmiféle üzlet nem volt.\""
+ },
+ "council.investigator.advanced.falseRationSeal.answer.vendor.resale": {
+  "fr": "« Ils prenaient de quoi manger. Tout de suite. J'ai vu personne repartir pour revendre. » Deux doigts tapent sur le comptoir. « Cherchez le bénéfice, si vous voulez. Moi, je le vois pas. »",
+  "en": "\"They took enough to eat. Right there and then. Never saw anyone walk off to sell it on.\" Two fingers drum on the counter. \"Look for the profit if you like. I don't see it.\"",
+  "es": "\"Se llevaban lo justo para comer. En el momento. No vi a nadie irse a revenderlo.\" Dos dedos golpean el mostrador. \"Busque el beneficio, si quiere. Yo no lo veo.\"",
+  "hu": "\"Annyit vittek, amennyit megettek. Rögtön. Senkit nem láttam, aki továbbadta volna.\" Két ujj dobol a pulton. \"Keresse csak a hasznot, ha akarja. Én nem látom.\""
+ },
+ "council.investigator.advanced.falseRationSeal.answer.sibling.source": {
+  "fr": "Le nom du commis finit par sortir. « C'est de la famille. On ne m'a rien fait payer. Pas la peine d'en parler comme si on avait monté une affaire. »",
+  "en": "The clerk's name finally comes out. \"It's family. Nobody made me pay. No need to talk about it like we were running a business.\"",
+  "es": "Al final sale el nombre del funcionario. \"Es de la familia. No me cobró nada. No hace falta contarlo como si hubiéramos montado un negocio.\"",
+  "hu": "Végül kimondja a tisztviselő nevét. \"A családom. Nem kellett fizetnem érte. Nem kell úgy beszélni róla, mintha üzletet csináltunk volna.\""
+ },
+ "council.investigator.advanced.falseRationSeal.answer.guard.night": {
+  "fr": "« Le commis est resté tard. Deux soirs. » Vos dates, comparées aux siennes, tombent juste. « Oui, ceux-là. Sur le moment, ça ne m'a pas paru bizarre. »",
+  "en": "\"The clerk stayed late. Two evenings.\" Your dates, set against the guard's, line up. \"Yes, those. At the time it didn't strike me as odd.\"",
+  "es": "\"El funcionario se quedó hasta tarde. Dos noches.\" Sus fechas y las del guardia coinciden. \"Sí, esas. En aquel momento no me pareció raro.\"",
+  "hu": "\"A tisztviselő későig bent maradt. Két este.\" A maga dátumai és az őréi egybevágnak. \"Igen, azok. Akkor nem tűnt furcsának.\""
+ },
+ "council.investigator.advanced.sabotageTrail.answer.worker.shift": {
+  "fr": "Vous reprenez le service heure par heure. « Attendez. Là. Pendant un moment, il n'y avait personne pour surveiller. » Un doigt revient sur votre note. « Pas longtemps. Mais personne. »",
+  "en": "You go back over the shift hour by hour. \"Wait. There. For a while, nobody was watching.\" A finger comes back to your note. \"Not long. But nobody.\"",
+  "es": "Repasas el turno hora por hora. \"Espere. Ahí. Durante un rato no vigilaba nadie.\" Un dedo vuelve a tu nota. \"No mucho rato. Pero nadie.\"",
+  "hu": "Óráról órára végigveszed a műszakot. \"Várjon. Itt. Egy ideig senki sem figyelt.\" Egy ujj visszatér a jegyzetedhez. \"Nem sokáig. De senki.\""
+ },
+ "council.investigator.advanced.sabotageTrail.answer.worker.stranger": {
+  "fr": "« Quelqu'un a traversé. Pas de notre service, ça, j'en mettrais ma main au feu. » Les yeux se plissent sur un visage qui ne revient pas. « Le reste, je préfère me taire plutôt que de vous raconter n'importe quoi. »",
+  "en": "\"Somebody came through. Not from our shift, I'd swear to that.\" Eyes narrow on a face that won't come back. \"The rest, I'd rather keep quiet than tell you any old thing.\"",
+  "es": "\"Pasó alguien. De nuestro turno no era, de eso pondría la mano en el fuego.\" Entorna los ojos buscando una cara que no vuelve. \"Lo demás, prefiero callármelo antes que contarle cualquier cosa.\"",
+  "hu": "\"Valaki átment ott. Nem a mi műszakunkból, erre megesküdnék.\" Összehúzott szemmel próbál felidézni egy arcot, de nem jön. \"A többiről inkább hallgatok, mint hogy összevissza beszéljek.\""
+ },
+ "council.investigator.advanced.sabotageTrail.answer.guard.access": {
+  "fr": "« Il manque des lignes, oui. » Le registre glisse vers vous. « Et celle-là est écrite à la main. Elle n'est pas sur la liste habituelle. Vous voyez la même chose que moi. »",
+  "en": "\"There are lines missing, yes.\" The register slides across to you. \"And that one's handwritten. It's not on the usual list. You're seeing what I'm seeing.\"",
+  "es": "\"Faltan entradas, sí.\" El registro se desliza hacia usted. \"Y esta está escrita a mano. No figura en la lista habitual. Está viendo lo mismo que yo.\"",
+  "hu": "\"Hiányos, igen.\" A nyilvántartás átcsúszik magához. \"Ez meg kézzel van beírva. A szokásos listán nincs rajta. Maga is azt látja, amit én.\""
+ },
+ "council.investigator.advanced.sabotageTrail.answer.guard.alarm": {
+  "fr": "« On a cru que c'était encore de l'entretien. Le premier avertissement, on l'a laissé attendre. » Les lèvres se pincent. « Je sais. Dit comme ça, maintenant, c'est facile. »",
+  "en": "\"We thought it was more maintenance. We left the first warning waiting.\" Lips press together. \"I know. Easy to say it like that now.\"",
+  "es": "\"Creímos que era otra vez mantenimiento. El primer aviso lo dejamos esperando.\" Aprieta los labios. \"Ya lo sé. Dicho así, ahora, es fácil.\"",
+  "hu": "\"Azt hittük, megint karbantartás. Az első jelzést hagytuk várni.\" Összeszorul a száj. \"Tudom. Így utólag könnyű mondani.\""
+ },
+ "council.investigator.advanced.sabotageTrail.answer.foreman.damage": {
+  "fr": "« Ça s'use. Ça casse. Et ça choisit rarement un moment où on n'a rien à faire. » Vous reformulez la question ; la réponse revient mot pour mot.",
+  "en": "\"Things wear out. They break. And they rarely pick a moment when we've got nothing else on.\" You rephrase the question; the answer comes back word for word.",
+  "es": "\"Las cosas se gastan. Se rompen. Y casi nunca eligen un momento en que no tengamos nada que hacer.\" Usted reformula la pregunta; la respuesta vuelve palabra por palabra.",
+  "hu": "\"Elhasználódik. Eltörik. És ritkán akkor, amikor épp nincs más dolgunk.\" Másképp teszi fel a kérdést; a válasz szóról szóra ugyanaz."
+ },
+ "council.investigator.advanced.sabotageTrail.answer.foreman.maintenance": {
+  "fr": "Devant les traces d'outil, la version change. « Bon. Il y a peut-être eu une réparation. Pas inscrite au registre. » Tout à l'heure, c'était encore de l'usure.",
+  "en": "Faced with the tool marks, the story changes. \"All right. There may have been a repair. Not entered in the register.\" A moment ago, it was still wear and tear.",
+  "es": "Ante las marcas de herramientas, la versión cambia. \"Bueno. Puede que hubiera una reparación. No anotada en el registro.\" Hace un momento todavía era desgaste.",
+  "hu": "A szerszámnyomok láttán megváltozik a történet. \"Jó. Lehet, hogy volt egy javítás. A nyilvántartásba nem írták be.\" Az előbb még kopásról volt szó."
+ },
+ "council.investigator.advanced.voilardHunt.answer.gateGuard.entries": {
+  "fr": "« {victim} est bien rentré. Ça, je m'en souviens. Ressorti après ? Pas que je sache. » Un doigt levé vous arrête. « Pas que je sache. C'est ce que j'ai dit. »",
+  "en": "\"{victim} came back in, all right. That, I remember. Went out again after? Not that I know of.\" A raised finger stops you. \"Not that I know of. That's what I said.\"",
+  "es": "\"{victim} entró, eso sí. De eso me acuerdo. ¿Que volviera a salir? No que yo sepa.\" Un dedo levantado le detiene. \"No que yo sepa. Eso he dicho.\"",
+  "hu": "\"{victim} visszajött, az biztos. Arra emlékszem. Hogy utána megint kiment volna? Nem tudok róla.\" Egy feltartott ujj megállítja. \"Nem tudok róla. Ezt mondtam.\""
+ },
+ "council.investigator.advanced.voilardHunt.answer.gateGuard.sack": {
+  "fr": "« Plus tard, {huntingPartner}. Un sac sur le dos, lourd. On le voyait à sa façon de marcher. » Le reste ne revient pas. Un petit non de la tête.",
+  "en": "\"Later on, {huntingPartner}. A sack on his back, heavy. You could tell by the way he walked.\" The rest won't come. A small shake of the head.",
+  "es": "\"Más tarde, {huntingPartner}. Un saco a la espalda, pesado. Se le notaba al andar.\" Lo demás no vuelve. Un pequeño gesto de negación.",
+  "hu": "\"Később {huntingPartner}. Zsák a hátán, nehéz. A járásán látszott.\" A többi nem jön elő. Egy apró fejrázás."
+ },
+ "council.investigator.advanced.burnerLedger.answer.secretary.meetings": {
+  "fr": "« Après les convois, il y avait parfois des visites. Courtes. » Le calendrier reste fermé sur la table. « Non, vous ne les trouverez pas là-dedans. »",
+  "en": "\"After the convoys, there were visits sometimes. Short ones.\" The calendar stays shut on the table. \"No, you won't find them in there.\"",
+  "es": "\"Después de los convoyes, a veces había visitas. Cortas.\" El calendario sigue cerrado sobre la mesa. \"No, ahí no las va a encontrar.\"",
+  "hu": "\"A konvojok után néha voltak látogatások. Rövidek.\" A naptár csukva marad az asztalon. \"Nem, abban nem fogja megtalálni őket.\""
+ },
+ "council.investigator.advanced.burnerLedger.answer.secretary.ledger": {
+  "fr": "« Celle-ci, et celle-là : des livraisons privées. » Le doigt passe sur plusieurs marques, puis se retire. « Bon. Vous savez que je sais. On peut arrêter ce petit jeu. »",
+  "en": "\"This one, and that one: private deliveries.\" A finger passes over several marks, then withdraws. \"Fine. You know I know. We can stop this little game.\"",
+  "es": "\"Esta y esta otra: entregas privadas.\" El dedo pasa por varias marcas y luego se retira. \"Bueno. Usted sabe que yo lo sé. Podemos dejar este jueguecito.\"",
+  "hu": "\"Ez meg ez: magánszállítmányok.\" Egy ujj végigsiklik több jelen, aztán visszahúzódik. \"Jó. Tudja, hogy tudom. Befejezhetjük ezt a kis játékot.\""
+ },
+ "council.investigator.advanced.burnerLedger.answer.driver.packages": {
+  "fr": "« Des petits colis. Scellés. Pas après chaque convoi, mais toujours pour les mêmes gens du Conseil. » Un temps. « Ce qu'il y avait dedans ? J'en sais rien, et je vais pas vous raconter d'histoires. »",
+  "en": "\"Small parcels. Sealed. Not after every convoy, but always for the same Council people.\" A pause. \"What was inside? No idea, and I'm not going to spin you a story.\"",
+  "es": "\"Paquetes pequeños. Sellados. No después de cada convoy, pero siempre para la misma gente del Consejo.\" Una pausa. \"¿Qué había dentro? Ni idea, y no le voy a contar cuentos.\"",
+  "hu": "\"Kis csomagok. Lepecsételve. Nem minden konvoj után, de mindig ugyanazoknak a tanácsi embereknek.\" Kis szünet. \"Hogy mi volt bennük? Fogalmam sincs, és nem fogok mesélni magának.\""
+ },
+ "council.investigator.advanced.burnerLedger.answer.driver.girl": {
+  "fr": "« Sa fille. Une femme faite. Je l'ai vue chez les Brûleurs, une fois. Vivante. » La voix baisse. « On ne me l'a pas montrée pour me faire plaisir. Il fallait que le message arrive. »",
+  "en": "\"The adviser's daughter. A grown woman. I saw her with the Burners once. Alive.\" The voice drops. \"They didn't show her to me as a favour. They wanted the message to get through.\"",
+  "es": "\"Su hija. Una mujer hecha y derecha. La vi una vez con los Quemadores. Viva.\" Baja la voz. \"No me la enseñaron para darme el gusto. Querían que el mensaje llegara.\"",
+  "hu": "\"A lánya. Felnőtt nő. Egyszer láttam az Égetőknél. Élt.\" Lehalkul a hang. \"Nem azért mutatták meg, hogy örüljek. Azt akarták, hogy célba érjen az üzenet.\""
+ },
+ "council.investigator.advanced.burnerLedger.answer.adviser.payments": {
+  "fr": "{adviser} se redresse. « Rien de personnel. Des échanges diplomatiques. Il en faut, si on veut que les convois passent. Appelez ça comme vous voulez, ça reste ce que c'est. »",
+  "en": "{adviser} sits up straighter. \"Nothing personal. Diplomatic exchanges. You need them if you want the convoys to get through. Call it what you like, it is what it is.\"",
+  "es": "{adviser} se endereza. \"Nada personal. Intercambios diplomáticos. Hacen falta si se quiere que pasen los convoyes. Llámelo como quiera, es lo que es.\"",
+  "hu": "{adviser} kihúzza magát. \"Semmi személyes. Diplomáciai gesztusok. Ilyesmi kell, ha azt akarjuk, hogy átjussanak a konvojok. Nevezze, aminek akarja, attól még ugyanaz.\""
+ },
+ "council.investigator.advanced.burnerLedger.answer.adviser.daughter": {
+  "fr": "« Elle est vivante. » Cette fois, pas de démenti. « Ils me le rappellent. Et ils me rappellent ce qui lui arrivera si j'arrête de coopérer. » Le silence dure. « Vous feriez quoi, vous ? Non... ne répondez pas trop vite. »",
+  "en": "\"She's alive.\" No denial this time. \"They remind me. And they remind me what happens to her if I stop cooperating.\" The silence stretches. \"What would you do? No... don't answer too quickly.\"",
+  "es": "\"Está viva.\" Esta vez no lo niega. \"Me lo recuerdan. Y me recuerdan lo que le pasará si dejo de colaborar.\" El silencio se alarga. \"¿Usted qué haría? No... no responda tan deprisa.\"",
+  "hu": "\"Életben van.\" Ezúttal nincs tagadás. \"Emlékeztetnek rá. Arra is, mi lesz vele, ha nem működöm együtt.\" Hosszúra nyúlik a csend. \"Maga mit tenne? Ne... ne válaszoljon túl gyorsan.\""
+ },
+ "council.investigator.advanced.burnerLedger.answer.guard.visits": {
+  "fr": "« Toujours la même tête du Conseil. Des visites privées, après les convois. Plus d'une fois. » Le registre ordinaire se referme d'un coup sec. « Et rien là-dedans. C'est bien ça qui me gêne. »",
+  "en": "\"Same Council face every time. Private visits, after the convoys. More than once.\" The ordinary register snaps shut. \"And none of it in here. That's what bothers me.\"",
+  "es": "\"Siempre la misma cara del Consejo. Visitas privadas, después de los convoyes. Más de una vez.\" El registro ordinario se cierra de golpe. \"Y aquí no consta nada. Eso es lo que me molesta.\"",
+  "hu": "\"Mindig ugyanaz az arc a Tanácsból. Magánlátogatások, a konvojok után. Nem egyszer.\" A rendes nyilvántartás nagyot csattan, ahogy becsukódik. \"És itt semmi nyoma. Ez az, ami zavar.\""
+ },
+ "council.investigator.advanced.spoiledPaste.answer.cook.recipe": {
+  "fr": "« La recette habituelle. La cuisson habituelle. Je n'ai rien mis de nouveau. » Les yeux sont rougis par la vapeur et le manque de sommeil. « Je sais que ça ne vous arrange pas. C'est quand même ce que j'ai fait. »",
+  "en": "\"Same recipe. Same cooking. I didn't put in anything new.\" Eyes red from steam and lack of sleep. \"I know that doesn't help you. It's still what I did.\"",
+  "es": "\"La receta de siempre. La cocción de siempre. No eché nada nuevo.\" Los ojos, enrojecidos por el vapor y la falta de sueño. \"Ya sé que no le conviene. Pero es lo que hice.\"",
+  "hu": "\"A szokásos recept. A szokásos főzés. Semmi újat nem tettem bele.\" A szem vörös a gőztől és a kialvatlanságtól. \"Tudom, ez magának nem jön jól. Attól még így csináltam.\""
+ },
+ "council.investigator.advanced.spoiledPaste.answer.cook.water": {
+  "fr": "« De l'eau potable. Celle de la citerne commune, comme toujours. De l'eau de mycélium ? Dans ma cuisine ? C'est une drogue, ça, pas un assaisonnement. »",
+  "en": "\"Drinking water. From the common cistern, same as always. Mycelium water? In my kitchen? That's a drug, not a seasoning.\"",
+  "es": "\"Agua potable. La de la cisterna común, como siempre. ¿Agua de micelio? ¿En mi cocina? Eso es una droga, no un condimento.\"",
+  "hu": "\"Ivóvíz. A közös ciszternából, mint mindig. Micéliumvíz? Az én konyhámban? Az kábítószer, nem fűszer.\""
+ },
+ "council.investigator.advanced.spoiledPaste.answer.keeper.insects": {
+  "fr": "« La colonie mangeait, bougeait, se reproduisait. Rien d'anormal avant l'abattage. » Un temps pour y repenser, honnêtement. « Non. Je vous le dirais. »",
+  "en": "\"The colony was eating, moving, breeding. Nothing unusual before slaughter.\" A moment to think back, honestly. \"No. I'd tell you.\"",
+  "es": "\"La colonia comía, se movía, se reproducía. Nada raro antes del sacrificio.\" Un momento para pensarlo, de verdad. \"No. Se lo diría.\"",
+  "hu": "\"A telep evett, mozgott, szaporodott. Vágás előtt semmi rendellenes.\" Egy pillanat, hogy őszintén végiggondolja. \"Nem. Megmondanám.\""
+ },
+ "council.investigator.advanced.spoiledPaste.answer.server.pattern": {
+  "fr": "« La cruche. Tous ceux qui sont tombés avaient bu à cette cruche-là. » Vous reprenez les repas un par un, ensemble. « La même pâte, sans cette eau... y en a qui en ont mangé, et qui vont très bien. »",
+  "en": "\"The pitcher. Everyone who went down had drunk from that pitcher.\" You go back over the meals together, one by one. \"Same paste, without that water... some people ate it and they're perfectly fine.\"",
+  "es": "\"La jarra. Todos los que cayeron habían bebido de esa jarra.\" Repasan juntos las comidas, una por una. \"La misma pasta, sin esa agua... hay quien la comió y está perfectamente.\"",
+  "hu": "\"A kancsó. Mindenki, aki összeesett, abból ivott.\" Együtt veszik végig az étkezéseket, egyenként. \"Ugyanaz a pép, de abból a vízből nem ittak... ők ettek belőle, és semmi bajuk.\""
+ },
+ "council.investigator.advanced.spoiledPaste.answer.server.taste": {
+  "fr": "« Attendez... il y avait quelque chose de plus amer. Un goût de métal, de champignon. Sous le goût habituel de la citerne. » Ça revient en le disant, avec des trous. « Enfin, je crois. »",
+  "en": "\"Wait... there was something more bitter. A taste of metal, of mushroom. Under the usual cistern taste.\" It comes back in the telling, with gaps. \"I think so, anyway.\"",
+  "es": "\"Espere... había algo más amargo. Un gusto a metal, a hongo. Debajo del sabor de siempre de la cisterna.\" Vuelve al contarlo, con lagunas. \"Bueno, eso creo.\"",
+  "hu": "\"Várjon... volt benne valami keserűbb. Fémes, gombás íz. A szokásos ciszternaíz alatt.\" Beszéd közben jön vissza, foghíjasan. \"Legalábbis azt hiszem.\""
+ },
+ "council.investigator.advanced.spoiledPaste.answer.server.access": {
+  "fr": "« Les cuisiniers, les porteurs, nous, le nettoyage... ça passait. Pas de scellé, pas de registre. Je sais, vous voulez un nom. Mais tout le monde pouvait y toucher. »",
+  "en": "\"Cooks, porters, us, the cleaners... people came and went. No seal, no log. I know, you want a name. But anybody could get at it.\"",
+  "es": "\"Cocineros, porteadores, nosotros, la limpieza... pasaba gente. Sin precinto, sin registro. Ya sé, quiere un nombre. Pero cualquiera podía tocarla.\"",
+  "hu": "\"Szakácsok, hordárok, mi, a takarítók... jöttek-mentek. Pecsét nem volt, nyilvántartás sem. Tudom, nevet akar. De bárki hozzáférhetett.\""
+ },
+ "council.investigator.advanced.spoiledPaste.answer.orderly.symptoms": {
+  "fr": "« D'abord lourds, lents, à moitié endormis. La nausée est venue après. Ça, c'est une substance. Une infection, ça commence autrement. »",
+  "en": "\"Heavy, slow, half asleep first. The nausea came after. That's a substance. An infection starts differently.\"",
+  "es": "\"Primero pesadez, lentitud, medio dormidos. Las náuseas vinieron después. Eso es una sustancia. Una infección empieza de otra manera.\"",
+  "hu": "\"Először elnehezültek, lelassultak, félálomban voltak. A hányinger csak utána jött. Ez valamilyen szer. A fertőzés másképp kezdődik.\""
+ },
+ "council.investigator.advanced.spoiledPaste.answer.orderly.poison": {
+  "fr": "« De l'eau de mycélium. Les symptômes correspondent à cette drogue. » Une main se lève avant votre question suivante. « Je peux vous dire ça. Pas qui l'a versée dans l'eau potable, ni exactement quand. »",
+  "en": "\"Mycelium water. The symptoms fit that drug.\" A hand comes up before your next question. \"I can tell you that. Not who put it in the drinking water, or exactly when.\"",
+  "es": "\"Agua de micelio. Los síntomas encajan con esa droga.\" Una mano se alza antes de su siguiente pregunta. \"Eso puedo decírselo. No quién la echó al agua potable, ni cuándo exactamente.\"",
+  "hu": "\"Micéliumvíz. A tünetek illenek ehhez a kábítószerhez.\" Egy kéz emelkedik fel a következő kérdése előtt. \"Ennyit tudok mondani. Azt nem, ki öntötte az ivóvízbe, és pontosan mikor.\""
+ },
+ "council.investigator.advanced.forgedWorkPass.answer.mechanic.purchase": {
+  "fr": "« Oui, je l'ai acheté après les heures. Une réparation privée, urgente. Ça payait mieux que d'attendre le bon vouloir du bureau. » Un long souffle. « Je sais, ça ne vous plaît pas. »",
+  "en": "\"Yes, I bought it after hours. A private repair, urgent. It paid better than waiting on the office's good pleasure.\" A long breath out. \"I know, you don't like it.\"",
+  "es": "\"Sí, lo compré fuera de horario. Una reparación privada, urgente. Pagaba mejor que esperar a que la oficina tuviera a bien.\" Un largo resoplido. \"Ya sé que no le gusta.\"",
+  "hu": "\"Igen, munkaidő után vettem. Sürgős magánjavítás volt. Jobban fizetett, mint kivárni, míg az iroda kegyeskedik.\" Hosszú sóhaj. \"Tudom, ez magának nem tetszik.\""
+ },
+ "council.investigator.advanced.forgedWorkPass.answer.mechanic.seller": {
+  "fr": "Un coup d'œil au numéro en double, un autre vers la porte. « {clerk}. C'est là que j'ai acheté le laissez-passer. Moins fort, s'il vous plaît. »",
+  "en": "A glance at the duplicate number, another at the door. \"{clerk}. That's who sold me the pass. Keep your voice down, please.\"",
+  "es": "Una mirada al número duplicado, otra hacia la puerta. \"{clerk}. Ahí compré el pase. Más bajo, por favor.\"",
+  "hu": "Egy pillantás a kettős sorszámra, egy másik az ajtó felé. \"{clerk}. Tőle vettem az engedélyt. Halkabban, kérem.\""
+ },
+ "council.investigator.advanced.forgedWorkPass.answer.clerk.serial": {
+  "fr": "« Ce numéro appartient déjà à un vrai laissez-passer. Pour le choisir, il fallait avoir le registre sous les yeux. » La phrase est dite. Trop tard pour la reprendre.",
+  "en": "\"That number already belongs to a genuine pass. To pick it, you'd have needed the register right in front of you.\" The words are out. Too late to take them back.",
+  "es": "\"Ese número ya pertenece a un pase auténtico. Para elegirlo había que tener el registro delante.\" La frase ya está dicha. Demasiado tarde para retirarla.",
+  "hu": "\"Ez a szám már egy valódi engedélyhez tartozik. Hogy ezt válassza, ahhoz a nyilvántartásnak ott kellett lennie az orra előtt.\" Kimondta. Már nem szívhatja vissza."
+ },
+ "council.investigator.advanced.silentAlarm.answer.runner.return": {
+  "fr": "« Je rentrais de l'extérieur. L'équipe m'a vu passer, demandez-leur. » Les noms suivent, sans une hésitation.",
+  "en": "\"I was coming in from outside. The team saw me go by. Ask them.\" The names follow without a moment's hesitation.",
+  "es": "\"Volvía de fuera. El equipo me vio pasar, pregúnteles.\" Los nombres llegan sin una sola duda.",
+  "hu": "\"Odakintről jöttem vissza. A csapat látott, kérdezze meg őket.\" A nevek gondolkodás nélkül jönnek."
+ },
+ "council.investigator.advanced.silentAlarm.answer.guard.trigger": {
+  "fr": "« J'ai pensé à une ligne de terrain. Sur le coup. » Un claquement de langue pour imiter le bruit. « Mais ce bruit-là... on aurait dit qu'on tirait le mécanisme à la main. »",
+  "en": "\"I thought it was a field line. At the time.\" A click of the tongue to copy the sound. \"But that snap... sounded like somebody pulling the mechanism by hand.\"",
+  "es": "\"Pensé en una línea exterior. En ese momento.\" Un chasquido de lengua para imitar el ruido. \"Pero ese ruido... parecía que alguien tiraba del mecanismo a mano.\"",
+  "hu": "\"A külső jelzővezetékre gondoltam. Akkor.\" Egy nyelvcsettintés, hogy utánozza a hangot. \"De az a hang... mintha kézzel húzták volna meg a szerkezetet.\""
+ },
+ "council.investigator.advanced.silentAlarm.answer.guard.order": {
+  "fr": "« L'ordre d'inspection venait du greffe. C'est le greffe qui nous a fait dégager le passage. » Un pli se creuse entre les sourcils. « On vous raconte autre chose, là-bas ? »",
+  "en": "\"The inspection order came from the clerk's office. The clerk's the one who had us clear the passage.\" A crease deepens between the brows. \"You're hearing something different over there?\"",
+  "es": "\"La orden de inspección venía de la secretaría. Fue la secretaría la que nos hizo despejar el pasillo.\" Frunce el ceño. \"¿Allí le cuentan otra cosa?\"",
+  "hu": "\"Az ellenőrzési parancs az írnoktól jött. Az írnok küldött el minket a folyosóról.\" Ránc mélyül a szemöldökök között. \"Ott magának mást mondanak?\""
+ },
+ "council.investigator.advanced.silentAlarm.answer.clerk.order": {
+  "fr": "« Non. Je n'ai donné aucun ordre pour vider ce couloir. » Chaque mot est posé à part, et rien ne vient après.",
+  "en": "\"No. I gave no order to clear that corridor.\" Each word is set down on its own, and nothing follows.",
+  "es": "\"No. No di ninguna orden de desalojar ese pasillo.\" Cada palabra va por separado, y después no viene nada más.",
+  "hu": "\"Nem. Nem adtam parancsot annak a folyosónak a kiürítésére.\" Minden szó külön hangzik el, és utána semmi."
+ },
+ "council.investigator.advanced.silentAlarm.answer.clerk.paper": {
+  "fr": "La coupe, les fibres, les notations : vous retrouvez le papier de son bureau. Les deux feuilles sont rapprochées, écartées, rapprochées encore. « Oui. C'est le même. »",
+  "en": "The cut, the fibres, the notations: it's the paper from that office. The two sheets are brought together, pulled apart, brought together again. \"Yes. It's the same.\"",
+  "es": "El corte, las fibras, las anotaciones: es el papel de su oficina. Las dos hojas se acercan, se separan, vuelven a acercarse. \"Sí. Es el mismo.\"",
+  "hu": "A vágás, a rostok, a jelölések: az irodájából való papír. A két lapot egymás mellé teszi, széthúzza, aztán újra összeilleszti. \"Igen. Ugyanaz.\""
+ },
+ "council.investigator.advanced.silentAlarm.answer.porter.corridor": {
+  "fr": "« On nous a tous fait sortir. Une inspection, soi-disant. Personne ne l'avait annoncée. » L'heure flotte un peu ; l'ordre des choses, non. « L'alarme, c'est venu juste après. »",
+  "en": "\"They sent all of us out. An inspection, supposedly. Nobody had announced one.\" The time is a bit hazy; the order of things isn't. \"The alarm came right after.\"",
+  "es": "\"Nos hicieron salir a todos. Una inspección, por lo visto. Nadie la había anunciado.\" La hora baila un poco; el orden de las cosas, no. \"La alarma vino justo después.\"",
+  "hu": "\"Mindenkit kiküldtek. Állítólag ellenőrzés. Előre senki sem szólt.\" Az időpont kicsit bizonytalan, a sorrend nem. \"A riadó közvetlenül utána jött.\""
+ },
+ "council.investigator.advanced.silentAlarm.answer.porter.satchel": {
+  "fr": "« Lourd. Et ça faisait ce bruit d'étuis qui se cognent. Des étuis de sceaux, vu la forme aussi. » Deux mains dessinent le volume dans l'air.",
+  "en": "\"Heavy. And it made that sound of cases knocking together. Seal cases, going by the shape too.\" Two hands sketch the bulk in the air.",
+  "es": "\"Pesado. Y se oía ese ruido de estuches que chocan. Estuches de sellos, también por la forma.\" Dos manos dibujan el volumen en el aire.",
+  "hu": "\"Nehéz volt. És az a hang, ahogy tokok koccannak egymáshoz. Pecséttokok, a formájuk alapján is.\" Két kéz rajzolja ki a levegőben a méretét."
+ },
+ "council.investigator.advanced.blackenedKnife.answer.server.argument": {
+  "fr": "« Une dette. Ils se criaient dessus pour une dette. Mais ça, c'était bien avant. » Une grimace quand le pansement tire. « On m'est tombé dessus des heures après. Des heures. »",
+  "en": "\"A debt. They were yelling at each other over a debt. But that was well before.\" A wince as the dressing pulls. \"I got jumped hours later. Hours.\"",
+  "es": "\"Una deuda. Se gritaban por una deuda. Pero eso fue mucho antes.\" Una mueca cuando tira el vendaje. \"Me atacaron horas después. Horas.\"",
+  "hu": "\"Tartozás. Egy tartozás miatt ordítoztak. De az jóval korábban volt.\" Fintor, ahogy a kötés meghúzódik. \"Órákkal később estek nekem. Órákkal.\""
+ },
+ "council.investigator.advanced.blackenedKnife.answer.server.attacker": {
+  "fr": "« L'odeur, surtout. Du désinfectant. Et du linge mouillé. » Les yeux se ferment un instant, pour la retrouver. « Ça, je l'ai encore dans le nez. »",
+  "en": "\"The smell, mostly. Disinfectant. And wet laundry.\" Eyes close for a moment, chasing it. \"I can still smell it.\"",
+  "es": "\"El olor, sobre todo. Desinfectante. Y ropa mojada.\" Cierra los ojos un instante, buscándolo. \"Todavía lo tengo metido en la nariz.\"",
+  "hu": "\"Főleg a szag. Fertőtlenítő. Meg nedves ruha.\" Egy pillanatra lehunyja a szemét, hogy visszaidézze. \"Még most is az orromban van.\""
+ },
+ "council.investigator.advanced.blackenedKnife.answer.orderly.treatment": {
+  "fr": "« La lame est entrée de biais, par en dessous, vers la gauche... » Le rapport est pourtant encore dans votre poche. Quand vous le faites remarquer, la phrase s'arrête net.",
+  "en": "\"The blade went in at an angle, from below, towards the left...\" The report is still in your pocket, though. When you point that out, the sentence stops dead.",
+  "es": "\"La hoja entró en diagonal, desde abajo, hacia la izquierda...\" Sin embargo, usted todavía tiene el informe en el bolsillo. Cuando lo señala, la frase se corta en seco.",
+  "hu": "\"A penge ferdén ment be, alulról, balra...\" Pedig a jelentés még a zsebében van. Amikor ezt szóvá teszi, a mondat félbeszakad."
+ },
+ "council.investigator.advanced.blackenedKnife.answer.orderly.night": {
+  "fr": "« Dans le service. Toute la nuit. Sans personne. » Les mots tombent un par un, le temps que vous écriviez. « C'est tout ce que je peux vous dire. »",
+  "en": "\"On the ward. All night. Nobody else there.\" The words come one at a time, as fast as you can write them. \"That's all I can tell you.\"",
+  "es": "\"En la sala. Toda la noche. Sin nadie.\" Las palabras llegan de una en una, al ritmo de su pluma. \"Es todo lo que puedo decirle.\"",
+  "hu": "\"A részlegen. Egész éjjel. Senki más nem volt ott.\" A szavak egyenként jönnek, épp olyan tempóban, ahogy jegyzetel. \"Ennyit tudok mondani.\""
+ },
+ "council.investigator.advanced.blackenedKnife.answer.cook.noise": {
+  "fr": "« Ça s'est bousculé. La tablette a cogné contre le mur. Et puis quelqu'un est sorti, sans bruit. » Un haussement d'épaules, la louche toujours à la main. « Ça n'a pas duré. »",
+  "en": "\"A scuffle. The shelf banged against the wall. Then someone slipped out, quiet as anything.\" A shrug, ladle still in hand. \"It didn't last.\"",
+  "es": "\"Hubo un forcejeo. La estantería golpeó la pared. Y luego alguien salió, sin hacer ruido.\" Se encoge de hombros, todavía con el cucharón en la mano. \"No duró nada.\"",
+  "hu": "\"Dulakodás volt. A polc nekicsapódott a falnak. Aztán valaki kiosont, hangtalanul.\" Vállrándítás, a merőkanál még mindig a kézben. \"Nem tartott sokáig.\""
+ },
+ "council.investigator.advanced.blackenedKnife.answer.cook.cloth": {
+  "fr": "« Un de nos chiffons ? Non. Touchez. C'est plus fin. Et lavé aux produits, ça se sent. » Le tissu vous revient entre les doigts. « Pas de chez nous. »",
+  "en": "\"One of our cloths? No. Feel it. Finer weave. And washed with chemicals, you can smell it.\" The cloth is pressed back into your fingers. \"Not ours.\"",
+  "es": "\"¿Uno de nuestros trapos? No. Tóquelo. Es más fino. Y lavado con productos, se nota.\" El trapo vuelve a sus manos. \"De aquí no es.\"",
+  "hu": "\"A mi rongyunk? Nem. Fogja meg. Finomabb. És vegyszerrel mosták, érezni.\" A rongy visszakerül a kezébe. \"Nem a miénk.\""
+ },
+ "council.investigator.advanced.emptyCrate.answer.storekeeper.ledger": {
+  "fr": "« Cette signature, c'est le transfert interne. Interne. » Un trait d'ongle sous le mot. « Pas un passage de la porte du Bastion. Ne faites pas dire au registre ce qu'il ne dit pas. »",
+  "en": "\"That signature covers the internal transfer. Internal.\" A fingernail underlines the word. \"Not a crossing of the Bastion gate. Don't make the register say what it doesn't.\"",
+  "es": "\"Esa firma es de la transferencia interna. Interna.\" Una uña subraya la palabra. \"No de una salida por la puerta del Bastión. No le haga decir al registro lo que no dice.\"",
+  "hu": "\"Ez az aláírás a belső átadásról szól. Belső.\" Egy köröm aláhúzza a szót. \"Nem a Bástya kapuján való áthaladásról. Ne adjon olyat a nyilvántartás szájába, amit nem mond.\""
+ },
+ "council.investigator.advanced.emptyCrate.answer.storekeeper.seal": {
+  "fr": "« La porte latérale. Le sceau a été cassé, puis remplacé. Regardez, le nouveau n'a pas la même teinte. » Un reniflement. « On comptait sur nous pour ne pas regarder de trop près. »",
+  "en": "\"The side door. The seal was broken, then replaced. Look, the new one isn't the same colour.\" A sniff. \"Someone was counting on us not looking too closely.\"",
+  "es": "\"La puerta lateral. El sello se rompió y luego lo cambiaron. Mire, el nuevo no tiene el mismo color.\" Un resoplido. \"Alguien contaba con que no miráramos demasiado de cerca.\"",
+  "hu": "\"Az oldalajtó. A pecsétet feltörték, aztán kicserélték. Nézze, az új nem ugyanolyan színű.\" Szipogás. \"Valaki arra számított, hogy nem nézünk oda túl alaposan.\""
+ },
+ "council.investigator.advanced.emptyCrate.answer.guard.shift": {
+  "fr": "« Personne d'autre au poste, un petit moment. L'autre garde était parti régler une bagarre. » Puis, trop vite : « Un petit moment, ça ne veut pas dire que je regardais ailleurs. »",
+  "en": "\"Nobody else at the post, for a little while. The other guard had gone to sort out a fight.\" Then, too quickly: \"A little while doesn't mean I was looking the other way.\"",
+  "es": "\"Nadie más en el puesto, durante un rato. El otro guardia había ido a poner orden en una pelea.\" Luego, demasiado rápido: \"Un rato no quiere decir que estuviera mirando hacia otro lado.\"",
+  "hu": "\"Egy kis ideig senki más nem volt az őrhelyen. A másik őr elment elintézni egy verekedést.\" Aztán túl gyorsan: \"Attól, hogy egy kis ideig, még nem néztem máshová.\""
+ },
+ "council.investigator.advanced.emptyCrate.answer.fence.boards": {
+  "fr": "« Quelqu'un de la garde, en uniforme. Ça cassait des planches derrière un poêle, dans le quartier bas. Oui, j'ai vu. » Un regard en biais. « Ça vous étonne que je regarde autre chose que des prix ? »",
+  "en": "\"Someone from the guard, in uniform. Breaking up boards behind a stove, down in the Lower District. Yes, I saw.\" A sidelong look. \"Surprised I look at anything besides prices?\"",
+  "es": "\"Alguien de la guardia, de uniforme. Rompía tablas detrás de una estufa, en el barrio bajo. Sí, lo vi.\" Una mirada de reojo. \"¿Le sorprende que me fije en algo más que en los precios?\"",
+  "hu": "\"Valaki az őrségtől, egyenruhában. Deszkákat tördelt egy kályha mögött az alsó negyedben. Igen, láttam.\" Ferde pillantás. \"Meglepi, hogy nem csak az árakat nézem?\""
+ },
+ "council.investigator.advanced.emptyCrate.answer.fence.debt": {
+  "fr": "« De la bouffe. Des médicaments. Ça s'empile, les ardoises de ce garde-là. Le plus discrètement possible, mais ça s'empile. » La voix baisse d'elle-même.",
+  "en": "\"Food. Medicine. That guard's tabs keep piling up. As quietly as possible, but they pile up.\" The voice drops on its own.",
+  "es": "\"Comida. Medicinas. Las deudas de ese guardia se van amontonando. Lo más discretamente posible, pero se amontonan.\" La voz baja sola.",
+  "hu": "\"Kaja. Gyógyszer. Annak az őrnek csak gyűlnek a tartozásai. Amilyen csendben csak lehet, de gyűlnek.\" A hang magától halkul el."
+ },
+ "council.investigator.advanced.tributeReserve.answer.storekeeper.shortfall": {
+  "fr": "« J'ai inscrit les manques. À chaque fois. Sur ordre écrit. Écrit. Je n'ai pas décidé ça dans mon coin. »",
+  "en": "\"I recorded the shortages. Every time. On written orders. Written. I didn't decide this off in a corner.\"",
+  "es": "\"Anoté las faltas. Todas las veces. Por orden escrita. Escrita. No fue algo que decidiera en mi rincón.\"",
+  "hu": "\"Bejegyeztem a hiányt. Minden alkalommal. Írásos utasításra. Írásosra. Nem a magam fejétől döntöttem el.\""
+ },
+ "council.investigator.advanced.tributeReserve.answer.storekeeper.order": {
+  "fr": "Un doigt se pose sur le contreseing du conseiller. « C'est de là que ça venait. Pas de moi. Vous comptez le lui demander aussi ? »",
+  "en": "A finger comes down on the adviser's countersignature. \"That's where it came from. Not me. Are you going to ask them about it too?\"",
+  "es": "Un dedo se posa sobre la contrafirma del consejero. \"De ahí venía. No de mí. ¿Piensa preguntárselo también?\"",
+  "hu": "Egy ujj rábök a tanácsos ellenjegyzésére. \"Innen jött az utasítás. Nem tőlem. Akkor őt is meg fogja kérdezni erről?\""
+ },
+ "council.investigator.advanced.tributeReserve.answer.guard.route": {
+  "fr": "« Quand le sceau du conseiller apparaissait, je devais laisser faire. À chaque fois. » Un regard sur votre plume. « Vous allez écrire que je ne surveillais pas ? »",
+  "en": "\"When the adviser's seal showed up, I was to let it through. Every time.\" A glance at your pen. \"Are you going to write that I wasn't watching?\"",
+  "es": "\"Cuando aparecía el sello del consejero, tenía que dejarlo pasar. Siempre.\" Una mirada a su pluma. \"¿Va a escribir que no vigilaba?\"",
+  "hu": "\"Ha a tanácsos pecsétje feltűnt, hagynom kellett. Minden alkalommal.\" Egy pillantás a tollára. \"Azt fogja írni, hogy nem figyeltem?\""
+ },
+ "council.investigator.advanced.tributeReserve.answer.scavenger.cache": {
+  "fr": "« Une pièce sèche, scellée, dans le quartier supérieur. Une réserve pour les coups durs. » Puis, plus bas : « Une vraie réserve. Pas une planque pour revendre demain. »",
+  "en": "\"A dry, sealed room in the upper district. A reserve for hard times.\" Then, more quietly: \"A real reserve. Not a stash to sell off tomorrow.\"",
+  "es": "\"Una habitación seca y sellada en el barrio alto. Una reserva para los malos tiempos.\" Luego, más bajo: \"Una reserva de verdad. No un escondite para revender mañana.\"",
+  "hu": "\"Száraz, lepecsételt helyiség a felső negyedben. Tartalék a nehéz időkre.\" Aztán halkabban: \"Igazi tartalék. Nem rejtekhely, hogy holnap eladják.\""
+ },
+ "council.investigator.advanced.tributeReserve.answer.adviser.shortfall": {
+  "fr": "« Le magasinier vole. Vous avez des manques, vous avez la personne qui tient les stocks. Que vous faut-il de plus ? » Le coupable était choisi avant la fin de votre question.",
+  "en": "\"The storekeeper is stealing. You have shortages, you have the person who keeps the stock. What more do you need?\" The culprit was chosen before you'd finished asking.",
+  "es": "\"El almacenero roba. Tiene faltas y tiene a quien lleva las existencias. ¿Qué más necesita?\" El culpable estaba elegido antes de que usted acabara la pregunta.",
+  "hu": "\"A raktáros lop. Van hiány, és megvan az is, aki a készletet kezeli. Mi kell még?\" A bűnöst már azelőtt kiválasztották, hogy a kérdése végére ért volna."
+ },
+ "council.investigator.advanced.tributeReserve.answer.adviser.purpose": {
+  "fr": "« Oui, une réserve illégale. Si les Brûleurs nous coupent du dehors, ou s'ils exigent tout d'un coup, vous préférez qu'on ouvre un registre vide ? » Un long souffle. « Je n'ai pas demandé l'autorisation. C'est vrai. »",
+  "en": "\"Yes, an illegal reserve. If the Burners cut us off from outside, or demand everything at once, would you rather we opened an empty ledger?\" A long breath out. \"I didn't ask permission. That's true.\"",
+  "es": "\"Sí, una reserva ilegal. Si los Quemadores nos aíslan o lo exigen todo de golpe, ¿prefiere que abramos un registro vacío?\" Un largo suspiro. \"No pedí permiso. Eso es cierto.\"",
+  "hu": "\"Igen, törvénytelen tartalék. Ha az Égetők elvágnak minket, vagy egyszerre követelnek mindent, inkább üres nyilvántartást nyissunk ki?\" Hosszú sóhaj. \"Nem kértem engedélyt. Ez igaz.\""
+ },
+ "council.investigator.advanced.sweetSleep.answer.preacher.drink": {
+  "fr": "« J'ai bu à la cruche commune. Oui. Et j'ai gardé toute ma tête, du début à la fin. » Bras croisés, le regard vous met au défi de continuer.",
+  "en": "\"I drank from the common pitcher. Yes. And I kept my wits about me from start to finish.\" Arms folded, the look dares you to go on.",
+  "es": "\"Bebí de la jarra común. Sí. Y no perdí la cabeza en ningún momento.\" Con los brazos cruzados, la mirada le desafía a seguir.",
+  "hu": "\"Ittam a közös kancsóból. Igen. És elejétől végéig tiszta fejjel.\" Összefont karral, a tekintete kihívóan várja a folytatást."
+ },
+ "council.investigator.advanced.sweetSleep.answer.server.collector": {
+  "fr": "« Un messager l'a prise avant l'ouverture. Avec le sceau de l'officiel. » Une hésitation, puis, plus bas : « Le sceau était là. C'est ce que j'ai vu, moi. »",
+  "en": "\"A messenger took it before we opened. With the official's seal.\" A hesitation, then, quieter: \"The seal was there. That's what I saw, anyway.\"",
+  "es": "\"Un mensajero se la llevó antes de abrir. Con el sello del funcionario.\" Una vacilación y luego, más bajo: \"El sello estaba. Eso es lo que yo vi.\"",
+  "hu": "\"Nyitás előtt egy küldönc elvitte. A hivatalnok pecsétjével.\" Habozás, aztán halkabban: \"A pecsét ott volt. Én ezt láttam.\""
+ },
+ "council.investigator.advanced.sweetSleep.answer.medic.symptoms": {
+  "fr": "« La Mange-Douce ? Non. Ça, c'est une masse jaune, vivante. L'odeur sucrée vous calme, le corps s'alourdit, la paralysie monte, et elle digère ce qu'elle a immobilisé. » Retour aux notes. « Ici, pas de masse, pas de contact, pas de paralysie qui monte. Ça ne colle pas. »",
+  "en": "\"Mange-Douce? No. That's a living yellow mass. The sweet smell calms you, your body grows heavy, the paralysis creeps up, and it digests whatever it's pinned down.\" Back to the notes. \"Here: no mass, no contact, no creeping paralysis. It doesn't fit.\"",
+  "es": "\"¿La Mange-Douce? No. Eso es una masa amarilla, viva. El olor dulce te calma, el cuerpo pesa, la parálisis va subiendo y digiere lo que ha inmovilizado.\" Vuelta a las notas. \"Aquí no hay masa, ni contacto, ni parálisis que suba. No encaja.\"",
+  "hu": "\"A Mange-Douce? Nem. Az egy sárga, élő tömeg. Az édes szag megnyugtat, a test elnehezül, kúszik felfelé a bénulás, és megemészti, amit mozdulatlanná tett.\" Vissza a jegyzetekhez. \"Itt nincs tömeg, nincs érintkezés, nincs kúszó bénulás. Nem illik rá.\""
+ },
+ "council.investigator.advanced.sweetSleep.answer.medic.dose": {
+  "fr": "« De l'eau de mycélium concentrée. Utilisée comme sédatif. À cette dose, des adultes déjà épuisés peuvent s'effondrer. » Deux petites tapes sur les notes. « Pas besoin d'aller chercher une bête pour expliquer ça. »",
+  "en": "\"Concentrated mycelium water. Used as a sedative. At that dose, adults who are already exhausted can drop.\" Two light taps on the notes. \"No need to go looking for a creature to explain this.\"",
+  "es": "\"Agua de micelio concentrada. Usada como sedante. A esa dosis, adultos ya agotados pueden desplomarse.\" Dos golpecitos en las notas. \"No hace falta ir a buscar a ningún bicho para explicar esto.\"",
+  "hu": "\"Tömény micéliumvíz. Nyugtatóként használják. Ekkora adagtól a már amúgy is kimerült felnőttek összeeshetnek.\" Két kis koppintás a jegyzetekre. \"Ehhez nem kell semmiféle lényt keresgélni.\""
+ },
+ "council.investigator.advanced.sweetSleep.answer.official.order": {
+  "fr": "« Je n'ai jamais donné cet ordre. Et ce sceau est une mauvaise copie. » Le document vous revient avant que vous ayez fini.",
+  "en": "\"I never gave that order. And that seal is a poor copy.\" The document is back in your hands before you've finished.",
+  "es": "\"Jamás di esa orden. Y ese sello es una mala copia.\" El documento vuelve a sus manos antes de que usted termine.",
+  "hu": "\"Soha nem adtam ki azt a parancsot. A pecsét pedig rossz másolat.\" Az irat visszakerül magához, mielőtt befejezné."
+ },
+ "council.investigator.advanced.sweetSleep.answer.official.unrest": {
+  "fr": "La résistance tombe d'un coup. « Oui. Certains agitateurs ont reçu un sédatif avant le vote. Sur mon ordre. On s'attendait à des violences. » Le regard redevient dur. « Vous auriez préféré qu'on attende les premiers coups ? »",
+  "en": "The resistance gives way all at once. \"Yes. Some agitators were given a sedative before the vote. On my orders. We expected violence.\" The look hardens again. \"Would you rather we'd waited for the first blows?\"",
+  "es": "La resistencia se viene abajo de golpe. \"Sí. Algunos agitadores recibieron un sedante antes de la votación. Por orden mía. Se esperaba violencia.\" La mirada vuelve a endurecerse. \"¿Habría preferido que esperásemos a los primeros golpes?\"",
+  "hu": "Az ellenállás egyszerre omlik össze. \"Igen. Néhány hangadó nyugtatót kapott a szavazás előtt. Az én parancsomra. Erőszaktól tartottunk.\" A tekintet újra megkeményedik. \"Inkább megvártuk volna az első ütéseket?\""
+ },
+ "council.investigator.advanced.closedWard.answer.medic.refusal": {
+  "fr": "« Pas encore au seuil d'urgence. Les doses étaient réservées aux détresses respiratoires. » Une pause. « Je vous donne la règle. Ne me demandez pas si elle me plaît. »",
+  "en": "\"Not yet at the emergency threshold. The doses were reserved for respiratory distress.\" A pause. \"I'm giving you the rule. Don't ask me whether I like it.\"",
+  "es": "\"Todavía no alcanzaba el umbral de urgencia. Las dosis estaban reservadas para dificultades respiratorias graves.\" Una pausa. \"Le doy la norma. No me pregunte si me gusta.\"",
+  "hu": "\"Még nem érte el a sürgősségi küszöböt. Az adagokat a súlyos légzési bajokra tartogattuk.\" Szünet. \"A szabályt mondom el. Azt ne kérdezze, tetszik-e.\""
+ },
+ "council.investigator.advanced.closedWard.answer.medic.stock": {
+  "fr": "« Pas une dose. Ni dans le registre ni dans l'armoire. Et non, il n'y a pas de tiroir secret. »",
+  "en": "\"Not one dose. Not in the ledger, not in the cabinet. And no, there's no secret drawer.\"",
+  "es": "\"Ni una dosis. Ni en el registro ni en el armario. Y no, no hay ningún cajón secreto.\"",
+  "hu": "\"Egy adag sem. Se a nyilvántartásban, se a szekrényben. És nem, nincs titkos fiók.\""
+ },
+ "council.investigator.advanced.closedWard.answer.clerk.order": {
+  "fr": "« Les stocks sont passés sous le minimum de réserve. Le Conseil a imposé ce triage à ce moment-là. Temporaire, d'après le texte. » Un ongle tapote le mot. « Temporaire. »",
+  "en": "\"Stocks fell below the reserve minimum. That's when the Council imposed this triage. Temporary, according to the text.\" A fingernail taps the word. \"Temporary.\"",
+  "es": "\"Las existencias bajaron del mínimo de reserva. Fue entonces cuando el Consejo impuso este triaje. Temporal, según el texto.\" Una uña golpea la palabra. \"Temporal.\"",
+  "hu": "\"A készlet a tartalékminimum alá esett. A Tanács akkor rendelte el ezt a betegosztályozást. A szöveg szerint ideiglenesen.\" Egy köröm megkopogtatja a szót. \"Ideiglenesen.\""
+ },
+ "council.investigator.advanced.closedWard.answer.clerk.exception": {
+  "fr": "« Pour un cas classé non urgent, personne de service n'avait le droit de passer outre. Personne. » Les mains quittent le dossier. « Vous me demandez qui aurait pu désobéir. C'est une autre question. »",
+  "en": "\"For a case classed as non-urgent, nobody on duty had the right to override it. Nobody.\" The hands come off the file. \"You're asking who could have disobeyed. That's another question.\"",
+  "es": "\"Para un caso clasificado como no urgente, nadie de servicio tenía derecho a saltarse la norma. Nadie.\" Las manos se apartan del expediente. \"Me pregunta quién podría haber desobedecido. Esa es otra pregunta.\"",
+  "hu": "\"Nem sürgősnek minősített esetben senki szolgálatban lévőnek nem volt joga felülírni. Senkinek.\" A kezek lekerülnek az aktáról. \"Maga azt kérdezi, ki szeghette volna meg. Az más kérdés.\""
+ },
+ "council.investigator.advanced.closedWard.answer.storekeeper.shelves": {
+  "fr": "« Vides. J'ai compté, puis j'ai recompté. Rien sur ces étagères. » Un souffle par le nez. « J'aurais préféré une erreur de comptes. »",
+  "en": "\"Empty. I counted, then I counted again. Nothing on those shelves.\" A breath out through the nose. \"I'd rather it had been a counting error.\"",
+  "es": "\"Vacías. Conté y volví a contar. Nada en esas estanterías.\" Un resoplido por la nariz. \"Habría preferido un error de cuentas.\"",
+  "hu": "\"Üresek. Megszámoltam, aztán újra. Azokon a polcokon semmi sem volt.\" Egy szusszanás az orron át. \"Jobban örültem volna egy számolási hibának.\""
+ },
+ "council.investigator.advanced.closedWard.answer.storekeeper.convoy": {
+  "fr": "« Le convoi s'est perdu dehors. Une Crocheuse. » Un temps, pour vous laisser noter. « Et non, rien n'est arrivé pour le remplacer. Toujours rien. »",
+  "en": "\"The convoy was lost outside. A Crocheuse.\" A pause, to let you write it down. \"And no, nothing's come to replace it. Still nothing.\"",
+  "es": "\"El convoy se perdió fuera. Una Crocheuse.\" Una pausa, para dejarle anotarlo. \"Y no, no ha llegado nada para sustituirlo. Todavía nada.\"",
+  "hu": "\"A konvoj odakint veszett el. Egy Crocheuse.\" Kis szünet, hogy maga leírhassa. \"És nem, semmi sem jött helyette. Azóta sem.\""
+ },
+ "council.investigator.advanced.closedWard.answer.partner.delay": {
+  "fr": "« Une dette de plus à l'Infirmerie... Je pensais à ce qu'on allait manger. Au travail qu'on risquait de perdre. » Deux mains vides se retournent sur la table. « Oui. Voilà à quoi je pensais. »",
+  "en": "\"One more debt to the Infirmary... I was thinking about what we'd eat. About the work we might lose.\" Two empty hands turn over on the table. \"Yes. That's what I was thinking about.\"",
+  "es": "\"Otra deuda con la Enfermería... Pensaba en qué íbamos a comer. En el trabajo que podíamos perder.\" Dos manos vacías se dan la vuelta sobre la mesa. \"Sí. En eso pensaba.\"",
+  "hu": "\"Még egy tartozás a gyengélkedőnek... Arra gondoltam, mit fogunk enni. Hogy elveszíthetjük a munkát.\" Két üres kéz fordul fel az asztalon. \"Igen. Erre gondoltam.\""
+ },
+ "council.investigator.advanced.fourSurvivors.answer.leader.accusation": {
+  "fr": "\"Derek a quitté la formation. Trois personnes sont restées derrière alors qu'on pouvait encore les récupérer.\" Le chef récite ça d'une traite, sans une hésitation, comme un rapport appris par cœur.",
+  "en": "\"Derek broke formation. Three people were left behind when we could still have recovered them.\" The leader rattles it off in one breath, without a flicker, like a report learned by heart.",
+  "es": "\"Derek rompió la formación. Quedaron tres personas atrás cuando todavía podíamos recuperarlas.\" Lo recita de un tirón, sin titubear, como un informe aprendido de memoria.",
+  "hu": "\"Derek elhagyta az alakzatot. Három ember maradt hátra, pedig még kihozhattuk volna őket.\" A vezető egy szuszra mondja el, egyetlen megakadás nélkül, mint egy betanult jelentést."
+ },
+ "council.investigator.advanced.fourSurvivors.answer.derek.crocheuse": {
+  "fr": "\"Pas de cri. La cendre s'ouvrait d'un coup, là-bas, puis plus près.\" Derek rapproche lentement ses deux mains. \"Une Crocheuse, oui. Avec deux blessés sur les bras... on n'avançait plus.\"",
+  "en": "\"No cry. The ash would split open all at once, over there, then closer.\" Derek slowly brings his hands together. \"A Crocheuse, yes. With two wounded on our hands... we'd stopped getting anywhere.\"",
+  "es": "\"Ningún grito. La ceniza se abría de golpe, allá, y luego más cerca.\" Derek junta despacio las manos. \"Una Crocheuse, sí. Con dos heridos a cuestas... ya no avanzábamos.\"",
+  "hu": "\"Semmi kiáltás. A hamu egyszer csak felnyílt, ott messzebb, aztán egyre közelebb.\" Derek lassan összeközelíti a két kezét. \"Crocheuse, igen. Két sebesülttel a nyakunkon... már alig haladtunk.\""
+ },
+ "council.investigator.advanced.fourSurvivors.answer.medic.injuries": {
+  "fr": "\"Les transporter ? Physiquement, oui. Deux porteurs de plus, une marche au pas, et des porteurs aussi crevés que les autres au bout d'une heure.\" Le médecin écarte les mains. \"Vous me demandez si c'était faisable. Pas si ça finissait bien.\"",
+  "en": "\"Carry them? Physically, yes. Two extra bearers, a crawl of a march, and bearers as wrecked as everyone else inside an hour.\" The medic spreads their hands. \"You asked me if it could be done. Not whether it would end well.\"",
+  "es": "\"¿Transportarlos? Físicamente, sí. Dos porteadores más, una marcha a paso de tortuga y unos porteadores tan reventados como los demás al cabo de una hora.\" El médico abre las manos. \"Me pregunta si era posible. No si iba a acabar bien.\"",
+  "hu": "\"Elvinni őket? Fizikailag igen. Két további hordozóval, csigalassú meneteléssel, és egy óra múlva a hordozók is ugyanúgy kikészültek volna, mint a többiek.\" Az orvos széttárja a kezét. \"Azt kérdezte, meg lehetett-e csinálni. Azt nem, hogy jól végződött volna-e.\""
+ },
+ "council.investigator.advanced.fourSurvivors.answer.medic.derek": {
+  "fr": "\"Non. Derek est revenu aussi vidé que les autres, avec les mêmes entailles dans le dos et aux mollets. Des coupures d'arrière-garde. Quelqu'un qui file devant, je ne le recouds pas à ces endroits-là.\"",
+  "en": "\"No. Derek came back as wrung out as the others, with the same gashes across the back and calves. Rearguard cuts. Someone who runs on ahead, I don't stitch them up in those places.\"",
+  "es": "\"No. Derek volvió tan agotado como los demás, con los mismos tajos en la espalda y las pantorrillas. Cortes de retaguardia. Al que sale corriendo por delante no lo coso en esos sitios.\"",
+  "hu": "\"Nem. Derek ugyanolyan kimerülten jött vissza, mint a többiek, ugyanazokkal a vágásokkal a hátán és a vádliján. Utóvédsebek. Aki előreszalad, azt nem ezeken a helyeken varrom össze.\""
+ },
+ "council.investigator.advanced.upperServantTheft.answer.owner.access": {
+  "fr": "« La famille, bien sûr. Le domestique. Des invités, parfois. » Il faut reposer la question pour obtenir le reste. « Une effraction ? Non. Pas de serrure forcée, pas de vitre cassée. »",
+  "en": "\"Family, of course. The servant. Guests, sometimes.\" It takes asking twice to get the rest. \"A break-in? No. No forced lock, no broken window.\"",
+  "es": "\"La familia, claro. El servicio. A veces, invitados.\" Hay que repetir la pregunta para sacarle el resto. \"¿Una entrada forzada? No. Ni cerradura forzada ni cristal roto.\"",
+  "hu": "\"A család, természetesen. A szolga. Néha vendégek.\" A többit csak a második kérdésre lehet kiszedni belőle. \"Betörés? Nem. Se feltört zár, se törött ablak.\""
+ },
+ "council.investigator.advanced.upperServantTheft.answer.owner.relative": {
+  "fr": "« Cette dette... oui, je la connais. » D'un coup, la colère du propriétaire est retombée. « Un domestique qui vole, ça se règle. Dans la famille, c'est autre chose. » Il évite votre regard en le disant.",
+  "en": "\"That debt... yes, I know about it.\" All at once, the owner's anger is gone. \"A servant who steals, you deal with. Within the family, it's different.\" He avoids your eyes as he says it.",
+  "es": "\"Esa deuda... sí, la conozco.\" De golpe, la rabia del propietario se ha esfumado. \"Un criado que roba se resuelve. Dentro de la familia es otra cosa.\" Evita su mirada al decirlo.",
+  "hu": "\"Az a tartozás... igen, tudok róla.\" A tulajdonos haragja egyszerre elpárolog. \"Ha egy szolga lop, azt elintézzük. Családon belül ez más.\" Miközben mondja, kerüli a tekintetét."
+ },
+ "council.investigator.advanced.upperServantTheft.answer.servant.supplies": {
+  "fr": "« De la nourriture. Des bouts de savon. Oui, j'en prenais, depuis des semaines. » Le domestique baisse les yeux. « Pour des gens qui n'avaient presque rien. Je sais, ça n'excuse pas tout. »",
+  "en": "\"Food. Bits of soap. Yes, I'd been taking them for weeks.\" The servant looks down. \"For people who had next to nothing. I know, that doesn't excuse it.\"",
+  "es": "\"Comida. Restos de jabón. Sí, llevaba semanas llevándomelos.\" Baja la mirada. \"Para gente que no tenía casi nada. Ya lo sé, eso no lo excusa.\"",
+  "hu": "\"Ételt. Szappandarabokat. Igen, hetek óta vittem belőlük.\" A szolga lesüti a szemét. \"Olyanoknak, akiknek szinte semmijük sincs. Tudom, ez nem mentség.\""
+ },
+ "council.investigator.advanced.upperServantTheft.answer.servant.relic": {
+  "fr": "« Je viens de vous avouer le reste. La relique, je n'y ai pas touché. » Pour la première fois, le domestique vous regarde en face. Avoir pris du savon ne prouve rien pour la relique, et il le sait.",
+  "en": "\"I've just confessed to the rest. I never touched the relic.\" For the first time, the servant looks you in the eye. Taking soap proves nothing about the relic, and the servant knows it.",
+  "es": "\"Acabo de confesarle lo demás. La reliquia no la toqué.\" Por primera vez, el criado le mira a la cara. Haberse llevado jabón no prueba nada sobre la reliquia, y lo sabe.",
+  "hu": "\"Az előbb bevallottam a többit. Az ereklyéhez hozzá sem nyúltam.\" A szolga most először néz a szemébe. Hogy szappant vitt, az semmit sem bizonyít az ereklyéről, és ezt ő is tudja."
+ },
+ "council.investigator.advanced.upperServantTheft.answer.recipient.gifts": {
+  "fr": "« Un peu à manger. Des restes de savon. Une fois, une bande de tissu propre. » Les doigts se replient un à un. « Pas de relique. Je m'en souviendrais. »",
+  "en": "\"A little food. Scraps of soap. Once, a strip of clean cloth.\" Fingers fold down one by one. \"No relic. I'd remember that.\"",
+  "es": "\"Algo de comida. Restos de jabón. Una vez, una tira de tela limpia.\" Los dedos se van doblando uno a uno. \"Ninguna reliquia. Me acordaría.\"",
+  "hu": "\"Egy kis ennivaló. Szappanmaradék. Egyszer egy tiszta szövetcsík.\" Az ujjak egyenként behajlanak. \"Ereklye nem. Arra emlékeznék.\""
+ },
+ "council.investigator.advanced.upperServantTheft.answer.fence.oldObject": {
+  "fr": "« Mis en gage, pas vendu. Discrètement. » Le receleur se tait un instant, pour que vous saisissiez la nuance. « Quelqu'un comptait revenir la chercher. Ça se voit à la façon dont on me l'a confiée. »",
+  "en": "\"Pawned, not sold. Quietly.\" The fence goes quiet for a moment to let the distinction sink in. \"Someone meant to come back for it. You can tell from the way it was left with me.\"",
+  "es": "\"Empeñado, no vendido. Con discreción.\" El perista calla un momento para que capte la diferencia. \"Alguien pensaba volver a buscarlo. Se nota por cómo me lo dejaron.\"",
+  "hu": "\"Zálogba tették, nem eladták. Csendben.\" Az orgazda egy pillanatra elhallgat, hogy felfogja a különbséget. \"Valaki vissza akart jönni érte. Látszik abból, ahogy rám bízták.\""
+ },
+ "council.investigator.advanced.upperServantTheft.answer.fence.seller": {
+  "fr": "À force d'insister, vous obtenez un nom : quelqu'un de la famille même du propriétaire. « Pas le domestique. Je vous le dis maintenant, et ne me faites pas le répéter devant tout le quartier. »",
+  "en": "After enough pressure, you get a name: someone from the owner's own family. \"Not the servant. I'm telling you now, and don't make me repeat it in front of the whole district.\"",
+  "es": "Tras mucho insistir, obtiene un nombre: alguien de la propia familia del dueño. \"El servicio no. Se lo digo ahora, y no me haga repetirlo delante de todo el barrio.\"",
+  "hu": "Hosszas nyomás után elhangzik egy név: a tulajdonos egyik saját családtagjáé. \"Nem a szolga. Most elmondom, de ne ismételtesse el velem az egész negyed előtt.\""
+ },
+ "council.investigator.advanced.upperServantTheft.answer.relative.pawn": {
+  "fr": "« Je devais la racheter. Avant que quelqu'un s'en aperçoive. » Le gage, la dette : maintenant, tout sort d'un bloc. « Ils ont vu qu'elle manquait trop tôt. Ils ont accusé le domestique. Et moi... je les ai laissés faire. »",
+  "en": "\"I was going to buy it back. Before anyone noticed.\" The pawn, the debt: now it all comes out at once. \"They noticed it was gone too soon. They blamed the servant. And I... I let them.\"",
+  "es": "\"Iba a recuperarla. Antes de que nadie lo notara.\" El empeño, la deuda: ahora todo sale de golpe. \"Se dieron cuenta demasiado pronto. Acusaron al servicio. Y yo... los dejé.\"",
+  "hu": "\"Ki akartam váltani. Mielőtt bárki észreveszi.\" A zálog, az adósság: most minden egyszerre jön ki. \"Túl hamar feltűnt nekik, hogy hiányzik. A szolgát vádolták. Én meg... hagytam.\""
+ },
+ "career.learning.mentor.refused": {
+  "fr": "{name} pourrait vous apprendre {skill}, mais ne vous connaît pas encore assez. Pour l'instant, la réponse tient en trois mots : « Pas avec moi. »",
+  "en": "{name} could teach you {skill}, but doesn't know you well enough yet. For now, the answer is three words: \"Not with me.\"",
+  "es": "{name} podría enseñarte {skill}, pero todavía no te conoce lo suficiente. De momento, la respuesta cabe en dos palabras: «Conmigo, no».",
+  "hu": "{name} megtaníthatná neked ezt: {skill}, de még nem ismer eléggé. Egyelőre csak ennyit mond: „Nálam nem.”"
+ },
+ "career.learning.mentor.used": {
+  "fr": "« Demain. J'ai du travail, moi aussi. » Pour aujourd'hui, la leçon est finie.",
+  "en": "\"Tomorrow. I've got work to do as well.\" That's it for today's lesson.",
+  "es": "«Mañana. Yo también tengo trabajo.» Por hoy, la lección ha terminado.",
+  "hu": "„Holnap. Nekem is van dolgom.” Mára vége a leckének."
+ },
+ "central.workTalk.result.complain.supervisor": {
+  "fr": "{name} vous laisse exposer vos griefs. « Et vous proposez quoi ? » Vous n'avez pas fini que la même question revient, plus sèche.",
+  "en": "{name} lets you air your complaints. \"And what do you suggest?\" Before you've finished, the same question comes back, sharper.",
+  "es": "{name} te deja exponer tus quejas. «¿Y qué propones?» Antes de que termines, vuelve la misma pregunta, más seca.",
+  "hu": "{name} meghallgatja a panaszaidat. „És mit javasolsz?” Még be sem fejezed, már megint ezt kérdezi, most szárazabban."
+ },
+ "central.workTalk.result.complain.supervisorHeard": {
+  "fr": "« Attendez. Reprenez ce point-là. » {name} n'a pas l'air d'apprécier vos plaintes, mais vous laisse aller jusqu'au bout, puis pose deux questions précises sur le problème lui-même.",
+  "en": "\"Wait. Go over that part again.\" {name} doesn't look pleased to hear your complaints, but lets you get to the end, then asks two pointed questions about the problem itself.",
+  "es": "«Espera. Vuelve a explicar eso.» A {name} no parecen gustarle tus quejas, pero te deja llegar hasta el final y luego hace dos preguntas precisas sobre el problema en sí.",
+  "hu": "„Várj. Ezt a részét mondd el még egyszer.” {name} nem tűnik boldognak a panaszaidtól, de végighallgat, aztán két pontos kérdést tesz fel magáról a gondról."
+ },
+ "central.workTalk.result.complain.rejected": {
+  "fr": "{name} attend que vous ayez fini. « Et tu veux quoi ? Que je me plaigne avec toi ? Non. » Puis on vous tourne le dos, et la conversation s'arrête là.",
+  "en": "{name} waits for you to finish. \"And what do you want from me? For me to moan along with you? No.\" Then you get a turned back, and that's the end of the conversation.",
+  "es": "{name} espera a que termines. «¿Y qué quieres? ¿Que me queje contigo? No.» Luego te da la espalda, y ahí se acaba la conversación.",
+  "hu": "{name} megvárja, amíg befejezed. „És mit akarsz? Hogy veled együtt panaszkodjak? Nem.” Aztán hátat fordít, és ezzel vége a beszélgetésnek."
+ },
+ "central.workTalk.result.badmouth.reported": {
+  "fr": "{name} ne vous contredit pas, et vous prenez ce silence pour un accord. Erreur : avant la fin du service, vos paroles ont déjà fait le chemin jusqu'à {supervisor}.",
+  "en": "{name} doesn't contradict you, and you take the silence for agreement. Mistake: before the shift is over, your words have already made their way to {supervisor}.",
+  "es": "{name} no te contradice, y tomas el silencio por conformidad. Error: antes de que acabe el turno, tus palabras ya han llegado a {supervisor}.",
+  "hu": "{name} nem mond ellent, te pedig egyetértésnek veszed a hallgatást. Tévedés: a műszak végére a szavaid már eljutnak hozzá is: {supervisor}."
+ },
+ "central.workTalk.result.praise.cynical": {
+  "fr": "{name} vous laisse finir votre éloge de votre supérieur. « Tu le penses vraiment, ou tu t'entraînes avant d'aller le dire en face ? » Un ricanement, et retour au travail.",
+  "en": "{name} lets you finish praising your supervisor. \"Do you mean that, or are you practising before you say it to their face?\" A snort, and back to work.",
+  "es": "{name} te deja terminar el elogio de tu superior. «¿Lo dices de verdad o estás ensayando para decírselo a la cara?» Una risita burlona, y de vuelta al trabajo.",
+  "hu": "{name} végighallgatja, ahogy a felettesed munkáját dicséred. „Ezt komolyan gondolod, vagy csak gyakorolsz, mielőtt neki is elmondod?” Egy gúnyos horkantás, és már dolgozik is tovább."
+ },
+ "central.recruitment.doubt.general": {
+  "fr": "« La place, vous la voulez, j'ai compris. Mais qu'est-ce qui me dit que vous allez me faire gagner du temps, et pas m'en faire perdre à vous surveiller ? »",
+  "en": "\"You want the job, I get it. But what tells me you'll save me time instead of costing me time watching you?\"",
+  "es": "«Quieres el puesto, ya lo he entendido. Pero ¿qué me dice que me vas a ahorrar tiempo y no hacérmelo perder vigilándote?»",
+  "hu": "„Kell az állás, értem. De honnan tudjam, hogy időt spórolsz nekem, és nem azzal megy el a napom, hogy rád figyelek?”"
+ },
+ "assembly.recruitment.unavailable": {
+  "fr": "L'occasion est passée. Qui voulait vous parler de la Racine patiente détourne maintenant les yeux quand vous approchez.",
+  "en": "The moment has passed. Whoever wanted to tell you about the Patient Root now looks away when you come near.",
+  "es": "La ocasión ha pasado. Quien quería hablarte de la Raíz Paciente ahora aparta la mirada cuando te acercas.",
+  "hu": "Elmúlt az alkalom. Aki a Türelmes Gyökérről akart beszélni veled, most elfordítja a tekintetét, ha közeledsz."
+ },
+ "assembly.recruitment.accepted.2": {
+  "fr": "« Bien. Alors écoutez. » Les épaules se relâchent et les indications deviennent précises : une niche qui sent le sucre fermenté, des marques de racines, les heures où l'escalier est accessible. « En bas, ils sauront que vous arrivez. »",
+  "en": "\"Good. Then listen.\" The shoulders relax and the directions become precise: a recess smelling of fermented sugar, root marks, the hours when the stairs can be used. \"They'll know you're coming, downstairs.\"",
+  "es": "«Bien. Entonces escucha.» Los hombros se relajan y llegan las indicaciones: un hueco que huele a azúcar fermentado, marcas de raíces, las horas en que puede usarse la escalera. «Abajo sabrán que vas a llegar.»",
+  "hu": "„Jó. Akkor figyelj.” Először enged fel a válla, aztán pontos útbaigazítást ad: erjedt cukorszagú fülke, gyökérjelek, a lépcső használatának ideje. „Odalent tudni fogják, hogy jössz.”"
+ },
+ "assembly.recruitment.accepted.4": {
+  "fr": "Le soulagement est visible. Les explications se bousculent ; il faut vous les répéter plus lentement. Vous apprenez l'entrée, les signes et la première réponse de la Litanie du Retour. On vous serre la main trop longtemps, avec des yeux trop brillants.",
+  "en": "The relief is obvious. Instructions tumble out and have to be repeated more slowly. You learn the entrance, the signs and the first response of the Litany of Return. Your hand is held too long, by someone whose eyes are too bright.",
+  "es": "El alivio es evidente. Las explicaciones se atropellan y tienen que repetírtelas más despacio. Aprendes la entrada, las señales y la primera respuesta de la Letanía del Retorno. Te estrechan la mano demasiado rato, con los ojos demasiado brillantes.",
+  "hu": "Látszik a megkönnyebbülés. Ömlenek az utasítások, lassabban is el kell ismételni őket. Megtanulod a bejáratot, a jeleket és a Visszatérés Litániájának első válaszát. Túl sokáig szorongatják a kezed, túl fényes szemmel."
+ },
+ "council.investigator.advanced.resistsGeneric": {
+  "fr": "{name} laisse passer un silence. « Je n'ai rien à ajouter. » La ligne reste vide dans votre carnet.",
+  "en": "{name} lets the silence sit. \"I've nothing to add.\" The line in your notebook stays empty.",
+  "es": "{name} deja que se alargue el silencio. «No tengo nada que añadir.» La línea de tu cuaderno sigue vacía.",
+  "hu": "{name} egy ideig hallgat. „Nincs mit hozzátennem.” A sor üres marad a jegyzetfüzetedben."
+ },
+ "council.investigator.advanced.reportFiled": {
+  "fr": "Le bureau prend votre rapport et vous verse {pay} jetons pour le service. Le dossier rejoint la pile, sans un mot de plus. Si vous avez vu juste, vous l'apprendrez plus tard.",
+  "en": "The office takes your report and pays you {pay} tokens for the work. The file joins the pile without another word. If you got it right, you'll find out later.",
+  "es": "La oficina recibe tu informe y te paga {pay} fichas por el servicio. El expediente va a parar al montón, sin una palabra más. Si acertaste, lo sabrás más adelante.",
+  "hu": "Az iroda átveszi a jelentésedet, és {pay} zsetont fizet a munkáért. Az akta szó nélkül a kupacra kerül. Hogy igazad volt-e, majd később kiderül."
+ },
+ "council.investigator.aftermath.politicalShock.text": {
+  "fr": "L'affaire a quitté le bureau des enquêtes. Les conseillers se disputent ; ailleurs, on baisse la voix dès qu'un nom est prononcé. Des inconnus vous demandent ce que vous savez. D'autres veulent surtout savoir de quel côté vous êtes.",
+  "en": "The case has left the investigations office. Councillors argue; elsewhere, voices drop as soon as a name is spoken. Strangers ask you what you know. Others mostly want to know whose side you're on.",
+  "es": "El caso ha salido de la oficina de investigaciones. Los consejeros discuten; fuera, las voces bajan en cuanto se pronuncia un nombre. Hay desconocidos que te preguntan qué sabes. Otros quieren saber, sobre todo, de qué lado estás.",
+  "hu": "Az ügy kikerült a nyomozóirodából. A tanácsosok vitatkoznak; máshol elhalkulnak, amint elhangzik egy név. Idegenek kérdezik, mit tudsz. Másokat inkább az érdekel, kinek az oldalán állsz."
+ },
+ "council.investigator.aftermath.retaliation.text": {
+  "fr": "{name} vous barre le passage, et il vous faut une seconde pour remettre ce visage : vous l'avez croisé dans un de vos dossiers. « Tu croyais que ça s'arrêtait quand t'avais rendu ton papier ? »",
+  "en": "{name} blocks your way, and it takes you a second to place the face: it was in one of your files. \"Thought it was over once you'd handed in your bit of paper?\"",
+  "es": "{name} te corta el paso, y tardas un segundo en ubicar esa cara: aparecía en uno de tus expedientes. «¿Creías que se acababa al entregar tu papelito?»",
+  "hu": "{name} az utadba áll, és eltart egy pillanatig, mire hova teszed az arcot: az egyik aktádban szerepelt. „Azt hitted, vége, amint leadtad azt a papírt?”"
+ },
+ "council.investigator.aftermath.retaliation.result": {
+  "fr": "Ça s'arrête aussi vite que ça a commencé. Au bureau, votre rapport dort dans un classeur. Ici, dans la rue, quelqu'un vient de vous en présenter la note.",
+  "en": "It ends as fast as it started. At the office, your report is asleep in a binder. Out here in the street, someone has just handed you the bill for it.",
+  "es": "Termina tan rápido como empezó. En la oficina, tu informe duerme en una carpeta. Aquí, en la calle, alguien acaba de pasarte la factura.",
+  "hu": "Ugyanolyan gyorsan véget ér, ahogy kezdődött. Az irodában a jelentésed egy dossziéban porosodik. Itt, az utcán viszont valaki épp most nyújtotta be érte a számlát."
+ },
+ "council.investigator.aftermath.retaliation.leaveResult": {
+  "fr": "Vous vous écartez et partez sans répondre. Un rire mauvais vous suit jusqu'au coin de la rue. Personne ne s'est battu, et personne n'a rien oublié.",
+  "en": "You step aside and leave without a word. A nasty laugh follows you to the corner. Nobody threw a punch, and nobody has forgotten anything.",
+  "es": "Te apartas y te vas sin responder. Una risa desagradable te sigue hasta la esquina. Nadie ha dado un golpe, y nadie ha olvidado nada.",
+  "hu": "Félreállsz, és szó nélkül elmész. Gúnyos nevetés kísér a sarokig. Senki sem ütött, és senki sem felejtett el semmit."
+ },
+ "chronicle.investigation.advancedFiled.text": {
+  "fr": "Conclusion déposée pour {name}. Le bureau a payé {pay} jetons. Ce que ce rapport aura changé, on le verra plus tard. Ou jamais.",
+  "en": "Conclusion filed for {name}. The office paid {pay} tokens. What the report has changed, you'll find out later. Or never.",
+  "es": "Conclusión presentada para {name}. La oficina ha pagado {pay} fichas. Lo que haya cambiado el informe se verá más adelante. O nunca.",
+  "hu": "Leadott következtetés: {name}. Az iroda {pay} zsetont fizetett. Hogy a jelentés min változtatott, az később derül ki. Vagy soha."
+ },
+ "chronicle.expedition.missed.text": {
+  "fr": "{name} est partie sans vous. Votre nom figurait au registre du départ ; quelqu'un l'a barré, en appuyant fort.",
+  "en": "{name} left without you. Your name was in the departure register; someone crossed it out, pressing hard.",
+  "es": "{name} partió sin ti. Tu nombre figuraba en el registro de salida; alguien lo tachó, apretando fuerte.",
+  "hu": "Nélküled indult el: {name}. A neved szerepelt az indulási nyilvántartásban; valaki áthúzta, jó erősen."
+ },
+ "story248.bio.notebook.target": {
+  "fr": "mon nom est dans un carnet de recouvrement, à côté d'une somme que personne n'a jamais prouvée.",
+  "en": "my name is in a collection notebook, next to a sum nobody has ever proved.",
+  "es": "mi nombre está en un cuaderno de cobros, junto a una suma que nadie ha demostrado nunca.",
+  "hu": "a nevem ott van egy behajtási füzetben, egy összeg mellett, amit soha senki nem bizonyított."
+ },
+ "arc.locker47.result.cut_success": {
+  "fr": "{name} compte {amount} jetons dans votre main. « Maintenant, aide-moi. » Vous ouvrez le casier ensemble et le contenu finit dans un sac. Au moins, vous avez les jetons en poche.",
+  "en": "{name} counts {amount} tokens into your hand. \"Now help me.\" Together you open the locker and its contents go into a bag. At least the tokens are already in your pocket.",
+  "es": "{name} cuenta {amount} fichas en tu mano. «Ahora ayúdame.» Abrís la taquilla entre los dos y el contenido acaba en un saco. Al menos, las fichas ya están en tu bolsillo.",
+  "hu": "{name} {amount} zsetont számol a tenyeredbe. „Most már segíts.” Együtt nyitjátok ki a szekrényt, a tartalma zsákba kerül. A zsetonok legalább már a zsebedben vannak."
+ },
+ "arc.locker47.owner.result.name_failure": {
+  "fr": "« Donc c'est {thief}, et toi tu passais juste par là ? » {owner} n'attend pas votre réponse et vous regarde désormais comme un second suspect.",
+  "en": "\"So it was {thief}, and you just happened to be passing?\" {owner} doesn't wait for your answer, and is now looking at you like a second suspect.",
+  "es": "«Entonces fue {thief}, y tú pasabas por allí, ¿no?» {owner} no espera tu respuesta y ahora te mira como a un segundo sospechoso.",
+  "hu": "„Szóval {thief} volt, te meg csak arra jártál?” {owner} meg sem várja a válaszodat, és mostantól második gyanúsítottként néz rád."
+ },
+ "arc.smallDebt.lead": {
+  "fr": "{name} vous rattrape entre deux étals. Vous vous êtes déjà parlé, pas assez pour que ce soit facile. « Tu aurais cinq jetons ? Jusqu'à la semaine prochaine. » Un regard vers les clients, puis vers vous. « Je te les rends, hein. Je te demande pas de me les donner. »",
+  "en": "{name} catches up with you between two stalls. You've talked before, though not enough for this to be easy. \"Could you spare five tokens? Just till next week.\" A glance at the shoppers, then back at you. \"I'll pay you back, all right? I'm not asking you to give them to me.\"",
+  "es": "{name} te alcanza entre dos puestos. Ya habéis hablado alguna vez, aunque no lo bastante para que esto resulte fácil. «¿Tendrías cinco fichas? Hasta la semana que viene.» Una mirada a la clientela, luego a ti. «Te las devuelvo, ¿eh? No te pido que me las regales.»",
+  "hu": "{name} két stand között ér utol. Beszéltetek már, de nem eleget ahhoz, hogy ez könnyen menjen. „Nincs öt zsetonod? Csak jövő hétig.” Egy pillantás a vásárlókra, aztán megint rád. „Visszaadom, jó? Nem azt kérem, hogy ajándékozd nekem.”"
+ },
+ "arc.smallDebt.result.interest_lent": {
+  "fr": "« Cinq maintenant, {owed} la semaine prochaine. J'ai compris. » {name} prend les jetons sans vous regarder. Vous aurez vos intérêts ; la gêne de tout à l'heure s'est changée en froid.",
+  "en": "\"Five now, {owed} next week. Got it.\" {name} takes the tokens without looking at you. You'll get your interest; the awkwardness of a moment ago has turned to ice.",
+  "es": "«Cinco ahora, {owed} la semana que viene. Entendido.» {name} coge las fichas sin mirarte. Tendrás tus intereses; la vergüenza de antes se ha vuelto frialdad.",
+  "hu": "„Most öt, jövő héten {owed}. Értem.” {name} rád se nézve elveszi a zsetonokat. Megkapod a kamatodat; az előbbi zavarból hűvösség lett."
+ },
+ "arc.smallDebt.result.less": {
+  "fr": "{name} regarde les {amount} jetons proposés. « Ça fera déjà ça. Je te les rends, promis. » Le compte n'y est pas, et ça se voit.",
+  "en": "{name} looks at the {amount} tokens on offer. \"That's a start. I'll pay you back, promise.\" It isn't enough, and it shows.",
+  "es": "{name} mira las {amount} fichas que le ofreces. «Algo es algo. Te las devuelvo, prometido.» No llega, y se nota.",
+  "hu": "{name} a felajánlott {amount} zsetonra néz. „Ez is valami. Visszaadom, megígérem.” Nem elég, és ez látszik is."
+ },
+ "arc.smallDebt.repay.lead": {
+  "fr": "Une semaine a passé. {name} vous retrouve et pose {offered} jetons devant vous. « Tiens. » La dette était de {owed}. Vous regardez les jetons ; en face, on guette votre visage.",
+  "en": "A week has gone by. {name} finds you and sets {offered} tokens down in front of you. \"Here.\" The debt was {owed}. You look at the tokens; across from you, someone is watching your face.",
+  "es": "Ha pasado una semana. {name} te encuentra y deja {offered} fichas delante de ti. «Toma.» La deuda era de {owed}. Miras las fichas; enfrente, alguien te vigila la cara.",
+  "hu": "Eltelt egy hét. {name} megkeres, és letesz eléd {offered} zsetont. „Tessék.” A tartozás {owed} volt. Te a zsetonokat nézed; szemközt valaki az arcodat lesi, vajon mit fogsz szólni."
+ },
+ "arc.smallDebt.repay.result.taken_partial": {
+  "fr": "Vous prenez la somme et renoncez au reste. {name} ouvre la bouche, la referme, puis demande : « On est quittes, alors ? » Vous dites oui. Aucun des deux ne sait trop quoi faire de ses mains.",
+  "en": "You take the money and let the rest go. {name} opens their mouth, shuts it, then asks, \"So we're square?\" You say yes. Neither of you quite knows what to do with your hands.",
+  "es": "Coges el dinero y renuncias al resto. {name} abre la boca, la cierra y pregunta: «¿Estamos en paz, entonces?» Dices que sí. Ninguno de los dos sabe muy bien qué hacer con las manos.",
+  "hu": "Elveszed a pénzt, a többit elengeded. {name} szólásra nyitja a száját, becsukja, aztán megkérdezi: „Akkor kvittek vagyunk?” Igent mondasz. Egyikőtök sem tudja igazán, mit kezdjen a kezével."
+ },
+ "arc.smallDebt.repay.result.full_failure": {
+  "fr": "« Je peux pas te donner ce que j'ai pas ! » Les {offered} jetons glissent vers vous d'une poussée sèche. Vous finissez par les prendre, sous un regard qui ne vous pardonnera pas de sitôt.",
+  "en": "\"I can't give you what I haven't got!\" The {offered} tokens are shoved back towards you. You take them in the end, under a look that won't forgive you any time soon.",
+  "es": "«¡No puedo darte lo que no tengo!» Las {offered} fichas se deslizan hacia ti de un empujón seco. Al final las coges, bajo una mirada que tardará en perdonarte.",
+  "hu": "„Ami nincs, azt nem tudom odaadni!” A {offered} zsetont egy türelmetlen mozdulattal eléd tolják. Végül elveszed, egy olyan pillantás kíséretében, amely egyhamar nem fog megbocsátani."
+ },
+ "arc.smallDebt.shark.lead": {
+  "fr": "{name} vous coince contre un mur des Bas Quartiers, sans brutalité, avec l'aisance de l'habitude. Un carnet dépasse d'une poche. « {borrower}. Huit jetons. Ton nom comme garant. » Vous n'avez jamais rien accepté de tel. L'usurier hausse les épaules. « C'est pourtant celui qu'on m'a donné. »",
+  "en": "{name} backs you against a wall in the Lower District, not roughly, with the ease of long practice. A notebook pokes out of a pocket. \"{borrower}. Eight tokens. Your name as guarantor.\" You never agreed to anything of the kind. The lender shrugs. \"Still, that's the name I was given.\"",
+  "es": "{name} te arrincona contra una pared de los Bajos Barrios, sin brusquedad, con la soltura de la costumbre. De un bolsillo asoma una libreta. «{borrower}. Ocho fichas. Tu nombre como aval.» Nunca aceptaste nada parecido. Quien cobra se encoge de hombros. «Pues es el nombre que me han dado.»",
+  "hu": "{name} az Alsó Negyedben a falhoz szorít, nem durván, inkább rutinosan. Egy zsebből notesz kandikál ki. „{borrower}. Nyolc zseton. Te vagy a kezes.” Ilyesmibe sosem egyeztél bele. Az uzsorás vállat von. „Pedig nekem ezt a nevet adták meg.”"
+ },
+ "long.flour.lead": {
+  "fr": "Pendant votre service aux Entrepôts, une grille grince derrière vous : on vient de fermer l'allée. {name} vous montre trois sacs du menton. « Ceux-là, on ne les compte pas ce soir. » Ils iraient à des familles rayées des rations. « Elles ont pas arrêté de manger parce qu'un bureau a barré leurs noms. » Dit autrement, on vous demande de voler.",
+  "en": "During your Warehouse shift, a gate creaks shut behind you: someone has just closed off the aisle. {name} points out three sacks with a jerk of the chin. \"We don't count those tonight.\" They'd go to families struck off the ration list. \"Crossing out a name doesn't stop someone needing food.\" Put plainly, you're being asked to steal.",
+  "es": "Durante tu turno en los Almacenes, una reja chirría a tu espalda: alguien acaba de cerrar el pasillo. {name} te señala tres sacos con la barbilla. «Estos no se cuentan esta noche.» Irían a familias excluidas de las raciones. «Tachar un nombre no quita el hambre.» Dicho de otro modo: te están pidiendo que robes.",
+  "hu": "Raktári műszakod alatt megnyikordul mögötted egy rács: valaki lezárta a folyosót. {name} az állával három zsákra bök. „Ezeket ma este nem számoljuk.” Az ellátási listáról törölt családoknak vinnék. „Attól, hogy kihúzták a nevüket, még éhesek.” Magyarán: lopásra kérnek."
+ },
+ "long.flour.result.cut_failure": {
+  "fr": "{name} vous dévisage un moment. « Non. Je vais demander ailleurs. » Les sacs restent où ils sont, et la proposition ne reviendra pas.",
+  "en": "{name} studies you for a moment. \"No. I'll ask someone else.\" The sacks stay where they are, and the offer won't come back.",
+  "es": "{name} te observa un momento. «No. Se lo pediré a otro.» Los sacos se quedan donde están, y la oferta no volverá.",
+  "hu": "{name} egy pillanatig fürkész. „Nem. Megkérek mást.” A zsákok a helyükön maradnak, az ajánlat pedig nem jön vissza."
+ },
+ "long.infirmaryDebt.lead": {
+  "fr": "L'Infirmerie vous envoie récupérer une caisse de médicaments disparue. Vous la retrouvez derrière un comptoir de fortune, sous la main de {dealer}, qui revend tout ce qui se revend. « Volée ? On me l'a vendue. Un de chez vous. Allez donc lui demander pourquoi. » La caisse est là, à portée de bras. Reste à savoir pourquoi elle est ici, et comment la reprendre.",
+  "en": "The Infirmary sends you to recover a missing crate of medicine. You find it behind a makeshift counter, under the hand of {dealer}, who deals in anything that sells. \"Stolen? Someone sold it to me. One of your lot. Go and ask them why.\" The crate is right there, within arm's reach. You still need to find out why it ended up here, and how to get it back.",
+  "es": "La Enfermería te envía a recuperar una caja de medicamentos desaparecida. La encuentras tras un mostrador improvisado, bajo la mano de {dealer}, que trafica con todo lo que se vende. «¿Robada? Me la vendieron. Alguien de los vuestros. Id a preguntarle por qué.» La caja está ahí, al alcance de la mano. Falta saber por qué ha acabado aquí, y cómo recuperarla.",
+  "hu": "A Gyengélkedő egy eltűnt gyógyszeres ládát kerestet veled. Egy rögtönzött pult mögött találod meg; a kezét rajta tartja {dealer}, aki mindennel kereskedik, ami eladható. „Lopták? Nekem eladták. Valaki maguk közül. Tőle kérdezze, miért.” A láda ott van, karnyújtásnyira. Már csak azt kell kideríteni, hogyan került ide, és hogyan szerezd vissza."
+ },
+ "long.infirmaryDebt.truth.lead": {
+  "fr": "{colleague} finit par arrêter de nier. « C'était ma dette. Mais c'est pas moi qu'ils allaient venir chercher. » Un regard vers la porte. « C'est mon partenaire qu'ils menaçaient. » Les médicaments ont payé sa tranquillité. Maintenant, {dealer} veut son argent avant de rendre la caisse, et les malades attendent.",
+  "en": "{colleague} finally stops denying it. \"It was my debt. But I wasn't the one they were coming for.\" A glance at the door. \"It was my partner they were threatening.\" The medicine bought their safety. Now {dealer} wants paying before handing the crate back, and the patients are waiting.",
+  "es": "{colleague} acaba dejando de negarlo. «La deuda era mía. Pero no era a mí a quien iban a buscar.» Una mirada hacia la puerta. «Amenazaban a mi pareja.» Los medicamentos compraron su tranquilidad. Ahora {dealer} quiere su dinero antes de devolver la caja, y los pacientes esperan.",
+  "hu": "{colleague} végül feladja a tagadást. „Az én adósságom volt. De nem engem kerestek volna.” Egy pillantás az ajtó felé. „A páromat fenyegették.” A gyógyszerek árán vásárolta meg a nyugalmát. Most {dealer} pénzt akar, mielőtt visszaadja a ládát, a betegek pedig várnak."
+ },
+ "long.infirmaryDebt.result.cover_cannot_pay": {
+  "fr": "Vous promettez de taire le nom de {colleague}, puis vous comptez vos jetons. Il en manque. Le dealer rabat le couvercle de la caisse, sans se presser. Le secret est gardé ; les médicaments, eux, restent ici.",
+  "en": "You promise to keep {colleague}'s name out of it, then count your tokens. You're short. The dealer lowers the lid of the crate, taking their time. The secret is safe; the medicine stays right here.",
+  "es": "Prometes callar el nombre de {colleague} y cuentas tus fichas. No llegan. El dealer baja la tapa de la caja sin prisa. El secreto queda a salvo; los medicamentos se quedan aquí.",
+  "hu": "Megígéred, hogy {colleague} neve kimarad, aztán megszámolod a zsetonjaidat. Kevés. Az orgazda ráérősen lecsukja a láda fedelét. A titok megmarad; a gyógyszerek is, itt."
+ },
+ "long.condemned.lead": {
+  "fr": "Votre service de garde vous mène dans les Bas Quartiers, devant un immeuble dont un mur a pris une teinte pâle, presque cireuse. {owner}, à qui appartient le bâtiment, veut le vider : « Du mycélium. Vous le voyez bien ! » {resident} ne bouge pas du seuil. « On le voit. On voit aussi le loyer que vous demanderez une fois qu'on sera dehors. » Dans l'escalier, d'autres locataires approuvent en silence.",
+  "en": "Your guard duty takes you to the Lower District, to a building where one wall has turned pale, almost waxy. {owner}, who owns the place, wants it cleared. \"Mycelium. You can see it!\" {resident} doesn't budge from the doorstep. \"We can see it. We can also see the rent you'll charge once we're out.\" On the stairs behind, other tenants nod without a word.",
+  "es": "Tu servicio de guardia te lleva a los Bajos Barrios, ante un edificio con una pared que se ha vuelto pálida, casi cerosa. {owner}, a quien pertenece el inmueble, quiere desalojarlo. «Micelio. ¡Se ve perfectamente!» {resident} no se mueve del umbral. «Sí, se ve. Y también se ve el alquiler que cobrarás cuando nos eches.» En la escalera, otros inquilinos asienten en silencio.",
+  "hu": "Őrszolgálatod az Alsó Negyedbe visz, egy házhoz, amelynek az egyik fala sápadt, szinte viaszos színt öltött. {owner}, a tulajdonos, ki akarja üríteni. „Micélium. Látja, nem?” {resident} nem mozdul a küszöbről. „Látjuk. Azt is látjuk, mennyi lakbért kérsz majd, ha kitettél minket.” A lépcsőn a többi lakó szótlanul bólogat."
+ },
+ "long.deadWage.lead": {
+  "fr": "À la fin du service, le contremaître vous glisse une enveloppe : vingt jetons, le dernier salaire d'un ouvrier mort au travail, à remettre à {family}. Vous n'avez pas fait dix pas qu'on vous retient par la manche. {creditor} déplie une reconnaissance de dette. « Quinze sont à moi. Je sais que c'est pas le moment. Mais c'est signé. »",
+  "en": "At the end of the shift, the foreman slips you an envelope: twenty tokens, the last wage of a worker killed on the job, to be handed to {family}. You haven't gone ten steps before someone catches your sleeve. {creditor} unfolds an IOU. \"Fifteen of those are mine. I know the timing's bad. But it's signed.\"",
+  "es": "Al final del turno, el capataz te pasa un sobre: veinte fichas, el último salario de un obrero muerto en el trabajo, para entregar a {family}. No has dado ni diez pasos cuando alguien te agarra de la manga. {creditor} despliega un reconocimiento de deuda. «Quince son mías. Sé que no es el momento. Pero está firmado.»",
+  "hu": "Műszak végén a művezető egy borítékot csúsztat a kezedbe: húsz zseton, egy munka közben meghalt dolgozó utolsó bére. A címzett: {family}. Tíz lépést sem teszel, amikor valaki elkapja a ruhaujjadat. {creditor} egy adóslevelet hajt szét. „Tizenöt az enyém. Tudom, rosszkor jövök. De alá van írva.”"
+ },
+ "long.deadWage.result.family": {
+  "fr": "Les vingt jetons vont à {family}. On les compte lentement, un par un, sur un coin de table. {creditor} repart sans rien, le papier plié dans une poche. Pas déchiré.",
+  "en": "All twenty tokens go to {family}. They're counted slowly, one by one, on the corner of a table. {creditor} leaves with nothing, the IOU folded into a pocket. Not torn up.",
+  "es": "Las veinte fichas van a {family}. Las cuentan despacio, una a una, en una esquina de la mesa. {creditor} se va sin nada, con el papel doblado en un bolsillo. Sin romper.",
+  "hu": "Mind a húsz zsetont {family} kapja. Lassan, egyenként számolják meg egy asztal sarkán. {creditor} üres kézzel távozik, az adóslevél összehajtva a zsebében. Nem tépte szét."
+ },
+ "long.deadWage.result.kept": {
+  "fr": "Vous prélevez {amount} jetons avant la remise, puis refermez l'enveloppe et distribuez le reste. La famille et le créancier reçoivent moins que prévu. Si quelqu'un recompte, il faudra une explication. Sinon, il suffira de vous taire.",
+  "en": "You take out {amount} tokens before the handover, then reseal the envelope and pay out the rest. The family and the creditor both get less than expected. If anyone recounts, you'll need an explanation. If not, you just have to keep quiet.",
+  "es": "Sacas {amount} fichas antes de la entrega, vuelves a cerrar el sobre y repartes el resto. La familia y el acreedor reciben menos de lo previsto. Si alguien vuelve a contar, tendrás que dar una explicación. Si no, bastará con callar.",
+  "hu": "Átadás előtt kiveszel {amount} zsetont, aztán visszazárod a borítékot, és szétosztod a maradékot. A család és a hitelező is kevesebbet kap a vártnál. Ha valaki újraszámolja, magyarázkodnod kell. Ha nem, elég hallgatnod."
+ },
+ "long.hardSeat.lead": {
+  "fr": "Dans la Cour des expéditions, quelqu'un vous aborde près du tableau des départs et baisse aussitôt la voix. {name} serre une bourse contre sa hanche. « Demain. La récupération à haut risque. Tu prends ma place, je te donne {amount} jetons. Une fois la liste affichée, personne ne vérifie les noms. » Vous demandez pourquoi. « D'abord, dis-moi si tu envisages de le faire. »",
+  "en": "In the Expedition Yard, someone comes up to you by the departures board and drops their voice at once. {name} holds a purse tight against one hip. \"Tomorrow. The high-risk salvage run. Take my place and I'll give you {amount} tokens. Once the list is posted, nobody checks the names.\" You ask why. \"First tell me whether you'd consider it.\"",
+  "es": "En el Patio de Expediciones, alguien se te acerca junto al tablón de salidas y baja enseguida la voz. {name} aprieta una bolsa contra la cadera. «Mañana. La recuperación de alto riesgo. Ocupa mi plaza y te doy {amount} fichas. Cuando cuelgan la lista, nadie revisa los nombres.» Preguntas por qué. «Primero dime si te lo planteas.»",
+  "hu": "Az Expedíciós Udvarban valaki megszólít az indulási tábla mellett, és rögtön lehalkítja a hangját. {name} egy erszényt szorít a csípőjéhez. „Holnap. A veszélyes begyűjtő út. Menj helyettem, adok {amount} zsetont. Ha kifüggesztik a listát, senki sem nézi a neveket.” Megkérdezed, miért. „Előbb mondd meg, egyáltalán megfontolnád-e.”"
+ },
+ "long.hardSeat.reason.family": {
+  "fr": "« Y a quelqu'un qui dépend de moi. Si je reviens pas, y a personne derrière. » {name} serre la bourse. « C'est pas rien, ce qu'il y a là-dedans. Je sais que ça te protège pas dehors. »",
+  "en": "\"Someone depends on me. If I don't come back, there's nobody else.\" {name} grips the purse. \"What's in here isn't nothing. I know it won't protect you out there.\"",
+  "es": "«Hay alguien que depende de mí. Si no vuelvo, no queda nadie.» {name} aprieta la bolsa. «Lo que hay aquí dentro no es poca cosa. Ya sé que no te protegerá ahí fuera.»",
+  "hu": "„Valakiről gondoskodnom kell. Ha nem jövök vissza, nem marad neki senki.” {name} megszorítja az erszényt. „Ami ebben van, az nem kevés. Tudom, odakint nem fog megvédeni.”"
+ },
+ "long.hardSeat.reason.illness": {
+  "fr": "{name} finit par parler d'un proche gravement malade. « On me dit d'attendre. Alors j'attends. Mais attendre dehors, des jours, sans savoir si... » Le reste ne vient pas. La bourse reste tendue entre vous.",
+  "en": "{name} finally talks about someone close who is seriously ill. \"They tell me to wait. So I wait. But waiting out there, for days, not knowing whether...\" The rest doesn't come. The purse is still held out between you.",
+  "es": "{name} acaba hablando de un ser querido muy enfermo. «Me dicen que espere. Pues espero. Pero esperar ahí fuera, días enteros, sin saber si...» El resto no llega. La bolsa sigue tendida entre los dos.",
+  "hu": "{name} végül beszél egy súlyos beteg hozzátartozóról. „Azt mondják, várjak. Hát várok. De odakint várni, napokig, és nem tudni, hogy vajon...” A folytatás nem jön. Az erszényt továbbra is feléd nyújtja."
+ },
+ "long.hardSeat.reason.fear": {
+  "fr": "« J'ai peur. » {name} le crache presque, comme un reproche. « La dernière fois, ils sont revenus moins nombreux. Et moi, demain, je dois... enfin, mon nom est là. » Le doigt reste posé sur la liste.",
+  "en": "\"I'm scared.\" {name} almost spits it out, like an accusation. \"Last time they came back short. And tomorrow I'm supposed to... well, my name's there.\" Their finger stays on the list.",
+  "es": "«Tengo miedo.» {name} casi lo escupe, como un reproche. «La última vez volvieron menos. Y mañana me toca... En fin, mi nombre está ahí.» No aparta el dedo de la lista.",
+  "hu": "„Félek.” {name} szinte kiköpi, mintha szemrehányás volna. „Legutóbb kevesebben jöttek vissza. Holnap meg nekem kéne... mindegy, ott a nevem.” Az ujja a listán marad."
+ },
+ "long.hardSeat.result.accepted": {
+  "fr": "Vous prenez les {amount} jetons. Sur la liste, le nom de {name} disparaît sous un trait ; le vôtre est écrit à côté, d'une autre encre. Départ demain. Ce qui attend cette expédition dehors, c'est vous qui le rencontrerez.",
+  "en": "You take the {amount} tokens. On the list, {name}'s name vanishes under a line; yours is written beside it, in different ink. Departure is tomorrow. Whatever is waiting for this expedition out there, you're the one who'll meet it.",
+  "es": "Aceptas las {amount} fichas. En la lista, el nombre de {name} desaparece bajo una raya; el tuyo se escribe al lado, con otra tinta. La salida es mañana. Lo que espere ahí fuera a esta expedición, te lo encontrarás tú.",
+  "hu": "Elveszed a {amount} zsetont. A listán {name} nevét áthúzzák; a tiédet mellé írják, más tintával. Holnap indultok. Bármi vár odakint erre az expedícióra, te fogsz szembetalálkozni vele."
+ },
+ "long.hardSeat.after.safe": {
+  "fr": "{name} vous repère dès votre retour et vous inspecte de la tête aux pieds. « Ça va ? Vraiment ? » Pas une égratignure. Le merci vient ensuite, moins gêné que vous ne l'auriez cru.",
+  "en": "{name} spots you the moment you're back and looks you over from head to toe. \"You're all right? Really?\" Not a scratch. The thank-you comes after, less awkward than you'd have thought.",
+  "es": "{name} te localiza nada más volver y te examina de arriba abajo. «¿Estás bien? ¿De verdad?» Ni un rasguño. Luego llegan las gracias, menos torpes de lo que habrías pensado.",
+  "hu": "{name} rögtön kiszúr, amikor visszaérsz, és tetőtől talpig végigmér. „Jól vagy? Tényleg?” Egy karcolás sincs rajtad. Utána jön a köszönet, kevésbé zavartan, mint gondoltad volna."
+ },
+ "long.prisoner.lead": {
+  "fr": "Pendant votre service à la Caserne, on vous fait entrer dans une cellule d'interrogatoire. {prisoner} sait où se trouve une cache de nourriture volée ; à vous d'obtenir l'endroit. « Je vous dis où, si ma sœur en reçoit une part avant vos gens. » Il s'agit de {sister}, sa sœur, une adulte qui se débrouille comme elle peut. « Alors, vous me le promettez ou pas ? »",
+  "en": "During your shift at the Barracks, you're shown into an interrogation cell. {prisoner} knows where a stolen-food cache is; your job is to get the location. \"I'll tell you where if my sister gets a share before your people take it.\" The sister is {sister}, an adult getting by however she can. \"So, will you promise me or not?\"",
+  "es": "Durante tu servicio en la Caserna, te hacen pasar a una celda de interrogatorio. {prisoner} sabe dónde hay un escondite de comida robada; te toca a ti sacarle el lugar. «Diré dónde si mi hermana recibe una parte antes que los vuestros.» La hermana es {sister}, una adulta que se las arregla como puede. «Entonces, ¿me lo prometes o no?»",
+  "hu": "Szolgálatod alatt a Kaszárnyában bevezetnek egy kihallgatószobába. {prisoner} tudja, hol van egy lopott élelemmel teli rejtekhely; a te dolgod kiszedni belőle a helyet. „Megmondom, ha a testvérem kap belőle, mielőtt maguk elviszik.” A testvére neve {sister}; felnőtt nő, aki boldogul, ahogy tud. „Szóval megígéri, vagy nem?”"
+ },
+ "long.prisoner.result.threat_failed": {
+  "fr": "{prisoner} ne baisse pas les yeux. « Faites donc. Vous ne serez pas les seuls à m'en vouloir. » La menace ne vous rapporte aucun emplacement.",
+  "en": "{prisoner} doesn't look away. \"Go on, then. You won't be the only ones with a grudge.\" The threat gets you no location.",
+  "es": "{prisoner} no baja la mirada. «Adelante. No seréis los únicos que me la tengan jurada.» La amenaza no te da ningún escondite.",
+  "hu": "{prisoner} nem süti le a szemét. „Hát rajta. Nem maguk lesznek az egyetlenek, akik haragszanak rám.” A fenyegetéssel nem jutsz közelebb a rejtekhelyhez."
+ },
+ "long.prisoner.cache.result.promise": {
+  "fr": "Avant qu'on touche au reste de la cache, vous faites remettre une part à {sister}. C'était le marché, même s'il vous gêne maintenant. Dans le rapport, la ligne figure en toutes lettres.",
+  "en": "Before anyone touches the rest of the cache, you have a share delivered to {sister}. That was the deal, even if it's awkward now. In the report, the line is there in black and white.",
+  "es": "Antes de que nadie toque el resto del escondite, haces llegar una parte a {sister}. Ese era el trato, aunque ahora te incomode. En el informe, la línea aparece negro sobre blanco.",
+  "hu": "Mielőtt bárki hozzányúlna a rejtekhely többi részéhez, gondoskodsz róla, hogy {sister} megkapja a részét. Ez volt az alku, még ha most kényelmetlen is. A jelentésben feketén-fehéren ott a sor."
+ },
+ "long.dying.lead": {
+  "fr": "Une main sans force vous retient par la manche. {patient}, adulte et gravement malade, parle bas pour économiser son souffle : « Aide-moi à sortir du Bastion. Je sais ce qu'il y a dehors. On me le répète assez. » Une pause. « Je veux pas guérir. Je veux pas finir ici. » L'Infirmerie n'autorisera pas ce départ.",
+  "en": "A hand with no strength left catches your sleeve. {patient}, a seriously ill adult, keeps their voice low to save breath. \"Help me get out of the Bastion. I know what's out there. People keep telling me.\" A pause. \"I'm not asking to get better. I don't want to end here.\" The Infirmary won't authorise the departure.",
+  "es": "Una mano sin fuerzas te retiene por la manga. {patient}, una persona adulta gravemente enferma, habla bajo para ahorrar aliento: «Ayúdame a salir del Bastión. Sé lo que hay fuera. Me lo repiten bastante.» Una pausa. «No pido curarme. No quiero terminar aquí.» La Enfermería no autorizará la salida.",
+  "hu": "Egy erőtlen kéz megfogja a ruhaujjadat. {patient}, egy súlyos beteg felnőtt, halkan beszél, hogy kímélje a lélegzetét. „Segíts kijutni a Bástyából. Tudom, mi van odakint. Eleget mondják.” Szünet. „Nem meggyógyulni akarok. Nem itt akarom befejezni.” A Gyengélkedő nem engedélyezi az indulást."
+ },
+ "long.dying.result.legal_refused": {
+  "fr": "« C'est pas un permis de sortie, ça. » Le garde repousse le papier vers vous. « Je signe pour un, demain j'ai toute l'Infirmerie devant ma guérite. » {patient} reste à l'intérieur.",
+  "en": "\"That's not an exit permit.\" The guard pushes the paper back at you. \"I sign for one, tomorrow I've got the whole Infirmary queuing at my post.\" {patient} stays inside.",
+  "es": "«Esto no es un permiso de salida.» El guardia te devuelve el papel de un empujón. «Firmo uno y mañana tengo a toda la Enfermería delante de mi garita.» {patient} se queda dentro.",
+  "hu": "„Ez nem kilépési engedély.” Az őr visszatolja eléd a papírt. „Ha egynek aláírom, holnap az egész Gyengélkedő itt áll a bódém előtt.” {patient} bent marad."
+ },
+ "long.dying.result.payment_refused": {
+  "fr": "{patient} vous fixe longtemps. « Je croyais que tu allais m'aider. » Ensuite plus rien : pas de marchandage, pas d'autre offre. Vous n'aurez pas ces jetons.",
+  "en": "{patient} stares at you for a long moment. \"I thought you were going to help me.\" Then nothing: no haggling, no other offer. You won't be getting those tokens.",
+  "es": "{patient} te mira fijamente un buen rato. «Creí que ibas a ayudarme.» Después, nada: ni regateo ni otra oferta. Esas fichas no las vas a ver.",
+  "hu": "{patient} sokáig rád mered. „Azt hittem, segíteni akarsz.” Aztán semmi: se alku, se másik ajánlat. Azt a pénzt nem kapod meg."
+ },
+ "long.priceSilence.result.patientClosed": {
+  "fr": "« J'ai glissé. C'est tout. » {patient} répète la même phrase jusqu'au dernier point de suture, les yeux au plafond. Vous avez trop poussé.",
+  "en": "\"I slipped. That's all.\" {patient} repeats the same line until the last stitch, eyes on the ceiling. You pushed too hard.",
+  "es": "«Me resbalé. Eso es todo.» {patient} repite la misma frase hasta el último punto, con los ojos clavados en el techo. Has presionado demasiado.",
+  "hu": "„Megcsúsztam. Ennyi.” {patient} az utolsó öltésig ugyanezt ismételgeti, a plafont bámulva. Túl erősen szorongattad."
+ },
+ "long.priceSilence.result.leverageFailed": {
+  "fr": "{lender} écoute jusqu'au prix, puis sourit. « Tu sais ce que je fais aux gens qui me doivent de l'argent, et tu viens m'en demander ? » Pas un jeton ne change de main. Le sourire, lui, reste.",
+  "en": "{lender} listens until you name the price, then smiles. \"You know what I do to people who owe me money, and you come asking me for some?\" Not a single token changes hands. The smile stays.",
+  "es": "{lender} escucha hasta que dices el precio y sonríe. «Sabes lo que hago a quienes me deben dinero, ¿y vienes a pedirme?» No cambia de manos ni una ficha. La sonrisa, en cambio, se queda.",
+  "hu": "{lender} végighallgat az árig, aztán elmosolyodik. „Tudod, mit teszek azokkal, akik tartoznak nekem, és te pénzt jössz kérni?” Egyetlen zseton sem cserél gazdát. A mosoly viszont marad."
+ },
+ "long.wrongDoor.lead": {
+  "fr": "Dans un couloir des Bas Quartiers, {owner} vous fait signe d'approcher, comme on hèle n'importe quelle paire de bras qui passe. C'est le propriétaire de la chambre de {tenant}, et la porte est close. « Des jours sans payer ni se montrer. On ouvre. » Rien ne dit pourtant que {tenant} ne reviendra pas. Le propriétaire vous tend déjà un outil.",
+  "en": "In a Lower District corridor, {owner} waves you over the way you'd flag down any passing pair of hands. They own the room {tenant} rents, and its door is shut. \"Days without paying or showing their face. We open it.\" Nothing says {tenant} won't be back, though. The owner is already holding out a tool.",
+  "es": "En un pasillo de los Bajos Barrios, {owner} te hace una seña, como quien llama a cualquier par de brazos que pase. Es el dueño del cuarto que alquila {tenant}, y la puerta está cerrada. «Días sin pagar ni dejarse ver. Abrimos.» Sin embargo, nada indica que {tenant} no vaya a volver. El propietario ya te tiende una herramienta.",
+  "hu": "Az Alsó Negyed egyik folyosóján {owner} odaint, ahogy bárkit leintene, akinek van két szabad keze. Ő a tulajdonosa a szobának, amelyet {tenant} bérel, és az ajtó zárva. „Napok óta se pénz, se ember. Kinyitjuk.” Semmi sem bizonyítja ugyanakkor, hogy {tenant} nem jön vissza. A tulaj már nyújtja is a szerszámot."
+ },
+ "long.wrongDoorAfter.result.protectedNoDebt": {
+  "fr": "Vous refusez qu'on vous doive quoi que ce soit. {tenant} cherche une autre façon de vous remercier, n'en trouve pas, et finit par vous serrer la main un peu trop longtemps.",
+  "en": "You won't have anyone owing you anything. {tenant} looks for another way to thank you, can't find one, and ends up shaking your hand a little too long.",
+  "es": "Te niegas a que te deban nada. {tenant} busca otra forma de darte las gracias, no la encuentra y acaba estrechándote la mano un poco más de la cuenta.",
+  "hu": "Nem akarod, hogy bárki tartozzon neked. {tenant} másképp próbálja megköszönni, nem talál módot rá, végül kezet fog veled, kicsit tovább a kelleténél."
+ },
+ "serial.infirmary.result.ask": {
+  "fr": "« “On soigne tout le monde. Même ceux qui boivent cette eau.” C'était sa phrase. » L'aide baisse la voix. La victime accompagnait les sevrages et refusait qu'on punisse les dépendants au lieu de les soigner. Autour, des regards se détournent.",
+  "en": "\"'We treat everyone. Even the ones who drink that water.' That was what they always said.\" The aide lowers their voice. The victim helped people through withdrawal and opposed punishing them instead of treating them. Around you, eyes turn away.",
+  "es": "«“Atendemos a todo el mundo. También a quienes beben esa agua.” Era su frase.» El auxiliar baja la voz. La víctima ayudaba durante la abstinencia y se oponía a castigar a los dependientes en vez de tratarlos. A tu alrededor apartan la mirada.",
+  "hu": "„»Mindenkit gyógyítunk. Azokat is, akik azt a vizet isszák.« Mindig ezt mondta.” A segéd halkabban folytatja. Az áldozat segített az elvonással küzdőknek, és ellenezte, hogy kezelés helyett büntessék őket. Körülötted elfordulnak a tekintetek."
+ },
+ "serial.central.result.listen": {
+  "fr": "Personne ne dit avoir vu le meurtre. « Il portait parfois de l'eau de mycélium. Pour les gens qui veulent pas se montrer chez les dealers, tu vois ? » D'autres hochent la tête : oui, il rendait ce service. Qui l'a tué, en revanche, personne n'en sait rien.",
+  "en": "Nobody claims to have seen the murder. \"He carried mycelium water sometimes. For people who don't want to be seen at a dealer's, you know?\" Others nod: yes, he did that for people. Who killed him, though, nobody knows.",
+  "es": "Nadie dice haber visto el asesinato. «A veces llevaba agua de micelio. Para quienes no quieren que los vean con los dealers, ¿entiendes?» Otros asienten: sí, hacía ese servicio. Quién lo mató, en cambio, nadie lo sabe.",
+  "hu": "Senki sem állítja, hogy látta a gyilkosságot. „Néha micéliumvizet vitt. Olyanoknak, akik nem akarnak a kereskedőnél mutatkozni, érted?” Mások bólogatnak: igen, ezt csinálta. Hogy ki ölte meg, azt viszont senki sem tudja."
+ },
+ "serial.warehouses.reveal.npc": {
+  "fr": "Vous refusez. « Ah, merci. Vraiment utile. » {name} glisse une barre sous le couvercle et force. L'odeur arrive avant même qu'on voie le corps : un adulte, replié parmi les tissus d'emballage.",
+  "en": "You refuse. \"Oh, thanks. Very helpful.\" {name} slides a bar under the lid and forces it. The smell hits before you even see the body: an adult, folded among the packing cloths.",
+  "es": "Te niegas. «Ah, gracias. Qué gran ayuda.» {name} mete una barra bajo la tapa y la fuerza. El olor llega antes incluso de ver el cuerpo: un adulto, doblado entre las telas de embalaje.",
+  "hu": "Visszautasítod. „Hát kösz. Sokat segítettél.” {name} vasrudat csúsztat a fedél alá, és felfeszíti. A szag előbb ér el, mint hogy meglátnád a testet: egy felnőtt az, a csomagolóvásznak közé hajtogatva."
+ },
+ "serial.workshops.result.ask": {
+  "fr": "« Le cuivre, là, c'est moi. » Le forgeron reconnaît la perle : elle appartenait à un prêcheur de la Dernière Flamme. « J'avais proposé de la remplacer. Rien à faire : il fallait garder toutes les pièces d'origine. Toutes. »",
+  "en": "\"That copper there? My work.\" The smith recognises the bead: it belonged to a Last Flame preacher. \"I offered to replace it. No chance. Every original piece had to stay. Every one.\"",
+  "es": "«Ese cobre de ahí es mío.» El herrero reconoce la cuenta: era de un predicador de la Última Llama. «Propuse cambiarla. Ni hablar: había que conservar todas las piezas originales. Todas.»",
+  "hu": "„Az a réz ott? Az én munkám.” A kovács felismeri a gyöngyöt: az Utolsó Láng egyik prédikátoráé volt. „Mondtam, kicserélem. Szó sem lehetett róla: minden eredeti darabnak maradnia kellett. Mindnek.”"
+ },
+ "serial.restaurant.result.ask": {
+  "fr": "Le cuisinier hésite avant de parler. « Toutes ces semaines à essayer de décrocher de l'eau… Et quand les autres traitaient les consommateurs d'ordures, impossible de se taire. » Un regard vers la porte. « Ça fait des ennemis, ce genre de choses. »",
+  "en": "The cook hesitates before speaking. \"All those weeks trying to get off the water… And when people called the users scum, keeping quiet just wasn't an option.\" A glance at the door. \"That sort of thing makes enemies.\"",
+  "es": "El cocinero duda antes de hablar. «Tantas semanas intentando dejar el agua… Y cuando los demás llamaban basura a quienes la tomaban, no había forma de callarse.» Mira hacia la puerta. «Eso te gana enemigos.»",
+  "hu": "A szakács habozik, mielőtt megszólal. „Annyi hétig próbált leszokni a vízről… És ha valaki söpredéknek nevezte a fogyasztókat, nem bírt csendben maradni.” Az ajtó felé néz. „Az ilyesmivel ellenséget szerez az ember.”"
+ },
+ "serial.insectArena.result.listen": {
+  "fr": "Tout le monde parle en même temps. Une soigneuse doit presque crier pour vous montrer la cire : « Sous les ongles. Rouge sombre. Comme un sceau de prière. » Au milieu des théories, c'est la seule chose que vous notez.",
+  "en": "Everyone is talking at once. A handler almost has to shout to show you the wax: \"Under the nails. Dark red. Like a prayer seal.\" Among all the theories, it is the only thing you write down.",
+  "es": "Todos hablan a la vez. Una cuidadora casi tiene que gritar para enseñarte la cera: «Bajo las uñas. Roja oscura. Como un sello de oración.» Entre tantas teorías, es lo único que anotas.",
+  "hu": "Mindenki egyszerre beszél. Egy gondozónak szinte kiabálnia kell, hogy megmutassa neked a viaszt: „A körmök alatt. Sötétvörös. Mint egy imapecsét.” A sok elmélet között ez az egyetlen, amit feljegyzel."
+ },
+ "everyday.gambling.result.returned": {
+  "fr": "Les gains sont à peine reposés que les mains lâchent les dés. « Bon. On n'en parle plus. » Quelqu'un redresse une chaise, et les mises reprennent comme si de rien n'était.",
+  "en": "The winnings have barely touched the table when the hands let go of the dice. \"Right. Forget it.\" Someone sets a chair upright, and the betting starts again as if nothing had happened.",
+  "es": "Apenas dejas las ganancias en la mesa, sueltan los dados. «Bien. No se hable más.» Alguien endereza una silla y las apuestas vuelven a empezar como si nada.",
+  "hu": "Alighogy visszateszed a nyereményt, elengedik a kockákat. „Jó. Felejtsük el.” Valaki felállít egy széket, és a fogadás folytatódik, mintha mi sem történt volna."
+ },
+ "everyday.contest.lead.arm": {
+  "fr": "Un attroupement s'est formé autour d'une caisse retournée. {name} y tient les paris ; deux bras tremblent, un coude glisse, la foule hurle. Puis un doigt se pointe sur vous. « Le prochain, c'est toi ! » Personne ne vous a demandé si vous vouliez faire un bras de fer.",
+  "en": "A small crowd has gathered around an upturned crate. {name} is taking bets; two arms shake, an elbow slips, the crowd roars. Then a finger points at you. \"You're next!\" Nobody asked whether you wanted an arm-wrestling match.",
+  "es": "Se ha formado un corrillo alrededor de una caja volcada. {name} recoge las apuestas; dos brazos tiemblan, resbala un codo, la gente grita. Entonces un dedo te señala. «¡Te toca!» Nadie te ha preguntado si querías echar un pulso.",
+  "hu": "Egy felborított láda körül kisebb tömeg gyűlt össze. {name} gyűjti a fogadásokat; két kar remeg, egy könyök megcsúszik, a nézők üvöltenek. Aztán egy ujj rád mutat. „Te jössz!” Senki sem kérdezte meg, akarsz-e szkanderezni."
+ },
+ "everyday.contest.lead.hold": {
+  "fr": "{name} soulève une lourde barre de ferraille à bout de bras, puis vous la tend. « Facile. Faut juste pas la lâcher. » Le dernier à l'avoir tenue se masse encore les épaules. À vous de tenir plus longtemps.",
+  "en": "{name} lifts a heavy scrap-metal bar at arm's length, then hands it to you. \"Easy. Just don't drop it.\" The last one to hold it is still rubbing their shoulders. You have to last longer.",
+  "es": "{name} levanta a pulso una pesada barra de chatarra y te la pasa. «Fácil. Basta con no soltarla.» Quien la sostuvo antes todavía se frota los hombros. Te toca aguantar más.",
+  "hu": "{name} kinyújtott karral felemel egy nehéz vasrudat, aztán a kezedbe adja. „Könnyű. Csak ne ejtsd le.” Az előző versenyző még mindig a vállát masszírozza. Neked tovább kell bírnod."
+ },
+ "everyday.debt.result.truth": {
+  "fr": "« J'étais pas là. » Il faut le dire deux fois. Les deux se détournent, déçus de n'avoir trouvé ni témoin ni arbitre, et reprennent leur dispute là où ils l'avaient laissée.",
+  "en": "\"I wasn't there.\" You have to say it twice. The two of them turn away, disappointed to have found neither witness nor referee, and pick up their argument where they left off.",
+  "es": "«No estaba allí.» Tienes que repetirlo dos veces. Los dos se apartan, decepcionados por no haber encontrado ni testigo ni árbitro, y retoman la discusión donde la habían dejado.",
+  "hu": "„Nem voltam ott.” Kétszer is el kell mondanod. Ők ketten csalódottan elfordulnak, se tanút, se bírót nem kaptak, és ott folytatják a vitát, ahol abbahagyták."
+ },
+ "lower.context.children.parent.grateful": {
+  "fr": "{parent} vous arrête dans la rue, quelques jours après l'impasse. Il cherche un moment ses mots avant de dire qui il est : le père de l'enfant que vous avez tiré de là. « {child} m'a raconté. Ils lui font ça tout le temps. Les gens passent, d'habitude. » Une main se pose sur votre épaule. « Merci. Si t'as besoin, viens me voir. »",
+  "en": "{parent} stops you in the street, a few days after the dead end. He fumbles for words before saying who he is: the father of the child you pulled out of there. \"{child} told me. They do that all the time. People usually walk past.\" A hand settles on your shoulder. \"Thank you. If you need anything, come to me.\"",
+  "es": "{parent} te para en la calle, unos días después del callejón. Le cuesta encontrar las palabras antes de decir quién es: el padre del crío al que sacaste de allí. «{child} me lo ha contado. Se lo hacen constantemente. La gente suele pasar de largo.» Una mano se posa en tu hombro. «Gracias. Si necesitas algo, ven a verme.»",
+  "hu": "{parent} megállít az utcán, néhány nappal a zsákutca után. Keresi a szavakat, mielőtt kimondja, ki ő: annak a gyereknek az apja, akit kihoztál onnan. „{child} elmondta. Folyton ezt csinálják vele. Az emberek általában továbbmennek.” Egy kéz nehezedik a válladra. „Köszönöm. Ha kell valami, keress meg.”"
+ },
+ "lower.context.children.parent.angry": {
+  "fr": "{parent} vous barre la route en pleine rue, quelques jours après l'impasse. Il n'a pas besoin de se présenter : le père du gamin, c'est écrit sur sa figure. « {child} se fait cogner tout le temps, je sais ! Tu crois que tu l'aides ? Comment ce gosse va apprendre à se défendre si t'es toujours là ? » La voix monte encore. « Recommence, et la prochaine rouste, c'est pour toi. »",
+  "en": "{parent} blocks your way in the middle of the street, a few days after the dead end. He doesn't need to introduce himself: the kid's father, it's written all over his face. \"I know {child} gets beaten up all the time! Think you're helping? How's the kid supposed to learn to fight back if you're always there?\" His voice climbs. \"Do it again and the next beating's yours.\"",
+  "es": "{parent} te corta el paso en plena calle, unos días después del callejón. No necesita presentarse: es el padre del chaval, se le nota en la cara. «¡Ya sé que a {child} le pegan siempre! ¿Crees que ayudas? ¿Cómo va a aprender a defenderse si estás siempre ahí?» La voz sube aún más. «Hazlo otra vez y la paliza te la llevas tú.»",
+  "hu": "{parent} az utca közepén áll az utadba, néhány nappal a zsákutca után. Nem kell bemutatkoznia: a kölyök apja, az arcára van írva. „Tudom, hogy {child} folyton verést kap! Azt hiszed, segítesz? Hogy tanulja meg megvédeni magát, ha mindig ott vagy?” Egyre hangosabb. „Még egyszer, és a következő verés a tiéd.”"
+ },
+ "lower.context.children.parent.result.grateful": {
+  "fr": "Le père repart sans sortir un jeton : sa parole fera office de paiement. Le soir même, deux ruelles plus loin, quelqu'un raconte déjà l'histoire de l'impasse, avec vous dedans.",
+  "en": "The father leaves without handing over a single token: his word will have to do as payment. That same evening, two alleys over, someone is already telling the story of the dead end, with you in it.",
+  "es": "El padre se va sin sacar una sola ficha: su palabra tendrá que servir de pago. Esa misma noche, dos callejones más allá, alguien ya cuenta la historia del callejón sin salida, contigo en ella.",
+  "hu": "Az apa egyetlen zseton nélkül távozik: a szava lesz a fizetség. Még aznap este, két sikátorral arrébb, valaki már meséli a zsákutcás történetet, benne veled."
+ },
+ "lower.context.cat.result.place": {
+  "fr": "Depuis un seuil, de l'autre côté de la ruelle, quelqu'un n'a rien perdu de la scène. {woman} attend que le chat ait fini, puis vous fait approcher. « T'as pris un risque, avec cette bête. Mais tu l'as nourri. » {place} : c'est l'adresse qu'elle vous souffle, avec le chemin pour y aller. On ne la donne pas volontiers aux nouveaux.",
+  "en": "From a doorstep across the alley, someone hasn't missed a thing. {woman} waits until the cat has finished, then calls you over. \"You took a chance with that thing. But you fed it.\" {place}: that's the address she gives you, under her breath, along with the way there. It isn't something newcomers usually get told.",
+  "es": "Desde un umbral, al otro lado del callejón, alguien no se ha perdido detalle. {woman} espera a que el gato termine y te llama. «Te has arriesgado con ese bicho. Pero le has dado de comer.» {place}: esa es la dirección que te susurra, con el camino para llegar. No es algo que se le cuente a cualquiera que acaba de llegar.",
+  "hu": "A sikátor túloldalán, egy küszöbön ülve, valakinek semmi sem kerülte el a figyelmét. {woman} megvárja, míg a macska végez, aztán magához hív. „Kockáztattál ezzel a döggel. De megetetted.” {place}: ezt a helyet súgja meg, és azt is, hogyan jutsz el oda. Az újonnan jötteknek ezt nem szokás elárulni."
+ },
+ "lower.context.cat.result.food": {
+  "fr": "De l’autre côté de la ruelle, quelqu’un a tout regardé depuis son seuil. {woman} attend que le chat ait fini, puis vous fait signe d’approcher. « Et toi, tu manges quand ? » Elle vous met deux portions dans les mains. « Tiens. Avant que tu donnes tout à cette bête. »",
+  "en": "Across the alley, someone has been watching from a doorstep. {woman} waits until the cat has finished, then waves you over. \"And when do you eat?\" She presses two portions into your hands. \"Here. Before you give it all to that creature.\"",
+  "es": "Al otro lado del callejón, alguien lo ha visto todo desde el umbral. {woman} espera a que el gato termine y te hace una seña para que te acerques. «¿Y tú cuándo comes?» Te pone dos porciones en las manos. «Toma. Antes de que se lo des todo a ese bicho.»",
+  "hu": "A sikátor túloldalán valaki végig figyelt a küszöbéről. {woman} megvárja, míg a macska végez, aztán magához int. „Te meg mikor eszel?” Két adagot nyom a kezedbe. „Tessék. Mielőtt mindent ennek a dögnek adsz.”"
+ },
+ "lower.context.extortion.result.fight.disaster.loss": {
+  "fr": "Ils prennent leur temps, puis emportent {item}. Vous restez dans la cendre à écouter leurs pas s'éloigner. Respirer vous coûte déjà ; leur courir après ne vous traverse même pas l'esprit.",
+  "en": "They take their time, then take {item}. You lie in the ash listening to their footsteps fade. Breathing is hard enough; chasing them doesn't even cross your mind.",
+  "es": "Se toman su tiempo y luego se llevan {item}. Te quedas en la ceniza escuchando cómo se alejan sus pasos. Ya cuesta respirar; perseguirlos ni se te pasa por la cabeza.",
+  "hu": "Nem sietnek, aztán ezt is elviszik: {item}. A hamuban fekszel, és hallgatod, ahogy távolodnak a léptek. Már a levegővétel is nehéz; az eszedbe sem jut utánuk menni."
+ },
+ "assembly.context.youngPriest.result.mixed": {
+  "fr": "Vous aidez {name} à retrouver le fil, puis une mauvaise réponse le fait trébucher de plus belle. L'office va quand même jusqu'au bout. Vos excuses reçoivent un geste épuisé. « Tu m'as pas lâché. Merci. Pour le reste... on va essayer d'oublier. »",
+  "en": "You help {name} find the thread, then a wrong answer sends him stumbling worse than before. The service still makes it to the end. Your apology gets an exhausted wave. \"You didn't bail on me. Thanks. The rest... let's try to forget it.\"",
+  "es": "Ayudas a {name} a recuperar el hilo, pero una respuesta errónea lo hace tropezar aún más. Aun así, el oficio llega al final. Recibe tus disculpas con un gesto agotado. «No me dejaste solo. Gracias. Lo demás... intentaremos olvidarlo.»",
+  "hu": "Segítesz, hogy {name} visszataláljon a fonalhoz, aztán egy rossz válasz miatt még jobban belezavarodik. Az istentisztelet azért végigmegy. A bocsánatkérésedre fáradt intés a válasz. „Nem hagytál cserben. Köszönöm. A többit... próbáljuk elfelejteni.”"
+ },
+ "assembly.context.youngPriest.result.failed": {
+  "fr": "Les mauvaises réponses s'accumulent et {name} perd ce qui lui restait d'assurance. Les fidèles gardent les yeux baissés jusqu'à la fin. Après l'office : « Tu pouvais dire que tu savais pas. » Sa voix se casse sur le dernier mot. Près de la porte, deux fidèles en parlent déjà en ricanant.",
+  "en": "The wrong answers pile up and {name} loses whatever confidence was left. The faithful keep their eyes down until the end. Afterwards: \"You could've said you didn't know.\" His voice cracks on the last word. By the door, two of the faithful are already sniggering about it.",
+  "es": "Se acumulan las respuestas erróneas y {name} pierde la poca seguridad que le quedaba. Los fieles mantienen la mirada baja hasta el final. Después: «Podías haber dicho que no lo sabías.» La voz se le quiebra en la última palabra. Junto a la puerta, dos fieles ya lo comentan entre risitas.",
+  "hu": "A rossz válaszok egymásra halmozódnak, és {name} maradék magabiztossága is elfogy. A hívek a végéig lesütik a szemüket. Utána: „Mondhattad volna, hogy nem tudod.” Az utolsó szónál elcsuklik a hangja. Az ajtó mellett két hívő már vihogva beszél róla."
+ },
+ "npc.lived.memory.gift": {
+  "fr": "« Le jour {day}, vous avez été [[player|correct|correcte]] avec moi. Je ne vous l'ai peut-être pas dit sur le moment. Alors voilà : merci. »"
+ },
+ "npc.lived.memory.gift.alt1": {
+  "fr": "« Au jour {day}, votre geste, je ne m'y attendais pas. Je cherche toujours ce que vous vouliez en échange. Rien ? Voilà, c'est cette réponse-là que j'ai du mal à avaler. »",
+  "en": "\"What you did on day {day}, I didn't see it coming. I'm still trying to work out what you wanted in return. Nothing? See, that's the answer I can't swallow.\"",
+  "es": "«Lo que hiciste el día {day} no me lo esperaba. Sigo pensando qué querías a cambio. ¿Nada? Pues esa es la respuesta que no me trago.»",
+  "hu": "„Amit a {day}. napon tett, arra nem számítottam. Még mindig azon gondolkodom, mit akart cserébe. Semmit? Na, ezt nem tudom lenyelni.”"
+ },
+ "npc.lived.memory.defiance": {
+  "fr": "« Au jour {day}, je vous ai [[player|vu|vue]] tenir tête. Franchement, je pensais que vous alliez céder. C'était du courage, ou vous étiez juste trop en colère ? »"
+ },
+ "npc.lived.memory.betrayal": {
+  "fr": "« Je repense au jour {day}. Vous, vous êtes peut-être [[player|passé|passée]] à autre chose. Moi, pas encore. »"
+ },
+ "npc.lived.bio.rank.warm.alt1": {
+  "fr": "« J'aime bien quand on m'explique avant de hurler. Ça fait gagner du temps. Et de la voix. »",
+  "en": "\"I like it when people explain before they start yelling. Saves time. And voices.\"",
+  "es": "«Me gusta que me expliquen las cosas antes de ponerse a gritar. Se ahorra tiempo. Y voz.»",
+  "hu": "„Szeretem, ha előbb elmagyarázzák, és csak utána ordítanak. Időt spórol. Meg hangszálat.”"
+ },
+ "npc.lived.bio.rank.wary.alt1": {
+  "fr": "« J'écoute les consignes. Et ce qu'on se garde bien d'écrire, je l'écoute deux fois. »",
+  "en": "\"I listen to the instructions. And whatever they're careful not to write down, I listen to twice.\"",
+  "es": "«Escucho las instrucciones. Y lo que se cuidan mucho de poner por escrito, lo escucho dos veces.»",
+  "hu": "„Figyelek az utasításokra. Amit pedig gondosan nem írnak le, arra kétszer is.”"
+ },
+ "npc.lived.bio.care.wary.alt1": {
+  "fr": "« Une bonne nuit, c'est une bonne nuit. Laissez-moi en profiter sans qu'on me demande si c'est fini pour de bon. »",
+  "en": "\"A good night's a good night. Let me enjoy it without someone asking if it's over for good.\"",
+  "es": "«Una buena noche es una buena noche. Déjame disfrutarla sin que me pregunten si ya se acabó para siempre.»",
+  "hu": "„Egy jó éjszaka az egy jó éjszaka. Hadd örüljek neki, anélkül hogy rögtön azt kérdeznék, végleg vége-e.”"
+ },
+ "npc.lived.bio.debt.warm.alt1": {
+  "fr": "« J'essaie de ne pas parler d'argent tout le temps. Pardon. On y revient vite, hein ? »",
+  "en": "\"I try not to talk about money all the time. Sorry. We always end up back there, don't we?\""
+ },
+ "upper.story.room.result.formerNotFound": {
+  "fr": "Vous cherchez les anciens occupants sans trouver leur trace. À votre retour, quelqu'un d'autre fait déjà le tour du logement, et le propriétaire ne se retourne même pas quand vous entrez.",
+  "en": "You search for the former occupants without finding a trace. When you get back, someone else is already being shown round, and the landlord doesn't even turn when you walk in.",
+  "es": "Buscas a los antiguos ocupantes sin encontrar rastro de ellos. Cuando vuelves, otra persona ya está recorriendo la vivienda, y el propietario ni siquiera se da la vuelta cuando entras.",
+  "hu": "Keresed a korábbi lakókat, de nyomukat sem találod. Mire visszaérsz, már valaki más nézi a lakást, és a tulajdonos meg sem fordul, amikor belépsz."
+ },
+ "living.price_of_silence.opening.text": {
+  "fr": "Dans la salle commune, un poêle ronfle pour la première fois depuis des jours. {a} vous prend à part près du mur, la voix basse. « {b} veut lire une plainte devant tout le monde. Contre celui qui paie le charbon. Parle-lui, toi. » Un regard vers le poêle. « Je ne dis pas que c'est juste. Je demande comment on chauffe ici si l'argent s'arrête. Tu as une réponse ? Parce que moi, non. »",
+  "en": "In the hall, a stove is roaring for the first time in days. {a} takes you aside by the wall, voice low. “{b} wants to read out a complaint in front of everyone. Against the one who pays for the coal. Talk to them, will you?” A glance at the stove. “I'm not saying it's fair. I'm asking how we heat this place if the money stops. Have you got an answer? Because I haven't.”",
+  "es": "En la sala, una estufa ronca por primera vez en días. {a} te lleva aparte junto a la pared y baja la voz. «{b} quiere leer una queja delante de todos. Contra quien paga el carbón. Habla tú con esa persona». Una mirada a la estufa. «No digo que sea justo. Pregunto cómo calentamos esto si se acaba el dinero. ¿Tienes una respuesta? Porque yo no.»",
+  "hu": "A teremben napok óta először duruzsol a kályha. {a} félrehív a falhoz, és halkan beszél. „{b} mindenki előtt fel akar olvasni egy panaszt. Az ellen, aki a szenet fizeti. Beszélj vele te.” Egy pillantás a kályhára. „Nem azt mondom, hogy igazságos. Azt kérdezem, miből fűtünk, ha elapad a pénz. Van válaszod? Mert nekem nincs.”"
+ },
+ "expedition.incident.igniferNest.report": {
+  "fr": "Repaire d'Ignifères sous des pierres chaudes. Les bêtes vont droit sur tout ce qui chauffe dans l'équipement. Les morsures reçues pendant le passage sont notées à part.",
+  "en": "Ignifère nest beneath warm stones. The creatures go straight for anything warm in the gear. Bites taken during the crossing are listed separately.",
+  "es": "Nido de Igníferos bajo piedras calientes. Los bichos van directos a todo lo que da calor en el equipo. Las mordeduras sufridas durante el paso se anotan aparte.",
+  "hu": "Ignifère-fészek meleg kövek alatt. Az állatok egyenesen mindarra rávetik magukat, ami a felszerelésben meleg. Az átkelés közben kapott harapásokat külön jegyzik fel."
+ },
+ "expedition.incident.crocheuseTrap.report": {
+  "fr": "Des sillons de Crocheuses ont convergé vers des coureurs après une variation du Bourdon. Le secteur est marqué comme dangereux. Qui s'en est sorti, et comment, le rapport ne le dit pas.",
+  "en": "Crocheuse furrows converged on runners after a change in the Hum. The sector is marked as dangerous. Who got out, and how, the report does not say.",
+  "es": "Surcos de Crocheuses convergieron hacia los corredores tras una variación del Zumbido. La zona queda marcada como peligrosa. Quién salió de allí, y cómo, el informe no lo dice.",
+  "hu": "A Zúgás változása után Crocheuse-árkok közelítettek a futókhoz. A szektort veszélyesnek jelölték. Hogy ki úszta meg, és hogyan, arról a jelentés hallgat."
+ },
+ "drugs.event.drug_infirmary_leak.scene": {
+  "fr": "{name} recompte à mi-voix les fioles d'eau de mycélium de l'infirmerie, entre deux patients. L'une d'elles ne rejoint pas la caisse : roulée dans un tissu taché, elle glisse dans une poche. Le comptage reprend comme si de rien n'était. Vous êtes à deux pas, et vous avez tout vu.",
+  "en": "Between patients, {name} counts the infirmary's mycelium-water vials under their breath. One of them never makes it back to the crate: rolled in a stained cloth, it slides into a pocket. The counting carries on as if nothing happened. You're two steps away, and you saw all of it.",
+  "es": "Entre dos pacientes, {name} cuenta a media voz los frascos de agua de micelio de la enfermería. Uno no vuelve a la caja: envuelto en un paño manchado, se desliza en un bolsillo. El recuento sigue como si nada. Estás a dos pasos, y lo has visto todo.",
+  "hu": "Két beteg között {name} halkan számolja a gyengélkedő micéliumvizes fioláit. Az egyik nem kerül vissza a ládába: foltos rongyba tekerve egy zsebbe csúszik. A számolás folytatódik, mintha mi sem történt volna. Két lépésre állsz, és mindent láttál."
+ },
+ "drugs.event.drug_bad_batch.result.helpSuccess": {
+  "fr": "Vous restez à genoux, une main sur sa poitrine pour compter les souffles, et vous parlez sans arrêt pour que son regard reste accroché au vôtre. Peu à peu, la respiration se régularise. La fiole trouble reste par terre. Personne ne propose de la finir.",
+  "en": "You stay on your knees, one hand on their chest to count the breaths, talking without pause so their eyes stay fixed on yours. Little by little, the breathing evens out. The cloudy vial stays on the ground. Nobody offers to finish it.",
+  "es": "Te quedas de rodillas, con una mano en su pecho para contar las respiraciones, y hablas sin parar para que su mirada siga clavada en la tuya. Poco a poco, la respiración se estabiliza. El frasco turbio sigue en el suelo. Nadie propone acabarlo.",
+  "hu": "Térdelve maradsz, egyik kezed a mellkasán, hogy számold a lélegzeteit, és megállás nélkül beszélsz, hogy a tekintete a tiédbe kapaszkodjon. Lassan egyenletesebbé válik a légzése. A zavaros fiola a földön marad. Senki sem ajánlkozik, hogy kiigya."
+ },
+ "barracks.daily.bucket.result.witness": {
+  "fr": "« C'est pas [[player|lui|elle]] qui l'a renversé. » Le témoin doit le répéter avant qu'on l'écoute : quelqu'un d'autre a heurté le seau. {name} ravale son accusation, sans un mot d'excuse.",
+  "en": "\"Wasn't them who knocked it.\" The witness has to say it twice before anyone listens: someone else hit the bucket. {name} swallows the accusation without a word of apology.",
+  "es": "«No fue esa persona quien lo tiró.» El testigo tiene que repetirlo para que le hagan caso: fue otro quien golpeó el cubo. {name} se traga la acusación sin una palabra de disculpa.",
+  "hu": "„Nem ő borította fel.” A tanúnak meg kell ismételnie, mire meghallgatják: valaki más lökte meg a vödröt. {name} lenyeli a vádat, bocsánatkérés nélkül."
+ },
+ "council.investigator.advanced.resists045.0": {
+  "fr": "{name} secoue la tête. « Je n’ai rien à ajouter. » Votre plume reste en l’air.",
+  "en": "{name} shakes their head. \"I’ve nothing to add.\" Your pen stays hovering over the page.",
+  "es": "{name} niega con la cabeza. «No tengo nada que añadir.» Tu pluma se queda en el aire.",
+  "hu": "{name} megrázza a fejét. „Nincs mit hozzátennem.” A tollad megáll a levegőben."
+ },
+ "council.investigator.advanced.resists045.2": {
+  "fr": "« Je comprends que vous ayez besoin d’une réponse. » {name} frotte ses mains l’une contre l’autre. « Je peux pas vous en donner une. Pardon. »",
+  "es": "«Entiendo que necesite una respuesta.» {name} se frota las manos. «No puedo dársela. Perdone.»",
+  "hu": "„Értem, hogy válaszra van szüksége.” {name} a kezét dörzsöli. „Nem tudok mit mondani. Bocsásson meg.”"
+ },
+ "council.investigator.advanced.resists045.3": {
+  "fr": "« C’est la question qui change, ou c’est moi qui dois finir par trouver la bonne réponse ? » {name} attend, l’air de s’amuser un peu. Votre page reste blanche.",
+  "en": "\"Is the question going to change, or am I supposed to stumble on the right answer eventually?\" {name} waits, looking faintly amused. Your page stays blank.",
+  "es": "«¿La pregunta va a cambiar o se supone que al final daré con la respuesta correcta?» {name} espera, con aire de estar divirtiéndose un poco. Tu página sigue en blanco.",
+  "hu": "„A kérdés fog változni, vagy nekem kell egyszer csak rábukkannom a helyes válaszra?” {name} vár, mintha kicsit mulattatná a dolog. A lapod üres marad."
+ },
+ "council.investigator.advanced.resists045.4": {
+  "fr": "{name} vous coupe. « Non. Je ne réponds pas à ça. » Les bras se croisent, et le silence dure.",
+  "en": "{name} cuts you off. \"No. I’m not answering that.\" Arms fold, and the silence drags on.",
+  "es": "{name} te interrumpe. «No. A eso no voy a responder.» Se cruza de brazos y el silencio se alarga.",
+  "hu": "{name} félbeszakít. „Nem. Erre nem válaszolok.” Karba fonja a kezét, és hosszúra nyúlik a csend."
+ },
+ "council.investigator.advanced.resists045.5": {
+  "fr": "{name} commence une phrase, puis s’arrête. « Non, laissez. Je préfère ne rien dire. » Les mains cherchent quelque chose à tenir. Rien à noter.",
+  "en": "{name} starts a sentence, then stops. \"No, leave it. I’d rather not say anything.\" Hands look for something to hold. Nothing to write down.",
+  "es": "{name} empieza una frase y se detiene. «No, déjelo. Prefiero no decir nada.» Las manos buscan algo que agarrar. Nada que apuntar.",
+  "hu": "{name} belekezd egy mondatba, majd elhallgat. „Nem, hagyjuk. Inkább nem mondok semmit.” A keze keres valamit, amibe kapaszkodhat. Nincs mit lejegyezned."
+ }
+}
