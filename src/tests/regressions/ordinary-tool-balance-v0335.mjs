@@ -28,7 +28,7 @@ for(const t of tools){
  }
 }
 for(const [s,n] of Object.entries(counts))assert(s==='navigation'?n===0:(n>=1&&n<=2),`${s}: ${n} ordinary tools; the sole navigator is the excluded old-world compass`);
-const careerTable=JSON.parse(readFileSync(new URL('../../docs/current/CAREER-ACTIVE-TOOLS-v0.3.36.json',import.meta.url),'utf8'));
+const careerTable=JSON.parse(readFileSync(new URL('../../docs/current/CAREER-ACTIVE-TOOLS.json',import.meta.url),'utf8'));
 assert.deepEqual(Object.keys(careerTable.careers).sort(),CAREERS.map(c=>c.id).sort());
 for(const [career,entry] of Object.entries(careerTable.careers)){
  const tool=setup.Items.get(entry.item);

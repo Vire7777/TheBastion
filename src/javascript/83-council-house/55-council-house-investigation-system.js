@@ -675,7 +675,11 @@ setup.CouncilHouse.buildAdvancedCaseActors = function (templateId, week, inciden
         let person = rule.creditorOf && base && setup.NPCThreads
             ? setup.CouncilHouse.casePerson(setup.NPCThreads.borrowedFrom(base))
             : base && setup.CouncilHouse.casePerson(base.partnerId);
-        if (!person || person.alive === false || Number(person.age) < 18 || used.includes(person.id)) {
+        // Same availability rule as pickAdvancedActor: a partner or creditor away
+        // on an expedition, departed or missing cannot be summoned as a witness.
+        if (!person || person.alive === false || Number(person.age) < 18 || used.includes(person.id)
+            || (person.state && person.state.investigationMissing)
+            || (setup.NPC.isStoryUnavailable && setup.NPC.isStoryUnavailable(person))) {
             person = setup.CouncilHouse.pickAdvancedActor(rule.fallback || {}, `advanced:${week}:${templateId}:${role}:fallback`, used);
         }
         if (person) {

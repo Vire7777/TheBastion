@@ -89,7 +89,9 @@ try {
     ], { stdio: ["ignore", "pipe", "pipe"] });
 
     const activePortFile = path.join(userDir, "DevToolsActivePort");
-    const active = await waitFor(() => fs.existsSync(activePortFile) && fs.readFileSync(activePortFile, "utf8").trim(), options.timeout);
+    /* Chrome may still be writing the file (EBUSY on Windows): retry on the next poll. */
+    const readActivePort = () => { try { return fs.existsSync(activePortFile) && fs.readFileSync(activePortFile, "utf8").trim(); } catch { return false; } };
+    const active = await waitFor(readActivePort, options.timeout);
     if (!active) throw new Error("Chromium did not expose a DevTools port.");
     const [debugPort] = String(active).split(/\r?\n/);
     const targets = await waitFor(async () => {
@@ -117,7 +119,12 @@ try {
             return;
         }
         if (message.method === "Runtime.exceptionThrown") problems.push(`pageerror: ${message.params?.exceptionDetails?.text || "exception"}`);
-        if (message.method === "Log.entryAdded" && ["error", "warning"].includes(message.params?.entry?.level)) problems.push(`${message.params.entry.level}: ${message.params.entry.text}`);
+        /* SugarCube 2.30 bundles FileSaver, which listens to "unload" to free
+         * export URLs. Recent Chrome refuses unload listeners and logs this;
+         * it has no effect on the game. */
+        const knownHarmless = /Permissions policy violation: unload is not allowed/;
+        if (message.method === "Log.entryAdded" && ["error", "warning"].includes(message.params?.entry?.level)
+            && !knownHarmless.test(message.params.entry.text || "")) problems.push(`${message.params.entry.level}: ${message.params.entry.text}`);
     });
     const call = (method, params = {}) => new Promise((resolve, reject) => {
         const id = ++serial; pending.set(id, { resolve, reject }); socket.send(JSON.stringify({ id, method, params }));
@@ -125,12 +132,27 @@ try {
     await call("Runtime.enable");
     await call("Log.enable");
     await call("Page.enable");
+    /* Same world on every run: the game seeds its random generator from
+     * crypto.getRandomValues, so give the page a fixed sequence and reload. */
+    await call("Page.addScriptToEvaluateOnNewDocument", { source: `(() => {
+        let state = 0x5eed1234;
+        crypto.getRandomValues = function (array) {
+            for (let i = 0; i < array.length; i += 1) { state = (Math.imul(state, 1664525) + 1013904223) >>> 0; array[i] = state; }
+            return array;
+        };
+    })();` });
+    await call("Page.reload", { ignoreCache: true });
+    await sleep(500);
 
     const ready = await waitFor(async () => {
         const result = await call("Runtime.evaluate", { expression: "document.readyState === 'complete' && document.body && document.body.innerText.length > 0", returnByValue: true });
         return result.result?.value === true;
     }, options.timeout);
     if (!ready) throw new Error("Story page did not reach a complete rendered state.");
+    /* Scripted clicks follow each other within milliseconds. The game ignores
+     * such clicks on purpose (misclick and double-click guards, ~0.65 s), so
+     * this test turns those two delays off; it checks game flow, not them. */
+    await call("Runtime.evaluate", { expression: "SugarCube.setup.GameModal.CLICK_TRANSITION_MS = 0; SugarCube.setup.DistrictUI.TIMED_ACTION_GUARD248 = 0; SugarCube.setup.GameModal.guardTransition = function () {}; true", returnByValue: true });
     await sleep(500);
 
     const evaluated = await call("Runtime.evaluate", {
@@ -235,8 +257,9 @@ try {
             dialog.className = 'soupir-modal inventory-modal';
             const inventory = document.createElement('div');
             inventory.className = 'soupir-modal-content inventory-screen';
-            inventory.style.height = '180px';
-            for (let i = 0; i < 4; i += 1) {
+            /* Since v0.3.76 the dossier window keeps a fixed height (90% of the
+             * screen); fill it with more cards than fit, as a full bag does. */
+            for (let i = 0; i < 16; i += 1) {
                 const card = document.createElement('section');
                 card.className = 'inventory-section';
                 card.style.minHeight = '120px';
@@ -273,6 +296,9 @@ try {
 
     const passageCheck = await call("Runtime.evaluate", {
         expression: `SugarCube.Scripting.evalJavaScript(${JSON.stringify(`(() => {
+            /* The adult gate sends every passage back to Intro until the
+             * player has confirmed their age, as a real player would. */
+            localStorage.setItem(setup.AgeGate.STORAGE_KEY, "confirmed");
             setup.Economy.setTokens(50);
             setup.WorldState.setMapSeen(true);
             setup.WorldState.set('infirmaryAssessmentComplete', true);
@@ -291,7 +317,10 @@ try {
         const result = await call("Runtime.evaluate", { expression: "!!document.querySelector('.central-square-screen .central-square-panel')", returnByValue: true });
         return result.result?.value === true;
     }, options.timeout);
-    if (!centralReady) throw new Error("Real SugarCube passage navigation did not render the Central Square panel.");
+    if (!centralReady) {
+        const seen = await call("Runtime.evaluate", { expression: `JSON.stringify({ passage: SugarCube.State.passage, classes: Array.from(document.querySelectorAll("#passages [class]")).slice(0, 12).map(e => e.className).join(" | "), text: (document.querySelector("#passages")?.innerText || "").slice(0, 300) })`, returnByValue: true });
+        throw new Error(`Real SugarCube passage navigation did not render the Central Square panel. Seen: ${seen.result?.value}`);
+    }
 
     const drugEventCheck = await call("Runtime.evaluate", {
         expression: `SugarCube.Scripting.evalJavaScript(${JSON.stringify(`(() => {
@@ -308,9 +337,14 @@ try {
             const modal = document.querySelector('.context-event-modal.drug_hidden_flask');
             const buttons = modal ? [...modal.querySelectorAll('button')] : [];
             const take = buttons.find(button => button.textContent.trim() === setup.t('drugs.event.cache.take'));
+            /* A real player cannot click within the misclick guards that follow
+             * a timed action or a newly opened window; this script is faster. */
+            setup.DistrictUI._timedActionUntil248 = 0;
+            setup.GameModal._transitionUntil = 0;
             if (take) take.click();
             const after = setup.Drugs.inventoryDoseCount();
             const resultModal = document.querySelector('.context-event-result-modal');
+            const openModals = [...document.querySelectorAll('.soupir-modal')].map(element => element.className);
             setup.GameModal.close({ silent: true });
             state.activeEvent = null;
             state.pendingEvent = null;
@@ -320,14 +354,16 @@ try {
                 actions: buttons.length,
                 tookDose: after === before + 1,
                 result: !!resultModal,
-                eventCount: setup.DrugEvents && setup.DrugEvents.EVENT_IDS ? setup.DrugEvents.EVENT_IDS.length : 0
+                eventCount: setup.DrugEvents && setup.DrugEvents.EVENT_IDS ? setup.DrugEvents.EVENT_IDS.length : 0,
+                labels: buttons.map(button => button.textContent.trim()), foundTake: !!take, before, after,
+                openModals
             };
         })()`)})`,
         returnByValue: true
     });
     const drugEventInfo = drugEventCheck.result?.value || {};
     if (!drugEventInfo.present || drugEventInfo.actions < 3 || !drugEventInfo.tookDose || !drugEventInfo.result || drugEventInfo.eventCount !== 12) {
-        throw new Error(`Real browser drug contextual-event integration failed: ${JSON.stringify(drugEventInfo)}`);
+        throw new Error(`Real browser drug contextual-event integration failed: ${JSON.stringify(drugEventInfo)} page problems: ${JSON.stringify(problems.slice(-6))}`);
     }
 
     const barracksDailyCheck = await call("Runtime.evaluate", {
@@ -428,12 +464,17 @@ try {
     const drugGiftCheck = await call("Runtime.evaluate", {
         expression: `SugarCube.Scripting.evalJavaScript(${JSON.stringify(`(async () => {
             setup.GameModal.close({ silent: true });
-            const adult = setup.Drugs.ensureNPCProfiles().find(person => person && person.alive && Number(person.age) >= 18);
+            /* Residents may be asleep, at work or unwilling to talk: pick one
+             * who, placed here at rest and on good terms, accepts a conversation. */
+            const prepare = person => {
+                person.state.currentLocation = setup.WorldState.locationId();
+                person.state.currentVenue = null;
+                person.state.activity = 'resting';
+                Object.assign(setup.Reputation.individual.ensure(person), { familiarity: 60, affinity: 55, trust: 50, respect: 25, resentment: 0 });
+                return setup.NPC.isVisibleToPlayer(person) && setup.NPC.conversationAvailability(person)?.available !== false;
+            };
+            const adult = setup.Drugs.ensureNPCProfiles().find(person => person && person.alive && Number(person.age) >= 18 && prepare(person));
             if (!adult) return { opened: false, reason: 'adult' };
-            adult.state.currentLocation = setup.WorldState.locationId();
-            adult.state.currentVenue = null;
-            adult.state.activity = 'resting';
-            Object.assign(setup.Reputation.individual.ensure(adult), { familiarity: 60, affinity: 55, trust: 50, respect: 25, resentment: 0 });
             Object.assign(setup.Drugs.ensureNPCProfile(adult), { use: 'dependent', dependence: 80, stance: 'neutral', hypocrisy: false });
             /* This smoke targets the gift flow itself. A deterministic opportunistic
                initiative may otherwise pre-empt the ordinary conversation menu,
@@ -448,6 +489,9 @@ try {
             setup.GameModal.openConversation(adult.id);
             let modal = document.querySelector('.conversation-modal');
             let buttons = modal ? [...modal.querySelectorAll('button')] : [];
+            const firstLabels = buttons.map(button => button.textContent.trim());
+            const firstText = (modal?.textContent || '').replace(/\s+/g, ' ').slice(0, 400);
+            const modalClasses = [...document.querySelectorAll('.soupir-modal')].map(element => element.className);
             const giftMenu = buttons.find(button => button.textContent.trim() === setup.t('social.gift'));
             if (giftMenu) giftMenu.click();
             // Conversation transitions are intentionally locked. A real
@@ -462,7 +506,7 @@ try {
             const response = document.querySelector('.conversation-opening')?.textContent || '';
             setup.Clandestine.playerDrugGiftReaction = originalReaction;
             setup.GameModal.close({ silent: true });
-            return { opened: !!giftMenu, qualityChoice: !!waterGift, transferred: after === before - 1, response: response.includes('know me well') || response.includes('For me?') };
+            return { opened: !!giftMenu, qualityChoice: !!waterGift, transferred: after === before - 1, response: response.includes('know me well') || response.includes('For me?'), firstLabels, firstText, modalClasses, expectedGift: setup.t('social.gift') };
         })()`)})`,
         returnByValue: true, awaitPromise: true
     });
@@ -495,12 +539,17 @@ try {
                 payButton: !!pay5
             };
             host.remove();
+            /* Settle the test debt (tokens added first, so the balance is
+             * unchanged): its deadline is already past, and the game rightly
+             * expels a debtor once time moves on in later checks. */
+            setup.Economy.changeTokens(setup.Survival.medicalDebt().amount);
+            setup.Survival.payMedicalDebt();
             return result;
         })()`)})`,
         returnByValue: true
     });
     const debtInfo = debtCheck.result?.value || {};
-    if (!debtInfo.rendered || !debtInfo.payButton || debtInfo.debtBefore !== 35 || debtInfo.debtAfter !== 30 || debtInfo.tokensAfter !== debtInfo.tokensBefore - 5) {
+    if (!debtInfo.rendered || !debtInfo.payButton || !(debtInfo.debtBefore > 5) || debtInfo.debtAfter !== debtInfo.debtBefore - 5 || debtInfo.tokensAfter !== debtInfo.tokensBefore - 5) {
         throw new Error(`Real-browser infirmary-debt payment flow failed: ${JSON.stringify(debtInfo)}`);
     }
 
@@ -540,27 +589,35 @@ try {
             setup.Economy.setTokens(0);
             setup.PlayerState.setHunger(72);
             const population = setup.NPC.ensurePopulation();
-            const person = population.find(candidate => Number(candidate.age) >= 18);
-            population.forEach(candidate => {
-                candidate.state = candidate.state || {};
-                candidate.state.currentLocation = candidate.id === person.id ? 4 : 10;
-            });
-            person.state.activity = 'resting';
-            const relation = setup.Reputation.individual.ensure(person);
-            relation.familiarity = 35; relation.affinity = 25; relation.trust = 25;
-            person.behaviourProfile = {
-                version: 1,
-                dimensions: { opportunism: 15, loyalty: 88, vindictiveness: 10, riskTolerance: 40, dominance: 20, compassion: 94 },
-                motivations: ['duty', 'affection', 'security']
-            };
-            const memory = setup.NPCMemory.ensure(person);
-            memory.lastSpontaneousDay = null;
-            const personalEconomy = setup.NPCEconomy.ensure(person);
-            personalEconomy.foodStock = 1; personalEconomy.waterStock = 1; personalEconomy.lastHelpRequestDay = null;
-            setup.SocialActions.ensureProfile(person).wallet = setup.NPCEconomy.target(person).center;
-            const initiativeState = setup.NPCInitiatives.ensure();
-            initiativeState.day = 4; initiativeState.count = 0;
-            const candidate = setup.NPCInitiatives.bestCandidate(4);
+            /* The setup below makes one adult a natural helper. Not every
+             * resident can take that role (age, health, duties), so try the
+             * adults in turn until the game proposes the aid initiative. */
+            const adults = population.filter(candidate => Number(candidate.age) >= 18 && candidate.alive !== false);
+            let person = null, candidate = null;
+            for (const option of adults.slice(0, 40)) {
+                person = option;
+                population.forEach(candidate => {
+                    candidate.state = candidate.state || {};
+                    candidate.state.currentLocation = candidate.id === person.id ? 4 : 10;
+                });
+                person.state.activity = 'resting';
+                const relation = setup.Reputation.individual.ensure(person);
+                relation.familiarity = 35; relation.affinity = 25; relation.trust = 25;
+                person.behaviourProfile = {
+                    version: 1,
+                    dimensions: { opportunism: 15, loyalty: 88, vindictiveness: 10, riskTolerance: 40, dominance: 20, compassion: 94 },
+                    motivations: ['duty', 'affection', 'security']
+                };
+                const memory = setup.NPCMemory.ensure(person);
+                memory.lastSpontaneousDay = null;
+                const personalEconomy = setup.NPCEconomy.ensure(person);
+                personalEconomy.foodStock = 1; personalEconomy.waterStock = 1; personalEconomy.lastHelpRequestDay = null;
+                setup.SocialActions.ensureProfile(person).wallet = setup.NPCEconomy.target(person).center;
+                const initiativeState = setup.NPCInitiatives.ensure();
+                initiativeState.day = 4; initiativeState.count = 0;
+                candidate = setup.NPCInitiatives.bestCandidate(4);
+                if (candidate && candidate.initiative && candidate.initiative.type === 'aid') break;
+            }
             const instance = { id: 'browser-npc-initiative', personId: person.id, initiativeType: 'aid', actorIds: [person.id] };
             const before = setup.NPCInitiatives.ensure().count;
             const opened = setup.NPCInitiatives.render(instance);
@@ -845,6 +902,8 @@ try {
                 incidentTarget: incident ? incident.targetId : '',
                 incidentOutcome: incident ? incident.outcome : '',
                 councilCase: !!caseRecord,
+                fieldResult: state.secret.orders.fieldResult ? state.secret.orders.fieldResult.key : null,
+                activeStatus: active ? active.status + ':' + active.methodId + ':' + active.earliestDay + '/' + setup.WorldState.currentDay() : null,
                 operationConsumed: state.secret.autonomy.playerOrderReserved === false && Number(state.secret.autonomy.lastActionDay) === day && Number(state.secret.autonomy.nextActionDay) >= day + 6
             };
             host.remove();

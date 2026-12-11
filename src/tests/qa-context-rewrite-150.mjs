@@ -9,10 +9,10 @@ const versionBetween=(min,max,v)=>between(v,min,max);
 const src=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const report=JSON.parse(fs.readFileSync(path.join(src,'reference/editorial/v0.2.150/AVANT_APRES.json'),'utf8'));
 const i18nFiles={
- fr:['javascript/00-languages/02-i18n-fr.js','javascript/40-world/02-world-copy-fr.js','javascript/81-lower-district/42-underworld-career-copy-fr.js'],
- en:['javascript/00-languages/01-i18n-en.js','javascript/40-world/01-world-copy-en.js','javascript/81-lower-district/42-underworld-career-copy-en.js'],
- es:['javascript/00-languages/03-i18n-es.js','javascript/40-world/03-world-copy-es.js','javascript/81-lower-district/42-underworld-career-copy-es.js'],
- hu:['javascript/00-languages/04-i18n-hu.js','javascript/40-world/04-world-copy-hu.js','javascript/81-lower-district/42-underworld-career-copy-hu.js'],
+ fr:['javascript/00-languages/02-i18n-fr.js','javascript/40-world/02-world-copy-fr.js','javascript/81-lower-district/underworld/copy/42-underworld-career-copy-fr.js'],
+ en:['javascript/00-languages/01-i18n-en.js','javascript/40-world/01-world-copy-en.js','javascript/81-lower-district/underworld/copy/42-underworld-career-copy-en.js'],
+ es:['javascript/00-languages/03-i18n-es.js','javascript/40-world/03-world-copy-es.js','javascript/81-lower-district/underworld/copy/42-underworld-career-copy-es.js'],
+ hu:['javascript/00-languages/04-i18n-hu.js','javascript/40-world/04-world-copy-hu.js','javascript/81-lower-district/underworld/copy/42-underworld-career-copy-hu.js'],
 };
 assert(versionAtLeast("0.2.150",JSON.parse(fs.readFileSync(path.join(src,'version.json'),'utf8')).gameVersion));
 const keys=Object.keys(report.entries);

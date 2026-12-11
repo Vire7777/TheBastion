@@ -2,7 +2,7 @@
 /* SOUPIR v0.2.088 — the Council is chosen for service, not elected by a
  * modern ballot. Civic life is available to any resident, independently of
  * the inspector profession. No favour, reputation score or public speech
- * grants a council seat automatically. See docs/current/CANON-POLITIQUE-BASTION-v0.2.088.md. */
+ * grants a council seat automatically. See docs/current/CANON-POLITIQUE-BASTION.md. */
 setup.CouncilCivic = setup.CouncilCivic || {};
 (() => {
     const V = setup.CouncilCivic;

@@ -525,6 +525,7 @@ Object.assign(setup.translations.fr, {
     "council.investigator.advanced.summonedWitnesses": "Personnes convoquées",
     "council.investigator.advanced.peopleToFind": "Personnes à retrouver",
     "council.investigator.advanced.witnessAtStation": "Attend au bureau. Questions déjà posées : {asked}.",
+    "council.investigator.advanced.witnessAbsent": "Absent : ce témoin ne peut pas répondre à la convocation pour le moment. Questions déjà posées : {asked}.",
     "council.investigator.advanced.witnessFieldHint": "Travail habituel : {work}. Domicile : {home}. Questions déjà posées : {asked}.",
     "council.investigator.advanced.interview": "Interroger",
     "council.investigator.advanced.scenes": "Lieux à examiner",

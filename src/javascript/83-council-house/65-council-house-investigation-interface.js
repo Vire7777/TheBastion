@@ -55,7 +55,9 @@ setup.CouncilHouse.openStationWitness = function (caseId, role) {
         content.appendChild(lead);
         const actions = document.createElement("div");
         actions.className = "central-action-list";
-        (witness.questions || []).filter(question => setup.CouncilHouse.advancedQuestionAvailable(caseRecord, witness, question)).forEach(question => {
+        // No question for a witness who cannot answer (the question would be refused).
+        const present = setup.CouncilHouse.advancedWitnessAvailable(caseRecord, role);
+        (witness.questions || []).filter(question => present && setup.CouncilHouse.advancedQuestionAvailable(caseRecord, witness, question)).forEach(question => {
             setup.CouncilHouse.addButton(actions, setup.t(`council.investigator.advanced.${caseRecord.templateId}.question.${role}.${question.id}`, values), () => {
                 const resolved = setup.CouncilHouse.askAdvancedQuestion(caseRecord.id, role, question.id);
                 setup.GameModal.close({ silent: true });
@@ -78,7 +80,11 @@ setup.CouncilHouse.openStationWitness = function (caseId, role) {
         });
         if (!actions.children.length) {
             const exhausted = document.createElement("p");
-            exhausted.textContent = setup.t("council.investigator.advanced.noMoreQuestions");
+            exhausted.textContent = present
+                ? setup.t("council.investigator.advanced.noMoreQuestions")
+                : setup.t("council.investigator.advanced.witnessAbsent", {
+                    asked: Array.isArray(caseRecord.interviews && caseRecord.interviews[role]) ? caseRecord.interviews[role].length : 0
+                });
             content.appendChild(exhausted);
         }
         setup.CouncilHouse.addButton(actions, setup.t("council.investigator.advanced.backToFile"), () => {
@@ -133,7 +139,13 @@ setup.CouncilHouse.renderAdvancedWitnessList = function (container, caseRecord) 
         const heading = document.createElement("h4");
         heading.textContent = setup.World.personName(person);
         const detail = document.createElement("p");
-        if (caseRecord.mode === "station") {
+        /* A summoned witness can still be away (expedition, departure, story
+         * absence): say so, and offer no interview that would be refused. */
+        const absent = caseRecord.mode === "station" && Number(setup.WorldState.locationId()) === setup.CouncilHouse.LOCATION_ID
+            && !setup.CouncilHouse.advancedWitnessAvailable(caseRecord, witness.role);
+        if (absent) {
+            detail.textContent = setup.t("council.investigator.advanced.witnessAbsent", { asked });
+        } else if (caseRecord.mode === "station") {
             detail.textContent = setup.t("council.investigator.advanced.witnessAtStation", { asked });
         } else {
             detail.textContent = setup.t("council.investigator.advanced.witnessFieldHint", {
@@ -143,7 +155,7 @@ setup.CouncilHouse.renderAdvancedWitnessList = function (container, caseRecord) 
             });
         }
         row.append(heading, detail);
-        if (caseRecord.mode === "station" && Number(setup.WorldState.locationId()) === setup.CouncilHouse.LOCATION_ID) {
+        if (caseRecord.mode === "station" && !absent && Number(setup.WorldState.locationId()) === setup.CouncilHouse.LOCATION_ID) {
             const actions = document.createElement("div");
             actions.className = "central-inline-actions";
             setup.CouncilHouse.addButton(actions, setup.t("council.investigator.advanced.interview"), () => setup.CouncilHouse.openStationWitness(caseRecord.id, witness.role));

@@ -64,6 +64,6 @@ Les tests nouveaux vérifient tous les nœuds et tous les choix, parcourent les 
 
 Pour ne lancer que ces vérifications, définir `TEST_FILTER=living stories` dans l'environnement avant d'exécuter le testeur. Le testeur accepte aussi `TEST_SHARD_COUNT` et `TEST_SHARD_INDEX` pour répartir la suite.
 
-`tests/browser-living-stories.mjs` peut vérifier un HTML compilé dans Chromium : premier argument = chemin du HTML, deuxième = dossier de résultats. `CHROMIUM_BIN` permet de choisir l'exécutable. Le mode `--isolated` charge le document local dans une page vierge, intègre les ressources à la copie de contrôle et remplace uniquement le stockage par une simulation en mémoire. Il sert aux environnements où les URL locales sont bloquées ; il ne valide pas les sauvegardes natives ou Android.
+`tests/archive/browser/browser-living-stories.mjs` (archivé, non maintenu) pouvait vérifier un HTML compilé dans Chromium : premier argument = chemin du HTML, deuxième = dossier de résultats. `CHROMIUM_BIN` permet de choisir l'exécutable. Le mode `--isolated` charge le document local dans une page vierge, intègre les ressources à la copie de contrôle et remplace uniquement le stockage par une simulation en mémoire. Il sert aux environnements où les URL locales sont bloquées ; il ne valide pas les sauvegardes natives ou Android.
 
 Le catalogue `docs/current/CATALOGUE-HISTOIRES.md` détaille les cinquante ajouts. Il est destiné au développement et révèle leurs sujets, pas à être affiché comme une liste de quêtes au joueur.

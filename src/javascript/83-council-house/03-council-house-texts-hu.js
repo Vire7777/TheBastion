@@ -525,6 +525,7 @@ Object.assign(setup.translations.hu, {
     "council.investigator.advanced.summonedWitnesses": "Beidézett személyek",
     "council.investigator.advanced.peopleToFind": "Felkeresendő személyek",
     "council.investigator.advanced.witnessAtStation": "A hivatalban vár. Már feltett kérdések: {asked}.",
+    "council.investigator.advanced.witnessAbsent": "Távol van: ez a tanú egyelőre nem tud megjelenni az idézésre. Már feltett kérdések: {asked}.",
     "council.investigator.advanced.witnessFieldHint": "Szokásos munkahely: {work}. Otthon: {home}. Már feltett kérdések: {asked}.",
     "council.investigator.advanced.interview": "Kihallgatás",
     "council.investigator.advanced.scenes": "Vizsgálandó helyszínek",

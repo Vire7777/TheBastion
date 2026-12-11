@@ -81,7 +81,8 @@ try{
  browser=spawn(opt.browser,['--headless=new','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--no-first-run',
   `--user-data-dir=${profile}`,'--remote-debugging-port=0','--window-size=1280,900',address],{stdio:'ignore'});
  const portfile=path.join(profile,'DevToolsActivePort');
- const portInfo=await until(()=>fs.existsSync(portfile)?fs.readFileSync(portfile,'utf8').trim():null);
+ // Chrome may still be writing the file (EBUSY on Windows): retry on the next poll.
+ const portInfo=await until(()=>{try{return fs.existsSync(portfile)?fs.readFileSync(portfile,'utf8').trim():null;}catch{return null;}});
  if(!portInfo)throw Error('Chromium did not start its DevTools endpoint');
  const [debugPort]=portInfo.split(/\r?\n/);
  const target=await until(async()=>{const response=await fetch(`http://127.0.0.1:${debugPort}/json/list`);const pages=await response.json();return pages.find(page=>page.type==='page'&&page.webSocketDebuggerUrl);});
@@ -120,8 +121,9 @@ try{
  if(String(version)!==opt.version)throw Error(`Expected game version ${opt.version}; found ${version}`);
  // N1 (counter-audit 0.1.209): real browser preferences and age consent
  // share the original story slug, which is NOT a retired save namespace.
- const preferences=await game(`(() => {
-  setup.setLanguage('Français');
+ const preferences=await game(`(async () => {
+  /* A split build loads the French pack first; wait for the switch. */
+  await setup.setLanguage('Français');
   localStorage.setItem(setup.AgeGate.STORAGE_KEY,'confirmed');
   const before={settings:localStorage.getItem('soupir-the-bastion.settings'),
    consent:localStorage.getItem(setup.AgeGate.STORAGE_KEY)};
@@ -148,17 +150,28 @@ try{
   return {passage:State.passage,food:setup.Economy.supply('foodRations'),water:setup.Economy.supply('waterFlasks')};
  })()`);
  if(scene.passage!=='BastionCentralSquare'||scene.food!==4)throw Error('Setup failed: '+JSON.stringify(scene));
- const clicked=await game(`(() => {
+ const clicked=await game(`(async () => {
   setup.GameModal.openInventory();
+  /* Opening a window blocks clicks for a short moment (anti double-click). */
+  const guard=Math.max(0,(setup.GameModal._transitionUntil||0)-Date.now());
+  if(guard)await new Promise(resolve=>setTimeout(resolve,guard+60));
   const modal=document.querySelector('.inventory-modal');
-  const button=modal?.querySelector('.inventory-consume-actions button');
+  /* Since the item-card inventory: select the ration, then use its primary action. */
+  const foodLabel=setup.t('inventory.food');
+  const row=[...(modal?.querySelectorAll('.inventory-item-row')||[])].find(item=>item.textContent.includes(foodLabel));
+  row?.querySelector('.pilot-item-select')?.click();
+  const guard2=Math.max(0,(setup.GameModal._transitionUntil||0)-Date.now());
+  if(guard2)await new Promise(resolve=>setTimeout(resolve,guard2+60));
+  const button=document.querySelector('.inventory-modal .pilot-primary-action button');
   if(!button||button.disabled)return {error:'missing enabled ration button'};
   const before={food:setup.Economy.supply('foodRations'),day:setup.WorldState.currentDay(),hour:setup.WorldState.currentHour(),minute:setup.WorldState.currentMinute()};
   button.click();
   const after={food:setup.Economy.supply('foodRations'),day:setup.WorldState.currentDay(),hour:setup.WorldState.currentHour(),minute:setup.WorldState.currentMinute()};
   const sessions=Object.keys(sessionStorage).filter(key=>key.endsWith('.state'))
    .map(key=>({key,bytes:String(sessionStorage.getItem(key)||'').length}));
-  return {before,after,sessions,passage:State.passage,modalOpen:!!document.querySelector('.inventory-modal')};
+  return {before,after,sessions,passage:State.passage,modalOpen:!!document.querySelector('.inventory-modal')
+   /* The game now answers a consumption with its action-result window. */
+   ||[...document.querySelectorAll('.soupir-modal')].some(m=>/action-result/.test(m.className))};
  })()`);
  if(clicked.error||clicked.after.food!==clicked.before.food-1||clicked.passage!=='BastionCentralSquare'||!clicked.modalOpen)throw Error('Real inventory action failed: '+JSON.stringify(clicked));
  // Browser report 0.1.207 showed soupir-the-bastion.state. This is the
@@ -184,12 +197,14 @@ try{
  verified('f5-preferences','real F5 keeps user language, settings and 18+ declaration');
 
  const marker='browser-save-201-'+Date.now();
- const saved=await game(`(() => {
+ const saved=await game(`(async () => {
   setup.GameModal.open('Persistence regression',container=>{
    const button=document.createElement('button');button.id='qa-save-marker';button.textContent='Set test state';
    button.onclick=()=>setup.WorldState.set('qaBrowserSaveMarker',${JSON.stringify(marker)});
    container.appendChild(button);
   });
+  const guard=Math.max(0,(setup.GameModal._transitionUntil||0)-Date.now());
+  if(guard)await new Promise(resolve=>setTimeout(resolve,guard+60));
   document.querySelector('#qa-save-marker').click();
   const wasOpen=!!document.querySelector('.soupir-modal[role="dialog"]');
   const slotSaved=Save.slots.save(0,'Browser persistence test');
@@ -287,6 +302,8 @@ try{
    b.onclick=()=>{setup.WorldState.set('qaBrowserSaveMarker','close-committed');person.playerRelation.affinity=nextAffinity;};
    c.append(b);
   });
+  const openGuard=Math.max(0,(setup.GameModal._transitionUntil||0)-Date.now());
+  if(openGuard)await new Promise(resolve=>setTimeout(resolve,openGuard+60));
   document.querySelector('#qa-close-marker').click();
   await new Promise(resolve=>setTimeout(resolve,Math.max(80,Number(setup.GameModal._transitionUntil||0)-Date.now()+80)));
   document.querySelector('.soupir-modal-close')?.click();
@@ -355,8 +372,11 @@ try{
   UI.buildSaves();
   const clear=document.querySelector('#saves-clear');
   if(!clear)return {error:'SugarCube clear-all button missing'};
+  const guard=Math.max(0,(setup.GameModal._transitionUntil||0)-Date.now());
+  if(guard)await new Promise(resolve=>setTimeout(resolve,guard+60));
   clear.click();
-  await new Promise(resolve=>setTimeout(resolve,50));
+  /* The game records the deletion in IndexedDB first, then replays the click. */
+  for(let i=0;i<40&&Save.slots.has(0);i+=1)await new Promise(resolve=>setTimeout(resolve,50));
   await setup.SaveSystem.Durable._queued;
   return {hasSlot:Save.slots.has(0),marker:setup.SaveSystem.Durable.deletedLocally(),
    store:localStorage.getItem('soupir-the-bastion.saves'),

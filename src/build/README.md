@@ -1,8 +1,8 @@
 ## Source canonique politique
 
 Le canon politique **accepté par l’auteur** et la feuille de route du Conseil sont dans
-`src/docs/current/CANON-POLITIQUE-BASTION-v0.2.088.md`.
-Lire aussi `src/docs/current/CONSEIL-CONCORDANCE-v0.2.100.md` pour les preuves, le parrain candidat et les relations autonomes.
+`src/docs/current/CANON-POLITIQUE-BASTION.md`.
+Lire aussi `src/docs/current/CONSEIL-CONCORDANCE.md` pour les preuves, le parrain candidat et les relations autonomes.
 Ne pas réintroduire les élections tous les 90 jours ; utiliser les vacances réelles,
 les principes fondateurs, la protection des conseillers et les relations avec le parrain.
 
@@ -147,6 +147,22 @@ entier (HTML + `assets/`). Pour un fichier unique contenant les quatre langues
 $env:BASTION_INLINE_LANGUAGES="1"; node src\build\build-story.mjs --tweego tools\tweego\tweego.exe --output build\SoupirTheBastion.html
 ```
 
+## Distribution (itch.io, web, Android)
+
+Avec les packs de langue, le jeu est un dossier : le HTML **et** `assets/`.
+Ne distribuez jamais le HTML seul.
+
+- `package-game.bat` (racine) produit `dist/SoupirTheBastion-vX.Y.Z-web.zip`
+  à partir du dernier build : `index.html` (le HTML renommé), `assets/` et
+  `favicon.ico`, sans les fichiers `.sha256`. Le dossier `dist/web/` permet de
+  tester le contenu exact du zip. Sur itch.io : projet HTML, envoyer le zip et
+  cocher « This file will be played in the browser ».
+- Android : `mobile/.../mettre-a-jour-android.bat` appelle
+  `node src/build/package-game.mjs --mobile www`, qui recopie le build dans
+  le dossier `www` de Capacitor avant `npx cap sync android`.
+
+Le script refuse un build dont la version diffère de `src/version.json`.
+
 ## Points d'extension (`setup.Extensions`)
 
 Un module ne réaffecte plus une fonction appartenant à un autre fichier. Le module
@@ -177,6 +193,14 @@ validateur refuse `setup.Xxx123` et les fichiers `…-123.js`. Les anciens noms
 `10-core/99-legacy-namespace-aliases.js` ; le nouveau code ne les utilise pas.
 Les clés de sauvegarde (`barJoinedBusiness082`, `clubInspected075`…) et les clés
 de traduction gardent leur nom : les changer casserait les parties existantes.
+
+Un quartier peut ranger ses modules en sous-dossiers : seul le manifeste fixe
+l'ordre de chargement. Exemple : `81-lower-district/underworld/` (la pègre) et
+`81-lower-district/underworld/copy/` (ses textes en quatre langues).
+
+Les fichiers de `tests/suites` suivent la même règle (`civic-council.test.mjs`).
+Les scripts d'analyse de `tests/` (`qa-language-052.mjs`, benchmarks…) gardent
+leur numéro : les benchmarks sont figés par empreinte SHA-256 et les importent.
 
 ## Console de débogage — compilation de développement uniquement (v0.1.217)
 
@@ -334,11 +358,34 @@ réputation sont exposées sous `setup.Reputation`.
 
 ## Tests automatisés
 
-Depuis le dossier `src` :
+Deux raccourcis à la racine du projet :
+
+- `test-fast.bat` : validateur + suite sans les tests lents, en parallèle
+  (environ 40 secondes). À lancer après chaque modification.
+- `test-full.bat` : validateur + suite complète en parallèle (environ
+  1 minute), puis les trois tests dans un vrai Chrome. À lancer avant une
+  sortie, après `build-game.bat`. `NO_PAUSE=1` évite la pause finale.
+
+Depuis le dossier `src`, les mêmes commandes à la main :
 
 ```sh
-node tests/run-tests.mjs
+node tests/run-tests-parallel.mjs --fast      # tests rapides
+node tests/run-tests-parallel.mjs             # suite complète
+node tests/run-tests-parallel.mjs --workers 8 # moins de processus
+node tests/run-tests.mjs                      # suite complète en série (~1 h)
 ```
+
+`tests/slow-tests.json` liste les tests de plus de 1,5 s, exclus par `--fast`.
+Après avoir ajouté des tests lourds, régénérez-le avec
+`node tests/run-tests-parallel.mjs --record-timings`. Les variables
+`TEST_FILTER`, `TEST_SHARD_COUNT`/`TEST_SHARD_INDEX` et `TEST_PROFILE=fast`
+s'appliquent aussi à `run-tests.mjs`.
+
+Tests dans un vrai navigateur (`CHROMIUM_BIN` = chemin de Chrome) :
+`tests/browser-smoke.mjs`, `tests/browser-smoke-isolated.mjs` et
+`tests/browser-save-reload.mjs`. Le premier fixe la graine du hasard pour que
+chaque exécution joue le même monde. Les anciens tests Chrome écrits version
+par version sont rangés dans `tests/archive/browser/` et ne sont plus lancés.
 
 La suite charge le bundle dans un environnement SugarCube minimal et contrôle
 notamment : le chargement de tous les modules, les compétences référencées, le

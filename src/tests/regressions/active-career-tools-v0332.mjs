@@ -4,7 +4,7 @@ import {loadAndValidateManifest, createBundle} from '../../build/javascript-tool
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
 import {CAREERS} from '../benchmark-standard-v3/profiles-v3.mjs';
 const {setup,State}=createRuntime(createBundle(loadAndValidateManifest()));
-const catalogue=JSON.parse(readFileSync(new URL('../../docs/current/CAREER-ACTIVE-TOOLS-v0.3.36.json',import.meta.url),'utf8'));
+const catalogue=JSON.parse(readFileSync(new URL('../../docs/current/CAREER-ACTIVE-TOOLS.json',import.meta.url),'utf8'));
 assert.equal(Object.keys(catalogue.careers).length,26);
 assert.deepEqual(Object.keys(catalogue.careers).sort(),CAREERS.map(x=>x.id).sort());
 const reset=(inventory,gear={})=>{State.variables=baseVariables(setup,{day:5,locationId:4,money:100,inventory,equipment:gear,foodRations:0,rondePortions:0,waterFlasks:0});State.passage='BastionCentralSquare';};

@@ -42,6 +42,8 @@ function elementStub(tagName = "div") {
         click() { if (!this.disabled) for (const handler of listeners.get("click") || []) handler({ target: this, preventDefault: noop, stopPropagation: noop }); },
         removeEventListener: noop,
         insertAdjacentElement: noop,
+        closest: () => null,
+        matches: () => false,
         querySelector: () => null,
         querySelectorAll: () => []
     };

@@ -6,6 +6,7 @@ import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { loadAssetManifest, validateAssetManifestAgainstSources, assembleRuntimeAssets } from "./asset-tools.mjs";
 import { auditAudioRights } from "./check-audio-rights.mjs";
+import { minifyFiles } from "./minify.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.resolve(HERE, "..");
@@ -85,6 +86,14 @@ try {
     run(process.execPath, [path.join(SRC, "build", "audit-event-routes.mjs")]);
     run(process.execPath, [path.join(SRC, "build", "build-javascript.mjs"), "--output", bundle,
         ...(inlineLanguages ? [] : ["--language-packs", packCache, "--head", headFile])]);
+    /* BASTION_MINIFY=1 (package-game.bat): strip whitespace and comments from
+     * the bundle and the packs. Names are kept; see build/minify.mjs. */
+    if (process.env.BASTION_MINIFY === "1") {
+        const packFiles = fs.existsSync(packCache)
+            ? fs.readdirSync(packCache).filter(name => name.endsWith(".js")).map(name => path.join(packCache, name)) : [];
+        const { before, after } = minifyFiles([bundle, ...packFiles], PROJECT);
+        console.log(`Minified JavaScript: ${(before / 1048576).toFixed(1)} MB -> ${(after / 1048576).toFixed(1)} MB`);
+    }
 
     // Legacy Windows build commands may explicitly point at PROJECT/assets,
     // which contains the old illustrations but not the newer OGG soundtracks.

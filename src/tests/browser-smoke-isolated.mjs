@@ -91,7 +91,9 @@ try {
     ], { stdio: ["ignore", "pipe", "pipe"] });
 
     const activePortFile = path.join(userDir, "DevToolsActivePort");
-    const active = await waitFor(() => fs.existsSync(activePortFile) && fs.readFileSync(activePortFile, "utf8").trim(), options.timeout);
+    /* Chrome may still be writing the file (EBUSY on Windows): retry on the next poll. */
+    const readActivePort = () => { try { return fs.existsSync(activePortFile) && fs.readFileSync(activePortFile, "utf8").trim(); } catch { return false; } };
+    const active = await waitFor(readActivePort, options.timeout);
     if (!active) throw new Error("Chromium did not expose a DevTools port.");
     const [debugPort] = String(active).split(/\r?\n/);
     const targets = await waitFor(async () => {
@@ -119,7 +121,12 @@ try {
             return;
         }
         if (message.method === "Runtime.exceptionThrown") problems.push(`pageerror: ${message.params?.exceptionDetails?.text || "exception"}`);
-        if (message.method === "Log.entryAdded" && ["error", "warning"].includes(message.params?.entry?.level)) problems.push(`${message.params.entry.level}: ${message.params.entry.text}`);
+        /* SugarCube 2.30 bundles FileSaver, which listens to "unload" to free
+         * export URLs. Recent Chrome refuses unload listeners and logs this;
+         * it has no effect on the game. */
+        const knownHarmless = /Permissions policy violation: unload is not allowed/;
+        if (message.method === "Log.entryAdded" && ["error", "warning"].includes(message.params?.entry?.level)
+            && !knownHarmless.test(message.params.entry.text || "")) problems.push(`${message.params.entry.level}: ${message.params.entry.text}`);
     });
     const call = (method, params = {}) => new Promise((resolve, reject) => {
         const id = ++serial; pending.set(id, { resolve, reject }); socket.send(JSON.stringify({ id, method, params }));
@@ -146,7 +153,7 @@ try {
     })()` });
     const fileRoot = path.dirname(options.html);
     const embedded = new Map();
-    const htmlText = fs.readFileSync(options.html, 'utf8').replace(/assets\/[a-zA-Z0-9_/.()-]+\.(?:webp|png|jpg|ogg)/g, asset => {
+    let htmlText = fs.readFileSync(options.html, 'utf8').replace(/assets\/[a-zA-Z0-9_/.()-]+\.(?:webp|png|jpg|ogg)/g, asset => {
         if (embedded.has(asset)) return embedded.get(asset);
         const file = path.resolve(fileRoot, asset);
         if (!fs.existsSync(file) || !fs.statSync(file).isFile()) return asset;
@@ -164,6 +171,15 @@ try {
         embedded.set(asset, dataUri);
         return dataUri;
     });
+    /* A split build loads French, Spanish and Hungarian from assets/i18n/,
+     * which about:blank cannot reach. Put the packs inside the page instead;
+     * the game applies every pack already present at start. */
+    const packDir = path.join(fileRoot, 'assets', 'i18n');
+    if (fs.existsSync(packDir)) {
+        const packs = fs.readdirSync(packDir).filter(name => name.endsWith('.js')).sort()
+            .map(name => `<script>${fs.readFileSync(path.join(packDir, name), 'utf8').replace(/<\/script/gi, '<\\/script')}</script>`).join('\n');
+        htmlText = htmlText.replace('</head>', () => packs + '\n</head>');
+    }
     const frame = await call('Page.getFrameTree');
     console.log('[BOOK-SMOKE] injecting compiled HTML');
     await call('Page.setDocumentContent', { frameId: frame.frameTree.frame.id, html: htmlText });
@@ -4155,8 +4171,9 @@ try {
             dialog.className = 'soupir-modal inventory-modal';
             const inventory = document.createElement('div');
             inventory.className = 'soupir-modal-content inventory-screen';
-            inventory.style.height = '180px';
-            for (let i = 0; i < 4; i += 1) {
+            /* Since v0.3.76 the dossier window keeps a fixed height (90% of the
+             * screen); fill it with more cards than fit, as a full bag does. */
+            for (let i = 0; i < 16; i += 1) {
                 const card = document.createElement('section');
                 card.className = 'inventory-section';
                 card.style.minHeight = '120px';
@@ -4193,6 +4210,9 @@ try {
 
     const passageCheck = await call("Runtime.evaluate", {
         expression: `SugarCube.Scripting.evalJavaScript(${JSON.stringify(`(() => {
+            /* The adult gate sends every passage back to Intro until the
+             * player has confirmed their age, as a real player would. */
+            localStorage.setItem(setup.AgeGate.STORAGE_KEY, "confirmed");
             setup.Economy.setTokens(50);
             setup.WorldState.setMapSeen(true);
             setup.WorldState.set('infirmaryAssessmentComplete', true);
@@ -4211,7 +4231,10 @@ try {
         const result = await call("Runtime.evaluate", { expression: "!!document.querySelector('.central-square-screen .central-square-panel')", returnByValue: true });
         return result.result?.value === true;
     }, options.timeout);
-    if (!centralReady) throw new Error("Real SugarCube passage navigation did not render the Central Square panel.");
+    if (!centralReady) {
+        const seen = await call("Runtime.evaluate", { expression: `JSON.stringify({ passage: SugarCube.State.passage, classes: Array.from(document.querySelectorAll("#passages [class]")).slice(0, 12).map(e => e.className).join(" | "), text: (document.querySelector("#passages")?.innerText || "").slice(0, 300) })`, returnByValue: true });
+        throw new Error(`Real SugarCube passage navigation did not render the Central Square panel. Seen: ${seen.result?.value}`);
+    }
 
     /* N8 / public DEBUG, checked against the real SugarCube DOM. The labels in
      * these panels come from JS renderers, not <<i18n>> macros. Preserve their
@@ -4311,9 +4334,14 @@ try {
             const modal = document.querySelector('.context-event-modal.drug_hidden_flask');
             const buttons = modal ? [...modal.querySelectorAll('button')] : [];
             const take = buttons.find(button => button.textContent.trim() === setup.t('drugs.event.cache.take'));
+            /* A real player cannot click within the misclick guards that follow
+             * a timed action or a newly opened window; this script is faster. */
+            setup.DistrictUI._timedActionUntil248 = 0;
+            setup.GameModal._transitionUntil = 0;
             if (take) take.click();
             const after = setup.Drugs.inventoryDoseCount();
             const resultModal = document.querySelector('.context-event-result-modal');
+            const openModals = [...document.querySelectorAll('.soupir-modal')].map(element => element.className);
             setup.GameModal.close({ silent: true });
             state.activeEvent = null;
             state.pendingEvent = null;
@@ -4323,7 +4351,9 @@ try {
                 actions: buttons.length,
                 tookDose: after === before + 1,
                 result: !!resultModal,
-                eventCount: setup.DrugEvents && setup.DrugEvents.EVENT_IDS ? setup.DrugEvents.EVENT_IDS.length : 0
+                eventCount: setup.DrugEvents && setup.DrugEvents.EVENT_IDS ? setup.DrugEvents.EVENT_IDS.length : 0,
+                labels: buttons.map(button => button.textContent.trim()), foundTake: !!take, before, after,
+                openModals
             };
         })()`)})`,
         returnByValue: true
@@ -4505,6 +4535,11 @@ try {
                 payButton: !!pay5
             };
             host.remove();
+            /* Settle the test debt (tokens added first, so the balance is
+             * unchanged): its deadline is already past, and the game rightly
+             * expels a debtor once time moves on in later checks. */
+            setup.Economy.changeTokens(setup.Survival.medicalDebt().amount);
+            setup.Survival.payMedicalDebt();
             return result;
         })()`)})`,
         returnByValue: true, awaitPromise: true
@@ -4926,6 +4961,7 @@ try {
             let witnessPopup = false;
             let firstQuestion = false;
             let secondQuestion = false;
+            let porterDiag = null;
             let conclusionPopup = false;
             let reportFiled = false;
             let noImmediatePenalty = false;
@@ -4957,7 +4993,17 @@ try {
                 setup.CouncilHouse.openStationWitness(record.id, 'porter');
                 const porterQuestion = document.querySelector('.soupir-modal.council-advanced-interview-modal .central-action-list button:not(.is-cancel)');
                 await new Promise(resolve => setTimeout(resolve, Math.max(setup.GameModal.CLICK_TRANSITION_MS + 60, 1200)));
+                const porterModal = document.querySelector('.soupir-modal.council-advanced-interview-modal');
+                porterDiag = { found: !!porterQuestion, modal: !!porterModal, before: record.actionCount,
+                    available: setup.CouncilHouse.advancedWitnessAvailable(record, 'porter'),
+                    guard: [Math.round((setup.GameModal._transitionUntil || 0) - Date.now()), Math.round((setup.DistrictUI._timedActionUntil248 || 0) - Date.now())],
+                    clockSkew: Math.round(Date.now() - (performance.timeOrigin + performance.now())),
+                    porter: (() => { const p = setup.CouncilHouse.casePerson(record.actors.porterId); return p && { age: p.age, alive: p.alive, loc: p.state?.currentLocation, venue: p.state?.currentVenue, activity: p.state?.activity, summonedLoc: p.state?.investigationSummonedLocationId, summonedLeft: (p.state?.investigationSummonedUntil || 0) - setup.WorldState.absoluteMinute(), keys: Object.keys(p.state || {}).filter(k => /hosp|infirm|custody|jail|away|expedition|absent|injur|sick|hidden/i.test(k)).map(k => k + '=' + JSON.stringify(p.state[k]).slice(0, 40)) }; })(),
+                    playerLoc: setup.WorldState.locationId(), hour: setup.WorldState.currentHour(),
+                    text: (porterModal?.textContent || '').replace(/\s+/g, ' ').slice(0, 240) };
                 if (porterQuestion) { porterQuestion.click(); secondQuestion = record.actionCount === 2; }
+                porterDiag.after = record.actionCount;
+                porterDiag.afterText = (document.querySelector('.soupir-modal.council-advanced-interview-modal')?.textContent || '').replace(/\s+/g, ' ').slice(0, 160);
                 setup.GameModal.close({ silent: true });
                 await new Promise(resolve => setTimeout(resolve, Math.max(setup.GameModal.CLICK_TRANSITION_MS + 60, 1200)));
                 setup.CouncilHouse.openAdvancedConclusion(record.id);
@@ -4990,7 +5036,7 @@ try {
                 setup.InteractionResolution.resolve = originalResolve;
                 setup.GameModal.close({ silent: true });
             }
-            return { caseModal, summonedAtOffice, witnessPopup, firstQuestion, secondQuestion, conclusionPopup, reportFiled, noImmediatePenalty, bossFollowup, delayedPenalty, evidence: record.evidence.length };
+            return { porterDiag, caseModal, summonedAtOffice, witnessPopup, firstQuestion, secondQuestion, conclusionPopup, reportFiled, noImmediatePenalty, bossFollowup, delayedPenalty, evidence: record.evidence.length };
         })()`)})`,
         returnByValue: true, awaitPromise: true
     });

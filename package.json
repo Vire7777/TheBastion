@@ -1,0 +1,14 @@
+{
+  "name": "soupir-the-bastion",
+  "private": true,
+  "description": "SOUPIR: The Bastion (SugarCube 2.30.0 / Tweego). Development tools only: the game itself has no npm dependency.",
+  "scripts": {
+    "validate": "node src/build/validate-javascript.mjs",
+    "test:fast": "node src/tests/run-tests-parallel.mjs --fast",
+    "test": "node src/tests/run-tests-parallel.mjs",
+    "package": "node src/build/package-game.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2"
+  }
+}

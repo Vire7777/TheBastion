@@ -1,0 +1,33 @@
+# Vérifications automatiques à chaque envoi (push) et pull request :
+# validateur, compilation complète du jeu, puis tests rapides.
+# Windows, comme le poste de développement (tools/tweego/tweego.exe).
+name: Vérifications
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validateur
+        run: node src/build/validate-javascript.mjs
+
+      - name: Compilation du jeu
+        run: node src/build/build-story.mjs --tweego tools/tweego/tweego.exe --output build/SoupirTheBastion.html
+
+      - name: Tests rapides
+        run: node src/tests/run-tests-parallel.mjs --fast

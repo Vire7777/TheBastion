@@ -1,0 +1,225 @@
+{
+  "description": "Tests taking at least 1500 ms, left out of the fast suite. Regenerate with: node tests/run-tests-parallel.mjs --record-timings",
+  "thresholdMs": 1500,
+  "measuredTests": 2953,
+  "slowTests": 54,
+  "slowShareOfTotalTime": 0.319,
+  "tests": [
+    {
+      "name": "v140 atelier fairness: 100 real contributions are possible with capacity 48 as colleagues work through stock",
+      "ms": 22541
+    },
+    {
+      "name": "high-risk district actions do not dereference missing state",
+      "ms": 13083
+    },
+    {
+      "name": "v200 Burner population: two weekly losses and incoming families keep real identities and jobs",
+      "ms": 12066
+    },
+    {
+      "name": "living stories: all authored choices execute from reachable flags with four-language rendering",
+      "ms": 10504
+    },
+    {
+      "name": "v348 expedition time preserves hunger thirst fatigue for all five outcomes without stopping the world clock",
+      "ms": 10375
+    },
+    {
+      "name": "v010 Burner quotas: late revisions can change supplies but cannot violate 1/1/1..4/3/2",
+      "ms": 10010
+    },
+    {
+      "name": "all district state and description entry points execute from a post-prologue state",
+      "ms": 8213
+    },
+    {
+      "name": "v224 witnesses: at day thirty the same adult has a distinct conversation and responds only once",
+      "ms": 4479
+    },
+    {
+      "name": "v388 infirmary rescue at midnight captures employment and world day before recovery",
+      "ms": 4417
+    },
+    {
+      "name": "legacy workplace incidents bind to real persistent NPCs and change those relationships",
+      "ms": 4381
+    },
+    {
+      "name": "systemic sabotage changes production, prices, risks, closures and investigations",
+      "ms": 4001
+    },
+    {
+      "name": "district work-hour windows remain enforced independently of the daily career limit",
+      "ms": 3801
+    },
+    {
+      "name": "v084 rescue charges use the date they were needed on tier change days",
+      "ms": 3707
+    },
+    {
+      "name": "dynamic translation families resolve consistently in all four languages",
+      "ms": 3558
+    },
+    {
+      "name": "v348 injured or ill expedition participants remain ill but do not gain fatigue during the trip",
+      "ms": 3457
+    },
+    {
+      "name": "v115 art and learning: private workshop remains functional for a housed artist",
+      "ms": 3413
+    },
+    {
+      "name": "v388 infirmary care grade 5 pays cash without guaranteed provisions on every completed outcome",
+      "ms": 3297
+    },
+    {
+      "name": "v348 disaster injury raises stress and reduces health but never expedition fatigue",
+      "ms": 3274
+    },
+    {
+      "name": "v388 infirmary care grade 1 pays cash without guaranteed provisions on every completed outcome",
+      "ms": 3240
+    },
+    {
+      "name": "all gameplay time respects the fifteen-minute grid",
+      "ms": 3230
+    },
+    {
+      "name": "v388 infirmary care grade 3 pays cash without guaranteed provisions on every completed outcome",
+      "ms": 3185
+    },
+    {
+      "name": "v388 infirmary care grade 2 pays cash without guaranteed provisions on every completed outcome",
+      "ms": 3150
+    },
+    {
+      "name": "v388 infirmary care grade 4 pays cash without guaranteed provisions on every completed outcome",
+      "ms": 3132
+    },
+    {
+      "name": "v064 open goals and housing racket: three real consenting adult allies can end the extortion on a later visit",
+      "ms": 2893
+    },
+    {
+      "name": "v348 expedition consequences keep bad-outcome stress and injuries without starvation",
+      "ms": 2867
+    },
+    {
+      "name": "v115 art and learning: evicted artist can buy real tools and craft from carried parts on public bench",
+      "ms": 2849
+    },
+    {
+      "name": "v071 underworld ethos: repeated home threats are real scheduled events and can damage the door",
+      "ms": 2526
+    },
+    {
+      "name": "Assembly House nervous-priest event supports all four public cults with three doctrine questions each",
+      "ms": 2468
+    },
+    {
+      "name": "v101 Council legacies: three chapters progress across days, not repeated same-day clicks",
+      "ms": 2450
+    },
+    {
+      "name": "event unification: old district scenes retain actual cast and witness knowledge",
+      "ms": 2449
+    },
+    {
+      "name": "insect-works spill help improves worker relations while shovel containment also raises district reputation",
+      "ms": 2264
+    },
+    {
+      "name": "v338: both strong spirits carry ten persistent pours and a bottle costs nine bar glasses",
+      "ms": 2176
+    },
+    {
+      "name": "v225 autonomy: daily hook is idempotent even after a save-format-v3 clone",
+      "ms": 2173
+    },
+    {
+      "name": "S7: randomized initial allocations produce a visible level for each spent point",
+      "ms": 2171
+    },
+    {
+      "name": "v091 closure: a prison sentence never advances time during a world hook, only when served",
+      "ms": 2106
+    },
+    {
+      "name": "v071 underworld ethos: forgiveness is not automatic, and restitution goes to the harmed woman",
+      "ms": 2088
+    },
+    {
+      "name": "living stories: read-only rendering handles independent player and NPC genders in every language",
+      "ms": 2071
+    },
+    {
+      "name": "v107 art career: reseller reports only after due day, and settles at most once",
+      "ms": 2051
+    },
+    {
+      "name": "buying today's Gazette hides the purchase at every district and never charges a second time",
+      "ms": 2050
+    },
+    {
+      "name": "v225 autonomy: one living cast may not act twice in the same pulse",
+      "ms": 1994
+    },
+    {
+      "name": "housing five-hour work survives the survival warning flow and applies time, materials and progress",
+      "ms": 1988
+    },
+    {
+      "name": "investigation career escalates from grade-one desk work to grade-specific advanced cases",
+      "ms": 1961
+    },
+    {
+      "name": "inspector recruitment checks criminal history before the practical interview",
+      "ms": 1818
+    },
+    {
+      "name": "owned books use dynamic 1h, 2h and 5h reading sessions based on time remaining",
+      "ms": 1804
+    },
+    {
+      "name": "barracks recruitment keeps direct rejection but requires a five-question judgement test before enlistment",
+      "ms": 1767
+    },
+    {
+      "name": "the apple dispute has different social consequences without declaring one account automatically invalid",
+      "ms": 1727
+    },
+    {
+      "name": "v116 artist studio: the studio never creates player-owned tools or carried materials",
+      "ms": 1705
+    },
+    {
+      "name": "expedition-yard casual jobs are public, rotate daily and disappear while closed",
+      "ms": 1673
+    },
+    {
+      "name": "v086 all game stakes and management policies remain loss making in expectation",
+      "ms": 1625
+    },
+    {
+      "name": "translation source rejects duplicate keys before Object.assign can overwrite them",
+      "ms": 1557
+    },
+    {
+      "name": "a disastrous five-hour housing maintenance session actually damages condition",
+      "ms": 1554
+    },
+    {
+      "name": "discovered mentors expose a training dialogue and negotiate price through relation and temperament",
+      "ms": 1548
+    },
+    {
+      "name": "forge career water privilege prevents thirst during work and leaves the worker fully hydrated",
+      "ms": 1534
+    },
+    {
+      "name": "expedition risks use varied low medium high and extreme bands instead of fixed manifest risks",
+      "ms": 1532
+    }
+  ]
+}

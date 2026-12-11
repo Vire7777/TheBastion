@@ -1,5 +1,6 @@
 # --- Sorties de build (régénérées par build-game.bat) ---
 /build/
+/dist/
 /.cache/
 
 # --- Projet Android / Capacitor ---

@@ -823,8 +823,12 @@ setup.ExpeditionYard.selectCrewCandidates = function (entry, state, options) {
     }
     const definition = setup.ExpeditionYard.entryDefinition(entry) || {};
     const professions = definition.professions || [];
+    // A witness summoned by the Council stays in the Bastion until the summons
+    // ends: they cannot leave on an expedition that departs before then.
+    const departure = setup.ExpeditionYard.entryDepartureAbsolute(entry);
     return setup.NPC.ensurePopulation()
         .filter(person => setup.ExpeditionYard.isAdultCrewCandidate(person)
+            && !(Number(person.state?.investigationSummonedUntil) > departure)
             && !busyIds.has(person.id) && !protectedIds.has(person.id)
             && !person.isPlayerRoommate && !person.isPlayerMentor
             && !person.state?.departedFromBastion

@@ -152,7 +152,10 @@ setup.Workshops.openServices = function () {
             const card = document.createElement("article");
             card.className = "workshop-service-card";
             const heading = document.createElement("h3");
-            heading.textContent = setup.t(`item.${order.itemId}`);
+            /* Item names are written to sit inside a sentence ("a pair of …");
+             * a card title starts with a capital letter. */
+            const itemName = String(setup.t(`item.${order.itemId}`));
+            heading.textContent = itemName.charAt(0).toLocaleUpperCase(setup.getLanguage()) + itemName.slice(1);
             const text = document.createElement("p");
             text.textContent = setup.t(`workshops.order.${id}.description`);
             const actions = document.createElement("div");

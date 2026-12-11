@@ -525,6 +525,7 @@ Object.assign(setup.translations.en, {
     "council.investigator.advanced.summonedWitnesses": "People waiting to be questioned",
     "council.investigator.advanced.peopleToFind": "People to locate",
     "council.investigator.advanced.witnessAtStation": "Waiting at the office. Questions already asked: {asked}.",
+    "council.investigator.advanced.witnessAbsent": "Absent: this witness cannot answer the summons for now. Questions already asked: {asked}.",
     "council.investigator.advanced.witnessFieldHint": "Usually work: {work}. Home: {home}. Questions already asked: {asked}.",
     "council.investigator.advanced.interview": "Question them",
     "council.investigator.advanced.scenes": "Places to examine",

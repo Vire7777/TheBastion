@@ -1,8 +1,8 @@
 ## Canon politique permanent (v0.2.088)
 
 **À lire impérativement avant toute modification du Conseil, de la Liste des Brûleurs ou de la pègre :**
-`src/docs/current/CANON-POLITIQUE-BASTION-v0.2.088.md`.
-**Concordance politique v0.2.100 :** lire egalement `src/docs/current/CONSEIL-CONCORDANCE-v0.2.100.md` pour la candidature conditionnelle du parrain PNJ, les preuves effectivement connues des conseillers, les biographies des fondateurs et les consultations autonomes discretes.
+`src/docs/current/CANON-POLITIQUE-BASTION.md`.
+**Concordance politique v0.2.100 :** lire egalement `src/docs/current/CONSEIL-CONCORDANCE.md` pour la candidature conditionnelle du parrain PNJ, les preuves effectivement connues des conseillers, les biographies des fondateurs et les consultations autonomes discretes.
 
 Cette décision de l’auteur remplace le cycle d’élections automatiques : le Conseil a sept sièges reconnus pour le mérite et l’intégrité, des fondateurs survivants, des successeurs choisis, des revues à 90 jours sans renouvellement automatique, et une immunité pour la Liste. Le parrain est influent mais sans siège initial ; il peut être consulté sans droit de vote. `CouncilCivic088` ouvre une carrière civique sans nomination automatique.
 
@@ -48,5 +48,5 @@ Garder les 180 PNJ initiaux canoniques, les modes sociaux multi-âges, EventLedg
 
 - `ExpeditionYard.Field364` : `field364` est le checkpoint actif ; `fieldChecksum381` et `fieldRecovery381` représentent une copie de la même étape. `hasCheckpoint` doit distinguer une donnée invalide d'un ancien run sans champ. `decodeRun`, `backupFor` et `restoreBackup` refusent une identité ou un état de finalisation incohérents. La fenêtre de récupération ne produit pas d'effet de retour. L'ancien résolveur reste réservé aux véritables sauvegardes historiques.
 - `LivingStories` : les sources `build/narratives/*.txt` déclarent `effects.tokenTransfers` et leur solde joueur `effects.tokens`. `build/build-living-stories.mjs` valide puis génère le registre runtime. `L.tokenPlan` contrôle l'ensemble des mouvements avant `L.choose` et `L.applyTokenPlan` touche les portefeuilles actuels du joueur et des PNJ. Les endpoints `external:*` ne sont pas des personnes ni des caisses persistantes. Ne pas inventer de trésorerie en leur nom.
-- QA : `tests/regressions/expedition-field-364.mjs`, `tests/browser-recovery-381.mjs`, `tests/suites/living-stories.test.mjs`, `tests/browser-smoke-isolated.mjs --focus gate381`. Les tests de contrat ne sont pas des preuves d'équilibrage humain. Ne pas transformer les résultats des agents automatisés en modifications de difficulté sans retour de jeu réel.
+- QA : `tests/regressions/expedition-field-364.mjs`, `tests/archive/browser/browser-recovery-381.mjs` (archivé), `tests/suites/living-stories.test.mjs`, `tests/browser-smoke-isolated.mjs --focus gate381`. Les tests de contrat ne sont pas des preuves d'équilibrage humain. Ne pas transformer les résultats des agents automatisés en modifications de difficulté sans retour de jeu réel.
 - Voir `RELEASE-v0.3.81.md` et `RELEASE_QA_v0.3.81.md` pour les modifications et leurs limites.

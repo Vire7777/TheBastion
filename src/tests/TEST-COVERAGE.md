@@ -79,7 +79,7 @@ actual persisted `localStorage`, or Android WebView parity.
 
 ### v0.1.201 — persistence / copyright audit
 
-- `audit-save-rights-201.test.mjs`: source files/hashes unchanged, commercial release failure is explicit, all audio assets tracked, direct modal snapshot unit regression.
+- `audit-save-rights.test.mjs`: source files/hashes unchanged, commercial release failure is explicit, all audio assets tracked, direct modal snapshot unit regression.
 - `browser-save-reload.mjs` (requires HTTP navigation): tests **actual full page reload**, real SugarCube sessionStorage, inventory action, Save.slots manual save/load inside modal and closure. **Not run successfully** in managed Chromium with `URLBlocklist: ["*"]`; failure there is an environmental block, not evidence of passing F5.
 - `build/check-audio-rights.mjs --commercial`: fails on restricted/unknown licences; content and image rights remain separate questions.
 
@@ -87,8 +87,8 @@ actual persisted `localStorage`, or Android WebView parity.
 
 - `PROVENANCE-AUDIO.md` + `build/audio-rights.json` : 25 sons, noms reçus, auteurs, liens, licences et correspondances candidates ; 19 sources compatibles sous conditions ; 6 bloquées dont le marché NC.
 - `ATTRIBUTIONS-IMAGES.md` : 29 images déclarées produites avec OpenAI, hashes et avertissement sur les droits éventuels de tiers.
-- `tests/suites/audit-audio-provenance-202.test.mjs` : vérifie le tableau, l’identité des 4 sources corrigées, les candidats non validés, le blocage commercial et les empreintes des 29 illustrations.
-- `tests/suites/audit-save-rights-201.test.mjs` mis à jour pour refléter les licences confirmées. Les fichiers sonores et visuels sont inchangés et l’essai F5 HTTP reste à réaliser sur une machine qui autorise une origine persistante.
+- `tests/suites/audit-audio-provenance.test.mjs` : vérifie le tableau, l’identité des 4 sources corrigées, les candidats non validés, le blocage commercial et les empreintes des 29 illustrations.
+- `tests/suites/audit-save-rights.test.mjs` mis à jour pour refléter les licences confirmées. Les fichiers sonores et visuels sont inchangés et l’essai F5 HTTP reste à réaliser sur une machine qui autorise une origine persistante.
 
 
 ## v0.1.203 - source audio confirmed by the creator (22 October 2026)
@@ -101,16 +101,16 @@ actual persisted `localStorage`, or Android WebView parity.
 
 ### v0.1.205 — CPU de l'avance de temps / PNJ
 
-Suite `audit-npc-performance-205.test.mjs` : neuf tests d'équivalence fonctionnelle des équipages, stabilité des tirages après chargement, normalisation d'humeur, sélection des malades par liens, index temporaire avec `finally`, journées de Patient Root, morts/compromission et maintien des 32 pas de 15 minutes sur 480 minutes. Benchmark séparé `tests/npc-performance-audit.mjs` avec comparaison byte pour byte de l'état complet contre v0.1.204 (sans seuil de performance en CI). La compression/clonage des sauvegardes PNJ et le vrai F5 restent non couverts.
+Suite `audit-npc-performance.test.mjs` : neuf tests d'équivalence fonctionnelle des équipages, stabilité des tirages après chargement, normalisation d'humeur, sélection des malades par liens, index temporaire avec `finally`, journées de Patient Root, morts/compromission et maintien des 32 pas de 15 minutes sur 480 minutes. Benchmark séparé `tests/npc-performance-audit.mjs` avec comparaison byte pour byte de l'état complet contre v0.1.204 (sans seuil de performance en CI). La compression/clonage des sauvegardes PNJ et le vrai F5 restent non couverts.
 
 ## v0.2.012 — edited field ambience and owner-confirmed bar file
 
-The six `audio-update-012.test.mjs` checks verify the actual new richwise OGG SHA, source CC0 attribution, byte-identical CHallSmith bar OGG, explicit retained historical music warning + owner attestation, updated runtime credits, current commercial preflight and rejection of unreviewed staged audio overrides. These tests complement the historical 201/202/203 cases, whose assertions now reflect the changed shipped assets. They do not prove a source-to-edit acoustic comparison or any third-party legal clearance.
+The six `audio-update.test.mjs` checks verify the actual new richwise OGG SHA, source CC0 attribution, byte-identical CHallSmith bar OGG, explicit retained historical music warning + owner attestation, updated runtime credits, current commercial preflight and rejection of unreviewed staged audio overrides. These tests complement the historical 201/202/203 cases, whose assertions now reflect the changed shipped assets. They do not prove a source-to-edit acoustic comparison or any third-party legal clearance.
 
 ### v0.2.023 — consolidated rendered account boundary
 
-`social-observation-023.test.mjs` asserts that adult and younger residents share the same post-DOM render dispatcher and EventLedger knowledge writer, including preview non-disclosure, misleading rumour replacement by first-hand account, fake-speaker rejection, idempotence and saved knowledge. The direct adult-account test fixtures from earlier releases were updated to distinguish **preparing** a result from **actually rendering** it. Ordinary spontaneous recollections and age-specific eligibility remain tested by existing suites. Full native reload is not implied by the in-memory JSON serialization test.
+`social-observation.test.mjs` asserts that adult and younger residents share the same post-DOM render dispatcher and EventLedger knowledge writer, including preview non-disclosure, misleading rumour replacement by first-hand account, fake-speaker rejection, idempotence and saved knowledge. The direct adult-account test fixtures from earlier releases were updated to distinguish **preparing** a result from **actually rendering** it. Ordinary spontaneous recollections and age-specific eligibility remain tested by existing suites. Full native reload is not implied by the in-memory JSON serialization test.
 
 ### v0.2.024 — shared consequences and exact rendered commitment
 
-`tests/suites/social-consequences-024.test.mjs` covers directed relationship impact payloads across four existing adult producers, shared youth/adult pair settlement with youth-only friendship/rivalry rules, the unchanged adult sequel-window cutoff versus indefinitely postponed youth follow-ups, and no save mutation/reward on merely staged youth support or non-intervention. It checks the wrong displayed speaker, exact text, already-resolved and expedition-absent participants, repeated rendering, JSON reload and pending mediation without an impossible resolution. Full deterministic 60-day parity with the v0.2.023 base is maintained as an external release proof rather than being hard-coded into every unit test.
+`tests/suites/social-consequences.test.mjs` covers directed relationship impact payloads across four existing adult producers, shared youth/adult pair settlement with youth-only friendship/rivalry rules, the unchanged adult sequel-window cutoff versus indefinitely postponed youth follow-ups, and no save mutation/reward on merely staged youth support or non-intervention. It checks the wrong displayed speaker, exact text, already-resolved and expedition-absent participants, repeated rendering, JSON reload and pending mediation without an impossible resolution. Full deterministic 60-day parity with the v0.2.023 base is maintained as an external release proof rather than being hard-coded into every unit test.

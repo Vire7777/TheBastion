@@ -154,8 +154,8 @@ Le contrôle compare les 25 fichiers OGG réels avec un registre d'empreintes et
 
 - `PROVENANCE-AUDIO.md` + `build/audio-rights.json` : 25 sons, noms reçus, auteurs, liens, licences et correspondances candidates ; 19 sources compatibles sous conditions ; 6 bloquées dont le marché NC.
 - `ATTRIBUTIONS-IMAGES.md` : 29 images déclarées produites avec OpenAI, hashes et avertissement sur les droits éventuels de tiers.
-- `tests/suites/audit-audio-provenance-202.test.mjs` : vérifie le tableau, l’identité des 4 sources corrigées, les candidats non validés, le blocage commercial et les empreintes des 29 illustrations.
-- `tests/suites/audit-save-rights-201.test.mjs` mis à jour pour refléter les licences confirmées. Les fichiers sonores et visuels sont inchangés et l’essai F5 HTTP reste à réaliser sur une machine qui autorise une origine persistante.
+- `tests/suites/audit-audio-provenance.test.mjs` : vérifie le tableau, l’identité des 4 sources corrigées, les candidats non validés, le blocage commercial et les empreintes des 29 illustrations.
+- `tests/suites/audit-save-rights.test.mjs` mis à jour pour refléter les licences confirmées. Les fichiers sonores et visuels sont inchangés et l’essai F5 HTTP reste à réaliser sur une machine qui autorise une origine persistante.
 
 
 ## v0.1.203 - source audio confirmed by the creator (22 October 2026)
@@ -191,7 +191,7 @@ l'interface SugarCube réelle, pas une preuve de F5 sous origine persistante.
 
 ## v0.1.205 : performance et déterminisme des 130 PNJ
 
-Les neuf régressions dédiées (`suites/audit-npc-performance-205.test.mjs`) vérifient notamment la sélection des équipages, les changements d'humeur, les compteurs RNG après rechargement, les membres du Patient Root tués/compromis et les 32 pas de quinze minutes d'un sommeil de huit heures :
+Les neuf régressions dédiées (`suites/audit-npc-performance.test.mjs`) vérifient notamment la sélection des équipages, les changements d'humeur, les compteurs RNG après rechargement, les membres du Patient Root tués/compromis et les 32 pas de quinze minutes d'un sommeil de huit heures :
 
 ```sh
 TEST_FILTER='NPC performance' node tests/run-tests.mjs
@@ -271,7 +271,7 @@ Dans l'intégration Chromium isolée, le test ouvre réellement le menu natif de
 `TEST_FILTER='v086' node tests/run-tests.mjs` execute les 11 tests couvrant la selection du trait, les traductions, le casino, la roulette et la fosse. `node tests/gambling-luck-audit-086.mjs <sortie.json>` analyse 2 016 cas au casino et 990 cas de fosse. Le navigateur : `node tests/browser-smoke-isolated.mjs --html /chemin/index.html --expect-version 0.2.086 --focus gaming086 --timeout 25000`. Le test general doit rester distinct des tests cibles.
 
 ### v0.2.088 — canon et premiers pas politiques
-Le texte contractuel des fondateurs est `src/docs/current/CANON-POLITIQUE-BASTION-v0.2.088.md`.
+Le texte contractuel des fondateurs est `src/docs/current/CANON-POLITIQUE-BASTION.md`.
 Exécuter `TEST_FILTER='v088 Council|Council initially|Council conducts' node src/tests/run-tests.mjs` ;
 les tests couvrent la stabilité des sept sièges, la migration des anciennes sauvegardes,
 l'immunité contre la Liste, l'exclusion du parrain, le refus de corruption,
