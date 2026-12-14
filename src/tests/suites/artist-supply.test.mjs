@@ -185,4 +185,30 @@ export function registerArtistSupply123Tests(h) {
             assert(A.state().works.some(w=>w.originReportId==='special'));
         } finally {A.hasArtMind=oldTrait;setup.ExpeditionYard.openRelicMarket=oldModal;}
     });
+    test('ash statuettes: no material, two hours, real coins, three a day', () => {
+        const {A} = start();
+        const saved = {mind:A.hasArtMind, ws:A.atWorkshop, rs:A.reseller, buyers:A.buyers};
+        try {
+            A.atWorkshop = () => true;
+            A.hasArtMind = () => false;
+            assert.equal(A.canMakeAsh(), false, 'only an artist knows how to shape ash');
+            A.hasArtMind = () => true;
+            const minute = setup.GameTime.absoluteMinute?.() ?? null;
+            assert.equal(A.makeAshStatue(), true);
+            if (minute !== null) assert(setup.GameTime.absoluteMinute() - minute >= A.ASH_MINUTES);
+            for (let i = 0; i < 4; i++) A.makeAshStatue();
+            assert.equal(A.ashState().ashStatues, A.ASH_CARRY_LIMIT, 'a pocket holds four');
+            const seller = setup.NPC.ensurePopulation().find(p => p && p.alive !== false && !p.isMinor);
+            A.reseller = () => seller; A.buyers = () => [];
+            setup.NPCEconomy.profile(seller).wallet = 100;
+            const tokens = setup.Economy.tokens(), purse = setup.NPCEconomy.profile(seller).wallet;
+            assert.equal(A.sellAshStatues(), A.ASH_DAILY_LIMIT);
+            assert.equal(setup.Economy.tokens() - tokens, A.ASH_DAILY_LIMIT * A.ASH_PRICE);
+            assert.equal(purse - setup.NPCEconomy.profile(seller).wallet, A.ASH_DAILY_LIMIT * A.ASH_PRICE, 'coins come from a real purse');
+            assert.equal(A.sellAshStatues(), 0, 'no fourth sale the same day');
+            setup.NPCEconomy.profile(seller).wallet = 0;
+            assert.equal(A.ashBuyable(), 0, 'a broke reseller with no passer-by buys nothing');
+        } finally { A.hasArtMind=saved.mind; A.atWorkshop=saved.ws; A.reseller=saved.rs; A.buyers=saved.buyers; }
+    });
+
 }

@@ -124,10 +124,7 @@ setup.ConversationProviders.register({
 });
 
 const rumour242Copy = {
-    fr: ["Revenir sur cette histoire avec {other}", "Vous évoquez les propos entendus. La réponse vient, après une hésitation :", "« Les gens parlent. Moi, je ne vous dois pas d'explications. »", "Cette histoire ne peut plus être abordée ici."],
-    en: ["Ask about that affair with {other}", "You mention what people have been saying. After a pause, the answer comes:", "“People talk. I don't owe you an explanation.”", "This affair cannot be discussed here now."],
-    es: ["Preguntar por el asunto con {other}", "Mencionas lo que se comenta. Tras una pausa, llega la respuesta:", "«La gente habla. No te debo explicaciones». ", "Ahora no es posible hablar de este asunto aquí."],
-    hu: ["Rákérdezni az ügyre {other} személlyel", "Szóba hozod, amit az emberek beszélnek. Rövid hallgatás után válaszol:", "„Az emberek beszélnek. Nem tartozom magyarázattal.”", "Erről az ügyről most itt nem lehet beszélni."]
+    en: ["Ask about that affair with {other}", "You mention what people have been saying. After a pause, the answer comes:", "“People talk. I don't owe you an explanation.”", "This affair cannot be discussed here now."]
 };
 for (const [language, lines] of Object.entries(rumour242Copy)) {
     const terms = setup.translations[language];
@@ -136,8 +133,5 @@ for (const [language, lines] of Object.entries(rumour242Copy)) {
 }
 
 for (const [lang,answers] of Object.entries({
-    fr:["« Je n'ai aucune raison de vous expliquer cela. »","« Les autres parlent beaucoup. Ils ne savent pas tout. »","« Je n'ai pas oublié. Mais je ne vais pas vous raconter cette affaire ici. »","« Si vous voulez comprendre, demandez aussi à l'autre personne. »"],
-    en:["“I have no reason to explain that to you.”","“People talk a lot. They don't know everything.”","“I haven't forgotten, but I won't discuss it here.”","“If you want to understand, ask the other person too.”"],
-    es:["«No tengo por qué explicarle eso». ","«Los demás hablan mucho. No lo saben todo». ","«No lo he olvidado, pero no hablaré de ello aquí». ","«Si quiere entenderlo, pregunte también a la otra persona». "],
-    hu:["„Nem tartozom magyarázattal.”","„Az emberek sokat beszélnek. Nem tudnak mindent.”","„Nem felejtettem el, de itt nem beszélek róla.”","„Ha érteni akarja, kérdezze meg a másikat is.”"]
+    en:["“I have no reason to explain that to you.”","“People talk a lot. They don't know everything.”","“I haven't forgotten, but I won't discuss it here.”","“If you want to understand, ask the other person too.”"]
 })) answers.forEach((text,index)=>{setup.translations[lang][`story248.rumour.evasive.${index}`]=text;});

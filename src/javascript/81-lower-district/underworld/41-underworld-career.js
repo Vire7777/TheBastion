@@ -337,7 +337,10 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
         if (s.status !== "member" || !m || m.done || m.kind !== kind || gross <= 0) return false;
         if (m.targetId && (!actor || actor.id !== m.targetId)) return false;
         m.done = true; m.gross = Math.max(1, Math.floor(Number(gross) || 0));
-        m.due = Math.max(1, Math.ceil(m.gross * (kind === "burglary" ? 0.70 : 0.55)));
+        // Balance v0.3.93: the network's cut used to leave a recruit 4 tokens
+        // a day, too little to eat. A member who works only for the network
+        // must live on it, so the member keeps most of the take.
+        m.due = Math.max(1, Math.ceil(m.gross * (kind === "burglary" ? 0.40 : 0.30)));
         m.actorId = actor ? actor.id : null;
         if (kind === "water") s.sales++;
         if (kind === "burglary") s.burglaries++;
@@ -358,6 +361,10 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
         U.emit("missionFailed", [s.bossId, person && person.id], { kind, missionId: m.id }, person ? [person.id] : []);
         U.message("underworld.mission.failed", {}, "bad");
     };
+    // Balance v0.3.93: the underworld is an exclusive career, so one run a
+    // night has to feed the member: 24 tokens for a recruit, 48 at the top.
+    U.burglaryDifficulty = grade => { const g = Math.max(0, Number(grade) || 0); return g <= 2 ? 4 + g : 6 + g; };
+    U.courierReward = grade => 24 + Math.min(4, Math.max(0, Number(grade) || 0)) * 6;
     U.deliverCourier = function (person) {
         const s = U.ensure(), m = s.mission;
         if (!m || m.kind !== "courier" || m.done || s.status !== "member" || !U.adult(person) || m.targetId !== person.id)
@@ -365,19 +372,25 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
         if (m.lastAttemptDay === U.day()) return { text: setup.t("underworld.mission.dailyLimit") };
         m.lastAttemptDay = U.day();
         const outcome = setup.InteractionResolution.resolve(person, { action: "underworldCourier069",
-            context: "social", difficulty: 7 + Math.max(0,s.grade), skills: ["streetwise", "stealth", "persuasion"], randomRange: 9, threshold: 0, slope: 2 });
+            context: "work", difficulty: 4 + Math.max(0,s.grade), skills: ["streetwise", "stealth", "persuasion"], randomRange: 9, threshold: 0, slope: 2 });
+        // Balance v0.3.93: a delivery is a job, judged as work (a recipient's
+        // dislike weighs at most ±8), and a haggled hand-over still pays 70%.
         setup.GameTime.advance(60, { source: "social", spontaneousOpportunity: false });
-        if (!outcome.success) {
+        const partial = !outcome.success && outcome.outcome === "partial";
+        if (!outcome.success && !partial) {
             U.failOperation(m, person, "courier");
             return { text: setup.t("underworld.courier.failed") };
         }
-        const earned = 10 + Math.min(4,s.grade) * 2;
+        const earned = Math.round(U.courierReward(s.grade) * (partial ? 0.7 : 1));
         const accounts = setup.UnderworldSociety?.state?.();
-        if (!accounts || Number(accounts.treasury || 0) < earned) {
-            U.message("underworld089.courier.noFunds", {reward:earned}, "neutral");
-            return {text:setup.t("underworld089.courier.noFunds", {reward:earned})};
-        }
-        accounts.treasury -= earned;
+        // Balance v0.3.93: the treasury pays first, then the boss's own purse.
+        // Whatever they lack is the price the parcel's buyer pays on delivery:
+        // a finished run is always paid, the network no longer stiffs a member.
+        const boss = U.boss(), bossWallet = U.adult(boss) ? setup.SocialActions.ensureProfile(boss) : null;
+        const fromTreasury = accounts ? Math.min(earned, Number(accounts.treasury || 0)) : 0;
+        if (accounts) accounts.treasury -= fromTreasury;
+        const fromBoss = bossWallet ? Math.min(earned - fromTreasury, Math.max(0, Number(bossWallet.wallet || 0))) : 0;
+        if (bossWallet) bossWallet.wallet -= fromBoss;
         setup.Economy.credit(earned);
         U.completeOperation("courier", person, earned);
         setup.SocialActions.changeRelation(person, { familiarity: 2, trust: 1 });
@@ -392,12 +405,16 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
         if (m.lastAttemptDay === U.day()) { U.message("underworld.mission.dailyLimit", {}, "neutral"); U.refresh(); return false; }
         m.lastAttemptDay = U.day();
         const result = setup.InteractionResolution.resolve(target, { action: "underworldBurglary069",
-            context: "physical", difficulty: 12 + Math.max(0,s.grade),
+            // v0.3.93: up to rank 2 a burglary is an apprentice's job (4 + rank);
+            // the higher ranks keep 6 + rank.
+            context: "physical", includeRelation: false, difficulty: U.burglaryDifficulty(s.grade),
             skills: ["stealth", "agility", "observation"], randomRange: 12, threshold: 0, slope: 2 });
         setup.GameTime.advance(90, { source: "social", spontaneousOpportunity: false });
         const wallet = setup.SocialActions.ensureProfile(target);
-        const amount = Math.min(Number(wallet.wallet) || 0, 7 + Math.max(0,s.grade) * 2);
-        if (result.success && amount > 0) {
+        // A partial break-in still counts, with half the haul.
+        const partial = result.outcome === "partial";
+        const amount = Math.min(Number(wallet.wallet) || 0, Math.round((18 + Math.max(0,s.grade) * 6) * (partial ? 0.5 : 1)));
+        if ((result.success || partial) && amount > 0) {
             wallet.wallet -= amount;
             setup.Economy.credit(amount);
             U.completeOperation("burglary", target, amount);
@@ -442,19 +459,28 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
         U.emit("promotion", [boss.id], { grade: s.grade, jobsCompleted: s.jobsCompleted, tribute: s.totalTribute }, [boss.id]);
         U.syncTask(); U.message("underworld.promotion", { grade: setup.t("underworld.rank."+s.grade) }, "good"); return true;
     };
+    U.coupAllies = boss => (setup.NPC.ensurePopulation ? setup.NPC.ensurePopulation() : []).filter(p => U.adult(p) && p.id !== boss?.id
+        && U.CRIMINAL.includes(p.occupation) && Number(((p.playerRelation || {}).trust) || 0) >= 15).length;
+    // v0.3.93: overthrowing the parrain is hard. His own fondness for the
+    // player no longer helps (includeRelation: false); what counts is the
+    // crew: trusted criminal allies and the network's support for the player.
+    U.coupOptions = function (method, boss) {
+        const allies = U.coupAllies(boss || U.boss());
+        const support = Number(setup.UnderworldSociety?.support?.()) || 0;
+        return { action: "underworldCoup069:"+method, context: method === "ambush" ? "physical" : "social",
+            includeRelation: false,
+            difficulty: Math.max(16, 26 - Math.min(5,allies)*2),
+            baseModifier: Math.max(-6, Math.min(12, Math.round((support - 35) / 4))),
+            skills: method === "ambush" ? ["stealth","combat","intimidation"] : ["persuasion","deception","streetwise"],
+            randomRange: 12, threshold: 0, slope: 2 };
+    };
     U.coup = function (method) {
         const s = U.ensure(), boss = U.boss();
         if (!(U.barOpen() || (U.meetingAtUpper && U.meetingAtUpper())) || s.status !== "member" || s.grade !== 4 || s.mission || !U.adult(boss)
             || !["ambush", "mutiny"].includes(method) || s.lastCoupDay === U.day()) return false;
         s.lastCoupDay = U.day();
-        const allies = (setup.NPC.ensurePopulation ? setup.NPC.ensurePopulation() : []).filter(p => U.adult(p) && p.id !== boss.id
-            && U.CRIMINAL.includes(p.occupation) && Number(((p.playerRelation || {}).trust) || 0) >= 15).length;
-        const result = setup.InteractionResolution.resolve(boss, {
-            action: "underworldCoup069:"+method, context: method === "ambush" ? "physical" : "social",
-            difficulty: Math.max(13, 24 - Math.min(5,allies)*2),
-            skills: method === "ambush" ? ["stealth","combat","intimidation"] : ["persuasion","deception","streetwise"],
-            randomRange: 12, threshold: 0, slope: 2
-        });
+        const allies = U.coupAllies(boss);
+        const result = setup.InteractionResolution.resolve(boss, U.coupOptions(method, boss));
         setup.GameTime.advance(90, { source: "social", spontaneousOpportunity: false });
         if (result.success) {
             if (method === "ambush") setup.NPCState.markDead(boss, "underworldCoup069");

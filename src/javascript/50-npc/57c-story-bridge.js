@@ -144,15 +144,6 @@ setup.ConversationProviders.register({ id: "npc-story-bridge-247", priority: 28,
     decorateResult(person, result, context) { return SB247.decorate(person, result, context); }
 });
 const sb247Copy = {
-    fr: {
-        "bastion.gossip": "On entend aussi ceci ces jours-ci :",
-        "plush.search": "Vous n'auriez pas trouvé une vieille peluche ? Ma fille l'a perdue, et nous la cherchons encore.",
-        "plush.quarrel": "Ma fille perd tout ce qu'on lui confie. J'ai perdu mon calme avec elle. Ça ne nous a pas aidées.",
-        "plush.moneyNeed": "Je n'ai presque plus de jetons. Si vous pouvez m'avancer quelque chose, je ne l'oublierai pas.",
-        "plush.care": "Vous connaissez {helper} ? Cette personne m'a aidée quand je tenais à peine debout. Je lui en serai reconnaissante.",
-        "plush.child": "J'ai perdu ma peluche. Maman est fâchée. J'ose pas rentrer sans elle.",
-        "plush.ad": "OBJET PERDU — {mother} recherche une vieille peluche appartenant à sa fille. Toute personne l’ayant retrouvée est priée de la rapporter."
-    },
     en: {
         "bastion.gossip": "People have also been saying this lately:",
         "plush.search": "You haven't found an old stuffed toy, have you? My daughter lost hers. We're still looking.",
@@ -161,24 +152,6 @@ const sb247Copy = {
         "plush.care": "Do you know {helper}? That person helped me when I could barely stand. I won't forget it.",
         "plush.child": "I lost my toy. Mum's cross. I don't dare go home without it.",
         "plush.ad": "LOST PROPERTY — {mother} seeks an old stuffed toy belonging to her daughter. Please return it if found."
-    },
-    es: {
-        "bastion.gossip": "Últimamente también se comenta esto:",
-        "plush.search": "¿No habrá encontrado una vieja peluche? Mi hija perdió la suya y todavía la buscamos.",
-        "plush.quarrel": "Mi hija pierde todo lo que le confían. Perdí la paciencia con ella y eso no ayudó a ninguna de las dos.",
-        "plush.moneyNeed": "Casi no me quedan fichas. Si pudiera prestarme algo, no lo olvidaría.",
-        "plush.care": "¿Conoce a {helper}? Me ayudó cuando apenas podía mantenerme en pie. No lo olvidaré.",
-        "plush.child": "Perdí mi peluche. Mamá está enfadada. No me atrevo a volver sin él.",
-        "plush.ad": "OBJETO PERDIDO — {mother} busca el peluche viejo de su hija. Se ruega devolverlo a quien lo encuentre."
-    },
-    hu: {
-        "bastion.gossip": "Mostanában ezt is beszélik:",
-        "plush.search": "Nem talált véletlenül egy régi plüssállatot? A lányom elvesztette, és még mindig keressük.",
-        "plush.quarrel": "A lányom mindent elveszít, amit rábíznak. Elvesztettem a türelmem, és ez egyikünknek sem segített.",
-        "plush.moneyNeed": "Alig maradt zsetonom. Ha tudna kölcsönadni valamennyit, nem felejteném el.",
-        "plush.care": "Ismeri {helper} nevű lakót? Segített, amikor alig álltam a lábamon. Ezt nem felejtem el.",
-        "plush.child": "Elvesztettem a plüssömet. Anya mérges. Nem merek nélküle hazamenni.",
-        "plush.ad": "ELVESZETT TÁRGY — {mother} a lánya régi plüssállatát keresi. Kéri a megtalálót, hogy juttassa vissza."
     }
 };
 for (const [lang, copies] of Object.entries(sb247Copy))
@@ -188,17 +161,6 @@ for (const [lang, copies] of Object.entries(sb247Copy))
 /* Short neutral answers when a resident has no specific news to share.
  * No hidden source is published and no invented gossip is created. */
 for (const [lang, texts] of Object.entries({
-    fr: {
-        "gossip.1":"On m'a raconté ceci :", "gossip.2":"Ce que j'ai entendu, sans savoir si c'est vrai :", "gossip.3":"Je n'étais pas là. On raconte ceci :", "gossip.4":"Les voisins parlent encore de ça :",
-        "bastion.quiet.0":"« J'entends surtout des gens compter leurs rations. Rien de nouveau à vous raconter. »",
-        "bastion.quiet.1":"« Les ateliers tournent, les gardes passent. Je n'ai pas entendu grand-chose d'autre. »",
-        "bastion.quiet.2":"« Demandez plutôt à quelqu'un du marché. Moi, je suis pris par mon travail. »",
-        "bastion.quiet.3":"« C'est difficile de savoir ce qui est vrai. Aujourd'hui je n'ai rien de précis à vous dire. »",
-        "wellbeing.0":"« J'ai connu de meilleures journées. Mais je suis encore là. »",
-        "wellbeing.1":"« Un peu fatigué. C'est tout ce que j'ai envie de dire pour l'instant. »",
-        "wellbeing.2":"« Ça dépend de l'heure. Demain sera peut-être différent. »",
-        "wellbeing.3":"« Je tiens le coup. On se reparlera peut-être. »"
-    },
     en: {
         "gossip.1":"Someone told me this:", "gossip.2":"I wasn't there myself. This is what I heard:", "gossip.3":"Whether it's true or not, here's the story going around:", "gossip.4":"The neighbours are still talking about this:",
         "bastion.quiet.0":"“Mostly I hear people counting their rations. No other news to tell you.”",
@@ -209,27 +171,5 @@ for (const [lang, texts] of Object.entries({
         "wellbeing.1":"“A little tired. That's all I want to say for now.”",
         "wellbeing.2":"“Depends on the hour. Tomorrow may be different.”",
         "wellbeing.3":"“I'm holding on. Maybe we'll speak again.”"
-    },
-    es: {
-        "gossip.1":"Alguien me contó esto:", "gossip.2":"No estuve allí. Esto es lo que dicen:", "gossip.3":"No puedo asegurar que sea cierto. He oído esto:", "gossip.4":"Los vecinos siguen hablando de esto:",
-        "bastion.quiet.0":"«Solo oigo a la gente contar sus raciones. No tengo otras noticias». ",
-        "bastion.quiet.1":"«Los talleres trabajan y los guardias hacen rondas. Poco más sé». ",
-        "bastion.quiet.2":"«Pregunte a alguien en el mercado. Yo estoy ocupado». ",
-        "bastion.quiet.3":"«Cuesta saber qué es cierto. Hoy no tengo nada concreto que contar». ",
-        "wellbeing.0":"«He tenido días mejores. Pero sigo aquí». ",
-        "wellbeing.1":"«Algo cansado. Es todo lo que quiero decir por ahora». ",
-        "wellbeing.2":"«Depende de la hora. Quizá mañana sea distinto». ",
-        "wellbeing.3":"«Voy aguantando. Quizá volvamos a hablar». "
-    },
-    hu: {
-        "gossip.1":"Valaki ezt mesélte:", "gossip.2":"Én nem voltam ott. Ezt hallottam:", "gossip.3":"Nem tudom, igaz-e. Ezt mesélik:", "gossip.4":"A szomszédok még mindig erről beszélnek:",
-        "bastion.quiet.0":"„Leginkább azt hallom, ahogy az emberek az adagjaikat számolják. Nincs más hírem.”",
-        "bastion.quiet.1":"„A műhelyek dolgoznak, az őrök járőröznek. Többet nem nagyon hallottam.”",
-        "bastion.quiet.2":"„Kérdezzen valakit a piacon. Nekem sok a munkám.”",
-        "bastion.quiet.3":"„Nehéz eldönteni, mi igaz. Ma nincs biztos hírem.”",
-        "wellbeing.0":"„Voltak jobb napjaim. De még itt vagyok.”",
-        "wellbeing.1":"„Kissé fáradt vagyok. Egyelőre ennyit mondanék.”",
-        "wellbeing.2":"„Attól függ, melyik órában kérdezi. Holnap másképp lehet.”",
-        "wellbeing.3":"„Tartom magam. Talán beszélünk még.”"
     }
 })) for (const [key,value] of Object.entries(texts)) setup.translations[lang][`story248.${key}`]=value;

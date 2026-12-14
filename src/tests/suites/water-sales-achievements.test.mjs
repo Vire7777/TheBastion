@@ -18,10 +18,10 @@ export function registerWaterSalesAchievements068Tests(h) {
         setup.Economy.inventory().push('myceliumWaterFlask');
         setup.Drugs.registerCarriedDose({quality:quality||'street',sourceNetwork:'streetDealers'});
     };
-    test('catalogue remains 23 / 5 secret with four languages documenting both successful choices',()=>{
+    test('catalogue has 69 / 7 secret with four languages documenting both successful choices',()=>{
         const A=setup.Achievements;
-        assert.equal(A.DEFINITIONS.length,23);
-        assert.equal(A.DEFINITIONS.filter(x=>x.secret).length,5);
+        assert.equal(A.DEFINITIONS.length,69);
+        assert.equal(A.DEFINITIONS.filter(x=>x.secret).length,7);
         for(const [lang,expressions] of Object.entries({fr:['Consommer','vendre'],en:['Consume','sell'],es:['Consume','vende'],hu:['Fogyassz','adj el']})){
             const sentence=A.COPY[lang].defs.myceliumWater[1];
             for(const expression of expressions)assert(sentence.includes(expression),`${lang}: ${sentence}`);

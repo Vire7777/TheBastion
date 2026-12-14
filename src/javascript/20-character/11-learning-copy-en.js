@@ -23,7 +23,7 @@ Object.assign(setup.translations.en, {
     "council.office.library.description": "Shelves built from warped sheet metal hold salvaged manuals, copied notebooks and incomplete technical works. The Council keeps the originals under lock. What can be read depends on who you are, who employs you and which doors have been opened for you.",
     "council.office.library.enter": "Reading room and copied manuals",
     "learning.library.intro.1": "The room smells of dust, old glue and damp paper. Every useful page has been repaired more than once. Margins carry warnings, corrections and names of people who are probably dead.",
-    "learning.library.intro.2": "The collection changes from one run to the next. This time the shelves hold thirty useful volumes: one book at a random level for every skill that can't be drilled at the barracks, and a second volume, at a different level, for seven of them. Copies cost tokens; your work or standing may also open restricted books to you.",
+    "learning.library.intro.2": "The collection changes from one run to the next. This time the shelves hold thirty useful volumes: one book at a random level for every skill that can't be drilled at the barracks, and a second volume, at a different level, for seven of them. Every two days one volume leaves the shelves and another arrives. Copies cost tokens; your work or standing may also open restricted books to you.",
     "learning.library.status.tokens": "Tokens",
     "learning.library.status.stock": "Books in the current collection",
     "learning.library.bookDetails": "{skill} — level {level} volume — {hours} h reading",

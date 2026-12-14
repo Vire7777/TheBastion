@@ -76,7 +76,7 @@ setup.CommunalRestaurant.promotionReady = function (type) {
     const supervisor = setup.CommunalRestaurant.supervisor(type);
     const relationReady = setup.Careers.professionalRelationMeets(supervisor, req.trust);
     const currentGrade = data.grades[Number(data.career.grade)];
-    const skillsReady = Boolean(currentGrade && currentGrade.skills.every(id => setup.CommunalRestaurant.skill(id) >= req.skills));
+    const skillsReady = Boolean(currentGrade && setup.Careers.postSkillsReady(currentGrade.skills, req.skills, id => setup.CommunalRestaurant.skill(id)));
     return data.career.shifts >= req.shifts && data.career.standing >= req.standing && relationReady && skillsReady;
 };
 

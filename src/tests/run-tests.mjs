@@ -21,6 +21,9 @@ import { registerDrugsSimulationTests } from "./suites/drugs-simulation.test.mjs
 import { registerLongStoryArcTests } from "./suites/long-story-arcs.test.mjs";
 import { registerRumourTests } from "./suites/rumours.test.mjs";
 import { registerSexWorkTests } from "./suites/sex-work.test.mjs";
+import { registerDrugPredationTests } from "./suites/drug-predation.test.mjs";
+import { registerCityCrisesTests } from "./suites/city-crises.test.mjs";
+import { registerEncyclopediaAchievementsTests } from "./suites/encyclopedia-achievements.test.mjs";
 import { registerBastionHopeTests } from "./suites/bastion-hope.test.mjs";
 
 import { registerLivingStoryTests } from "./suites/living-stories.test.mjs";
@@ -228,6 +231,7 @@ import { registerSpecialisedVoices045Tests } from "./suites/specialised-voices.t
 import { registerHumanDialogues043Tests } from "./suites/human-dialogues.test.mjs";
 import { registerLanguagePacksTests } from "./suites/language-packs.test.mjs";
 import { registerWorkshopOrdersTests, registerListTextKeysTests } from "./suites/workshop-orders.test.mjs";
+import { registerCareerViabilityTests } from "./suites/career-viability.test.mjs";
 import { registerCouncilWitnessesTests } from "./suites/council-witnesses.test.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -333,6 +337,9 @@ registerDrugsSimulationTests(harness);
 registerLongStoryArcTests(harness);
 registerRumourTests(harness);
 registerSexWorkTests(harness);
+registerDrugPredationTests(harness);
+registerCityCrisesTests(harness);
+registerEncyclopediaAchievementsTests(harness);
 registerBastionHopeTests(harness);
 registerLivingStoryTests(harness);
 registerChronicleTaskTests(harness);
@@ -539,6 +546,7 @@ registerClaudeFixes126Tests(harness);
 registerLanguagePacksTests(harness);
 registerWorkshopOrdersTests(harness);
 registerListTextKeysTests(harness);
+registerCareerViabilityTests(harness);
 registerCouncilWitnessesTests(harness);
 tests.sort((left, right) => left.order - right.order);
 

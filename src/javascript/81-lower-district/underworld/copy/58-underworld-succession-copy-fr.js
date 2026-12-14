@@ -15,6 +15,7 @@ Object.assign(setup.translations.fr, {
     "underworld081.office.routes": "Chef des courses et filatures",
     "underworld081.office.mycelium": "Chef du réseau mycélien",
     "underworld081.hierarchyTitle": "POSTES ET SUCCESSION",
+    "underworld393.share": "Votre part quotidienne, prise dans la caisse du réseau : jusqu'à {rate} jetons par jour. Hier : {last} jetons. Une caisse vide ne paie rien.",
     "underworld081.hierarchyIntro": "Votre rang : {rank}. Votre responsabilité actuelle : {post}. Les postes changent de mains au gré des alliances et des disgrâces.",
     "underworld081.seat": "{post} — {name}",
     "underworld081.spontaneous": "Le parrain vous rapporte une proposition de {sponsor} : vous laisser reprendre le poste de {post}. « Tu n'étais pas au courant ? » demande-t-il en voyant votre surprise. « Je lui ai demandé si c'était bien ce qu'il voulait. Maintenant, c'est à toi de répondre. » Rien n'est encore décidé ; vous pouvez accepter d'être proposé ou refuser.",

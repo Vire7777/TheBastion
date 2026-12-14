@@ -227,12 +227,9 @@ function validateSourcePolicies(moduleSources, errors) {
             if (/\t/.test(line)) errors.push(`Tab indentation is forbidden in JavaScript sources: ${module.path}:${index + 1}`);
             if (/[ \t]+$/.test(line)) errors.push(`Trailing whitespace is forbidden in JavaScript sources: ${module.path}:${index + 1}`);
         });
-        /* Name a system after what it does, not the version that added it.
-         * Former names live only in the alias table. */
-        if (module.path !== "10-core/99-legacy-namespace-aliases.js") {
-            const versioned = module.source.match(/\bsetup\??\.[A-Z][A-Za-z]*\d{3}[a-z]?\b/);
-            if (versioned) errors.push(`Versioned setup namespace ${versioned[0]} in ${module.path}: use a descriptive name.`);
-        }
+        /* Name a system after what it does, not the version that added it. */
+        const versioned = module.source.match(/\bsetup\??\.[A-Z][A-Za-z]*\d{3}[a-z]?\b/);
+        if (versioned) errors.push(`Versioned setup namespace ${versioned[0]} in ${module.path}: use a descriptive name.`);
         if (/-v?\d{3}[a-z]?\.js$/.test(module.path)) {
             errors.push(`Versioned JavaScript file name ${module.path}: name the file after what it does.`);
         }

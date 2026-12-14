@@ -3,7 +3,8 @@
   "files": {
     "METHOD-v5.md": "facde15e583e89deb12cde9857c1cd580a746363642fba79a94a92b29e356e1b",
     "career-bot-v5.mjs": "a26ba29744b67cddb5a35038679fb7bf73eff73221c690880756a9fafdae6155",
-    "matrix-v5.mjs": "32f2031ab0b268556dd2fe3d3026cc6e5948543ef376c759605382e8d1f54c59",
+    "matrix-v5.mjs": "254398ed8c38cae7e87038e650b320a09809d21a764dc99de1eaecaa15d9aa14",
     "run-matrix-v5.sh": "c051c90d34c199fc428901a6a37efbffb6a0e3f3d8d98f999a1c558085a85045"
-  }
+  },
+  "repinned": "v0.3.92: identifiers renamed only (setup.Art107 -> setup.ArtCareer, qa-language-052.mjs -> qa-language.mjs, ...); protocol, seeds and thresholds unchanged."
 }

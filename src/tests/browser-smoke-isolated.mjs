@@ -3996,7 +3996,7 @@ try {
             cards:document.querySelectorAll('.soupir-books-card').length};
     })()`);
     console.log('[BOOK-SMOKE] french',JSON.stringify(bookLanguage));
-    if (bookLanguage.label!=='Bibliothèque' || bookLanguage.cards!==3) throw new Error('Library hot language failed');
+    if (bookLanguage.label!=='Encyclopédie' || bookLanguage.cards!==3) throw new Error('Library hot language failed');
     const chapterLoading=await bookEval(`(() => {
         document.querySelector('.soupir-books-card button')?.click();
         return {view:setup.BookLibrary._view};

@@ -1,0 +1,45 @@
+"use strict";
+
+/* Spanish texts for 23-drug-reckoning.js (loaded with the es language pack). */
+setup.translations = setup.translations || {};
+setup.translations.es = setup.translations.es || {};
+Object.assign(setup.translations.es, {
+  "drugs.reckoning.resultTitle": "Lo que costó",
+  "drugs.reckoning.relative.title": "Alguien vino a por ti",
+  "drugs.reckoning.relative.lead.collapse": "{name} te corta el paso. «{client} se desplomó anoche. Los labios azules, temblando en el suelo. Encontraron tu frasco en su mano. ¿Sabes siquiera lo que vendes?»",
+  "drugs.reckoning.relative.lead.ruined": "{name} te espera con los brazos cruzados. «{client} ya no tiene nada. Ni monedas, ni amigos, casi ni cara. Todo el mundo sabe a quién le compra los frascos. Dime por qué no debería ir a la guardia.»",
+  "drugs.reckoning.relative.apologize": "Disculparte y darle {cost} fichas para sus cuidados",
+  "drugs.reckoning.relative.promise": "Prometer no volver a venderle a {client}",
+  "drugs.reckoning.relative.deny": "Negarlo todo",
+  "drugs.reckoning.relative.threaten": "Hacerle entender que más le vale callarse",
+  "drugs.reckoning.relative.fight": "Callarle a puñetazos",
+  "drugs.reckoning.relative.apologized": "{name} coge las monedas sin darte las gracias. «Esto no le devolverá a {client} lo que le quitaste.» Pero se va, y la guardia no se entera de nada. Por ahora.",
+  "drugs.reckoning.relative.promised": "{name} te lo hace repetir dos veces. «{days} días. Si te veo cerca de {client}, voy directo a la guardia.» No bromea.",
+  "drugs.reckoning.relative.denied": "Pones cara de sorpresa, un poco ofendido. {name} duda y luego se va, ya sin estar seguro de nada. Esa duda era todo lo que necesitabas.",
+  "drugs.reckoning.relative.deniedFailed": "{name} no se cree ni una palabra. Esa misma noche la guardia llama a tu puerta, registra tus cosas y se va con una multa y un nombre en una lista.",
+  "drugs.reckoning.relative.threatened": "No levantas la voz. No hace falta. {name} palidece y se marcha. No volverá, pero no lo olvidará.",
+  "drugs.reckoning.relative.threatFailed": "{name} tiene más miedo de perder a {client} que de ti. Va a la guardia ese mismo día. El registro es minucioso, y la multa no es pequeña.",
+  "drugs.reckoning.blackmail.title": "Alguien lo sabe",
+  "drugs.reckoning.blackmail.lead": "{name} habla bajo, casi con amabilidad. «Sé lo que le haces a la gente. Lo que les quitas. {demand} fichas y lo olvido. Si no, la guardia lo sabrá todo.»",
+  "drugs.reckoning.blackmail.leadAgain": "{name} ha vuelto, como sabías que volvería. «Los precios han subido. {demand} fichas. Puedes permitírtelo, ¿no? Siempre puedes.»",
+  "drugs.reckoning.blackmail.pay": "Pagar {demand} fichas",
+  "drugs.reckoning.blackmail.refuse": "Negarte y apostar a que es un farol",
+  "drugs.reckoning.blackmail.threaten": "Amenazarle tú también",
+  "drugs.reckoning.blackmail.fight": "Zanjarlo aquí y ahora",
+  "drugs.reckoning.blackmail.paid": "{name} cuenta las monedas delante de ti, sin prisa. «Hasta la próxima.» Los dos sabéis que habrá una próxima vez.",
+  "drugs.reckoning.blackmail.refusedDenounced": "No era un farol. La guardia llega a la mañana siguiente, pone tu casa patas arriba y se va con tus frascos y una multa.",
+  "drugs.reckoning.blackmail.refusedBluff": "{name} te sostiene la mirada y luego es el primero en apartarla. No pasa nada. Todavía no.",
+  "drugs.reckoning.blackmail.threatened": "Le recuerdas a {name} todo lo que tiene que perder. Traga saliva, asiente, y nunca más vuelves a verle a solas.",
+  "drugs.reckoning.blackmail.threatFailed": "{name} sonríe. «Respuesta equivocada.» La guardia llega esa misma noche. El registro es minucioso, y la multa no es pequeña.",
+  "drugs.reckoning.fight.won": "{name} acaba en el suelo. Le dejas allí. La gente lo ha visto y la historia correrá, pero hoy nadie hablará con la guardia.",
+  "drugs.reckoning.fight.lost": "{name} pega más fuerte de lo que pensabas. Acabas en el suelo y luego va directo a la guardia. Después viene el registro.",
+  "drugs.reckoning.scam.note": "¿Vendido como {claimed} por {dealer}? A la luz se ve turbio, cortado con algo. Te han engañado.",
+  "drugs.reckoning.scam.category": "El frasco falso",
+  "drugs.reckoning.scam.complain": "Quejarte del frasco falso",
+  "drugs.reckoning.scam.threaten": "Exigir que te devuelvan el dinero, con amenazas",
+  "drugs.reckoning.scam.nothing": "{name} no te ha vendido nada que puedas demostrar que era falso.",
+  "drugs.reckoning.scam.refund": "{name} suspira, mira el frasco y te devuelve {refund} fichas. «Mal lote. Pasa.» No pasó porque sí.",
+  "drugs.reckoning.scam.threatRefund": "{name} te devuelve {refund} fichas sin discutir. Recordará cómo se las pediste.",
+  "drugs.reckoning.scam.laughed": "{name} se te ríe en la cara. «Te lo bebiste, ¿no? Entonces era lo bastante bueno.» La próxima vez te hará pagar esta escena.",
+  "drugs.reckoning.scam.shrug": "{name} se encoge de hombros. «Es lo que tenía. Lo tomas o lo dejas.» Nada de devolución."
+});

@@ -161,6 +161,7 @@ setup.MyceliumWorks.workShift = function (type, confirmed) {
     if (!grade) return false;
     if (setup.Careers.blockRepeatedWork(career, setup.MyceliumWorks.setResult, setup.MyceliumWorks.refresh)) return false;
     const closedContext = type === "press" ? "mycelium:press" : "mycelium:cutter";
+    if (setup.CityCrises && setup.CityCrises.blockWork(closedContext, setup.MyceliumWorks.setResult, setup.MyceliumWorks.refresh)) return false;
     if (setup.Sabotage.closed(closedContext)) {
         setup.MyceliumWorks.setResult(type === "press" ? "sabotage.blocked.myceliumPress" : "sabotage.blocked.myceliumCutter", {}, "bad");
         setup.MyceliumWorks.refresh();

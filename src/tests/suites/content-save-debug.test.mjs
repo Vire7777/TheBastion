@@ -339,9 +339,10 @@ export function registerContentSaveDebugTests(h) {
         assert(worldUi.includes('version.insertAdjacentElement("afterend", bastionName)'), "Bastion name must follow the game version");
     });
 
-    testAt(34, "global difficulty defaults to hard and consistently orders player-facing outcomes", () => {
-        assert.equal(runtime.settingValues.get("soupirDifficulty"), "hard");
-        assert.equal(context.settings.soupirDifficulty, "hard");
+    testAt(34, "global difficulty defaults to medium and consistently orders player-facing outcomes", () => {
+        // v0.3.93: Medium is the default; careers are balanced on it.
+        assert.equal(runtime.settingValues.get("soupirDifficulty"), "medium");
+        assert.equal(context.settings.soupirDifficulty, "medium");
 
         const evaluate = id => {
             context.settings.soupirDifficulty = id;
@@ -889,4 +890,28 @@ export function registerContentSaveDebugTests(h) {
         assert.deepEqual(quotedIdentifierKeys, []);
     });
 
+
+    testAt(37.3, "text size preference scales the whole interface and is localized", () => {
+        assert.equal(runtime.settingValues.get("soupirTextSize"), "normal");
+        const saved = context.settings.soupirTextSize, root = context.document.documentElement;
+        if (!root.style) root.style = {};
+        try {
+            for (const [id, percent] of [["normal", 100], ["large", 112], ["larger", 125]]) {
+                context.settings.soupirTextSize = id;
+                setup.TextSize.apply();
+                assert.equal(root.style.fontSize, percent + "%");
+            }
+            context.settings.soupirTextSize = "unknown";
+            assert.equal(setup.TextSize.currentId(), "normal");
+            for (const lang of ["en", "fr", "es", "hu"]) {
+                const copy = setup.TextSize.COPY[lang];
+                assert(copy.label && copy.description && setup.TextSize.IDS.every(id => copy[id]), lang);
+            }
+            const base = fs.readFileSync(path.join(STYLES, "00-core", "10-base.css"), "utf8");
+            assert(!/font-size:\s*16px/.test(base), "the body text must follow the root size");
+        } finally {
+            context.settings.soupirTextSize = saved;
+            setup.TextSize.apply();
+        }
+    });
 }

@@ -170,7 +170,7 @@ export function narrativeBot(setup, State, context, {policy='curious',seed='unsp
       if (typeof onConversation === 'function') onConversation({
         personId: person.id, day: setup.WorldState.currentDay(),
         locationId: location, minuteOfDay: seenAtMinute,
-        knownStory: Boolean(setup.ResidentStories060?.knownByPlayer?.(person)),
+        knownStory: Boolean(setup.ResidentStories?.knownByPlayer?.(person)),
         newStoryIds: stats.deliveredStoryRecords.slice(beforeDelivered).map(rec=>rec.threadId)
       });
       return true;
@@ -199,8 +199,8 @@ export function narrativeBot(setup, State, context, {policy='curious',seed='unsp
       // An openly curious player may seek another meeting with someone whose
       // story they already know; never rank by hidden NPC histories.
       if(policy==='followup-curious'){
-        const ak=an>0 && Number(setup.ResidentStories060?.knownByPlayer(a));
-        const bk=bn>0 && Number(setup.ResidentStories060?.knownByPlayer(b));
+        const ak=an>0 && Number(setup.ResidentStories?.knownByPlayer(a));
+        const bk=bn>0 && Number(setup.ResidentStories?.knownByPlayer(b));
         if(ak!==bk)return bk-ak;
       }
       return (an-bn) + (bf-af)/70 || a.id.localeCompare(b.id);

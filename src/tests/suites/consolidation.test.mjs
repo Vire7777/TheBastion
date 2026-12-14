@@ -180,7 +180,16 @@ export function registerConsolidation087Tests(h) {
             'Housing.renderMaterialShop':['district.upper-district.gaming-supplies'],
             'UpperDistrict.canStartGamingRound':['district.upper-district.gaming-society'],
             'Warehouses.renderPanel':['district.lower-district.underworld-fence','district.lower-district.underworld-succession'],
-            'NPC.conversationAvailability':['district.lower-district.underworld-business-street']
+            'NPC.conversationAvailability':['district.lower-district.underworld-business-street'],
+            'Clandestine.price':['drugs.predation'],
+            'Clandestine.giveDoseToNPC':['drugs.predation'],
+            'Clandestine.completePlayerSale':['drugs.predation'],
+            'Clandestine.purchaseDose':['drugs.reckoning'],
+            'Sabotage.aggregateMultiplier':['crises.system'],
+            'Sabotage.aggregateModifier':['crises.system'],
+            'Sabotage.closed':['crises.system'],
+            'Sabotage.expeditionPenalty':['crises.system'],
+            'Sabotage.appendDistrictWarnings':['crises.system']
         };
         const ids=new Set(manifest.modules.map(module=>module.id));
         for(const [name,layers] of Object.entries(expected)){

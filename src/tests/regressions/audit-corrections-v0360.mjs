@@ -15,11 +15,11 @@ function test(name,fn){fn();console.log('PASS '+name);}
 // triggered by the real clock/debt system, not a mock of GameTime.advance.
 test('salvage interrupted before reward or training',()=>{
     init({locationId:8,location:'workshops'});State.passage='BastionWorkshopsForge';
-    assert(S.Art123.canScavenge('forge'));const oldRandom=S.Utils.randomInt;const t=expire();
-    const before=clone(S.Economy.inventory()), oldAttempts=S.Art123.resetDaily().attempts;
-    try{S.Utils.randomInt=(min)=>min;assert.equal(S.Art123.scavenge('forge'),null);}
+    assert(S.ArtSites.canScavenge('forge'));const oldRandom=S.Utils.randomInt;const t=expire();
+    const before=clone(S.Economy.inventory()), oldAttempts=S.ArtSites.resetDaily().attempts;
+    try{S.Utils.randomInt=(min)=>min;assert.equal(S.ArtSites.scavenge('forge'),null);}
     finally{S.Utils.randomInt=oldRandom;}
-    assertTerminal(t);assert.deepEqual(clone(S.Economy.inventory()),before);assert.equal(S.Art123.state().attempts,oldAttempts);
+    assertTerminal(t);assert.deepEqual(clone(S.Economy.inventory()),before);assert.equal(S.ArtSites.state().attempts,oldAttempts);
 });
 test('water handover interrupted without losing supplies or changing levy',()=>{
     init();S.Economy.setSupply('waterFlasks',3);const t=expire();const before=clone(S.ExpeditionYard.ensure().levy);
@@ -58,7 +58,7 @@ test('terminal state at end of training prevents experience gain',()=>{
     const old=S.Learning.grantSkillSet;let grants=0;try{S.Learning.grantSkillSet=(...args)=>{grants++;return old(...args);};assert.equal(S.Learning.train('strength'),false);}finally{S.Learning.grantSkillSet=old;}
     assert.equal(S.GameTime.terminalState(),'expelled');assert.equal(S.WorldState.absoluteMinute(),t+90);assert.equal(grants,0);
 });
-init();const P=S.ExpeditionTest349;P.render=()=>{};const realSkill=P.skill;P.skill=()=>0;
+init();const P=S.ExpeditionLab;P.render=()=>{};const realSkill=P.skill;P.skill=()=>0;
 let serial=0;P.newSeed=()=>((++serial)*2654435761)>>>0;
 const campaign=JSON.stringify(State.variables);
 // Reproduce both old failures using the real lab resolution and completion paths.

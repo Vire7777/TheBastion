@@ -1098,7 +1098,7 @@ try {
     const routineInfo = routineCaseCheck.result?.value || {};
     if (!routineInfo.areaChooser || !routineInfo.selectedRoute || !routineInfo.methodRecorded || !routineInfo.noDuplicate
         || !routineInfo.suspectUnlocked || !routineInfo.secondArea || !routineInfo.suspectChoice
-        || !routineInfo.reasonStep || !routineInfo.reportFiled || routineInfo.pay !== 30) {
+        || !routineInfo.reasonStep || !routineInfo.reportFiled || routineInfo.pay !== 35) { // 30 for the report + the 5-token daily allowance (v0.3.93)
         throw new Error(`Real-browser grade-one investigation flow failed: ${JSON.stringify(routineInfo)}`);
     }
 

@@ -558,8 +558,8 @@ setup.CentralSquare.declinePromotion = function (careerType) {
 
 setup.CentralSquare.courierPromotionRequirements = function (nextGrade) {
     const requirements = {
-        1: { routes: 5, standing: 15, trust: 8, skills: { endurance: 1, agility: 1, navigation: 1 } },
-        2: { routes: 14, standing: 35, trust: 24, skills: { commerce: 2, navigation: 2, agility: 2 } }
+        1: { routes: 5, standing: 15, trust: 4, skills: { endurance: 1, agility: 1, navigation: 1 } },
+        2: { routes: 14, standing: 35, trust: 18, skills: { commerce: 2, navigation: 2, agility: 2 } }
     };
     return requirements[nextGrade] || null;
 };
@@ -588,7 +588,9 @@ setup.CentralSquare.workCourierRoute = function (confirmed) {
         ? setup.InteractionResolution.resolve(supervisor, {
             action: "courierRoute",
             context: "work",
-            difficulty: 9 + (career.grade * 4),
+            /* Balance v0.3.93: 9 + 4/grade made a first route harder than any
+             * entry post of the other trades. */
+            difficulty: 6 + (career.grade * 4),
             skills: grade.skills,
             professionalStanding: career.standing,
             randomRange: 5,
@@ -667,7 +669,7 @@ setup.CentralSquare.workCourierRoute = function (confirmed) {
         ? setup.Survival.maybeWorkInjury({
             ...(grade.hazard || {}),
             outcome: resolution.outcome,
-            difficulty: 9 + (career.grade * 4),
+            difficulty: 6 + (career.grade * 4),
             skills: grade.skills,
             source: "courierCareer"
         })

@@ -22,16 +22,16 @@ setup.Workshops.FORGE_GRADES = [
     { id: "forgeHelper", salary: 6, ration: 1, duration: 300, skills: ["strength", "metalworking", "fireHandling"], activity: { intensity: "heavy", heat: "hot" }, hazard: { baseRisk: 7, injuryTypes: ["crush", "bruise", "laceration"] } },
     { id: "forgeTender", salary: 8, ration: 1, duration: 330, skills: ["mechanics", "fireHandling", "metalworking"], activity: { intensity: "heavy", heat: "extreme" }, hazard: { baseRisk: 10, injuryTypes: ["fuelBurn", "crush", "laceration"], usesTools: true } },
     { id: "blacksmith", salary: 12, ration: 1, duration: 360, skills: ["metalworking", "strength", "fireHandling"], activity: { intensity: "heavy", heat: "extreme" }, hazard: { baseRisk: 11, injuryTypes: ["fuelBurn", "crush", "cut"], usesTools: true } },
-    { id: "masterSmith", salary: 16, ration: 1, duration: 390, skills: ["metalworking", "fireHandling", "learning", "commerce"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 7, injuryTypes: ["fuelBurn", "cut", "bruise"], usesTools: true } },
-    { id: "forgeForeman", salary: 21, ration: 1, duration: 420, skills: ["metalworking", "fireHandling", "intimidation"], activity: { intensity: "light", heat: "hot" }, hazard: { baseRisk: 3, injuryTypes: ["fuelBurn", "bruise"] } }
+    { id: "masterSmith", salary: 14, ration: 1, duration: 390, skills: ["metalworking", "fireHandling", "learning", "commerce"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 7, injuryTypes: ["fuelBurn", "cut", "bruise"], usesTools: true } },
+    { id: "forgeForeman", salary: 18, ration: 1, duration: 420, skills: ["metalworking", "fireHandling", "intimidation"], activity: { intensity: "light", heat: "hot" }, hazard: { baseRisk: 3, injuryTypes: ["fuelBurn", "bruise"] } }
 ];
 
 setup.Workshops.REPAIR_GRADES = [
-    { id: "salvageApprentice", salary: 6, ration: 1, duration: 300, skills: ["scavenging", "commerce"], activity: { intensity: "light", heat: "warm" }, hazard: { baseRisk: 5, injuryTypes: ["cut", "bruise", "laceration"], usesTools: true } },
-    { id: "repairAssistant", salary: 8, ration: 1, duration: 330, skills: ["mechanics", "metalworking", "agility"], activity: { intensity: "moderate", heat: "warm" }, hazard: { baseRisk: 7, injuryTypes: ["cut", "crush", "laceration"], usesTools: true } },
-    { id: "mechanic", salary: 11, ration: 1, duration: 360, skills: ["mechanics", "metalworking", "learning"], activity: { intensity: "moderate", heat: "warm" }, hazard: { baseRisk: 9, injuryTypes: ["crush", "cut", "fuelBurn"], usesTools: true } },
-    { id: "masterMechanic", salary: 15, ration: 1, duration: 390, skills: ["mechanics", "learning", "commerce"], activity: { intensity: "moderate", heat: "warm" }, hazard: { baseRisk: 7, injuryTypes: ["crush", "cut", "fuelBurn"], usesTools: true } },
-    { id: "repairForeman", salary: 19, ration: 1, duration: 420, skills: ["learning", "oratory", "metalworking"], activity: { intensity: "light", heat: "warm" }, hazard: { baseRisk: 3, injuryTypes: ["crush", "cut", "bruise"], usesTools: true } }
+    { id: "salvageApprentice", salary: 5, ration: 1, duration: 300, skills: ["scavenging", "commerce"], activity: { intensity: "light", heat: "warm" }, hazard: { baseRisk: 5, injuryTypes: ["cut", "bruise", "laceration"], usesTools: true } },
+    { id: "repairAssistant", salary: 7, ration: 1, duration: 330, skills: ["mechanics", "metalworking", "agility"], activity: { intensity: "moderate", heat: "warm" }, hazard: { baseRisk: 7, injuryTypes: ["cut", "crush", "laceration"], usesTools: true } },
+    { id: "mechanic", salary: 9, ration: 1, duration: 360, skills: ["mechanics", "metalworking", "learning"], activity: { intensity: "moderate", heat: "warm" }, hazard: { baseRisk: 9, injuryTypes: ["crush", "cut", "fuelBurn"], usesTools: true } },
+    { id: "masterMechanic", salary: 12, ration: 1, duration: 390, skills: ["mechanics", "learning", "commerce"], activity: { intensity: "moderate", heat: "warm" }, hazard: { baseRisk: 7, injuryTypes: ["crush", "cut", "fuelBurn"], usesTools: true } },
+    { id: "repairForeman", salary: 16, ration: 1, duration: 420, skills: ["learning", "oratory", "metalworking"], activity: { intensity: "light", heat: "warm" }, hazard: { baseRisk: 3, injuryTypes: ["crush", "cut", "bruise"], usesTools: true } }
 ];
 
 setup.Workshops.SMALL_JOBS = {

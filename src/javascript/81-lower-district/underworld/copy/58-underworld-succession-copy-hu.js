@@ -15,6 +15,7 @@ Object.assign(setup.translations.hu, {
     "underworld081.office.routes": "Futárok és keresések vezetője",
     "underworld081.office.mycelium": "Micéliumhálózat vezetője",
     "underworld081.hierarchyTitle": "POSZTOK ÉS UTÓDLÁS",
+    "underworld393.share": "Napi részesedésed a hálózat pénztárából: legfeljebb napi {rate} zseton. Tegnap: {last} zseton. Az üres pénztár nem fizet semmit.",
     "underworld081.hierarchyIntro": "Rangod: {rank}. Jelenlegi posztod: {post}. A tisztségeket valódi személyek töltik be.",
     "underworld081.seat": "{post} — {name}",
     "underworld081.spontaneous": "A keresztapa elmondja {sponsor} javaslatát: te vehetnéd át a {post} tisztségét. «Nem tudtál róla?» kérdezi a meglepetésed láttán. «Megkérdeztem, tényleg ezt akarja-e. Most rajtad a sor.» Semmi sem dőlt el; elfogadhatod vagy visszautasíthatod a jelölést.",

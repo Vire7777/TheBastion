@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {createBundle,loadAndValidateManifest} from '../../build/javascript-tools.mjs';
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
 const {setup:S,State,context}=createRuntime(createBundle(loadAndValidateManifest()));
-const P=S.ExpeditionTest349,W=P.world351,N=P.narrative362,Y=S.ExpeditionYard;
+const P=S.ExpeditionLab,W=P.world351,N=P.narrative362,Y=S.ExpeditionYard;
 State.variables=baseVariables(S,{day:4,hour:11,locationId:2,money:45,bastionStatus:'resident'});
 P.render=()=>{};
 const clone=x=>JSON.parse(JSON.stringify(x));

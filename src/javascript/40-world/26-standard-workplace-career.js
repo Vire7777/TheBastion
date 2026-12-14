@@ -14,12 +14,29 @@ setup.Careers.formatHours = function (minutes) {
     return remainder ? `${hours} h ${remainder} min` : `${hours} h`;
 };
 
+/* Skill check for the standard trades, which ask a level in every skill of
+ * the current post. Balance v0.3.93: one of those skills may still be one
+ * level short - the last post brings a new skill that work alone could not
+ * raise in time, and the other skills already prove the worker. */
+setup.Careers.postSkillsReady = function (skills, level, skillValue) {
+    const ids = Array.isArray(skills) ? skills : [];
+    const need = Number(level) || 0;
+    const values = ids.map(id => Number(skillValue(id)) || 0);
+    return values.every(value => value >= need - 1) && values.filter(value => value < need).length <= 1;
+};
+
 setup.Careers.standardPromotionRequirements = function (nextGrade) {
     return [null,
-        { shifts: 4, standing: 6, trust: 0, skills: 1 },
+        /* First promotion: the supervisor must not be hostile, but need not
+           like the newcomer. A cold first impression otherwise blocked the
+           entry grade for good, whatever the work (benchmarks v0.3.93). */
+        { shifts: 4, standing: 6, trust: -10, skills: 1 },
         { shifts: 10, standing: 16, trust: 5, skills: 2 },
-        { shifts: 18, standing: 30, trust: 12, skills: 3 },
-        { shifts: 30, standing: 48, trust: 20, skills: 4 }
+        /* Balance v0.3.93: skills 3 and 4 in every skill of the post took
+           far longer than the 50 days a steady worker needs to reach the top
+           of a trade. Level 2, then 3, keeps study necessary. */
+        { shifts: 18, standing: 30, trust: 12, skills: 2 },
+        { shifts: 30, standing: 48, trust: 20, skills: 3 }
     ][nextGrade] || null;
 };
 

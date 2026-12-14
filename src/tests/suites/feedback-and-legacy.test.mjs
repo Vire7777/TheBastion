@@ -32,7 +32,7 @@ export function registerFeedbackAndLegacy316Tests(h) {
         }
     });
     testAt(490318, 'v316: atelier interrogation label matches 30-minute action in Hungarian', () => {
-        const text=read('45-central-square/74-art-studio-incidents-copy.js');
+        const text=read('45-central-square/74-art-studio-incidents-copy-hu.js');
         assert(!text.includes('(20 perc)'));
         assert(text.includes('Magyarázatot kérni a művésztől (30 perc)'));
         assert(text.includes('Kérdezni őt: {name} (30 perc)'));

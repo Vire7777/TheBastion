@@ -708,12 +708,12 @@ export function registerCareersRecruitmentTests(h) {
     // v0.3.88: the care salary and promotion gift contract is isolated from pharmacy.
     testAt(100.1, "v388 infirmary care salary scale without guaranteed provisions at every grade, pharmacy and forge unchanged", () => {
         const I = setup.InfirmaryDistrict;
-        assert.equal(Array.from(I.CARE_GRADES, g => g.salary).join(","), "8,11,14,17,22");
+        assert.equal(Array.from(I.CARE_GRADES, g => g.salary).join(","), "7,10,12,15,19");
         assert(I.CARE_GRADES.every(g => g.ration === 0 && g.water === 0));
-        assert.equal(Array.from(I.PHARMACY_GRADES, g => g.salary).join(","), "5,7,9,12,16");
+        assert.equal(Array.from(I.PHARMACY_GRADES, g => g.salary).join(","), "6,7,9,12,15");
         assert(I.PHARMACY_GRADES.every(g => g.ration === 1 && !g.water));
-        assert.equal(Array.from(setup.Workshops.FORGE_GRADES, g => g.salary).join(","), "6,8,12,16,21");
-        assert.equal(Array.from(setup.CommunalRestaurant.KITCHEN_GRADES, g => g.salary).join(","), "5,7,9,12,16");
+        assert.equal(Array.from(setup.Workshops.FORGE_GRADES, g => g.salary).join(","), "6,8,12,14,18");
+        assert.equal(Array.from(setup.CommunalRestaurant.KITCHEN_GRADES, g => g.salary).join(","), "6,8,11,14,18");
     });
 
     const v388Ready = (type, grade) => {
@@ -746,7 +746,7 @@ export function registerCareersRecruitmentTests(h) {
         } finally { originals.forEach(([obj, key, original]) => { obj[key] = original; }); }
     };
     for (let grade = 0; grade < 5; grade++) testAt(100.2 + grade / 100, `v388 infirmary care grade ${grade + 1} pays cash without guaranteed provisions on every completed outcome`, () => {
-        const pay = [8, 11, 14, 17, 22][grade];
+        const pay = [7, 10, 12, 15, 19][grade];
         for (const [outcome, modifier] of [["exceptional", 2], ["success", 0], ["partial", 0], ["failure", -2], ["disaster", -3]]) {
             const { I, career } = v388Ready("care", grade);
             v388ControlledShift(outcome, false, () => {
@@ -767,7 +767,7 @@ export function registerCareersRecruitmentTests(h) {
         let { I, career } = v388Ready("pharmacy", 0);
         v388ControlledShift("success", false, () => {
             assert.equal(I.workShift("pharmacy", true), true);
-            assert.equal(setup.Economy.tokens(), 105);
+            assert.equal(setup.Economy.tokens(), 106);
             assert.equal(setup.Economy.supply("foodRations"), 1);
             assert.equal(setup.Economy.supply("waterFlasks"), 0);
         });
@@ -775,7 +775,7 @@ export function registerCareersRecruitmentTests(h) {
         v388ControlledShift("success", true, () => {
             assert.equal(I.workShift("care", true), false);
             assert.equal(career.shifts, 0);
-            assert.equal(setup.Economy.tokens(), 104);
+            assert.equal(setup.Economy.tokens(), 103);
             assert.equal(setup.Economy.supply("foodRations"), 0);
             assert.equal(setup.Economy.supply("waterFlasks"), 0);
             assert.equal(setup.Careers.canWorkToday(career), false);
@@ -788,7 +788,7 @@ export function registerCareersRecruitmentTests(h) {
             for (const [lang, language] of Object.entries(setup.languageDefinitions)) {
                 context.settings.soupirLanguage = lang;
                 const key = "infirmary.district.work.payValue";
-                const expected = setup.t(key, { pay: 22 });
+                const expected = setup.t(key, { pay: 19 });
                 assert(setup.translations[language.code][key]);
                 const panel = context.document.createElement("div");
                 I.renderWorkCareer(panel, "care");

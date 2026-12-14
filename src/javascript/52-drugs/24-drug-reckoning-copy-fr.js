@@ -1,0 +1,45 @@
+"use strict";
+
+/* French texts for 23-drug-reckoning.js (loaded with the fr language pack). */
+setup.translations = setup.translations || {};
+setup.translations.fr = setup.translations.fr || {};
+Object.assign(setup.translations.fr, {
+  "drugs.reckoning.resultTitle": "Ce que ça a coûté",
+  "drugs.reckoning.relative.title": "Quelqu’un est venu pour vous",
+  "drugs.reckoning.relative.lead.collapse": "{name} vous barre le passage. « {client} s’est effondré cette nuit. Les lèvres bleues, à trembler par terre. On a trouvé ta fiole dans sa main. Tu sais seulement ce que tu vends ? »",
+  "drugs.reckoning.relative.lead.ruined": "{name} vous attend, les bras croisés. « {client} n’a plus rien. Plus de pièces, plus d’amis, presque plus de visage. Tout le monde sait à qui il achète ses fioles. Dis-moi pourquoi je n’irais pas voir la garde. »",
+  "drugs.reckoning.relative.apologize": "S’excuser et donner {cost} jetons pour ses soins",
+  "drugs.reckoning.relative.promise": "Promettre de ne plus jamais vendre à {client}",
+  "drugs.reckoning.relative.deny": "Tout nier",
+  "drugs.reckoning.relative.threaten": "Lui faire comprendre qu’il vaut mieux se taire",
+  "drugs.reckoning.relative.fight": "Le faire taire avec les poings",
+  "drugs.reckoning.relative.apologized": "{name} prend les pièces sans vous remercier. « Ça ne rendra pas à {client} ce que tu lui as pris. » Mais il repart, et la garde n’entend parler de rien. Pour l’instant.",
+  "drugs.reckoning.relative.promised": "{name} vous le fait répéter deux fois. « {days} jours. Si je te vois près de {client}, je vais droit à la garde. » Il ne plaisante pas.",
+  "drugs.reckoning.relative.denied": "Vous avez l’air surpris, un peu vexé. {name} hésite, puis repart, plus sûr de rien. Ce doute vous suffisait.",
+  "drugs.reckoning.relative.deniedFailed": "{name} ne croit pas un mot. Le soir même, la garde frappe à votre porte, fouille vos affaires et repart avec une amende et un nom sur une liste.",
+  "drugs.reckoning.relative.threatened": "Vous n’élevez pas la voix. Pas besoin. {name} pâlit et s’en va. Il ne reviendra pas, mais il n’oubliera pas.",
+  "drugs.reckoning.relative.threatFailed": "{name} a plus peur de perdre {client} que de vous. Il va voir la garde le jour même. La fouille est minutieuse, et l’amende n’est pas petite.",
+  "drugs.reckoning.blackmail.title": "Quelqu’un sait",
+  "drugs.reckoning.blackmail.lead": "{name} parle bas, presque gentiment. « Je sais ce que tu fais aux gens. Ce que tu leur prends. {demand} jetons, et j’oublie. Sinon, la garde saura tout. »",
+  "drugs.reckoning.blackmail.leadAgain": "{name} est revenu, comme vous saviez qu’il reviendrait. « Les prix ont monté. {demand} jetons. Tu peux te le permettre, non ? Tu peux toujours. »",
+  "drugs.reckoning.blackmail.pay": "Payer {demand} jetons",
+  "drugs.reckoning.blackmail.refuse": "Refuser et parier qu’il bluffe",
+  "drugs.reckoning.blackmail.threaten": "Le menacer à votre tour",
+  "drugs.reckoning.blackmail.fight": "Régler ça ici et maintenant",
+  "drugs.reckoning.blackmail.paid": "{name} compte les pièces devant vous, sans se presser. « À la prochaine. » Vous savez tous les deux qu’il y aura une prochaine fois.",
+  "drugs.reckoning.blackmail.refusedDenounced": "Ce n’était pas du bluff. La garde vient le lendemain matin, retourne votre logement et repart avec vos fioles et une amende.",
+  "drugs.reckoning.blackmail.refusedBluff": "{name} soutient votre regard, puis détourne les yeux le premier. Il ne se passe rien. Pas encore.",
+  "drugs.reckoning.blackmail.threatened": "Vous rappelez à {name} tout ce qu’il a à perdre. Il déglutit, hoche la tête, et vous ne le croisez plus jamais seul.",
+  "drugs.reckoning.blackmail.threatFailed": "{name} sourit. « Mauvaise réponse. » La garde vient le soir même. La fouille est minutieuse, et l’amende n’est pas petite.",
+  "drugs.reckoning.fight.won": "{name} finit à terre. Vous l’y laissez. Des gens ont vu, et l’histoire va circuler, mais personne ne parlera à la garde aujourd’hui.",
+  "drugs.reckoning.fight.lost": "{name} frappe plus fort que vous ne pensiez. Vous finissez à terre, puis il va droit à la garde. La fouille suit.",
+  "drugs.reckoning.scam.note": "Vendue comme {claimed} par {dealer} ? À la lumière, elle est trouble, coupée avec quelque chose. On vous a eu.",
+  "drugs.reckoning.scam.category": "La fausse fiole",
+  "drugs.reckoning.scam.complain": "Se plaindre de la fausse fiole",
+  "drugs.reckoning.scam.threaten": "Exiger d’être remboursé, avec des menaces",
+  "drugs.reckoning.scam.nothing": "{name} ne vous a rien vendu dont vous puissiez prouver que c’était faux.",
+  "drugs.reckoning.scam.refund": "{name} soupire, regarde la fiole et vous rend {refund} jetons. « Mauvais lot. Ça arrive. » Ce n’est pas arrivé tout seul.",
+  "drugs.reckoning.scam.threatRefund": "{name} vous rend {refund} jetons sans discuter. Il se souviendra de la manière dont vous les avez demandés.",
+  "drugs.reckoning.scam.laughed": "{name} vous rit au nez. « Tu l’as bue, non ? Alors elle était assez bonne. » Il vous fera payer cette scène la prochaine fois.",
+  "drugs.reckoning.scam.shrug": "{name} hausse les épaules. « C’est ce que j’avais. C’est à prendre ou à laisser. » Pas de remboursement."
+});

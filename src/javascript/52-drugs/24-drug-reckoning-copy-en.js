@@ -1,0 +1,45 @@
+"use strict";
+
+/* English texts for 23-drug-reckoning.js. */
+setup.translations = setup.translations || {};
+setup.translations.en = setup.translations.en || {};
+Object.assign(setup.translations.en, {
+  "drugs.reckoning.resultTitle": "What it cost",
+  "drugs.reckoning.relative.title": "Someone came for you",
+  "drugs.reckoning.relative.lead.collapse": "{name} blocks your way. \"{client} collapsed last night. Lips blue, shaking on the floor. They found your flask in their hand. Do you even know what you are selling?\"",
+  "drugs.reckoning.relative.lead.ruined": "{name} is waiting for you, arms crossed. \"{client} has nothing left. No coins, no friends, barely a face. Everyone knows whose flasks they drink. Tell me why I shouldn't go to the guard.\"",
+  "drugs.reckoning.relative.apologize": "Apologise and give {cost} tokens for their care",
+  "drugs.reckoning.relative.promise": "Promise never to sell to {client} again",
+  "drugs.reckoning.relative.deny": "Deny everything",
+  "drugs.reckoning.relative.threaten": "Make them understand they should keep quiet",
+  "drugs.reckoning.relative.fight": "Shut them up with your fists",
+  "drugs.reckoning.relative.apologized": "{name} takes the coins without thanking you. \"It won't give {client} back what you took.\" But they leave, and the guard hears nothing. For now.",
+  "drugs.reckoning.relative.promised": "{name} makes you repeat it twice. \"{days} days. If I see you near {client}, I go straight to the guard.\" They mean it.",
+  "drugs.reckoning.relative.denied": "You look surprised, a little offended. {name} hesitates, then leaves, no longer sure of anything. That doubt is all you needed.",
+  "drugs.reckoning.relative.deniedFailed": "{name} does not believe a word. That evening, the guard knocks at your door, searches your things and leaves with a fine and a name on a list.",
+  "drugs.reckoning.relative.threatened": "You do not raise your voice. You do not need to. {name} goes pale and leaves. They will not come back, but they will not forget.",
+  "drugs.reckoning.relative.threatFailed": "{name} is more afraid of losing {client} than of you. They go to the guard the same day. The search is thorough, and the fine is not small.",
+  "drugs.reckoning.blackmail.title": "Someone knows",
+  "drugs.reckoning.blackmail.lead": "{name} speaks low, almost kindly. \"I know what you do to people. What you take from them. {demand} tokens, and I forget. Otherwise the guard will hear everything.\"",
+  "drugs.reckoning.blackmail.leadAgain": "{name} is back, as you knew they would be. \"Prices went up. {demand} tokens. You can afford it, can't you? You always can.\"",
+  "drugs.reckoning.blackmail.pay": "Pay {demand} tokens",
+  "drugs.reckoning.blackmail.refuse": "Refuse and call their bluff",
+  "drugs.reckoning.blackmail.threaten": "Threaten them back",
+  "drugs.reckoning.blackmail.fight": "Settle it here and now",
+  "drugs.reckoning.blackmail.paid": "{name} counts the coins in front of you, unhurried. \"Until next time.\" You both know there will be a next time.",
+  "drugs.reckoning.blackmail.refusedDenounced": "It was not a bluff. The guard comes the next morning, turns your home upside down and leaves with your flasks and a fine.",
+  "drugs.reckoning.blackmail.refusedBluff": "{name} holds your stare, then looks away first. Nothing happens. Not yet.",
+  "drugs.reckoning.blackmail.threatened": "You remind {name} of everything they have to lose. They swallow, nod, and you never see them alone again.",
+  "drugs.reckoning.blackmail.threatFailed": "{name} smiles. \"Wrong answer.\" The guard comes that evening. The search is thorough, and the fine is not small.",
+  "drugs.reckoning.fight.won": "{name} ends up on the ground. You leave them there. People saw, and the story will travel, but nobody will talk to the guard today.",
+  "drugs.reckoning.fight.lost": "{name} hits harder than you thought. You end up on the ground, then they go straight to the guard. The search comes next.",
+  "drugs.reckoning.scam.note": "Sold as {claimed} by {dealer}? In the light it looks cloudy, cut with something. You were had.",
+  "drugs.reckoning.scam.category": "The fake flask",
+  "drugs.reckoning.scam.complain": "Complain about the fake flask",
+  "drugs.reckoning.scam.threaten": "Demand your money back, with threats",
+  "drugs.reckoning.scam.nothing": "{name} sold you nothing you could prove was fake.",
+  "drugs.reckoning.scam.refund": "{name} sighs, looks at the flask and hands back {refund} tokens. \"Bad batch. Happens.\" It did not just happen.",
+  "drugs.reckoning.scam.threatRefund": "{name} pays back {refund} tokens without arguing. They will remember how you asked.",
+  "drugs.reckoning.scam.laughed": "{name} laughs in your face. \"You drank it, didn't you? Then it was good enough.\" They will make you pay for this scene next time.",
+  "drugs.reckoning.scam.shrug": "{name} shrugs. \"That's what I had. Take it or leave it.\" No refund."
+});

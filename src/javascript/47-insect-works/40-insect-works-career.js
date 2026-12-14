@@ -111,6 +111,7 @@ setup.InsectWorks.workShift = function () {
     const grade = setup.InsectWorks.CAREER_GRADES[career.grade];
     const day = Number(setup.WorldState.currentDay()) || 1;
     if (!grade || !setup.InsectWorks.canFitShift(grade.duration)) return false;
+    if (setup.CityCrises && setup.CityCrises.blockWork("insects:works", setup.InsectWorks.setResult, setup.InsectWorks.refresh)) return false;
     if (setup.Careers.blockRepeatedWork(career, setup.InsectWorks.setResult, setup.InsectWorks.refresh)) return false;
     const run = () => {
         if (setup.Careers.blockRepeatedWork(career, setup.InsectWorks.setResult, setup.InsectWorks.refresh)) return false;

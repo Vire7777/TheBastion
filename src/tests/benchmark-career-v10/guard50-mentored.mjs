@@ -6,7 +6,8 @@ import fs from 'node:fs';
 import {performance} from 'node:perf_hooks';
 import {loadAndValidateManifest,createBundle} from '../../build/javascript-tools.mjs';
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
-import {selectAuditLanguage} from '../qa-language-052.mjs';
+import {selectAuditLanguage} from '../qa-language.mjs';
+import {createLife} from './life.mjs';
 const arg=(n,d)=>{let i=process.argv.indexOf('--'+n);return i<0?d:process.argv[i+1];};
 const days=Number(arg('days','50')), seed=arg('seed','guard-v1-A'),out=arg('out','guard-result.json');
 if(!Number.isInteger(days)||days<1||days>100)throw Error('Days must be 1..100');
@@ -53,14 +54,17 @@ function text(){return all(overlay).filter(n=>['H2','H3','P','STRONG'].includes(
 // This profile is curious and cautious. No inspection of hidden outcomes.
 const preferred=[/vérifier d'abord la dette/i,/donner les vingt jetons/i,/dire exactement|dire la vérité|avouer|être honnête/i,/^(continuer|poursuivre|compris|fermer|terminer)[.!]?$/i,/continuer (votre|son) chemin/i,/écouter|observer|regarder|demander|examiner|vérifier/i,/refuser|ne pas|laisser|partir|s'éloigner|passer|ignorer|quitter|renoncer/i,/aider|soutenir|prévenir|signaler|protéger|secourir/i,/parler|discuter|expliquer|attendre|reconstituer/i];
 function drain(){if(processing||stopped)return;processing=true;try{for(let turn=0;turn<=250;turn++){if(turn===250){stopped={reason:'modal drain limit reached',kind:S.GameModal._modalKind,clock:clock()};break;}
- if(overlay){const kind=S.GameModal._modalKind||'';if(kind==='action-result-318'){report.events.push({clock:clock(),kind,text:text()});S.GameModal.close();continue;}
+ if(overlay){const kind=S.GameModal._modalKind||'';
+  // A re-rendered modal briefly disables its buttons (anti double-click) and
+  // re-enables them on a timer: run pending timers before giving up.
+  if(!buttons().length&&queue.length){const t=queue.shift();if(!cancelled.has(t.id))t.fn(...t.args);continue;}if(kind==='action-result-318'){report.events.push({clock:clock(),kind,text:text()});S.GameModal.close();continue;}
   if(kind.includes('context-event')||kind.includes('living-stor')||kind.includes('story-choice')){const bs=buttons();let chosen;
    const guardChoices={bench:'explain',bucket:'witness',guardbait:'walk',soup:'leave',package:'refuse',packageSearch:'surrender',mattress:'leave',smell:'refuse',gateSister:'deny'};
    for(const [incident,choice] of Object.entries(guardChoices)){
     const label=S.t('barracks.daily.'+incident+'.choice.'+choice);
     const button=bs.find(b=>clean(b.textContent)===clean(label));if(button){chosen=button;break;}
    }
-   if(kind.includes('lower-extortion-event'))chosen=bs.find(b=>/offrir une de vos possessions/i.test(b.textContent))||bs.find(b=>/les convaincre/i.test(b.textContent));
+   if(kind.includes('lower-extortion-event'))chosen=bs.find(b=>/offrir une de vos possessions/i.test(b.textContent))||bs.find(b=>/les convaincre/i.test(b.textContent))||bs.find(b=>/les intimider/i.test(b.textContent))||bs.find(b=>/vous battre/i.test(b.textContent));
    if(kind.includes('lower-extortion-gift-event'))chosen=bs.find(b=>/ration|flasque|eau/i.test(b.textContent))||bs.find(b=>!/retour|revenir|annuler|outil|gant|marteau/i.test(b.textContent));
    const nonViolent=bs.filter(b=>!/vous battre|attaquer|frapper|tuer|menacer|empoisonner|braquer|agresser|arrangement plus intime/i.test(b.textContent));
    if(!chosen)for(const pattern of preferred){chosen=nonViolent.find(b=>pattern.test(b.textContent));if(chosen)break;}
@@ -225,8 +229,10 @@ function study(day,{restDay=false,second=false}={}){
  return false;
 }
 
+// v0.3.93: bills, small jobs in every district and free time, shared by the reference bots.
+const life=createLife({S,P,H,go,action,block,report,min,now,alive,isStopped:()=>stopped,home,prep,homeDistrict:1});
 try{
- selectAuditLanguage(S,context,'fr');
+ selectAuditLanguage(S,context,'fr');context.settings.soupirDifficulty=arg('difficulty','hard');report.difficulty=context.settings.soupirDifficulty;
  // The first pilot starts at the medical/admission boundary, not a fictional
  // 24-token salary. The actual admission action supplies occupation gear.
  State.variables=baseVariables(S,{rngState:{version:1,seed,counters:{},persistent:{}},bastionName:'Fer-Creux',location:'quarantine',locationId:1,bastionMapSeen:false,bastionStatus:'newArrival',inventoryUnlocked:false});State.passage='AdmissionCorridor';
@@ -236,13 +242,13 @@ try{
  paymentScope='dailyLife';report.profile={name:ch.name,age:ch.age,sex:ch.sex,occupation:ch.occupation,background:ch.background,traits:[...ch.traits],allocations:clone(ch.skillAllocations),skillPoints:C.skillPointsRemaining(),start:snapshot(),inventory:clone(S.Economy.inventory()),equipment:clone(P.get('equipment',{})),hooks:S.WorldTimeHooks.list().map(x=>x.id),prologue:'Post-medical fixture; actual admission grants and housing choice, prologue dialogues excluded.'};
  const seenDays=new Set();let loops=0;
  while(alive()&&!stopped&&S.WorldState.currentDay()<=days&&loops++<days*4){const day=S.WorldState.currentDay(),startMin=now();if(seenDays.has(day)){sleep(8);if(now()===startMin)throw Error('No time progression');continue;}seenDays.add(day);console.log('DAY',day,'start',clock(),S.Economy.tokens(),P.health(),P.fatigue(),career().grade);const initial=snapshot();const restDay=day%7===0;
-  eatDrink(45,28);if(min()<6*60)waitUntil(6*60);if(stopped||!alive())break;if(P.hunger()>18)meal(18);eatDrink();if(S.Economy.supply('waterFlasks')<2||S.Economy.supply('foodRations')<1)refill(2,restockFoodTarget());care();eatDrink();payGeneralDebt();if(restDay&&min()<13*60&&S.Survival.medicalDebt().amount===0){study(day,{restDay:true});eatDrink();}let worked=false;
+  eatDrink(45,28);if(min()<6*60)waitUntil(6*60);if(stopped||!alive())break;if(P.hunger()>18)meal(18);eatDrink();if(S.Economy.supply('waterFlasks')<2||S.Economy.supply('foodRations')<1)refill(2,restockFoodTarget());care();eatDrink();life.payBills();if(restDay&&min()<13*60&&S.Survival.medicalDebt().amount===0){study(day,{restDay:true});eatDrink();}let worked=false;
   if(!restDay&&alive()&&!stopped){if(P.fatigue()>38){home();eatDrink();if(atHome())action('preShiftNap',()=>H.rest(2));}eatDrink();worked=work();}
   if(!worked&&!restDay&&alive()&&!stopped&&career().grade>=0&&min()<13*60&&P.fatigue()<55){if(P.hunger()>28)meal();eatDrink();if(P.fatigue()>38&&home())action('recoveryNap',()=>H.rest(2));eatDrink();worked=work();}
-  if(!alive()||stopped)break;if(worked)guardIncident();if(P.hunger()>18)meal(18);eatDrink();if(S.Economy.supply('waterFlasks')<1&&min()<M.CLOSE_MINUTE-75)refill(2,1);if(S.Survival.medicalDebt().amount>0)payDebt();payGeneralDebt();if(H.ensure().billing?.arrears>0&&S.Economy.tokens()>=H.ensure().billing.arrears+4&&home())action('payRentArrears',()=>H.payArrears());if(S.Economy.tokens()<=5&&min()<17*60)emergencyJob();eatDrink();if(min()<18*60&&S.Survival.medicalDebt().amount===0){study(day,{restDay});eatDrink();if(restDay&&min()<15*60&&P.fatigue()<45)study(day,{restDay,second:true});}if(worked){guardIncident();if(S.Economy.supply('foodRations')>=3&&!S.Inventory.canAdd(2))makeSpace(2);}if(min()<18*60&&P.fatigue()<65)socialize(day);shareWithCoworker(day);joinTable(day);if(!alive()||stopped)break;
+  if(!alive()||stopped)break;if(worked)guardIncident();if(P.hunger()>18)meal(18);eatDrink();if(S.Economy.supply('waterFlasks')<1&&min()<M.CLOSE_MINUTE-75)refill(2,1);life.payBills();if(career().grade<0)life.oddJob({reason:'waitingForHire',maxFatigue:55,latestStart:17*60});if(!life.freeTimeWork()&&S.Economy.tokens()<=5&&min()<17*60)emergencyJob();life.payBills();eatDrink();if(min()<18*60&&S.Survival.medicalDebt().amount===0){study(day,{restDay});eatDrink();if(restDay&&min()<15*60&&P.fatigue()<45)study(day,{restDay,second:true});}if(worked){guardIncident();if(S.Economy.supply('foodRations')>=3&&!S.Inventory.canAdd(2))makeSpace(2);}if(min()<18*60&&P.fatigue()<65)socialize(day);shareWithCoworker(day);joinTable(day);if(!alive()||stopped)break;
   if(P.fatigue()>76&&min()<17*60&&home()){eatDrink();action('afternoonNap',()=>H.rest(2));}if(min()>=16*60&&min()<17*60&&P.hunger()>25&&P.fatigue()<65)waitUntil(17*60);if(P.hunger()>18)meal(18);eatDrink();const waterTarget=2;if(min()<M.CLOSE_MINUTE-75&&(S.Economy.supply('waterFlasks')<waterTarget||S.Economy.supply('foodRations')<1))refill(waterTarget,restockFoodTarget());home();homeEvent();eatDrink(25,20);if(P.fatigue()<48&&min()<22*60&&!stopped&&alive())waitUntil(22*60);if(!atHome())home();eatDrink(25,20);sleep(8);if(!alive()||stopped)break;const end=snapshot();const quotes=[];for(const track of ['living','bedding','door','heating','rainwater','filtration','storage','kitchen']){const id=H.projectIdFor(track),def=H.projectDefinition(id);if(!def||!H.projectRequirementsMet(def))continue;let cost=0,available=true;const materials=[];for(const [mat,count] of Object.entries(def.materials)){const missing=Math.max(0,count-H.materialCount(mat));const options=H.MATERIALS[mat]?.sources?.filter(x=>x==='market'||x==='workshops')||[];const prices=options.map(source=>({source,price:H.materialPrice(mat,source)})).filter(x=>Number.isFinite(x.price)).sort((a,b)=>a.price-b.price);if(!prices.length&&missing){available=false;continue;}const best=prices[0];cost+=missing*(best?.price||0);materials.push({mat,missing,source:best?.source,price:best?.price});}if(available)quotes.push({id,cost,hours:def.hours,materials,canAfford:end.tokens>=cost,canAffordWithReserve:end.tokens>=cost+end.rent+8});}report.housingQuotes.push({day,clock:end.clock,cash:end.tokens,rent:end.rent,quotes});report.days.push({day,initial,end,worked,restDay});console.log('DAY',day,'end',clock(),end.tokens,end.health,end.fatigue,end.grade,end.shifts);fs.writeFileSync(out,JSON.stringify({...report,final:end,partial:true},null,2));if(now()<=startMin)throw Error('No time progression in day '+day);
  }
 }catch(e){report.errors.push(String(e.stack||e));console.error(e.stack||e);}
 try{report.final=snapshot();}catch(e){report.errors.push('snapshot: '+String(e.stack||e));}
 report.stopped=stopped;report.hookErrors=S.WorldTimeHooks.peekErrors();report.elapsedSeconds=Math.round((performance.now()-started)/100)/10;report.contextualPending=S.ContextEvents.ensure().pendingEvent?.eventId??null;report.contextualActive=S.ContextEvents.ensure().activeEvent?.eventId??null;
-delete report.partial;fs.writeFileSync(out,JSON.stringify(report,null,2));console.log(JSON.stringify({profile:report.profile?.name,days:report.days.length,final:report.final,shifts:report.shifts.length,promotions:report.promotions,conversations:report.conversations.length,books:report.books,mentorLessons:report.mentorLessons.length,blocks:report.blocks,events:report.events.length,warnings:report.warnings.length,errors:report.errors,hookErrors:report.hookErrors,stopped:report.stopped,seconds:report.elapsedSeconds},null,2));
+report.cityCrises=S.CityCrises?{history:S.CityCrises.state().history,active:S.CityCrises.state().active,marks:S.CityCrises.state().marks}:null;delete report.partial;fs.writeFileSync(out,JSON.stringify(report,null,2));console.log(JSON.stringify({profile:report.profile?.name,days:report.days.length,final:report.final,shifts:report.shifts.length,promotions:report.promotions,conversations:report.conversations.length,books:report.books,mentorLessons:report.mentorLessons.length,blocks:report.blocks,events:report.events.length,warnings:report.warnings.length,errors:report.errors,hookErrors:report.hookErrors,stopped:report.stopped,seconds:report.elapsedSeconds},null,2));

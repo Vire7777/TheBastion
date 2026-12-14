@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import {createBundle,loadAndValidateManifest} from '../../build/javascript-tools.mjs';
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
 import {playField} from './field-driver.mjs';
-const {setup:S,State}=createRuntime(createBundle(loadAndValidateManifest())),Y=S.ExpeditionYard,P=S.ExpeditionTest349,F=Y.Field364;
+const {setup:S,State}=createRuntime(createBundle(loadAndValidateManifest())),Y=S.ExpeditionYard,P=S.ExpeditionLab,F=Y.Field364;
 State.variables=baseVariables(S,{npcPopulation:[]});P.render=()=>{};
 const n=Number(process.argv[2]||20),out=process.argv[3]||'matrix.json',results=[];
 for(const {id,mode} of P.MISSIONS)for(let d=0;d<4;d++)for(const profile of ['novice','specialist','expert'])for(let i=0;i<n;i++){

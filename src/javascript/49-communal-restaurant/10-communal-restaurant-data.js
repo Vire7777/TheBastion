@@ -38,22 +38,22 @@ setup.CommunalRestaurant.KITCHEN_GRADES = [
        shift therefore includes one water flask as in-kind compensation. The
        entry grades remain accident-prone, but not to the point where kitchen
        work is irrational beside other basic Bastion jobs. */
-    { id: "dishWasher", salary: 5, ration: 1, water: 1, duration: 300, difficulty: 2, skills: ["endurance", "cooking"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 3, injuryTypes: ["steamBurn", "cut", "bruise"] } },
-    { id: "kitchenAide", salary: 7, ration: 1, water: 1, duration: 330, difficulty: 5, skills: ["cooking", "fireHandling", "agility"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 5, injuryTypes: ["steamBurn", "cut", "bruise"], usesSharpTools: true } },
-    { id: "preparer", salary: 9, ration: 1, water: 1, duration: 360, difficulty: 8, skills: ["cooking", "preservation", "agility"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 6, injuryTypes: ["steamBurn", "cut", "laceration"], usesSharpTools: true } },
-    { id: "cook", salary: 12, ration: 2, water: 1, duration: 390, difficulty: 11, skills: ["cooking", "preservation", "fireHandling"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 5, injuryTypes: ["steamBurn", "cut", "laceration"], usesSharpTools: true } },
-    { id: "kitchenSteward", salary: 16, ration: 2, water: 1, duration: 420, difficulty: 14, skills: ["cooking", "preservation", "oratory", "learning"], activity: { intensity: "light", heat: "hot" }, hazard: { baseRisk: 3, injuryTypes: ["steamBurn", "bruise"] } }
+    { id: "dishWasher", salary: 6, ration: 1, water: 1, duration: 300, difficulty: 2, skills: ["endurance", "cooking"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 3, injuryTypes: ["steamBurn", "cut", "bruise"] } },
+    { id: "kitchenAide", salary: 8, ration: 1, water: 1, duration: 330, difficulty: 5, skills: ["cooking", "fireHandling", "agility"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 5, injuryTypes: ["steamBurn", "cut", "bruise"], usesSharpTools: true } },
+    { id: "preparer", salary: 11, ration: 1, water: 1, duration: 360, difficulty: 8, skills: ["cooking", "preservation", "agility"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 6, injuryTypes: ["steamBurn", "cut", "laceration"], usesSharpTools: true } },
+    { id: "cook", salary: 14, ration: 2, water: 1, duration: 390, difficulty: 11, skills: ["cooking", "preservation", "fireHandling"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 5, injuryTypes: ["steamBurn", "cut", "laceration"], usesSharpTools: true } },
+    { id: "kitchenSteward", salary: 18, ration: 2, water: 1, duration: 420, difficulty: 14, skills: ["cooking", "preservation", "oratory", "learning"], activity: { intensity: "light", heat: "hot" }, hazard: { baseRisk: 3, injuryTypes: ["steamBurn", "bruise"] } }
 ];
 
 setup.CommunalRestaurant.STORES_GRADES = [
     /* Stores pay a little more than the market but issue less water and retain
        more handling/stock responsibility. The accident profile was previously
        so high that the job was dominated even after its first wage correction. */
-    { id: "rationPorter", salary: 6, ration: 1, water: 1, duration: 300, difficulty: 3, skills: ["strength", "endurance", "agility"], activity: { intensity: "heavy", heat: "warm" }, hazard: { baseRisk: 4, injuryTypes: ["crush", "bruise", "cut"] } },
-    { id: "storeSorter", salary: 8, ration: 1, water: 1, duration: 330, difficulty: 6, skills: ["preservation", "cooking", "scavenging"], activity: { intensity: "moderate", heat: "warm" }, hazard: { baseRisk: 3, injuryTypes: ["cut", "bruise"] } },
-    { id: "preserver", salary: 10, ration: 1, water: 1, duration: 360, difficulty: 9, skills: ["preservation", "cooking", "fireHandling"], activity: { intensity: "moderate", heat: "warm" }, hazard: { baseRisk: 4, injuryTypes: ["steamBurn", "cut", "laceration"], usesSharpTools: true } },
-    { id: "storeKeeper", salary: 13, ration: 2, water: 1, duration: 390, difficulty: 12, skills: ["preservation", "cooking", "commerce"], activity: { intensity: "light", heat: "warm" }, hazard: { baseRisk: 3, injuryTypes: ["cut", "bruise"] } },
-    { id: "rationSteward", salary: 17, ration: 2, water: 1, duration: 420, difficulty: 15, skills: ["preservation", "cooking", "intimidation", "commerce"], activity: { intensity: "light", heat: "warm" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } }
+    { id: "rationPorter", salary: 7, ration: 1, water: 1, duration: 300, difficulty: 2, skills: ["strength", "endurance", "agility"], activity: { intensity: "heavy", heat: "warm" }, hazard: { baseRisk: 4, injuryTypes: ["crush", "bruise", "cut"] } },
+    { id: "storeSorter", salary: 9, ration: 1, water: 1, duration: 330, difficulty: 5, skills: ["preservation", "cooking", "scavenging"], activity: { intensity: "moderate", heat: "warm" }, hazard: { baseRisk: 3, injuryTypes: ["cut", "bruise"] } },
+    { id: "preserver", salary: 11, ration: 1, water: 1, duration: 360, difficulty: 8, skills: ["preservation", "cooking", "fireHandling"], activity: { intensity: "moderate", heat: "warm" }, hazard: { baseRisk: 4, injuryTypes: ["steamBurn", "cut", "laceration"], usesSharpTools: true } },
+    { id: "storeKeeper", salary: 14, ration: 2, water: 1, duration: 390, difficulty: 11, skills: ["preservation", "cooking", "commerce"], activity: { intensity: "light", heat: "warm" }, hazard: { baseRisk: 3, injuryTypes: ["cut", "bruise"] } },
+    { id: "rationSteward", salary: 18, ration: 2, water: 1, duration: 420, difficulty: 14, skills: ["preservation", "cooking", "intimidation", "commerce"], activity: { intensity: "light", heat: "warm" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } }
 ];
 
 setup.CommunalRestaurant.SMALL_JOBS = {

@@ -52,8 +52,8 @@ export function registerClaudeStabilization089Tests(h) {
         assert(U.startMission('courier'));
         const victim=U.person(s.mission.targetId),before=setup.Economy.tokens();
         resolved(true,()=>U.deliverCourier(victim));
-        assert.equal(bank.treasury,90);
-        assert.equal(setup.Economy.tokens(),before+10);
+        assert.equal(bank.treasury,76);
+        assert.equal(setup.Economy.tokens(),before+24);
     });
     test(4,'reading the dead boss does not silently crown a replacement',()=>{
         const {s,boss}=fresh('dead-boss');

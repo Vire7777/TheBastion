@@ -229,4 +229,38 @@ export function registerArtistCareer107Tests(h) {
         const decoded=JSON.parse(encoded);
         assert(decoded.artistCareer107||Object.values(decoded).some(x=>x?.artistCareer107));
     });
+    test('v0.3.93: a creation roll sets the piece, and a ruined attempt loses parts and fee',()=>{
+        const IR=setup.InteractionResolution, savedRoll=IR.rollPercent;
+        const make=(roll)=>{
+            const A=start('roll'+roll);home();
+            setup.Economy.inventory().push('salvagedMetal','wire');
+            assert(A.buyTools());
+            const before=setup.Economy.tokens();
+            IR.rollPercent=()=>roll;
+            try{return {A,work:A.craft('hangingIron'),spent:before-setup.Economy.tokens()};}
+            finally{IR.rollPercent=savedRoll;}
+        };
+        const best=make(1);
+        assert(best.work && best.A.state().lastCraft.outcome==='exceptional','a top roll gives an inspired piece');
+        const worst=make(100);
+        assert.equal(worst.work,null,'a ruined attempt makes nothing');
+        assert.equal(worst.A.state().lastCraft.outcome,'disaster');
+        assert.equal(worst.spent,1,'the fee is lost');
+        assert.equal(setup.Economy.inventory().filter(x=>['salvagedMetal','wire'].includes(x)).length,0,'the parts are lost');
+        assert.equal(worst.A.state().created,0);
+        const A=best.A;
+        const base={recipe:'hangingIron',quality:3};
+        assert.equal(A.craftQuality(3,'exceptional'),4);
+        assert.equal(A.craftQuality(3,'success'),3);
+        assert.equal(A.craftQuality(3,'partial'),2);
+        assert.equal(A.craftQuality(3,'failure'),1);
+        assert(A.value({...base,quality:1,flawed:true})<A.value({...base,quality:1}),'a botched piece is worth less');
+        for(const lang of ['fr','en','es','hu']){
+            for(const k of ['exceptional','success','partial','failure','disaster']) assert(setup.translations[lang]['art393.craft.'+k],lang+' '+k);
+            assert(setup.translations[lang]['art393.flawed']);
+        }
+        const easier=IR.score(null,{...A.craftCheckOptions(A.RECIPES.hangingIron),randomRange:0}).components.difficulty;
+        const harder=IR.score(null,{...A.craftCheckOptions(A.RECIPES.forgottenVoice),randomRange:0}).components.difficulty;
+        assert(harder<easier,'harder recipes are harder to make');
+    });
 }

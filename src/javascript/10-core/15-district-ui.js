@@ -383,10 +383,7 @@ setup.ActionResults.acknowledge = function (id) {
     return true;
 };
 for (const [lang, strings] of Object.entries({
-    en: { "action318.title": "Action result" },
-    fr: { "action318.title": "Résultat de l’action" },
-    es: { "action318.title": "Resultado de la acción" },
-    hu: { "action318.title": "A cselekvés eredménye" }
+    en: { "action318.title": "Action result" }
 })) Object.assign(setup.translations[lang], strings);
 if (typeof $ === "function" && typeof document !== "undefined") {
     // Queued display data survives F5. It is reopened before any deferred

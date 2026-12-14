@@ -443,8 +443,29 @@ setup.UnderworldSuccession = setup.UnderworldSuccession || {};
         if(outcome)L.assign("business",S.state().deputyId,"bossOrder",true);
         return outcome;
     };
+    // v0.3.93: an office holder and the parrain take a daily share from the
+    // network treasury. The coins are real (casino, pit, bar, tributes); when
+    // the treasury runs low the share shrinks, and an empty one pays nothing.
+    L.SHARE_RATES=Object.freeze({office3:8,office4:12,leader:20});
+    L.shareRate=function () {
+        const c=U.ensure(),s=L.ensure();
+        if(c.status==="leader")return L.SHARE_RATES.leader;
+        if(c.status!=="member"||!s.playerOffice||!positions[s.playerOffice])return 0;
+        return positions[s.playerOffice].grade>=4?L.SHARE_RATES.office4:L.SHARE_RATES.office3;
+    };
+    L.dailyShare=function () {
+        const s=L.ensure(),rate=L.shareRate();
+        if(!rate||s.lastShareDay===L.day())return 0;
+        s.lastShareDay=L.day();
+        const paid=Math.max(0,Math.min(rate,Math.floor(Number(S.state().treasury)||0)));
+        s.lastShare=paid;
+        if(!paid)return 0;
+        S.state().treasury-=paid;setup.Economy.credit(paid);
+        s.sharesTotal=(Number(s.sharesTotal)||0)+paid;
+        return paid;
+    };
     const previousPulse=S.pulse;
-    S.pulse=function (...args){const value=previousPulse.apply(this,args);L.pulse();return value;};
+    S.pulse=function (...args){const value=previousPulse.apply(this,args);L.pulse();if(value)L.dailyShare();return value;};
     const previousPromote=U.promote,previousCanPromote=U.canPromote;
     U.canPromote=function () {
         // This remains the merit eligibility check for historic callers.
@@ -476,6 +497,7 @@ setup.UnderworldSuccession = setup.UnderworldSuccession || {};
         U.renderText(content,"underworld081.hierarchyTitle");
         U.renderText(content,"underworld081.hierarchyIntro",{rank:setup.t("underworld.rank."+c.grade),
             post:s.playerOffice?L.officeLabel(s.playerOffice):text("noPost")});
+        if(L.shareRate())U.renderText(content,"underworld393.share",{rate:L.shareRate(),last:Number(s.lastShare)||0});
         for(const post of keys){
             const holder=s.posts[post];
             U.renderText(content,"underworld081.seat",{post:L.officeLabel(post),name:name(holder)});

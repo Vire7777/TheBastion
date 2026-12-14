@@ -350,10 +350,7 @@ setup.NPCBiographyEpisodes = setup.NPCBiographyEpisodes || {};
         hu:["Történt még valami abban az ügyben?","Ma nincs több mondanivalóm erről."]
     };
     const noMore008={
-        fr:["Je n'ai rien appris de nouveau à ce sujet.","Pour le moment, je préfère en rester là.","Je ne sais pas ce qu'il est advenu ensuite.","Nous en reparlerons une autre fois, peut-être."],
-        en:["I haven't heard anything new about that.","For now, I'd rather leave it there.","I don't know what happened after that.","Perhaps we can talk about it another time."],
-        es:["No he sabido nada nuevo sobre aquello.","Por ahora, prefiero dejarlo ahí.","No sé qué ocurrió después.","Tal vez podamos hablarlo otro día."],
-        hu:["Erről azóta sem hallottam újat.","Egyelőre inkább ennyiben hagynám.","Nem tudom, mi történt ezután.","Talán máskor visszatérhetünk rá."]
+        en:["I haven't heard anything new about that.","For now, I'd rather leave it there.","I don't know what happened after that.","Perhaps we can talk about it another time."]
     };
     for (const [lang,lines] of Object.entries(noMore008))
         lines.forEach((line,index)=>setup.translations[lang][`story249.bio.notNow.${index}`]=line);
@@ -362,14 +359,6 @@ setup.NPCBiographyEpisodes = setup.NPCBiographyEpisodes || {};
         setup.translations[lang]["story249.bio.notNow"]=lines[1];
     }
     const copy={
-        fr:[
-            "« {detail} Je n'avais pas prévu de vous raconter ça. »",
-            "« {detail} Attendez... je ne l'avais jamais dit comme ça. »",
-            "« {detail} » Un haussement d'épaules. « C'est tout. »",
-            "« {detail} » Un bref silence. « Pour le reste, pas aujourd'hui. »",
-            "« {detail} Et je n'ai pas besoin qu'on m'explique ce que j'aurais dû faire. »",
-            "« {detail} C'est arrivé. Je ne vais pas l'enjoliver. »"
-        ],
         en:[
             "\u201c{detail} I wasn't planning to tell you that.\u201d",
             "\u201c{detail} Wait... I've never put it quite like that before.\u201d",
@@ -377,38 +366,11 @@ setup.NPCBiographyEpisodes = setup.NPCBiographyEpisodes || {};
             "\u201c{detail}\u201d A short silence. \u201cNot the rest. Not today.\u201d",
             "\u201c{detail} And I don't need anyone telling me what I should have done.\u201d",
             "\u201c{detail} It happened. I'm not going to make it sound prettier.\u201d"
-        ],
-        es:[
-            "«{detail} No pensaba contarte esto.»",
-            "«{detail} Espera... nunca lo había explicado así.»",
-            "«{detail}» Se encoge de hombros. «Eso es todo.»",
-            "«{detail}» Un silencio breve. «El resto, hoy no.»",
-            "«{detail} Y no necesito que me digan lo que debería haber hecho.»",
-            "«{detail} Pasó. No voy a adornarlo.»"
-        ],
-        hu:[
-            "„{detail} Nem akartam erről beszélni.”",
-            "„{detail} Várjon... ezt még sosem mondtam így.”",
-            "„{detail}” Vállrándítás. „Ennyi.”",
-            "„{detail}” Rövid csend. „A többit ma nem mondom el.”",
-            "„{detail} És nem kérem, hogy bárki megmondja, mit kellett volna tennem.”",
-            "„{detail} Megtörtént. Nem fogom szépíteni.”"
         ]
     };
     for (const [lang,lines] of Object.entries(copy))
         lines.forEach((value,index) => { setup.translations[lang][`story249.bio.episode.${index}`]=value; });
     const reflections={
-        fr:{
-            money:"Les jetons ne p\u00e8sent jamais seulement leur poids.",
-            recovery:"J'essaie. Il y a des jours où je n'ai vraiment rien de mieux à vous dire.",
-            theft:"Une ration, c'est rien. Sauf quand c'est la vôtre.",
-            authority:"Au travail, m\u00eame se taire est parfois un choix.",
-            relations:"Ce qu'on fait pour les autres, ils s'en souviennent. Le pire aussi.",
-            plush:"Vous pouvez trouver ça idiot. Essayez juste de ne pas rire.",
-            notebook:"Un chiffre dans un carnet ne prouve pas une dette.",
-            accusation:"Une accusation est plus facile \u00e0 r\u00e9p\u00e9ter qu'\u00e0 v\u00e9rifier.",
-            living:"Les autres n'en entendent parfois qu'un morceau."
-        },
         en:{
             money:"Tokens never weigh just what they're worth.",
             recovery:"I'm trying. Some days I really haven't got anything better to tell you.",
@@ -419,28 +381,6 @@ setup.NPCBiographyEpisodes = setup.NPCBiographyEpisodes || {};
             notebook:"A number written in a notebook doesn't prove a debt.",
             accusation:"An accusation is easier to repeat than to check.",
             living:"Other people sometimes hear only one piece of it."
-        },
-        es:{
-            money:"Las fichas pesan m\u00e1s que su valor.",
-            recovery:"Lo intento. Hay días en que de verdad no tengo nada mejor que decirte.",
-            theft:"Una ración no es nada. Salvo cuando es la tuya.",
-            authority:"En el trabajo, callarse tambi\u00e9n puede ser una decisi\u00f3n.",
-            relations:"Lo que haces por los demás, lo recuerdan. Lo peor también.",
-            plush:"Puede parecerte una tontería. Intenta al menos no reírte.",
-            notebook:"Un n\u00famero escrito en un cuaderno no demuestra una deuda.",
-            accusation:"Es m\u00e1s f\u00e1cil repetir una acusaci\u00f3n que comprobarla.",
-            living:"Los dem\u00e1s a veces solo conocen un fragmento."
-        },
-        hu:{
-            money:"A zsetonok s\u00falya nem csak az \u00e9rt\u00e9k\u00fckben van.",
-            recovery:"Próbálkozom. Van olyan nap, amikor tényleg nem tudok ennél többet mondani.",
-            theft:"Egy adag semmiség. Kivéve, ha a magáé.",
-            authority:"A munkahelyen n\u00e9ha a hallgat\u00e1s is d\u00f6nt\u00e9s.",
-            relations:"Amit az ember másokért tesz, arra emlékeznek. A rosszra is.",
-            plush:"Gondolhatja, hogy butaság. Csak próbálja meg nem kinevetni.",
-            notebook:"Egy f\u00fczetbe \u00edrt sz\u00e1m m\u00e9g nem bizony\u00edt tartoz\u00e1st.",
-            accusation:"A v\u00e1dat k\u00f6nnyebb ism\u00e9telni, mint ellen\u0151rizni.",
-            living:"M\u00e1sok sokszor csak egy darabj\u00e1t hallj\u00e1k a t\u00f6rt\u00e9netnek."
         }
     };
     for (const [lang,table] of Object.entries(reflections))

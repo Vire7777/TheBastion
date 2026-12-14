@@ -7,7 +7,7 @@ import {PERSONALITIES,CAREER_BY_ID,WORLD_SEEDS,personalityDestination} from '../
 import {createCareerBotV4} from './career-bot-v4.mjs';
 import {loadAndValidateManifest,createBundle} from '../../build/javascript-tools.mjs';
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
-import {selectAuditLanguage} from '../qa-language-052.mjs';
+import {selectAuditLanguage} from '../qa-language.mjs';
 import {narrativeBot} from '../benchmark-standard-v1/narrative-bot-v1.mjs';
 import {createExplorateurFidele} from '../benchmark-standard-v1/explorateur-fidele-v1.mjs';
 const arg=(name,defaultValue)=>{const i=process.argv.indexOf('--'+name);return i<0?defaultValue:process.argv[i+1]};
@@ -37,9 +37,9 @@ for(let day=1;day<=days;day++){
   setup.WorldState.setLocationId(decision.destination);
   State.passage=setup.World.location(setup.WorldState.locationId())?.passage||'BastionCentralSquare';
   setup.NPC.updateAllLocations();
-  setup.SocialFabric021.runProducer('youthLives209');
-  setup.SocialFabric021.runProducer('npcSocialAutonomy');
-  if(setup.SocialFabric021.producers.residentGenerations061)setup.SocialFabric021.runProducer('residentGenerations061');
+  setup.SocialFabric.runProducer('youthLives209');
+  setup.SocialFabric.runProducer('npcSocialAutonomy');
+  if(setup.SocialFabric.producers.residentGenerations061)setup.SocialFabric.runProducer('residentGenerations061');
   const ledger=setup.EventLedger.ensure();
   for(const e of [...ledger.records,...Object.values(ledger.archive)].filter(Boolean))if(!events.has(e.id)){
    events.add(e.id);worldTypes[e.source||e.type]=(worldTypes[e.source||e.type]||0)+1;

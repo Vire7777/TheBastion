@@ -21,19 +21,19 @@ setup.Warehouses.DESCRIPTION_COUNT = 8;
 setup.Warehouses.SECTORS = ["receiving", "rations", "equipment", "sealed", "ledgers", "dispatch"];
 
 setup.Warehouses.HANDLING_GRADES = [
-    { id: "yardRunner", salary: 4, ration: 1, duration: 300, difficulty: 3, skills: ["endurance", "agility"], activity: { intensity: "moderate", heat: "cold" }, hazard: { baseRisk: 5, injuryTypes: ["bruise", "cut", "crush"] } },
-    { id: "porter", salary: 6, ration: 1, duration: 330, difficulty: 6, skills: ["strength", "endurance", "agility"], activity: { intensity: "heavy", heat: "cold" }, hazard: { baseRisk: 8, injuryTypes: ["bruise", "cut", "crush"] } },
-    { id: "stacker", salary: 8, ration: 1, duration: 360, difficulty: 9, skills: ["strength", "agility", "commerce"], activity: { intensity: "heavy", heat: "cold" }, hazard: { baseRisk: 9, injuryTypes: ["bruise", "laceration", "crush"] } },
-    { id: "dispatchLead", salary: 11, ration: 1, duration: 390, difficulty: 12, skills: ["commerce", "navigation", "intimidation"], activity: { intensity: "moderate", heat: "cold" }, hazard: { baseRisk: 5, injuryTypes: ["bruise", "cut", "crush"] } },
-    { id: "warehouseForeman", salary: 15, ration: 1, duration: 420, difficulty: 15, skills: ["intimidation", "navigation", "commerce", "composure"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 3, injuryTypes: ["bruise", "cut"] } }
+    { id: "yardRunner", salary: 6, ration: 1, duration: 300, difficulty: 3, skills: ["endurance", "agility"], activity: { intensity: "moderate", heat: "cold" }, hazard: { baseRisk: 5, injuryTypes: ["bruise", "cut", "crush"] } },
+    { id: "porter", salary: 8, ration: 1, duration: 330, difficulty: 6, skills: ["strength", "endurance", "agility"], activity: { intensity: "heavy", heat: "cold" }, hazard: { baseRisk: 8, injuryTypes: ["bruise", "cut", "crush"] } },
+    { id: "stacker", salary: 10, ration: 1, duration: 360, difficulty: 9, skills: ["strength", "agility", "commerce"], activity: { intensity: "heavy", heat: "cold" }, hazard: { baseRisk: 9, injuryTypes: ["bruise", "laceration", "crush"] } },
+    { id: "dispatchLead", salary: 13, ration: 1, duration: 390, difficulty: 12, skills: ["commerce", "navigation", "intimidation"], activity: { intensity: "moderate", heat: "cold" }, hazard: { baseRisk: 5, injuryTypes: ["bruise", "cut", "crush"] } },
+    { id: "warehouseForeman", salary: 17, ration: 1, duration: 420, difficulty: 15, skills: ["intimidation", "navigation", "commerce", "composure"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 3, injuryTypes: ["bruise", "cut"] } }
 ];
 
 setup.Warehouses.RECORDS_GRADES = [
-    { id: "crateMarker", salary: 4, ration: 1, duration: 300, difficulty: 3, skills: ["learning", "crafting"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } },
-    { id: "tallyClerk", salary: 6, ration: 1, duration: 330, difficulty: 6, skills: ["learning", "commerce", "deception"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } },
-    { id: "inventoryClerk", salary: 8, ration: 1, duration: 360, difficulty: 9, skills: ["commerce", "learning", "preservation"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } },
-    { id: "storekeeper", salary: 11, ration: 1, duration: 390, difficulty: 12, skills: ["commerce", "preservation", "appraisal"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } },
-    { id: "quartermaster", salary: 15, ration: 1, duration: 420, difficulty: 15, skills: ["commerce", "navigation", "intimidation", "composure"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } }
+    { id: "crateMarker", salary: 6, ration: 1, duration: 300, difficulty: 3, skills: ["learning", "crafting"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } },
+    { id: "tallyClerk", salary: 8, ration: 1, duration: 330, difficulty: 6, skills: ["learning", "commerce", "deception"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } },
+    { id: "inventoryClerk", salary: 10, ration: 1, duration: 360, difficulty: 9, skills: ["commerce", "learning", "preservation"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } },
+    { id: "storekeeper", salary: 13, ration: 1, duration: 390, difficulty: 12, skills: ["commerce", "preservation", "appraisal"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } },
+    { id: "quartermaster", salary: 17, ration: 1, duration: 420, difficulty: 15, skills: ["commerce", "navigation", "intimidation", "composure"], activity: { intensity: "light", heat: "cold" }, hazard: { baseRisk: 2, injuryTypes: ["cut", "bruise"] } }
 ];
 
 setup.Warehouses.SMALL_JOBS = {

@@ -1,5 +1,5 @@
 /* v052 contracts: a passed QA gate must reflect the game the player sees. */
-import { QA_LANGUAGE_CODES, selectAuditLanguage } from '../qa-language-052.mjs';
+import { QA_LANGUAGE_CODES, selectAuditLanguage } from '../qa-language.mjs';
 
 export function registerQualityAssurance052Tests(h) {
     const { testAt, assert, setup, State, context, resetExpeditionWorld, fs, path, SRC } = h;

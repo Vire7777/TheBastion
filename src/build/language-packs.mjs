@@ -19,7 +19,11 @@ export function analyseModule(source, priorSources = []) {
     const writes = [];
     let recording = false;
     let error = null;
-    const track = (pathParts, target = {}) => new Proxy(target, {
+    // `x.fr = x.fr || {}` assigns a tracked table to itself: keep it as is,
+    // or every such line would add one more proxy layer around the table.
+    const tracked = new WeakSet();
+    const track = (pathParts, target = {}) => {
+        const proxy = new Proxy(target, {
         get(object, key) {
             if (typeof key === "symbol" || key in object) return object[key];
             if (key === "then" || key === "toJSON" || key === "constructor") return undefined;
@@ -31,14 +35,18 @@ export function analyseModule(source, priorSources = []) {
         },
         set(object, key, value) {
             if (recording) writes.push([...pathParts, key]);
-            object[key] = value && typeof value === "object" ? track([...pathParts, key], value) : value;
+            object[key] = value && typeof value === "object" && !tracked.has(value)
+                ? track([...pathParts, key], value) : value;
             return true;
         },
         defineProperty(object, key, descriptor) {
             if (recording) writes.push([...pathParts, key]);
             return Reflect.defineProperty(object, key, descriptor);
         }
-    });
+        });
+        tracked.add(proxy);
+        return proxy;
+    };
     const context = vm.createContext({ setup: track(["setup"]) });
     try {
         // Earlier texts of the same pack, for modules that read them.

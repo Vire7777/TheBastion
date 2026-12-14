@@ -1,4 +1,4 @@
-import { createNarrativePolicyBot } from '../narrative-policy-bot-230.mjs';
+import { createNarrativePolicyBot } from '../narrative-policy-bot.mjs';
 /* Regression of the synchronous economic snapshot. A cache living for more
  * than one candidate scan could silently change loan eligibility or wages. */
 export function registerNarrativeBalance230Tests(h) {

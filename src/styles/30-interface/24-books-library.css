@@ -55,7 +55,22 @@ body.soupir-books-open { overflow: hidden; }
 .soupir-books-reading-page p { margin: 0 0 1.05em; text-indent: 0; overflow-wrap: break-word; hyphens: auto; white-space: pre-line; }
 .soupir-books-reading-page .soupir-books-volume-label { text-transform: uppercase; color: #aa9881; letter-spacing: .14em; font-size: .65em; margin: 0 0 .9em; }
 .soupir-books-footer { padding: .5rem 0 0; font-size: .75rem; text-align: right; color: #a99e8c; }
+/* Encyclopedia: novels and bestiary tabs. */
+.soupir-books-tabs { display: flex; gap: .5rem; margin: 0 0 1.1rem; flex-wrap: wrap; }
+.soupir-books-overlay button.soupir-books-tab { background: #222522; border-color: #505049; min-width: 8rem; }
+.soupir-books-overlay button.soupir-books-tab[aria-pressed="true"] { background: #4a3a2b; border-color: #ccac80; color: #fff3dc; }
+.soupir-books-bestiary-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1rem; margin-top: .5rem; }
+.soupir-books-overlay button.soupir-books-creature-card { display: flex; flex-direction: column; align-items: stretch; gap: .5rem; padding: .5rem; background: #202320; border-color: #373b35; }
+.soupir-books-creature-thumb { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: #141615; border: 1px solid #45453d; }
+.soupir-books-creature-name { color: #f5e6c5; font-size: .95rem; }
+.soupir-books-creature { display: grid; grid-template-columns: minmax(0, 420px) 1fr; gap: 1.6rem; align-items: start; margin-top: 1rem; }
+.soupir-books-creature-image { display: block; width: 100%; height: auto; background: #141615; border: 1px solid #45453d; }
+.soupir-books-creature-description { color: #e7e0d4; font-size: 1.05rem; line-height: 1.65; margin: 0 0 1rem; }
+.soupir-books-creature-habitat { color: #c9bca8; font-size: .95rem; line-height: 1.5; margin: 0; }
+.soupir-books-creature-habitat strong { color: #d7c2a0; font-weight: 600; }
 @media (max-width: 650px) {
+    .soupir-books-bestiary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+    .soupir-books-creature { grid-template-columns: 1fr; gap: 1rem; }
     .soupir-books-overlay { padding: 0; }
     .soupir-books-dialog { max-height: none; border: 0; }
     .soupir-books-top { padding: .5rem .7rem; }

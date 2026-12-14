@@ -58,6 +58,7 @@ setup.Clandestine.giveDoseToNPC = function (person, sell) {
     if (setup.SocialActions) setup.SocialActions.changeRelation(person, { familiarity: 3, trust: 4, affinity: 2 });
     return { text: setup.t("drugs.addict.given") };
 };
+setup.Extensions.extensible("Clandestine.giveDoseToNPC");
 
 
 
@@ -169,6 +170,7 @@ setup.Clandestine.completePlayerSale = function (person, price) {
     if (setup.SocialActions) setup.SocialActions.changeRelation(person, { familiarity: 2, trust: 1 });
     return { text: setup.t("drugs.sale.completed", { price: payment, quality: setup.t(`drugs.quality.${lot.quality || "street"}`) }) };
 };
+setup.Extensions.extensible("Clandestine.completePlayerSale");
 
 setup.Clandestine.reportPlayerSaleAttempt = function (person) {
     const state = setup.Clandestine.ensure();

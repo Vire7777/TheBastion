@@ -90,10 +90,10 @@ export function registerBooksLibrary219Tests(h) {
         assert(setup.BookLibrary._cache.has('soupir-1:3'));
         setup.BookLibrary._cache.clear();
     });
-    testAt(1246, 'v219: library interface localized in four languages, editions remain English', () => {
+    testAt(1246, 'v219: encyclopedia interface localized in four languages, editions remain English', () => {
         const prior=context.settings.soupirLanguage;
         try {
-            for(const [lang,menu] of [['English','Library'],['Français','Bibliothèque'],['Español','Biblioteca'],['Magyar','Könyvtár']]) {
+            for(const [lang,menu] of [['English','Encyclopedia'],['Français','Encyclopédie'],['Español','Enciclopedia'],['Magyar','Enciklopédia']]) {
                 context.settings.soupirLanguage=lang;
                 assert.equal(setup.BookLibrary.text('menu'),menu);
                 assert(setup.BookLibrary.summary('soupir-1').length>15);

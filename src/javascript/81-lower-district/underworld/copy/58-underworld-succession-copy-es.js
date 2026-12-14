@@ -15,6 +15,7 @@ Object.assign(setup.translations.es, {
     "underworld081.office.routes": "Jefe de mensajeros y búsquedas",
     "underworld081.office.mycelium": "Jefe del comercio de micelio",
     "underworld081.hierarchyTitle": "CARGOS Y SUCESIÓN",
+    "underworld393.share": "Tu parte diaria, sacada de la caja de la red: hasta {rate} fichas al día. Ayer: {last} fichas. Una caja vacía no paga nada.",
     "underworld081.hierarchyIntro": "Tu rango: {rank}. Tu cargo actual: {post}. Los puestos tienen titulares reales y pueden cambiar.",
     "underworld081.seat": "{post} — {name}",
     "underworld081.spontaneous": "El padrino te cuenta una propuesta de {sponsor}: podrías ocupar el puesto de {post}. «¿No lo sabías?», pregunta al ver tu sorpresa. «Le pregunté si de verdad era eso lo que quería. Ahora te toca responder a ti». Todavía no se ha decidido nada. Puedes aceptar la propuesta o rechazarla.",

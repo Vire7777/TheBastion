@@ -162,29 +162,6 @@ setup.NarrativeDiscovery = setup.NarrativeDiscovery || {};
         resolveAction(person, actionId) { return D.answer(person, actionId); }
     });
     const messages = {
-        fr: {
-            "ask.youth": "Lui demander ce qui s'est passé avec les autres",
-            "ask.mentor": "Lui demander qui manque encore ici",
-            "ask.bystander": "Lui demander ce qui a attiré son attention",
-            unavailable: "« Pas maintenant. »",
-            "cue.youth.work.a": "« Les corvées sont moins lourdes quand quelqu'un vous aide. »",
-            "cue.youth.work.b": "« Hier, quelqu'un a porté l'autre bout de ma caisse sans que je demande. Toute la journée a été plus légère. »",
-            "cue.youth.strain.a": "« Certains jours, je rentre par l'autre côté. C'est plus long, mais on y croise moins de monde. »",
-            "cue.youth.strain.b": "« Ceux qui décident toujours pour tout le monde, maintenant, je les laisse parler et je fais ce que je veux. »",
-            "cue.youth.loss.a": "« On est un de moins aux corvées. J'y pense plus souvent que je le dis. »",
-            "cue.youth.loss.b": "« Des fois, je fixe une place vide, et quelqu'un doit me secouer pour que je reprenne. »",
-            "cue.mentor.loss.a": "« Le travail continue. Mais il y a un établi où personne ne s'assoit. »",
-            "cue.mentor.loss.b": "« Les leçons ont repris, oui. Mais à chaque geste, quelqu'un dit : “avant, on faisait comme ça”. »",
-            "cue.bystander.work.a": "« Après les corvées, il y a des jeunes qui restent pour aider les autres. Ça, c'est nouveau. »",
-            "cue.bystander.work.b": "« J'en vois deux ou trois qui restent bosser ensemble après l'heure. Pas pour faire des bêtises, pour une fois. »",
-            "cue.bystander.strain.a": "« Chez les jeunes, il y en a qui ne se regardent plus en face. »",
-            "cue.bystander.strain.b": "« Aux corvées, l'ambiance n'est plus la même. Ça se sent tout de suite. »",
-            "cue.bystander.loss.a": "« Il y a une tête qu'on ne voit plus, ces temps-ci. »",
-            "cue.bystander.loss.b": "« Chez les jeunes, il y a une place que personne ne prend. »",
-            "observer.work": "« Je vois leurs habitudes, pas ce qu'ils se racontent. Si vous voulez savoir, parlez-leur. »",
-            "observer.strain": "« Je les vois s'éviter, oui. Ce qui s'est passé entre eux, je n'en sais rien, et je ne demande pas. »",
-            "observer.loss": "« Il y a une place vide. Pour le reste, demandez à quelqu'un d'autre. »"
-        },
         en: {
             "ask.youth": "Ask what has been happening with the others",
             "ask.mentor": "Ask who is still missed here",
@@ -207,52 +184,6 @@ setup.NarrativeDiscovery = setup.NarrativeDiscovery || {};
             "observer.work": "'I see their habits, not their private conversations. Ask them if you want to know.'",
             "observer.strain": "'I see them avoiding each other, yes. What happened between them, I don't know, and I don't ask.'",
             "observer.loss": "'There's an empty place. For the rest, ask someone else.'"
-        },
-        es: {
-            "ask.youth": "Preguntarle qué ha ocurrido con los demás",
-            "ask.mentor": "Preguntarle quién sigue haciendo falta aquí",
-            "ask.bystander": "Preguntarle qué le ha llamado la atención",
-            unavailable: "«Ahora no.»",
-            "cue.youth.work.a": "«Las tareas pesan menos cuando alguien te ayuda.»",
-            "cue.youth.work.b": "«Ayer alguien cogió el otro extremo de mi caja sin que se lo pidiera. Todo el día fue más ligero.»",
-            "cue.youth.strain.a": "«Algunos días vuelvo a casa por el otro lado. Es más largo, pero te cruzas con menos gente.»",
-            "cue.youth.strain.b": "«A los que siempre deciden por todos, ahora los dejo hablar y hago lo que quiero.»",
-            "cue.youth.loss.a": "«Somos uno menos en las tareas. Lo pienso más de lo que digo.»",
-            "cue.youth.loss.b": "«A veces me quedo mirando un sitio vacío hasta que alguien me sacude para que siga.»",
-            "cue.mentor.loss.a": "«El trabajo sigue. Pero hay un banco de trabajo donde nadie se sienta.»",
-            "cue.mentor.loss.b": "«Las clases han vuelto, sí. Pero en cada gesto alguien dice: “antes se hacía así”.»",
-            "cue.bystander.work.a": "«Después de las tareas, algunos jóvenes se quedan a ayudar a los demás. Eso es nuevo.»",
-            "cue.bystander.work.b": "«Veo a dos o tres que se quedan trabajando juntos después de la hora. Y no para hacer tonterías, por una vez.»",
-            "cue.bystander.strain.a": "«Hay jóvenes que ya no se miran a la cara.»",
-            "cue.bystander.strain.b": "«En las tareas el ambiente ya no es el mismo. Se nota enseguida.»",
-            "cue.bystander.loss.a": "«Últimamente hay una cara que ya no se ve.»",
-            "cue.bystander.loss.b": "«Entre los jóvenes hay un sitio que nadie ocupa.»",
-            "observer.work": "«Veo sus costumbres, no sus conversaciones. Preguntadles a ellos.»",
-            "observer.strain": "«Los veo evitarse, sí. Lo que pasó entre ellos, no lo sé, y no pregunto.»",
-            "observer.loss": "«Hay un sitio vacío. Para lo demás, pregúntele a otra persona.»"
-        },
-        hu: {
-            "ask.youth": "Megkérdezni, mi történt a többiekkel",
-            "ask.mentor": "Megkérdezni, ki hiányzik még innen",
-            "ask.bystander": "Megkérdezni, mi tűnt fel neki",
-            unavailable: "„Most nem.”",
-            "cue.youth.work.a": "„Könnyebb a munka, ha valaki segít.”",
-            "cue.youth.work.b": "„Tegnap valaki kérés nélkül megfogta a ládám másik végét. Az egész nap könnyebb lett tőle.”",
-            "cue.youth.strain.a": "„Van, hogy a másik irányból megyek haza. Hosszabb, de kevesebb emberbe botlik az ember.”",
-            "cue.youth.strain.b": "„Akik mindig mindenki helyett döntenek, azokat most hagyom beszélni, és azt csinálom, amit akarok.”",
-            "cue.youth.loss.a": "„Eggyel kevesebben vagyunk a munkánál. Többet gondolok rá, mint amennyit mondok.”",
-            "cue.youth.loss.b": "„Néha addig bámulok egy üres helyet, amíg valaki meg nem bök, hogy folytassam.”",
-            "cue.mentor.loss.a": "„A munka megy tovább. De van egy munkapad, amelyhez senki sem ül le.”",
-            "cue.mentor.loss.b": "„Az órák újraindultak, igen. De minden mozdulatnál valaki megjegyzi: »régen ezt másképp csináltuk«.”",
-            "cue.bystander.work.a": "„Munka után néhány fiatal ottmarad segíteni a többieknek. Ez új.”",
-            "cue.bystander.work.b": "„Látok kettőt-hármat, akik munka után is együtt dolgoznak. Most kivételesen nem rosszaságból.”",
-            "cue.bystander.strain.a": "„Van néhány fiatal, aki már nem néz egymás szemébe.”",
-            "cue.bystander.strain.b": "„A munkánál már nem olyan a hangulat. Rögtön érezni.”",
-            "cue.bystander.loss.a": "„Mostanában van egy arc, amit már nem látunk.”",
-            "cue.bystander.loss.b": "„A fiatalok között van egy hely, amit senki sem foglal el.”",
-            "observer.work": "„Naponta látom, hogyan viselkednek a közös munka közben, de a magánbeszélgetéseikről semmit sem tudok. Ha érdekel, kérdezd meg őket.”",
-            "observer.strain": "„Látom, hogy kerülik egymást, igen. Hogy mi történt köztük, nem tudom, és nem is kérdezem.”",
-            "observer.loss": "„Van egy üres hely. A többiről mást kell kérdezni.”"
         }
     };
     for (const [language, copy] of Object.entries(messages))

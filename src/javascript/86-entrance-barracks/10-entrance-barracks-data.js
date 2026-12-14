@@ -35,9 +35,9 @@ setup.EntranceBarracks.RECRUITMENT_QUESTIONS = Object.freeze({
 
 setup.EntranceBarracks.GRADES = [
     { id: "auxiliary", pay: 5, ration: 1, minutes: 240, minShifts: 0, minStanding: -100, skills: ["combat", "endurance", "composure", "survival"], activity: { intensity: "moderate", heat: "normal" }, hazard: { baseRisk: 2, injuryTypes: ["bruise", "cut", "laceration"] } },
-    { id: "gateGuard", pay: 9, ration: 1, minutes: 300, minShifts: 4, minStanding: 5, skills: ["combat", "endurance", "composure", "survival"], activity: { intensity: "moderate", heat: "normal" }, hazard: { baseRisk: 3, injuryTypes: ["bruise", "cut", "laceration"] } },
-    { id: "patrolGuard", pay: 14, ration: 2, minutes: 330, minShifts: 10, minStanding: 15, skills: ["combat", "endurance", "composure", "survival"], activity: { intensity: "moderate", heat: "normal" }, hazard: { baseRisk: 6, injuryTypes: ["bruise", "cut", "laceration"] } },
-    { id: "watchSergeant", pay: 20, ration: 2, minutes: 360, minShifts: 22, minStanding: 30, skills: ["combat", "endurance", "composure", "survival"], activity: { intensity: "light", heat: "normal" }, hazard: { baseRisk: 4, injuryTypes: ["bruise", "cut", "laceration"] } }
+    { id: "gateGuard", pay: 8, ration: 1, minutes: 300, minShifts: 4, minStanding: 5, skills: ["combat", "endurance", "composure", "survival"], activity: { intensity: "moderate", heat: "normal" }, hazard: { baseRisk: 3, injuryTypes: ["bruise", "cut", "laceration"] } },
+    { id: "patrolGuard", pay: 11, ration: 2, minutes: 330, minShifts: 10, minStanding: 15, skills: ["combat", "endurance", "composure", "survival"], activity: { intensity: "moderate", heat: "normal" }, hazard: { baseRisk: 6, injuryTypes: ["bruise", "cut", "laceration"] } },
+    { id: "watchSergeant", pay: 15, ration: 2, minutes: 360, minShifts: 22, minStanding: 30, skills: ["combat", "endurance", "composure", "survival"], activity: { intensity: "light", heat: "normal" }, hazard: { baseRisk: 4, injuryTypes: ["bruise", "cut", "laceration"] } }
 ];
 
 setup.EntranceBarracks.CASUAL_JOBS = {

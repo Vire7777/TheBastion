@@ -242,7 +242,7 @@ try {
         const weights=S.storyWeights();
         const chapters=typeof S.nextStoryChapter==='function';
         const generationObserver=setup.ConversationProviders.renderedObservers.some(
-          ([owner,method])=>owner==='ResidentGenerations061'&&method==='observeDisplayed');
+          ([owner,method])=>owner==='ResidentGenerations'&&method==='observeDisplayed');
         return {translations,modules,providers:providers.length,weights,chapters,generationObserver,
           version:setup.GAME_VERSION,ageGate:State.passage};
       })()`)})`,

@@ -36,6 +36,18 @@
             "path": "45-central-square/63-art-copy.js"
           },
           {
+            "id": "art-copy-fr",
+            "path": "45-central-square/63-art-copy-fr.js"
+          },
+          {
+            "id": "art-copy-es",
+            "path": "45-central-square/63-art-copy-es.js"
+          },
+          {
+            "id": "art-copy-hu",
+            "path": "45-central-square/63-art-copy-hu.js"
+          },
+          {
             "id": "art-career",
             "path": "45-central-square/64-art-career.js"
           },
@@ -52,8 +64,32 @@
             "path": "45-central-square/67-expedition-art.js"
           },
           {
+            "id": "expedition-art-fr",
+            "path": "45-central-square/67-expedition-art-fr.js"
+          },
+          {
+            "id": "expedition-art-es",
+            "path": "45-central-square/67-expedition-art-es.js"
+          },
+          {
+            "id": "expedition-art-hu",
+            "path": "45-central-square/67-expedition-art-hu.js"
+          },
+          {
             "id": "art-arrivals-copy",
             "path": "45-central-square/68-art-arrivals-copy.js"
+          },
+          {
+            "id": "art-arrivals-copy-fr",
+            "path": "45-central-square/68-art-arrivals-copy-fr.js"
+          },
+          {
+            "id": "art-arrivals-copy-es",
+            "path": "45-central-square/68-art-arrivals-copy-es.js"
+          },
+          {
+            "id": "art-arrivals-copy-hu",
+            "path": "45-central-square/68-art-arrivals-copy-hu.js"
           },
           {
             "id": "market-stalls",
@@ -68,6 +104,18 @@
             "path": "45-central-square/71-art-studio-copy.js"
           },
           {
+            "id": "artist-studio-copy-fr",
+            "path": "45-central-square/71-art-studio-copy-fr.js"
+          },
+          {
+            "id": "artist-studio-copy-es",
+            "path": "45-central-square/71-art-studio-copy-es.js"
+          },
+          {
+            "id": "artist-studio-copy-hu",
+            "path": "45-central-square/71-art-studio-copy-hu.js"
+          },
+          {
             "id": "artist-studio-social",
             "path": "45-central-square/72-art-studio-social.js"
           },
@@ -78,6 +126,18 @@
           {
             "id": "artist-incidents-copy",
             "path": "45-central-square/74-art-studio-incidents-copy.js"
+          },
+          {
+            "id": "artist-incidents-copy-fr",
+            "path": "45-central-square/74-art-studio-incidents-copy-fr.js"
+          },
+          {
+            "id": "artist-incidents-copy-es",
+            "path": "45-central-square/74-art-studio-incidents-copy-es.js"
+          },
+          {
+            "id": "artist-incidents-copy-hu",
+            "path": "45-central-square/74-art-studio-incidents-copy-hu.js"
           }
         ]
       },
@@ -156,6 +216,46 @@
             "path": "81-lower-district/55-lower-district-sex-work.js"
           },
           {
+            "id": "sex-work-standing",
+            "path": "81-lower-district/56-lower-district-sex-work-standing.js"
+          },
+          {
+            "id": "sex-work-standing-copy-en",
+            "path": "81-lower-district/57-sex-work-standing-copy-en.js"
+          },
+          {
+            "id": "sex-work-standing-copy-fr",
+            "path": "81-lower-district/57-sex-work-standing-copy-fr.js"
+          },
+          {
+            "id": "sex-work-standing-copy-es",
+            "path": "81-lower-district/57-sex-work-standing-copy-es.js"
+          },
+          {
+            "id": "sex-work-standing-copy-hu",
+            "path": "81-lower-district/57-sex-work-standing-copy-hu.js"
+          },
+          {
+            "id": "sex-work-risks",
+            "path": "81-lower-district/58-lower-district-sex-work-risks.js"
+          },
+          {
+            "id": "sex-work-risks-copy-en",
+            "path": "81-lower-district/59-sex-work-risks-copy-en.js"
+          },
+          {
+            "id": "sex-work-risks-copy-fr",
+            "path": "81-lower-district/59-sex-work-risks-copy-fr.js"
+          },
+          {
+            "id": "sex-work-risks-copy-es",
+            "path": "81-lower-district/59-sex-work-risks-copy-es.js"
+          },
+          {
+            "id": "sex-work-risks-copy-hu",
+            "path": "81-lower-district/59-sex-work-risks-copy-hu.js"
+          },
+          {
             "id": "underworld-career",
             "path": "81-lower-district/underworld/41-underworld-career.js"
           },
@@ -182,6 +282,18 @@
           {
             "id": "underworld-copy",
             "path": "81-lower-district/underworld/copy/44-underworld-copy.js"
+          },
+          {
+            "id": "underworld-copy-fr",
+            "path": "81-lower-district/underworld/copy/44-underworld-copy-fr.js"
+          },
+          {
+            "id": "underworld-copy-es",
+            "path": "81-lower-district/underworld/copy/44-underworld-copy-es.js"
+          },
+          {
+            "id": "underworld-copy-hu",
+            "path": "81-lower-district/underworld/copy/44-underworld-copy-hu.js"
           },
           {
             "id": "underworld-ethos",
@@ -366,8 +478,32 @@
         "folder": "82-upper-district",
         "extensions": [
           {
+            "id": "interface-fr",
+            "path": "82-upper-district/60-upper-district-interface-fr.js"
+          },
+          {
+            "id": "interface-es",
+            "path": "82-upper-district/60-upper-district-interface-es.js"
+          },
+          {
+            "id": "interface-hu",
+            "path": "82-upper-district/60-upper-district-interface-hu.js"
+          },
+          {
             "id": "underworld-venues",
             "path": "82-upper-district/55-underworld-venues.js"
+          },
+          {
+            "id": "underworld-venues-fr",
+            "path": "82-upper-district/55-underworld-venues-fr.js"
+          },
+          {
+            "id": "underworld-venues-es",
+            "path": "82-upper-district/55-underworld-venues-es.js"
+          },
+          {
+            "id": "underworld-venues-hu",
+            "path": "82-upper-district/55-underworld-venues-hu.js"
           },
           {
             "id": "gaming-management",
@@ -426,6 +562,18 @@
           {
             "id": "scapegoat-texts",
             "path": "83-council-house/58-scapegoat-texts.js"
+          },
+          {
+            "id": "scapegoat-texts-fr",
+            "path": "83-council-house/58-scapegoat-texts-fr.js"
+          },
+          {
+            "id": "scapegoat-texts-es",
+            "path": "83-council-house/58-scapegoat-texts-es.js"
+          },
+          {
+            "id": "scapegoat-texts-hu",
+            "path": "83-council-house/58-scapegoat-texts-hu.js"
           },
           {
             "id": "scapegoat-aftereffects",
@@ -755,11 +903,47 @@
       ]
     },
     {
+      "id": "core.encyclopedia-bestiary",
+      "path": "10-core/14-encyclopedia-bestiary.js",
+      "after": [
+        "core.book-library-catalogue"
+      ]
+    },
+    {
+      "id": "core.encyclopedia-bestiary-copy-en",
+      "path": "10-core/14-encyclopedia-bestiary-copy-en.js",
+      "after": [
+        "languages.en"
+      ]
+    },
+    {
+      "id": "core.encyclopedia-bestiary-copy-fr",
+      "path": "10-core/14-encyclopedia-bestiary-copy-fr.js",
+      "after": [
+        "languages.fr"
+      ]
+    },
+    {
+      "id": "core.encyclopedia-bestiary-copy-es",
+      "path": "10-core/14-encyclopedia-bestiary-copy-es.js",
+      "after": [
+        "languages.es"
+      ]
+    },
+    {
+      "id": "core.encyclopedia-bestiary-copy-hu",
+      "path": "10-core/14-encyclopedia-bestiary-copy-hu.js",
+      "after": [
+        "languages.hu"
+      ]
+    },
+    {
       "id": "core.book-library",
       "path": "10-core/13-book-library.js",
       "after": [
         "core.book-library-catalogue",
-        "languages.hu"
+        "languages.hu",
+        "core.encyclopedia-bestiary"
       ]
     },
     {
@@ -909,6 +1093,13 @@
       ]
     },
     {
+      "id": "core.text-size",
+      "path": "10-core/11-text-size.js",
+      "after": [
+        "core.core-utils"
+      ]
+    },
+    {
       "id": "core.scene-audio",
       "path": "10-core/11-scene-audio.js",
       "after": [
@@ -930,6 +1121,27 @@
       "after": [
         "languages.core",
         "core.core-utils"
+      ]
+    },
+    {
+      "id": "core.district-ui-fr",
+      "path": "10-core/15-district-ui-fr.js",
+      "after": [
+        "core.district-ui"
+      ]
+    },
+    {
+      "id": "core.district-ui-es",
+      "path": "10-core/15-district-ui-es.js",
+      "after": [
+        "core.district-ui"
+      ]
+    },
+    {
+      "id": "core.district-ui-hu",
+      "path": "10-core/15-district-ui-hu.js",
+      "after": [
+        "core.district-ui"
       ]
     },
     {
@@ -1065,6 +1277,27 @@
       "after": [
         "languages.core",
         "character.gambling-luck"
+      ]
+    },
+    {
+      "id": "character.gambling-luck-copy-fr",
+      "path": "20-character/17-gambling-luck-copy-fr.js",
+      "after": [
+        "character.gambling-luck-copy"
+      ]
+    },
+    {
+      "id": "character.gambling-luck-copy-es",
+      "path": "20-character/17-gambling-luck-copy-es.js",
+      "after": [
+        "character.gambling-luck-copy"
+      ]
+    },
+    {
+      "id": "character.gambling-luck-copy-hu",
+      "path": "20-character/17-gambling-luck-copy-hu.js",
+      "after": [
+        "character.gambling-luck-copy"
       ]
     },
     {
@@ -1337,6 +1570,27 @@
       ]
     },
     {
+      "id": "world.meetings-translations-fr",
+      "path": "40-world/13-meetings-translations-fr.js",
+      "after": [
+        "world.meetings-translations"
+      ]
+    },
+    {
+      "id": "world.meetings-translations-es",
+      "path": "40-world/13-meetings-translations-es.js",
+      "after": [
+        "world.meetings-translations"
+      ]
+    },
+    {
+      "id": "world.meetings-translations-hu",
+      "path": "40-world/13-meetings-translations-hu.js",
+      "after": [
+        "world.meetings-translations"
+      ]
+    },
+    {
       "id": "world.conversation-ui",
       "path": "40-world/11-world-conversation-ui.js",
       "after": [
@@ -1407,12 +1661,54 @@
       ]
     },
     {
+      "id": "world.story-objects-fr",
+      "path": "40-world/31-story-objects-fr.js",
+      "after": [
+        "world.story-objects"
+      ]
+    },
+    {
+      "id": "world.story-objects-es",
+      "path": "40-world/31-story-objects-es.js",
+      "after": [
+        "world.story-objects"
+      ]
+    },
+    {
+      "id": "world.story-objects-hu",
+      "path": "40-world/31-story-objects-hu.js",
+      "after": [
+        "world.story-objects"
+      ]
+    },
+    {
       "id": "world.debt-notebook",
       "path": "40-world/32-debt-notebook.js",
       "after": [
         "world.story-objects",
         "core.conversation-providers",
         "core.event-ledger"
+      ]
+    },
+    {
+      "id": "world.debt-notebook-fr",
+      "path": "40-world/32-debt-notebook-fr.js",
+      "after": [
+        "world.debt-notebook"
+      ]
+    },
+    {
+      "id": "world.debt-notebook-es",
+      "path": "40-world/32-debt-notebook-es.js",
+      "after": [
+        "world.debt-notebook"
+      ]
+    },
+    {
+      "id": "world.debt-notebook-hu",
+      "path": "40-world/32-debt-notebook-hu.js",
+      "after": [
+        "world.debt-notebook"
       ]
     },
     {
@@ -1614,6 +1910,27 @@
       ]
     },
     {
+      "id": "district.central-square.art-copy-fr",
+      "path": "45-central-square/63-art-copy-fr.js",
+      "after": [
+        "district.central-square.art-copy"
+      ]
+    },
+    {
+      "id": "district.central-square.art-copy-es",
+      "path": "45-central-square/63-art-copy-es.js",
+      "after": [
+        "district.central-square.art-copy"
+      ]
+    },
+    {
+      "id": "district.central-square.art-copy-hu",
+      "path": "45-central-square/63-art-copy-hu.js",
+      "after": [
+        "district.central-square.art-copy"
+      ]
+    },
+    {
       "id": "district.central-square.art-career",
       "path": "45-central-square/64-art-career.js",
       "after": [
@@ -1645,11 +1962,53 @@
       ]
     },
     {
+      "id": "district.central-square.expedition-art-fr",
+      "path": "45-central-square/67-expedition-art-fr.js",
+      "after": [
+        "district.central-square.expedition-art"
+      ]
+    },
+    {
+      "id": "district.central-square.expedition-art-es",
+      "path": "45-central-square/67-expedition-art-es.js",
+      "after": [
+        "district.central-square.expedition-art"
+      ]
+    },
+    {
+      "id": "district.central-square.expedition-art-hu",
+      "path": "45-central-square/67-expedition-art-hu.js",
+      "after": [
+        "district.central-square.expedition-art"
+      ]
+    },
+    {
       "id": "district.central-square.art-arrivals-copy",
       "path": "45-central-square/68-art-arrivals-copy.js",
       "after": [
         "district.central-square.expedition-art",
         "languages.core"
+      ]
+    },
+    {
+      "id": "district.central-square.art-arrivals-copy-fr",
+      "path": "45-central-square/68-art-arrivals-copy-fr.js",
+      "after": [
+        "district.central-square.art-arrivals-copy"
+      ]
+    },
+    {
+      "id": "district.central-square.art-arrivals-copy-es",
+      "path": "45-central-square/68-art-arrivals-copy-es.js",
+      "after": [
+        "district.central-square.art-arrivals-copy"
+      ]
+    },
+    {
+      "id": "district.central-square.art-arrivals-copy-hu",
+      "path": "45-central-square/68-art-arrivals-copy-hu.js",
+      "after": [
+        "district.central-square.art-arrivals-copy"
       ]
     },
     {
@@ -2151,6 +2510,27 @@
       ]
     },
     {
+      "id": "npc.mentor-turnover-i18n-fr",
+      "path": "50-npc/16-mentor-turnover-i18n-fr.js",
+      "after": [
+        "npc.mentor-turnover-i18n"
+      ]
+    },
+    {
+      "id": "npc.mentor-turnover-i18n-es",
+      "path": "50-npc/16-mentor-turnover-i18n-es.js",
+      "after": [
+        "npc.mentor-turnover-i18n"
+      ]
+    },
+    {
+      "id": "npc.mentor-turnover-i18n-hu",
+      "path": "50-npc/16-mentor-turnover-i18n-hu.js",
+      "after": [
+        "npc.mentor-turnover-i18n"
+      ]
+    },
+    {
       "id": "npc.schedule-hooks",
       "path": "50-npc/19-npc-schedule-hooks.js",
       "after": [
@@ -2441,6 +2821,27 @@
       ]
     },
     {
+      "id": "npc.social-aftermath-translations-fr",
+      "path": "50-npc/47-npc-social-aftermath-translations-fr.js",
+      "after": [
+        "npc.social-aftermath-translations"
+      ]
+    },
+    {
+      "id": "npc.social-aftermath-translations-es",
+      "path": "50-npc/47-npc-social-aftermath-translations-es.js",
+      "after": [
+        "npc.social-aftermath-translations"
+      ]
+    },
+    {
+      "id": "npc.social-aftermath-translations-hu",
+      "path": "50-npc/47-npc-social-aftermath-translations-hu.js",
+      "after": [
+        "npc.social-aftermath-translations"
+      ]
+    },
+    {
       "id": "npc.social-ripples",
       "path": "50-npc/48-npc-social-ripples.js",
       "after": [
@@ -2458,10 +2859,52 @@
       ]
     },
     {
+      "id": "npc.social-ripples-translations-fr",
+      "path": "50-npc/49-npc-social-ripples-translations-fr.js",
+      "after": [
+        "npc.social-ripples-translations"
+      ]
+    },
+    {
+      "id": "npc.social-ripples-translations-es",
+      "path": "50-npc/49-npc-social-ripples-translations-es.js",
+      "after": [
+        "npc.social-ripples-translations"
+      ]
+    },
+    {
+      "id": "npc.social-ripples-translations-hu",
+      "path": "50-npc/49-npc-social-ripples-translations-hu.js",
+      "after": [
+        "npc.social-ripples-translations"
+      ]
+    },
+    {
       "id": "npc.social-autonomy-texts",
       "path": "50-npc/53-npc-social-autonomy-texts.js",
       "after": [
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.social-autonomy-texts-fr",
+      "path": "50-npc/53-npc-social-autonomy-texts-fr.js",
+      "after": [
+        "npc.social-autonomy-texts"
+      ]
+    },
+    {
+      "id": "npc.social-autonomy-texts-es",
+      "path": "50-npc/53-npc-social-autonomy-texts-es.js",
+      "after": [
+        "npc.social-autonomy-texts"
+      ]
+    },
+    {
+      "id": "npc.social-autonomy-texts-hu",
+      "path": "50-npc/53-npc-social-autonomy-texts-hu.js",
+      "after": [
+        "npc.social-autonomy-texts"
       ]
     },
     {
@@ -2481,6 +2924,27 @@
       "path": "50-npc/53b-power-lever-texts.js",
       "after": [
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.power-lever-texts-fr",
+      "path": "50-npc/53b-power-lever-texts-fr.js",
+      "after": [
+        "npc.power-lever-texts"
+      ]
+    },
+    {
+      "id": "npc.power-lever-texts-es",
+      "path": "50-npc/53b-power-lever-texts-es.js",
+      "after": [
+        "npc.power-lever-texts"
+      ]
+    },
+    {
+      "id": "npc.power-lever-texts-hu",
+      "path": "50-npc/53b-power-lever-texts-hu.js",
+      "after": [
+        "npc.power-lever-texts"
       ]
     },
     {
@@ -2516,6 +2980,27 @@
       "path": "50-npc/56-resident-echoes-texts.js",
       "after": [
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.resident-echoes-texts-fr",
+      "path": "50-npc/56-resident-echoes-texts-fr.js",
+      "after": [
+        "npc.resident-echoes-texts"
+      ]
+    },
+    {
+      "id": "npc.resident-echoes-texts-es",
+      "path": "50-npc/56-resident-echoes-texts-es.js",
+      "after": [
+        "npc.resident-echoes-texts"
+      ]
+    },
+    {
+      "id": "npc.resident-echoes-texts-hu",
+      "path": "50-npc/56-resident-echoes-texts-hu.js",
+      "after": [
+        "npc.resident-echoes-texts"
       ]
     },
     {
@@ -2951,6 +3436,27 @@
       ]
     },
     {
+      "id": "world.story-event-arcs-fr",
+      "path": "40-world/38-story-event-arcs-fr.js",
+      "after": [
+        "world.story-event-arcs"
+      ]
+    },
+    {
+      "id": "world.story-event-arcs-es",
+      "path": "40-world/38-story-event-arcs-es.js",
+      "after": [
+        "world.story-event-arcs"
+      ]
+    },
+    {
+      "id": "world.story-event-arcs-hu",
+      "path": "40-world/38-story-event-arcs-hu.js",
+      "after": [
+        "world.story-event-arcs"
+      ]
+    },
+    {
       "id": "housing.expansion-interface",
       "path": "80-housing/13-housing-expansion-interface.js",
       "after": [
@@ -3058,6 +3564,91 @@
       ]
     },
     {
+      "id": "district.lower-district.sex-work-standing",
+      "path": "81-lower-district/56-lower-district-sex-work-standing.js",
+      "after": [
+        "district.lower-district.sex-work"
+      ]
+    },
+    {
+      "id": "district.lower-district.sex-work-standing-copy-en",
+      "path": "81-lower-district/57-sex-work-standing-copy-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.sex-work-standing-copy-fr",
+      "path": "81-lower-district/57-sex-work-standing-copy-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.lower-district.sex-work-standing-copy-en"
+      ]
+    },
+    {
+      "id": "district.lower-district.sex-work-standing-copy-es",
+      "path": "81-lower-district/57-sex-work-standing-copy-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.lower-district.sex-work-standing-copy-fr"
+      ]
+    },
+    {
+      "id": "district.lower-district.sex-work-standing-copy-hu",
+      "path": "81-lower-district/57-sex-work-standing-copy-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.lower-district.sex-work-standing-copy-es"
+      ]
+    },
+    {
+      "id": "district.lower-district.sex-work-risks",
+      "path": "81-lower-district/58-lower-district-sex-work-risks.js",
+      "after": [
+        "district.lower-district.sex-work-standing",
+        "district.infirmary.economy"
+      ]
+    },
+    {
+      "id": "district.lower-district.sex-work-risks-copy-en",
+      "path": "81-lower-district/59-sex-work-risks-copy-en.js",
+      "after": [
+        "core.core-utils",
+        "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.sex-work-risks-copy-fr",
+      "path": "81-lower-district/59-sex-work-risks-copy-fr.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.lower-district.sex-work-risks-copy-en"
+      ]
+    },
+    {
+      "id": "district.lower-district.sex-work-risks-copy-es",
+      "path": "81-lower-district/59-sex-work-risks-copy-es.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.lower-district.sex-work-risks-copy-fr"
+      ]
+    },
+    {
+      "id": "district.lower-district.sex-work-risks-copy-hu",
+      "path": "81-lower-district/59-sex-work-risks-copy-hu.js",
+      "after": [
+        "core.core-utils",
+        "languages.core",
+        "district.lower-district.sex-work-risks-copy-es"
+      ]
+    },
+    {
       "id": "district.upper-district.texts-en",
       "path": "82-upper-district/00-upper-district-texts-en.js",
       "after": [
@@ -3135,6 +3726,27 @@
       "after": [
         "district.upper-district.events",
         "rumours.interface"
+      ]
+    },
+    {
+      "id": "district.upper-district.interface-fr",
+      "path": "82-upper-district/60-upper-district-interface-fr.js",
+      "after": [
+        "district.upper-district.interface"
+      ]
+    },
+    {
+      "id": "district.upper-district.interface-es",
+      "path": "82-upper-district/60-upper-district-interface-es.js",
+      "after": [
+        "district.upper-district.interface"
+      ]
+    },
+    {
+      "id": "district.upper-district.interface-hu",
+      "path": "82-upper-district/60-upper-district-interface-hu.js",
+      "after": [
+        "district.upper-district.interface"
       ]
     },
     {
@@ -3263,6 +3875,27 @@
       "after": [
         "district.council-house.scapegoat-system",
         "languages.core"
+      ]
+    },
+    {
+      "id": "district.council-house.scapegoat-texts-fr",
+      "path": "83-council-house/58-scapegoat-texts-fr.js",
+      "after": [
+        "district.council-house.scapegoat-texts"
+      ]
+    },
+    {
+      "id": "district.council-house.scapegoat-texts-es",
+      "path": "83-council-house/58-scapegoat-texts-es.js",
+      "after": [
+        "district.council-house.scapegoat-texts"
+      ]
+    },
+    {
+      "id": "district.council-house.scapegoat-texts-hu",
+      "path": "83-council-house/58-scapegoat-texts-hu.js",
+      "after": [
+        "district.council-house.scapegoat-texts"
       ]
     },
     {
@@ -3669,6 +4302,27 @@
       ]
     },
     {
+      "id": "npc.daily-variety-texts-fr",
+      "path": "50-npc/53d-npc-daily-variety-texts-fr.js",
+      "after": [
+        "npc.daily-variety-texts"
+      ]
+    },
+    {
+      "id": "npc.daily-variety-texts-es",
+      "path": "50-npc/53d-npc-daily-variety-texts-es.js",
+      "after": [
+        "npc.daily-variety-texts"
+      ]
+    },
+    {
+      "id": "npc.daily-variety-texts-hu",
+      "path": "50-npc/53d-npc-daily-variety-texts-hu.js",
+      "after": [
+        "npc.daily-variety-texts"
+      ]
+    },
+    {
       "id": "drugs.effects",
       "path": "52-drugs/14-drug-effects.js",
       "after": [
@@ -3723,6 +4377,27 @@
       ]
     },
     {
+      "id": "drugs.social-voices-fr",
+      "path": "52-drugs/18-mycelium-voices-fr.js",
+      "after": [
+        "drugs.social-voices"
+      ]
+    },
+    {
+      "id": "drugs.social-voices-es",
+      "path": "52-drugs/18-mycelium-voices-es.js",
+      "after": [
+        "drugs.social-voices"
+      ]
+    },
+    {
+      "id": "drugs.social-voices-hu",
+      "path": "52-drugs/18-mycelium-voices-hu.js",
+      "after": [
+        "drugs.social-voices"
+      ]
+    },
+    {
       "id": "drugs.substances",
       "path": "52-drugs/19-substances.js",
       "after": [
@@ -3737,6 +4412,181 @@
       "after": [
         "drugs.substances",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "drugs.substances-copy-fr",
+      "path": "52-drugs/20-substances-copy-fr.js",
+      "after": [
+        "drugs.substances-copy"
+      ]
+    },
+    {
+      "id": "drugs.substances-copy-es",
+      "path": "52-drugs/20-substances-copy-es.js",
+      "after": [
+        "drugs.substances-copy"
+      ]
+    },
+    {
+      "id": "drugs.substances-copy-hu",
+      "path": "52-drugs/20-substances-copy-hu.js",
+      "after": [
+        "drugs.substances-copy"
+      ]
+    },
+    {
+      "id": "drugs.predation",
+      "path": "52-drugs/21-drug-predation.js",
+      "after": [
+        "drugs.substances",
+        "clandestine.conversation",
+        "drugs.circulation",
+        "core.world-time-hooks",
+        "core.conversation-providers"
+      ]
+    },
+    {
+      "id": "drugs.predation-copy-en",
+      "path": "52-drugs/22-drug-predation-copy-en.js",
+      "after": [
+        "languages.core",
+        "drugs.copy-en"
+      ]
+    },
+    {
+      "id": "drugs.predation-copy-fr",
+      "path": "52-drugs/22-drug-predation-copy-fr.js",
+      "after": [
+        "drugs.predation-copy-en"
+      ]
+    },
+    {
+      "id": "drugs.predation-copy-es",
+      "path": "52-drugs/22-drug-predation-copy-es.js",
+      "after": [
+        "drugs.predation-copy-en"
+      ]
+    },
+    {
+      "id": "drugs.predation-copy-hu",
+      "path": "52-drugs/22-drug-predation-copy-hu.js",
+      "after": [
+        "drugs.predation-copy-en"
+      ]
+    },
+    {
+      "id": "drugs.reckoning",
+      "path": "52-drugs/23-drug-reckoning.js",
+      "after": [
+        "drugs.predation",
+        "world.context-events-system",
+        "clandestine.trade"
+      ]
+    },
+    {
+      "id": "drugs.reckoning-copy-en",
+      "path": "52-drugs/24-drug-reckoning-copy-en.js",
+      "after": [
+        "languages.core",
+        "drugs.predation-copy-en"
+      ]
+    },
+    {
+      "id": "drugs.reckoning-copy-fr",
+      "path": "52-drugs/24-drug-reckoning-copy-fr.js",
+      "after": [
+        "drugs.reckoning-copy-en"
+      ]
+    },
+    {
+      "id": "drugs.reckoning-copy-es",
+      "path": "52-drugs/24-drug-reckoning-copy-es.js",
+      "after": [
+        "drugs.reckoning-copy-en"
+      ]
+    },
+    {
+      "id": "drugs.reckoning-copy-hu",
+      "path": "52-drugs/24-drug-reckoning-copy-hu.js",
+      "after": [
+        "drugs.reckoning-copy-en"
+      ]
+    },
+    {
+      "id": "crises.copy-en",
+      "path": "54-city-crises/00-city-crises-copy-en.js",
+      "after": [
+        "languages.core"
+      ]
+    },
+    {
+      "id": "crises.system",
+      "path": "54-city-crises/10-city-crises.js",
+      "after": [
+        "crises.copy-en",
+        "core.world-time-hooks",
+        "core.difficulty",
+        "world.context-events-system",
+        "world.dirty-economy-system",
+        "world.bastion-hope-system",
+        "world.inventory-system",
+        "rumours.system",
+        "survival.system",
+        "survival.activity-system",
+        "npc.personal-economy",
+        "interactions.resolution-system",
+        "housing.expansion-state",
+        "world.sabotage-system"
+      ]
+    },
+    {
+      "id": "crises.copy-fr",
+      "path": "54-city-crises/01-city-crises-copy-fr.js",
+      "after": [
+        "crises.copy-en"
+      ]
+    },
+    {
+      "id": "crises.copy-es",
+      "path": "54-city-crises/02-city-crises-copy-es.js",
+      "after": [
+        "crises.copy-en"
+      ]
+    },
+    {
+      "id": "crises.copy-hu",
+      "path": "54-city-crises/03-city-crises-copy-hu.js",
+      "after": [
+        "crises.copy-en"
+      ]
+    },
+    {
+      "id": "crises.news-copy-en",
+      "path": "54-city-crises/04-city-crises-news-copy-en.js",
+      "after": [
+        "crises.copy-en"
+      ]
+    },
+    {
+      "id": "crises.news-copy-fr",
+      "path": "54-city-crises/05-city-crises-news-copy-fr.js",
+      "after": [
+        "crises.copy-fr"
+      ]
+    },
+    {
+      "id": "crises.news-copy-es",
+      "path": "54-city-crises/06-city-crises-news-copy-es.js",
+      "after": [
+        "crises.copy-es"
+      ]
+    },
+    {
+      "id": "crises.news-copy-hu",
+      "path": "54-city-crises/07-city-crises-news-copy-hu.js",
+      "after": [
+        "crises.copy-hu"
       ]
     },
     {
@@ -3826,6 +4676,27 @@
       ]
     },
     {
+      "id": "world.long-story-arcs-fr",
+      "path": "40-world/39-long-story-arcs-fr.js",
+      "after": [
+        "world.long-story-arcs"
+      ]
+    },
+    {
+      "id": "world.long-story-arcs-es",
+      "path": "40-world/39-long-story-arcs-es.js",
+      "after": [
+        "world.long-story-arcs"
+      ]
+    },
+    {
+      "id": "world.long-story-arcs-hu",
+      "path": "40-world/39-long-story-arcs-hu.js",
+      "after": [
+        "world.long-story-arcs"
+      ]
+    },
+    {
       "id": "world.witcher-consequence-events",
       "path": "40-world/40-witcher-consequence-events.js",
       "after": [
@@ -3836,6 +4707,27 @@
         "world.dirty-economy-system",
         "interactions.fight-minigame",
         "rumours.system"
+      ]
+    },
+    {
+      "id": "world.witcher-consequence-events-fr",
+      "path": "40-world/40-witcher-consequence-events-fr.js",
+      "after": [
+        "world.witcher-consequence-events"
+      ]
+    },
+    {
+      "id": "world.witcher-consequence-events-es",
+      "path": "40-world/40-witcher-consequence-events-es.js",
+      "after": [
+        "world.witcher-consequence-events"
+      ]
+    },
+    {
+      "id": "world.witcher-consequence-events-hu",
+      "path": "40-world/40-witcher-consequence-events-hu.js",
+      "after": [
+        "world.witcher-consequence-events"
       ]
     },
     {
@@ -3937,6 +4829,27 @@
       ]
     },
     {
+      "id": "living-stories.install-fr",
+      "path": "88-living-stories/90-living-stories-install-fr.js",
+      "after": [
+        "living-stories.install"
+      ]
+    },
+    {
+      "id": "living-stories.install-es",
+      "path": "88-living-stories/90-living-stories-install-es.js",
+      "after": [
+        "living-stories.install"
+      ]
+    },
+    {
+      "id": "living-stories.install-hu",
+      "path": "88-living-stories/90-living-stories-install-hu.js",
+      "after": [
+        "living-stories.install"
+      ]
+    },
+    {
       "id": "living-stories.connections",
       "path": "88-living-stories/95-story-connections.js",
       "after": [
@@ -3944,10 +4857,52 @@
       ]
     },
     {
+      "id": "living-stories.connections-fr",
+      "path": "88-living-stories/95-story-connections-fr.js",
+      "after": [
+        "living-stories.connections"
+      ]
+    },
+    {
+      "id": "living-stories.connections-es",
+      "path": "88-living-stories/95-story-connections-es.js",
+      "after": [
+        "living-stories.connections"
+      ]
+    },
+    {
+      "id": "living-stories.connections-hu",
+      "path": "88-living-stories/95-story-connections-hu.js",
+      "after": [
+        "living-stories.connections"
+      ]
+    },
+    {
       "id": "npc.narrative-opportunities-texts",
       "path": "50-npc/57-narrative-opportunities-texts.js",
       "after": [
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.narrative-opportunities-texts-fr",
+      "path": "50-npc/57-narrative-opportunities-texts-fr.js",
+      "after": [
+        "npc.narrative-opportunities-texts"
+      ]
+    },
+    {
+      "id": "npc.narrative-opportunities-texts-es",
+      "path": "50-npc/57-narrative-opportunities-texts-es.js",
+      "after": [
+        "npc.narrative-opportunities-texts"
+      ]
+    },
+    {
+      "id": "npc.narrative-opportunities-texts-hu",
+      "path": "50-npc/57-narrative-opportunities-texts-hu.js",
+      "after": [
+        "npc.narrative-opportunities-texts"
       ]
     },
     {
@@ -3961,6 +4916,27 @@
         "core.conversation-providers",
         "core.world-time-hooks",
         "npc.life-history"
+      ]
+    },
+    {
+      "id": "npc.narrative-opportunities-fr",
+      "path": "50-npc/57-narrative-opportunities-fr.js",
+      "after": [
+        "npc.narrative-opportunities"
+      ]
+    },
+    {
+      "id": "npc.narrative-opportunities-es",
+      "path": "50-npc/57-narrative-opportunities-es.js",
+      "after": [
+        "npc.narrative-opportunities"
+      ]
+    },
+    {
+      "id": "npc.narrative-opportunities-hu",
+      "path": "50-npc/57-narrative-opportunities-hu.js",
+      "after": [
+        "npc.narrative-opportunities"
       ]
     },
     {
@@ -3986,12 +4962,54 @@
       ]
     },
     {
+      "id": "world.public-social-fr",
+      "path": "40-world/38-public-social-fr.js",
+      "after": [
+        "world.public-social"
+      ]
+    },
+    {
+      "id": "world.public-social-es",
+      "path": "40-world/38-public-social-es.js",
+      "after": [
+        "world.public-social"
+      ]
+    },
+    {
+      "id": "world.public-social-hu",
+      "path": "40-world/38-public-social-hu.js",
+      "after": [
+        "world.public-social"
+      ]
+    },
+    {
       "id": "npc.causal-continuity-texts",
       "path": "50-npc/53f-npc-causal-continuity-texts.js",
       "after": [
         "npc.causal-continuity",
         "npc.daily-variety-texts",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.causal-continuity-texts-fr",
+      "path": "50-npc/53f-npc-causal-continuity-texts-fr.js",
+      "after": [
+        "npc.causal-continuity-texts"
+      ]
+    },
+    {
+      "id": "npc.causal-continuity-texts-es",
+      "path": "50-npc/53f-npc-causal-continuity-texts-es.js",
+      "after": [
+        "npc.causal-continuity-texts"
+      ]
+    },
+    {
+      "id": "npc.causal-continuity-texts-hu",
+      "path": "50-npc/53f-npc-causal-continuity-texts-hu.js",
+      "after": [
+        "npc.causal-continuity-texts"
       ]
     },
     {
@@ -4003,11 +5021,53 @@
       ]
     },
     {
+      "id": "npc.destinies-237-texts-fr",
+      "path": "50-npc/53g-npc-destinies-texts-fr.js",
+      "after": [
+        "npc.destinies-237-texts"
+      ]
+    },
+    {
+      "id": "npc.destinies-237-texts-es",
+      "path": "50-npc/53g-npc-destinies-texts-es.js",
+      "after": [
+        "npc.destinies-237-texts"
+      ]
+    },
+    {
+      "id": "npc.destinies-237-texts-hu",
+      "path": "50-npc/53g-npc-destinies-texts-hu.js",
+      "after": [
+        "npc.destinies-237-texts"
+      ]
+    },
+    {
       "id": "npc.child-work-texts",
       "path": "50-npc/53i-child-work-texts.js",
       "after": [
         "npc.destinies-237-texts",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.child-work-texts-fr",
+      "path": "50-npc/53i-child-work-texts-fr.js",
+      "after": [
+        "npc.child-work-texts"
+      ]
+    },
+    {
+      "id": "npc.child-work-texts-es",
+      "path": "50-npc/53i-child-work-texts-es.js",
+      "after": [
+        "npc.child-work-texts"
+      ]
+    },
+    {
+      "id": "npc.child-work-texts-hu",
+      "path": "50-npc/53i-child-work-texts-hu.js",
+      "after": [
+        "npc.child-work-texts"
       ]
     },
     {
@@ -4032,6 +5092,27 @@
       ]
     },
     {
+      "id": "npc.story-voices-fr",
+      "path": "50-npc/53j-npc-story-voices-fr.js",
+      "after": [
+        "npc.story-voices"
+      ]
+    },
+    {
+      "id": "npc.story-voices-es",
+      "path": "50-npc/53j-npc-story-voices-es.js",
+      "after": [
+        "npc.story-voices"
+      ]
+    },
+    {
+      "id": "npc.story-voices-hu",
+      "path": "50-npc/53j-npc-story-voices-hu.js",
+      "after": [
+        "npc.story-voices"
+      ]
+    },
+    {
       "id": "npc.lived-reactions",
       "path": "50-npc/53k-npc-lived-reactions.js",
       "after": [
@@ -4041,6 +5122,27 @@
         "npc.narrative-opportunities",
         "core.conversation-providers",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.lived-reactions-fr",
+      "path": "50-npc/53k-npc-lived-reactions-fr.js",
+      "after": [
+        "npc.lived-reactions"
+      ]
+    },
+    {
+      "id": "npc.lived-reactions-es",
+      "path": "50-npc/53k-npc-lived-reactions-es.js",
+      "after": [
+        "npc.lived-reactions"
+      ]
+    },
+    {
+      "id": "npc.lived-reactions-hu",
+      "path": "50-npc/53k-npc-lived-reactions-hu.js",
+      "after": [
+        "npc.lived-reactions"
       ]
     },
     {
@@ -4056,6 +5158,27 @@
       ]
     },
     {
+      "id": "npc.rumour-followups-fr",
+      "path": "50-npc/57a-rumour-followups-fr.js",
+      "after": [
+        "npc.rumour-followups"
+      ]
+    },
+    {
+      "id": "npc.rumour-followups-es",
+      "path": "50-npc/57a-rumour-followups-es.js",
+      "after": [
+        "npc.rumour-followups"
+      ]
+    },
+    {
+      "id": "npc.rumour-followups-hu",
+      "path": "50-npc/57a-rumour-followups-hu.js",
+      "after": [
+        "npc.rumour-followups"
+      ]
+    },
+    {
       "id": "npc.private-confidences",
       "path": "50-npc/57b-private-confidences.js",
       "after": [
@@ -4065,6 +5188,27 @@
         "npc.behaviour-profile",
         "core.conversation-providers",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.private-confidences-fr",
+      "path": "50-npc/57b-private-confidences-fr.js",
+      "after": [
+        "npc.private-confidences"
+      ]
+    },
+    {
+      "id": "npc.private-confidences-es",
+      "path": "50-npc/57b-private-confidences-es.js",
+      "after": [
+        "npc.private-confidences"
+      ]
+    },
+    {
+      "id": "npc.private-confidences-hu",
+      "path": "50-npc/57b-private-confidences-hu.js",
+      "after": [
+        "npc.private-confidences"
       ]
     },
     {
@@ -4079,6 +5223,27 @@
       ]
     },
     {
+      "id": "npc.story-bridge-fr",
+      "path": "50-npc/57c-story-bridge-fr.js",
+      "after": [
+        "npc.story-bridge"
+      ]
+    },
+    {
+      "id": "npc.story-bridge-es",
+      "path": "50-npc/57c-story-bridge-es.js",
+      "after": [
+        "npc.story-bridge"
+      ]
+    },
+    {
+      "id": "npc.story-bridge-hu",
+      "path": "50-npc/57c-story-bridge-hu.js",
+      "after": [
+        "npc.story-bridge"
+      ]
+    },
+    {
       "id": "npc.biography-crossings",
       "path": "50-npc/57d-biography-crossings.js",
       "after": [
@@ -4087,6 +5252,27 @@
         "npc.social-autonomy",
         "core.event-ledger",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.biography-crossings-fr",
+      "path": "50-npc/57d-biography-crossings-fr.js",
+      "after": [
+        "npc.biography-crossings"
+      ]
+    },
+    {
+      "id": "npc.biography-crossings-es",
+      "path": "50-npc/57d-biography-crossings-es.js",
+      "after": [
+        "npc.biography-crossings"
+      ]
+    },
+    {
+      "id": "npc.biography-crossings-hu",
+      "path": "50-npc/57d-biography-crossings-hu.js",
+      "after": [
+        "npc.biography-crossings"
       ]
     },
     {
@@ -4100,6 +5286,27 @@
       ]
     },
     {
+      "id": "npc.biography-episodes-fr",
+      "path": "50-npc/57e-biography-episodes-fr.js",
+      "after": [
+        "npc.biography-episodes"
+      ]
+    },
+    {
+      "id": "npc.biography-episodes-es",
+      "path": "50-npc/57e-biography-episodes-es.js",
+      "after": [
+        "npc.biography-episodes"
+      ]
+    },
+    {
+      "id": "npc.biography-episodes-hu",
+      "path": "50-npc/57e-biography-episodes-hu.js",
+      "after": [
+        "npc.biography-episodes"
+      ]
+    },
+    {
       "id": "npc.burner-population",
       "path": "50-npc/58-burner-population.js",
       "after": [
@@ -4108,6 +5315,27 @@
         "district.expedition-yard.interface",
         "npc.social-autonomy",
         "npc.skill-mentor-registry"
+      ]
+    },
+    {
+      "id": "npc.burner-population-fr",
+      "path": "50-npc/58-burner-population-fr.js",
+      "after": [
+        "npc.burner-population"
+      ]
+    },
+    {
+      "id": "npc.burner-population-es",
+      "path": "50-npc/58-burner-population-es.js",
+      "after": [
+        "npc.burner-population"
+      ]
+    },
+    {
+      "id": "npc.burner-population-hu",
+      "path": "50-npc/58-burner-population-hu.js",
+      "after": [
+        "npc.burner-population"
       ]
     },
     {
@@ -4133,11 +5361,53 @@
       ]
     },
     {
+      "id": "npc.youth-lives-fr",
+      "path": "50-npc/59-youth-lives-fr.js",
+      "after": [
+        "npc.youth-lives"
+      ]
+    },
+    {
+      "id": "npc.youth-lives-es",
+      "path": "50-npc/59-youth-lives-es.js",
+      "after": [
+        "npc.youth-lives"
+      ]
+    },
+    {
+      "id": "npc.youth-lives-hu",
+      "path": "50-npc/59-youth-lives-hu.js",
+      "after": [
+        "npc.youth-lives"
+      ]
+    },
+    {
       "id": "npc.youth-reactions-copy",
       "path": "50-npc/59a-youth-reactions-copy.js",
       "after": [
         "npc.youth-lives",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.youth-reactions-copy-fr",
+      "path": "50-npc/59a-youth-reactions-copy-fr.js",
+      "after": [
+        "npc.youth-reactions-copy"
+      ]
+    },
+    {
+      "id": "npc.youth-reactions-copy-es",
+      "path": "50-npc/59a-youth-reactions-copy-es.js",
+      "after": [
+        "npc.youth-reactions-copy"
+      ]
+    },
+    {
+      "id": "npc.youth-reactions-copy-hu",
+      "path": "50-npc/59a-youth-reactions-copy-hu.js",
+      "after": [
+        "npc.youth-reactions-copy"
       ]
     },
     {
@@ -4149,6 +5419,27 @@
         "core.conversation-providers",
         "core.event-ledger",
         "npc.schedule-system"
+      ]
+    },
+    {
+      "id": "npc.narrative-aftermath-fr",
+      "path": "50-npc/60-narrative-aftermath-fr.js",
+      "after": [
+        "npc.narrative-aftermath"
+      ]
+    },
+    {
+      "id": "npc.narrative-aftermath-es",
+      "path": "50-npc/60-narrative-aftermath-es.js",
+      "after": [
+        "npc.narrative-aftermath"
+      ]
+    },
+    {
+      "id": "npc.narrative-aftermath-hu",
+      "path": "50-npc/60-narrative-aftermath-hu.js",
+      "after": [
+        "npc.narrative-aftermath"
       ]
     },
     {
@@ -4173,6 +5464,27 @@
       ]
     },
     {
+      "id": "npc.narrative-discovery-fr",
+      "path": "50-npc/62-discovery-opportunities-fr.js",
+      "after": [
+        "npc.narrative-discovery"
+      ]
+    },
+    {
+      "id": "npc.narrative-discovery-es",
+      "path": "50-npc/62-discovery-opportunities-es.js",
+      "after": [
+        "npc.narrative-discovery"
+      ]
+    },
+    {
+      "id": "npc.narrative-discovery-hu",
+      "path": "50-npc/62-discovery-opportunities-hu.js",
+      "after": [
+        "npc.narrative-discovery"
+      ]
+    },
+    {
       "id": "npc.witness-trails",
       "path": "50-npc/63-witness-trails.js",
       "after": [
@@ -4182,6 +5494,27 @@
         "core.conversation-providers",
         "core.event-ledger",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.witness-trails-fr",
+      "path": "50-npc/63-witness-trails-fr.js",
+      "after": [
+        "npc.witness-trails"
+      ]
+    },
+    {
+      "id": "npc.witness-trails-es",
+      "path": "50-npc/63-witness-trails-es.js",
+      "after": [
+        "npc.witness-trails"
+      ]
+    },
+    {
+      "id": "npc.witness-trails-hu",
+      "path": "50-npc/63-witness-trails-hu.js",
+      "after": [
+        "npc.witness-trails"
       ]
     },
     {
@@ -4197,6 +5530,27 @@
       ]
     },
     {
+      "id": "npc.social-fabric-interactions-fr",
+      "path": "50-npc/64-social-fabric-interactions-fr.js",
+      "after": [
+        "npc.social-fabric-interactions"
+      ]
+    },
+    {
+      "id": "npc.social-fabric-interactions-es",
+      "path": "50-npc/64-social-fabric-interactions-es.js",
+      "after": [
+        "npc.social-fabric-interactions"
+      ]
+    },
+    {
+      "id": "npc.social-fabric-interactions-hu",
+      "path": "50-npc/64-social-fabric-interactions-hu.js",
+      "after": [
+        "npc.social-fabric-interactions"
+      ]
+    },
+    {
       "id": "npc.material-food",
       "path": "50-npc/65-material-food.js",
       "after": [
@@ -4205,6 +5559,27 @@
         "npc.social-autonomy",
         "core.conversation-providers",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.material-food-fr",
+      "path": "50-npc/65-material-food-fr.js",
+      "after": [
+        "npc.material-food"
+      ]
+    },
+    {
+      "id": "npc.material-food-es",
+      "path": "50-npc/65-material-food-es.js",
+      "after": [
+        "npc.material-food"
+      ]
+    },
+    {
+      "id": "npc.material-food-hu",
+      "path": "50-npc/65-material-food-hu.js",
+      "after": [
+        "npc.material-food"
       ]
     },
     {
@@ -4219,6 +5594,27 @@
       ]
     },
     {
+      "id": "npc.material-social-crossings-fr",
+      "path": "50-npc/66-material-social-crossings-fr.js",
+      "after": [
+        "npc.material-social-crossings"
+      ]
+    },
+    {
+      "id": "npc.material-social-crossings-es",
+      "path": "50-npc/66-material-social-crossings-es.js",
+      "after": [
+        "npc.material-social-crossings"
+      ]
+    },
+    {
+      "id": "npc.material-social-crossings-hu",
+      "path": "50-npc/66-material-social-crossings-hu.js",
+      "after": [
+        "npc.material-social-crossings"
+      ]
+    },
+    {
       "id": "npc.material-social-decisions",
       "path": "50-npc/67-material-social-decisions.js",
       "after": [
@@ -4227,6 +5623,27 @@
         "npc.social-fabric",
         "core.conversation-providers",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.material-social-decisions-fr",
+      "path": "50-npc/67-material-social-decisions-fr.js",
+      "after": [
+        "npc.material-social-decisions"
+      ]
+    },
+    {
+      "id": "npc.material-social-decisions-es",
+      "path": "50-npc/67-material-social-decisions-es.js",
+      "after": [
+        "npc.material-social-decisions"
+      ]
+    },
+    {
+      "id": "npc.material-social-decisions-hu",
+      "path": "50-npc/67-material-social-decisions-hu.js",
+      "after": [
+        "npc.material-social-decisions"
       ]
     },
     {
@@ -4239,6 +5656,27 @@
         "npc.social-autonomy",
         "core.conversation-providers",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.biographical-crossroads-fr",
+      "path": "50-npc/68-biographical-crossroads-fr.js",
+      "after": [
+        "npc.biographical-crossroads"
+      ]
+    },
+    {
+      "id": "npc.biographical-crossroads-es",
+      "path": "50-npc/68-biographical-crossroads-es.js",
+      "after": [
+        "npc.biographical-crossroads"
+      ]
+    },
+    {
+      "id": "npc.biographical-crossroads-hu",
+      "path": "50-npc/68-biographical-crossroads-hu.js",
+      "after": [
+        "npc.biographical-crossroads"
       ]
     },
     {
@@ -4260,6 +5698,27 @@
       "after": [
         "world.community-gatherings",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "world.community-gatherings-copy-fr",
+      "path": "40-world/43-public-community-copy-fr.js",
+      "after": [
+        "world.community-gatherings-copy"
+      ]
+    },
+    {
+      "id": "world.community-gatherings-copy-es",
+      "path": "40-world/43-public-community-copy-es.js",
+      "after": [
+        "world.community-gatherings-copy"
+      ]
+    },
+    {
+      "id": "world.community-gatherings-copy-hu",
+      "path": "40-world/43-public-community-copy-hu.js",
+      "after": [
+        "world.community-gatherings-copy"
       ]
     },
     {
@@ -4376,11 +5835,53 @@
       ]
     },
     {
+      "id": "world.discovery-copy-fr",
+      "path": "40-world/48-world-discovery-copy-fr.js",
+      "after": [
+        "world.discovery-copy"
+      ]
+    },
+    {
+      "id": "world.discovery-copy-es",
+      "path": "40-world/48-world-discovery-copy-es.js",
+      "after": [
+        "world.discovery-copy"
+      ]
+    },
+    {
+      "id": "world.discovery-copy-hu",
+      "path": "40-world/48-world-discovery-copy-hu.js",
+      "after": [
+        "world.discovery-copy"
+      ]
+    },
+    {
       "id": "world.human-voices",
       "path": "40-world/49-human-voices.js",
       "after": [
         "world.discovery-copy",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "world.human-voices-fr",
+      "path": "40-world/49-human-voices-fr.js",
+      "after": [
+        "world.human-voices"
+      ]
+    },
+    {
+      "id": "world.human-voices-es",
+      "path": "40-world/49-human-voices-es.js",
+      "after": [
+        "world.human-voices"
+      ]
+    },
+    {
+      "id": "world.human-voices-hu",
+      "path": "40-world/49-human-voices-hu.js",
+      "after": [
+        "world.human-voices"
       ]
     },
     {
@@ -4445,6 +5946,27 @@
       ]
     },
     {
+      "id": "npc.adult-relationship-copy-fr",
+      "path": "50-npc/74-adult-relationship-copy-fr.js",
+      "after": [
+        "npc.adult-relationship-copy"
+      ]
+    },
+    {
+      "id": "npc.adult-relationship-copy-es",
+      "path": "50-npc/74-adult-relationship-copy-es.js",
+      "after": [
+        "npc.adult-relationship-copy"
+      ]
+    },
+    {
+      "id": "npc.adult-relationship-copy-hu",
+      "path": "50-npc/74-adult-relationship-copy-hu.js",
+      "after": [
+        "npc.adult-relationship-copy"
+      ]
+    },
+    {
       "id": "npc.opinions",
       "path": "50-npc/75-npc-opinions.js",
       "after": [
@@ -4462,6 +5984,27 @@
       "after": [
         "npc.opinions",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.opinions-copy-fr",
+      "path": "50-npc/76-npc-opinions-copy-fr.js",
+      "after": [
+        "npc.opinions-copy"
+      ]
+    },
+    {
+      "id": "npc.opinions-copy-es",
+      "path": "50-npc/76-npc-opinions-copy-es.js",
+      "after": [
+        "npc.opinions-copy"
+      ]
+    },
+    {
+      "id": "npc.opinions-copy-hu",
+      "path": "50-npc/76-npc-opinions-copy-hu.js",
+      "after": [
+        "npc.opinions-copy"
       ]
     },
     {
@@ -4488,6 +6031,27 @@
         "npc.private-lives",
         "living-stories.connections",
         "languages.hu"
+      ]
+    },
+    {
+      "id": "npc.resident-stories-fr",
+      "path": "50-npc/78-resident-stories-unified-fr.js",
+      "after": [
+        "npc.resident-stories"
+      ]
+    },
+    {
+      "id": "npc.resident-stories-es",
+      "path": "50-npc/78-resident-stories-unified-es.js",
+      "after": [
+        "npc.resident-stories"
+      ]
+    },
+    {
+      "id": "npc.resident-stories-hu",
+      "path": "50-npc/78-resident-stories-unified-hu.js",
+      "after": [
+        "npc.resident-stories"
       ]
     },
     {
@@ -4525,6 +6089,27 @@
       "after": [
         "housing.racket-case",
         "languages.core"
+      ]
+    },
+    {
+      "id": "housing.racket-copy-fr",
+      "path": "80-housing/16-home-racket-copy-fr.js",
+      "after": [
+        "housing.racket-copy"
+      ]
+    },
+    {
+      "id": "housing.racket-copy-es",
+      "path": "80-housing/16-home-racket-copy-es.js",
+      "after": [
+        "housing.racket-copy"
+      ]
+    },
+    {
+      "id": "housing.racket-copy-hu",
+      "path": "80-housing/16-home-racket-copy-hu.js",
+      "after": [
+        "housing.racket-copy"
       ]
     },
     {
@@ -4601,6 +6186,27 @@
         "district.lower-district.underworld-consequences",
         "district.lower-district.underworld-career-copy-hu",
         "languages.core"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-copy-fr",
+      "path": "81-lower-district/underworld/copy/44-underworld-copy-fr.js",
+      "after": [
+        "district.lower-district.underworld-copy"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-copy-es",
+      "path": "81-lower-district/underworld/copy/44-underworld-copy-es.js",
+      "after": [
+        "district.lower-district.underworld-copy"
+      ]
+    },
+    {
+      "id": "district.lower-district.underworld-copy-hu",
+      "path": "81-lower-district/underworld/copy/44-underworld-copy-hu.js",
+      "after": [
+        "district.lower-district.underworld-copy"
       ]
     },
     {
@@ -4749,6 +6355,27 @@
         "district.lower-district.underworld-recruitment",
         "core.conversation-providers",
         "world.world-system"
+      ]
+    },
+    {
+      "id": "district.upper-district.underworld-venues-fr",
+      "path": "82-upper-district/55-underworld-venues-fr.js",
+      "after": [
+        "district.upper-district.underworld-venues"
+      ]
+    },
+    {
+      "id": "district.upper-district.underworld-venues-es",
+      "path": "82-upper-district/55-underworld-venues-es.js",
+      "after": [
+        "district.upper-district.underworld-venues"
+      ]
+    },
+    {
+      "id": "district.upper-district.underworld-venues-hu",
+      "path": "82-upper-district/55-underworld-venues-hu.js",
+      "after": [
+        "district.upper-district.underworld-venues"
       ]
     },
     {
@@ -5498,6 +7125,27 @@
       ]
     },
     {
+      "id": "district.central-square.artist-studio-copy-fr",
+      "path": "45-central-square/71-art-studio-copy-fr.js",
+      "after": [
+        "district.central-square.artist-studio-copy"
+      ]
+    },
+    {
+      "id": "district.central-square.artist-studio-copy-es",
+      "path": "45-central-square/71-art-studio-copy-es.js",
+      "after": [
+        "district.central-square.artist-studio-copy"
+      ]
+    },
+    {
+      "id": "district.central-square.artist-studio-copy-hu",
+      "path": "45-central-square/71-art-studio-copy-hu.js",
+      "after": [
+        "district.central-square.artist-studio-copy"
+      ]
+    },
+    {
       "id": "district.central-square.artist-studio-social",
       "path": "45-central-square/72-art-studio-social.js",
       "after": [
@@ -5522,6 +7170,27 @@
       "after": [
         "district.central-square.artist-incidents",
         "languages.core"
+      ]
+    },
+    {
+      "id": "district.central-square.artist-incidents-copy-fr",
+      "path": "45-central-square/74-art-studio-incidents-copy-fr.js",
+      "after": [
+        "district.central-square.artist-incidents-copy"
+      ]
+    },
+    {
+      "id": "district.central-square.artist-incidents-copy-es",
+      "path": "45-central-square/74-art-studio-incidents-copy-es.js",
+      "after": [
+        "district.central-square.artist-incidents-copy"
+      ]
+    },
+    {
+      "id": "district.central-square.artist-incidents-copy-hu",
+      "path": "45-central-square/74-art-studio-incidents-copy-hu.js",
+      "after": [
+        "district.central-square.artist-incidents-copy"
       ]
     },
     {
@@ -5601,11 +7270,6 @@
       "after": [
         "district.expedition-yard.companions"
       ]
-    },
-    {
-      "id": "core.legacy-namespace-aliases",
-      "path": "10-core/99-legacy-namespace-aliases.js",
-      "after": []
     }
   ],
   "allowedOverrides": []

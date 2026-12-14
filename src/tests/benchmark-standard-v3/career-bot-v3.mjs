@@ -152,13 +152,13 @@ export function createCareerBotV3(setup,State,{career}){
    return null;
  }
  function mafia(day){
-   const U=setup.UnderworldCareer069;
+   const U=setup.UnderworldCareer;
    if(U.ensure().status!=='member'){
     // V2 used to automatically accept courier contracts right after joining.
     // V3 must not substitute those for a requested recouvrement/protection
     // specialization. Reproduce only V2's real contact, test, escort and
     // audience actions; do NOT auto-accept an unrelated courier mission.
-    const E=setup.UnderworldEthos071,R=setup.UnderworldRecruitment072;
+    const E=setup.UnderworldEthos,R=setup.UnderworldRecruitment;
     move(day,1,10,'BastionLowerBar');
     const before=U.ensure();
     if(!U.barOpen()){count(stats.blocked,'gangBarClosed');return;}
@@ -209,7 +209,7 @@ export function createCareerBotV3(setup,State,{career}){
    }else if(['levy','protection','escortLevy'].includes(m.kind)){
     const wasDone=m.done;
     // The real NPC decides through the resolution system. A refusal is not a success.
-    setup.UnderworldConsequences070.collect(person,'press');
+    setup.UnderworldConsequences.collect(person,'press');
     const done=!wasDone&&m.done;
     if(done)stats.actualCollections++;
     log('mafia.collect.'+m.kind,done);
@@ -228,6 +228,6 @@ export function createCareerBotV3(setup,State,{career}){
   summary(){return {...stats,endingTokens:Number(setup.Economy.tokens())||0,employment:setup.WorldState.employment(),
     activeCareer:setup.Careers.active()?.district||null,
     historical:(adapter==='artist'||adapter==='politics'||adapter.startsWith('mafia:'))?historical.summary():null,
-    mafia:adapter.startsWith('mafia:')?(()=>{const s=setup.UnderworldCareer069.ensure();return{status:s.status,grade:s.grade,jobsCompleted:s.jobsCompleted,jobsFailed:s.jobsFailed,mission:s.mission?.kind||null};})():null};}
+    mafia:adapter.startsWith('mafia:')?(()=>{const s=setup.UnderworldCareer.ensure();return{status:s.status,grade:s.grade,jobsCompleted:s.jobsCompleted,jobsFailed:s.jobsFailed,mission:s.mission?.kind||null};})():null};}
  };
 }

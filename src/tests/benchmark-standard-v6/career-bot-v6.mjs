@@ -144,7 +144,7 @@ export function createCareerBotV6(setup,State,{career,development='work-and-stud
     }
     function publicArtistFallback(day){
         if(career.id!=='artiste')return;
-        const a=setup.Art107,h=setup.Housing.ensure();
+        const a=setup.ArtCareer,h=setup.Housing.ensure();
         if (Number(setup.PlayerState.get('housingEvictionDay',0))>0)
             stats.housingEvictionDay=Number(setup.PlayerState.get('housingEvictionDay',0));
         if(h.assigned)return; // Artist uses the personal workbench while housed.

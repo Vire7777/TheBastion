@@ -253,15 +253,6 @@ setup.ConversationProviders.register({
 // New player-facing copy in each supported language, separate from source
 // events. Everything labelled as rumour remains hearsay.
 const voiceCopy = {
-    fr: {
-        "spontaneous.lead": "Le regard se détourne vers la porte. Sans que vous demandiez quoi que ce soit, une phrase vient :",
-        "spontaneous.date": "« Cette affaire nous pesait déjà à cette époque. »",
-        "spontaneous.chain3": "« Au début, ça paraissait presque simple. Puis nous en avons reparlé. Et aujourd’hui, nous n’en sommes toujours pas sortis. »",
-        "rumour.cause": "À entendre les gens d'ici, cette affaire remonterait au jour {day}. Personne ne raconte toute l'histoire.",
-        "chronicle.title": "Paroles de {speaker}",
-        "chronicle.link": "{speaker} m'a raconté comment une affaire commencée au jour {firstDay} avec {other} avait eu des suites au jour {lastDay}. C'est son récit, pas une preuve.",
-        "chronicle.chain": "{speaker} a relié trois épisodes de son histoire avec {other} : les jours {firstDay}, {middleDay} et {lastDay}. Ce sont ses paroles, pas un verdict."
-    },
     en: {
         "spontaneous.lead": "Their gaze slips toward the door. Without being asked, they say:",
         "spontaneous.date": "“By then, the matter was already weighing on us.”",
@@ -270,24 +261,6 @@ const voiceCopy = {
         "chronicle.title": "Words from {speaker}",
         "chronicle.link": "{speaker} told me how an affair with {other} began on day {firstDay} and had consequences on day {lastDay}. It is their account, not proof.",
         "chronicle.chain": "{speaker} linked three episodes involving {other}: days {firstDay}, {middleDay} and {lastDay}. Their words, not a verdict."
-    },
-    es: {
-        "spontaneous.lead": "Aparta la mirada hacia la puerta. Sin que preguntes nada, añade:",
-        "spontaneous.date": "«Ya entonces nos pesaba aquel asunto».",
-        "spontaneous.chain3": "«Al principio casi parecía sencillo. Luego volvimos a hablarlo. Y aquí seguimos, sin resolverlo».",
-        "rumour.cause": "Por aquí dicen que el asunto se remonta al día {day}. Nadie cuenta toda la historia.",
-        "chronicle.title": "Palabras de {speaker}",
-        "chronicle.link": "{speaker} me contó cómo un asunto con {other} empezó el día {firstDay} y tuvo consecuencias el día {lastDay}. Es su versión, no una prueba.",
-        "chronicle.chain": "{speaker} relacionó tres episodios con {other}: los días {firstDay}, {middleDay} y {lastDay}. Es su relato, no una sentencia."
-    },
-    hu: {
-        "spontaneous.lead": "A tekintete az ajtó felé siklik. Kérdés nélkül megszólal:",
-        "spontaneous.date": "„Ez az ügy már akkor is nyomasztott bennünket.”",
-        "spontaneous.chain3": "„Eleinte egyszerűnek tűnt. Aztán újra előkerült köztünk. És még mindig itt tartunk.”",
-        "rumour.cause": "A helyiek szerint az ügy {day}. napján kezdődött. Senki sem meséli el az egészet.",
-        "chronicle.title": "{speaker} szavai",
-        "chronicle.link": "{speaker} elmesélte, hogyan kezdődött egy ügye {other} személlyel {firstDay}. napján, és miként folytatódott {lastDay}. napján. Ez vallomás, nem bizonyíték.",
-        "chronicle.chain": "{speaker} három eseményt kapcsolt össze {other} személlyel: {firstDay}., {middleDay}. és {lastDay}. napján. Ez az ő története, nem ítélet."
     }
 };
 for (const [lang, terms] of Object.entries(voiceCopy)) {
@@ -298,49 +271,6 @@ for (const [lang, terms] of Object.entries(voiceCopy)) {
 /* v241 revised editorial vocabulary. Compact, deterministic, four-language
  * first-person recollections are built only from a genuine event chain. */
 const voice241Copy = {
-    "fr": {
-        "lead.hard.0": "Un doigt cogne deux fois contre le bois. Puis :",
-        "lead.hard.1": "La réponse arrive sans détour :",
-        "lead.hard.2": "Un bref haussement d’épaules précède ces mots :",
-        "lead.wary.0": "Sa voix baisse au milieu de la phrase :",
-        "lead.wary.1": "Après avoir regardé derrière vous :",
-        "lead.wary.2": "Un silence, puis ces mots :",
-        "lead.warm.0": "Le bol est posé avec soin, et la confidence vient :",
-        "lead.warm.1": "Les mots sortent doucement :",
-        "lead.warm.2": "Un moment passe. Puis la voix reprend :",
-        "deed.rationTheft.actor": "J’ai pris une ration à {other}.",
-        "deed.rationTheft.target": "{other} m’a volé une ration.",
-        "deed.theftConfrontation.actor": "J’ai demandé des comptes à {other}.",
-        "deed.theftConfrontation.target": "{other} m’a demandé des comptes.",
-        "deed.theftRestitution.actor": "J’ai récupéré une ration.",
-        "deed.theftRestitution.target": "J’ai rendu ce que j’avais pris.",
-        "deed.theftRift.actor": "C’était cassé. {other} ne me salue plus.",
-        "deed.theftRift.target": "Depuis, je ne partage plus la table de {other}.",
-        "deed.theftTruce.actor": "Nous avons reparlé, sans pardon.",
-        "deed.theftTruce.target": "J’ai accepté de reparler. Ce n’est pas oublier.",
-        "deed.rankChallenge.actor": "J’ai tenu tête à {other} devant l’équipe.",
-        "deed.rankChallenge.target": "{other} m’a [[speaker|défié|défiée]] devant l’équipe.",
-        "deed.rankReprisal.actor": "J’ai retenu une partie de sa paie.",
-        "deed.rankReprisal.target": "Une partie de ma paie a disparu.",
-        "deed.rankConcession.actor": "J’ai reculé plutôt que de punir.",
-        "deed.rankConcession.target": "{other} a finalement reculé.",
-        "deed.rankPact.actor": "Je pouvais encore ouvrir la bouche sans le payer.",
-        "deed.rankPact.target": "Je n’avais pas repris la sanction.",
-        "deed.withdrawalCare.actor": "J’ai aidé {other} à traverser le manque.",
-        "deed.withdrawalCare.target": "{other} m’a apporté de l’aide contre le manque.",
-        "deed.recoveryStrain.actor": "Le manque m’a repris malgré les soins.",
-        "deed.recoveryStrain.target": "J’ai vu {other} lutter contre le manque.",
-        "deed.recoveryProgress.actor": "J’ai tenu plus longtemps que la veille.",
-        "deed.recoveryProgress.target": "{other} a commencé à retrouver des forces.",
-        "deed.recoveryRelapse.actor": "J’ai vu la rechute de {other}.",
-        "deed.recoveryRelapse.target": "Le manque est revenu.",
-        "deed.recoveryResolve.actor": "Les mains de {other} tremblaient moins.",
-        "deed.recoveryResolve.target": "J’ai pu garder mon bol sans le renverser.",
-        "deed.reportPressure.actor": "J’ai porté plainte contre {other}.",
-        "deed.reportPressure.target": "Une plainte contre moi a été déposée.",
-        "deed.sanctionAftermath.actor": "La sanction pesait encore sur moi.",
-        "deed.sanctionAftermath.target": "La sanction n’avait pas effacé ma peur."
-    },
     "en": {
         "lead.hard.0": "A finger knocks twice on the wood. Then:",
         "lead.hard.1": "The reply comes without warning:",
@@ -383,92 +313,6 @@ const voice241Copy = {
         "deed.reportPressure.target": "Someone lodged a complaint against me.",
         "deed.sanctionAftermath.actor": "The censure still hung over me.",
         "deed.sanctionAftermath.target": "The censure had not taken away my fear."
-    },
-    "es": {
-        "lead.hard.0": "Un dedo golpea dos veces la madera. Luego:",
-        "lead.hard.1": "La respuesta llega sin rodeos:",
-        "lead.hard.2": "Un encogimiento de hombros precede a estas palabras:",
-        "lead.wary.0": "Baja la voz a mitad de frase:",
-        "lead.wary.1": "Mira por encima de tu hombro y dice:",
-        "lead.wary.2": "Primero, silencio. Después:",
-        "lead.warm.0": "Deja el cuenco con cuidado antes de hablar:",
-        "lead.warm.1": "Habla en voz baja:",
-        "lead.warm.2": "Necesita un momento antes de seguir:",
-        "deed.rationTheft.actor": "Le quité una ración a {other}.",
-        "deed.rationTheft.target": "{other} me robó una ración.",
-        "deed.theftConfrontation.actor": "Exigí explicaciones a {other}.",
-        "deed.theftConfrontation.target": "{other} vino a pedirme cuentas.",
-        "deed.theftRestitution.actor": "Recuperé una ración.",
-        "deed.theftRestitution.target": "Devolví lo que había robado.",
-        "deed.theftRift.actor": "Algo se había roto. {other} ya no me saluda.",
-        "deed.theftRift.target": "Desde entonces, no comparto mesa con {other}.",
-        "deed.theftTruce.actor": "Volvimos a hablar, sin perdonarnos.",
-        "deed.theftTruce.target": "Acepté hablar. Eso no es olvidar.",
-        "deed.rankChallenge.actor": "Me enfrenté a {other} ante todo el turno.",
-        "deed.rankChallenge.target": "{other} me desafió ante todo el turno.",
-        "deed.rankReprisal.actor": "Retuve parte de su salario.",
-        "deed.rankReprisal.target": "Me retuvieron parte del salario.",
-        "deed.rankConcession.actor": "Cedí en lugar de castigar.",
-        "deed.rankConcession.target": "{other} acabó cediendo.",
-        "deed.rankPact.actor": "Aún podía abrir la boca sin pagarlo.",
-        "deed.rankPact.target": "Aún no había vuelto a castigar.",
-        "deed.withdrawalCare.actor": "Ayudé a {other} a soportar la abstinencia.",
-        "deed.withdrawalCare.target": "{other} me ayudó con la abstinencia.",
-        "deed.recoveryStrain.actor": "La abstinencia volvió pese a los cuidados.",
-        "deed.recoveryStrain.target": "Vi a {other} luchar contra la abstinencia.",
-        "deed.recoveryProgress.actor": "Aguanté más que antes.",
-        "deed.recoveryProgress.target": "{other} empezaba a recuperar fuerzas.",
-        "deed.recoveryRelapse.actor": "Vi recaer a {other}.",
-        "deed.recoveryRelapse.target": "Volvieron los temblores.",
-        "deed.recoveryResolve.actor": "{other} temblaba menos.",
-        "deed.recoveryResolve.target": "Pude sostener el cuenco sin derramarlo.",
-        "deed.reportPressure.actor": "Denuncié a {other}.",
-        "deed.reportPressure.target": "Presentaron una denuncia contra mí.",
-        "deed.sanctionAftermath.actor": "Aún pesaba sobre mí la sanción.",
-        "deed.sanctionAftermath.target": "La sanción no me había quitado el miedo."
-    },
-    "hu": {
-        "lead.hard.0": "Kétszer koppan egy ujj a fán. Aztán:",
-        "lead.hard.1": "A válasz minden kerülő nélkül érkezik:",
-        "lead.hard.2": "Egy vállrándítás, majd ennyi:",
-        "lead.wary.0": "A mondat közepén lehalkítja a hangját:",
-        "lead.wary.1": "A hátad mögé pillant, majd megszólal:",
-        "lead.wary.2": "Előbb csend, aztán:",
-        "lead.warm.0": "Óvatosan leteszi a tálat, mielőtt megszólal:",
-        "lead.warm.1": "Halkan mondja:",
-        "lead.warm.2": "Egy pillanat kell, mire folytatja:",
-        "deed.rationTheft.actor": "Elvettem egy adag ételt {other} elől.",
-        "deed.rationTheft.target": "{other} ellopta az adagomat.",
-        "deed.theftConfrontation.actor": "Számon kértem {other} tettét.",
-        "deed.theftConfrontation.target": "{other} számon kért az étel miatt.",
-        "deed.theftRestitution.actor": "Visszakaptam egy adag ételt.",
-        "deed.theftRestitution.target": "Visszaadtam, amit elvettem.",
-        "deed.theftRift.actor": "Valami eltört köztünk. {other} már nem köszön.",
-        "deed.theftRift.target": "Azóta nem ülök egy asztalhoz {other} társaságában.",
-        "deed.theftTruce.actor": "Újra beszéltünk, de nem bocsátottunk meg.",
-        "deed.theftTruce.target": "Beleegyeztem, hogy beszéljünk. Nem felejtettem el.",
-        "deed.rankChallenge.actor": "A műszak előtt szembeszálltam {other} akaratával.",
-        "deed.rankChallenge.target": "{other} a műszak előtt szembeszállt velem.",
-        "deed.rankReprisal.actor": "Visszatartottam a fizetése egy részét.",
-        "deed.rankReprisal.target": "Visszatartották a fizetésem egy részét.",
-        "deed.rankConcession.actor": "Engedtem, ahelyett hogy büntettem volna.",
-        "deed.rankConcession.target": "{other} végül engedett.",
-        "deed.rankPact.actor": "Még mindig kinyithattam a számat anélkül, hogy megfizettem volna érte.",
-        "deed.rankPact.target": "Nem sújtottam újabb büntetéssel.",
-        "deed.withdrawalCare.actor": "Segítettem {other} elviselni az elvonást.",
-        "deed.withdrawalCare.target": "{other} segített elviselni az elvonást.",
-        "deed.recoveryStrain.actor": "A gondoskodás ellenére is visszatért az elvonás.",
-        "deed.recoveryStrain.target": "Láttam, ahogy {other} küzd az elvonással.",
-        "deed.recoveryProgress.actor": "Tovább bírtam, mint korábban.",
-        "deed.recoveryProgress.target": "{other} kezdte visszanyerni az erejét.",
-        "deed.recoveryRelapse.actor": "Láttam {other} visszaesését.",
-        "deed.recoveryRelapse.target": "Visszatért a sóvárgás.",
-        "deed.recoveryResolve.actor": "{other} keze már kevésbé remegett.",
-        "deed.recoveryResolve.target": "Már nem öntöttem ki a tál tartalmát.",
-        "deed.reportPressure.actor": "Panaszt tettem {other} ellen.",
-        "deed.reportPressure.target": "Panaszt tettek ellenem.",
-        "deed.sanctionAftermath.actor": "Még mindig éreztem a büntetés súlyát.",
-        "deed.sanctionAftermath.target": "A büntetés sem szüntette meg a félelmemet."
     }
 };
 for (const [lang, copy] of Object.entries(voice241Copy)) {
@@ -479,8 +323,4 @@ for (const [lang, copy] of Object.entries(voice241Copy)) {
 
 /* A little hesitation, not a quest pop-up. The later answer comes from a real record. */
 for (const [language, copy] of Object.entries({
-    fr: "Vous alliez partir. Derrière vous, une voix :",
-    en: "You start to leave. Behind you, a voice:",
-    es: "Estás a punto de marcharte. Detrás de ti, una voz:",
-    hu: "Már indulnál. A hátad mögül megszólal egy hang:"
-})) setup.translations[language]["npc.leave242.hesitation"] = copy;
+    en: "You start to leave. Behind you, a voice:"})) setup.translations[language]["npc.leave242.hesitation"] = copy;

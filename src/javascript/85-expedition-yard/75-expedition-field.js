@@ -57,7 +57,9 @@
         requireField(record(r)&&r.official364===entryId&&P.MISSIONS.some(m=>m.id===r.missionId&&m.mode===r.mode),"identity/mission");
         requireField(r.fieldSchema381===undefined||r.fieldSchema381===1,"unsupported version");
         requireField(!entry||entry.manifestId===r.missionId,"manifest mismatch");
-        requireField(Array.isArray(r.crew)&&r.crew.length>=2&&r.crew.length<=6&&r.crew[0]?.id===0&&new Set(r.crew.map(c=>c?.id)).size===r.crew.length,"crew");
+        // v0.3.93: manifests seat up to 7 residents (crew [4, 7]) besides the player;
+        // the old cap of 6 made a full crew's checkpoint unreadable after departure.
+        requireField(Array.isArray(r.crew)&&r.crew.length>=2&&r.crew.length<=8&&r.crew[0]?.id===0&&new Set(r.crew.map(c=>c?.id)).size===r.crew.length,"crew");
         for(const c of r.crew){
             requireField(record(c)&&Number.isInteger(c.id)&&["fit","injured","safe","waiting","dead"].includes(c.status),"crew status");
             if(c.id!==0)requireField(record(c.profile363)&&typeof c.profile363.sourceId==="string"&&!c.profile363.fictional&&record(c.profile363.relation)&&record(c.profile363.initial)&&Array.isArray(c.profile363.links),"crew profile");
@@ -175,7 +177,10 @@
     // estimate represents a typical complete trip, not an extra travel surcharge.
     const B=F.balance365={};
     B.riskIndex=entry=>({low:0,medium:1,high:2,extreme:3,lethal:3,coercion:3})[Y.entryDefinition(entry)?.risk]??1;
-    B.contract=entry=>Math.max(1,Math.round((4+10*Math.max(1,number(entry.estimatedHours,1))/24)*[.9,1,1.15,1.3][B.riskIndex(entry)]));
+    // Balance v0.3.93: an expedition is extra work taken on top of a job,
+    // days away from the Bastion and a real risk to life. It now pays like
+    // it: 8 tokens plus 20 per day away, and much more as the risk rises.
+    B.contract=entry=>Math.max(1,Math.round((8+20*Math.max(1,number(entry.estimatedHours,1))/24)*[1,1.25,1.6,2.1][B.riskIndex(entry)]));
     const mission366={
         rondeHarvest:{budget:[.91,.89,.92,1.04],injury:1.04,adjust:[0,0,0,1]},
         salvageSweep:{budget:[.9,.68,.9,.98],injury:1,adjust:[0,0,1,1]},

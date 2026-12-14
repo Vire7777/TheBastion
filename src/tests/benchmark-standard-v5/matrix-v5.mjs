@@ -7,7 +7,7 @@ import {PERSONALITIES,CAREER_BY_ID,WORLD_SEEDS,personalityDestination} from '../
 import {createCareerBotV5} from './career-bot-v5.mjs';
 import {loadAndValidateManifest,createBundle} from '../../build/javascript-tools.mjs';
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
-import {selectAuditLanguage} from '../qa-language-052.mjs';
+import {selectAuditLanguage} from '../qa-language.mjs';
 import {narrativeBot} from '../benchmark-standard-v1/narrative-bot-v1.mjs';
 import {createExplorateurFidele} from '../benchmark-standard-v1/explorateur-fidele-v1.mjs';
 const arg=(name,defaultValue)=>{const i=process.argv.indexOf('--'+name);return i<0?defaultValue:process.argv[i+1]};
@@ -35,7 +35,7 @@ const events=new Set(),worldTypes={},errors=[],checkpoints=[];
 const economyAtCheckpoint=(day)=>{
   const active=setup.Careers.active?.()||null;
   const outcome=job.summary();
-  const a=careerId==='artiste'?setup.Art107.state():null;
+  const a=careerId==='artiste'?setup.ArtCareer.state():null;
   const housing=a?setup.Housing.ensure():null;
   const historicalBlocked=outcome.historical?.blocked||null;
   const historicalAttempts=outcome.historical?.attempts||null;
@@ -55,8 +55,8 @@ const economyAtCheckpoint=(day)=>{
     art:a?{created:a.created,sales:a.sales,totalRevenue:a.totalRevenue,reputation:a.reputation,
         housingAssigned:!!housing.assigned,housingArrears:Number(housing.billing?.arrears)||0,
         housingEvictionDebt:Number(setup.Housing.evictionDebt())||0,
-        materialsOwned:Object.fromEntries(setup.Art107.YARD_IDS.map(id=>[id,setup.Art107.available(id)])),
-        craftableRecipes:Object.keys(setup.Art107.RECIPES).filter(id=>setup.Art107.canCraft(id)),
+        materialsOwned:Object.fromEntries(setup.ArtCareer.YARD_IDS.map(id=>[id,setup.ArtCareer.available(id)])),
+        craftableRecipes:Object.keys(setup.ArtCareer.RECIPES).filter(id=>setup.ArtCareer.canCraft(id)),
         knownExpeditionReturns:setup.ExpeditionYard.ensure({skipRelics:true}).relicMarket.receivedExpeditions108?.length||0,
         worksAtHome:a.works.filter(w=>w.status==='home').length,
         worksAtReseller:a.works.filter(w=>w.status==='reseller').length,
@@ -72,9 +72,9 @@ for(let day=1;day<=days;day++){
   setup.WorldState.setLocationId(decision.destination);
   State.passage=setup.World.location(setup.WorldState.locationId())?.passage||'BastionCentralSquare';
   setup.NPC.updateAllLocations();
-  setup.SocialFabric021.runProducer('youthLives209');
-  setup.SocialFabric021.runProducer('npcSocialAutonomy');
-  if(setup.SocialFabric021.producers.residentGenerations061)setup.SocialFabric021.runProducer('residentGenerations061');
+  setup.SocialFabric.runProducer('youthLives209');
+  setup.SocialFabric.runProducer('npcSocialAutonomy');
+  if(setup.SocialFabric.producers.residentGenerations061)setup.SocialFabric.runProducer('residentGenerations061');
   const ledger=setup.EventLedger.ensure();
   for(const e of [...ledger.records,...Object.values(ledger.archive)].filter(Boolean))if(!events.has(e.id)){
    events.add(e.id);worldTypes[e.source||e.type]=(worldTypes[e.source||e.type]||0)+1;

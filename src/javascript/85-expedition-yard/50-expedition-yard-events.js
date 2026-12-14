@@ -539,14 +539,14 @@ setup.ExpeditionYard.renderPeddlerOffer = function (instance) {
         const actions = document.createElement("div");
         actions.className = "central-action-list context-event-actions";
         if (!instance.askedWhy) {
-            const whyButton = setup.ContextEvents.addButton(actions, setup.t("expedition.peddler.why.ask"), () => {
+            setup.ContextEvents.addButton(actions, setup.t("expedition.peddler.why.ask"), () => {
                 if (instance.askedWhy) return;
                 instance.askedWhy = true;
                 instance.feedbackKey = null;
-                // A locked ContextEvents modal refuses to reopen while visible.
-                // Reply in the *existing* modal, on the first click instead.
-                setup.ContextEvents.feedback(content, setup.t("expedition.peddler.why.answer"), "neutral");
-                if (whyButton) whyButton.disabled = true;
+                // Every scene button shares one latch: the first click disables
+                // the whole list. Re-render (the answer is shown once askedWhy is
+                // set) so the other choices stay usable in this locked scene.
+                setup.ExpeditionYard.renderPeddlerOffer(instance);
             });
         }
         setup.ContextEvents.addButton(actions, setup.t("expedition.peddler.appraise"), () => {

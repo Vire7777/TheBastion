@@ -10,7 +10,7 @@ import {PERSONAS,VISIT_HOURS,DESTINATIONS} from './profiles-v1.mjs';
 import {performance} from 'node:perf_hooks';
 import {loadAndValidateManifest,createBundle} from '../../build/javascript-tools.mjs';
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
-import {selectAuditLanguage} from '../qa-language-052.mjs';
+import {selectAuditLanguage} from '../qa-language.mjs';
 import {narrativeBot} from './narrative-bot-v1.mjs';
 import {createExplorateurFidele} from './explorateur-fidele-v1.mjs';
 const arg=(key, fallback)=>{const i=process.argv.indexOf('--'+key);return i<0?fallback:process.argv[i+1]};
@@ -38,9 +38,9 @@ for(let day=1;day<=days;day++){
   // No stale 08:00 locations: game schedules must match the exact audit clock.
   setup.NPC.updateAllLocations();
   try{
-    setup.SocialFabric021.runProducer('youthLives209');
-    setup.SocialFabric021.runProducer('npcSocialAutonomy');
-    if(setup.SocialFabric021.producers.residentGenerations061)setup.SocialFabric021.runProducer('residentGenerations061');
+    setup.SocialFabric.runProducer('youthLives209');
+    setup.SocialFabric.runProducer('npcSocialAutonomy');
+    if(setup.SocialFabric.producers.residentGenerations061)setup.SocialFabric.runProducer('residentGenerations061');
     const ledger=setup.EventLedger.ensure();
     const records=[...ledger.records,...Object.values(ledger.archive)].filter(Boolean);
     for(const e of records)if(!totals.eventIds.has(e.id)){

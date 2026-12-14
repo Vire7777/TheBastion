@@ -118,7 +118,8 @@ setup.EntranceBarracks.workShift = function () {
         let pay = grade.pay;
         pay = setup.Sabotage && typeof setup.Sabotage.pay === "function" ? setup.Sabotage.pay(pay, "entranceBarracks") : pay;
         {
-            const baseDifficulty = 12 + Number(state.career.grade);
+            /* Balance v0.3.93: was 12 + grade, the hardest work in the Bastion. */
+            const baseDifficulty = 9 + Number(state.career.grade);
             const sabotageDifficulty = setup.Sabotage && typeof setup.Sabotage.difficulty === "function" ? setup.Sabotage.difficulty(baseDifficulty, "entranceBarracks") : baseDifficulty;
             const outcome = setup.EntranceBarracks.roll({ difficulty: sabotageDifficulty, skills: grade.skills || ["combat", "endurance", "composure", "survival"] });
             state.career.shifts += 1;

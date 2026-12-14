@@ -66,7 +66,7 @@ export function registerResidentGenerations061Tests(h) {
     assert(!E.knows(origin.id,'player'));
     assert(!E.knows(id,'player'));
     const linkNow=setup.NPC.getLink(a,y.id);
-    assert(linkNow && Number(linkNow.trust) > 45, 'adult trust changed through shared SocialFabric021 links');
+    assert(linkNow && Number(linkNow.trust) > 45, 'adult trust changed through shared SocialFabric links');
   });
   test('an adult incident can affect a child within the same social fabric',()=>{
     const {G,E,S}=reset('adult-origin');const {y,a}=people();link(y,a);together(y,a);

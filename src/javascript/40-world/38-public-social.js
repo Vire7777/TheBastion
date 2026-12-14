@@ -116,27 +116,6 @@ setup.ContextEvents.register({
     open(instance) { return PS244.open(instance); }
 });
 const public244Texts={
-  "fr": {
-    "title": "Une tension dans le quartier",
-    "quarrel": "Sur la place, {actor} et {target} discutent si fort que les gens doivent contourner leur dispute pour passer.\n\n— Tu vas me laisser finir une phrase, oui ?\n— Quand tu diras quelque chose de nouveau.\n\nUn voisin essaie de leur rappeler que d'autres veulent circuler. Les deux lui répondent « une minute » exactement en même temps. Plusieurs badauds prétendent savoir ce qui s'est passé auparavant, mais leurs versions ne coïncident pas. Les intéressés, eux, semblent surtout furieux d'être contredits devant tout le monde.",
-    "theftConfrontation": "Au milieu du passage, {actor} réclame des comptes à {target} au sujet d'une ration disparue.\n\n— Tu étais là quand je l'ai posée.\n— J'étais là aussi quand tu l'as cherchée, ça ne fait pas de moi un voleur.\n\nUne femme avec un panier s'arrête :\n— Vous bloquez toute la rue pour une ration ?\n— Pour savoir où elle est passée !\n\nPersonne ne montre la moindre preuve. Vous n'avez pas assisté au vol — s'il y en a eu un. Mais les deux parlent déjà comme si céder devant les témoins était devenu impossible.",
-    "rankChallenge": "{actor} s'arrête devant {target}, assez près pour forcer l'autre à lever la tête.\n\n— Tu me parles comme si j’étais obligé de baisser la tête. On est obligés d’en faire un spectacle ?\n— Et là, qu'est-ce que tu fais ?\n\nUn rire échappe à quelqu'un dans la foule. Il s'arrête vite. La personne qui a protesté regarde autour de soi, puis revient à son interlocuteur.\n\n— Je te demande juste de me parler autrement.\n— Alors demande-le autrement.\n\nLes gens attendent. Aucun des deux ne veut être le premier à baisser la voix.",
-    "watch": "Regarder sans intervenir",
-    "sideA": "Prendre le parti de {name}",
-    "sideB": "Prendre le parti de {name}",
-    "mediate": "Essayer de les calmer",
-    "leave": "Passer son chemin",
-    "departed": "Quand vous arrivez, la discussion est terminée. Vous poursuivez votre chemin.",
-    "result": {
-      "watch": "Vous restez à quelques pas. Une personne vous demande à voix basse de quel côté vous êtes ; vous répondez que vous regardez. Elle hausse les épaules et retourne écouter. La dispute continue sans votre aide.",
-      "sideA": "Vous prenez parti devant tout le monde. La personne que vous soutenez en profite aussitôt pour reprendre son argument, un peu plus fort. En face, on vous lance : « Ah, maintenant vous êtes deux. Ça prouve quoi ? » Vous avez gagné un allié dans la discussion, et contrarié l'autre.",
-      "sideB": "Vous donnez raison à l'autre partie. Elle n'a pas le temps de vous remercier : on vous demande déjà pourquoi vous vous en mêlez. La conversation compte désormais trois voix, et aucune ne semble vouloir écouter les deux autres.",
-      "mediate": "Vous essayez de leur faire reprendre la discussion un à un. Ils vous regardent comme si vous veniez de proposer un travail supplémentaire. Il reste à voir s'ils acceptent de vous écouter.",
-      "mediationAccepted": "Vous les faites parler chacun leur tour. Au troisième échange, l'un reconnaît enfin avoir mal entendu une phrase. L'autre n'en profite pas pour se moquer ; c'est presque plus surprenant. Ils se séparent sans accord, mais cessent de s'invectiver devant les passants.",
-      "mediationRejected": "— Tu étais là, toi ? demande l'un.\n— Laisse tomber, répond l'autre. Même lui ne sait pas.\n\nVous essayez une dernière fois. Ils vous écartent et reprennent leur dispute, avec cette fois un grief supplémentaire : votre intervention.",
-      "leave": "Vous poursuivez votre chemin. Derrière vous, quelqu'un réclame qu'on lui laisse passer son panier. La querelle ne s'interrompt même pas pour lui répondre."
-    }
-  },
   "en": {
     "title": "Tension in the district",
     "quarrel": "In the square, {actor} and {target} are arguing so loudly that people have to walk around them.\n\n\"Will you let me finish one sentence?\"\n\"When you've got something new to say.\"\n\nA neighbour reminds them that others need to get through. Both answer \"one minute\" at exactly the same time. Several onlookers claim to know what happened earlier, but none of their accounts match. The two arguing seem angriest about being contradicted in public.",
@@ -156,48 +135,6 @@ const public244Texts={
       "mediationAccepted": "You get them to take turns. By the third exchange, one finally admits to having misheard a sentence. The other doesn't seize the chance to mock them. That's almost more surprising. They part without an agreement, but stop shouting at each other in front of passers-by.",
       "mediationRejected": "\"Were you even there?\" one demands.\n\"Forget it,\" says the other. \"They don't know either.\"\n\nYou try once more. They move you aside and resume their quarrel, now with one extra complaint: your interference.",
       "leave": "You keep walking. Behind you, someone asks to be allowed through with a basket. The argument doesn't even pause to answer."
-    }
-  },
-  "es": {
-    "title": "Tensión en el barrio",
-    "quarrel": "En la plaza, {actor} y {target} discuten tan fuerte que los demás tienen que rodearlos para pasar.\n\n— ¿Me vas a dejar terminar una frase?\n— Cuando digas algo nuevo.\n\nUn vecino les recuerda que hay gente intentando cruzar. Los dos contestan «un minuto» exactamente a la vez. Varios curiosos aseguran saber lo que pasó antes, pero ninguno cuenta lo mismo. A los dos que discuten parece enfurecerlos sobre todo que les lleven la contraria delante de todos.",
-    "theftConfrontation": "En mitad del paso, {actor} exige explicaciones a {target} por una ración desaparecida.\n\n— Estabas allí cuando la dejé.\n— También estaba cuando la buscaste. Eso no me convierte en ladrón.\n\nUna mujer con una cesta se detiene.\n— ¿Cortáis toda la calle por una ración?\n— ¡Por saber adónde ha ido!\n\nNadie muestra prueba alguna. No presenciaste el robo, si es que lo hubo. Pero ambos hablan como si ceder delante de los testigos fuera ya imposible.",
-    "rankChallenge": "{actor} se planta delante de {target}, lo bastante cerca para obligar a la otra persona a alzar la vista.\n\n— Me hablas como si tuviera que agachar la cabeza. ¿Hace falta montar un espectáculo?\n— ¿Y qué estás haciendo ahora?\n\nAlguien del público suelta una carcajada y enseguida se calla. Quien ha protestado mira alrededor y vuelve a mirar a la otra persona.\n\n— Solo te pido que me hables de otra manera.\n— Pues pídelo de otra manera.\n\nLa gente espera. Ninguno quiere ser el primero en bajar la voz.",
-    "watch": "Observar sin intervenir",
-    "sideA": "Ponerse de parte de {name}",
-    "sideB": "Ponerse de parte de {name}",
-    "mediate": "Intentar calmar los ánimos",
-    "leave": "Seguir tu camino",
-    "departed": "Cuando llegas, la discusión ha terminado. Sigues tu camino.",
-    "result": {
-      "watch": "Te quedas a unos pasos. Alguien te pregunta en voz baja de parte de quién estás. Dices que solo miras. Se encoge de hombros y vuelve a escuchar. La discusión sigue sin tu ayuda.",
-      "sideA": "Tomas partido delante de todos. La persona a la que apoyas aprovecha para repetir su argumento, esta vez más alto. Enfrente te sueltan: «Ah, ahora sois dos. ¿Y eso qué demuestra?» Has ganado un aliado en la discusión y molestado a la otra parte.",
-      "sideB": "Das la razón a la otra parte. Apenas tiene tiempo de darte las gracias: ya te están preguntando por qué te metes. Ahora hay tres voces discutiendo y ninguna parece escuchar a las otras dos.",
-      "mediate": "Intentas que hablen de uno en uno. Te miran como si acabaras de encargarles más trabajo. Falta saber si quieren escucharte.",
-      "mediationAccepted": "Consigues que se turnen. En el tercer intercambio, uno reconoce por fin que había entendido mal una frase. El otro no aprovecha para burlarse; eso casi sorprende más. Se separan sin ponerse de acuerdo, pero dejan de gritarse delante de los transeúntes.",
-      "mediationRejected": "— ¿Tú estabas allí? —pregunta uno.\n— Déjalo —dice el otro—. Tampoco sabe nada.\n\nLo intentas una vez más. Te apartan y siguen discutiendo, ahora con una queja adicional: que te hayas metido.",
-      "leave": "Sigues caminando. Detrás, alguien pide que lo dejen pasar con su cesta. Ni siquiera interrumpen la discusión para contestarle."
-    }
-  },
-  "hu": {
-    "title": "Feszültség a negyedben",
-    "quarrel": "A téren {actor} és {target} olyan hangosan veszekszik, hogy a járókelőknek ki kell kerülniük őket.\n\n– Hagynád, hogy egyetlen mondatot befejezzek?\n– Ha végre valami újat mondasz.\n\nEgy szomszéd figyelmezteti őket, hogy mások is szeretnének átjutni. Mindketten pontosan egyszerre felelik: „Egy perc!” A bámészkodók közül többen azt állítják, tudják, mi történt korábban, de mindenki másképp meséli. A két vitázót leginkább az bosszantja, hogy mások előtt mondanak nekik ellent.",
-    "theftConfrontation": "Az átjáró közepén {actor} számon kér egy eltűnt élelmiszeradagot {target} személyén.\n\n– Ott voltál, amikor letettem.\n– Akkor is ott voltam, amikor kerested. Ettől még nem vagyok tolvaj.\n\nEgy kosarat cipelő asszony megtorpan.\n– Egy adag miatt álljátok el az egész utcát?\n– Azért, mert tudni akarom, hová lett!\n\nSenki nem mutat bizonyítékot. Te nem láttál lopást, ha egyáltalán történt. De már mindketten úgy beszélnek, mintha a tanúk előtti meghátrálás elviselhetetlen volna.",
-    "rankChallenge": "{actor} megáll {target} előtt, olyan közel, hogy a másik kénytelen felnézni.\n\n– Úgy beszélsz velem, mintha mindig engedelmeskednem kellene. Muszáj ebből műsort csinálni?\n– És most te mit csinálsz?\n\nValaki felnevet a tömegben, aztán gyorsan elhallgat. A kihívó körülnéz, majd újra a másik felé fordul.\n\n– Csak azt kérem, beszélj velem másképp.\n– Akkor kérd másképp.\n\nMindenki vár. Egyikük sem akarja elsőként lehalkítani a hangját.",
-    "watch": "Figyelni, beavatkozás nélkül",
-    "sideA": "{name} mellé állni",
-    "sideB": "{name} mellé állni",
-    "mediate": "Megpróbálni lecsillapítani őket",
-    "leave": "Továbbmenni",
-    "departed": "Mire odaérsz, a vita véget ért. Továbbmész.",
-    "result": {
-      "watch": "Néhány lépésre megállsz. Valaki halkan megkérdezi, kinek az oldalán állsz. Azt mondod, csak figyelsz. Vállat von, és tovább hallgatózik. A vita nélküled folytatódik.",
-      "sideA": "Mindenki előtt állást foglalsz. Akit támogatsz, azonnal újra előadja az érveit, csak hangosabban. A másik rád förmed: „Most már ketten vagytok. Ez mit bizonyít?” Szereztél egy szövetségest a vitában, és magadra haragítottad a másikat.",
-      "sideB": "A másik félnek adsz igazat. Megköszönni sincs ideje, mert máris számon kérik rajtad, miért avatkozol bele. Most hárman beszélnek egyszerre, és egyikük sem figyel a másik kettőre.",
-      "mediate": "Megpróbálod rávenni őket, hogy egymás után beszéljenek. Úgy néznek rád, mintha még több munkát osztottál volna rájuk. Kérdés, meghallgatnak-e.",
-      "mediationAccepted": "Eléred, hogy felváltva beszéljenek. A harmadik váltásnál az egyik végre elismeri, hogy félrehallott egy mondatot. A másik nem csap le rá gúnyolódva; ez szinte még meglepőbb. Megegyezés nélkül válnak el, de legalább nem kiabálnak tovább a járókelők előtt.",
-      "mediationRejected": "– Te egyáltalán ott voltál? – kérdezi az egyik.\n– Hagyd – feleli a másik. – Ő sem tud semmit.\n\nMég egyszer próbálkozol. Félretolnak, és folytatják a veszekedést, immár egy újabb sérelemmel: a te beavatkozásoddal.",
-      "leave": "Továbbmész. Mögötted valaki azt kéri, engedjék át a kosarával. A vitázók még a válasz kedvéért sem hagyják abba."
     }
   }
 };

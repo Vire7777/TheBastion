@@ -397,3 +397,7 @@ setup.Sabotage.appendDistrictWarnings = function (wrapper, locationId) {
         wrapper.appendChild(warning);
     });
 };
+
+/* City crises (54-city-crises) add their own prices, closures and warnings. */
+["aggregateMultiplier", "aggregateModifier", "closed", "expeditionPenalty", "appendDistrictWarnings"]
+    .forEach(name => setup.Extensions.extensible(`Sabotage.${name}`));

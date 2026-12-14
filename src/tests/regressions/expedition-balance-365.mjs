@@ -4,7 +4,7 @@ import {createBundle,loadAndValidateManifest} from '../../build/javascript-tools
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
 import {playField} from '../benchmark-profession-v9/field-driver.mjs';
 const {setup:S,State}=createRuntime(createBundle(loadAndValidateManifest()));
-const Y=S.ExpeditionYard,P=S.ExpeditionTest349,F=Y.Field364,B=F.balance365;
+const Y=S.ExpeditionYard,P=S.ExpeditionLab,F=Y.Field364,B=F.balance365;
 const clone=x=>JSON.parse(JSON.stringify(x));
 P.render=()=>{};Y.openExpeditionRun=()=>{};S.GameModal.close=()=>{};S.Navigation.refresh=()=>{};
 State.variables=baseVariables(S,{npcPopulation:[]});const population=clone(S.NPC.ensurePopulation());

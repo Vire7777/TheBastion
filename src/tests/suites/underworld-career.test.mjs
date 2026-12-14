@@ -127,7 +127,7 @@ export function registerUnderworldCareer069Tests(h) {
         assert.equal(U.completeOperation('pickpocket',null,10),false);
         assert.equal(s.mission.done,false);
         assert(U.onDrugSale(null,12));assert(s.mission.done);
-        assert.equal(s.mission.gross,12);assert.equal(s.mission.due,7);
+        assert.equal(s.mission.gross,12);assert.equal(s.mission.due,4);
         assert.equal(s.jobsCompleted,0,'work does not count before reporting');
         assert.equal(U.onDrugSale(null,12),false,'cannot count same receipt twice');
     });
@@ -136,8 +136,8 @@ export function registerUnderworldCareer069Tests(h) {
         assert(U.startMission('water'));assert(U.onDrugSale(null,20));
         const before=setup.Economy.tokens();
         assert(U.reportMission());
-        assert.equal(setup.Economy.tokens(),before-11);
-        assert.equal(s.totalTribute,11);assert.equal(s.jobsCompleted,1);
+        assert.equal(setup.Economy.tokens(),before-6);
+        assert.equal(s.totalTribute,6);assert.equal(s.jobsCompleted,1);
         assert.equal(s.crimes,1);assert.equal(s.sales,1);
         assert.equal(s.mission,null);assert.equal(U.boss().id,boss.id);
         assert.equal(U.canPromote(),false);
@@ -163,9 +163,9 @@ export function registerUnderworldCareer069Tests(h) {
         assert.equal(s.mission.done,false);
         const before=setup.Economy.tokens();
         forceOutcome(true,()=>assert(U.deliverCourier(target).text));
-        assert(s.mission.done);assert.equal(s.mission.gross,10);
-        assert.equal(setup.Economy.tokens(),before+10);
-        assert.equal(setup.UnderworldSociety.state().treasury,90);
+        assert(s.mission.done);assert.equal(s.mission.gross,24);
+        assert.equal(setup.Economy.tokens(),before+24);
+        assert.equal(setup.UnderworldSociety.state().treasury,76);
         assert.equal(s.couriers,1);
     });
     test('picking a victim does not create full social-action profiles for the whole population',()=>{
@@ -258,4 +258,64 @@ export function registerUnderworldCareer069Tests(h) {
         const theft=fs.readFileSync(path.join(SRC,'javascript/60-social/21-social-actions-builtins.js'),'utf8');
         assert(theft.includes('setup.UnderworldCareer.onPickpocket(person, amount)'));
     });
+    test('v0.3.93: burglary is an apprentice job up to rank 2, and a partial break-in pays half',()=>{
+        assert.deepEqual([0,1,2,3,4].map(g=>U.burglaryDifficulty(g)),[4,5,6,9,10]);
+        const {s}=joined('partial-burglary');
+        s.grade=2;
+        assert(U.startMission('burglary'));
+        const target=U.person(s.mission.targetId);
+        setup.SocialActions.ensureProfile(target).wallet=100;
+        State.passage='BastionLowerDistrict';
+        const before=setup.Economy.tokens(),crimes=s.crimes;
+        const prior=setup.InteractionResolution.resolve;
+        setup.InteractionResolution.resolve=()=>({success:false,outcome:'partial'});
+        try {assert(U.performBurglary());} finally {setup.InteractionResolution.resolve=prior;}
+        assert.equal(setup.Economy.tokens()-before,Math.round((18+2*6)/2));
+        assert(s.mission.done,'a partial break-in completes the job');
+        State.passage='BastionLowerBar';setup.WorldState.setLocationId(10);
+        assert(U.reportMission());
+        assert.equal(s.crimes,crimes+1,'and counts as a crime once reported');
+    });
+    test('v0.3.93: an office holder and a player parrain take a daily share from real treasury coins',()=>{
+        const {s}=joined('share');
+        const L=setup.UnderworldSuccession,S=setup.UnderworldSociety;
+        assert.equal(L.shareRate(),0,'a plain member has no share');
+        L.ensure().playerOffice='casino';
+        assert.equal(L.shareRate(),L.SHARE_RATES.office3);
+        S.state().treasury=5;
+        const before=setup.Economy.tokens();
+        assert.equal(L.dailyShare(),5,'an almost empty treasury pays what it holds');
+        assert.equal(S.state().treasury,0);
+        assert.equal(setup.Economy.tokens(),before+5);
+        assert.equal(L.dailyShare(),0,'only once a day');
+        s.status='leader';s.grade=5;L.ensure().playerOffice=null;
+        assert.equal(L.shareRate(),L.SHARE_RATES.leader);
+        const crew=S.staff();
+        if(crew.length){
+            for(const member of crew){setup.SocialActions.ensureProfile(member).wallet=20;S.state().gang[member.id].resentment=0;}
+            const paid=S.leaderTribute();
+            assert.equal(paid,crew.length*S.LEADER_TRIBUTE,'each member hands in the tribute from their own purse');
+            assert.equal(S.state().treasury,paid);
+        }
+    });
+
+    test('v0.3.93: the parrain\'s fondness does not help overthrow him; crew support does',()=>{
+        const {s,boss}=joined('coup-harder');
+        s.grade=4;
+        const IR=setup.InteractionResolution;
+        boss.playerRelation=Object.assign(boss.playerRelation||{},{trust:90,affinity:90,respect:90});
+        const opts=U.coupOptions('mutiny',boss);
+        assert.equal(opts.includeRelation,false);
+        assert(opts.difficulty>=16);
+        const liked=IR.score(boss,Object.assign({},opts,{randomRange:0})).components;
+        assert.equal(Number(liked.individualReputation)||0,0,'affection is not counted');
+        const priorSupport=setup.UnderworldSociety.support;
+        try{
+            setup.UnderworldSociety.support=()=>83;
+            assert.equal(U.coupOptions('mutiny',boss).baseModifier,12);
+            setup.UnderworldSociety.support=()=>0;
+            assert.equal(U.coupOptions('mutiny',boss).baseModifier,-6);
+        }finally{setup.UnderworldSociety.support=priorSupport;}
+    });
+
 }

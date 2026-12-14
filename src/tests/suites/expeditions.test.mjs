@@ -941,4 +941,41 @@ export function registerExpeditionsTests(h) {
         }
     });
 
+    testAt(86.5, "a full crew of six residents plus the player departs and its field checkpoint reloads", () => {
+        resetExpeditionWorld({ day: 1, hour: 0, minute: 0, locationId: 2, money: 10, hunger: 20, thirst: 20, fatigue: 20, stress: 20 });
+        const state = setup.ExpeditionYard.ensure({ skipRelics: true });
+        // An ordinary manifest: the burner tribute hands some residents over.
+        const entry = state.expeditionCalendar.expeditions.filter(candidate => candidate.status === "scheduled" && candidate.manifestId !== "burnerTribute").at(-1);
+        entry.maxCrew = 7; // seats counted with the player: six residents and the player
+        const originalOpenRun = setup.ExpeditionYard.openExpeditionRun;
+        const originalResolve = setup.InteractionResolution.resolve;
+        const originalCandidates = setup.ExpeditionYard.selectCrewCandidates;
+        setup.ExpeditionYard.openExpeditionRun = () => {};
+        setup.InteractionResolution.resolve = () => ({ outcome: "success", success: true, chance: 80, roll: 20 });
+        try {
+            assert.equal(setup.ExpeditionYard.enrollPlayer(entry.id).accepted, true);
+            setAbsoluteMinute(setup.ExpeditionYard.entryDepartureAbsolute(entry), 2);
+            setup.ExpeditionYard.syncWorld(state);
+            // Chosen at the departure hour, among residents still alive then.
+            const six = setup.NPC.ensurePopulation().filter(p => p && p.alive === true && setup.ExpeditionYard.isAdultCrewCandidate(p)
+                && !p.state?.expeditionAwayId && !p.state?.departedFromBastion).slice(0, 6);
+            // The calendar may publish seven seats (crew range [4, 7]); fill them all.
+            setup.ExpeditionYard.selectCrewCandidates = () => six;
+            entry.crewIds = six.map(p => p.id);
+            assert.equal(setup.ExpeditionYard.beginPlayerExpedition(entry.id), true);
+            const run = state.activeRun;
+            assert(run.field364, "the live field engine must start");
+            const fieldCrew = JSON.parse(run.field364).crew;
+            assert.equal(fieldCrew.length, entry.crewIds.length + 1);
+            assert(entry.crewIds.length >= 6, "six residents must leave with the player (" + entry.crewIds.length + ")");
+            // Reload from the saved checkpoint, as after a save or a reopened modal.
+            setup.ExpeditionYard.Field364.detach();
+            assert.doesNotThrow(() => setup.ExpeditionYard.Field364.load(run));
+        } finally {
+            setup.ExpeditionYard.openExpeditionRun = originalOpenRun;
+            setup.InteractionResolution.resolve = originalResolve;
+            setup.ExpeditionYard.selectCrewCandidates = originalCandidates;
+        }
+    });
+
 }

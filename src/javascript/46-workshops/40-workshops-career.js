@@ -77,6 +77,13 @@ setup.Workshops.maybeOfferPromotion = setup.Workshops.standardCareer.maybeOfferP
 setup.Workshops.acceptPromotion = setup.Workshops.standardCareer.acceptPromotion;
 setup.Workshops.declinePromotion = setup.Workshops.standardCareer.declinePromotion;
 
+/* Base difficulty of a forge or repair shift. The entry grade used to start
+ * at 9, far above the restaurant (2) or the infirmary (3): even a former
+ * smith failed half of the first shifts and could not live on the entry wage. */
+setup.Workshops.shiftDifficulty = function (grade) {
+    return 6 + (Number(grade) || 0) * 3;
+};
+
 setup.Workshops.workShift = function (type, confirmed) {
     const state = setup.Workshops.ensure();
     const data = setup.Workshops.careerData(type, state);
@@ -85,6 +92,7 @@ setup.Workshops.workShift = function (type, confirmed) {
     if (!grade) return false;
     if (setup.Careers.blockRepeatedWork(career, setup.Workshops.setResult, setup.Workshops.refresh)) return false;
     const closureKey = type === "forge" ? "workshops:forge" : "workshops:repair";
+    if (setup.CityCrises && setup.CityCrises.blockWork(closureKey, setup.Workshops.setResult, setup.Workshops.refresh)) return false;
     if (setup.Sabotage.closed(closureKey)) {
         setup.Workshops.setResult(type === "forge" ? "sabotage.blocked.workshopsForge" : "sabotage.blocked.workshopsRepair", {}, "bad");
         setup.Workshops.refresh();
@@ -106,7 +114,7 @@ setup.Workshops.workShift = function (type, confirmed) {
     const resolution = setup.InteractionResolution.resolve(supervisor, {
         action,
         context: "work",
-        difficulty: setup.Sabotage.difficulty(9 + career.grade * 3, "workshops"),
+        difficulty: setup.Sabotage.difficulty(setup.Workshops.shiftDifficulty(career.grade), "workshops"),
         baseModifier: setup.Workshops.baseWorkModifier(action),
         skills: grade.skills,
         professionalStanding: career.standing,
@@ -162,7 +170,7 @@ setup.Workshops.workShift = function (type, confirmed) {
     pay = settlement.pay;
     const receivedRations = settlement.ration;
     const sabotageHazard = setup.Sabotage.hazard(grade.hazard, "workshops");
-    const injury = setup.Workshops.maybeInjure(resolution.outcome, sabotageHazard, setup.Sabotage.difficulty(9 + career.grade * 3, "workshops"), grade.skills);
+    const injury = setup.Workshops.maybeInjure(resolution.outcome, sabotageHazard, setup.Sabotage.difficulty(setup.Workshops.shiftDifficulty(career.grade), "workshops"), grade.skills);
     if (setup.Workshops.maybeOfferPromotion(type)) key = "workshops.result.promotionOffered";
     setup.Workshops.setResult(key, {
         pay,

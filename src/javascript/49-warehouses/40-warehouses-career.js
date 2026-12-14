@@ -104,7 +104,7 @@ setup.Warehouses.promotionReady = function (type) {
     const supervisor = setup.Warehouses.supervisor(type);
     const relationReady = setup.Careers.professionalRelationMeets(supervisor, req.trust);
     const currentGrade = data.grades[Number(data.career.grade)];
-    const skillsReady = Boolean(currentGrade && currentGrade.skills.every(id => setup.Warehouses.skill(id) >= req.skills));
+    const skillsReady = Boolean(currentGrade && setup.Careers.postSkillsReady(currentGrade.skills, req.skills, id => setup.Warehouses.skill(id)));
     return data.career.shifts >= req.shifts && data.career.standing >= req.standing && relationReady && skillsReady;
 };
 
@@ -115,6 +115,7 @@ setup.Warehouses.workShift = function (type) {
     const grade = data.grades[career.grade];
     const day = Number(setup.WorldState.currentDay()) || 1;
     if (!grade || !setup.Warehouses.canFit(grade.duration)) return false;
+    if (setup.CityCrises && setup.CityCrises.blockWork("warehouses:work", setup.Warehouses.setResult, setup.Warehouses.refresh)) return false;
     if (setup.Careers.blockRepeatedWork(career, setup.Warehouses.setResult, setup.Warehouses.refresh)) return false;
     const run = () => {
         if (setup.Careers.blockRepeatedWork(career, setup.Warehouses.setResult, setup.Warehouses.refresh)) return false;

@@ -389,11 +389,20 @@ setup.EconomicPressure.processOverdueDebts = function () {
     const state = setup.EconomicPressure.ensure();
     const now = setup.EconomicPressure.absoluteMinute();
     const day = Math.max(1, Number(setup.WorldState.currentDay()) || 1);
+    /* Small credit purchases each open their own debt line. Lateness is one
+     * fault per creditor and per day, not one per line: otherwise four unpaid
+     * flasks cost four late fees and four reputation losses every day, which
+     * no salary can stop once a newcomer falls behind. */
+    const penalisedCreditors = new Set(state.debts
+        .filter(debt => debt && debt.lastPenaltyDay === day)
+        .map(debt => debt.creditorId));
     state.debts.forEach(debt => {
         if (!debt || debt.amount <= 0 || !debt.dueMinute || now < debt.dueMinute) return;
         debt.status = "overdue";
         if (debt.lastPenaltyDay === day) return;
         debt.lastPenaltyDay = day;
+        if (penalisedCreditors.has(debt.creditorId)) return;
+        penalisedCreditors.add(debt.creditorId);
         debt.amount += 1;
         if (debt.locationId && setup.Reputation && setup.Reputation.district && typeof setup.Reputation.district.change === "function") {
             setup.Reputation.district.change(debt.locationId, -2, `overdueDebt:${debt.creditorId}`);

@@ -363,8 +363,4 @@ setup.ArtSites = setup.ArtSites || {};
 })();
 
 for(const [lang,label] of Object.entries({
-    fr:"Vous avez trop faim ou êtes trop fatigué pour continuer à fouiller.",
-    en:"You are too hungry or exhausted to keep scavenging.",
-    es:"Tienes demasiada hambre o estás demasiado agotado para seguir rebuscando.",
-    hu:"Túl éhes vagy kimerült vagy ahhoz, hogy tovább kutass."
-})) setup.translations[lang]["art123.scavenge.blocked.exhausted"]=label;
+    en:"You are too hungry or exhausted to keep scavenging."})) setup.translations[lang]["art123.scavenge.blocked.exhausted"]=label;

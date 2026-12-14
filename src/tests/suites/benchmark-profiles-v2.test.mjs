@@ -33,7 +33,7 @@ export function registerBenchmarkProfilesV2Tests(h){
   });
   test('real gameplay career APIs and observation contract are used',()=>{
     const s=read('career-bot-v2.mjs'),social=read('social-100d-v2.mjs');
-    for(const name of ['Art107','UnderworldRecruitment072','UnderworldCareer069','CouncilCivic088','CouncilSuccession094'])assert(s.includes(name),name);
+    for(const name of ['ArtCareer','UnderworldRecruitment','UnderworldCareer','CouncilCivic','CouncilSuccession'])assert(s.includes(name),name);
     for(const name of ['U.join()','U.deliverCourier(person)','V.serve(action)','A.craft(recipe)','A.offer(w.id,kind)'])assert(s.includes(name),name);
     assert(social.includes('narrativeBot(setup,State,context'));
     assert(social.includes('deliveredStoryRecords'));

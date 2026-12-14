@@ -95,7 +95,7 @@ setup.InfirmaryDistrict.declineRecruitment = function () {
 };
 
 setup.InfirmaryDistrict.promotionRequirements = function (grade) {
-    return [null, { shifts: 4, standing: 6, skills: 1 }, { shifts: 10, standing: 16, skills: 2 }, { shifts: 18, standing: 30, skills: 3 }, { shifts: 30, standing: 48, skills: 4 }][grade] || null;
+    return [null, { shifts: 4, standing: 6, skills: 1 }, { shifts: 10, standing: 16, skills: 2 }, { shifts: 18, standing: 30, skills: 2 }, { shifts: 30, standing: 48, skills: 3 }][grade] || null;
 };
 
 setup.InfirmaryDistrict.promotionReady = function (type) {
@@ -106,7 +106,7 @@ setup.InfirmaryDistrict.promotionReady = function (type) {
     return Boolean(req && data.grades[next] && currentGrade
         && data.career.shifts >= req.shifts
         && data.career.standing >= req.standing
-        && currentGrade.skills.every(id => setup.InfirmaryDistrict.skill(id) >= req.skills));
+        && setup.Careers.postSkillsReady(currentGrade.skills, req.skills, id => setup.InfirmaryDistrict.skill(id)));
 };
 
 setup.InfirmaryDistrict.workShift = function (type, confirmed) {

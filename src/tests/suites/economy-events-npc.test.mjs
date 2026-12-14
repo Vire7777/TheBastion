@@ -1314,7 +1314,7 @@ export function registerEconomyEventsNpcTests(h) {
         reset({ waterFlasks: 0 });
         const grade = setup.CentralSquare.MARKET_GRADES[0];
         assert.equal(grade.id, "dayLaborer");
-        assert.equal(grade.salary, 4, "the precarious entry wage remains unchanged");
+        assert.equal(grade.salary, 6, "the entry wage covers the day without the water it pays in kind (balance v0.3.93)");
         assert.equal(grade.ration, 1);
         assert.equal(grade.water, 2, "heavy hot labor must cover its own basic work hydration");
 

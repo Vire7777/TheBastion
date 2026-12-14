@@ -30,10 +30,14 @@ setup.Learning.availableTrainingSkills = function () {
 setup.Learning.TRAINING_MINUTES = 90;
 setup.Learning.TRAINING_FEE = 4;
 setup.Learning.TRAINING_DAILY_LIMIT = 3;
-setup.Learning.WORK_XP_MIN = 1;
-setup.Learning.WORK_XP_MAX = 5;
+/* Balance v0.3.93: a steady worker reaches the top of a trade in about 50
+ * days; practice at work now counts a little more (was 1..5). */
+setup.Learning.WORK_XP_MIN = 2;
+setup.Learning.WORK_XP_MAX = 6;
 
-setup.Learning.BOOK_LEVEL_XP = Object.freeze({ 1: 10, 2: 20, 3: 30, 4: 40, 5: 50 });
+/* Balance v0.3.93: doubled. Ten hours of reading for 50 XP was worth less
+ * than a week of work and made study pointless past level 2. */
+setup.Learning.BOOK_LEVEL_XP = Object.freeze({ 1: 20, 2: 40, 3: 60, 4: 80, 5: 100 });
 setup.Learning.BOOK_LEVEL_MINUTES = Object.freeze({ 1: 120, 2: 240, 3: 360, 4: 480, 5: 600 });
 setup.Learning.BOOK_READING_SESSIONS = Object.freeze([60, 120, 300]);
 setup.Learning.LIBRARY_STOCK_SIZE = 34;
@@ -287,10 +291,10 @@ setup.Learning.grantWork = function (skills, options) {
     const settings = options || {};
     const ids = [...new Set((Array.isArray(skills) ? skills : []).filter(id => setup.Learning.skillExists(id)))];
     const minimum = Math.max(1, Math.floor(Number(settings.minimumXp ?? setup.Learning.WORK_XP_MIN) || setup.Learning.WORK_XP_MIN));
-    const maximum = Math.max(minimum, Math.min(5, Math.floor(Number(settings.maximumXp ?? setup.Learning.WORK_XP_MAX) || setup.Learning.WORK_XP_MAX)));
+    const maximum = Math.max(minimum, Math.min(8, Math.floor(Number(settings.maximumXp ?? setup.Learning.WORK_XP_MAX) || setup.Learning.WORK_XP_MAX)));
     const entries = ids.map(skillId => {
         /* Each skill involved in the service receives its own saved RNG roll.
-         * The daily practice award is deliberately tiny (1..5 XP) and is not
+         * The daily practice award is deliberately small (2..6 XP) and is not
          * reduced at higher skill levels: the much larger XP thresholds already
          * make advanced progression slower on their own. */
         const rawXp = setup.RNG.int(minimum, maximum, `learning-work-xp-${skillId}`);
@@ -324,8 +328,39 @@ setup.Learning.grantKnowledge = function (ids) {
     return state.knowledge;
 };
 
+/* Rotating shelves (v0.3.93): the library used to hold the same 30 volumes
+ * for the whole run, so a skill whose one or two volumes were read could only
+ * grow through work. Every two days one volume leaves the shelves and another
+ * one the library lacked arrives. Books already bought stay with the player;
+ * a volume currently borrowed is never the one that leaves. */
+setup.Learning.LIBRARY_ROTATION_DAYS = 2;
+
+setup.Learning.rotateLibraryStock = function () {
+    const character = setup.CharacterCreation.ensureCharacter();
+    const state = character.learning;
+    if (!state || !Array.isArray(state.libraryStock)) return [];
+    const day = Number(setup.WorldState && typeof setup.WorldState.currentDay === "function" ? setup.WorldState.currentDay() : 1) || 1;
+    const period = Math.max(0, Math.floor((day - 1) / setup.Learning.LIBRARY_ROTATION_DAYS));
+    state.libraryRotation = Math.max(0, Math.floor(Number(state.libraryRotation) || 0));
+    const borrowed = state.books && state.books.borrowed ? state.books.borrowed : {};
+    const changes = [];
+    while (state.libraryRotation < period) {
+        state.libraryRotation += 1;
+        const channel = `council-library-rotation-${state.libraryRotation}`;
+        const leaving = setup.RNG.pick(state.libraryStock.filter(id => !borrowed[id]).sort(), `${channel}-out`);
+        const absent = Object.keys(setup.Learning.BOOKS).filter(id => !state.libraryStock.includes(id)).sort();
+        const arriving = setup.RNG.pick(absent, `${channel}-in`);
+        if (leaving) state.libraryStock = state.libraryStock.filter(id => id !== leaving);
+        if (arriving) state.libraryStock.push(arriving);
+        changes.push({ leaving: leaving || null, arriving: arriving || null });
+    }
+    return changes;
+};
+
 setup.Learning.libraryStock = function () {
-    return setup.Learning.initializeLibraryStock().slice();
+    const stock = setup.Learning.initializeLibraryStock();
+    setup.Learning.rotateLibraryStock();
+    return (setup.CharacterCreation.ensureCharacter().learning.libraryStock || stock).slice();
 };
 
 setup.Learning.perkBookIds = function () {

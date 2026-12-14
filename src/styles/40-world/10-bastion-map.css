@@ -129,6 +129,12 @@ button.bastion-map-hotspot:active {
     outline: none;
 }
 
+/* Keyboard users must see which district is selected. */
+button.bastion-map-hotspot:focus-visible {
+    outline: 2px solid var(--text-light, #f0ebe2);
+    outline-offset: 2px;
+}
+
 button.bastion-map-hotspot:disabled {
     opacity: 1;
     cursor: default;

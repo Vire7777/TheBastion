@@ -1,7 +1,7 @@
 // Decisions based on revealed map, current roster, visible choices and skills.
 // Does not force dice, edit the field state, reveal terrain or inject resources.
 export function playField(S,{strategy='balanced',maxActions=240,onAction=()=>{}}={}){
- const P=S.ExpeditionTest349,W=P.world351,F=S.ExpeditionYard.Field364,r=P.active;
+ const P=S.ExpeditionLab,W=P.world351,F=S.ExpeditionYard.Field364,r=P.active;
  const current=()=>`${r.position.q},${r.position.r}`;
  const distance=(a,b)=>Math.max(Math.abs(a.q-b.q),Math.abs(a.r-b.r),Math.abs(a.q+a.r-b.q-b.r));
  const objective=()=>r.missionId==='scoutRecon'?r.visited.length>=(r.balance366?P.contractTarget366(r):Math.min(7,Math.ceil(r.tiles.length/5))):r.objectiveLoot>=(r.target365||1);

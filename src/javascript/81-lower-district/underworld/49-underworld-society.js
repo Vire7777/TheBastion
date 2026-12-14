@@ -344,7 +344,26 @@ setup.UnderworldSociety = setup.UnderworldSociety || {};
         S.weeklyPayment();
         S.dailyTensions();
         S.dailyOperation();
+        S.leaderTribute();
         return true;
+    };
+    // v0.3.93: under a player parrain each crew member hands in a small daily
+    // tribute from their own real purse, as they did to the old boss. A member
+    // keeps enough to live on; resentful members pay less willingly.
+    S.LEADER_TRIBUTE=3;
+    S.leaderTribute = function () {
+        const s=S.state();
+        if(U.ensure().status!=="leader")return 0;
+        let total=0;
+        for(const member of S.staff()){
+            const wallet=setup.SocialActions.ensureProfile(member),record=s.gang[member.id]||{};
+            if(money(wallet.wallet)<8||Number(record.resentment)>70)continue;
+            const due=Math.min(S.LEADER_TRIBUTE,money(wallet.wallet)-6);
+            if(due<=0)continue;
+            wallet.wallet-=due;s.treasury+=due;total+=due;
+        }
+        s.lastLeaderTribute=total;
+        return total;
     };
     if(setup.WorldTimeHooks)setup.WorldTimeHooks.register("underworldSociety073",()=>S.pulse(),18);
     const priorReport=U.reportMission;

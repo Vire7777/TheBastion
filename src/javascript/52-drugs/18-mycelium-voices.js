@@ -253,26 +253,6 @@ setup.DrugSocialVoices = setup.DrugSocialVoices || {};
     });
 
     const translations = {
-        fr: {
-            "voice.dealerShortage": "« Plus rien. J'ai vendu mon dernier lot. Le prochain arrivage ? Quand il viendra. S'il vient. »",
-            ask: "Lui demander comment ça va, ces derniers jours",
-            noNews: "« Pas aujourd'hui. J'en ai assez dit pour l'instant. »",
-            "voice.firstUse": "« J'ai essayé l'eau de mycélium, il y a quelques jours. Je ne sais pas encore ce qu'elle va me faire. Personne n'a l'air de le savoir, d'ailleurs. »",
-            "voice.continuedUse": "« Je m'étais dit : une fiole, une seule. Maintenant, c'est plus vite fait de compter les jours sans. »",
-            "voice.dependence": "« Je pensais pouvoir m'en passer. Maintenant, rien que l'idée de manquer me serre le ventre. »",
-            "voice.withdrawal": "« Plus de fioles. Le manque me tient depuis le réveil, et il faut quand même aller travailler. Manger. Faire comme si. »",
-            "voice.household": "« Quelqu'un de mon foyer va mal en ce moment. Je l'ai vu, mais je ne vais pas raconter sa vie à sa place. »",
-            "voice.caregiver": "« Quelqu'un est passé me voir, pas en bon état. Les symptômes, je les vois. D'où ils viennent, je ne vais pas le deviner. »",
-            "voice.preacher": "« J'ai vu quelqu'un souffrir. Ce que cette âme traverse, je l'ignore. Parfois, se taire et écouter, c'est la seule prière utile. »",
-            "voice.artist": "« J'ai croisé quelqu'un d'épuisé, l'autre jour. Je l'ai regardé longtemps. Je me demande si je l'ai vu, au fond. »",
-            "voice.scout": "« Les yeux creux, les mains qui ne tiennent pas en place… je connais ces signes-là. Ce qui l'a mené là, par contre, aucune idée. »",
-            "voice.supportPractical": "« J'ai gardé votre idée, pour organiser mes journées. Le manque ne part pas pour autant. Mais le matin, au moins, je sais par quoi commencer. »",
-            "voice.supportArtistic": "« J'ai repensé à ce que vous m'avez dit. En parler sans tout expliquer… ça aide un peu. Le manque est toujours là, remarquez. »",
-            "help.inventive": "Inventif : l'aider à organiser ses tâches pour les jours difficiles",
-            "help.artisticMind": "Esprit artistique : lui proposer d'en parler, sans jugement",
-            "support.inventive": "« Commencer par ce que j'arrive encore à faire, c'est ça ? » Un temps. « D'accord. Je vais essayer. »",
-            "support.artistic": "« Je n'ai pas l'habitude de raconter ça… Laissez-moi chercher par où commencer. »"
-        },
         en: {
             "voice.dealerShortage": "“Nothing left. My last lot's gone. The next delivery? When it comes. If it comes.”",
             ask: "Ask how they've been doing lately",
@@ -292,46 +272,6 @@ setup.DrugSocialVoices = setup.DrugSocialVoices || {};
             "help.artisticMind": "Artistic mind: offer to listen, no judgment",
             "support.inventive": "“Start with what I can still manage, is that it?” A pause. “All right. I'll try.”",
             "support.artistic": "“I'm not used to telling this… Give me a moment to work out where to start.”"
-        },
-        es: {
-            "voice.dealerShortage": "«No queda nada. Vendí mi último lote. ¿La próxima entrega? Cuando llegue. Si llega».",
-            ask: "Preguntarle cómo lo lleva estos últimos días",
-            noNews: "«Hoy no. Ya he dicho bastante por ahora».",
-            "voice.firstUse": "«Probé el agua de micelio hace unos días. Todavía no sé qué me va a hacer. Nadie parece saberlo, la verdad».",
-            "voice.continuedUse": "«Me dije: un frasco, solo uno. Ahora es más rápido contar los días sin».",
-            "voice.dependence": "«Creía que podía pasar sin ella. Ahora solo pensar en que se acabe me encoge el estómago».",
-            "voice.withdrawal": "«No quedan frascos. La abstinencia no me suelta desde que me desperté, y aun así hay que ir a trabajar. Comer. Hacer como si nada».",
-            "voice.household": "«Alguien de mi casa lo está pasando mal. Lo he visto, pero no me toca contar su vida».",
-            "voice.caregiver": "«Hace poco vino a verme alguien en mal estado. Los síntomas los veo. De dónde vienen, eso no lo voy a adivinar».",
-            "voice.preacher": "«Vi a alguien sufrir. Lo que esa alma está pasando, no lo sé. A veces, callar y escuchar es la única oración que sirve».",
-            "voice.artist": "«El otro día me crucé con alguien agotado. Lo miré mucho rato. Me pregunto si llegué a verlo de verdad».",
-            "voice.scout": "«Los ojos hundidos, las manos que no se están quietas… conozco esas señales. Qué llevó a esa persona hasta ahí, ni idea».",
-            "voice.supportPractical": "«Me quedé con su idea para organizar mis días. El ansia no se va por eso. Pero por la mañana, al menos, sé por dónde empezar».",
-            "voice.supportArtistic": "«He pensado en lo que me dijo. Hablarlo sin tener que explicarlo todo… ayuda un poco. El ansia sigue ahí, eso sí».",
-            "help.inventive": "Inventivo: ayudarle a organizar sus tareas",
-            "help.artisticMind": "Mente artística: ofrecerle hablar sin juicios",
-            "support.inventive": "«Empezar por lo que todavía consigo hacer, ¿no?» Una pausa. «De acuerdo. Lo intentaré».",
-            "support.artistic": "«No suelo contar esto… Déjeme pensar por dónde empezar»."
-        },
-        hu: {
-            "voice.dealerShortage": "„Semmi sincs. Elment az utolsó szállítmányom. A következő? Majd ha jön. Ha egyáltalán jön.”",
-            ask: "Megkérdezni, hogy van mostanában",
-            noNews: "„Ma nem. Egyelőre eleget mondtam.”",
-            "voice.firstUse": "„Pár napja kipróbáltam a micéliumvizet. Még nem tudom, mit fog tenni velem. Úgy látom, ezt senki sem tudja.”",
-            "voice.continuedUse": "„Azt mondtam magamnak: egy fiola, csak egy. Most már gyorsabb megszámolni azokat a napokat, amikor nem iszom.”",
-            "voice.dependence": "„Azt hittem, kibírom nélküle. Most már attól is összeszorul a gyomrom, ha elfogyhat.”",
-            "voice.withdrawal": "„Elfogytak a fiolák. Ébredés óta nem ereszt az elvonás, és közben dolgozni is kell. Enni. Úgy tenni, mintha minden rendben volna.”",
-            "voice.household": "„Valaki otthon most nehéz időszakon megy át. Láttam, de nem az én dolgom elmesélni az életét.”",
-            "voice.caregiver": "„Nemrég bejött hozzám valaki, elég rossz állapotban. A tüneteket látom. Hogy honnan erednek, azt nem fogom találgatni.”",
-            "voice.preacher": "„Láttam valakit szenvedni. Hogy min megy keresztül az a lélek, nem tudom. Néha a hallgatás és a meghallgatás az egyetlen ima, ami ér valamit.”",
-            "voice.artist": "„A minap összefutottam valakivel, aki teljesen ki volt merülve. Sokáig néztem. Azon gondolkodom, hogy valóban láttam-e.”",
-            "voice.scout": "„Beesett szem, kéz, ami nem marad nyugton… ismerem ezeket a jeleket. Hogy mi vezetett idáig, arról fogalmam sincs.”",
-            "voice.supportPractical": "„Megfogadtam az ötletét, hogyan osszam be a napjaimat. A hiányérzet ettől nem múlik el. De reggelente legalább tudom, mivel kezdjem.”",
-            "voice.supportArtistic": "„Gondolkodtam azon, amit mondott. Beszélni róla anélkül, hogy mindent megmagyaráznék… ez segít egy kicsit. A hiányérzet persze még megvan.”",
-            "help.inventive": "Leleményes: segíteni beosztani a nehéz napok feladatait",
-            "help.artisticMind": "Művészi érzék: meghallgatni, ítélkezés nélkül",
-            "support.inventive": "„Azzal kezdeni, ami még megy, igaz?” Egy kis szünet. „Rendben. Megpróbálom.”",
-            "support.artistic": "„Nem szoktam ezt elmesélni… Hadd gondoljam végig, hol kezdjem.”"
         }
     };
     for (const [lang, lines] of Object.entries(translations)) {

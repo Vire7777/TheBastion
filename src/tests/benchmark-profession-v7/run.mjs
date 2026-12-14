@@ -8,7 +8,7 @@ import {CAREER_BY_ID,WORLD_SEEDS} from '../benchmark-standard-v3/profiles-v3.mjs
 import {createProfessionalBotV7} from './professional-bot-v7.mjs';
 import {loadAndValidateManifest,createBundle} from '../../build/javascript-tools.mjs';
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
-import {selectAuditLanguage} from '../qa-language-052.mjs';
+import {selectAuditLanguage} from '../qa-language.mjs';
 import {useSupplies,buyEssentials} from '../career-shift-safety.mjs';
 const arg=(id,fallback)=>{const i=process.argv.indexOf('--'+id);return i<0?fallback:process.argv[i+1];};
 const world=arg('world','A'),careerId=arg('career','forgeron'),days=Number(arg('days','30')),

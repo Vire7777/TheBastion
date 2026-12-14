@@ -114,7 +114,9 @@ export function registerGamblingLuck086Tests(h) {
         prep(true);
         setup.WorldState.setClock(2,19,0);
         setup.WorldState.setLocationId(5);
-        const W=setup.InsectWorks;
+        const W=setup.InsectWorks, level=context.settings.soupirDifficulty;
+        // Calibrated at Difficile: the scripted dice give the same bout there.
+        context.settings.soupirDifficulty='hard';
         setup.NPC.ensurePopulation();
         W.ensure();
         const original={ensureBout:W.ensureBout,pitOpen:W.pitOpen,perform:W.perform,
@@ -138,7 +140,7 @@ export function registerGamblingLuck086Tests(h) {
             assert.equal(setup.Economy.tokens(),before+4);
             assert.equal(W.ensure().pit.lastBet.promised,9);
             assert.equal(W.ensure().pit.bouts,1);
-        }finally{
+        }finally{context.settings.soupirDifficulty=level;
             W.ensureBout=original.ensureBout;W.pitOpen=original.pitOpen;W.perform=original.perform;
             W.refreshPit=original.refreshPit;setup.UnderworldInsectPit.acceptStake=original.acceptStake;
             setup.Utils.randomInt=original.randomInt;setup.Utils.pick=original.pick;setup.RNG.int=original.rngInt;

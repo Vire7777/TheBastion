@@ -22,11 +22,11 @@ export function registerGlobalAchievements067Tests(h) {
         assert(A.DEFINITIONS.some(d=>d.id==="upperAccess"));
         assert(A.DEFINITIONS.some(d=>d.id==="racketSolved"&&d.secret));
     }));
-    test('23 achievements, 5 secrets, multilingual definitions and the Shadows filter',()=>{
+    test('69 achievements, 7 secrets, multilingual definitions and the Shadows filter',()=>{
         const A=setup.Achievements;
-        assert.equal(A.DEFINITIONS.length,23);
-        assert.equal(A.DEFINITIONS.filter(d=>d.secret).length,5);
-        assert.equal(new Set(A.DEFINITIONS.map(d=>d.id)).size,23);
+        assert.equal(A.DEFINITIONS.length,69);
+        assert.equal(A.DEFINITIONS.filter(d=>d.secret).length,7);
+        assert.equal(new Set(A.DEFINITIONS.map(d=>d.id)).size,69);
         for(const lang of ["fr","en","es","hu"]) {
             assert(A.COPY[lang].categories.shadows);
             for(const d of A.DEFINITIONS) assert.equal(A.COPY[lang].defs[d.id]?.length,2);

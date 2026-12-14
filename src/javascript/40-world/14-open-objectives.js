@@ -96,11 +96,14 @@ setup.Tasks = setup.Tasks || {};
         if (district === "underworld" && type === "underworld" && setup.UnderworldCareer) data = {
             grades: setup.UnderworldCareer.GRADES, gradePrefix: "underworld.rank"
         };
-        if (!data || !data.grades || !data.gradePrefix) return null;
+        /* The infirmary names its key "prefix": accept both, or nurses and pharmacists
+         * never reach "the top of their trade". */
+        const prefix = data && (data.gradePrefix || data.prefix);
+        if (!data || !data.grades || !prefix) return null;
         const numbers = Object.keys(data.grades).map(Number).filter(Number.isFinite);
         if (!numbers.length) return null;
         const number = Math.max(...numbers);
-        return { number, nameKey: `${data.gradePrefix}.${number}` };
+        return { number, nameKey: `${prefix}.${number}` };
     };
 
 })(setup.Tasks);

@@ -136,6 +136,7 @@ setup.Clandestine.price = function (person, networkId, qualityId) {
         : 1;
     return Math.max(2, Math.ceil(quality.basePrice * scarcity * setup.Clandestine.relationMultiplier(person) * debtMarkup * trustDiscount * policyMultiplier * worldMultiplier * (1 - (setup.UnderworldCareer?.discount(networkId) || 0))));
 };
+setup.Extensions.extensible("Clandestine.price");
 
 setup.Clandestine.canOfferCredit = function (person, networkId) {
     const network = setup.Clandestine.network(networkId);
@@ -185,6 +186,8 @@ setup.Clandestine.purchaseDose = function (person, options) {
         mode: "drugTrade"
     };
 };
+
+setup.Extensions.extensible("Clandestine.purchaseDose");
 
 setup.Clandestine.repayDebt = function (networkId, amount) {
     const network = setup.Clandestine.network(networkId);

@@ -402,26 +402,26 @@ export function registerCoreArchitectureTests(h) {
         setup.CharacterCreation.toggleTrait("inventive");
         assert.deepEqual(JSON.parse(JSON.stringify(setup.CharacterCreation.startingSkillOverflows())), []);
     });
-    testAt(14, "work gives each involved skill an independent 1..5 XP award at every skill level", () => {
+    testAt(14, "work gives each involved skill an independent 2..6 XP award at every skill level", () => {
         reset({ character: setup.CharacterCreation.newCharacter() });
         const character = setup.CharacterCreation.ensureCharacter();
         setup.Learning.ensure();
-        assert.equal(setup.Learning.WORK_XP_MIN, 1);
-        assert.equal(setup.Learning.WORK_XP_MAX, 5);
+        assert.equal(setup.Learning.WORK_XP_MIN, 2);
+        assert.equal(setup.Learning.WORK_XP_MAX, 6);
         assert.deepEqual(Array.from(setup.Learning.SOURCE_MULTIPLIERS.work), [1, 1, 1, 1, 1], "work must award the full roll at every skill level");
 
         const originalInt = setup.RNG.int;
         const rolls = [5, 2, 4];
         setup.RNG.int = (minimum, maximum, channel) => {
-            assert.equal(minimum, 1);
-            assert.equal(maximum, 5);
+            assert.equal(minimum, 2);
+            assert.equal(maximum, 6);
             assert(channel.startsWith("learning-work-xp-"));
             return rolls.shift();
         };
         try {
             const report = setup.Learning.grantWork(["combat", "endurance", "willpower"]);
             assert.deepEqual(Array.from(report.entries, entry => entry.rawXp), [5, 2, 4], "each work skill must receive its own independent roll");
-            assert.deepEqual(Array.from(report.entries, entry => entry.gainedXp), [5, 2, 4], "levels 0 to 2 should receive the full 1..5 XP work roll");
+            assert.deepEqual(Array.from(report.entries, entry => entry.gainedXp), [5, 2, 4], "levels 0 to 2 should receive the full 2..6 XP work roll");
         } finally {
             setup.RNG.int = originalInt;
         }

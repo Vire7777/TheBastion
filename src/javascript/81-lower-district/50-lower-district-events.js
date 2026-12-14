@@ -359,8 +359,14 @@ setup.LowerDistrict.renderExtortion = function (instance, notice) {
             disabled: !setup.LowerDistrict.hasGiftForExtortion()
         });
         setup.ContextEvents.addButton(actions, setup.t("lower.context.extortion.fight"), () => setup.LowerDistrict.resolveExtortionFight(instance));
-        setup.ContextEvents.addButton(actions, setup.t("lower.context.extortion.intimidate"), () => setup.LowerDistrict.resolveExtortionSocial(instance, "intimidate"));
-        setup.ContextEvents.addButton(actions, setup.t("lower.context.extortion.persuade"), () => setup.LowerDistrict.resolveExtortionSocial(instance, "persuade"));
+        // v0.3.93: a failed threat or plea cannot be retried until it works;
+        // the gang has heard it. Giving something or fighting remains possible.
+        setup.ContextEvents.addButton(actions, setup.t("lower.context.extortion.intimidate"), () => setup.LowerDistrict.resolveExtortionSocial(instance, "intimidate"), {
+            disabled: Boolean(instance.intimidateFailed)
+        });
+        setup.ContextEvents.addButton(actions, setup.t("lower.context.extortion.persuade"), () => setup.LowerDistrict.resolveExtortionSocial(instance, "persuade"), {
+            disabled: Boolean(instance.persuadeFailed)
+        });
         const character = setup.PlayerState.character();
         const actorsAdult = (instance.actorIds || []).every(id => {
             const person = setup.NPC.personById(id);

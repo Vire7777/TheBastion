@@ -180,11 +180,7 @@ setup.LivingConnections = setup.LivingConnections || {};
         return true;
     };
     const absence = {
-        fr:"« Et puis les Brûleurs ont emmené {name}. Je me demande encore comment ça aurait tourné, sans ça. »",
-        en:"“Then the Burners took {name}. I still wonder how it would have gone otherwise.”",
-        es:"«Luego los Quemadores se llevaron a {name}. Todavía me pregunto cómo habría acabado, si no».",
-        hu:"„Aztán az Égetők elvitték: {name}. Máig nem tudom, mi lett volna különben.”"
-    };
+        en:"“Then the Burners took {name}. I still wonder how it would have gone otherwise.”"};
     Object.entries(absence).forEach(([lang,text]) => {
         setup.translations[lang]["living246.recall.burnerAbsent"] = text;
     });
@@ -356,14 +352,8 @@ setup.LivingConnections = setup.LivingConnections || {};
         }
     };
     const unobtrusive = {
-        fr: { notDue:"« Pour l'instant, je n'ai rien de neuf. Il faut laisser aux autres le temps de bouger. »",
-            notTogether:"« Je n'en dirai pas plus ici. La suite, il faudra la régler avec ceux qui y étaient. »" },
         en: { notDue:"“Nothing new yet. The others need time to make their move.”",
-            notTogether:"“I won't say more here. The rest has to be settled with the people who were there.”" },
-        es: { notDue:"«Todavía no sé nada nuevo. Hay que darles tiempo a los demás».",
-            notTogether:"«Aquí no voy a decir más. Lo que falta habrá que hablarlo entre los que estuvimos allí»." },
-        hu: { notDue:"„Egyelőre nincs újság. Időt kell hagyni a többieknek.”",
-            notTogether:"„Itt nem mondok többet. A folytatást azokkal kell megbeszélni, akik ott voltak.”" }
+            notTogether:"“I won't say more here. The rest has to be settled with the people who were there.”" }
     };
     for (const [language, lines] of Object.entries(unobtrusive)) {
         for (const [key, text] of Object.entries(lines))
@@ -382,5 +372,5 @@ setup.LivingConnections = setup.LivingConnections || {};
     }
 })();
 
-for(const [lang,line] of Object.entries({"fr": "Vous évoquez la suite. « On en reparlera quand les autres seront là », répond la personne. L'affaire n'est pas oubliée.", "en": "You ask what happened next. 'When the others are around, we can talk about it,' comes the reply. The matter has not been forgotten.", "es": "Preguntas por lo que vino después. «Hablemos cuando estén los demás», responde. El asunto no está olvidado.", "hu": "Rákérdezel, mi történt ezután. „Ha a többiek is itt lesznek, beszélhetünk róla” – hangzik a válasz. Az ügyet nem felejtették el."}))
+for(const [lang,line] of Object.entries({"en": "You ask what happened next. 'When the others are around, we can talk about it,' comes the reply. The matter has not been forgotten."}))
     setup.translations[lang]["living246.followUpArranged"]=line;

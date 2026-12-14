@@ -23,19 +23,19 @@ setup.InfirmaryDistrict.DESCRIPTION_COUNT = 8;
 setup.InfirmaryDistrict.SECTORS = ["reception", "curtains", "burns", "isolation", "stores", "recovery"];
 
 setup.InfirmaryDistrict.CARE_GRADES = [
-    { id: "wardCleaner", ration: 0, water: 0, salary: 8, duration: 300, difficulty: 3, skills: ["medicine", "endurance"] },
-    { id: "orderly", ration: 0, water: 0, salary: 11, duration: 330, difficulty: 6, skills: ["strength", "endurance", "medicine"] },
-    { id: "careAssistant", ration: 0, water: 0, salary: 14, duration: 360, difficulty: 9, skills: ["medicine", "composure", "agility"] },
-    { id: "infirmaryNurse", ration: 0, water: 0, salary: 17, duration: 390, difficulty: 12, skills: ["medicine", "pharmacology", "commerce"] },
-    { id: "wardSupervisor", ration: 0, water: 0, salary: 22, duration: 420, difficulty: 15, skills: ["medicine", "empathy", "learning", "composure"] }
+    { id: "wardCleaner", ration: 0, water: 0, salary: 7, duration: 300, difficulty: 3, skills: ["medicine", "endurance"] },
+    { id: "orderly", ration: 0, water: 0, salary: 10, duration: 330, difficulty: 6, skills: ["strength", "endurance", "medicine"] },
+    { id: "careAssistant", ration: 0, water: 0, salary: 12, duration: 360, difficulty: 9, skills: ["medicine", "composure", "agility"] },
+    { id: "infirmaryNurse", ration: 0, water: 0, salary: 15, duration: 390, difficulty: 12, skills: ["medicine", "pharmacology", "commerce"] },
+    { id: "wardSupervisor", ration: 0, water: 0, salary: 19, duration: 420, difficulty: 15, skills: ["medicine", "empathy", "learning", "composure"] }
 ];
 
 setup.InfirmaryDistrict.PHARMACY_GRADES = [
-    { id: "bottleWasher", ration: 1, salary: 5, duration: 300, difficulty: 3, skills: ["pharmacology", "observation"] },
+    { id: "bottleWasher", ration: 1, salary: 6, duration: 300, difficulty: 3, skills: ["pharmacology", "observation"] },
     { id: "remedySorter", ration: 1, salary: 7, duration: 330, difficulty: 6, skills: ["pharmacology", "observation", "appraisal"] },
     { id: "pharmacyAssistant", ration: 1, salary: 9, duration: 360, difficulty: 9, skills: ["pharmacology", "medicine", "empathy"] },
     { id: "dispenser", ration: 1, salary: 12, duration: 390, difficulty: 12, skills: ["pharmacology", "medicine", "composure"] },
-    { id: "infirmaryPharmacist", ration: 1, salary: 16, duration: 420, difficulty: 15, skills: ["pharmacology", "learning", "medicine", "willpower"] }
+    { id: "infirmaryPharmacist", ration: 1, salary: 15, duration: 420, difficulty: 15, skills: ["pharmacology", "learning", "medicine", "willpower"] }
 ];
 
 setup.InfirmaryDistrict.SMALL_JOBS = {

@@ -218,6 +218,19 @@ setup.CouncilHouse.caseWorkPay = function () {
     return grade ? Math.max(0, Number(grade.pay) || 0) : 0;
 };
 
+/* Balance v0.3.93: case fees alone came days after the work, and a new
+ * inspector starved before the first report. The grade pay is now a daily
+ * allowance, paid the first time the inspector works a case that day. */
+setup.CouncilHouse.payInspectorDay = function () {
+    const career = setup.CouncilHouse.inspectorCareer();
+    const day = Math.max(1, Number(setup.WorldState.currentDay()) || 1);
+    if (Number(career.grade) < 1 || Number(career.lastAllowanceDay) === day) return 0;
+    const pay = setup.CouncilHouse.caseWorkPay();
+    career.lastAllowanceDay = day;
+    if (pay > 0) setup.Economy.credit(pay);
+    return pay;
+};
+
 setup.CouncilHouse.advancedCaseCompletionPay = function () {
     const grade = Math.max(1, Number(setup.CouncilHouse.inspectorCareer().grade) || 1);
     const configured = setup.CouncilHouse.ADVANCED_CASE_COMPLETION_PAY
@@ -375,6 +388,7 @@ setup.CouncilHouse.resolveCaseChoice = function (caseId, optionId, confirmed, se
         setup.CouncilHouse.refresh("CouncilInvestigationsOffice");
         return false;
     }
+    setup.CouncilHouse.payInspectorDay();
     const supervisor = setup.CouncilHouse.inspectorSupervisor();
     const resolution = setup.InteractionResolution.resolve(supervisor, {
         action: `councilCase:${caseRecord.templateId}:${step.id}:${option.id}`,

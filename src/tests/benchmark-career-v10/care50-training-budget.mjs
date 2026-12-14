@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import {performance} from 'node:perf_hooks';
 import {loadAndValidateManifest,createBundle} from '../../build/javascript-tools.mjs';
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
-import {selectAuditLanguage} from '../qa-language-052.mjs';
+import {selectAuditLanguage} from '../qa-language.mjs';
 const arg=(n,d)=>{let i=process.argv.indexOf('--'+n);return i<0?d:process.argv[i+1];};
 const days=Number(arg('days','50')), seed=arg('seed','care-v1-A'),out=arg('out','care-result.json');
 if(!Number.isInteger(days)||days<1||days>100)throw Error('Days must be 1..100');

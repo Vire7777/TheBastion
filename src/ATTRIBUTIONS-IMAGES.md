@@ -83,6 +83,25 @@ Sept arrière-plans supplémentaires, issus des illustrations validées avec le 
 | `assets/backgrounds/convoy/marsh.webp` | `ashen_marsh_convoy_route.png` ; découpe [710, 0, 1450, 515] | `caf80246594757f8d3063fff034137960c22a37e417ebb2737c51043c68f1682` |
 | `assets/backgrounds/convoy/ash-desert.webp` | `ash_desert_convoy_road.png` ; découpe [635, 0, 1375, 515] | `3f508fb98cf997eb1a54ecc29659fd99e6b94e0213ee6df1f499d86cf8a2eea2` |
 | `assets/backgrounds/convoy/mountain-high.webp` | `soupir_convoy_through_ashen_mountains.png` ; découpe [1040, 0, 1780, 515] | `c6bd86d98c2528151a36465416260f70d36074f46501a8911056f80c869ac93c` |
+| `assets/encyclopedia/creatures/black_pocket.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « working ») | `f68d773c65919041d4bdf39060bb94f567bcabb2f98aca3f87c4df461206b37f` |
+| `assets/encyclopedia/creatures/broutemousse.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « working ») | `43f7940c831a98ddc28e84aa5578749b8c9f5bc17dd896c2772ecb507b4bce46` |
+| `assets/encyclopedia/creatures/cendrier.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `b94eadde0232ce7c81f32d5f45dc44f560af7816259774d0b14d50e360bfc49a` |
+| `assets/encyclopedia/creatures/crocheuse.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `b531c1a1e93f1889176fe5d887383ffcf013cd0f1f7e9e1ebaded1d3bc887300` |
+| `assets/encyclopedia/creatures/dog.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « evocation ») | `658c3f7918181f1cc2ea59358ef4d7f33e65258202364aabcf3c019198d0ab86` |
+| `assets/encyclopedia/creatures/glass_flowers.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `68e7a7b0b99362ecad1478e1ccb1a78833446e03f74068086ddebf537a620b45` |
+| `assets/encyclopedia/creatures/grey_weavers.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « trace ») | `4cb1dc940e44e9d6e120c058dff9dc371adea84d9e008d3ba40dcca77efdd581` |
+| `assets/encyclopedia/creatures/ignifere.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `7d77e2779a365a29c49f36ee58330785b62aeec247c35f3fcd6886c87aa2e4fe` |
+| `assets/encyclopedia/creatures/insects.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `be98c61943d4c55114cba72c5edb0277015534443cd469940b3183d4b858a520` |
+| `assets/encyclopedia/creatures/iron_eater.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « trace ») | `12616e022888109603037683ef1c6f250cc73763c316acf1af598db2ca55e0cb` |
+| `assets/encyclopedia/creatures/mange_douce.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `7fe874372f75c1c4fdaa59aff5e4a0da2b5aece4436956df2381a52d4f0d238a` |
+| `assets/encyclopedia/creatures/ronde.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `252daba851129ef98bd755f7f7a44ec87fb7e3bf069c0d791c1c1e99aff02ccd` |
+| `assets/encyclopedia/creatures/ronde_beetles.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `9b375f9f2aaef73c5c8784aa349d634a4bab64c6d947641da846d36a8eefd4e8` |
+| `assets/encyclopedia/creatures/saw_winged_locusts.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `b1a9907b3e728d25f51bf29193213e8a03ea1c0447d336183708205c222b7020` |
+| `assets/encyclopedia/creatures/smoke_hornets.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `a1cd9b43471a9d46aeed2891a0368f17fa7a963c1504bb888c2cfaa5f80cab86` |
+| `assets/encyclopedia/creatures/soot_viper.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `07582b71ee7b404478fd7e7d7a85d536988c2352ba764642ff63d4891ea44112` |
+| `assets/encyclopedia/creatures/verrier.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `55c1f6515a4bced5b45be4a8aca2df5505c3ceea7b0e30e568c4ed494448a8ec` |
+| `assets/encyclopedia/creatures/voilard.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « working ») | `00ae1d78142b50ed3d466c39d94f2ddbe4f4c2a6cd1001aa4069b85f2baad8e1` |
+| `assets/encyclopedia/creatures/white_death.webp` | Illustration du bestiaire fournie par le créateur (bestiaire_soupir.zip, état « approved ») | `514b02d21942ea36f639da519a6dddaf8c7a545be54a57e6e81efb51d269a570` |
 
 ### v0.3.54 — camion des convois
 

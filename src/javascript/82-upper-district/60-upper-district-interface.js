@@ -188,25 +188,9 @@ Macro.add("upperdistrictpanel", { handler() { setup.UpperDistrict.renderPanel(th
 Macro.add("uppergamingpanel", { handler() { setup.UpperDistrict.renderGamingPanel(this.output); } });
 "use strict";
 for (const [lang,copy] of Object.entries({
-    fr:{"upper135.needTokens":"Vous n’avez pas assez de jetons.","upper135.drinkOnce":"Vous avez déjà consommé une boisson ici aujourd’hui."},
-    en:{"upper135.needTokens":"Not enough tokens.","upper135.drinkOnce":"You have already had a drink here today."},
-    es:{"upper135.needTokens":"No tienes suficientes fichas.","upper135.drinkOnce":"Ya has tomado una bebida aquí hoy."},
-    hu:{"upper135.needTokens":"Nincs elég zsetonod.","upper135.drinkOnce":"Ma már ittál itt egy italt."}
+    en:{"upper135.needTokens":"Not enough tokens.","upper135.drinkOnce":"You have already had a drink here today."}
 })) Object.assign(setup.translations[lang],copy);
 for (const [lang,copy] of Object.entries({
-    fr:{
-        "upper.gaming.feeling.label":"Votre pressentiment :",
-        "upper.gaming.feeling.bad":"ça sent mauvais",
-        "upper.gaming.feeling.anotherTime":"vous feriez peut-être mieux de passer votre tour",
-        "upper.gaming.feeling.rebound":"vous pouvez vous refaire",
-        "upper.gaming.feeling.lucky":"la chance est peut-être de votre côté",
-        "upper.gaming.feeling.sure":"cette fois, vous allez gagner, c’est sûr !",
-        "upper.gaming.feeling.random.blur":"impossible de deviner ce qui va tomber",
-        "upper.gaming.feeling.random.swing":"tout peut basculer d’un instant à l’autre",
-        "upper.gaming.feeling.random.coin":"à quoi bon réfléchir ? Il faut tenter",
-        "upper.gaming.feeling.random.dust":"rien n’annonce la couleur",
-        "upper.gaming.feeling.random.shrug":"ça se jouera sur un souffle"
-    },
     en:{
         "upper.gaming.feeling.label":"Your gut feeling:",
         "upper.gaming.feeling.bad":"this is going badly",
@@ -219,32 +203,6 @@ for (const [lang,copy] of Object.entries({
         "upper.gaming.feeling.random.coin":"why think about it? Just take the plunge",
         "upper.gaming.feeling.random.dust":"nothing gives the game away",
         "upper.gaming.feeling.random.shrug":"it may come down to a breath"
-    },
-    es:{
-        "upper.gaming.feeling.label":"Tu corazonada:",
-        "upper.gaming.feeling.bad":"esto pinta mal",
-        "upper.gaming.feeling.anotherTime":"quizá sea mejor dejar pasar esta ronda",
-        "upper.gaming.feeling.rebound":"todavía puedes remontar",
-        "upper.gaming.feeling.lucky":"puede que la suerte te acompañe",
-        "upper.gaming.feeling.sure":"¡esta vez vas a ganar, seguro!",
-        "upper.gaming.feeling.random.blur":"no tienes ni idea de qué saldrá",
-        "upper.gaming.feeling.random.swing":"todo puede cambiar en un instante",
-        "upper.gaming.feeling.random.coin":"¿para qué pensarlo tanto? Hay que probar",
-        "upper.gaming.feeling.random.dust":"nada revela el color de la mano",
-        "upper.gaming.feeling.random.shrug":"puede decidirse por un suspiro"
-    },
-    hu:{
-        "upper.gaming.feeling.label":"A megérzésed:",
-        "upper.gaming.feeling.bad":"ebből baj lesz",
-        "upper.gaming.feeling.anotherTime":"talán jobb lenne kihagyni ezt a kört",
-        "upper.gaming.feeling.rebound":"még megfordíthatod a szerencsédet",
-        "upper.gaming.feeling.lucky":"talán most melléd áll a szerencse",
-        "upper.gaming.feeling.sure":"most biztosan nyerni fogsz!",
-        "upper.gaming.feeling.random.blur":"fogalmad sincs, mi fog történni",
-        "upper.gaming.feeling.random.swing":"egy pillanat alatt minden megfordulhat",
-        "upper.gaming.feeling.random.coin":"minek ennyit töprengeni? Próbáld meg",
-        "upper.gaming.feeling.random.dust":"semmi sem árulja el előre",
-        "upper.gaming.feeling.random.shrug":"egy leheleten múlhat"
     }
 })) Object.assign(setup.translations[lang],copy);
 

@@ -122,26 +122,6 @@ setup.WitnessTrails = setup.WitnessTrails || {};
         openingAddon(person) { return W.openingAddon(person); }
     });
     const copy = {
-        fr: {
-            ask: "Lui demander où trouver l'autre, pour entendre sa version",
-            unavailable: "« Je ne saurais pas vous dire. »",
-            "place.guarded": "« Nous nous croisions du côté de {place}. C'est tout ce que je peux dire. Je ne sais pas si vous y trouverez quelqu'un aujourd'hui. »",
-            "place.brusque": "« Essayez {place}. On y travaillait ensemble. Pour le reste, débrouillez-vous, je ne tiens pas le registre de ses allées et venues. »",
-            "place.warm": "« On se retrouvait du côté de {place}. Allez voir là-bas, ça ne coûte rien. Je ne vous promets pas que vous tomberez dessus, par contre. »",
-            "place.measured": "« À l'époque, on se croisait à {place}. C'est une piste. Je ne garantis pas que vous y trouverez qui que ce soit aujourd'hui. »",
-            "encounter.guarded": "« Si vous venez pour les histoires des autres, je préfère savoir ce que vous voulez. »",
-            "encounter.brusque": "« Vous avez une question ? Alors posez-la. »",
-            "encounter.warm": "« Vous cherchez à comprendre ce qui s'est passé ? Je peux vous écouter. »",
-            "encounter.measured": "« Il y a plusieurs façons de raconter la même journée. »",
-                        "voice.ordinary.guarded": "« On a fini la corvée. Je ne sais pas ce qu’on attendait de plus. »",
-            "voice.ordinary.brusque": "« Oui, on l’a fait. Maintenant, il faudrait peut-être passer à autre chose. »",
-            "voice.ordinary.warm": "« On a travaillé ensemble. C’était fatigant, mais on s’est aidés. »",
-            "voice.ordinary.measured": "« On a fait le travail, rien de plus. Ça s’est bien passé. »",
-            "voice.guarded": "« Je ne raconte pas ça volontiers. »",
-            "voice.brusque": "« Je vais faire court. »",
-            "voice.warm": "« Ce n'est pas facile à raconter, mais je vais essayer. »",
-            "voice.measured": "« Voilà ce dont je me souviens. »"
-        },
         en: {
             ask: "Ask where to find the other one, to hear their side",
             unavailable: "'I couldn't tell you.'",
@@ -161,46 +141,6 @@ setup.WitnessTrails = setup.WitnessTrails || {};
             "voice.brusque": "'I'll keep it short.'",
             "voice.warm": "'It isn't easy to tell, but I'll try.'",
             "voice.measured": "'This is how I remember it.'"
-        },
-        es: {
-            ask: "Preguntarle dónde encontrar a la otra parte para oír su versión",
-            unavailable: "«No sabría decirte». ",
-            "place.guarded": "«Nos encontrábamos por {place}. Es todo lo que puedo decir. No sé si hoy encontrarás a alguien allí». ",
-            "place.brusque": "«Prueba en {place}. Trabajábamos allí juntos. Para lo demás, apáñatelas: no llevo la cuenta de sus idas y venidas».",
-            "place.warm": "«Solíamos vernos por {place}. Pásate por allí, no cuesta nada. Eso sí, no te prometo que coincidas».",
-            "place.measured": "«En aquel entonces nos cruzábamos en {place}. Es una pista. No te garantizo que hoy encuentres allí a nadie».",
-            "encounter.guarded": "«Si has venido a preguntar por los demás, prefiero saber qué buscas». ",
-            "encounter.brusque": "«¿Tienes una pregunta? Hazla». ",
-            "encounter.warm": "«¿Quieres entender lo que pasó? Puedo escucharte». ",
-            "encounter.measured": "«Hay más de una forma de recordar el mismo día». ",
-                        "voice.ordinary.guarded": "«Terminamos la tarea. No sé qué más quieres que te cuente».",
-            "voice.ordinary.brusque": "«Sí, lo hicimos. Ahora podríamos pasar a otra cosa».",
-            "voice.ordinary.warm": "«Trabajamos juntos. Fue agotador, pero nos ayudamos».",
-            "voice.ordinary.measured": "«Hicimos el trabajo. Nada extraordinario, pero salió bien».",
-            "voice.guarded": "«No me gusta hablar de esto». ",
-            "voice.brusque": "«Seré breve».",
-            "voice.warm": "«No es fácil contarlo, pero lo intentaré». ",
-            "voice.measured": "«Así es como lo recuerdo». "
-        },
-        hu: {
-            ask: "Megkérdezni, hol lehet megtalálni a másik felet, hogy az ő változatát is hallani lehessen",
-            unavailable: "„Ezt nem tudom megmondani.”",
-            "place.guarded": "„Régebben {place} környékén találkoztunk. Ennél többet nem tudok. Nem biztos, hogy most is ott lesz.”",
-            "place.brusque": "„Próbáld {place} környékén. Ott dolgoztunk együtt. A többit intézd magad, nem tartom számon, merre jár.”",
-            "place.warm": "„{place} környékén szoktunk találkozni. Nézz be oda, nem kerül semmibe. Azt viszont nem ígérem, hogy összefutsz vele.”",
-            "place.measured": "„Akkoriban {place} környékén futottunk össze. Ez egy nyom. Nem ígérem, hogy ma bárkit is ott találsz.”",
-            "encounter.guarded": "„Ha mások történeteit keresed, tudni szeretném, miért.”",
-            "encounter.brusque": "„Kérdezni akarsz? Akkor kérdezz.”",
-            "encounter.warm": "„Szeretnéd megérteni, mi történt? Meghallgatlak.”",
-            "encounter.measured": "„Ugyanarra a napra többféleképpen is emlékezhetünk.”",
-                        "voice.ordinary.guarded": "„Elvégeztük a munkát. Nem tudom, mit vársz még a történettől.”",
-            "voice.ordinary.brusque": "„Igen, kész lett. Most már foglalkozhatnánk valami mással.”",
-            "voice.ordinary.warm": "„Együtt dolgoztunk. Fárasztó volt, de segítettünk egymásnak.”",
-            "voice.ordinary.measured": "„Elvégeztük a feladatot. Semmi rendkívüli, de rendben ment.”",
-            "voice.guarded": "„Nem szívesen beszélek erről.”",
-            "voice.brusque": "„Rövid leszek.”",
-            "voice.warm": "„Nem könnyű elmondani, de megpróbálom.”",
-            "voice.measured": "„Így emlékszem rá.”"
         }
     };
     for (const [lang, strings] of Object.entries(copy))

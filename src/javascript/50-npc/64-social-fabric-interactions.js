@@ -587,18 +587,6 @@
         resolveAction(person,actionId){return S.act(person,actionId);}
     });
     const words={
-        fr:{offer:"Lui proposer de parler à {other}",mediate:"Lui proposer une médiation (Persuasion)",
-            inspect:"Examiner les restes du repas (Médecine, Conservation, Observation)",
-            search:"Chercher l'objet disparu (Observation, Raisonnement)",
-            objectFound:"« Ah. Il est là, derrière le tas d'affaires. Personne ne me l'a pris. Et moi qui ai accusé... Bon. Il va falloir que j'aille m'excuser. »",
-            objectUncertain:"Vous fouillez ensemble, sans rien trouver qui dise où l'objet est passé.",
-            unavailable:"« Il est trop tard pour en parler de cette façon. »",
-            offerAccepted:"« Si vous voulez lui parler, allez-y. Mais ne déformez pas ce que j'ai dit. »",
-            offerRefused:"« Non. Merci, mais non. C'est mon histoire, je la règle moi-même. »",
-            success:"« Bon... Je vais essayer de lui parler. Ça ne veut pas dire que j'ai tout oublié. »",
-            failure:"« De quoi vous vous mêlez ? On ne vous a rien demandé. Et l'autre n'a même pas eu le cran de venir en personne ! Allez, dehors. »",
-            foodSpoiled:"Pas de sabotage : les restes ont tourné, tout simplement. Mal conservés. Le repas était avarié.",
-            foodInconclusive:"Les symptômes sont là, mais impossible d'en trouver la cause. Les restes ne disent rien de clair."},
         en:{offer:"Offer to speak with {other}",mediate:"Attempt mediation (Persuasion)",
             inspect:"Inspect meal remains (Medicine, Preservation, Observation)",
             search:"Look for the missing object (Observation, Reasoning)",
@@ -610,43 +598,11 @@
             success:"'All right. I'll try speaking with them. That doesn't mean I've forgotten everything.'",
             failure:"'Who asked you to stick your nose in? Nobody. And the other one couldn't even be bothered to come in person! Go on, out.'",
             foodSpoiled:"No sabotage: the leftovers had simply turned. Badly stored. The meal was spoiled.",
-            foodInconclusive:"The symptoms are there, but you can't pin down the cause. The leftovers tell you nothing clear."},
-        es:{offer:"Ofrecerse a hablar con {other}",mediate:"Intentar mediar (Persuasión)",
-            inspect:"Examinar los restos de la comida (Medicina, Conservación, Observación)",
-            search:"Buscar el objeto desaparecido (Observación, Razonamiento)",
-            objectFound:"«Ah. Aquí está, detrás del montón de cosas. Nadie me lo quitó. Y yo acusando... Bueno. Tendré que ir a disculparme».",
-            objectUncertain:"Buscáis juntos, sin encontrar nada que indique adónde fue a parar el objeto.",
-            unavailable:"«Ya es tarde para resolverlo así». ",
-            offerAccepted:"«Si quieres hablar con esa persona, hazlo. Pero no tergiverses lo que dije». ",
-            offerRefused:"«No. Gracias, pero no. Es asunto mío y lo arreglo yo».",
-            success:"«Está bien. Intentaré hablar. Eso no significa que haya olvidado lo que ocurrió». ",
-            failure:"«¿Quién te ha pedido que te metas? Nadie. ¡Y ni siquiera ha tenido el valor de venir en persona! Venga, fuera».",
-            foodSpoiled:"No hay sabotaje: las sobras simplemente se habían echado a perder. Mal conservadas. La comida estaba estropeada.",
-            foodInconclusive:"Los síntomas están ahí, pero no logras dar con la causa. Las sobras no dicen nada claro."},
-        hu:{offer:"Felajánlani, hogy beszélsz {other} személlyel",mediate:"Közvetítést ajánlani (Meggyőzés)",
-            inspect:"Megvizsgálni az ételmaradékot (Orvoslás, Tartósítás, Megfigyelés)",
-            search:"Megkeresni az eltűnt tárgyat (Megfigyelés, Következtetés)",
-            objectFound:"„Ó. Itt van, a kupac holmi mögött. Senki sem vette el. Én meg vádaskodtam... Na jó. Bocsánatot kell kérnem.”",
-            objectUncertain:"Együtt keresgéltek, de semmi sem utal rá, hová tűnt a tárgy.",
-            unavailable:"„Ehhez már túl késő.”",
-            offerAccepted:"„Ha beszélni akarsz vele, tedd meg. De ne forgasd ki, amit mondtam.”",
-            offerRefused:"„Nem. Kösz, de nem. Az én ügyem, majd elintézem magam.”",
-            success:"„Rendben. Megpróbálok beszélni vele. Attól még nem felejtettem el mindent.”",
-            failure:"„Ki kért, hogy beleüsd az orrod? Senki. És a másik még személyesen sem mert idejönni! Na, kifelé.”",
-            foodSpoiled:"Nem szabotázs: a maradék egyszerűen megromlott. Rosszul tárolták. Az étel romlott volt.",
-            foodInconclusive:"A tünetek megvannak, de az okukat nem sikerül kideríteni. A maradékból semmi biztos nem derül ki."}
+            foodInconclusive:"The symptoms are there, but you can't pin down the cause. The leftovers tell you nothing clear."}
     };
     for(const [lang,values] of Object.entries(words))
         for(const [key,value] of Object.entries(values))setup.translations[lang][`social021.${key}`]=value;
     const waterCopy={
-        fr:{waterAsk:"Lui demander comment ça va (santé du quartier)",
-            waterSymptoms:"« Ça fait des jours que j’ai mal au ventre. Les voisins aussi, la moitié du couloir. Je ne sais pas d’où ça vient. »",
-            waterInspect:"Examiner le filtre du quartier (Observation, Médecine, Raisonnement)",
-            waterRepair:"Tenter de remettre le filtre en état (Mécanique, Artisanat)",
-            waterIdentified:"La maille du filtre est bouchée, et l’eau le contourne par une conduite crasseuse. Voilà sans doute d’où viennent les maladies. Il faut réparer.",
-            waterUnknown:"Vous suivez les conduites d'un bout à l'autre sans trouver ce qui rend les gens malades.",
-            waterFixed:"Vous remettez la maille en place et l'eau repasse par le filtre. Les malades, eux, mettront encore du temps à se remettre.",
-            waterFailed:"Le filtre ne veut rien savoir. Aujourd’hui, vous n’arrivez pas à rendre l’eau sûre."},
         en:{waterAsk:"Ask about their health and the neighbourhood",
             waterSymptoms:"'My stomach's been bad for days. The neighbours too, half the corridor. I don't know where it's coming from.'",
             waterInspect:"Examine the district filter (Observation, Medicine, Reasoning)",
@@ -654,23 +610,7 @@
             waterIdentified:"The filter mesh is clogged, and the water bypasses it through a filthy pipe. That's most likely where the sickness comes from. It needs fixing.",
             waterUnknown:"You follow the pipes from one end to the other without finding what's making people ill.",
             waterFixed:"You seat the mesh back in place and the water runs through the filter again. The sick will still need time to recover.",
-            waterFailed:"The filter won't give. You can't get the water running safe today."},
-        es:{waterAsk:"Preguntar por su salud y la del barrio",
-            waterSymptoms:"«Llevo días con dolor de barriga. Los vecinos también, medio pasillo. No sé de dónde viene».",
-            waterInspect:"Examinar el filtro del barrio (Observación, Medicina, Razonamiento)",
-            waterRepair:"Intentar reparar el filtro (Mecánica, Artesanía)",
-            waterIdentified:"La malla del filtro está atascada y el agua lo rodea por un conducto mugriento. Seguramente de ahí vienen las enfermedades. Hay que repararlo.",
-            waterUnknown:"Seguís las tuberías de punta a punta sin dar con lo que enferma a la gente.",
-            waterFixed:"Volvéis a colocar la malla y el agua pasa de nuevo por el filtro. Los enfermos aún tardarán en reponerse.",
-            waterFailed:"El filtro no cede. Hoy no conseguís que el agua salga segura."},
-        hu:{waterAsk:"Érdeklődni az egészségéről és a környékről",
-            waterSymptoms:"„Napok óta fáj a hasam. A szomszédoknak is, a fél folyosónak. Nem tudom, honnan jön ez.”",
-            waterInspect:"Megvizsgálni a kerületi szűrőt (Megfigyelés, Orvoslás, Következtetés)",
-            waterRepair:"Megpróbálni megjavítani a szűrőt (Mechanika, Kézművesség)",
-            waterIdentified:"A szűrőháló eldugult, a víz egy mocskos vezetéken kerüli meg a szűrőt. Valószínűleg innen erednek a betegségek. Meg kell javítani.",
-            waterUnknown:"Végigkövetitek a csöveket, de nem találjátok, mi betegíti meg az embereket.",
-            waterFixed:"Visszaillesztitek a hálót, és a víz újra a szűrőn át folyik. A betegeknek még idő kell, hogy felépüljenek.",
-            waterFailed:"A szűrő nem enged. Ma nem sikerül biztonságossá tennetek a vizet."}
+            waterFailed:"The filter won't give. You can't get the water running safe today."}
     };
     for(const [lang,values] of Object.entries(waterCopy))
         for(const [key,value] of Object.entries(values))setup.translations[lang][`social021.${key}`]=value;
@@ -678,18 +618,6 @@
     // Same four-language conversation contract for the alternative cause,
     // temporary isolation, and persistent personal health recovery.
     const waterExtendedCopy={
-        fr:{waterInspectTank:"Examiner la citerne du quartier (Observation, Médecine, Raisonnement)",
-            waterCleanTank:"Assainir la citerne contaminée (Mécanique, Artisanat)",
-            waterIsolate:"Isoler provisoirement la conduite suspecte (Mécanique, Persuasion)",
-            waterRecovery:"Lui demander des nouvelles de sa santé",
-            waterTankIdentified:"Le filtre fait son travail. C'est la citerne : un dépôt s'est formé au fond et contamine l'eau. Voilà sans doute l'origine des maladies. Il faut l'assainir.",
-            waterWrongSite:"Vous examinez l'installation sous tous les angles : rien ne cloche de ce côté. Les malades ont peut-être attrapé ça ailleurs.",
-            waterIsolated:"Vous obtenez qu'on ferme la conduite suspecte en attendant une réparation. Elle ne rendra plus personne malade, mais la panne, elle, est toujours là.",
-            waterIsolationFailed:"Personne ne veut couper cette conduite aujourd'hui. L'eau suspecte continue de couler.",
-            waterTankCleaned:"Vous récurez la citerne jusqu'au fond. Son eau ne devrait plus rendre personne malade, mais ceux qui le sont déjà devront encore se remettre.",
-            waterTankCleanFailed:"La citerne est trop encrassée, vous n'en venez pas à bout aujourd'hui. Les habitants continuent d'y puiser.",
-            waterRecoveryThanks:"« Je tiens enfin debout. Et je sais que vous y êtes pour quelque chose, si l'eau est redevenue buvable. Merci. Vraiment. »",
-            waterRecoveryNeutral:"« Je tiens enfin debout. Quelqu'un a dû arranger quelque chose avec l'eau, je ne sais pas quoi. En tout cas, ça va mieux. »"},
         en:{waterInspectTank:"Inspect the neighbourhood cistern (Observation, Medicine, Reasoning)",
             waterCleanTank:"Clean the contaminated cistern (Mechanics, Crafting)",
             waterIsolate:"Temporarily isolate the suspect water line (Mechanics, Persuasion)",
@@ -701,48 +629,15 @@
             waterTankCleaned:"You scrub the cistern down to the bottom. Its water shouldn't make anyone else sick, but those already ill will still need to recover.",
             waterTankCleanFailed:"The cistern is too fouled; you can't get it clean today. People keep drawing water from it.",
             waterRecoveryThanks:"'I can finally stand up straight. And I know you had a hand in making the water drinkable again. Thank you. Really.'",
-            waterRecoveryNeutral:"'I can finally stand up straight. Someone must have fixed something with the water, I don't know what. Anyway, I'm better.'"},
-        es:{waterInspectTank:"Examinar la cisterna del barrio (Observación, Medicina, Razonamiento)",
-            waterCleanTank:"Limpiar la cisterna contaminada (Mecánica, Artesanía)",
-            waterIsolate:"Aislar temporalmente la tubería sospechosa (Mecánica, Persuasión)",
-            waterRecovery:"Preguntar cómo se está recuperando de la enfermedad",
-            waterTankIdentified:"El filtro hace su trabajo. Es la cisterna: se ha formado un depósito en el fondo que contamina el agua. Seguramente ahí está el origen de las enfermedades. Hay que sanearla.",
-            waterWrongSite:"Revisáis la instalación desde todos los ángulos: aquí no falla nada. Puede que la enfermedad venga de otra parte.",
-            waterIsolated:"Conseguís que cierren la tubería sospechosa hasta que la reparen. Ya no enfermará a nadie más, pero la avería sigue ahí.",
-            waterIsolationFailed:"Hoy nadie quiere cerrar esa tubería. El agua sospechosa sigue corriendo.",
-            waterTankCleaned:"Fregáis la cisterna hasta el fondo. Su agua ya no debería enfermar a nadie, pero los que ya están enfermos aún tienen que recuperarse.",
-            waterTankCleanFailed:"La cisterna está demasiado sucia; hoy no conseguís limpiarla. La gente sigue sacando agua de ella.",
-            waterRecoveryThanks:"«Por fin me tengo en pie. Y sé que tuviste algo que ver con que el agua vuelva a ser potable. Gracias. De verdad».",
-            waterRecoveryNeutral:"«Por fin me tengo en pie. Alguien habrá arreglado algo del agua, no sé qué. El caso es que estoy mejor»."},
-        hu:{waterInspectTank:"Megvizsgálni a környék víztárolóját (Megfigyelés, Orvoslás, Következtetés)",
-            waterCleanTank:"Megtisztítani a szennyezett víztárolót (Mechanika, Kézművesség)",
-            waterIsolate:"Ideiglenesen elzárni a gyanús vízvezetéket (Mechanika, Meggyőzés)",
-            waterRecovery:"Megkérdezni, hogyan épül fel a korábbi betegségéből",
-            waterTankIdentified:"A szűrő rendben működik. A víztárolóval van baj: az alján lerakódás keletkezett, és az szennyezi a vizet. Valószínűleg ez okozza a betegségeket. Meg kell tisztítani.",
-            waterWrongSite:"Minden oldalról átnézitek a berendezést: itt nincs semmi hiba. Lehet, hogy a betegség máshonnan ered.",
-            waterIsolated:"Eléritek, hogy a javításig elzárják a gyanús vezetéket. Több embert már nem betegít meg, de a hiba attól még megvan.",
-            waterIsolationFailed:"Ma senki sem hajlandó elzárni azt a vezetéket. A gyanús víz tovább folyik.",
-            waterTankCleaned:"Fenékig kisúroljátok a víztárolót. A vize már nem betegít meg senkit, de akik már betegek, azoknak még fel kell épülniük.",
-            waterTankCleanFailed:"A víztároló túlságosan elszennyeződött, ma nem bírtok vele. Az emberek továbbra is abból merítenek.",
-            waterRecoveryThanks:"„Végre megállok a lábamon. És tudom, hogy neked is közöd van ahhoz, hogy újra iható a víz. Köszönöm. Tényleg.”",
-            waterRecoveryNeutral:"„Végre megállok a lábamon. Valaki biztos megjavított valamit a vízzel, nem tudom, mit. Mindenesetre jobban vagyok.”"}
+            waterRecoveryNeutral:"'I can finally stand up straight. Someone must have fixed something with the water, I don't know what. Anyway, I'm better.'"}
     };
     for(const [lang,values] of Object.entries(waterExtendedCopy))
         for(const [key,value] of Object.entries(values))setup.translations[lang][`social021.${key}`]=value;
 
     const foodCopy={
-        fr:{"npc.autonomy.account.suspectedFood.actor":"« J'ai été malade après le repas. {target} s'en occupait. Je sais bien que ça ne prouve rien. J'arrive pas à m'empêcher de faire le rapprochement. »",
-            "npc.autonomy.account.suspectedFood.target":"« {actor} est malade et soupçonne le repas. Donc moi. J'ai pas mis quelque chose dans son bol. Je voudrais qu'on vérifie avant de me regarder comme ça. »",
-            "npc.autonomy.rumour.suspectedFood":"{actor} a été malade après un repas et soupçonne {target}. Pour l'instant, personne n'a examiné les restes."},
         en:{"npc.autonomy.account.suspectedFood.actor":"\"I was ill after the meal. {target} was handling it. I know that proves nothing. Can't stop myself making the connection.\"",
             "npc.autonomy.account.suspectedFood.target":"\"{actor} is ill and suspects the meal. Which means me. I didn't put anything in the bowl. Wish someone would check before looking at me like that.\"",
-            "npc.autonomy.rumour.suspectedFood":"{actor} fell ill after a meal and suspects {target}. So far, nobody has examined the leftovers."},
-        es:{"npc.autonomy.account.suspectedFood.actor":"«Me puse mal después de comer. {target} se ocupaba de la comida. Sé que eso no demuestra nada. No puedo evitar relacionarlo.»",
-            "npc.autonomy.account.suspectedFood.target":"«{actor} se encuentra mal y sospecha de la comida. O sea, de mí. No puse nada en su cuenco. Quiero que se compruebe antes de que me miren así.»",
-            "npc.autonomy.rumour.suspectedFood":"{actor} enfermó después de una comida y sospecha de {target}. De momento, nadie ha examinado las sobras."},
-        hu:{"npc.autonomy.account.suspectedFood.actor":"„Rosszul lettem az étel után. {target} foglalkozott vele. Tudom, hogy ez semmit sem bizonyít. Mégsem tudom nem összekapcsolni a kettőt.”",
-            "npc.autonomy.account.suspectedFood.target":"„{actor} rosszul van, és az ételre gyanakszik. Vagyis rám. Nem tettem semmit a táljába. Jó lenne utánanézni, mielőtt így néznek rám.”",
-            "npc.autonomy.rumour.suspectedFood":"{actor} megbetegedett egy étkezés után, és {target} személyre gyanakszik. Egyelőre senki sem vizsgálta meg a maradékot."}
+            "npc.autonomy.rumour.suspectedFood":"{actor} fell ill after a meal and suspects {target}. So far, nobody has examined the leftovers."}
     };
     for(const [lang,values] of Object.entries(foodCopy))
         Object.assign(setup.translations[lang],values);

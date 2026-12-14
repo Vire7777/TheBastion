@@ -15,11 +15,12 @@
  */
 setup.Difficulty = setup.Difficulty || {};
 
-setup.Difficulty.DEFAULT = "hard";
+setup.Difficulty.DEFAULT = "medium";
 setup.Difficulty.LEVELS = Object.freeze({
     easy: Object.freeze({
         id: "easy",
         scoreModifier: 7,
+        workScoreModifier: 8,
         chanceModifier: 8,
         availabilityModifier: 18,
         rollModifier: 3,
@@ -30,6 +31,7 @@ setup.Difficulty.LEVELS = Object.freeze({
     medium: Object.freeze({
         id: "medium",
         scoreModifier: 3,
+        workScoreModifier: 5,
         chanceModifier: 4,
         availabilityModifier: 9,
         rollModifier: 1,
@@ -40,6 +42,7 @@ setup.Difficulty.LEVELS = Object.freeze({
     hard: Object.freeze({
         id: "hard",
         scoreModifier: 0,
+        workScoreModifier: 0,
         chanceModifier: 0,
         availabilityModifier: 0,
         rollModifier: 0,
@@ -50,6 +53,7 @@ setup.Difficulty.LEVELS = Object.freeze({
     impossible: Object.freeze({
         id: "impossible",
         scoreModifier: -8,
+        workScoreModifier: -3,
         chanceModifier: -10,
         availabilityModifier: -18,
         rollModifier: -4,
@@ -115,6 +119,13 @@ setup.Difficulty.current = function () {
 
 setup.Difficulty.scoreModifier = function () {
     return Number(setup.Difficulty.current().scoreModifier) || 0;
+};
+
+/* Extra score on paid work only. Balance v0.3.93: on Easy and Medium a
+ * steady worker should reach the top of a trade in about 50 days; Hard keeps
+ * the original work balance. */
+setup.Difficulty.workScoreModifier = function () {
+    return Number(setup.Difficulty.current().workScoreModifier) || 0;
 };
 
 setup.Difficulty.rollModifier = function () {

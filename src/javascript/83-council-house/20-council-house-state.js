@@ -187,9 +187,11 @@ setup.CouncilHouse.ensureWeeklyCases = function (state) {
     const routineIds = Object.keys(setup.CouncilHouse.CASE_TEMPLATES);
     const advancedIds = typeof setup.CouncilHouse.advancedCasePoolForGrade === "function"
         ? setup.CouncilHouse.advancedCasePoolForGrade(grade, target) : [];
+    /* Balance v0.3.93: with one to three files a week an inspector could not
+     * live on case fees; the board now always holds two to four. */
     const count = grade <= 1
-        ? 1 + (Math.abs(setup.Utils.stringHash(`council-case-count:${week}`)) % 4)
-        : 2 + (Math.abs(setup.Utils.stringHash(`council-case-count:${week}:${grade}`)) % 2);
+        ? 2 + (Math.abs(setup.Utils.stringHash(`council-case-count:${week}`)) % 3)
+        : 3 + (Math.abs(setup.Utils.stringHash(`council-case-count:${week}:${grade}`)) % 2);
     let selected;
     if (grade <= 1) {
         selected = routineIds.slice().sort((a, b) => {

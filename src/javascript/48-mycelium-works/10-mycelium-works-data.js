@@ -19,11 +19,11 @@ setup.MyceliumWorks.CLOSE_MINUTE = 22 * 60;
 setup.MyceliumWorks.DESCRIPTION_COUNT = 12;
 
 setup.MyceliumWorks.PRESS_GRADES = [
-    { id: "plateCarrier", salary: 5, ration: 1, duration: 300, skills: ["strength", "endurance"], activity: { intensity: "heavy", heat: "hot" }, hazard: { baseRisk: 8, injuryTypes: ["crush", "bruise", "laceration"] } },
-    { id: "pressLoader", salary: 7, ration: 1, duration: 330, skills: ["strength", "fireHandling", "mycology"], activity: { intensity: "heavy", heat: "hot" }, hazard: { baseRisk: 10, injuryTypes: ["crush", "steamBurn", "laceration"] } },
-    { id: "pressOperator", salary: 10, ration: 1, duration: 360, skills: ["mechanics", "metalworking", "fireHandling"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 9, injuryTypes: ["crush", "steamBurn", "laceration"], usesTools: true } },
-    { id: "filterer", salary: 13, ration: 1, duration: 390, skills: ["mycology", "pharmacology", "preservation"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 7, injuryTypes: ["steamBurn", "acidBurn", "laceration"], usesTools: true } },
-    { id: "pressForeman", salary: 17, ration: 1, duration: 420, skills: ["learning", "mechanics", "intimidation"], activity: { intensity: "light", heat: "hot" }, hazard: { baseRisk: 3, injuryTypes: ["steamBurn", "bruise"] } }
+    { id: "plateCarrier", salary: 6, ration: 1, duration: 300, skills: ["strength", "endurance"], activity: { intensity: "heavy", heat: "hot" }, hazard: { baseRisk: 8, injuryTypes: ["crush", "bruise", "laceration"] } },
+    { id: "pressLoader", salary: 8, ration: 1, duration: 330, skills: ["strength", "fireHandling", "mycology"], activity: { intensity: "heavy", heat: "hot" }, hazard: { baseRisk: 10, injuryTypes: ["crush", "steamBurn", "laceration"] } },
+    { id: "pressOperator", salary: 11, ration: 1, duration: 360, skills: ["mechanics", "metalworking", "fireHandling"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 9, injuryTypes: ["crush", "steamBurn", "laceration"], usesTools: true } },
+    { id: "filterer", salary: 14, ration: 1, duration: 390, skills: ["mycology", "pharmacology", "preservation"], activity: { intensity: "moderate", heat: "hot" }, hazard: { baseRisk: 7, injuryTypes: ["steamBurn", "acidBurn", "laceration"], usesTools: true } },
+    { id: "pressForeman", salary: 18, ration: 1, duration: 420, skills: ["learning", "mechanics", "intimidation"], activity: { intensity: "light", heat: "hot" }, hazard: { baseRisk: 3, injuryTypes: ["steamBurn", "bruise"] } }
 ];
 
 setup.MyceliumWorks.CUTTER_GRADES = [

@@ -167,40 +167,7 @@
             helpRefused:{actor:"'I asked {other} to share their supplies. There were some, I saw them. But with our old argument... The answer was no.'",
                 target:"'{other} asked me for some of my supplies. I could have. I said no. After what we'd said to each other, it seemed... I don't know. Fair. At the time.'"},
             workplaceDistance:{actor:"'Since our row over the supplies, I sit at the far end at work whenever {other} is there.'",
-                target:"'At work, with {other}, it's hello and goodbye. Since that business with the supplies, I don't see what else there is to say.'"}},
-        fr:{
-            helpReturned:{actor:"« Quand j'étais à sec, {other} a partagé avec moi. Je lui avais rendu service avant. Ces choses-là, ça se rend. »",
-                target:"« Plus tard, les réserves de {other} se sont vidées. J'ai partagé ce que j'avais. Je n'avais pas oublié qui m'avait tendu la main, avant. »"},
-            helpContinues:{actor:"« J'ai encore partagé mes réserves avec {other}. La pénurie, elle, ne s'est pas arrêtée au premier jour. »",
-                target:"« {other} a remis ça : encore une part pour moi. J'en avais toujours besoin, et {other} le savait. »"},
-            practicalAmends:{actor:"« J'avais accusé {other} sans preuve. Après, je lui ai apporté une part de mes réserves. Les mots, eux, sont toujours là. »",
-                target:"« Après son accusation sans preuve, {other} m'a apporté une part de ses réserves. J'ai pris. J'avais faim. Pardonner, c'est une autre affaire. »"},
-            helpRefused:{actor:"« J'ai demandé à {other} de partager ses réserves. Il y en avait, je les ai vues. Mais avec notre vieille dispute... La réponse a été non. »",
-                target:"« {other} m'a demandé une part de mes réserves. J'aurais pu. J'ai dit non. Après ce qu'on s'était dit, ça m'a semblé... je sais pas. Juste. Sur le moment. »"},
-            workplaceDistance:{actor:"« Depuis notre dispute pour les réserves, au travail, je m'installe à l'autre bout quand {other} est là. »",
-                target:"« Au travail, avec {other}, c'est bonjour, au revoir. Depuis l'histoire des réserves, je ne vois pas quoi dire d'autre. »"}},
-        es:{
-            helpReturned:{actor:"«Cuando me quedé sin nada, {other} compartió conmigo. Antes yo le había hecho un favor. Esas cosas se devuelven».",
-                target:"«Más tarde, a {other} se le acabaron las reservas. Compartí lo que tenía. No había olvidado quién me había echado una mano antes»."},
-            helpContinues:{actor:"«Volví a compartir mis reservas con {other}. La escasez no se acabó el primer día».",
-                target:"«{other} lo volvió a hacer: otra parte para mí. Todavía la necesitaba, y {other} lo sabía»."},
-            practicalAmends:{actor:"«Había acusado a {other} sin pruebas. Después le llevé parte de mis reservas. Las palabras, en cambio, siguen ahí».",
-                target:"«Después de su acusación sin pruebas, {other} me trajo parte de sus reservas. Las acepté. Tenía hambre. Perdonar es otra cosa»."},
-            helpRefused:{actor:"«Le pedí a {other} que compartiera sus reservas. Había, las vi. Pero con nuestra vieja pelea... La respuesta fue no».",
-                target:"«{other} me pidió parte de mis reservas. Podría haberlo hecho. Dije que no. Después de lo que nos habíamos dicho, me pareció... no sé. Justo. En ese momento»."},
-            workplaceDistance:{actor:"«Desde nuestra pelea por las reservas, en el trabajo me pongo en la otra punta cuando está {other}».",
-                target:"«En el trabajo, con {other}, es hola y adiós y poco más. Desde aquel asunto de las reservas, no veo qué más podríamos decirnos»."}},
-        hu:{
-            helpReturned:{actor:"„Amikor kifogytam, {other} megosztotta velem a készletét. Korábban én segítettem neki. Az ilyesmit visszaadja az ember.”",
-                target:"„Később {other} tartalékai fogytak el. Megosztottam vele, amim volt. Nem felejtettem el, ki segített nekem korábban.”"},
-            helpContinues:{actor:"„Megint megosztottam a tartalékaimat {other} személlyel. A hiány nem ért véget az első napon.”",
-                target:"„{other} megint adott nekem a készletéből. Még mindig szükségem volt rá, és ezt {other} is tudta.”"},
-            practicalAmends:{actor:"„Bizonyíték nélkül vádoltam meg {other} személyt. Utána vittem neki a tartalékaimból. A szavaim attól még ott maradtak.”",
-                target:"„A bizonyíték nélküli vád után {other} hozott nekem a tartalékaiból. Elfogadtam. Éhes voltam. A megbocsátás más kérdés.”"},
-            helpRefused:{actor:"„Megkértem {other} személyt, hogy adjon a tartalékaiból. Volt neki, láttam. De a régi vitánk miatt... A válasz nem volt.”",
-                target:"„{other} kért a tartalékaimból. Adhattam volna. Nemet mondtam. Azok után, amiket egymás fejéhez vágtunk, ez tűnt... nem is tudom. Igazságosnak. Akkor.”"},
-            workplaceDistance:{actor:"„A tartalékok miatti vitánk óta a munkahelyen a másik végébe ülök, ha {other} is ott van.”",
-                target:"„A munkahelyen {other} és köztem csak annyi van, hogy jó napot, viszlát. A tartalékok ügye óta nem tudom, mi mást mondhatnék.”"}}
+                target:"'At work, with {other}, it's hello and goodbye. Since that business with the supplies, I don't see what else there is to say.'"}}
     };
     for(const [lang,entries] of Object.entries(i18n))for(const [kind,lines] of Object.entries(entries))
         for(const [role,value] of Object.entries(lines))

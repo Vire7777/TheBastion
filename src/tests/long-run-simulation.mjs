@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import path from "node:path";
 import { performance } from "node:perf_hooks";
-import { createNarrativePolicyBot } from "./narrative-policy-bot-230.mjs";
+import { createNarrativePolicyBot } from "./narrative-policy-bot.mjs";
 import { fileURLToPath } from "node:url";
 import { loadAndValidateManifest, createBundle } from "../build/javascript-tools.mjs";
 import { createRuntime, baseVariables } from "./runtime-fixture.mjs";

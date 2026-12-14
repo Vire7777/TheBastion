@@ -8,7 +8,7 @@ import {PERSONALITIES,CAREER_BY_ID,WORLD_SEEDS,personalityDestination} from '../
 import {createCareerBotV6} from '../benchmark-standard-v6/career-bot-v6.mjs';
 import {loadAndValidateManifest,createBundle} from '../../build/javascript-tools.mjs';
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
-import {selectAuditLanguage} from '../qa-language-052.mjs';
+import {selectAuditLanguage} from '../qa-language.mjs';
 import {narrativeBot} from '../benchmark-standard-v1/narrative-bot-v1.mjs';
 import {createExplorateurFidele} from '../benchmark-standard-v1/explorateur-fidele-v1.mjs';
 import {buyEssentials,useSupplies} from '../career-shift-safety.mjs';
@@ -40,7 +40,7 @@ function snapshot(day){
  return {day,tokens:Number(setup.Economy.tokens()),employment:setup.WorldState.employment(),grade:s.careerStateV5?.grade??a?.grade??null,shifts:s.careerStateV5?.shifts??a?.shifts??null,promotions:s.promotionsV5?.accepted??0,standing:s.careerStateV5?.standing??null,trust:s.careerStateV5?.trust??null,
   attempts:{...s.attempts},successes:{...s.successes},blocked:{...s.blocked},secondaryAttempts:{...s.historical?.attempts},secondarySuccesses:{...s.historical?.successes},secondaryBlocked:{...s.historical?.blocked},
   mafia:s.mafia||null,study:{books:v.booksBought||0,reads:v.readingSessions||0,trainings:v.trainingSessions||0,completed:v.studyCompleted||0,blocked:v.studyBlocked||{},skillUpWork:v.levelUpsByWork||{},skillUpStudy:v.levelUpsByStudy||{},observedSkills:v.observedSkills||{},missing:v.missingSkillsForNextGrade||{}},
-  art:careerId==='artiste'?{created:setup.Art107.state().created,sales:setup.Art107.state().sales,revenue:setup.Art107.state().totalRevenue,works:setup.Art107.state().works?.length||0,workshopKnown:setup.LowerDistrict?.venueKnown?.('artistStudio')??null}:null,
+  art:careerId==='artiste'?{created:setup.ArtCareer.state().created,sales:setup.ArtCareer.state().sales,revenue:setup.ArtCareer.state().totalRevenue,works:setup.ArtCareer.state().works?.length||0,workshopKnown:setup.LowerDistrict?.venueKnown?.('artistStudio')??null}:null,
   socialConversations:social?.summary()?.conversations??0,survival:{health:setup.PlayerState.health(),hunger:setup.PlayerState.hunger(),thirst:setup.PlayerState.thirst(),fatigue:setup.PlayerState.fatigue(),housing:setup.Housing.ensure().assigned,alive:!setup.Survival.ensure().dead&&!setup.Survival.ensure().expelled,food:setup.Economy.supply('foodRations'),water:setup.Economy.supply('waterFlasks')}};
 }
 for(let day=1;day<=days;day++){

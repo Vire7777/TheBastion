@@ -517,35 +517,6 @@ setup.ConversationProviders.register({ id: "story-objects-243", priority: 12,
 if (setup.WorldTimeHooks) setup.WorldTimeHooks.register("storyObjects243", () => SO243.onDay(), 24);
 
 const story243Texts = {
-    fr: {
-        "story243.plush.item": "Vieille peluche",
-        "story243.plush.found": "En d\u00e9gageant la presse, vous avez aper\u00e7u une peluche coinc\u00e9e entre les barreaux. Vous l'avez gliss\u00e9e dans votre sac.",
-        "story243.plush.left": "Une vieille peluche est coinc\u00e9e sous la presse. Votre sac est plein. Vous la laissez l\u00e0, pour le moment.",
-        "story243.plush.groundTitle": "Objet remarqu\u00e9 dans la forge",
-        "story243.plush.take": "Ramasser la vieille peluche",
-        "story243.plush.inspect": "Examiner",
-        "story243.plush.open": "D\u00e9faire une couture",
-        "story243.plush.discard": "Abandonner",
-        "story243.plush.burn": "Jeter au feu",
-        "story243.plush.inventoryMessage": "{text}",
-        "story243.plush.inspected": "Un pr\u00e9nom est brod\u00e9 dans le dos : {name}. Une couture semble plus \u00e9paisse que les autres.",
-        "story243.plush.opened": "Sous une couture grossi\u00e8re, vous d\u00e9couvrez {amount} jetons, soigneusement cach\u00e9s.",
-        "story243.plush.rumour": "Il paraît que {mother} cherche une peluche perdue par sa fille. Elle a déjà retourné la moitié des ateliers.",
-        "story243.plush.rumourVague": "Une femme des quartiers bas cherche un vieux jouet perdu. Personne ne sait pourquoi elle y tient tant.",
-        "story243.plush.ask": "Lui demander comment se passe la vie \u00e0 la maison",
-        "story243.plush.askKnown": "Revenir sur la disparition de la peluche",
-        "story243.plush.give": "Rendre la vieille peluche",
-        "story243.plush.talkGuarded": "\u00ab Ce sont des histoires de chez nous. Laissez \u00e7a. \u00bb",
-        "story243.plush.talkChild": "« J'avais une peluche. Je l'ai perdue, je crois que c'est vers les ateliers. Maman a crié très fort. Je veux pas rentrer sans. »",
-        "story243.plush.talkMother": "\u00ab Ma fille a encore perdu quelque chose. Depuis, les jetons nous manquent. Je lui ai cri\u00e9 dessus. Vous voulez quoi, que je sois fi\u00e8re ? \u00bb",
-        "story243.plush.talkMotherPrivate": "\u00ab Il y avait quelques jetons cach\u00e9s dans son jouet. Elle l'a perdu. Je me suis emport\u00e9e contre elle. Je ne sais plus comment payer. Ne r\u00e9p\u00e9tez pas \u00e7a. \u00bb",
-        "story243.plush.returnedWithMoney": "La peluche et les économies rentrent à la maison. La mère compte les jetons deux fois avant de vous dire merci.",
-        "story243.plush.returnedWithoutMoney": "La peluche est rendue. L'enfant la serre contre elle. Sa mère passe le doigt sur la couture, là où étaient les jetons, et ne dit rien.",
-        "story243.plush.talkUnavailable": "Vous ne pouvez plus rendre cet objet.",
-        "story243.plush.buyBack": "Racheter la vieille peluche ({price} jetons)",
-        "story243.plush.afterReturn": "La petite a retrouvé sa peluche et ne la lâche plus. Sa mère la regarde faire sans rien dire, comme si elle ne savait plus par où commencer.",
-        "story243.plush.afterReturnNoMoney": "La peluche est revenue, mais pas les économies. La colère n’est pas tombée.",
-    },
     en: {
         "story243.plush.item":"Old stuffed toy", "story243.plush.found":"While clearing the press, you spot an old stuffed toy wedged between two bars. You put it in your bag.",
         "story243.plush.left":"An old stuffed toy is wedged under the press. Your bag is full. You leave it there for now.",
@@ -566,54 +537,11 @@ const story243Texts = {
         "story243.plush.talkUnavailable":"You can no longer return this item.", "story243.plush.buyBack":"Buy back the old toy ({price} tokens)",
         "story243.plush.afterReturn": "The little girl has her toy back and won't let go of it. Her mother watches without a word, as if she doesn't know where to start.",
         "story243.plush.afterReturnNoMoney": "The toy came back, but the savings did not. The anger has not faded.",
-    },
-    es: {
-        "story243.plush.item":"Peluche vieja", "story243.plush.found":"Al limpiar la prensa, ves una peluche atrapada entre los barrotes. La guardas en tu bolso.",
-        "story243.plush.left":"Hay una peluche atrapada bajo la prensa. No tienes espacio; la dejas por ahora.",
-        "story243.plush.groundTitle":"Objeto visto en la forja", "story243.plush.take":"Recoger la peluche",
-        "story243.plush.inspect":"Examinar", "story243.plush.open":"Abrir una costura", "story243.plush.discard":"Dejarla", "story243.plush.burn":"Arrojar al fuego",
-        "story243.plush.inventoryMessage":"{text}", "story243.plush.inspected":"En la espalda aparece bordado un nombre: {name}. Una costura es demasiado gruesa.",
-        "story243.plush.opened":"Bajo la costura encuentras {amount} fichas escondidas.",
-        "story243.plush.rumour":"Dicen que {mother} busca el peluche perdido de su hija. Ya ha puesto patas arriba la mitad de los talleres.",
-        "story243.plush.rumourVague":"Una mujer del barrio bajo busca un juguete viejo. Nadie sabe por que le importa tanto.",
-        "story243.plush.ask":"Preguntar como van las cosas en casa", "story243.plush.askKnown":"Preguntar por la peluche perdida", "story243.plush.give":"Devolver la peluche",
-        "story243.plush.talkGuarded":"\u00abEso es cosa nuestra. Dejalo estar.\u00bb",
-        "story243.plush.talkChild":"«Tenía un peluche. Lo perdí, creo que por los talleres. Mamá gritó muy fuerte. No quiero volver sin él.»",
-        "story243.plush.talkMother":"\u00abMi hija ha vuelto a perder algo. Nos faltan fichas. Le grite. \u00bfQuieres que me enorgullezca?\u00bb",
-        "story243.plush.talkMotherPrivate":"\u00abHabia fichas escondidas en el juguete. Lo perdio. Perdí la paciencia y descargué mi rabia contra ella. No se como pagare. No lo cuentes.\u00bb",
-        "story243.plush.returnedWithMoney":"El peluche y los ahorros vuelven a casa. La madre cuenta las fichas dos veces antes de darte las gracias.",
-        "story243.plush.returnedWithoutMoney":"El peluche vuelve a su dueña. La niña lo abraza. Su madre pasa el dedo por la costura, donde estaban las fichas, y no dice nada.",
-        "story243.plush.talkUnavailable":"Ya no puedes devolverla.", "story243.plush.buyBack":"Recuperar la peluche ({price} fichas)",
-        "story243.plush.afterReturn": "La pequeña ha recuperado su peluche y no lo suelta. Su madre la mira sin decir nada, como si no supiera por dónde empezar.",
-        "story243.plush.afterReturnNoMoney": "La peluche volvió, pero no los ahorros. El enfado continúa.",
-    },
-    hu: {
-        "story243.plush.item":"R\u00e9gi pl\u00fcssfigura", "story243.plush.found":"A pr\u00e9s tiszt\u00edt\u00e1sa k\u00f6zben egy r\u00e9gi pl\u00fcssfigur\u00e1t tal\u00e1lsz a rudak k\u00f6z\u00f6tt. A t\u00e1sk\u00e1dba teszed.",
-        "story243.plush.left":"A pr\u00e9s alatt egy pl\u00fcssfigura szorult be. Nincs hely a t\u00e1sk\u00e1dban, ez\u00e9rt otthagyod.",
-        "story243.plush.groundTitle":"\u00c9szrevett t\u00e1rgy a kov\u00e1csm\u0171helyben", "story243.plush.take":"Felvenni a pl\u00fcssfigur\u00e1t",
-        "story243.plush.inspect":"Megvizsg\u00e1lni", "story243.plush.open":"Felbontani egy varr\u00e1st", "story243.plush.discard":"Otthagyni", "story243.plush.burn":"T\u0171zbe dobni",
-        "story243.plush.inventoryMessage":"{text}", "story243.plush.inspected":"Egy keresztn\u00e9v van r\u00e1h\u00edmezve: {name}. Az egyik varr\u00e1s gyan\u00fasan vastag.",
-        "story243.plush.opened":"A varr\u00e1s alatt {amount} elrejtett zsetont tal\u00e1lsz.",
-        "story243.plush.rumour":"Azt beszélik, hogy {mother} a lánya elveszett plüssállatát keresi. Már a fél műhelynegyedet felforgatta.",
-        "story243.plush.rumourVague":"Egy asszony a r\u00e9gi j\u00e1t\u00e9kot keresi az als\u00f3negyedben. Nem tudni, mi\u00e9rt fontos neki.",
-        "story243.plush.ask":"Megk\u00e9rdezni, hogy megy otthon", "story243.plush.askKnown":"R\u00e1k\u00e9rdezni az elveszett j\u00e1t\u00e9kra", "story243.plush.give":"Visszaadni a pl\u00fcssfigur\u00e1t",
-        "story243.plush.talkGuarded":"\u201eEz a mi dolgunk. Ne avatkozz bele.\u201d",
-        "story243.plush.talkChild":"„Volt egy plüssöm. Elvesztettem, azt hiszem, a műhelyeknél. Anya nagyon kiabált. Nem akarok nélküle hazamenni.”",
-        "story243.plush.talkMother":"\u201eA l\u00e1nyom megint elvesztett valamit. Alig maradt p\u00e9nz\u00fcnk. R\u00e1kiab\u00e1ltam. Mit v\u00e1rsz t\u0151lem? M\u00e1r a szomsz\u00e9dok is hallott\u00e1k a veszeked\u00e9st.\u201d",
-        "story243.plush.talkMotherPrivate":"\u201eP\u00e9nzt varrtam a j\u00e1t\u00e9k\u00e1ba. Elvesztette. Elvesztettem a t\u00fcrelmem, \u00e9s rajta t\u00f6lt\u00f6ttem ki a d\u00fch\u00f6met. Nem tudom, mib\u0151l fizetek. Ne mondd el m\u00e1snak.\u201d",
-        "story243.plush.returnedWithMoney":"A plüss és a megtakarítás hazakerül. Az anya kétszer is megszámolja a zsetonokat, mielőtt megköszönné.",
-        "story243.plush.returnedWithoutMoney":"A plüss visszakerül. A gyerek magához szorítja. Az anyja végighúzza az ujját a varraton, ahol a zsetonok voltak, és nem szól semmit.",
-        "story243.plush.talkUnavailable":"Ezt a t\u00e1rgyat m\u00e1r nem adhatod vissza.", "story243.plush.buyBack":"Visszav\u00e1s\u00e1rolni ({price} zseton)",
-        "story243.plush.afterReturn": "A kislány visszakapta a plüssét, és nem engedi el. Az anyja szó nélkül nézi, mintha nem tudná, hol kezdje.",
-        "story243.plush.afterReturnNoMoney": "A játék visszakerült, de a megtakarítás nem. A harag megmaradt.",
     }
 };
 for (const [language, table] of Object.entries(story243Texts)) Object.assign(setup.translations[language], table);
 const plushMotherPause008={
- fr:["« Nous avons déjà parlé de cette peluche. Pas aujourd'hui, je vous en prie. »","« Rien de nouveau à propos du jouet. Laissez-moi travailler. »","« Chaque fois que vous me croisez, c'est cette peluche. Je n'ai plus la force. »"],
- en:["“We've already talked about that toy. Not today, please.”","“There's nothing new about it. Let me get on with my work.”","“Every time you see me, it's that toy. I haven't got the strength any more.”"],
- es:["«Ya hemos hablado de ese juguete. Hoy no, por favor.»","«No hay novedades sobre el peluche. Déjeme trabajar.»","«Cada vez que me ve, es ese peluche. Ya no tengo fuerzas.»"],
- hu:["„Már beszéltünk arról a játékról. Ma inkább ne.”","„Nincs új hír a plüssállatról. Hadd dolgozzak.”","„Valahányszor találkozunk, mindig ez a plüssállat. Nincs már hozzá erőm.”"]
+ en:["“We've already talked about that toy. Not today, please.”","“There's nothing new about it. Let me get on with my work.”","“Every time you see me, it's that toy. I haven't got the strength any more.”"]
 };
 for (const [lang,lines] of Object.entries(plushMotherPause008))
     lines.forEach((line,i)=>setup.translations[lang][`story243.plush.motherPause.${i}`]=line);
@@ -623,29 +551,11 @@ for (const [lang,lines] of Object.entries(plushMotherPause008))
 // A missing child changes the actual loss story: no statement that the child
 // is still waiting for their toy, and no inventory transfer to an absent NPC.
 const plushAbsence204 = {
-    fr: {
-        childTaken: "« Ils ont emmené {name}. La veille, je lui criais dessus pour cette peluche. Pour une peluche. »",
-        childTakenWithToy: "« {name} avait retrouvé sa peluche. Les Brûleurs l'ont emmenée quand même. Je ne sais pas où elle est maintenant. »",
-        childTakenToyReturned: "« La peluche est revenue chez nous. Pas {name}. Je n'arrive pas à regarder ce jouet. »",
-        returnedAfterLoss: "Vous rendez la peluche à sa mère. L'enfant n'est plus là pour la reprendre."
-    },
     en: {
         childTaken: "“They took {name}. The day before, I was shouting at her over that toy. Over a toy.”",
         childTakenWithToy: "“{name} had found her toy again. The Burners took her anyway. I don't know where she is now.”",
         childTakenToyReturned: "“The toy came home. {name} did not. I cannot bear to look at it.”",
         returnedAfterLoss: "You give the toy back to her mother. The child is no longer here to take it."
-    },
-    es: {
-        childTaken: "«Se llevaron a {name}. El día antes le estaba gritando por ese peluche. Por un peluche.»",
-        childTakenWithToy: "«{name} había recuperado su peluche. Los Quemadores se la llevaron igualmente. No sé dónde está ahora». ",
-        childTakenToyReturned: "«El peluche volvió a casa. {name} no. No soporto mirarlo». ",
-        returnedAfterLoss: "Devuelves el peluche a su madre. La niña ya no está aquí para recibirlo."
-    },
-    hu: {
-        childTaken: "„Elvitték a lányomat: {name}. Előző nap még kiabáltam vele a plüssállat miatt. Egy plüssállat miatt.”",
-        childTakenWithToy: "„{name} már megtalálta a plüssjátékát, amikor az Égetők elvitték. Azóta nem tudom, hol van.”",
-        childTakenToyReturned: "„A plüssjáték hazakerült, de {name} nem. Ránézni sem bírok.”",
-        returnedAfterLoss: "Visszaadod a plüssjátékot az édesanyjának. A kislány már nincs itt, hogy átvegye."
     }
 };
 Object.entries(plushAbsence204).forEach(([lang, values]) =>

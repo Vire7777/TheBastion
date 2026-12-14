@@ -641,8 +641,4 @@ setup.ConversationProviders.register({
 setup.WorldTimeHooks.register("npcNarrativeOpportunities", () => setup.NarrativeOpportunities.onDay(), 22);
 
 for (const [language, value] of Object.entries({
-    fr: "La victime a témoigné directement. Votre plainte peut être instruite, sans garantie d'un verdict équitable.",
-    en: "The victim spoke firsthand. Your complaint can be heard, but a fair ruling is not guaranteed.",
-    es: "La víctima ha declarado directamente. La denuncia puede examinarse, pero no garantiza un fallo justo.",
-    hu: "Az érintett közvetlenül vallott. A panaszt meghallgathatják, de az igazságos döntés nem biztos."
-})) setup.translations[language]["npc.opportunity.admissible"] = value;
+    en: "The victim spoke firsthand. Your complaint can be heard, but a fair ruling is not guaranteed."})) setup.translations[language]["npc.opportunity.admissible"] = value;

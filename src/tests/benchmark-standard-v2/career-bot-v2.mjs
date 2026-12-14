@@ -44,7 +44,7 @@ export function createCareerBotV2(setup,State,{profile}){
     }
   }
   function artist(day){
-    const A=setup.Art107;
+    const A=setup.ArtCareer;
     enter(day,10,4,'BastionCentralSquare');
     const pending=A.state().works.filter(w=>w.status==='reseller'&&w.contract?.status==='pending');
     if(pending.length&&pending.some(w=>w.contract.dueDay<=day)){
@@ -86,7 +86,7 @@ export function createCareerBotV2(setup,State,{profile}){
     }else counts(stats.blocked,'noHomeWorkshop');
   }
   function mafia(day){
-    const U=setup.UnderworldCareer069,E=setup.UnderworldEthos071;
+    const U=setup.UnderworldCareer,E=setup.UnderworldEthos;
     enter(day,1,10,'BastionLowerBar');
     const before=U.ensure();
     if(!U.barOpen()){counts(stats.blocked,'barClosed');return;}
@@ -94,7 +94,7 @@ export function createCareerBotV2(setup,State,{profile}){
       // A smuggler can ask a REAL present gang member for work and face the
       // actual recruitment test (fee scam, false debt, or confidentiality).
       const contact=E.barContact();
-      const R=setup.UnderworldRecruitment072;
+      const R=setup.UnderworldRecruitment;
       if(!contact)counts(stats.blocked,'noPresentNetworkContact');
       else if(R.canAsk(contact)){
         if(!R.scene(contact)){
@@ -143,7 +143,7 @@ export function createCareerBotV2(setup,State,{profile}){
     }
   }
   function politics(day){
-    const V=setup.CouncilCivic088,C=setup.CouncilHouse,S=setup.CouncilSuccession094;
+    const V=setup.CouncilCivic,C=setup.CouncilHouse,S=setup.CouncilSuccession;
     enter(day,10,4,'BastionCentralSquare');
     // A civic volunteer can purchase a modest reserve to offer help later;
     // even then aid is only possible when a real needy visitor is present.
@@ -188,10 +188,10 @@ export function createCareerBotV2(setup,State,{profile}){
       stats.lastDayDelta=stats.lastTokens-before;
     },
     summary(){
-      const extra=role==='artist'?{art:((s)=>({created:s.created,sales:s.sales,reputation:s.reputation,pending:s.works.filter(w=>w.status==='reseller').length}))(setup.Art107.state())}
-        :role==='mafia'?{mafia:((s)=>({status:s.status,grade:s.grade,jobsCompleted:s.jobsCompleted,failed:s.jobsFailed,known:s.bossKnown,metBoss:s.metBoss}))(setup.UnderworldCareer069.ensure())}
-        :role==='politics'?{politics:{services:setup.CouncilCivic088.state().actions.length,sponsor:!!setup.CouncilCivic088.state().sponsorId,
-            pendingLetter:!!setup.CouncilCivic088.state().pendingSponsorId,seat:!!setup.CouncilHouse.ensurePolitics().playerCouncilSeat}}:{};
+      const extra=role==='artist'?{art:((s)=>({created:s.created,sales:s.sales,reputation:s.reputation,pending:s.works.filter(w=>w.status==='reseller').length}))(setup.ArtCareer.state())}
+        :role==='mafia'?{mafia:((s)=>({status:s.status,grade:s.grade,jobsCompleted:s.jobsCompleted,failed:s.jobsFailed,known:s.bossKnown,metBoss:s.metBoss}))(setup.UnderworldCareer.ensure())}
+        :role==='politics'?{politics:{services:setup.CouncilCivic.state().actions.length,sponsor:!!setup.CouncilCivic.state().sponsorId,
+            pendingLetter:!!setup.CouncilCivic.state().pendingSponsorId,seat:!!setup.CouncilHouse.ensurePolitics().playerCouncilSeat}}:{};
       return {...stats,...extra};
     }
   };

@@ -127,7 +127,20 @@
         if (!A.atWorkshop()) return false;
         setup.GameModal.open(setup.t("art107.workshop.title"), content => {
             A.notice(content,setup.t("art107.workshop.intro"));
+            const craft=A.state().lastCraft;
+            if(craft&&!craft.shown){
+                const work=A.state().works.find(w=>w.id===craft.workId);
+                A.notice(content,setup.t(`art393.craft.${craft.outcome}`,{
+                    recipe:setup.t(`art107.recipe.${craft.recipe}`),work:work?A.name(work):""}),"art393-craft-result");
+                craft.shown=true;
+            }
             A.renderOverview(content);
+            if (A.canMakeAsh() || A.ashState().ashStatues) {
+                const ashRow=A.row(content,setup.t("art393.ash.title"),setup.t("art393.ash.details",{
+                    carried:A.ashState().ashStatues,limit:A.ASH_CARRY_LIMIT,price:A.ASH_PRICE}));
+                A.button(ashRow,setup.t("art393.ash.make"),()=>{A.makeAshStatue();A.openWorkshop();},
+                    !A.canMakeAsh(),setup.t("art393.ash.full"));
+            }
             if (!A.state().tools) {
                 A.notice(content,setup.t("art107.workshop.toolsText"));
                 A.button(content,setup.t("art107.workshop.buyTools"),()=>{
@@ -145,7 +158,7 @@
                     A.addRecipeDetails(row,recipe,id);
                     A.button(row,setup.t("art107.workshop.make"),()=>{
                         const made=A.craft(id);
-                        if(made){A.state().lastReport=null;A.openWorkshop();}
+                        if(made||A.state().lastCraft?.outcome==="disaster"){A.state().lastReport=null;A.openWorkshop();}
                     },!A.canCraft(id),A.craftBlockedReason(id));
                 });
             const saved=document.createElement("h3");saved.textContent=setup.t("art107.workshop.holdings");
@@ -229,6 +242,16 @@
             setup.NPC.revealPublicName(seller);
             A.notice(content, setup.t("art107.dealer.intro", {person:setup.World.personName(seller)}));
             A.renderOverview(content);
+            if (A.ashState().ashStatues) {
+                const ashRow = A.row(content, setup.t("art393.ash.title"), setup.t("art393.ash.dealer", {
+                    carried:A.ashState().ashStatues, price:A.ASH_PRICE, left:Math.max(0, A.ASH_DAILY_LIMIT - A.ashState().ashSoldToday)}));
+                A.button(ashRow, setup.t("art393.ash.sell"), () => {
+                    const sold = A.sellAshStatues();
+                    A.state().lastReport = null;
+                    if (sold) setup.ActionResults.noteText(setup.t("art393.ash.sold", {count:sold, amount:sold * A.ASH_PRICE}), "art393:ashSale", {tone:"good"});
+                    A.openDealer();
+                }, !A.ashBuyable(), setup.t("art393.ash.dealerNo"));
+            }
             const pending = s.works.filter(w => w.status === "reseller" && w.contract?.status === "pending");
             if (pending.length) {
                 A.notice(content, setup.t("art107.dealer.waiting", {count:pending.length}));
@@ -265,7 +288,7 @@
                 }, setup.NPCEconomy.profile(seller).wallet < A.buyoutPrice(work)
                     || pending.length >= 3,
                     setup.t(pending.length >= 3 ? "art316.reason.dealerFull" : "art316.reason.dealerPoor"));
-                if (A.state().sales >= 2 && A.state().reputation >= 3) {
+                if (A.consignmentOpen(work)) {
                     A.button(row, setup.t("art107.dealer.consign"), () => {
                         const done = A.offer(work.id,"consignment");
                         if (done) A.state().lastReport = {kind:"consigned",workId:work.id,sellerId:seller.id};

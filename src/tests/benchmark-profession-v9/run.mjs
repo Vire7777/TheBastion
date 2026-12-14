@@ -10,7 +10,7 @@ import {CAREER_BY_ID,WORLD_SEEDS} from '../benchmark-standard-v3/profiles-v3.mjs
 import {createProfessionalBotV9} from './professional-bot-v9.mjs';
 import {loadAndValidateManifest,createBundle} from '../../build/javascript-tools.mjs';
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
-import {selectAuditLanguage} from '../qa-language-052.mjs';
+import {selectAuditLanguage} from '../qa-language.mjs';
 import {useSupplies} from '../career-shift-safety.mjs';
 const arg=(id,def)=>{const i=process.argv.indexOf('--'+id);return i<0?def:process.argv[i+1];};
 const world=arg('world','A'),id=arg('career','forgeron'),horizon=Number(arg('days','100'));

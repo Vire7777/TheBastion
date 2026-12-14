@@ -4,7 +4,8 @@
  * SOUPIR: The Bastion — street sex work in the Lower District.
  *
  * This is intentionally not a career. There are no grades, promotions or
- * guaranteed shifts. It is a high-variance emergency income source whose
+ * guaranteed shifts (v0.3.94 adds a client reputation on top of it, see
+ * 56-lower-district-sex-work-standing.js). It is a high-variance emergency income source whose
  * profitable outcomes require time, social checks and accepting meaningful
  * risks. All clients and participants are adults. Consensual intimacy reuses
  * the production IntimacyCore; coercive outcomes never enter that erotic
@@ -90,6 +91,8 @@ SW.clientCandidates = function () {
     const source = present.length >= 4 ? present : Array.from(new Map([...present, ...local].map(person => [person.id, person])).values());
     return source.filter(person => {
         const relation = person.playerRelation || {};
+        const known = SW.ensure().clientProfiles[person.id];
+        if (known && known.banned) return false;
         return (Number(relation.affinity) || 0) > -80;
     });
 };
@@ -230,7 +233,7 @@ SW.confirmRiskyStep = function (minutes, source, continueAction, restoreStage) {
 
 SW.attractionResolution = function (person) {
     const profile = SW.profileFor(person);
-    const professional = SW.formerSexWorker() ? 6 : 0;
+    const professional = (SW.formerSexWorker() ? 6 : 0) + (typeof SW.standingModifier === "function" ? SW.standingModifier() : 0);
     const repeatClient = Math.min(8, (Number(profile && profile.satisfiedMeetings) || 0) * 2);
     return setup.InteractionResolution.resolve(person, {
         action: "sexWorkSolicit",
@@ -258,7 +261,7 @@ SW.readClient = function (person, profile) {
         context: "social",
         locationId: 10,
         difficulty: 18,
-        baseModifier: professional,
+        baseModifier: professional + (typeof SW.readBonus === "function" ? SW.readBonus() : 0),
         includeRelation: false,
         includeAppearance: false,
         includeReputation: false,
@@ -294,7 +297,10 @@ SW.start = function (confirmed, plannedDuration) {
     if (!setup.Utils.isAdult(SW.playerCharacter())) return false;
     const state = SW.ensure();
     if (state.current) return false;
-    const duration = Number(plannedDuration) || SW.searchDuration();
+    // v0.3.94: a known worker cannot keep working until the Underworld has had its say.
+    if (typeof SW.career === "function" && SW.career().protection.pending) return SW.openProtectionDemand();
+    const baseDuration = SW.searchDuration();
+    const duration = Number(plannedDuration) || (typeof SW.searchDurationFor === "function" ? SW.searchDurationFor(baseDuration) : baseDuration);
     if (!confirmed && SW.confirmRiskyStep(duration, "sexWorkSearch", () => SW.start(true, duration), null)) return false;
     const candidates = SW.clientCandidates();
     if (!candidates.length) {
@@ -319,10 +325,12 @@ SW.start = function (confirmed, plannedDuration) {
     const profile = SW.profileFor(person);
     SW.clientName(person);
     state.clientsFound += 1;
+    const priceBonus = typeof SW.priceBonus === "function" ? SW.priceBonus() : 0;
     const session = {
         clientId: person.id,
         startedDay: setup.WorldState.currentDay(),
-        price: Math.min(profile.budget, profile.openingOffer + Math.min(3, Number(profile.satisfiedMeetings) || 0)),
+        priceBonus,
+        price: Math.min(profile.budget + priceBonus, profile.openingOffer + priceBonus + Math.min(3, Number(profile.satisfiedMeetings) || 0)),
         originalOffer: profile.openingOffer,
         paymentTerm: profile.paymentStyle,
         paid: 0,
@@ -338,6 +346,7 @@ SW.start = function (confirmed, plannedDuration) {
         dismissTried: false,
         outcome: null
     };
+    if (typeof SW.prepareSession === "function") SW.prepareSession(session);
     state.current = session;
     SW.openApproach();
     return true;
@@ -375,6 +384,7 @@ SW.closeSession = function (outcome, options) {
     }
     if (settings.countMeeting !== false) state.completedMeetings += 1;
     if (settings.relationship && person) setup.Reputation.individual.change(person, settings.relationship);
+    if (typeof SW.afterSession === "function") SW.afterSession(outcome, session, settings);
     state.current = null;
     if (settings.resultKey) setup.LowerDistrict.setResult(settings.resultKey, settings.values || {}, settings.tone || "neutral");
     if (setup.GameModal && typeof setup.GameModal.close === "function") setup.GameModal.close({ silent: true });
@@ -463,8 +473,9 @@ SW.hagglePrice = function (confirmed) {
     session.negotiated = true;
     const activity = SW.advance(15, "sexWorkHaggle");
     if (activity.interrupted) return false;
-    const professional = SW.formerSexWorker() ? 4 : 0;
-    const gap = Math.max(0, Number(profile.budget) - Number(session.price));
+    const professional = (SW.formerSexWorker() ? 4 : 0) - (typeof SW.wearPenalty === "function" ? SW.wearPenalty() : 0);
+    const budget = Number(profile.budget) + (Number(session.priceBonus) || 0);
+    const gap = Math.max(0, budget - Number(session.price));
     const result = setup.InteractionResolution.resolve(person, {
         action: "sexWorkHaggle",
         context: "social",
@@ -478,9 +489,9 @@ SW.hagglePrice = function (confirmed) {
         threshold: 0,
         slope: 1.45
     });
-    if (result.outcome === "exceptional") session.price = Math.min(profile.budget, session.price + Math.min(3, Math.max(1, gap)));
-    else if (result.success) session.price = Math.min(profile.budget, session.price + Math.min(2, Math.max(1, gap)));
-    else if (result.outcome === "partial") session.price = Math.min(profile.budget, session.price + (gap > 0 ? 1 : 0));
+    if (result.outcome === "exceptional") session.price = Math.min(budget, session.price + Math.min(3, Math.max(1, gap)));
+    else if (result.success) session.price = Math.min(budget, session.price + Math.min(2, Math.max(1, gap)));
+    else if (result.outcome === "partial") session.price = Math.min(budget, session.price + (gap > 0 ? 1 : 0));
     else if (result.outcome === "failure") session.price = Math.max(2, session.price - 1);
     else {
         return SW.closeSession("haggleLost", { countMeeting: false, resultKey: "lower.sexwork.result.haggleLost", values: { name: SW.clientName(person) }, tone: "bad" });
@@ -609,6 +620,7 @@ SW.openPrivateRoom = function () {
         const actions = document.createElement("div"); actions.className = "central-action-list";
         setup.DistrictUI.addButton(actions, setup.t("lower.sexwork.room.talk"), SW.tryConversationOnly, { disabled: Boolean(session.talkTried) });
         if (session.paid > 0) setup.DistrictUI.addButton(actions, setup.t("lower.sexwork.room.dismiss"), SW.tryDismissPaidClient, { disabled: Boolean(session.dismissTried) });
+        if (typeof SW.renderRoomExtras === "function") SW.renderRoomExtras(actions, session, profile);
         setup.DistrictUI.addButton(actions, setup.t("lower.sexwork.room.intimacy"), SW.tryBeginIntimacy, { className: "is-highlighted" });
         setup.DistrictUI.addButton(actions, setup.t("lower.sexwork.room.leave"), SW.tryLeaveRoom);
         content.appendChild(actions);
@@ -698,7 +710,8 @@ SW.tryLeaveRoom = function () {
 };
 
 SW.rollDanger = function (profile, multiplier) {
-    const chance = setup.Utils.clamp(Math.round((Number(profile && profile.violenceRisk) || 0) * (Number(multiplier) || 1)), 1, 65);
+    const factor = typeof SW.dangerFactor === "function" ? SW.dangerFactor() : 1;
+    const chance = setup.Utils.clamp(Math.round((Number(profile && profile.violenceRisk) || 0) * (Number(multiplier) || 1) * factor), 1, 65);
     return setup.Utils.randomInt(1, 100) <= (setup.Difficulty && typeof setup.Difficulty.adverseChance === "function" ? setup.Difficulty.adverseChance(chance) : chance);
 };
 
@@ -1001,7 +1014,8 @@ SW.startPaymentFight = function (person) {
 
 SW.checkTheft = function (person, profile) {
     if (!person || !profile) return 0;
-    if (setup.Utils.randomInt(1, 100) > profile.theftRisk) return 0;
+    const theftRisk = Number(profile.theftRisk) * (typeof SW.theftFactor === "function" ? SW.theftFactor() : 1);
+    if (setup.Utils.randomInt(1, 100) > theftRisk) return 0;
     const result = setup.InteractionResolution.resolve(person, {
         action: "sexWorkNoticeTheft", context: "physical", locationId: 10,
         difficulty: 19, baseModifier: SW.formerSexWorker() ? 5 : 0,
@@ -1141,6 +1155,7 @@ SW.applyPregnancyRisk = function (person, intimacyState) {
 
 SW.onTimeStep = function () {
     const state = SW.ensure();
+    if (typeof SW.dailyStanding === "function") SW.dailyStanding();
     const survival = setup.Survival && typeof setup.Survival.ensure === "function" ? setup.Survival.ensure({ skipRecovery: true }) : null;
     if (state.current && Number(setup.WorldState.locationId()) !== 10 && survival && (survival.sleeping || survival.suppressCritical) && survival.lastCollapseReason) {
         const person = SW.currentPerson();
@@ -1222,6 +1237,7 @@ SW.openPregnancyReturn = function () {
 SW.renderAction = function (actions) {
     const state = SW.ensure();
     setup.DistrictUI.addButton(actions, setup.t("lower.action.sexwork"), SW.start, { disabled: Boolean(state.current) });
+    if (typeof SW.renderStanding === "function") SW.renderStanding(actions);
     const pending = SW.pendingClientPregnancy();
     if (pending) setup.DistrictUI.addButton(actions, setup.t("lower.sexwork.pregnancyReturn.action", { name: setup.NPC.displayName(pending.person) }), SW.openPregnancyReturn, { className: "is-highlighted" });
 };

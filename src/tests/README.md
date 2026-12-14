@@ -268,7 +268,7 @@ Dans l'intégration Chromium isolée, le test ouvre réellement le menu natif de
 
 ### v0.2.086 : trait Chanceux et politiques de jeu
 
-`TEST_FILTER='v086' node tests/run-tests.mjs` execute les 11 tests couvrant la selection du trait, les traductions, le casino, la roulette et la fosse. `node tests/gambling-luck-audit-086.mjs <sortie.json>` analyse 2 016 cas au casino et 990 cas de fosse. Le navigateur : `node tests/browser-smoke-isolated.mjs --html /chemin/index.html --expect-version 0.2.086 --focus gaming086 --timeout 25000`. Le test general doit rester distinct des tests cibles.
+`TEST_FILTER='v086' node tests/run-tests.mjs` execute les 11 tests couvrant la selection du trait, les traductions, le casino, la roulette et la fosse. `node tests/gambling-luck-audit.mjs <sortie.json>` analyse 2 016 cas au casino et 990 cas de fosse. Le navigateur : `node tests/browser-smoke-isolated.mjs --html /chemin/index.html --expect-version 0.2.086 --focus gaming086 --timeout 25000`. Le test general doit rester distinct des tests cibles.
 
 ### v0.2.088 — canon et premiers pas politiques
 Le texte contractuel des fondateurs est `src/docs/current/CANON-POLITIQUE-BASTION.md`.

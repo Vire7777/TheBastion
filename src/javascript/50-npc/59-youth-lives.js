@@ -498,39 +498,6 @@ setup.YouthLives = setup.YouthLives || {};
         resolveAction(person, actionId, context) { return Y.act(person, actionId, context); }
     });
     const COPY = {
-        fr: {
-            ask: "Lui demander comment ça se passe avec les autres jeunes",
-            noNews: "« Sur les autres ? Rien de neuf aujourd'hui. Ou rien pour vous. »",
-            "none.0": "« On fait nos corvées, on rentre. Y a pas grand-chose à raconter. »",
-            "none.1": "« Il y a des jours où on reste chacun de son côté. Aujourd'hui, je préfère ça. »",
-            "none.2": "« On se retrouve entre nous, des fois. C'est à nous, ça. »",
-            "account.begin.sharedWork.actor": "« {when}, {other} n'en voyait pas le bout, alors j'ai pris la moitié des corvées. À deux, c'est allé vite. »",
-            "account.begin.sharedWork.target": "« {when}, j'étais à la traîne. {other} m'a donné un coup de main sans que je demande. Ça, je l'oublie pas. »",
-            "account.begin.welcome.actor": "« {when}, j'ai fait une place à {other}, qui venait d'arriver. Les autres ont fait la tête. Tant pis. »",
-            "account.begin.welcome.target": "« Je venais d'arriver, je connaissais personne. {when}, {other} m'a fait une place sur le banc. C'est bête, mais ça compte. »",
-            "account.begin.blame.actor": "« {when}, une corvée a mal tourné et j'ai dit que c'était la faute de {other}. Je sais ce que j'ai dit, pas la peine de me le répéter. »",
-            "account.begin.blame.target": "« {when}, {other} a dit à tout le monde que j'avais bâclé la corvée. C'est pas vrai. Mais bon, c'est toujours {other} qu'on écoute. »",
-            "account.begin.exclude.actor": "« {when}, j'ai dit non quand {other} a voulu entrer dans notre groupe de corvée. On était déjà assez. Enfin, c'est ce que j'ai dit. »",
-            "account.begin.exclude.target": "« Je venais d'arriver, c'était {whenLower}. {other} m'a fait comprendre que le groupe était complet. Pour moi, en tout cas. »",
-            "account.outcome.returnedHelp.actor": "« J'avais aidé {other} une fois. Depuis, ça marche dans les deux sens : un jour c'est moi, un jour c'est l'autre. »",
-            "account.outcome.returnedHelp.target": "« Depuis cette première corvée, {other} et moi, on fait équipe. On râle moins quand on est deux. »",
-            "account.outcome.reconcile.actor": "« Avec {other}, j'avais mal agi. On se reparle, maintenant. Pas beaucoup, mais quand même. »",
-            "account.outcome.reconcile.target": "« Après le coup que {other} m'a fait, je pensais plus jamais lui adresser la parole. Et puis on se reparle. Allez comprendre. »",
-            "account.outcome.resisted.actor": "« {other} m'a tenu tête. Je m'y attendais pas. Je m'en souviens encore. »",
-            "account.outcome.resisted.target": "« Après cette histoire avec {other}, j'ai arrêté de baisser la tête. Ça surprend du monde. »",
-            "account.outcome.worsened.actor": "« Avec {other}, c'est pire qu'avant. Je surveille mes affaires quand on est dans la même pièce. »",
-            "account.outcome.worsened.target": "« Depuis cette histoire, {other} et moi, on ne se dit même plus bonjour. »",
-            "account.taken.actor": "« Les Brûleurs ont emmené {other}. On avait notre histoire à nous. Personne d'autre ne la connaît vraiment. »",
-            "account.taken.target": "« Les Brûleurs ont emmené {other}. Et moi, je repasse dans ma tête ce qui s'est passé entre nous, comme si ça pouvait encore changer. »",
-            "rumour.blame": "On raconte qu'aux corvées, {actor} aurait mis une bourde sur le dos de {target}.",
-            "rumour.exclude": "On murmure que {actor} aurait écarté {target} du groupe de corvée.",
-            "account.heard": "Témoignage d'un jeune habitant",
-            "choice.support": "Lui proposer votre soutien pour la prochaine corvée",
-            "choice.leaveAlone": "Ne pas intervenir",
-            "decision.support": "« Merci. Ça changera peut-être rien. Mais au moins, quelqu'un a pris le temps d'écouter. »",
-            "decision.leaveAlone": "« Je vais me débrouiller. »",
-            unavailable: "« C'est trop tard pour en parler comme ça. »"
-        },
         en: {
             ask: "Ask how things are going with the other young people",
             noNews: "'About the others? Nothing new today. Or nothing for you.'",
@@ -563,86 +530,14 @@ setup.YouthLives = setup.YouthLives || {};
             "decision.support": "'Thanks. Maybe it won't change anything. But at least someone took the time to listen.'",
             "decision.leaveAlone": "'I'll manage.'",
             unavailable: "'It is too late to deal with it like that.'"
-        },
-        es: {
-            ask: "Preguntarle cómo se lleva con los otros jóvenes",
-            noNews: "«¿Sobre los demás? Hoy nada nuevo. O nada que contarle».",
-            "none.0": "«Hacemos las tareas y nos vamos a casa. No hay mucho que contar».",
-            "none.1": "«Hay días en los que cada uno va por su lado. Hoy prefiero eso».",
-            "none.2": "«A veces nos juntamos entre nosotros. Eso es nuestro».",
-            "account.begin.sharedWork.actor": "«{when}, {other} no veía el final, así que me quedé con la mitad de las tareas. Entre dos fue rápido».",
-            "account.begin.sharedWork.target": "«{when}, me estaba quedando atrás. {other} me echó una mano sin que se lo pidiera. Eso no se me olvida».",
-            "account.begin.welcome.actor": "«{when} le hice sitio a {other}, que acababa de llegar. Los demás pusieron mala cara. Peor para ellos».",
-            "account.begin.welcome.target": "«Acababa de llegar, no conocía a nadie. {when}, {other} me hizo sitio en el banco. Es una tontería, pero cuenta».",
-            "account.begin.blame.actor": "«{when}, una tarea salió mal y dije que era culpa de {other}. Sé lo que dije, no hace falta repetirlo».",
-            "account.begin.blame.target": "«{when}, {other} le dijo a todo el mundo que yo había hecho mal la tarea. No es verdad. Pero claro, siempre escuchan a {other}».",
-            "account.begin.exclude.actor": "«{when} dije que no cuando {other} quiso entrar en nuestro grupo de tareas. Ya éramos suficientes. Bueno, eso dije».",
-            "account.begin.exclude.target": "«Acababa de llegar, fue {whenLower}. {other} me dejó claro que el grupo estaba completo. Para mí, por lo menos».",
-            "account.outcome.returnedHelp.actor": "«Una vez ayudé a {other}. Desde entonces funciona en los dos sentidos: un día yo, otro día al revés».",
-            "account.outcome.returnedHelp.target": "«Desde aquella primera tarea, {other} y yo hacemos equipo. Entre dos se refunfuña menos».",
-            "account.outcome.reconcile.actor": "«Me porté mal con {other}. Ahora volvemos a hablarnos. No mucho, pero algo es algo».",
-            "account.outcome.reconcile.target": "«Después de lo que {other} me hizo, pensé que no le volvería a dirigir la palabra. Y ahora hablamos. Quién lo entiende».",
-            "account.outcome.resisted.actor": "«{other} me plantó cara. No me lo esperaba. Todavía me acuerdo».",
-            "account.outcome.resisted.target": "«Después de lo de {other}, dejé de agachar la cabeza. Más de uno se ha sorprendido».",
-            "account.outcome.worsened.actor": "«Con {other} está peor que antes. Vigilo mis cosas cuando estamos en la misma sala».",
-            "account.outcome.worsened.target": "«Desde aquello, {other} y yo ni nos saludamos».",
-            "account.taken.actor": "«Los Quemadores se llevaron a {other}. Teníamos nuestra historia. Nadie más la conoce de verdad».",
-            "account.taken.target": "«Los Quemadores se llevaron a {other}. Y yo sigo dándole vueltas a lo que pasó entre nosotros, como si aún pudiera cambiar».",
-            "rumour.blame": "Dicen que, en las tareas, {actor} le cargó un error a {target}.",
-            "rumour.exclude": "Se rumorea que {actor} apartó a {target} del grupo de trabajo.",
-            "account.heard": "Testimonio de una persona joven",
-            "choice.support": "Ofrecer apoyo en la próxima tarea",
-            "choice.leaveAlone": "No intervenir",
-            "decision.support": "«Gracias. A lo mejor no cambia nada. Pero al menos alguien se tomó el tiempo de escuchar».",
-            "decision.leaveAlone": "«Me las arreglaré».",
-            unavailable: "«Ya es tarde para resolverlo así»."
-        },
-        hu: {
-            ask: "Megkérdezni, hogyan jön ki a többi fiatallal",
-            noNews: "„A többiekről? Ma semmi újság. Vagy legalábbis semmi, ami rád tartozna.”",
-            "none.0": "„Megcsináljuk a munkát, aztán hazamegyünk. Nincs mit mesélni.”",
-            "none.1": "„Van, amikor mindenki magában marad. Ma nekem is jobb így.”",
-            "none.2": "„Néha összejövünk, csak mi. Az a miénk.”",
-            "account.begin.sharedWork.actor": "„{when} {other} nem látta a végét, úgyhogy átvállaltam a munka felét. Ketten gyorsan ment.”",
-            "account.begin.sharedWork.target": "„{when} lemaradtam. {other} kérés nélkül besegített. Ezt nem felejtem el.”",
-            "account.begin.welcome.actor": "„{when} helyet csináltam {other} számára, aki épp akkor érkezett. A többiek húzták a szájukat. Hát, ez van.”",
-            "account.begin.welcome.target": "„Épp csak megérkeztem, senkit sem ismertem. {when} {other} helyet csinált nekem a padon. Apróság, de számít.”",
-            "account.begin.blame.actor": "„{when} elrontottunk egy munkát, és azt mondtam, {other} hibája. Tudom, mit mondtam, nem kell ismételni.”",
-            "account.begin.blame.target": "„{when} {other} mindenkinek azt mondta, hogy elrontottam a munkát. Nem igaz. De persze mindig {other} szavára hallgatnak.”",
-            "account.begin.exclude.actor": "„{when} nemet mondtam, amikor {other} be akart állni a munkacsoportunkba. Elegen voltunk már. Legalábbis ezt mondtam.”",
-            "account.begin.exclude.target": "„Épp csak megérkeztem, {whenLower} volt. {other} értésemre adta, hogy a csoport betelt. Legalábbis nekem.”",
-            "account.outcome.returnedHelp.actor": "„Egyszer segítettem {other} munkájában. Azóta kölcsönös: egyszer én, másszor ő.”",
-            "account.outcome.returnedHelp.target": "„Az első közös munka óta {other} és én egy csapat vagyunk. Ketten kevesebbet morgunk.”",
-            "account.outcome.reconcile.actor": "„{other}? Vele csúnyán bántam. Most már szóba állunk egymással. Nem sokat, de mégis.”",
-            "account.outcome.reconcile.target": "„Azok után, amit {other} velem művelt, azt hittem, soha többé nem szólok hozzá. Erre most beszélgetünk. Ki érti ezt.”",
-            "account.outcome.resisted.actor": "„{other} kiállt velem szemben. Erre nem számítottam. Még most is emlékszem rá.”",
-            "account.outcome.resisted.target": "„Azok után, ami {other} és köztem történt, nem hajtom le többé a fejem. Páran meg is lepődtek.”",
-            "account.outcome.worsened.actor": "„{other} és köztem rosszabb a helyzet, mint előtte. Szemmel tartom a holmimat, ha egy helyiségben vagyunk.”",
-            "account.outcome.worsened.target": "„Azóta {other} és én még csak nem is köszönünk egymásnak.”",
-            "account.taken.actor": "„Az Égetők elvitték a társamat: {other}. Megvolt a magunk története. Más nem igazán ismeri.”",
-            "account.taken.target": "„Az Égetők elvitték a társamat: {other}. Én meg újra meg újra lejátszom fejben, mi történt köztünk, mintha még változtathatnék rajta.”",
-            "rumour.blame": "Azt beszélik, hogy munka közben {actor} egy baklövést {target} nyakába varrt.",
-            "rumour.exclude": "Úgy hírlik, hogy {actor} nem engedte be {target} nevű fiatalt a munkacsoportba.",
-            "account.heard": "Fiatal lakó személyes beszámolója",
-            "choice.support": "Segítséget felajánlani a következő munkánál",
-            "choice.leaveAlone": "Nem avatkozni közbe",
-            "decision.support": "„Köszi. Lehet, hogy semmin sem változtat. De legalább valaki időt szánt rá, hogy meghallgasson.”",
-            "decision.leaveAlone": "„Majd megoldom.”",
-            unavailable: "„Ehhez már túl késő.”"
         }
     };
     for (const [lang, strings] of Object.entries(COPY))
         for (const [key, value] of Object.entries(strings)) setup.translations[lang][`youth209.${key}`] = value;
     // A good deed does not invariably become a lasting friendship.
     const driftCopy = {
-        fr: ["« J'avais donné un coup de main à {other}, une fois. Après, chacun est reparti de son côté. Rien de grave. »",
-            "« {other} m'avait tendu la main. Et puis on a arrêté de se voir. Sans dispute, sans raison. C'est comme ça. »"],
         en: ["'I gave {other} a hand once. After that, we each went our own way. Nothing serious.'",
-            "'{other} reached out to me once. Then we just stopped seeing each other. No fight, no reason. That's how it goes.'"],
-        es: ["« Le eché una mano a {other} una vez. Después, cada uno siguió por su lado. Nada grave. »",
-            "« {other} me tendió la mano una vez. Luego dejamos de vernos. Sin pelea, sin motivo. Así son las cosas. »"],
-        hu: ["„Egyszer besegítettem {other} munkájába. Utána mindenki ment a maga útján. Semmi komoly.”",
-            "„{other} egyszer segítő kezet nyújtott. Aztán egyszerűen nem találkoztunk többet. Veszekedés nélkül, ok nélkül. Így alakult.”"]
+            "'{other} reached out to me once. Then we just stopped seeing each other. No fight, no reason. That's how it goes.'"]
     };
     for (const [lang, lines] of Object.entries(driftCopy)) {
         setup.translations[lang]["youth209.account.outcome.drifted.actor"] = lines[0];
@@ -652,29 +547,11 @@ setup.YouthLives = setup.YouthLives || {};
     // Texts are deliberately personal to the surviving participant, with no
     // fabricated List motive, parent, diagnosis, or claim of death.
     const aftershockCopy = {
-        fr: {
-            "bond.actor": "« Je cherche encore {other} du regard quand je sors des corvées. Je sais, les Brûleurs ont emmené {other}. On dirait que mes yeux ne sont pas au courant. »",
-            "bond.target": "« {other} m'avait donné un coup de main. Depuis, quand quelqu'un d'autre propose, je me méfie. Ça n'a aucun sens, je sais. »",
-            "conflict.actor": "« {other} et moi, on était fâchés. Je me disais qu'on aurait le temps de se parler. Les Brûleurs nous ont même pris ça. »",
-            "conflict.target": "« Je lui en voulais, à {other}. Je ne sais pas si j'aurais pardonné. Maintenant je ne peux même plus décider. »"
-        },
         en: {
             "bond.actor": "'I still look around for {other} after chores. I know the Burners took {other}. Apparently my eyes haven't caught up.'",
             "bond.target": "'{other} gave me a hand once. Since then, when anyone else offers, I get suspicious. Makes no sense, I know.'",
             "conflict.actor": "'{other} and I weren't speaking. I thought there would be time to sort it out. The Burners took even that away.'",
             "conflict.target": "'I was angry with {other}. I don't know if I would have forgiven them. Now I don't even get to decide.'"
-        },
-        es: {
-            "bond.actor": "«Todavía busco a {other} con la mirada al salir de las tareas. Sé que los Quemadores se llevaron a {other}. Parece que mis ojos no se han enterado». ",
-            "bond.target": "«{other} me echó una mano una vez. Desde entonces, cuando alguien más se ofrece, desconfío. No tiene sentido, ya lo sé».",
-            "conflict.actor": "«{other} y yo estábamos enfadados. Pensé que tendríamos tiempo para hablar. Los Quemadores también nos quitaron eso». ",
-            "conflict.target": "«Le tenía rabia a {other}. No sé si habría llegado a perdonar lo ocurrido. Ahora ni siquiera puedo decidirlo». "
-        },
-        hu: {
-            "bond.actor": "„Munkavégzés után még mindig {other} után nézek. Tudom, hogy az Égetők elvitték. A szemem mintha nem akarná elhinni.”",
-            "bond.target": "„{other} egyszer besegített nekem. Azóta ha más ajánl segítséget, gyanakszom. Semmi értelme, tudom.”",
-            "conflict.actor": "„{other} és én haragban voltunk. Azt hittem, lesz még időnk beszélni. Az Égetők még ezt is elvették.”",
-            "conflict.target": "„Haragudtam {other} személyére. Nem tudom, megbocsátottam volna-e. Most már nem is dönthetek erről.”"
         }
     };
     for (const [lang,copy] of Object.entries(aftershockCopy))

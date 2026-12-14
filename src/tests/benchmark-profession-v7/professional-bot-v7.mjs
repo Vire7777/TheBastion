@@ -51,7 +51,7 @@ export function createProfessionalBotV7(S,State,career){
     if(careerState.pendingPromotion!=null)log('inspectorPromotion',S.CouncilHouse.acceptInspectorPromotion());
   };
   const art=day=>{
-    const A=S.Art107,lower=S.LowerDistrict;
+    const A=S.ArtCareer,lower=S.LowerDistrict;
     place(10,'BastionLowerDistrict');
     if(!lower.ensure().knownPlaces.artStudio){
       // Discover only through the same 30-minute street exploration as the player.
@@ -169,7 +169,7 @@ export function createProfessionalBotV7(S,State,career){
     if(S.Economy.tokens()!==before)stats.activities++;
   }
   function summary(){return {...stats,base:base?.summary()||null,artist:career.id==='artiste'?{
-    created:S.Art107.state().created,sales:S.Art107.state().sales,revenue:S.Art107.state().totalRevenue,
+    created:S.ArtCareer.state().created,sales:S.ArtCareer.state().sales,revenue:S.ArtCareer.state().totalRevenue,
     studioKnown:!!S.LowerDistrict.ensure().knownPlaces.artStudio,recipesMade:{...stats.recipesMade}}
       :null,inspector:career.id==='inspecteur'?{
         grade:S.CouncilHouse.inspectorGrade(),shifts:S.CouncilHouse.inspectorCareer().shifts,standing:S.CouncilHouse.inspectorCareer().standing,

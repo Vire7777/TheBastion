@@ -15,6 +15,7 @@ Object.assign(setup.translations.en, {
     "underworld081.office.routes": "Couriers and searches chief",
     "underworld081.office.mycelium": "Mycelium network chief",
     "underworld081.hierarchyTitle": "OFFICES AND SUCCESSION",
+    "underworld393.share": "Your daily share, taken from the network treasury: up to {rate} tokens a day. Yesterday: {last} tokens. An empty treasury pays nothing.",
     "underworld081.hierarchyIntro": "Your rank: {rank}. Your office: {post}. These jobs belong to real people and can change hands.",
     "underworld081.seat": "{post} — {name}",
     "underworld081.spontaneous": "The patron tells you of a proposal from {sponsor}: you could take over the post of {post}. 'You didn't know?' he asks at your surprise. 'I asked whether that was really what they wanted. Now it's your turn to answer.' Nothing has been decided. You can accept the nomination or decline it.",

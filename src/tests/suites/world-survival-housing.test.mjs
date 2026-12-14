@@ -171,6 +171,8 @@ export function registerWorldSurvivalHousingTests(h) {
             for (const [key, value] of Object.entries(setup.translations[language])) {
                 if (typeof value !== "string" || value !== en[key]) continue;
                 if (sharedWords.has(value) || placeholderOnly(value)) continue;
+                // Creatures of the novels keep their French proper names (Verriers, Voilards…).
+                if (/^encyclopedia\.creature\.[a-z_]+\.name$/.test(key)) continue;
                 // The exact minute abbreviation is valid Spanish, not copied prose.
                 if (language === "es" && key === "bastion.map.textNavigation.duration" && value === "{minutes} min") continue;
                 if (!/[A-Za-z]{4}/.test(value)) continue;

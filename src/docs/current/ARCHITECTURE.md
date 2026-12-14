@@ -30,7 +30,7 @@ Le registre des hooks est hors de `State.variables` et n'entre pas dans les sauv
 
 - 139 fonctions sans référence textuelle directe et 62 classes CSS sans occurrence littérale étaient signalées dans l'audit de v086. Ce sont des **candidats** ; des accès via alias, noms calculés, sous-modules ou sauvegardes sont possibles. Pas de suppression arbitraire.
 - Les 20 anciens overrides inter-fichiers sont devenus des couches déclarées via `setup.Extensions` (voir `src/build/README.md`). `allowedOverrides` est vide.
-- Les espaces de noms et fichiers versionnés ont été renommés en v0.3.92 ; les anciens noms d'espaces de noms restent des alias (`10-core/99-legacy-namespace-aliases.js`).
+- Les espaces de noms et fichiers versionnés ont été renommés en v0.3.92 ; les anciens noms d'espaces de noms (`setup.Art107`…) n'existent plus.
 - Les anciens prototypes d'expédition font partie du quartier `85-expedition-yard` (`70-expedition-lab.js` à `75-expedition-field.js`).
 - Les gardes conditionnels `typeof setup.*` ont parfois valeur contractuelle pour des modules optionnels et ne doivent pas être retirés massivement.
 - Les grands modules de traduction et de récits sont des tables de données, pas des algorithmes à redécouper sans besoin éditorial.

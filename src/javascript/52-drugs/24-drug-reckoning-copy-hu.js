@@ -1,0 +1,45 @@
+"use strict";
+
+/* Hungarian texts for 23-drug-reckoning.js (loaded with the hu language pack). */
+setup.translations = setup.translations || {};
+setup.translations.hu = setup.translations.hu || {};
+Object.assign(setup.translations.hu, {
+  "drugs.reckoning.resultTitle": "Amibe került",
+  "drugs.reckoning.relative.title": "Valaki eljött érted",
+  "drugs.reckoning.relative.lead.collapse": "{name} eléd áll. „{client} az éjjel összeesett. Kék ajkakkal remegett a földön. A te fiolád volt a kezében. Tudod te egyáltalán, mit árulsz?”",
+  "drugs.reckoning.relative.lead.ruined": "{name} karba tett kézzel vár rád. „{client} nem maradt semmije. Se pénze, se barátja, alig egy arca. Mindenki tudja, kitől veszi a fioláit. Mondd meg, miért ne mennék az őrséghez.”",
+  "drugs.reckoning.relative.apologize": "Bocsánatot kérni, és {cost} zsetont adni az ápolására",
+  "drugs.reckoning.relative.promise": "Megígérni, hogy soha többé nem adsz el {client} nevűnek",
+  "drugs.reckoning.relative.deny": "Mindent letagadni",
+  "drugs.reckoning.relative.threaten": "Megértetni vele, hogy jobb, ha hallgat",
+  "drugs.reckoning.relative.fight": "Az öklöddel elhallgattatni",
+  "drugs.reckoning.relative.apologized": "{name} köszönet nélkül veszi el az érméket. „Ez nem adja vissza {client} nevűnek, amit elvettél tőle.” De elmegy, és az őrség semmiről sem hall. Egyelőre.",
+  "drugs.reckoning.relative.promised": "{name} kétszer is elismételteti veled. „{days} nap. Ha {client} közelében látlak, egyenesen az őrséghez megyek.” Nem viccel.",
+  "drugs.reckoning.relative.denied": "Meglepettnek tűnsz, kicsit sértettnek. {name} habozik, aztán elmegy, már semmiben sem biztos. Ez a kétely elég volt neked.",
+  "drugs.reckoning.relative.deniedFailed": "{name} egy szavadat sem hiszi. Még aznap este kopogtat az őrség, átkutatja a holmidat, és egy bírsággal meg egy listára írt névvel távozik.",
+  "drugs.reckoning.relative.threatened": "Nem emeled fel a hangod. Nincs rá szükség. {name} elsápad és elmegy. Nem jön vissza, de nem is felejt.",
+  "drugs.reckoning.relative.threatFailed": "{name} jobban fél attól, hogy elveszíti {client} nevűt, mint tőled. Még aznap az őrséghez megy. A házkutatás alapos, a bírság pedig nem kicsi.",
+  "drugs.reckoning.blackmail.title": "Valaki tudja",
+  "drugs.reckoning.blackmail.lead": "{name} halkan beszél, szinte kedvesen. „Tudom, mit csinálsz az emberekkel. Mit veszel el tőlük. {demand} zseton, és elfelejtem. Különben az őrség mindent megtud.”",
+  "drugs.reckoning.blackmail.leadAgain": "{name} visszajött, ahogy tudtad, hogy vissza fog. „Feljebb mentek az árak. {demand} zseton. Megengedheted magadnak, nem? Mindig megengedheted.”",
+  "drugs.reckoning.blackmail.pay": "Kifizetni {demand} zsetont",
+  "drugs.reckoning.blackmail.refuse": "Nemet mondani, és arra fogadni, hogy blöfföl",
+  "drugs.reckoning.blackmail.threaten": "Visszafenyegetni",
+  "drugs.reckoning.blackmail.fight": "Itt és most elrendezni",
+  "drugs.reckoning.blackmail.paid": "{name} előtted számolja meg az érméket, sietség nélkül. „A következő alkalomig.” Mindketten tudjátok, hogy lesz következő alkalom.",
+  "drugs.reckoning.blackmail.refusedDenounced": "Nem blöff volt. Másnap reggel jön az őrség, felforgatja a lakásodat, és a fioláiddal meg egy bírsággal távozik.",
+  "drugs.reckoning.blackmail.refusedBluff": "{name} állja a tekintetedet, aztán ő néz el először. Nem történik semmi. Még nem.",
+  "drugs.reckoning.blackmail.threatened": "Emlékezteted {name} nevűt mindarra, amit elveszíthet. Nyel egyet, bólint, és soha többé nem látod egyedül.",
+  "drugs.reckoning.blackmail.threatFailed": "{name} elmosolyodik. „Rossz válasz.” Még aznap este jön az őrség. A házkutatás alapos, a bírság pedig nem kicsi.",
+  "drugs.reckoning.fight.won": "{name} a földön végzi. Ott hagyod. Az emberek látták, és a történet szájról szájra jár majd, de ma senki sem szól az őrségnek.",
+  "drugs.reckoning.fight.lost": "{name} erősebben üt, mint hitted. A földön végzed, ő pedig egyenesen az őrséghez megy. Utána jön a házkutatás.",
+  "drugs.reckoning.scam.note": "{claimed} minőségként adta el {dealer}? A fényben zavaros, valamivel fel van vágva. Átvertek.",
+  "drugs.reckoning.scam.category": "A hamis fiola",
+  "drugs.reckoning.scam.complain": "Panaszt tenni a hamis fiola miatt",
+  "drugs.reckoning.scam.threaten": "Fenyegetéssel visszakövetelni a pénzt",
+  "drugs.reckoning.scam.nothing": "{name} semmi olyat nem adott el neked, amiről bizonyítani tudnád, hogy hamis volt.",
+  "drugs.reckoning.scam.refund": "{name} sóhajt, ránéz a fiolára, és visszaad {refund} zsetont. „Rossz tétel. Előfordul.” Nem magától fordult elő.",
+  "drugs.reckoning.scam.threatRefund": "{name} vita nélkül visszaad {refund} zsetont. Emlékezni fog rá, hogyan kérted.",
+  "drugs.reckoning.scam.laughed": "{name} a képedbe nevet. „Megittad, nem? Akkor elég jó volt.” Legközelebb megfizetteti veled ezt a jelenetet.",
+  "drugs.reckoning.scam.shrug": "{name} vállat von. „Ez volt nálam. Vagy kell, vagy nem.” Pénz nem jár vissza."
+});

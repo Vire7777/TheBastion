@@ -16,10 +16,10 @@ export function registerGlobalAchievements065Tests(h) {
         reset({rngState:{version:1,seed:'achievements-test-run',counters:{},persistent:{}},bastionMapSeen:true,locationId:4,day:1});
         try {testRun(store);} finally {context.localStorage=previous;setup.Achievements._cache=null;setup.Achievements._storageAvailable=true;}
     }
-    test('the active catalogue has 23 stable IDs and valid thresholds',()=>{
+    test('the active catalogue has 69 stable IDs and valid thresholds',()=>{
         const A=setup.Achievements;
-        assert.equal(A.DEFINITIONS.length,23);
-        assert.equal(new Set(A.DEFINITIONS.map(d=>d.id)).size,23);
+        assert.equal(A.DEFINITIONS.length,69);
+        assert.equal(new Set(A.DEFINITIONS.map(d=>d.id)).size,69);
         assert(A.DEFINITIONS.every(d=>d.goal>0&&A.CATEGORY_ORDER.includes(d.category)));
         for(const lang of ['fr','en','es','hu'])for(const d of A.DEFINITIONS){
             assert(Array.isArray(A.COPY[lang].defs[d.id])&&A.COPY[lang].defs[d.id].length===2);

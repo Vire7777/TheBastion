@@ -383,6 +383,22 @@ setup.Reputation.context.opportunismShift = function (person, locationId) {
 setup.InteractionResolution.relationModifier = function (person, action, options) {
     const relation = person && person.playerRelation ? person.playerRelation : {};
     const fearWeight = ["intimidate", "extort", "threaten"].includes(action) ? 0.22 : -0.05;
+    /* At work a supervisor judges the job more than the person: trust and
+       respect weigh as usual, but mere liking (often a first impression) is
+       reduced, and the whole modifier stays below a skilled worker's skills.
+       Otherwise a boss who disliked a newcomer on sight decided the career
+       before the first shift (benchmarks v0.3.93). */
+    if (options && options.context === "work") {
+        const professional = (
+            (Number(relation.familiarity) || 0) * 0.05
+            + (Number(relation.affinity) || 0) * 0.08
+            + (Number(relation.trust) || 0) * 0.22
+            + (Number(relation.respect) || 0) * 0.16
+            + (Number(relation.fear) || 0) * fearWeight
+            - (Number(relation.resentment) || 0) * 0.10
+        );
+        return setup.InteractionResolution.clamp(professional, -8, 8);
+    }
     const raw = (
         (Number(relation.familiarity) || 0) * 0.07
         + (Number(relation.affinity) || 0) * 0.25
@@ -391,12 +407,8 @@ setup.InteractionResolution.relationModifier = function (person, action, options
         + (Number(relation.fear) || 0) * fearWeight
         - (Number(relation.resentment) || 0) * 0.12
     );
-    /* Relationship still matters at work, but it must not overwhelm actual
-       skills, physical condition and daily variance. Social interactions keep
-       the full modifier; only professional checks are bounded. */
-    return options && options.context === "work"
-        ? setup.InteractionResolution.clamp(raw, -15, 15)
-        : raw;
+    /* Social interactions keep the full, unbounded modifier. */
+    return raw;
 };
 
 setup.InteractionResolution.bastionReputationModifier = function (options) {
@@ -410,6 +422,21 @@ setup.InteractionResolution.professionalStandingModifier = function (options) {
         return setup.InteractionResolution.clamp(standing * 0.10, -10, 10);
     }
     return setup.InteractionResolution.clamp(standing * 0.08, -20, 20);
+};
+
+/* Induction: during the first shifts of a new job, colleagues show the
+ * gestures and catch mistakes. A competent newcomer then has a real chance
+ * to earn a first promotion before the entry wage leaves them hungry. */
+setup.InteractionResolution.INDUCTION_SHIFTS = 10;
+setup.InteractionResolution.INDUCTION_BONUS = 6;
+
+setup.InteractionResolution.inductionModifier = function () {
+    if (!setup.Careers || typeof setup.Careers.active !== "function") return 0;
+    const active = setup.Careers.active();
+    if (!active || setup.Careers.activeGrade(active) !== 0) return 0;
+    return setup.Careers.activeShifts(active) < setup.InteractionResolution.INDUCTION_SHIFTS
+        ? setup.InteractionResolution.INDUCTION_BONUS
+        : 0;
 };
 
 setup.InteractionResolution.conditionModifier = function (context) {
@@ -640,6 +667,24 @@ setup.InteractionResolution.randomVariation = function (range) {
         : roll();
 };
 
+/* One bad shift lowers the supervisor relation, the district and Bastion
+ * reputations and the professional standing, and all four enter the next work
+ * roll. Their combined penalty is limited at work so that repeated failure
+ * cannot outweigh actual skills: a disliked worker struggles, but can recover. */
+setup.InteractionResolution.WORK_REPUTATION_FLOOR = -10;
+
+setup.InteractionResolution.limitWorkReputationPenalty = function (components) {
+    const keys = ["individualReputation", "bastionReputation", "districtReputation", "professionalStanding"];
+    const penalty = keys.reduce((sum, key) => sum + Math.min(0, Number(components[key]) || 0), 0);
+    const floor = setup.InteractionResolution.WORK_REPUTATION_FLOOR;
+    if (penalty >= floor) return components;
+    const scale = floor / penalty;
+    keys.forEach(key => {
+        if ((Number(components[key]) || 0) < 0) components[key] = Math.round(components[key] * scale * 10) / 10;
+    });
+    return components;
+};
+
 setup.InteractionResolution.score = function (person, options) {
     const hasProfessionalStanding = Boolean(options && Object.prototype.hasOwnProperty.call(options, "professionalStanding"));
     const settings = Object.assign({
@@ -680,6 +725,7 @@ setup.InteractionResolution.score = function (person, options) {
         bastionReputation: settings.includeReputation ? setup.InteractionResolution.bastionReputationModifier(settings) : 0,
         districtReputation: setup.Reputation.district.interactionModifier(person, settings),
         professionalStanding: setup.InteractionResolution.professionalStandingModifier(settings),
+        induction: settings.context === "work" && hasProfessionalStanding ? setup.InteractionResolution.inductionModifier() : 0,
         appearance: setup.InteractionResolution.appearanceModifier(person, settings),
         condition: settings.includeCondition ? setup.InteractionResolution.conditionModifier(settings.context) : 0,
         mood: setup.InteractionResolution.moodModifier(person, settings.context),
@@ -690,12 +736,16 @@ setup.InteractionResolution.score = function (person, options) {
             ? setup.Drugs.interactionModifier(settings.context)
             : 0,
         skills: setup.InteractionResolution.skillModifier(settings.skills),
-        gameDifficulty: setup.Difficulty && typeof setup.Difficulty.scoreModifier === "function"
+        gameDifficulty: (setup.Difficulty && typeof setup.Difficulty.scoreModifier === "function"
             ? setup.Difficulty.scoreModifier(settings)
-            : 0,
+            : 0)
+            + (settings.context === "work" && hasProfessionalStanding && setup.Difficulty && typeof setup.Difficulty.workScoreModifier === "function"
+                ? setup.Difficulty.workScoreModifier()
+                : 0),
         random: setup.InteractionResolution.randomVariation(settings.randomRange),
         difficulty: -(Number(settings.difficulty) || 0)
     };
+    if (settings.context === "work") setup.InteractionResolution.limitWorkReputationPenalty(components);
     const total = Object.values(components).reduce((sum, value) => sum + (Number(value) || 0), 0);
     return { total: Math.round(total * 10) / 10, components, settings };
 };
@@ -741,6 +791,9 @@ setup.InteractionResolution.test = function (score, threshold, slope) {
     return result;
 };
 
+/* Rolls above this value are the only disasters a work check can produce. */
+setup.InteractionResolution.WORK_DISASTER_FLOOR = 85;
+
 setup.InteractionResolution.resolve = function (person, options) {
     const scored = setup.InteractionResolution.score(person, options);
     const chance = setup.InteractionResolution.chanceFromScore(
@@ -751,7 +804,12 @@ setup.InteractionResolution.resolve = function (person, options) {
     const roll = setup.InteractionResolution.rollPercent();
     const exceptionalLimit = Math.min(chance, Math.max(3, chance - 32));
     const partialLimit = Math.min(98, chance + 17);
-    const failureLimit = Math.min(99, chance + 34);
+    /* At work a struggling employee mostly fails; disasters (no pay, frequent
+       injuries) stay at most 15 %. Without this floor a low chance turned
+       most shifts into accidents and no newcomer could climb back. */
+    const failureLimit = options && options.context === "work"
+        ? Math.max(Math.min(99, chance + 34), setup.InteractionResolution.WORK_DISASTER_FLOOR)
+        : Math.min(99, chance + 34);
     let outcome;
     if (roll <= exceptionalLimit) outcome = "exceptional";
     else if (roll <= chance) outcome = "success";
@@ -796,7 +854,9 @@ setup.InteractionResolution.resolveGroup = function (people, options) {
     const roll = setup.InteractionResolution.rollPercent();
     const exceptionalLimit = Math.min(chance, Math.max(3, chance - 32));
     const partialLimit = Math.min(98, chance + 17);
-    const failureLimit = Math.min(99, chance + 34);
+    const failureLimit = options && options.context === "work"
+        ? Math.max(Math.min(99, chance + 34), setup.InteractionResolution.WORK_DISASTER_FLOOR)
+        : Math.min(99, chance + 34);
     let outcome;
     if (roll <= exceptionalLimit) outcome = "exceptional";
     else if (roll <= chance) outcome = "success";

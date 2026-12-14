@@ -49,7 +49,7 @@ export function registerLearningCareersTests(h) {
         assert.equal(stock.length, 34);
         assert.equal(stock.length, setup.Learning.LIBRARY_STOCK_SIZE);
         assert.equal(new Set(stock).size, stock.length, "the visible library stock must not contain duplicate volumes");
-        assert.deepEqual(Array.from(setup.Learning.libraryStock()), Array.from(stock), "the draw must remain stable for the whole playthrough");
+        assert.deepEqual(Array.from(setup.Learning.libraryStock()), Array.from(stock), "the draw must remain stable while the day does not change");
         for (const id of stock) assert(setup.Learning.BOOKS[id], `unknown library book ${id}`);
 
         const bySeries = {};
@@ -80,18 +80,18 @@ export function registerLearningCareersTests(h) {
         assert.equal(setup.Learning.buyBook("mycology3"), true);
         const book = setup.Learning.BOOKS.mycology3;
         assert.equal(book.level, 3);
-        assert.equal(book.xpTotal, 30, "the hidden progression value is unchanged internally");
+        assert.equal(book.xpTotal, 60, "the hidden progression value of a level-3 volume (balance v0.3.93)");
         assert.equal(book.totalMinutes, 360);
 
         assert.equal(setup.Learning.readOwnedBook("mycology3", 300), true);
         assert.equal(setup.Learning.bookProgress("mycology3").minutesRead, 300);
-        assert.equal(setup.Learning.bookProgress("mycology3").xpAwarded, 25);
+        assert.equal(setup.Learning.bookProgress("mycology3").xpAwarded, 50);
         assert.deepEqual(Array.from(setup.Learning.bookReadingOptions("mycology3")), [60], "with one hour left, only the 1h action must remain");
         assert.equal(setup.Learning.hasKnowledge("cutBreath"), false, "knowledge unlocks only after finishing the volume");
 
         assert.equal(setup.Learning.readOwnedBook("mycology3", 60), true);
         assert.equal(setup.Learning.bookProgress("mycology3").minutesRead, 360);
-        assert.equal(setup.Learning.bookProgress("mycology3").xpAwarded, 30);
+        assert.equal(setup.Learning.bookProgress("mycology3").xpAwarded, 60);
         assert.equal(setup.Learning.bookProgress("mycology3").complete, true);
         assert.equal(setup.Learning.hasKnowledge("cutBreath"), true);
         assert.equal(setup.Learning.hasKnowledge("crocheuses"), true);
@@ -274,7 +274,7 @@ export function registerLearningCareersTests(h) {
         assert.equal(setup.Learning.trainingFee(), 0);
         barracks.career.grade = 3;
         assert.equal(setup.Learning.trainingFee(), 0);
-        assert.deepEqual(Array.from(setup.EntranceBarracks.GRADES, grade => grade.pay), [5, 9, 14, 20]);
+        assert.deepEqual(Array.from(setup.EntranceBarracks.GRADES, grade => grade.pay), [5, 8, 11, 15]);
         for (let grade = 0; grade < 4; grade++) {
             barracks.career.grade = grade;
             assert(setup.Learning.availableTrainingSkills().includes("composure"));
@@ -494,17 +494,17 @@ export function registerLearningCareersTests(h) {
     });
 
     testAt(29.4, "targeted career balance fixes preserve distinct risk-reward roles", () => {
-        assert.deepEqual(Array.from(setup.Workshops.REPAIR_GRADES, grade => grade.salary), [6, 8, 11, 15, 19], "repair work should pay a modest technical premium without removing its accident risk");
+        assert.deepEqual(Array.from(setup.Workshops.REPAIR_GRADES, grade => grade.salary), [5, 7, 9, 12, 16], "repair work should pay a modest technical premium without removing its accident risk");
         assert.equal(setup.Workshops.REPAIR_GRADES[0].activity.intensity, "light", "salvage sorting should not consume the same sustained effort as full repair-bench work");
         assert(setup.Careers.LEARNING_PROFILES["workshops:repair"].perks[0].grades.includes(0), "repair apprentices must be able to consult workshop manuals before accepting new responsibilities");
         assert(setup.Learning.PERK_BOOKS.workshopManuals.includes("mechanics2"), "workshop manuals must actually help an apprentice prepare Mechanics for repair work");
 
-        assert.deepEqual(Array.from(setup.CommunalRestaurant.STORES_GRADES, grade => grade.salary), [6, 8, 10, 13, 17], "restaurant stores must pay a handling premium instead of being dominated by market labor");
+        assert.deepEqual(Array.from(setup.CommunalRestaurant.STORES_GRADES, grade => grade.salary), [7, 9, 11, 14, 18], "restaurant stores must pay a handling premium instead of being dominated by market labor");
         assert.deepEqual(Array.from(setup.CommunalRestaurant.STORES_GRADES, grade => grade.water || 0), [1, 1, 1, 1, 1], "stores shifts should provide one water flask while the market retains its stronger two-flask hydration perk");
         assert.deepEqual(Array.from(setup.CommunalRestaurant.STORES_GRADES, grade => grade.hazard.baseRisk), [4, 3, 4, 3, 2], "stores accident risk must remain real without recreating the medical-debt spiral");
         assert(setup.Careers.LEARNING_PROFILES["communalRestaurant:stores"].perks[0].grades.includes(0), "stores workers must be able to study preservation records from their entry grade");
 
-        assert.deepEqual(Array.from(setup.InfirmaryDistrict.PHARMACY_GRADES, grade => grade.salary), [5, 7, 9, 12, 16], "pharmacy work should carry a small specialist wage premium over general ward labor");
+        assert.deepEqual(Array.from(setup.InfirmaryDistrict.PHARMACY_GRADES, grade => grade.salary), [6, 7, 9, 12, 15], "pharmacy work should carry a small specialist wage premium over general ward labor");
         assert.deepEqual(Array.from(setup.InfirmaryDistrict.PHARMACY_GRADES[1].skills), ["pharmacology", "observation", "appraisal"], "remedy sorting should build on observation before introducing later pharmacy responsibilities");
         assert(setup.Careers.LEARNING_PROFILES["infirmary:pharmacy"].perks[0].grades.includes(0), "pharmacy entrants must have immediate access to restricted medical texts");
         const pharmacyCareerSource = setup.InfirmaryDistrict.workShift.toString();
@@ -512,7 +512,7 @@ export function registerLearningCareersTests(h) {
     });
 
     testAt(29.5, "kitchen, Ronde Cutter and advanced detective rewards preserve viable distinct careers", () => {
-        assert.deepEqual(Array.from(setup.CommunalRestaurant.KITCHEN_GRADES, grade => grade.salary), [5, 7, 9, 12, 16], "kitchen wages should compensate sustained hot-shift work without overtaking technical high-risk careers");
+        assert.deepEqual(Array.from(setup.CommunalRestaurant.KITCHEN_GRADES, grade => grade.salary), [6, 8, 11, 14, 18], "kitchen wages should compensate sustained hot-shift work without overtaking technical high-risk careers");
         assert.deepEqual(Array.from(setup.CommunalRestaurant.KITCHEN_GRADES, grade => grade.water || 0), [1, 1, 1, 1, 1], "kitchen crews must receive water during hot shifts");
         assert.deepEqual(Array.from(setup.CommunalRestaurant.KITCHEN_GRADES[0].skills), ["endurance", "cooking"], "a Cook-Preserver should be able to use actual cooking experience in the entry kitchen grade");
         assert.equal(setup.CommunalRestaurant.KITCHEN_GRADES[0].hazard.baseRisk, 3, "dish washing remains accident-prone but should not rival knife-heavy higher grades");
@@ -527,9 +527,9 @@ export function registerLearningCareersTests(h) {
         const cutterRequirementsSource = setup.MyceliumWorks.requirementsMet.toString();
         assert(cutterRequirementsSource.includes("professionalRelationMeets"), "All mycelium-works promotions must use professional trust/respect rather than social hostility labels");
 
-        assert.deepEqual({ ...setup.CouncilHouse.ADVANCED_CASE_COMPLETION_PAY }, { 2: 18, 3: 28, 4: 42 }, "advanced detective cases must compensate multi-hour and multi-day investigation work");
+        assert.deepEqual({ ...setup.CouncilHouse.ADVANCED_CASE_COMPLETION_PAY }, { 2: 26, 3: 36, 4: 48 }, "advanced detective cases must compensate multi-hour and multi-day investigation work");
         const inspector = setup.CouncilHouse.inspectorCareer();
-        for (const [grade, pay] of [[2, 18], [3, 28], [4, 42]]) {
+        for (const [grade, pay] of [[2, 26], [3, 36], [4, 48]]) {
             inspector.grade = grade;
             assert.equal(setup.CouncilHouse.advancedCaseCompletionPay(), pay, `detective grade ${grade} must receive its advanced case completion fee`);
         }
@@ -567,6 +567,41 @@ export function registerLearningCareersTests(h) {
             assert.equal(captured.district, district);
             assert(captured.options.inspectSkills.includes("reasoning"), `${district} serial-killer evidence analysis should reward Reasoning`);
         }
+    });
+
+    testAt(29.8, "the Council library swaps one volume every two days and never takes a borrowed one", () => {
+        reset({ day: 1, character: setup.CharacterCreation.newCharacter() });
+        setup.Learning.ensure();
+        const first = Array.from(setup.Learning.libraryStock());
+        State.variables.day = 2;
+        assert.deepEqual(Array.from(setup.Learning.libraryStock()), first, "nothing changes before two days have passed");
+
+        const learning = setup.CharacterCreation.ensureCharacter().learning;
+        learning.books = learning.books || { owned: {}, borrowed: {} };
+        learning.books.borrowed = learning.books.borrowed || {};
+        for (const id of first.slice(1)) learning.books.borrowed[id] = { day: 1 };
+        State.variables.day = 3;
+        const second = Array.from(setup.Learning.libraryStock());
+        assert.equal(second.length, first.length, "the shelves keep the same number of volumes");
+        assert.equal(second.includes(first[0]), false, "the only volume not on loan is the one that leaves");
+        assert.equal(second.filter(id => !first.includes(id)).length, 1, "exactly one new volume arrives");
+        assert.equal(new Set(second).size, second.length, "the arrival is a volume the library lacked");
+        learning.books.borrowed = {};
+
+        State.variables.day = 21;
+        const later = Array.from(setup.Learning.libraryStock());
+        assert.equal(learning.libraryRotation, 10, "a long absence catches up every missed swap");
+        assert.equal(later.length, first.length);
+        assert.deepEqual(Array.from(setup.Learning.libraryStock()), later, "reading the shelves twice on one day changes nothing");
+    });
+
+    testAt(29.9, "standard trades promote with one skill of the post one level short, never two", () => {
+        const ready = (values, level) => setup.Careers.postSkillsReady(Object.keys(values), level, id => values[id]);
+        assert.equal(ready({ a: 3, b: 3, c: 3 }, 3), true);
+        assert.equal(ready({ a: 3, b: 3, c: 2 }, 3), true, "one skill may lag by one level");
+        assert.equal(ready({ a: 3, b: 2, c: 2 }, 3), false, "two lagging skills still block the promotion");
+        assert.equal(ready({ a: 3, b: 3, c: 1 }, 3), false, "a skill two levels short still blocks the promotion");
+        assert.equal(ready({}, 2), true);
     });
 
 }

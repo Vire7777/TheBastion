@@ -37,7 +37,7 @@ export function registerBenchmarkMatrixV3Tests(h){
  });
  test('simulator uses narrative deliveries and career APIs, not free status',()=>{
   const s=read('career-bot-v3.mjs'),m=read('matrix-v3.mjs');
-  for(const word of ['createCareerBotV2','applyCareer','workShift','UnderworldConsequences070.collect',
+  for(const word of ['createCareerBotV2','applyCareer','workShift','UnderworldConsequences.collect',
    'startMission(kind)','NPC.presentAt','NPC.isVisibleToPlayer'])assert(s.includes(word),word);
   assert(m.includes('narrativeBot(setup,State,context'));
   assert(m.includes('deliveredStoryRecords'));

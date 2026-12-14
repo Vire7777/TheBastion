@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createBundle, loadAndValidateManifest } from '../../build/javascript-tools.mjs';
 import { createRuntime, baseVariables } from '../runtime-fixture.mjs';
-import { selectAuditLanguage } from '../qa-language-052.mjs';
+import { selectAuditLanguage } from '../qa-language.mjs';
 const {setup:S, State, context, engineCalls}=createRuntime(createBundle(loadAndValidateManifest()));
 const clone=x=>JSON.parse(JSON.stringify(x));
 function init(opts={}) {

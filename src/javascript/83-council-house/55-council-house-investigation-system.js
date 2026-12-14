@@ -882,6 +882,7 @@ setup.CouncilHouse.askAdvancedQuestion = function (caseId, role, questionId) {
     if (!witness || !question || !setup.CouncilHouse.advancedWitnessAvailable(caseRecord, role) || !setup.CouncilHouse.advancedQuestionAvailable(caseRecord, witness, question)) return null;
     const person = setup.CouncilHouse.casePerson(caseRecord.actors[`${role}Id`]);
     const result = setup.CouncilHouse.resolveInvestigationCheck(person, `${caseRecord.templateId}:${role}:${question.id}`, question.skills, question.difficulty || definition.difficulty);
+    setup.CouncilHouse.payInspectorDay();
     setup.GameTime.advance(30);
     caseRecord.interviews[role] = Array.isArray(caseRecord.interviews[role]) ? caseRecord.interviews[role] : [];
     const success = ["exceptional", "success", "partial"].includes(result.outcome);
@@ -930,6 +931,7 @@ setup.CouncilHouse.inspectAdvancedScene = function (caseId, sceneId, confirmed) 
         : (setup.GameTime.advance(minutes), { completedMinutes: minutes, plannedMinutes: minutes, interrupted: false });
     const ratio = setup.Survival && typeof setup.Survival.activityCompletionRatio === "function" ? setup.Survival.activityCompletionRatio(activity) : 1;
     if (ratio < 0.35) return false;
+    setup.CouncilHouse.payInspectorDay();
     const result = setup.CouncilHouse.resolveInvestigationCheck(null, `${caseRecord.templateId}:scene:${scene.id}`, scene.skills, scene.difficulty || definition.difficulty);
     const success = ["exceptional", "success", "partial"].includes(result.outcome);
     const added = setup.CouncilHouse.addAdvancedEvidence(caseRecord, success ? scene.reveals || [] : scene.failureReveals || []);

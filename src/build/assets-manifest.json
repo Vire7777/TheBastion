@@ -578,6 +578,101 @@
       "required": true
     },
     {
+      "path": "encyclopedia/creatures/black_pocket.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/broutemousse.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/cendrier.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/crocheuse.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/dog.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/glass_flowers.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/grey_weavers.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/ignifere.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/insects.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/iron_eater.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/mange_douce.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/ronde.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/ronde_beetles.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/saw_winged_locusts.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/smoke_hornets.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/soot_viper.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/verrier.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/voilard.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "encyclopedia/creatures/white_death.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
       "path": "erotics/backgrounds/shadow_room_01.webp",
       "required": true
     },

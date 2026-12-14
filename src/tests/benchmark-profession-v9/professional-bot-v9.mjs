@@ -52,7 +52,7 @@ export function createProfessionalBotV9(S,State,career){
     if(careerState.pendingPromotion!=null)log('inspectorPromotion',S.CouncilHouse.acceptInspectorPromotion());
   };
   const art=day=>{
-    const A=S.Art107,lower=S.LowerDistrict;
+    const A=S.ArtCareer,lower=S.LowerDistrict;
     place(10,'BastionLowerDistrict');
     if(!lower.ensure().knownPlaces.artStudio){
       // Discover only through the same 30-minute street exploration as the player.
@@ -149,7 +149,7 @@ export function createProfessionalBotV9(S,State,career){
     stats.expeditionAppointments.push({event:'departed',id:ready.id,now:E.currentAbsoluteMinute(),departure});
     const run=E.ensure().activeRun;
     if(!run?.field364){stats.errors.push('V9 expected the live field engine');throw Error('Missing live expedition checkpoint');}
-    const F=E.Field364,P=S.ExpeditionTest349,r=F.load(run);
+    const F=E.Field364,P=S.ExpeditionLab,r=F.load(run);
     const pilot=playField(S,{strategy:'social',onAction:(name,ok)=>log('field:'+name,ok)});
     const record={entryId:run.entryId,mission:r.missionId,difficulty:r.difficulty,estimatedHours:r.estimatedHours364,actions:pilot.actions,steps:pilot.steps,ended:pilot.ended,reason:pilot.reason};
     stats.fieldMissions.push(record);
@@ -174,7 +174,7 @@ export function createProfessionalBotV9(S,State,career){
     if(S.Economy.tokens()!==before)stats.activities++;
   }
   function summary(){return {...stats,base:base?.summary()||null,artist:career.id==='artiste'?{
-    created:S.Art107.state().created,sales:S.Art107.state().sales,revenue:S.Art107.state().totalRevenue,
+    created:S.ArtCareer.state().created,sales:S.ArtCareer.state().sales,revenue:S.ArtCareer.state().totalRevenue,
     studioKnown:!!S.LowerDistrict.ensure().knownPlaces.artStudio,recipesMade:{...stats.recipesMade}}
       :null,inspector:career.id==='inspecteur'?{
         grade:S.CouncilHouse.inspectorGrade(),shifts:S.CouncilHouse.inspectorCareer().shifts,standing:S.CouncilHouse.inspectorCareer().standing,

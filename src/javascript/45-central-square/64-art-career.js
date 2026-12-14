@@ -123,7 +123,7 @@ setup.ArtCareer = setup.ArtCareer || {};
     A.title = work => !work ? setup.t("art107.missing") : work.kind === "foundRelic"
         ? setup.t("art108.find.title", {item:setup.Inventory.itemName(work.sourceItemId)})
         : setup.t(`${A.COLLAB_RECIPES[work.recipe] ? "art117" : "art107"}.recipe.${work.recipe}`);
-    A.qualityLabel = work => setup.t(`art107.quality.${Math.max(1, Math.min(5, Number(work?.quality) || 1))}`);
+    A.qualityLabel = work => work?.flawed ? setup.t("art393.flawed") : setup.t(`art107.quality.${Math.max(1, Math.min(5, Number(work?.quality) || 1))}`);
     A.name = work => work ? `${A.title(work)} — ${A.qualityLabel(work)}` : setup.t("art107.missing");
     A.level = () => Math.min(4, Math.floor(Math.max(0, Number(A.state().reputation) || 0) / 7));
     // v0.2.118: demand recovers EVERY in-game day over seven days.
@@ -146,12 +146,16 @@ setup.ArtCareer = setup.ArtCareer || {};
         return weights.reduce((sum, weight) => sum + weight, 0);
     };
     A.demandMultiplier = recipeId => Math.max(0.60, 1 - A.demandPressure(recipeId) * 0.10);
+    // v0.3.93: crafted works sell for half as much again, so an artist can
+    // live on art rather than on ash statuettes and odd jobs.
+    A.WORK_VALUE_SCALE = 2;
     A.value = work => {
         if (!work) return 0;
         if (work.kind === "foundRelic") return Math.max(4, Math.round(
             Number(work.paidPrice || 1) * (1.36 + Math.max(1, Number(work.quality) || 1) * 0.09)));
         const recipe = A.recipe(work.recipe);
-        return recipe ? Math.max(3, Math.round((recipe.value + work.quality * 3)
+        return recipe ? Math.max(3, Math.round((recipe.value + work.quality * 3) * A.WORK_VALUE_SCALE
+            * (work.flawed ? A.FLAWED_VALUE_SCALE : 1)
             * (1.08 + Math.min(4, A.level()) * 0.08) * A.demandMultiplier(work.recipe))) : 0;
     };
     // v116: direct cash sales should not systematically lose money against
@@ -163,6 +167,22 @@ setup.ArtCareer = setup.ArtCareer || {};
             Math.max(2, Math.round(A.value(work) * (0.66 - Math.min(4, A.level()) * 0.008))),
             Math.max(2, Math.floor(A.value(work) * 0.7) - 1)
         );
+    // v0.3.93: making a work is a real check, like a shift. Its outcome sets
+    // the piece: an inspired one, the expected one, a lesser one, a botched
+    // one worth half, or nothing at all (materials and fee are lost).
+    A.FLAWED_VALUE_SCALE = 0.5;
+    A.CRAFT_DIFFICULTY_BASE = 9;
+    A.craftCheckOptions = (recipe, joint = false) => ({
+        action: "artCraft", context: "work", includeRelation: false, professionalStanding: 0,
+        difficulty: A.CRAFT_DIFFICULTY_BASE + Number(recipe?.difficulty || 0),
+        baseModifier: (A.hasArtMind() ? 3 : 0) + (joint ? 2 : 0) + Math.min(4, A.level()),
+        skills: ["crafting", "appraisal", "reasoning"],
+        randomRange: 6, threshold: 0, slope: 2, debugLabel: "art393:craft"
+    });
+    A.craftCheck = (recipe, joint = false) => setup.InteractionResolution.resolve(null, A.craftCheckOptions(recipe, joint));
+    A.craftQuality = (base, outcome) => outcome === "exceptional" ? Math.min(5, base + 1)
+        : outcome === "partial" ? Math.max(1, base - 1)
+        : outcome === "failure" ? 1 : base;
     A.atHome = () => Boolean(setup.Housing?.isAtHome?.() && setup.Housing.ensure().assigned);
     // v0.2.116: the communal studio must first be discovered by exploring
     // Lower District streets. Its separate passage is open at all hours and
@@ -243,9 +263,22 @@ setup.ArtCareer = setup.ArtCareer || {};
         const trained = A.skill("crafting") + A.skill("appraisal") + A.skill("reasoning");
         const partner = joint ? setup.NPC.personById(partnerId) : null;
         const partnerBonus = joint && partner?.occupation === "artist" ? 1 : 0;
-        const quality = setup.Utils.clamp(1 + Math.floor((trained + seed) / 5)
+        const baseQuality = setup.Utils.clamp(1 + Math.floor((trained + seed) / 5)
             + (A.hasArtMind() ? 1 : 0) + partnerBonus - (r.difficulty >= 6 ? 1 : 0), 1, 5);
+        const check = A.craftCheck(r, joint);
+        const outcome = check.outcome;
+        s.lastCraft = {outcome, recipe: id, chance: check.chance, workId: null, day: createdDay};
+        if (outcome === "disaster") {
+            // The piece breaks apart: parts and fee are gone, practice remains.
+            s.serial -= 1;
+            s.failedCrafts = (Number(s.failedCrafts) || 0) + 1;
+            if (A.atPublicBench()) setup.ArtStudio?.finishCraftUse?.(consumed);
+            setup.Learning?.grantWork?.(["crafting", "appraisal"], {ratio:0.25});
+            return null;
+        }
+        const quality = A.craftQuality(baseQuality, outcome);
         const work = {id: `w${s.serial}`, recipe: id, quality, madeDay: createdDay,
+            flawed: outcome === "failure",
             status: "home", contract: null, buyerId: null, sellerId: null,
             partnerId, soldDay:0, lastPrice: 0, announced: false};
         s.works.push(work);
@@ -264,6 +297,7 @@ setup.ArtCareer = setup.ArtCareer || {};
             return null;
         }
         s.created += 1;
+        s.lastCraft.workId = work.id;
         // Shared ingredients count as borrowing, even when immediately used in
         // an artwork; the artists do not grant an invisible free stockpile.
         if (A.atPublicBench()) setup.ArtStudio?.finishCraftUse?.(consumed);
@@ -334,11 +368,21 @@ setup.ArtCareer = setup.ArtCareer || {};
         s.resellerId = candidate.id;
         return candidate;
     };
+    // Balance v0.3.93: after one sale the reseller trusts the artist with a
+    // deposit. Before that, a reseller too short of coins to buy a piece
+    // outright still takes it on deposit: it costs them nothing up front,
+    // and a beginner was otherwise left with no way to sell at all.
+    A.consignmentOpen = work => {
+        const s = A.state();
+        if (s.sales >= 1 && s.reputation >= 1) return true;
+        const seller = work ? A.reseller() : null;
+        return Boolean(seller && Number(setup.NPCEconomy.profile(seller).wallet) < A.buyoutPrice(work));
+    };
     A.offer = (id, mode) => {
         const work = A.work(id), seller = A.reseller(), s = A.state();
         if (!seller || !work || work.status !== "home" || !["buyout","consignment"].includes(mode)) return null;
         if (s.works.filter(w => w.contract?.status === "pending").length >= 3) return null;
-        if (mode === "consignment" && (s.sales < 2 || s.reputation < 3)) return null;
+        if (mode === "consignment" && !A.consignmentOpen(work)) return null;
         const upfront = mode === "buyout" ? A.buyoutPrice(work) : 0;
         const sellerCash = setup.NPCEconomy.profile(seller);
         if (mode === "buyout" && (Number(sellerCash.wallet) < upfront || !A.canReceiveSale(work, upfront))) return null;
@@ -516,5 +560,62 @@ setup.ArtCareer = setup.ArtCareer || {};
         const remove = new Set(completed.sort((a,b) => Number(a.madeDay) - Number(b.madeDay))
             .slice(0, completed.length - 35).map(w => w.id));
         s.works = s.works.filter(w => !remove.has(w.id));
+    };
+    /* v0.3.93 ash statuettes: an artist's way to eat before the first real
+     * sale. Hearth ash, water and patient fingers, no tools and no parts.
+     * Two hours each; the reseller pays a few tokens from their own purse and
+     * takes at most three a day. They never count as artworks or sales. */
+    A.ASH_MINUTES = 120;
+    A.ASH_PRICE = 4;
+    A.ASH_DAILY_LIMIT = 3;
+    A.ASH_CARRY_LIMIT = 4;
+    A.ashState = () => {
+        const s = A.state();
+        s.ashStatues = Math.max(0, Math.floor(Number(s.ashStatues) || 0));
+        if (Number(s.ashSoldDay) !== A.day()) { s.ashSoldDay = A.day(); s.ashSoldToday = 0; }
+        return s;
+    };
+    A.canMakeAsh = () => {
+        const s = A.ashState();
+        const artistPath = A.hasArtMind() || setup.Careers?.playerFormerOccupation?.() === "artist" || s.tools;
+        return Boolean(artistPath && A.atWorkshop() && s.ashStatues < A.ASH_CARRY_LIMIT);
+    };
+    A.makeAshStatue = () => {
+        if (!A.canMakeAsh()) return false;
+        const activity = setup.GameTime.advance(A.ASH_MINUTES, {source:"art393:ashStatue"});
+        if (activity?.interrupted || setup.GameTime.terminalState()) return false;
+        A.ashState().ashStatues += 1;
+        setup.Learning?.grantWork?.(["crafting"], {ratio:0.25});
+        return true;
+    };
+    // The reseller pays from their own purse, or passes the statuettes on at
+    // once to the market's passers-by, who pay: the coins are always real.
+    A.ashPayers = () => {
+        const seller = A.reseller();
+        if (!seller) return [];
+        return [seller, ...A.buyers(A.ASH_PRICE, [seller.id])];
+    };
+    A.ashBuyable = () => {
+        const s = A.ashState();
+        if (!s.ashStatues) return 0;
+        const cash = A.ashPayers().reduce((n, p) => n + Math.floor((Number(setup.NPCEconomy.profile(p).wallet) || 0) / A.ASH_PRICE), 0);
+        return Math.max(0, Math.min(s.ashStatues, A.ASH_DAILY_LIMIT - s.ashSoldToday, cash));
+    };
+    A.sellAshStatues = () => {
+        const count = A.ashBuyable();
+        if (!count) return 0;
+        const s = A.ashState();
+        let left = count;
+        for (const payer of A.ashPayers()) {
+            const account = setup.NPCEconomy.profile(payer);
+            while (left > 0 && (Number(account.wallet) || 0) >= A.ASH_PRICE) {
+                account.wallet -= A.ASH_PRICE; setup.Economy.changeTokens(A.ASH_PRICE); left--;
+            }
+            if (!left) break;
+        }
+        const sold = count - left;
+        s.ashStatues -= sold; s.ashSoldToday += sold;
+        setup.GameTime.advance(15, {source:"art393:ashSale"});
+        return sold;
     };
 })();

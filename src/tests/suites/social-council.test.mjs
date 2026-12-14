@@ -224,10 +224,11 @@ export function registerSocialCouncilTests(h) {
             playerRelation: { familiarity: 0, affinity: -100, trust: -100, respect: -100, fear: 0, attraction: 0, romance: 0, resentment: 100 }
         };
 
-        assert.equal(setup.InteractionResolution.relationModifier(positive, "workShift", { context: "work" }), 15);
-        assert.equal(setup.InteractionResolution.relationModifier(negative, "workShift", { context: "work" }), -15);
+        assert.equal(setup.InteractionResolution.relationModifier(positive, "workShift", { context: "work" }), 8);
+        assert.equal(setup.InteractionResolution.relationModifier(negative, "workShift", { context: "work" }), -8);
         assert(setup.InteractionResolution.relationModifier(positive, "talk", { context: "social" }) > 15,
             "Social interactions should retain the full relationship signal");
+        // v0.3.93: the work bound went from 15 to 8 (career viability benchmarks).
         assert.equal(setup.InteractionResolution.professionalStandingModifier({ context: "work", professionalStanding: 100 }), 10);
         assert.equal(setup.InteractionResolution.professionalStandingModifier({ context: "work", professionalStanding: -100 }), -10);
 
@@ -908,7 +909,7 @@ export function registerSocialCouncilTests(h) {
         assert(second.every(item => item.id.startsWith("case-1-")));
         assert(setup.CouncilHouse.ensure().caseBoard.history.length >= first.length, "Previous weekly cases must leave the active board");
     });
-    testAt(122, "case sessions defer pay but grant normal work learning even when the investigation roll fails", () => {
+    testAt(122, "case sessions pay the daily allowance once, defer the case fee and grant normal work learning even when the investigation roll fails", () => {
         reset({ infirmaryAssessmentComplete: true, money: 0 });
         const council = setup.CouncilHouse.ensure();
         council.inspectorCareer.grade = 1;
@@ -933,7 +934,12 @@ export function registerSocialCouncilTests(h) {
             const beforeShifts = council.inspectorCareer.shifts;
             assert.equal(setup.CouncilHouse.resolveCaseChoice(caseRecord.id, option.id), true);
             assert.equal(council.inspectorCareer.shifts, beforeShifts + 1);
-            assert.equal(setup.Economy.tokens(), beforeTokens);
+            // Balance v0.3.93: the first session of the day pays the daily allowance, only once.
+            const allowance = setup.CouncilHouse.caseWorkPay();
+            assert(allowance > 0);
+            assert.equal(setup.Economy.tokens(), beforeTokens + allowance);
+            setup.CouncilHouse.resolveCaseChoice(caseRecord.id, option.id);
+            assert.equal(setup.Economy.tokens(), beforeTokens + allowance, "the allowance is paid once per day");
             assert.deepEqual(learnedSkills.sort(), Object.keys(option.skills).sort(), "Failed casework must still use the same work-learning mechanic as other jobs");
         } finally {
             setup.InteractionResolution.resolve = originalResolve;

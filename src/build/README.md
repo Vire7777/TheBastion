@@ -189,8 +189,8 @@ réaffectation d'une même fonction depuis deux fichiers.
 Un fichier ou un objet `setup.Xxx` porte le nom de ce qu'il fait, jamais le numéro
 de la version qui l'a ajouté (`underworld-ethos.js`, `setup.UnderworldEthos`). Le
 validateur refuse `setup.Xxx123` et les fichiers `…-123.js`. Les anciens noms
-(`setup.SocialFabric021`, `setup.Art107`…) restent disponibles par
-`10-core/99-legacy-namespace-aliases.js` ; le nouveau code ne les utilise pas.
+(`setup.SocialFabric021`, `setup.Art107`…) n’existent plus depuis la v0.3.92 :
+les tests et les benchmarks utilisent les nouveaux noms.
 Les clés de sauvegarde (`barJoinedBusiness082`, `clubInspected075`…) et les clés
 de traduction gardent leur nom : les changer casserait les parties existantes.
 
@@ -198,9 +198,17 @@ Un quartier peut ranger ses modules en sous-dossiers : seul le manifeste fixe
 l'ordre de chargement. Exemple : `81-lower-district/underworld/` (la pègre) et
 `81-lower-district/underworld/copy/` (ses textes en quatre langues).
 
-Les fichiers de `tests/suites` suivent la même règle (`civic-council.test.mjs`).
-Les scripts d'analyse de `tests/` (`qa-language-052.mjs`, benchmarks…) gardent
-leur numéro : les benchmarks sont figés par empreinte SHA-256 et les importent.
+Les fichiers de `tests/suites` et les scripts d'analyse de `tests/` suivent la
+même règle (`civic-council.test.mjs`, `qa-language.mjs`). Les scripts d'audit
+ponctuels d'anciennes versions sont rangés dans `tests/archive/analysis/` et ne
+sont plus lancés. Les dossiers `benchmark-standard-v1` à `v6` sont des
+protocoles figés par empreinte SHA-256 (`PINNED_SHA256.json`) : on n'y change que
+des noms, jamais la méthode, et on recalcule alors les empreintes en le notant
+dans le champ `repinned`.
+
+Les textes français, espagnols et hongrois ne doivent pas rester mêlés au code
+dans le même fichier : ils vont dans un fichier par langue (`…-fr.js`,
+`…-es.js`, `…-hu.js`), que la compilation range dans le pack de la langue.
 
 ## Console de débogage — compilation de développement uniquement (v0.1.217)
 

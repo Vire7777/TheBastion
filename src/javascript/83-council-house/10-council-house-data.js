@@ -41,9 +41,11 @@ setup.CouncilHouse.INSPECTOR_GRADES = {
  * one-hour report is the only compensated work. The fee does not reveal whether
  * a hidden conclusion was objectively correct; reputation handles that later. */
 setup.CouncilHouse.ADVANCED_CASE_COMPLETION_PAY = Object.freeze({
-    2: 18,
-    3: 28,
-    4: 42
+    // Balance v0.3.93: an advanced file takes several days; 18 / 28 / 42 paid
+    // less than routine desk work once the deferred half was counted.
+    2: 26,
+    3: 36,
+    4: 48
 });
 
 setup.CouncilHouse.INSPECTOR_INTERVIEW = [

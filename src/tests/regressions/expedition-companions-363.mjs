@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {createBundle,loadAndValidateManifest} from '../../build/javascript-tools.mjs';
 import {createRuntime,baseVariables} from '../runtime-fixture.mjs';
 const {setup:S,State,context}=createRuntime(createBundle(loadAndValidateManifest()));
-const P=S.ExpeditionTest349,N=P.narrative362,C=P.companions363;
+const P=S.ExpeditionLab,N=P.narrative362,C=P.companions363;
 const clone=x=>JSON.parse(JSON.stringify(x));
 P.render=()=>{}; P.skill=()=>5; P.newSeed=()=>424242;
 const langs=['Français','English','Español','Magyar'];

@@ -1136,8 +1136,11 @@ setup.Inventory = class Inventory {
             if (setup.Drugs?.isDrugItem?.(itemId)) {
                 const lotIndex = setup.Drugs.drugOrdinalForInventoryIndex?.(index) ?? 0;
                 const lot = setup.Drugs.inventoryLot?.(index);
-                const label = setup.t("drugs.inventory.quality", { quality: setup.t(`drugs.quality.${setup.Drugs.normalizeQuality(lot?.quality)}`) });
+                const shown = setup.Drugs.displayedQuality ? setup.Drugs.displayedQuality(lot) : lot?.quality;
+                const label = setup.t("drugs.inventory.quality", { quality: setup.t(`drugs.quality.${setup.Drugs.normalizeQuality(shown)}`) });
                 details.push(label); tileDetails.push(label);
+                const note = setup.Drugs.inventoryLotNote ? setup.Drugs.inventoryLotNote(lot) : null;
+                if (note) { details.push(note); tileDetails.push(note); }
                 actions.push(buttonFor(setup.t("drugs.consume.action"), () => { setup.Drugs.consumeMyceliumWater({ lotIndex }); redraw(); }));
             }
             const slot = Inventory.itemSlot(itemId);

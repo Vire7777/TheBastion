@@ -10,6 +10,8 @@ setup.BookLibrary.books = setup.BookLibraryCatalog || [];
 setup.BookLibrary._cache = new Map();
 setup.BookLibrary._requestGeneration = 0;
 setup.BookLibrary._view = "catalogue";
+setup.BookLibrary._section = "novels";
+setup.BookLibrary._creatureId = null;
 setup.BookLibrary._bookId = null;
 setup.BookLibrary._chapter = 1;
 setup.BookLibrary._overlay = null;
@@ -19,36 +21,52 @@ setup.BookLibrary._openingAtSavedPosition = false;
 
 setup.BookLibrary.copy = {
     en: {
-        menu: "Library", title: "The novels of SOUPIR", intro: "Read the three complete novels that inspired The Bastion, free and offline.",
+        menu: "Encyclopedia", title: "The novels of SOUPIR", intro: "Read the three complete novels that inspired The Bastion, free and offline.",
         note: "English editions. These books may reveal creatures, locations and events you have not yet encountered in the game.",
-        chapters: "Chapters", read: "Read", continue: "Continue reading", close: "Close library", returnBooks: "All books",
+        chapters: "Chapters", read: "Read", continue: "Continue reading", close: "Close encyclopedia", returnBooks: "All books",
         contents: "Contents", previous: "Previous", next: "Next", small: "Smaller type", big: "Larger type",
         progress: "Resume at chapter {chapter}", loading: "Opening chapter…", error: "This chapter could not be loaded. Check the books folder in the game assets.",
-        retry: "Try again", english: "Full novel · English", noProgress: "Start reading", chapter: "Chapter {number}", position: "Reading position saved locally"
+        retry: "Try again", english: "Full novel · English", noProgress: "Start reading", chapter: "Chapter {number}", position: "Reading position saved locally",
+        tabNovels: "Novels", tabBestiary: "Bestiary", bestiaryTitle: "The bestiary of SOUPIR",
+        bestiaryIntro: "What lives beyond the walls, and sometimes within them.",
+        bestiaryNote: "Some entries describe creatures you have not yet met in the game.",
+        habitat: "Habitat:", returnBestiary: "All creatures"
     },
     fr: {
-        menu: "Bibliothèque", title: "Les romans de SOUPIR", intro: "Retrouvez gratuitement et hors connexion les trois romans à l'origine du Bastion.",
+        menu: "Encyclopédie", title: "Les romans de SOUPIR", intro: "Retrouvez gratuitement et hors connexion les trois romans à l'origine du Bastion.",
         note: "Éditions anglaises. Ces livres peuvent révéler des créatures, lieux et événements encore inconnus dans le jeu.",
-        chapters: "Chapitres", read: "Lire", continue: "Reprendre la lecture", close: "Fermer la bibliothèque", returnBooks: "Tous les livres",
+        chapters: "Chapitres", read: "Lire", continue: "Reprendre la lecture", close: "Fermer l'encyclopédie", returnBooks: "Tous les livres",
         contents: "Sommaire", previous: "Précédent", next: "Suivant", small: "Réduire le texte", big: "Agrandir le texte",
         progress: "Reprendre au chapitre {chapter}", loading: "Ouverture du chapitre…", error: "Ce chapitre n'a pas pu être chargé. Vérifiez le dossier des livres dans les ressources du jeu.",
-        retry: "Réessayer", english: "Roman intégral · Anglais", noProgress: "Commencer la lecture", chapter: "Chapitre {number}", position: "Progression mémorisée sur cet appareil"
+        retry: "Réessayer", english: "Roman intégral · Anglais", noProgress: "Commencer la lecture", chapter: "Chapitre {number}", position: "Progression mémorisée sur cet appareil",
+        tabNovels: "Romans", tabBestiary: "Bestiaire", bestiaryTitle: "Le bestiaire de SOUPIR",
+        bestiaryIntro: "Ce qui vit au-delà des murs, et parfois en deçà.",
+        bestiaryNote: "Certaines fiches décrivent des créatures que vous n'avez pas encore croisées dans le jeu.",
+        habitat: "Habitat :", returnBestiary: "Toutes les créatures"
     },
     es: {
-        menu: "Biblioteca", title: "Las novelas de SOUPIR", intro: "Lee gratuitamente y sin conexión las tres novelas que inspiraron The Bastion.",
+        menu: "Enciclopedia", title: "Las novelas de SOUPIR", intro: "Lee gratuitamente y sin conexión las tres novelas que inspiraron The Bastion.",
         note: "Ediciones en inglés. Los libros pueden revelar criaturas, lugares y acontecimientos que aún no conoces en el juego.",
-        chapters: "Capítulos", read: "Leer", continue: "Continuar leyendo", close: "Cerrar biblioteca", returnBooks: "Todos los libros",
+        chapters: "Capítulos", read: "Leer", continue: "Continuar leyendo", close: "Cerrar enciclopedia", returnBooks: "Todos los libros",
         contents: "Índice", previous: "Anterior", next: "Siguiente", small: "Texto más pequeño", big: "Texto más grande",
         progress: "Retomar en el capítulo {chapter}", loading: "Abriendo capítulo…", error: "No se pudo cargar el capítulo. Comprueba los archivos de los libros en los recursos del juego.",
-        retry: "Reintentar", english: "Novela completa · Inglés", noProgress: "Empezar a leer", chapter: "Capítulo {number}", position: "Progreso guardado en este dispositivo"
+        retry: "Reintentar", english: "Novela completa · Inglés", noProgress: "Empezar a leer", chapter: "Capítulo {number}", position: "Progreso guardado en este dispositivo",
+        tabNovels: "Novelas", tabBestiary: "Bestiario", bestiaryTitle: "El bestiario de SOUPIR",
+        bestiaryIntro: "Lo que vive más allá de los muros, y a veces dentro de ellos.",
+        bestiaryNote: "Algunas fichas describen criaturas que aún no has encontrado en el juego.",
+        habitat: "Hábitat:", returnBestiary: "Todas las criaturas"
     },
     hu: {
-        menu: "Könyvtár", title: "A SOUPIR regényei", intro: "Olvasd el ingyen és offline a The Bastion világát ihlető három teljes regényt.",
+        menu: "Enciklopédia", title: "A SOUPIR regényei", intro: "Olvasd el ingyen és offline a The Bastion világát ihlető három teljes regényt.",
         note: "Angol nyelvű kiadások. A könyvek a játékban még ismeretlen lényeket, helyeket és eseményeket fedhetnek fel.",
-        chapters: "Fejezetek", read: "Olvasás", continue: "Olvasás folytatása", close: "Könyvtár bezárása", returnBooks: "Összes könyv",
+        chapters: "Fejezetek", read: "Olvasás", continue: "Olvasás folytatása", close: "Enciklopédia bezárása", returnBooks: "Összes könyv",
         contents: "Tartalomjegyzék", previous: "Előző", next: "Következő", small: "Kisebb betűk", big: "Nagyobb betűk",
         progress: "Folytatás a(z) {chapter}. fejezettől", loading: "Fejezet megnyitása…", error: "A fejezet nem tölthető be. Ellenőrizd a játék könyvfájljait.",
-        retry: "Újrapróbálás", english: "Teljes regény · Angol", noProgress: "Olvasás kezdése", chapter: "{number}. fejezet", position: "Az olvasási helyzetet a készülék menti"
+        retry: "Újrapróbálás", english: "Teljes regény · Angol", noProgress: "Olvasás kezdése", chapter: "{number}. fejezet", position: "Az olvasási helyzetet a készülék menti",
+        tabNovels: "Regények", tabBestiary: "Bestiárium", bestiaryTitle: "A SOUPIR bestiáriuma",
+        bestiaryIntro: "Ami a falakon túl él, és néha azokon belül is.",
+        bestiaryNote: "Egyes bejegyzések olyan lényeket írnak le, amelyekkel még nem találkoztál a játékban.",
+        habitat: "Élőhely:", returnBestiary: "Összes lény"
     }
 };
 setup.BookLibrary.language = function () {
@@ -183,6 +201,7 @@ setup.BookLibrary.open = function () {
     document.body.classList.add("soupir-books-open");
     setup.BookLibrary._overlay = overlay;
     setup.BookLibrary._view = "catalogue";
+    setup.BookLibrary._section = "novels";
     setup.BookLibrary.renderCatalogue();
     close.focus();
 };
@@ -197,6 +216,8 @@ setup.BookLibrary.renderCatalogue = function () {
     const host = setup.BookLibrary.content();
     if (!host) return;
     host.replaceChildren();
+    host.appendChild(setup.BookLibrary.tabs());
+    if (setup.BookLibrary._section === "bestiary") { setup.BookLibrary.renderBestiary(host); return; }
     const heading = setup.BookLibrary.element("h1", "soupir-books-heading", setup.BookLibrary.text("title"));
     host.append(heading, setup.BookLibrary.element("p", "soupir-books-intro", setup.BookLibrary.text("intro")),
         setup.BookLibrary.element("p", "soupir-books-warning", setup.BookLibrary.text("note")));
@@ -219,6 +240,76 @@ setup.BookLibrary.renderCatalogue = function () {
         grid.appendChild(card);
     }
     host.appendChild(grid);
+};
+/* The encyclopedia has two sections: the novels and the bestiary. */
+setup.BookLibrary.tabs = function () {
+    const nav = setup.BookLibrary.element("nav", "soupir-books-tabs");
+    nav.setAttribute("aria-label", setup.BookLibrary.text("menu"));
+    for (const section of ["novels", "bestiary"]) {
+        const label = setup.BookLibrary.text(section === "novels" ? "tabNovels" : "tabBestiary");
+        const tab = setup.BookLibrary.button(label, () => {
+            setup.BookLibrary._section = section;
+            setup.BookLibrary.renderCatalogue();
+        }, "soupir-books-tab");
+        tab.setAttribute("aria-pressed", setup.BookLibrary._section === section ? "true" : "false");
+        nav.appendChild(tab);
+    }
+    return nav;
+};
+setup.BookLibrary.creatures = function () {
+    return setup.EncyclopediaBestiary || [];
+};
+setup.BookLibrary.creatureText = function (id, field) {
+    return typeof setup.t === "function" ? setup.t("encyclopedia.creature." + id + "." + field) : id;
+};
+setup.BookLibrary.creatureImage = function (creature, css) {
+    const image = setup.BookLibrary.element("img", css);
+    image.src = creature.image;
+    image.alt = setup.BookLibrary.creatureText(creature.id, "name");
+    image.loading = "lazy";
+    return image;
+};
+setup.BookLibrary.renderBestiary = function (host) {
+    setup.BookLibrary._view = "catalogue";
+    setup.BookLibrary._creatureId = null;
+    host.append(setup.BookLibrary.element("h1", "soupir-books-heading", setup.BookLibrary.text("bestiaryTitle")),
+        setup.BookLibrary.element("p", "soupir-books-intro", setup.BookLibrary.text("bestiaryIntro")),
+        setup.BookLibrary.element("p", "soupir-books-warning", setup.BookLibrary.text("bestiaryNote")));
+    const grid = setup.BookLibrary.element("div", "soupir-books-bestiary-grid");
+    for (const creature of setup.BookLibrary.creatures()) {
+        const card = setup.BookLibrary.button("", () => setup.BookLibrary.renderCreature(creature.id), "soupir-books-creature-card");
+        card.append(setup.BookLibrary.creatureImage(creature, "soupir-books-creature-thumb"),
+            setup.BookLibrary.element("span", "soupir-books-creature-name", setup.BookLibrary.creatureText(creature.id, "name")));
+        grid.appendChild(card);
+    }
+    host.appendChild(grid);
+};
+setup.BookLibrary.renderCreature = function (id) {
+    const host = setup.BookLibrary.content();
+    const list = setup.BookLibrary.creatures();
+    const index = list.findIndex(creature => creature.id === id);
+    if (!host || index < 0) return;
+    const creature = list[index];
+    setup.BookLibrary._view = "creature";
+    setup.BookLibrary._section = "bestiary";
+    setup.BookLibrary._creatureId = id;
+    host.replaceChildren();
+    const toolbar = setup.BookLibrary.element("div", "soupir-books-reader-toolbar");
+    const back = setup.BookLibrary.button("← " + setup.BookLibrary.text("returnBestiary"), setup.BookLibrary.renderCatalogue, "soupir-books-back");
+    const prev = setup.BookLibrary.button("‹ " + setup.BookLibrary.text("previous"), () => setup.BookLibrary.renderCreature(list[index - 1].id), "soupir-books-subtle");
+    prev.disabled = index === 0;
+    const next = setup.BookLibrary.button(setup.BookLibrary.text("next") + " ›", () => setup.BookLibrary.renderCreature(list[index + 1].id), "soupir-books-subtle");
+    next.disabled = index === list.length - 1;
+    toolbar.append(back, prev, next);
+    const article = setup.BookLibrary.element("article", "soupir-books-creature");
+    const text = setup.BookLibrary.element("div", "soupir-books-creature-text");
+    const habitat = setup.BookLibrary.element("p", "soupir-books-creature-habitat");
+    habitat.append(setup.BookLibrary.element("strong", "", setup.BookLibrary.text("habitat")),
+        document.createTextNode(" " + setup.BookLibrary.creatureText(id, "habitat")));
+    text.append(setup.BookLibrary.element("h1", "soupir-books-heading", setup.BookLibrary.creatureText(id, "name")),
+        setup.BookLibrary.element("p", "soupir-books-creature-description", setup.BookLibrary.creatureText(id, "description")), habitat);
+    article.append(setup.BookLibrary.creatureImage(creature, "soupir-books-creature-image"), text);
+    host.append(toolbar, article);
 };
 setup.BookLibrary.renderContents = function (bookId) {
     setup.BookLibrary.saveScroll();
@@ -385,6 +476,7 @@ setup.BookLibrary.refreshLanguage = function () {
         const current = setup.BookLibrary._cache.get(book.id + ":" + setup.BookLibrary._chapter);
         if (current) setup.BookLibrary.renderReader(book.id, setup.BookLibrary._chapter, current, true);
     } else if (setup.BookLibrary._view === "contents") setup.BookLibrary.renderContents(setup.BookLibrary._bookId);
+    else if (setup.BookLibrary._view === "creature") setup.BookLibrary.renderCreature(setup.BookLibrary._creatureId);
     else if (setup.BookLibrary._view === "catalogue") setup.BookLibrary.renderCatalogue();
     const overlay = setup.BookLibrary._overlay;
     if (overlay) {

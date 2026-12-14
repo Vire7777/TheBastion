@@ -5,7 +5,7 @@ import {PERSONAS,DESTINATIONS} from "./profiles-v1.mjs";
 import {createExplorateurFidele} from "./explorateur-fidele-v1.mjs";
 import fs from "node:fs";
 import { performance } from "node:perf_hooks";
-import { createNarrativePolicyBot } from "../narrative-policy-bot-230.mjs";
+import { createNarrativePolicyBot } from "../narrative-policy-bot.mjs";
 import { fileURLToPath } from "node:url";
 import { loadAndValidateManifest, createBundle } from "../../build/javascript-tools.mjs";
 import { createRuntime, baseVariables } from "../runtime-fixture.mjs";
@@ -295,7 +295,7 @@ function simulate(days, difficulty, profile, runIndex) {
     const storyBot=narrativeBot(setup,State,context,{policy:PERSONAS[socialStyle].conversationPolicy,includeYouth:true,seed:cohortLabel,
         onConversation: details => explorer?.observe(details),
         onLivingLaunch:({storyId,personId})=>{
-          const C=setup.LivingConnections246,L=setup.LivingStories;
+          const C=setup.LivingConnections,L=setup.LivingStories;
           const person=L.person(personId),thread=L.thread(storyId);
           if(!C?.eligibleNext(person,thread))return false;
           const ctx=C.context(),stage=L.prepare(storyId,ctx);
