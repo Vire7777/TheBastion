@@ -870,6 +870,8 @@ SW.ensureEncounterDefinition = function () {
             endedTitle: () => setup.t("lower.sexwork.intimacy.ended"),
             endingText(state) { return setup.t(`lower.sexwork.intimacy.ending.${SW.endingKey(state.ending)}`); },
             closeLabel: () => setup.t("romance.intimacy.close"),
+            visual: () => "assets/erotics/backgrounds/shadow_room_01.webp",
+            visualClass: "interactive-encounter-visual intimacy-encounter-visual",
             modalClass: "romance-intimacy-modal"
         }
     });

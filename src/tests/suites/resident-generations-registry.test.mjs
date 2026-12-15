@@ -10,11 +10,16 @@ export function registerResidentGenerations061Tests(h) {
     return {G:setup.ResidentGenerations,S:setup.SocialFabric,
       E:setup.EventLedger,R:setup.ResidentStories};
   };
-  const people=()=>{
+  const people=(unrelated=false)=>{
     const p=setup.NPCState.population();
     const y=p.find(x=>x.age>=6&&x.age<18);
-    const a=p.find(x=>x.age>=18);
     const second=p.find(x=>x.id!==y.id&&x.age>=6&&x.age<18);
+    // The test parent belongs to neither youth's real household, so only the
+    // link the test draws can carry news to them.
+    const kin=x=>[y,second].some(c=>c&&(c.householdId===x.householdId||c.familyId===x.familyId
+        ||setup.NPC.getLink(x,c.id)||setup.NPC.getLink(c,x.id)));
+    // Only the telepathy test needs a parent with no tie of their own.
+    const a=(unrelated&&p.find(x=>x.age>=18&&!kin(x)))||p.find(x=>x.age>=18);
     assert(y&&a&&second);
     return {y,a,second};
   };
@@ -51,6 +56,8 @@ export function registerResidentGenerations061Tests(h) {
   });
   test('family reactions require a real youth incident and connected relative',()=>{
     const {G,E,S}=reset('origin');const {y,a,second}=people();link(y,a);together(y,a);
+    // Only y and the test parent share a place: no other relative may answer.
+    for(const p of setup.NPCState.population())if(p!==y&&p!==a&&p.state){p.state.currentLocation=p===second?9:12;}
     const origin=youthEvent('origin',y,second);assert(origin);
     assert(G.state().pending.some(x=>x.id===origin.id));
     assert(!E.knows(origin.id,'player'));
@@ -81,7 +88,7 @@ export function registerResidentGenerations061Tests(h) {
     assert(!E.knows(reaction.id,'player'));
   });
   test('a distant resident does not learn a private family incident by telepathy',()=>{
-    const {G,S,E}=reset('contact');const {y,a,second}=people();link(y,a);
+    const {G,S,E}=reset('contact');const {y,a,second}=people(true);link(y,a);
     y.state.currentLocation=4;a.state.currentLocation=10;
     const origin=youthEvent('contact',y,second);assert(origin);
     setup.WorldState.setClock(3,16,0);S.runProducer('residentGenerations061');

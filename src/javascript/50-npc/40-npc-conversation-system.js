@@ -73,7 +73,7 @@ setup.NPC.physicalDescription = function (person, concise) {
         };
 
         if (language === "fr") {
-            variables.article = (person.sex === "female" || person.sex === "nonbinary") ? "Une" : "Un";
+            variables.article = person.sex === "female" ? "Une" : "Un";
         } else if (language === "es") {
             variables.article = (person.sex === "male") ? "Un" : "Una";
         }
@@ -211,7 +211,11 @@ setup.NPC.isOccupationKnown = function (person) {
 
 setup.NPC.professionLabel = function (person) {
     const occupation = setup.NPC.OCCUPATIONS[person.occupation];
-    return occupation ? setup.t(occupation.key) : setup.t("profession.unknown");
+    if (!occupation) return setup.t("profession.unknown");
+    // A job title may have its own form for one sex (e.g. "profession.escort.male").
+    const own = `${occupation.key}.${person.sex}`;
+    const table = setup.translations && setup.translations[setup.getLanguage()];
+    return setup.t(table && Object.prototype.hasOwnProperty.call(table, own) ? own : occupation.key);
 };
 
 setup.NPC.moodLabel = function (person) {
@@ -475,6 +479,7 @@ setup.NPC.buildAppearancePreferences = function (person) {
     if (!person) return null;
 
     const values = {
+        // "intersex" stays listed so residents' existing tastes keep their values.
         sex: ["female", "male", "intersex"],
         ageGroup: ["young", "adult", "older"],
         height: ["short", "average", "tall"],

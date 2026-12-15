@@ -56,6 +56,8 @@ Object.assign(setup.translations.hu, {
     "underworld.coup.mutiny": "A hálózatot a főnök ellen fordítod, gyilkosság nélkül",
     "underworld.coup.ambushWin": "{name} többé nem kel fel. Egy tag lehajol, hogy lezárja a halott szemét, de egy másik elkapja a csuklóját. – Hagyd. Helyet csinálnak neked az asztalnál. Senki sem tapsol. Mostantól te vezeted a hálózatot.",
     "underworld.coup.mutinyWin": "{name} végignéz a fal mellett ülő tagokon. Senki sem áll ki mellette. – A szemembe is mondhattátok volna – veti oda a leváltott főnök. – Próbáltuk – feleli valaki. Élve távozik; te foglalod el a helyét.",
+    "underworld.succession.playerHeir": "A hír a felső negyedből érkezik: {name} meghalt. Senki sem hív össze gyűlést. Estére azok, akik a főnök parancsaira vártak, már a te parancsaidra várnak. Hadnagyként a szék a tiéd lett, amint megüresedett.",
+    "underworld.succession.promoted": "A főnök távozásával mindenki egy fokkal feljebb lép. Mostantól te töltöd be ezt a posztot: {office}.",
     "underworld.coup.failed": "A {name} elleni akciód kudarcba fullad. – Jobban szerettem volna, ha inkább beszélsz velem – mondja a főnök. Nem tudod, hazudik-e. Mögötted kinyílik az ajtó. A hálózatban többé nincs helyed.",
     "underworld.meeting.title": "Titkos találkozó: {name}",
     "underworld.meeting.leaderTitle": "A hálózat hátsó szobája",

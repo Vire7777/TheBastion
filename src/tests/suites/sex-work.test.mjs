@@ -335,6 +335,8 @@ export function registerSexWorkTests(h) {
         const SW = setup.LowerDistrict.SexWork;
         const person = setup.NPC.ensurePopulation().find(p => SW.isAdultPerson(p) && p.alive !== false);
         assert(person);
+        // Start from a neutral first impression: some residents distrust the player on sight.
+        person.playerRelation = { ...person.playerRelation, affinity: 0, trust: 0 };
         const profile = SW.profileFor(person);
         profile.satisfiedMeetings = 3;
         setup.Reputation.individual.change(person, { affinity: 30 });
@@ -389,6 +391,7 @@ export function registerSexWorkTests(h) {
         try { assert.equal(SW.openHouse(), true); } finally { SW.openStatus = originalStatus; }
         assert.equal(setup.Economy.tokens(), 100 - SW.HOUSE_OPENING_COST);
         const worker = setup.NPC.ensurePopulation().find(p => SW.isAdultPerson(p) && p.alive !== false);
+        worker.playerRelation = { ...worker.playerRelation, affinity: 0, trust: 0 };
         career.house.workers.push({ personId: worker.id, joinedDay: 1, restUntil: 0 });
         const original = setup.Utils.randomInt;
         setup.Utils.randomInt = (min, max) => max === 100 ? 100 : min;

@@ -69,7 +69,7 @@ Object.assign(setup.translations.en, {
   "underworld323.work.pending": "Your current assignment must be settled before you can be promoted or appointed.",
   "underworld323.work.junior": "Once the targets are met and no job is pending, ask the boss for promotion during a real audience. It is not automatic.",
   "underworld323.work.senior": "From this rank onward, you also need at least 35 network support and an appointment to a real office at the boss’s residence. The boss may refuse the request.",
-  "underworld323.work.deputy": "Lieutenant is not an automatic step to becoming boss. Leadership changes through succession or a struggle for power.",
+  "underworld323.work.deputy": "If the boss falls, the lieutenant takes the chair, and everyone below moves up one rank.",
   "underworld323.work.leader": "You lead the network; there is no higher rank.",
   "underworld323.work.assignment": "Current assignment",
   "underworld323.work.assignmentNone": "No current assignment.",

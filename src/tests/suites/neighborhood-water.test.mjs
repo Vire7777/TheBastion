@@ -26,7 +26,10 @@ export function registerNeighborhoodWater034Tests(h) {
         const {S,item,people}=start('cross-age');
         assert.equal(setup.NPCState.population().length,180);
         assert(people.length>=2 && people.every(p=>p.alive && p.homeLocation===item.locationId));
-        assert(people.some(p=>p.age>=18) && people.some(p=>p.age<18));
+        // The district chosen houses adults and minors; the two victims are
+        // drawn among them without always targeting a child.
+        const district=S.waterResidents(item.locationId);
+        assert(district.some(p=>p.age>=18) && district.some(p=>p.age<18));
         assert(people.every(p=>p.state.illness?.type==='stomach' && p.state.illness.remainingMinutes>0));
         assert(setup.EventLedger.findRecord(item.id).truth.filterState==='broken');
         assert(!setup.EventLedger.knows(item.id,'player'));

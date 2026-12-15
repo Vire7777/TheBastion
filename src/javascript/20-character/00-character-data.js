@@ -9,8 +9,7 @@ setup.characterData = {
     options: {
         sex: [
             { id: "female", name: "Female" },
-            { id: "male", name: "Male" },
-            { id: "intersex", name: "Intersex variation" }
+            { id: "male", name: "Male" }
         ],
         skinTone: [
             { id: "pale", name: "Pale" },

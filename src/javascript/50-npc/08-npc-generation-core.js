@@ -85,6 +85,24 @@ setup.NPC.personById = function (id) {
     return setup.NPCState.personById(id);
 };
 
+/* Saves made before v0.3.94 may hold a few residents of a third sex. They
+   become a woman or a man: the face first, then the first name, then a
+   stable roll on the id. Nothing else about them changes. */
+setup.NPC.settleBinarySex = function (population) {
+    let changed = 0;
+    (population || []).forEach(person => {
+        if (!person || person.sex === "female" || person.sex === "male") return;
+        const face = setup.NPCPortraits && setup.NPCPortraits.of(person);
+        const name = String(person.firstName || "");
+        person.sex = face && (face.sex === "female" || face.sex === "male") ? face.sex
+            : setup.NPC.FIRST_NAMES.female.includes(name) ? "female"
+            : setup.NPC.FIRST_NAMES.male.includes(name) ? "male"
+            : (setup.RNG.unitFrom(`binary:${person.id}`) < 0.5 ? "female" : "male");
+        changed += 1;
+    });
+    return changed;
+};
+
 setup.NPC.namePoolForSex = function (sex) {
     if (sex === "female") {
         return setup.NPC.FIRST_NAMES.female;
@@ -266,14 +284,24 @@ setup.NPC.behaviourFromPersonality = function (personality) {
 
 setup.NPC.createPerson = function (index, age, occupationId, usedNames, preferredFirstName, preferredLastName) {
     const sexRoll = setup.RNG.next("npc-generation");
-    const sex = sexRoll < 0.485 ? "female" : (sexRoll < 0.97 ? "male" : "nonbinary");
+    // Residents are women or men. The top of the roll, once a third option,
+    // now goes to women so the split stays even and the stream unchanged.
+    let sex = sexRoll < 0.485 || sexRoll >= 0.985 ? "female" : "male";
+    // The resident starts from a face of the portrait bank, which gives the
+    // sex and the age (11-npc-portraits.js). Rolled values remain the
+    // fallback once the bank has no free face left.
+    const portrait = setup.NPCPortraits ? setup.NPCPortraits.forNewResident(index, age, occupationId) : null;
+    if (portrait) {
+        sex = portrait.entry.sex;
+        age = portrait.age;
+    }
     const name = setup.NPC.uniqueName(sex, usedNames, preferredFirstName, preferredLastName);
     const personality = setup.NPC.randomPersonality();
     const occupation = setup.NPC.OCCUPATIONS[occupationId] || setup.NPC.OCCUPATIONS.unemployed;
     const shifts = occupation.shifts || [];
     const shift = shifts.length > 0 ? setup.NPC.pick(shifts) : null;
 
-    return {
+    const person = {
         id: `npc_${String(index + 1).padStart(3, "0")}`,
         firstName: name.firstName,
         lastName: name.lastName,
@@ -337,6 +365,8 @@ setup.NPC.createPerson = function (index, age, occupationId, usedNames, preferre
             grief: 0
         }
     };
+    if (portrait) setup.NPCPortraits.apply(person, portrait.entry);
+    return person;
 };
 
 setup.NPC.getLink = function (person, targetId) {
@@ -642,7 +672,12 @@ setup.NPC.assignHouseholds = function (population) {
             return Math.max(tier, occupation.tier || 1);
         }, 1);
         const upperChance = highestTier >= 4 ? 0.72 : (highestTier >= 3 ? 0.31 : 0.06);
-        const homeLocation = setup.RNG.next("npc-generation") < upperChance ? 13 : 10;
+        let homeLocation = setup.RNG.next("npc-generation") < upperChance ? 13 : 10;
+        // Faces decide the district: an upper-district portrait lives there,
+        // lower-district faces do not. The roll above only serves residents
+        // created once the portrait bank ran out.
+        const faces = members.map(person => setup.NPCPortraits && setup.NPCPortraits.of(person)).filter(Boolean);
+        if (faces.length) homeLocation = faces.some(face => face.group === "upper") ? 13 : 10;
         const householdId = `household_${String(householdCounter).padStart(3, "0")}`;
         members.forEach(person => {
             person.householdId = householdId;

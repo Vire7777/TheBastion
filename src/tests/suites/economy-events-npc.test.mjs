@@ -2041,7 +2041,9 @@ export function registerEconomyEventsNpcTests(h) {
             assert.equal(after.firstName, before.firstName);
             assert.equal(after.lastName, before.lastName);
             assert.equal(after.age, before.age);
-            assert.equal(after.occupation, before.occupation);
+            // The underworld may recruit a willing adult as an escort; that
+            // change is recorded and is not a migration loss.
+            if (!after.state?.underworldWorkTransition073) assert.equal(after.occupation, before.occupation);
             assert.equal(after.partnerId, before.partnerId);
         });
         assert.equal(setup.NPCState.get("npcPopulationVersion", 0), setup.NPC.VERSION);
@@ -2101,8 +2103,25 @@ export function registerEconomyEventsNpcTests(h) {
             // historical social link must remain bit-for-bit unchanged.
             delete original.familyId;
             delete migrated.familyId;
+            // v0.3.94: the face may change (an upper-district adult gets an
+            // upper-district portrait) and the visible appearance follows it.
+            const portrait = setup.NPCPortraits.byId(migrated.portraitId);
+            if (portrait) for (const [field, value] of Object.entries(portrait.appearance))
+                if (value) assert.equal(migrated.appearance[field], value, `resident ${index} ${field} follows the portrait`);
+            for (const person of [original, migrated]) { delete person.portraitId; delete person.appearance; }
+            // An underworld job offer (accepted or declined) is recorded on the
+            // resident; a recorded, voluntary recruitment is the only other change.
+            if (migrated.state?.underworldWorkChoice091 && !original.state?.underworldWorkChoice091)
+                delete migrated.state.underworldWorkChoice091;
+            // A recorded, voluntary underworld recruitment is the only other change allowed.
+            if (migrated.state?.underworldWorkTransition073) {
+                assert.equal(migrated.state.underworldWorkTransition073.voluntary, true);
+                for (const person of [original, migrated]) {
+                    delete person.occupation; delete person.workLocation; delete person.state; delete person.knowledge;
+                }
+            }
             assert.deepEqual(migrated, original,
-                `Population migration changed historical resident ${index} beyond familyId`);
+                `Population migration changed historical resident ${index} beyond familyId and face`);
         }
         assert.equal(
             Number(setup.RNG.ensure().counters["utils-random-int"] || 0),

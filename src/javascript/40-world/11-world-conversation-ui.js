@@ -346,15 +346,26 @@ setup.GameModal.renderConversationContent = function (content, person, conversat
         });
     }
 
+    const portrait = setup.PilotUI.residentPortrait(person, "conversation-person-portrait");
+    let identity = content;
+    if (portrait) {
+        const header = document.createElement("div");
+        header.className = "conversation-person-header";
+        identity = document.createElement("div");
+        identity.className = "conversation-person-identity";
+        header.append(portrait, identity);
+        content.appendChild(header);
+    }
+
     const name = document.createElement("h3");
     name.className = "conversation-person-name";
     name.textContent = setup.NPC.displayName(person);
-    content.appendChild(name);
+    identity.appendChild(name);
     if (setup.NPC.isNameKnown(person)) {
         const description = document.createElement("p");
         description.className = "conversation-person-description";
         description.textContent = setup.NPC.physicalDescription(person, false);
-        content.appendChild(description);
+        identity.appendChild(description);
     }
     if (setup.NPCEconomy && typeof setup.NPCEconomy.financialSign === "function") {
         const financialSign = setup.NPCEconomy.financialSign(person);
@@ -362,7 +373,7 @@ setup.GameModal.renderConversationContent = function (content, person, conversat
             const economicCue = document.createElement("p");
             economicCue.className = "conversation-person-description conversation-economic-sign";
             economicCue.textContent = setup.t(financialSign.key);
-            content.appendChild(economicCue);
+            identity.appendChild(economicCue);
         }
     }
     const opening = document.createElement("p");

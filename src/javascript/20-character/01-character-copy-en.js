@@ -128,7 +128,6 @@ Object.assign(setup.translations.en, {
     "occupation.rondeRunner.description": "You were light on your feet and quick, and people thought you expendable enough to approach Rondes where older workers no longer would.",
     "option.sex.female": "Female",
     "option.sex.male": "Male",
-    "option.sex.intersex": "Intersex variation",
     "option.skinTone.pale": "Pale",
     "option.skinTone.fair": "Fair",
     "option.skinTone.olive": "Olive",

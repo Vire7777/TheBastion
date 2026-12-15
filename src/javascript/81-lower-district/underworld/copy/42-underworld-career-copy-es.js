@@ -56,6 +56,8 @@ Object.assign(setup.translations.es, {
     "underworld.coup.mutiny": "Volver la organización contra el jefe sin matarlo",
     "underworld.coup.ambushWin": "{name} no volverá a levantarse. Un miembro se agacha para cerrarle los ojos; otro lo detiene por la muñeca. «Déjalo.» Te hacen sitio en la mesa. Nadie aplaude. Ahora diriges la red.",
     "underworld.coup.mutinyWin": "{name} mira a los miembros sentados junto a la pared. Nadie sale en su defensa. «Podríais habérmelo dicho a la cara», dice quien acaba de perder el mando. «Lo intentamos», responde alguien. Sale con vida. Tú ocupas su lugar.",
+    "underworld.succession.playerHeir": "La noticia baja de los barrios altos: {name} ha muerto. Nadie convoca una reunión. Esa misma noche, quienes esperaban las órdenes del padrino esperan las tuyas. Como lugarteniente, el sillón era tuyo en cuanto quedó vacío.",
+    "underworld.succession.promoted": "Con el padrino fuera, todos suben un escalón. Ahora ocupas el puesto de {office}.",
     "underworld.coup.failed": "Tu intento contra {name} fracasa. «Habría preferido que vinieras a hablar conmigo», dice el jefe. No sabes si miente. La puerta se abre a tu espalda. Ya no tienes sitio en la red.",
     "underworld.meeting.title": "Audiencia privada con {name}",
     "underworld.meeting.leaderTitle": "La trastienda de la red",
@@ -97,7 +99,7 @@ Object.assign(setup.translations.es, {
 Object.assign(setup.translations.es, {
   "people.mark.dealer092": "Reconoces a este camello por tu antiguo oficio",
   "people.mark.fence092": "Reconoces a esta persona que reduce mercanc\u00eda robada por tu antiguo oficio",
-  "people.mark.escort092": "Reconoces a esta trabajadora sexual por tu antiguo oficio",
+  "people.mark.escort092": "Reconoces a [[w|este trabajador sexual|esta trabajadora sexual]] por tu antiguo oficio",
   "underworld092.escort.ask": "Preguntarle discretamente qu\u00e9 sabe de los bajos fondos",
   "underworld092.escort.unavailable": "Esta persona no puede ayudarte con eso.",
   "underworld092.escort.cautious": "—¿Conoces a alguien de ese ambiente?\n—Conozco gente. Eso no significa que vaya repartiendo sus nombres.\nIntentas explicar mejor lo que preguntas.\n—Ya te he entendido. Pero si alguien acaba en problemas porque quise hacerte un favor, quien tendrá que vivir con eso seré yo. Así que no.",

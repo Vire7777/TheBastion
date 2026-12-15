@@ -64,6 +64,7 @@ import { registerAuditPlatform218Tests } from "./suites/audit-platform.test.mjs"
 import { registerBooksLibrary219Tests } from "./suites/books-library.test.mjs";
 import { registerAuditSaveRecovery220Tests } from "./suites/audit-save-recovery.test.mjs";
 import { registerNpcLifeHistory221Tests } from "./suites/npc-life-history.test.mjs";
+import { registerNpcPortraitTests } from "./suites/npc-portraits.test.mjs";
 import { registerNpcConsequenceChain222Tests } from "./suites/npc-consequence-chain.test.mjs";
 import { registerScapegoat223Tests } from "./suites/scapegoat.test.mjs";
 import { registerScapegoatAftereffects224Tests } from "./suites/scapegoat-aftereffects.test.mjs";
@@ -379,6 +380,7 @@ registerAuditPlatform218Tests(harness);
 registerBooksLibrary219Tests(harness);
 registerAuditSaveRecovery220Tests(harness);
 registerNpcLifeHistory221Tests(harness);
+registerNpcPortraitTests(harness);
 registerNpcConsequenceChain222Tests(harness);
 registerScapegoat223Tests(harness);
 registerScapegoatAftereffects224Tests(harness);

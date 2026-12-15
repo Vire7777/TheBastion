@@ -267,7 +267,7 @@ export function registerHumanVoices044Tests(h) {
     });
     test("Spanish appearances agree with female and person nouns without recolouring hair", () => {
         language("es", () => {
-            for (const sex of ["female", "nonbinary"]) {
+            for (const sex of ["female"]) {
                 const p = person({ sex, age: 35, appearance: { height: "tall", bodyMass: "slim", hairColor: "white", hairLength: "long", distinguishingFeature: "none" } });
                 const before = JSON.stringify(p);
                 const unknown = setup.NPC.physicalDescription(p, true);

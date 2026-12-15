@@ -4,15 +4,16 @@ export function registerBiographicalCrossroads039Tests(h){
     let serial=10800;
     const test=(title,fn)=>testAt(serial++,`v039 biography: ${title}`,fn);
     const day=n=>setup.WorldState.setDay(n);
-    const fresh=(domain='illness',{seed=domain,minor=false,kind='foodBatchSymptoms'}={})=>{
+    const fresh=(domain='illness',{seed=domain,minor=false,kind='foodBatchSymptoms',visible=false}={})=>{
         resetExpeditionWorld({day:2,hour:12,minute:0,locationId:10,bastionMapSeen:true,
             rngState:{version:1,seed:`bio039:${seed}`,counters:{},persistent:{}}});
         const S=setup.SocialFabric,all=setup.NPCState.population();
         const subject=all.find(p=>S.present(p) && Number(p.age)<18===Boolean(minor))
             ||all.find(p=>S.present(p)&&Number(p.age)>=18);
         assert(subject);
+        // visible: the test talks to the ally, who must be in sight right now.
         const ally=all.find(p=>S.present(p) && p.id!==subject.id && Number(p.age)>=18
-            &&p.familyId!==subject.familyId),third=all.find(p=>S.present(p)
+            &&p.familyId!==subject.familyId&&(!visible||setup.NPC.isVisibleToPlayer(p))),third=all.find(p=>S.present(p)
             &&p.id!==subject.id&&p.id!==ally.id&&Number(p.age)>=18);
         assert(ally&&third);
         subject.homeLocation=10;ally.homeLocation=10;third.homeLocation=10;
@@ -192,7 +193,7 @@ export function registerBiographicalCrossroads039Tests(h){
         }finally{c.restore();}
     });
     test('two speakers each have an independent rendered account',()=>{
-        const c=fresh('arrival',{seed:'twoVoices'});try{
+        const c=fresh('arrival',{seed:'twoVoices',visible:true});try{
             const rec=act(c);
             for(const p of [c.subject,c.ally]){
                 const reply=c.S.act(p,`social021:biographyTalk:${rec.id}`);

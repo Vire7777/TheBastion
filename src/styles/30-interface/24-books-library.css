@@ -89,3 +89,25 @@ body.soupir-books-open { overflow: hidden; }
     .soupir-books-reading-page { padding: 1.4rem .95rem 3rem; line-height: 1.65; }
 }
 @media (prefers-reduced-motion: reduce) { .soupir-books-overlay button { transition: none; } }
+
+/* Bestiary entries not met yet: a dark silhouette, no name. */
+.soupir-books-bestiary-count {
+    margin: 0.2rem 0 0.4rem;
+    color: #d8b98a;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+.soupir-books-creature-unknown {
+    cursor: default;
+    opacity: 0.72;
+}
+
+.soupir-books-creature-unknown .soupir-books-creature-thumb {
+    filter: brightness(0) blur(1.5px);
+}
+
+.soupir-books-creature-unknown .soupir-books-creature-name {
+    color: rgba(216, 185, 138, 0.55);
+    letter-spacing: 0.3em;
+}

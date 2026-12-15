@@ -105,8 +105,37 @@ setup.SaveSystem.migrateSave = function (save) {
         for (const moment of save.state.history) migrate(moment.variables);
     }
     save.bastionSchemaRevision = setup.SAVE_FORMAT.schemaRevision;
+    for (const moment of save.state.history) setup.SaveSystem.settlePlayerSex(moment.variables.character);
     return revision !== setup.SAVE_FORMAT.schemaRevision;
 };
+
+/* v0.3.94: the player is a woman or a man. A character created earlier with
+   the intersex option becomes one or the other: the first name decides when
+   it is a woman's or a man's name, otherwise a stable roll on the name. */
+setup.SaveSystem.PLAYER_SEX_BY_NAME = Object.freeze({
+    female: ["Ada", "Alina", "Anja", "Clara", "Dara", "Elena", "Irena", "Jana", "Klara", "Lina", "Mara",
+        "Mila", "Nadia", "Nika", "Petra", "Rina", "Sara", "Tessa", "Vera", "Zora", "Ira", "Noa", "Mika"],
+    male: ["Adrian", "Anton", "Boris", "Darin", "Elias", "Ivan", "Jaro", "Leon", "Luka", "Marek", "Milan",
+        "Niko", "Oren", "Pavel", "Rian", "Samo", "Tomas", "Viktor", "Yuri", "Zoran", "Kai", "Ren", "Eren", "Sol"]
+});
+setup.SaveSystem.settlePlayerSex = function (character) {
+    if (!character || typeof character !== "object" || !character.sex) return false;
+    if (character.sex === "female" || character.sex === "male") return false;
+    const name = String(character.name || "");
+    const lists = setup.SaveSystem.PLAYER_SEX_BY_NAME;
+    let hash = 0;
+    for (const letter of name) hash = (hash * 31 + letter.charCodeAt(0)) >>> 0;
+    character.sex = lists.female.includes(name) ? "female" : lists.male.includes(name) ? "male"
+        : (hash % 2 ? "male" : "female");
+    return true;
+};
+if (typeof $ === "function") {
+    /* A restored browser session skips Config.saves.onLoad on SugarCube 2.30. */
+    $(document).on(":passagestart", () => {
+        const root = setup.StateAccess && setup.StateAccess.root ? setup.StateAccess.root() : null;
+        if (root) setup.SaveSystem.settlePlayerSex(root.character);
+    });
+}
 
 setup.SaveSystem.configure = function () {
     if (typeof Config === "undefined" || !Config.saves) return;

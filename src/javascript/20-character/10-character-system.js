@@ -616,11 +616,7 @@ setup.CharacterCreation = class CharacterCreation {
         character.age = setup.RNG.int(18, 64, "character-randomizer");
 
         const sexRoll = setup.RNG.next("character-randomizer");
-        character.sex = sexRoll < 0.48
-            ? "female"
-            : sexRoll < 0.96
-                ? "male"
-                : "intersex";
+        character.sex = sexRoll < 0.5 ? "female" : "male";
 
         const names = {
             female: [
@@ -632,10 +628,6 @@ setup.CharacterCreation = class CharacterCreation {
                 "Adrian", "Anton", "Boris", "Darin", "Elias", "Ivan", "Jaro", "Leon",
                 "Luka", "Marek", "Milan", "Niko", "Oren", "Pavel", "Rian", "Samo",
                 "Tomas", "Viktor", "Yuri", "Zoran"
-            ],
-            intersex: [
-                "Alex", "Ari", "Dani", "Eren", "Ira", "Jules", "Kai", "Mika",
-                "Neri", "Noa", "Ren", "Sasha", "Sol", "Toni"
             ]
         };
         character.name = CharacterCreation.randomChoice(names[character.sex]) || "Ash";

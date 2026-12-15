@@ -28,6 +28,8 @@ setup.Achievements = setup.Achievements || {};
         {id:"fight5",category:"combat",metric:"fightWins",goal:5},
         {id:"discovery1",category:"discoveries",metric:"discoveries",goal:1},
         {id:"discovery3",category:"discoveries",metric:"discoveries",goal:3},
+        {id:"bestiaryHalf",category:"discoveries",metric:"creatures",goal:10},
+        {id:"bestiaryAll",category:"discoveries",metric:"creatures",goal:19},
         {id:"silentHum",category:"discoveries",metric:"silentHum",goal:1,secret:true},
         {id:"cendriers",category:"discoveries",metric:"cendriers",goal:1,secret:true},
         {id:"serialKiller",category:"discoveries",metric:"serialKiller",goal:1,secret:true},
@@ -88,7 +90,7 @@ setup.Achievements = setup.Achievements || {};
             menu:"Exploits",title:"Exploits",intro:"Une mémoire de toutes vos parties. Les exploits restent acquis après la mort, une nouvelle partie ou la suppression des sauvegardes.",
             local:"Cette collection est conservée sur cet appareil et dans ce navigateur. Elle ne se synchronise pas entre appareils ; effacer les données du site l'efface aussi.",
             unavailable:"Le stockage local est indisponible : la progression peut disparaître en quittant cette page.",
-            all:"Tous",close:"Fermer les exploits",unlocked:"Débloqué",locked:"À découvrir",secret:"Exploit secret",secretDesc:"Découvrez cet exploit en jouant.",
+            all:"Tous",close:"Fermer les exploits",unlocked:"Débloqué",newCreature:"Nouvelle fiche au bestiaire",locked:"À découvrir",secret:"Exploit secret",secretDesc:"Découvrez cet exploit en jouant.",
             count:"{count} / {total} débloqués",progress:"{value} / {goal}",
             categories:{survival:"Survie",life:"Vie au Bastion",journeys:"Exploration et expéditions",combat:"Combat",discoveries:"Découvertes",shadows:"Ombres du Bastion",careers:"Métiers",crises:"Crises du Bastion",deaths:"Fins"},
             defs:{
@@ -100,7 +102,7 @@ setup.Achievements = setup.Achievements || {};
                 expedition1:["Revenu de dehors","Revenir vivant d'une expédition."],expedition5:["Le chemin du retour","Revenir vivant de cinq expéditions."],
                 fight1:["Tenir debout","Remporter un combat dans le cercle clandestin."],fight5:["Poings de cendre","Remporter cinq combats dans le cercle clandestin."],
                 discovery1:["Un écho du dehors","Apprendre une découverte rapportée d'expédition."],discovery3:["Trois fragments","Apprendre trois découvertes distinctes rapportées d'expédition."],
-                silentHum:["Le silence impossible","Être là quand le Bourdon s'arrête."],cendriers:["Une drôle de découverte","Apprendre l'existence d'un spécimen rarement rapporté."],
+                bestiaryHalf:["Carnet de terrain","Découvrir dix créatures du bestiaire."],bestiaryAll:["Tout ce qui vit dans la cendre","Découvrir les dix-neuf créatures du bestiaire, toutes parties confondues."],silentHum:["Le silence impossible","Être là quand le Bourdon s'arrête."],cendriers:["Une drôle de découverte","Apprendre l'existence d'un spécimen rarement rapporté."],
                 upperProperty:["Les clefs du pouvoir","Acheter une propriété dans les hauts quartiers."],
                 myceliumWater:["Une gorgée de trop","Consommer ou vendre une dose d’eau de mycélium."],
                 patientRoot:["La Racine patiente","Devenir membre du cercle secret de la Racine patiente."],
@@ -136,7 +138,7 @@ setup.Achievements = setup.Achievements || {};
             menu:"Achievements",title:"Achievements",intro:"A record of all your playthroughs. Achievements remain unlocked after death, starting over, or deleting game saves.",
             local:"Stored only on this device and in this browser. There is no cross-device sync; clearing site data also clears this collection.",
             unavailable:"Local storage is unavailable: progress may be lost when you close this page.",
-            all:"All",close:"Close achievements",unlocked:"Unlocked",locked:"Not yet",secret:"Secret achievement",secretDesc:"Discover this achievement by playing.",
+            all:"All",close:"Close achievements",unlocked:"Unlocked",newCreature:"New bestiary entry",locked:"Not yet",secret:"Secret achievement",secretDesc:"Discover this achievement by playing.",
             count:"{count} / {total} unlocked",progress:"{value} / {goal}",
             categories:{survival:"Survival",life:"Life in the Bastion",journeys:"Exploration and expeditions",combat:"Combat",discoveries:"Discoveries",shadows:"Bastion Shadows",careers:"Trades",crises:"Bastion crises",deaths:"Endings"},
             defs:{
@@ -148,7 +150,7 @@ setup.Achievements = setup.Achievements || {};
                 expedition1:["Back from outside","Return alive from an expedition."],expedition5:["The road home","Return alive from five expeditions."],
                 fight1:["Still standing","Win a fight in the underground fighting circle."],fight5:["Ashen fists","Win five fights in the underground fighting circle."],
                 discovery1:["An echo from outside","Learn of a discovery brought back by an expedition."],discovery3:["Three fragments","Learn of three distinct expedition discoveries."],
-                silentHum:["The impossible silence","Be there when the Hum stops."],cendriers:["An unusual finding","Learn about an exceptionally rare reported specimen."],
+                bestiaryHalf:["Field notebook","Discover ten creatures of the bestiary."],bestiaryAll:["Everything that lives in the ash","Discover all nineteen creatures of the bestiary, across all your games."],silentHum:["The impossible silence","Be there when the Hum stops."],cendriers:["An unusual finding","Learn about an exceptionally rare reported specimen."],
                 upperProperty:["Keys to Power","Purchase a property in the Upper District."],
                 myceliumWater:["One Sip Too Many","Consume or sell a dose of mycelium water."],
                 patientRoot:["The Patient Root","Join the secret Patient Root cell."],
@@ -184,7 +186,7 @@ setup.Achievements = setup.Achievements || {};
             menu:"Logros",title:"Logros",intro:"Un registro de todas tus partidas. Los logros permanecen desbloqueados después de morir, comenzar otra partida o borrar las partidas guardadas.",
             local:"Guardado solo en este dispositivo y navegador. No se sincroniza; al borrar los datos del sitio se pierde la colección.",
             unavailable:"El almacenamiento local no está disponible: el progreso puede perderse al cerrar la página.",
-            all:"Todos",close:"Cerrar logros",unlocked:"Desbloqueado",locked:"Pendiente",secret:"Logro secreto",secretDesc:"Descubre este logro jugando.",
+            all:"Todos",close:"Cerrar logros",unlocked:"Desbloqueado",newCreature:"Nueva ficha en el bestiario",locked:"Pendiente",secret:"Logro secreto",secretDesc:"Descubre este logro jugando.",
             count:"{count} / {total} desbloqueados",progress:"{value} / {goal}",
             categories:{survival:"Supervivencia",life:"Vida en el Bastión",journeys:"Exploración y expediciones",combat:"Combate",discoveries:"Descubrimientos",shadows:"Sombras del Bastión",careers:"Oficios",crises:"Crisis del Bastión",deaths:"Finales"},
             defs:{
@@ -196,7 +198,7 @@ setup.Achievements = setup.Achievements || {};
                 expedition1:["De vuelta del exterior","Regresa con vida de una expedición."],expedition5:["El camino de vuelta","Regresa con vida de cinco expediciones."],
                 fight1:["En pie","Gana un combate en el círculo clandestino."],fight5:["Puños de ceniza","Gana cinco combates en el círculo clandestino."],
                 discovery1:["Un eco del exterior","Conoce un descubrimiento traído por una expedición."],discovery3:["Tres fragmentos","Conoce tres descubrimientos de expediciones."],
-                silentHum:["El silencio imposible","Presencia cómo se detiene el Zumbido."],cendriers:["Un hallazgo extraño","Conoce un espécimen extraordinariamente raro."],
+                bestiaryHalf:["Cuaderno de campo","Descubrir diez criaturas del bestiario."],bestiaryAll:["Todo lo que vive en la ceniza","Descubrir las diecinueve criaturas del bestiario, sumando todas tus partidas."],silentHum:["El silencio imposible","Presencia cómo se detiene el Zumbido."],cendriers:["Un hallazgo extraño","Conoce un espécimen extraordinariamente raro."],
                 upperProperty:["Las llaves del poder","Compra una propiedad en el barrio alto."],
                 myceliumWater:["Un trago de más","Consume o vende una dosis de agua de micelio."],
                 patientRoot:["La Raíz Paciente","Únete a la célula secreta de la Raíz Paciente."],
@@ -232,7 +234,7 @@ setup.Achievements = setup.Achievements || {};
             menu:"Teljesítmények",title:"Teljesítmények",intro:"Minden játékod közös eredménynaplója. A teljesítmények halál, új játék vagy mentéstörlés után is megmaradnak.",
             local:"Csak ezen az eszközön és böngészőben tárolódik. Nincs eszközök közötti szinkron; a webhelyadatok törlésével ez is elvész.",
             unavailable:"A helyi tároló nem elérhető: a haladás elveszhet az oldal bezárásakor.",
-            all:"Összes",close:"Teljesítmények bezárása",unlocked:"Feloldva",locked:"Még nem",secret:"Titkos teljesítmény",secretDesc:"Játékkal fedezheted fel.",
+            all:"Összes",close:"Teljesítmények bezárása",unlocked:"Feloldva",newCreature:"Új bejegyzés a bestiáriumban",locked:"Még nem",secret:"Titkos teljesítmény",secretDesc:"Játékkal fedezheted fel.",
             count:"{count} / {total} feloldva",progress:"{value} / {goal}",
             categories:{survival:"Túlélés",life:"Élet a bástyában",journeys:"Felfedezés és expedíciók",combat:"Harc",discoveries:"Felfedezések",shadows:"Az erőd árnyai",careers:"Mesterségek",crises:"Az erőd válságai",deaths:"Végek"},
             defs:{
@@ -244,7 +246,7 @@ setup.Achievements = setup.Achievements || {};
                 expedition1:["Vissza a külvilágból","Térj vissza élve egy expedícióról."],expedition5:["Hazafelé vezető út","Térj vissza élve öt expedícióról."],
                 fight1:["Talpon maradni","Győzz egy földalatti küzdelemben."],fight5:["Hamvas öklök","Nyerd meg öt földalatti küzdelmed."],
                 discovery1:["Visszhang kintről","Hallj egy expedíciós felfedezésről."],discovery3:["Három töredék","Hallj három különböző expedíciós felfedezésről."],
-                silentHum:["Lehetetlen csend","Légy ott, amikor elhallgat a Zúgás."],cendriers:["Szokatlan lelet","Értesülj egy kivételesen ritka példányról."],
+                bestiaryHalf:["Terepnapló","Fedezz fel tíz lényt a bestiáriumból."],bestiaryAll:["Minden, ami a hamuban él","Fedezd fel a bestiárium mind a tizenkilenc lényét, az összes játékodat összeadva."],silentHum:["Lehetetlen csend","Légy ott, amikor elhallgat a Zúgás."],cendriers:["Szokatlan lelet","Értesülj egy kivételesen ritka példányról."],
                 upperProperty:["A hatalom kulcsai","Vásárolj ingatlant a felső negyedben."],
                 myceliumWater:["Egy korttyal túl sok","Fogyassz el vagy adj el egy adag micéliumvizet."],
                 patientRoot:["A Türelmes Gyökér","Csatlakozz a Türelmes Gyökér titkos sejtjéhez."],
@@ -314,6 +316,7 @@ setup.Achievements = setup.Achievements || {};
         if(key==="bestSabotages")return state.bestSabotages;
         if(key==="visited")return state.visited.length;
         if(key==="summits")return Object.keys(state.flags).filter(name=>name.startsWith("summit:")&&state.flags[name]).length;
+        if(key==="creatures")return A.knownCreatures(state).length;
         if(key==="crisisKinds")return Object.keys(state.flags).filter(name=>name.startsWith("crisis:")&&state.flags[name]).length;
         if(Object.prototype.hasOwnProperty.call(state.counts,key))return state.counts[key];
         return state.flags[key]?1:0;
@@ -329,11 +332,38 @@ setup.Achievements = setup.Achievements || {};
         }
         return newly;
     };
-    A.changed = function (state) {
+    A.changed = function (state, creatures = []) {
         const unlocked=A.updateUnlocks(state);
         A.persist(state);
         if(A._overlay)A.render();
         if(unlocked.length)A.showToast(unlocked[0],unlocked.length);
+        else if(creatures.length)A.showCreatureToast(creatures);
+    };
+    /* The bestiary of the encyclopedia is discovered by meeting the creatures
+     * (expeditions, crises, the works). Like the achievements, what has been
+     * met stays known across all games. */
+    A.creatureIds = () => (Array.isArray(setup.EncyclopediaBestiary) ? setup.EncyclopediaBestiary : []).map(c => c.id);
+    A.knownCreatures = (state = A.read()) => A.creatureIds().filter(id => state.flags["creature:" + id]);
+    A.creatureKnown = id => Boolean(A.read().flags["creature:" + id]);
+    A.markCreature = function (state, id) {
+        if (!A.creatureIds().includes(id) || state.flags["creature:" + id]) return false;
+        state.flags["creature:" + id] = true;
+        return true;
+    };
+    A.noteCreature = function (...ids) {
+        const state = A.read();
+        const fresh = ids.filter(id => A.markCreature(state, id));
+        if (fresh.length) A.changed(state, fresh);
+        return fresh;
+    };
+    A.showCreatureToast = function (ids) {
+        if(typeof document==="undefined"||!document.body||typeof document.body.appendChild!=="function"
+            ||typeof document.querySelector!=="function"||!setup.WorldState?.hasSeenMap?.())return;
+        const previous=document.querySelector(".soupir-achievements-toast");if(previous)previous.remove();
+        const name=setup.t("encyclopedia.creature."+ids[0]+".name");
+        const toast=A.element("div","soupir-achievements-toast","◇ "+A.t("newCreature")+" — "+name+(ids.length>1?" +"+(ids.length-1):""));
+        toast.setAttribute("role","status");document.body.appendChild(toast);
+        if(typeof setTimeout==="function")setTimeout(()=>toast.remove(),4200);
     };
     // The persistent campaign RNG seed is a stable *identity*, never consumed
     // by this module. Replaying an older save cannot multiply event counts.
@@ -407,8 +437,16 @@ setup.Achievements = setup.Achievements || {};
         if(posts&&posts.pit===self)flag("pitManager");
         if(setup.WorldState.section("lowerDistrict",null)?.sexWork?.career?.house?.open===true)flag("brothel");
         if(Number(setup.WorldState.section("clandestineState",null)?.playerSales)>=10)flag("dealer");
+        const creatures=[];
+        const meet=id=>{if(A.markCreature(state,id)){creatures.push(id);changed=true;}};
+        // The works show their own creatures: the White Death in the presses
+        // with the Rondes it feeds, the bred insects at the insect works.
+        if(location===6){meet("white_death");meet("ronde");}
+        if(location===5)meet("insects");
         const crises=setup.WorldState.section("cityCrisesState",null);
         if(crises){
+            const CREATURE_OF_CRISIS={ironEater:"iron_eater",locusts:"saw_winged_locusts",rondes:"ronde",hornets:"smoke_hornets",vipers:"soot_viper",weavers:"grey_weavers"};
+            if(crises.active&&crises.active.phase==="active"&&CREATURE_OF_CRISIS[crises.active.kind])meet(CREATURE_OF_CRISIS[crises.active.kind]);
             if(crises.active&&crises.active.phase==="active"&&crises.active.kind)flag("crisis:"+crises.active.kind);
             for(const past of Array.isArray(crises.history)?crises.history:[])if(past&&past.kind)flag("crisis:"+past.kind);
         }
@@ -444,7 +482,7 @@ setup.Achievements = setup.Achievements || {};
         const threads=setup.WorldState.section("contextEventState")?.threads;
         const killer=threads?.serial_killer;
         if(killer?.identified===true&&killer.killerNpcId&&!state.flags.serialKiller){state.flags.serialKiller=true;changed=true;}
-        if(changed)A.changed(state);
+        if(changed)A.changed(state,creatures);
     };
     A.language = function () {const key=typeof setup.getLanguage==="function"?setup.getLanguage():"en";return A.COPY[key]?key:"en";};
     A.t = function (key,variables={}) {

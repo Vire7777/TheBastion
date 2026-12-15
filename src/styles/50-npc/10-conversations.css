@@ -10,6 +10,27 @@
     width: min(720px, 100%);
 }
 
+.conversation-person-header {
+    display: flex;
+    align-items: center;
+    gap: clamp(.65rem, 3vw, 1rem);
+}
+
+.conversation-person-portrait {
+    width: clamp(4.5rem, 24vw, 7.5rem);
+    aspect-ratio: 1;
+    flex: 0 0 auto;
+    box-sizing: border-box;
+    object-fit: cover;
+    border: 1px solid #62503e;
+    border-radius: 3px;
+    background: #121313;
+}
+
+.conversation-person-identity {
+    min-width: 0;
+}
+
 .conversation-person-name {
     margin: 0;
     color: #e9c09c;

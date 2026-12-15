@@ -31,7 +31,7 @@ export function registerEncyclopediaAchievementsTests(h) {
         assert.equal(setup.translations.en["encyclopedia.creature.verrier.name"], "Verriers", "novel names stay French");
     });
 
-    test("the encyclopedia opens on the novels and switches to the bestiary and a creature page", () => {
+    test("the encyclopedia opens on the novels and switches to the bestiary and a creature page", () => isolated(({ A }) => {
         const L = setup.BookLibrary;
         const host = context.document.createElement("div");
         const content = L.content;
@@ -51,13 +51,58 @@ export function registerEncyclopediaAchievementsTests(h) {
             assert.equal(all(host, "soupir-books-card").length, 3, "the novels first");
             L._section = "bestiary";
             L.renderCatalogue();
-            assert.equal(all(host, "soupir-books-creature-card").length, 19);
+            assert.equal(all(host, "soupir-books-creature-card").length, 19, "every creature has a card");
+            assert.equal(all(host, "soupir-books-creature-unknown").length, 19, "none met yet: all silhouettes");
+            assert.ok(!text(host).includes(setup.t("encyclopedia.creature.iron_eater.name")), "an unmet name stays hidden");
+            L.renderCreature("iron_eater");
+            assert.notEqual(L._view, "creature", "an unmet page cannot be opened");
+            assert.deepEqual([...A.noteCreature("iron_eater")], ["iron_eater"]);
+            L.renderCatalogue();
+            assert.equal(all(host, "soupir-books-creature-unknown").length, 18);
+            assert.ok(text(host).includes("1"), "the counter shows one discovery");
             L.renderCreature("iron_eater");
             assert.equal(L._view, "creature");
             assert.ok(text(host).includes(setup.t("encyclopedia.creature.iron_eater.description")));
             assert.ok(text(host).includes(setup.t("encyclopedia.creature.iron_eater.habitat")));
         } finally { L.content = content; L._section = "novels"; L._view = "catalogue"; }
-    });
+    }));
+
+    test("creatures are discovered by meeting them, once, and the bestiary achievements follow", () => isolated(({ A }) => {
+        assert.deepEqual([...A.noteCreature("iron_eater")], ["iron_eater"]);
+        assert.deepEqual([...A.noteCreature("iron_eater")], [], "only once");
+        assert.deepEqual([...A.noteCreature("clearing")], [], "a terrain is not a creature");
+        // An insect clash on a live expedition: Ronde beetles against the White Death.
+        setup.ExpeditionLab.world351.noteCreatures("insect_clash");
+        assert.ok(A.creatureKnown("ronde_beetles") && A.creatureKnown("white_death"));
+        // A crisis in full swing shows its creature.
+        setup.CityCrises.state().active = { kind: "vipers", phase: "active" };
+        A.observeWorld();
+        assert.ok(A.creatureKnown("soot_viper"));
+        // The works: the insect works show the bred insects.
+        setup.WorldState.setLocationId(5);
+        A.observeWorld();
+        assert.ok(A.creatureKnown("insects"));
+        assert.equal(A.metric(A.read(), "creatures"), 5);
+        assert.ok(!A.read().unlocked.bestiaryHalf);
+        A.noteCreature("crocheuse", "verrier", "voilard", "cendrier", "ignifere");
+        assert.ok(A.read().unlocked.bestiaryHalf, "ten creatures");
+        assert.ok(!A.read().unlocked.bestiaryAll);
+        A.noteCreature(...setup.EncyclopediaBestiary.map(c => c.id));
+        assert.ok(A.read().unlocked.bestiaryAll, "all nineteen");
+    }));
+
+    test("the dead-dog claim in the investigation opens the dog's page", () => isolated(({ A }) => {
+        const record = { evidence: [] };
+        const C = setup.CouncilHouse;
+        const normalize = C.normalizeAdvancedCaseRecord, definition = C.advancedDefinition;
+        C.normalizeAdvancedCaseRecord = () => {}; C.advancedDefinition = () => null;
+        try {
+            C.addAdvancedEvidence(record, ["guardSawSack"]);
+            assert.ok(!A.creatureKnown("dog"));
+            C.addAdvancedEvidence(record, ["deadDogClaim"]);
+            assert.ok(A.creatureKnown("dog"));
+        } finally { C.normalizeAdvancedCaseRecord = normalize; C.advancedDefinition = definition; }
+    }));
 
     test("every new achievement has a title and a description in four languages", () => {
         const A = setup.Achievements;

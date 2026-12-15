@@ -76,6 +76,25 @@ export function registerNpcLifeHistory221Tests(h) {
         assert.equal(setup.NPCLife.knownFacts(survivor).length, 0);
         assert.equal(setup.NPC.naturalMood(survivor), "grieving");
     });
+    test("any death leaves real grief: widowhood, shaken stability and a remembered loss", () => {
+        const survivor = person("widow"), deceased = person("husband"), child = { ...person("orphan"), age: 9, isMinor: true };
+        survivor.socialLinks.push({ targetId: deceased.id, roles: ["spouse"], affinity: 80 });
+        child.socialLinks = [{ targetId: deceased.id, roles: ["child"], affinity: 90 }];
+        survivor.partnerId = deceased.id; survivor.relationshipStatus = "married";
+        survivor.mental = { stability: 60, resilience: 45 };
+        reset({ npcPopulation: [survivor, deceased, child] });
+        assert.equal(setup.NPCState.markDead("husband", "cold"), true);
+        assert.equal(survivor.relationshipStatus, "widowed");
+        assert.equal(survivor.partnerId, null);
+        assert(survivor.deceasedPartnerName);
+        assert(survivor.state.grief > 0, "the widow grieves");
+        assert(survivor.mental.stability < 60, "stability is shaken");
+        assert.equal(survivor.state.deathLosses[0].cause, "cold");
+        assert(!survivor.state.burnerLosses, "a death is not an abduction");
+        assert(child.state.grief > survivor.state.grief, "an orphaned child grieves harder");
+        assert.equal(setup.NPCState.markDead("husband", "cold"), false, "only once");
+        assert.equal(survivor.state.deathLosses.length, 1);
+    });
     test("a biography is capped at 16 and cannot grow linearly over years", () => {
         reset({ npcPopulation: [person("a")] });
         for (let i = 0; i < 30; i++) setup.EventLedger.emit({ id: `fact:${i}`, actorIds: ["a"],

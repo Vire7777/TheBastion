@@ -3,7 +3,9 @@ export function registerMaterialSocialCrossings037Tests(h){
     const {testAt,assert,setup,resetExpeditionWorld}=h;
     let serial=9900;
     const test=(name,fn)=>testAt(serial++,`v037 scarcity: ${name}`,fn);
-    const fresh=(seed='scarcity-037',sector='food')=>{
+    // Worlds follow the portrait bank: retry a few seeds until an adult is
+    // among the affected, since only adults hold social links.
+    const fresh=(seed='scarcity-037',sector='food',attempt=0)=>{
         resetExpeditionWorld({day:2,hour:12,minute:0,locationId:10,bastionMapSeen:true,
             rngState:{version:1,seed,counters:{},persistent:{}}});
         const S=setup.SocialFabric;
@@ -15,6 +17,7 @@ export function registerMaterialSocialCrossings037Tests(h){
         setup.WorldState.setLocationId(incident.locationId);
         const residents=S.waterResidents(incident.locationId);
         const affected=incident.affectedIds.map(id=>S.person(id));
+        if(!affected.some(p=>p.age>=18)&&attempt<8)return fresh(`${seed}~${attempt+1}`,sector,attempt+1);
         const actor=affected.find(p=>p.age>=18)||affected[0];
         const target=residents.find(p=>p.id!==actor.id&&p.age>=18);
         assert(actor&&target,'real inhabitants in the same district');

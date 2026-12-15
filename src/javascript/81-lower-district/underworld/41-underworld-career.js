@@ -65,16 +65,45 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
             && !(setup.NPC.isStandaloneResident && setup.NPC.isStandaloneResident(p)));
         const order = p => Math.abs(setup.Utils.stringHash(`underworld069:boss:${p.id}`));
         const sort = list => list.sort((a,b) => order(a)-order(b) || String(a.id).localeCompare(String(b.id)));
-        return sort(pop.filter(p => U.CRIMINAL.includes(p.occupation) && Number(p.homeLocation) === 10))[0]
+        // The parrain wears an upper-district face: his portrait decides his
+        // sex, age and looks. A smuggler, fence or dealer with such a face is
+        // preferred; otherwise an upper-district resident whose job the town
+        // can spare takes up the trade (see U.boss).
+        const upper = pop.filter(U.upperFace);
+        return sort(upper.filter(p => U.CRIMINAL.includes(p.occupation)))[0]
+            || sort(upper.filter(U.spareJob))[0]
+            || sort(pop.filter(p => U.CRIMINAL.includes(p.occupation) && Number(p.homeLocation) === 10))[0]
             || sort(pop.filter(p => U.CRIMINAL.includes(p.occupation)))[0]
             || sort(pop)[0] || null;
+    };
+    U.upperFace = function (person) {
+        return Boolean(setup.NPCPortraits && setup.NPCPortraits.of(person)?.group === "upper");
+    };
+    // A job the town keeps above its minimum staffing, held by no one with a
+    // special role: its holder can turn to the underworld without a gap.
+    U.spareJob = function (person) {
+        // No council check here: the Council already keeps the future parrain
+        // off its seats (councilBossId), and the choice must stay stable.
+        if (!person || person.specialRole || U.CRIMINAL.includes(person.occupation)) return false;
+        const minimum = Number((setup.NPC.MINIMUM_OCCUPATIONS || {})[person.occupation] || 0);
+        if (!minimum) return true;
+        const holders = setup.NPC.ensurePopulation().filter(p => p.alive !== false && p.occupation === person.occupation).length;
+        return holders > minimum;
+    };
+    // An upper-district resident chosen as parrain takes up a criminal trade.
+    U.takeUpTrade = function (boss) {
+        if (!boss || U.CRIMINAL.includes(boss.occupation)) return false;
+        boss.state = boss.state || {};
+        boss.state.bossFormerOccupation094 = boss.occupation;
+        boss.occupation = U.CRIMINAL[0];
+        return true;
     };
     U.boss = function () {
         const s = U.ensure();
         if (s.status === "leader") return null;
         const boss = U.peekBoss();
         if (!boss) return null;
-        if (!s.bossId) s.bossId = boss.id;
+        if (!s.bossId) { s.bossId = boss.id; U.takeUpTrade(boss); }
         const racket = setup.HousingRacket && setup.HousingRacket.ensure
             ? setup.HousingRacket.ensure() : null;
         // Same real actor across the street racket and the underworld career;
@@ -90,6 +119,13 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
         const old = U.person(s.bossId);
         if (U.adult(old)) return false;
         const previous = s.bossId;
+        // The lieutenant takes the chair and everyone below moves up one rank.
+        const L = setup.UnderworldSuccession;
+        if (L && L.ensure && L.heirFor) {
+            const heir = L.heirFor(previous);
+            if (heir === L.PLAYER) return U.inheritAsPlayer(previous);
+            if (heir) return U.installHeir(previous, U.person(heir));
+        }
         const network = setup.PlayerState.section("underworldEthos071") || {};
         const racket = setup.PlayerState.section("housingRacketCase064") || {};
         const excluded = new Set([String(previous), ...(racket.crewIds || []).map(String)]);
@@ -101,7 +137,7 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
         const candidates = members.filter(p => !excluded.has(String(p.id)))
             .concat(all.filter(p => U.CRIMINAL.includes(p.occupation)));
         const distinct = [...new Map(candidates.map(p => [p.id,p])).values()];
-        distinct.sort((a,b) => Math.abs(setup.Utils.stringHash(`bossSuccession089:${previous}:${a.id}`))
+        distinct.sort((a,b) => Number(U.upperFace(b)) - Number(U.upperFace(a)) || Math.abs(setup.Utils.stringHash(`bossSuccession089:${previous}:${a.id}`))
             - Math.abs(setup.Utils.stringHash(`bossSuccession089:${previous}:${b.id}`))
             || String(a.id).localeCompare(String(b.id)));
         const next = distinct[0] || all[0];
@@ -122,6 +158,40 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
             actorIds:[previous,next.id],witnessIds:members.map(p => p.id),knownTo:[],
             truth:{formerBoss:previous,newBoss:next.id},locationId:10
         });
+        return true;
+    };
+    // A lieutenant inherits: his seat is filled from below, rank by rank.
+    U.installHeir = function (previous, next) {
+        const s = U.ensure(), L = setup.UnderworldSuccession;
+        if (!U.adult(next)) return false;
+        const seat = L.occupiedBy(next.id);
+        s.bossId = next.id; s.bossKnown = false; s.metBoss = false; s.source = null; s.invitedDay = 0;
+        U.takeUpTrade(next);
+        U.syncIntroductionTask();
+        const racket = setup.PlayerState.section("housingRacketCase064");
+        if (racket) { racket.bossId = next.id; racket.bossKnown = false; }
+        if (seat) L.promoteFrom(seat, next.id);
+        if (setup.EventLedger) setup.EventLedger.emit({
+            id:`underworld089:bossSuccession:${previous}:${next.id}`,
+            source:"underworldCareer069",family:"underworldCareer",type:"bossSuccession",
+            actorIds:[previous,next.id],witnessIds:L.crew().map(p => p.id),knownTo:[],
+            truth:{formerBoss:previous,newBoss:next.id,byRank:true},locationId:10
+        });
+        return true;
+    };
+    // The player is the lieutenant: the chair is theirs, without a fight.
+    U.inheritAsPlayer = function (previous) {
+        const s = U.ensure(), L = setup.UnderworldSuccession;
+        const seat = L.playerPost();
+        s.takeover = { day: U.day(), method: "succession", oldBossId: previous, support: 0 };
+        s.status = "leader"; s.grade = 5;
+        if (seat) L.promoteFrom(seat, L.PLAYER);
+        if (setup.HousingRacket && setup.HousingRacket.ensure) {
+            const racket = setup.HousingRacket.ensure();
+            if (racket.phase === "active") setup.HousingRacket.resolve("underworldTakeover");
+        }
+        U.emit("bossReplaced", [previous], { method: "succession", allies: 0, killed: false }, []);
+        U.syncTask(); U.message("underworld.succession.playerHeir", { name: U.name(U.person(previous)) }, "good");
         return true;
     };
     if (setup.WorldTimeHooks) setup.WorldTimeHooks.register("underworldBossSuccession089", () => U.resolveSuccession(), 8);

@@ -236,4 +236,47 @@ export function registerUnderworldSuccession081Tests(h){
         assert.equal(new Set(Object.values(data.posts).filter(Boolean)).size,
             Object.values(data.posts).filter(Boolean).length);
     });
+    // v0.3.94: when the parrain falls, everyone moves up one rank.
+    test('the lieutenant inherits and every rank below moves up',()=>{
+        const {state,career,boss}=init('heir',2);
+        const lieutenant=state.posts.business;
+        assert(lieutenant&&lieutenant!==L.PLAYER,'an NPC lieutenant');
+        const chiefs=['casino','pit','bar'].map(k=>state.posts[k]).filter(id=>id&&id!==L.PLAYER);
+        assert(chiefs.length,'a business chief below the lieutenant');
+        const filledBefore=Object.values(state.posts).filter(Boolean).length;
+        const spare=L.crew().filter(p=>!L.occupiedBy(p.id)).length;
+        setup.NPCState.markDead(boss,'qa');
+        assert(U.resolveSuccession());
+        assert.equal(career.bossId,lieutenant,'the lieutenant is the new parrain');
+        assert(!Object.values(state.posts).includes(lieutenant),'he left his seat');
+        const newLieutenant=state.posts.business;
+        assert(chiefs.includes(newLieutenant),'a business chief moved up');
+        assert.equal(S.state().deputyId,newLieutenant);
+        assert.equal(state.memberGrades[newLieutenant],4);
+        const seats=Object.values(state.posts).filter(Boolean);
+        assert.equal(new Set(seats).size,seats.length,'one seat each');
+        // The lieutenant's seat is refilled from below unless nobody is left.
+        assert(seats.length>=(spare?filledBefore:filledBefore-1),'the emptied seats were filled from below');
+    });
+    test('a player who is lieutenant becomes the parrain without a fight',()=>{
+        const {state,career,boss}=init('player-heir',3);
+        L.assign('business',L.PLAYER,'appointed',false);
+        assert.equal(career.grade,4);
+        setup.NPCState.markDead(boss,'qa');
+        assert(U.resolveSuccession());
+        assert.equal(career.status,'leader');
+        assert.equal(career.grade,5);
+        assert.equal(career.takeover.method,'succession');
+        assert(state.posts.business&&state.posts.business!==L.PLAYER,'a chief took the lieutenant seat');
+    });
+    test('a player chief moves up into the lieutenant seat',()=>{
+        const {state,career,boss}=init('player-up',2);
+        L.assign('casino',L.PLAYER,'appointed',false);
+        assert.equal(career.grade,3);
+        setup.NPCState.markDead(boss,'qa');
+        assert(U.resolveSuccession());
+        assert.equal(state.posts.business,L.PLAYER);
+        assert.equal(career.grade,4);
+        assert.equal(career.status,'member');
+    });
 }

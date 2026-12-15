@@ -519,6 +519,11 @@ setup.NPCState.markDead = function (id, cause = "unknown") {
         truth: { personId: person.id, cause: person.death.cause }
         // No one automatically knows the death, much less its cause.
     });
+    /* Every death leaves the same wound as an abduction: grieving family,
+     * widowhood, a lost household income, a vacant mentor seat. */
+    if (setup.BurnerPopulation && typeof setup.BurnerPopulation.onResidentDeath === "function") {
+        setup.BurnerPopulation.onResidentDeath(person, clock.day, person.death.cause);
+    }
     /* Close the serial-murder thread if its fixed culprit dies. */
     if (setup.SerialKiller && typeof setup.SerialKiller.onNPCDeath === "function") {
         setup.SerialKiller.onNPCDeath(person);

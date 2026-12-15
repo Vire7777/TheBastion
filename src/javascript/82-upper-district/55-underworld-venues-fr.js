@@ -67,7 +67,7 @@ Object.assign(setup.translations.fr, {
   "underworld323.work.pending": "Avant une promotion ou une nomination, la mission en cours doit être réglée.",
   "underworld323.work.junior": "Lorsque les conditions sont réunies et qu’aucune mission n’est en cours, demandez la promotion au parrain lors d’une véritable audience. Elle n’est pas automatique.",
   "underworld323.work.senior": "À partir de ce grade, il faut aussi au moins 35 points de soutien dans le réseau et obtenir une nomination à un poste lors d’une audience dans la demeure du parrain. La demande peut être refusée.",
-  "underworld323.work.deputy": "Le poste de lieutenant ne mène pas automatiquement au rang de parrain. Il faut passer par les mécanismes de succession ou de prise de pouvoir.",
+  "underworld323.work.deputy": "Si le parrain tombe, le lieutenant prend sa place, et chacun en dessous monte d'un cran.",
   "underworld323.work.leader": "Vous dirigez le réseau : il n’existe pas de grade supérieur.",
   "underworld323.work.assignment": "Mission actuelle",
   "underworld323.work.assignmentNone": "Aucune mission en cours.",

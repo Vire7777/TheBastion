@@ -59,13 +59,14 @@ export function registerUnderworldSociety073Tests(h) {
             'underworld.meeting.progressNoCrime','underworld071.track.outOfSight'])
             assert(typeof setup.translations[lang][key]==='string',`${lang}:${key}`);
     });
-    test('three living adult female workers occupy existing population slots on every new world',()=>{
+    test('three living adult workers occupy existing population slots on every new world',()=>{
         for(const tag of ['minimum-a','minimum-b','minimum-c','minimum-d']){
             const {population}=start(tag);
             assert(S.workerCount(population)>=3);
             assert(population.filter(p=>p.occupation==='escort'&&p.alive!==false).every(p=>Number(p.age)>=18));
             assert.equal(new Set(population.map(p=>p.id)).size,population.length);
-            assert(population.filter(p=>p.occupation==='escort'&&p.sex==='female').length>=3);
+            // v0.3.94: women and men alike work at the bar.
+            assert(population.filter(p=>p.occupation==='escort'&&p.alive!==false).length>=3);
         }
     });
     test('running the workforce audit again does not consume a gameplay roll or reassign occupations',()=>{
@@ -85,7 +86,9 @@ export function registerUnderworldSociety073Tests(h) {
         assert(setup.NPCState.markDead(victim,'qa'));
         assert.equal(victim.alive,false);
         assert.equal(population.length,count);
-        assert(S.workerCount(population)>=3);
+        // Replacements are volunteers: a short crew means candidates said no.
+        if (S.workerCount(population)<3)
+            assert(population.some(p=>p.state?.underworldWorkChoice091?.choice==='decline'),'a missing worker needs a recorded refusal');
         assert(!population.some(p=>Number(p.age)<18&&p.occupation==='escort'));
     });
     test('work transitions preserve the original household and never change an essential job',()=>{
@@ -280,5 +283,25 @@ export function registerUnderworldSociety073Tests(h) {
             for(const key of ['underworld073.leaderOverview','underworld073.askLoyalty','underworld073.order.bribe','underworld073.protectionGranted'])
                 assert(source[key]&& !source[key].includes('undefined'),lang+':'+key);
         }
+    });
+    // v0.3.94: the bar employs men too, and its texts agree with each person.
+    test('a man working at the bar counts, and the texts agree with him',()=>{
+        const {population}=start('men-at-the-bar');
+        const man=population.find(p=>p.alive!==false&&p.sex==='male'&&Number(p.age)>=18&&p.occupation!=='escort');
+        const before=S.workerCount(population);
+        man.occupation='escort';
+        assert.equal(S.workerCount(population),before+1);
+        const previous=State.variables.settings?.soupirLanguage;
+        try{
+            setup.setLanguage('Français');
+            assert.equal(setup.NPC.professionLabel(man),'Accompagnateur');
+            const woman=population.find(p=>p.sex==='female'&&Number(p.age)>=18);
+            woman.occupation='escort';
+            assert.equal(setup.NPC.professionLabel(woman),'Accompagnatrice');
+            const told=setup.t('underworld071.gossip.missed',{genders:{fav:'male'}});
+            assert(told.includes('Le protégé')&&!told.includes('[['),told);
+            setup.setLanguage('English');
+            assert(setup.t('underworld071.gossip.found',{name:'X',genders:{fav:'female'}}).includes('protective of her'));
+        }finally{if(previous)setup.setLanguage(previous);}
     });
 }

@@ -139,3 +139,28 @@
         order: -1;
     }
 }
+
+/* Dimly lit room shown above the meters in paid dates and romance scenes. */
+.interactive-encounter-visual {
+    position: relative;
+    min-height: 260px;
+    overflow: hidden;
+    background-color: #080706;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-bottom: 1px solid rgba(184, 117, 71, 0.24);
+}
+
+.interactive-encounter-visual::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(7, 5, 4, 0.08), rgba(7, 5, 4, 0.32));
+}
+
+@media (max-width: 760px) {
+    .interactive-encounter-visual {
+        min-height: 180px;
+    }
+}

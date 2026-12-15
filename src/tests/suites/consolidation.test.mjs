@@ -171,7 +171,7 @@ export function registerConsolidation087Tests(h) {
             'Housing.openHomeEvent':['district.lower-district.underworld-ethos'],
             'LowerDistrict.renderBar':['district.lower-district.underworld-recruitment'],
             'NPC.generatePopulation':['district.lower-district.underworld-society'],
-            'NPC.ensurePopulation':['district.lower-district.underworld-society'],
+            'NPC.ensurePopulation':['npc.portraits','district.lower-district.underworld-society'],
             'NPCState.markDead':['district.lower-district.underworld-society'],
             'UpperDistrict.hasAccess':['district.upper-district.underworld-venues'],
             'UpperDistrict.accessKey':['district.upper-district.underworld-venues'],

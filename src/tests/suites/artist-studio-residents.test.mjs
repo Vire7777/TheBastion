@@ -96,7 +96,11 @@ export function registerArtistStudio122Tests(h) {
         setup.Economy.inventory().push(...A.COLLAB_RECIPES.jointAssemblage.parts);
         const startTime = setup.WorldState.absoluteMinute();
         const money = setup.Economy.tokens();
-        const made = S.offerCollaboration(p);
+        // The creation roll (v0.3.93) is tested elsewhere: a plain success here.
+        const roll = A.craftCheck;
+        A.craftCheck = () => ({ outcome: "success", success: true });
+        let made;
+        try { made = S.offerCollaboration(p); } finally { A.craftCheck = roll; }
         assert.equal(made.artStudioCompletion, true);
         assert.equal(made.text, setup.t('art117.social.collabSuccess', {name:setup.NPC.displayName(p)}));
         assert.equal(setup.Economy.tokens(), money - 2);

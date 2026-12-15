@@ -212,7 +212,6 @@ Object.assign(setup.translations.es, {
     "record.medicalSentencePhysical": "{height}; musculatura {musculature}; masa corporal {bodyMass}; piel {skinTone}; ojos {eyeColor}; pelo {hairColor} {hairLength}. Rasgo distintivo: {feature}.",
     "option.sex.female": "Femenino",
     "option.sex.male": "Masculino",
-    "option.sex.intersex": "Variación intersexual",
     "option.skinTone.pale": "Muy pálida",
     "option.skinTone.fair": "Clara",
     "option.skinTone.olive": "Oliva",

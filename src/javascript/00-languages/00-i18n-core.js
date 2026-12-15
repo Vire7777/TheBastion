@@ -128,10 +128,11 @@ setup.escapeWikiValue = function (value) {
 
 /* Author-controlled full-word variants. Never parse interpolated names: the
  * inflection is resolved on the template BEFORE saved-game values arrive.
- * [[player|masculine|feminine|neutral]] is supported for intersex characters.
+ * [[player|masculine|feminine|neutral]]: the neutral form is used when no character exists yet.
  * Other named roles may be given explicitly as variables.genders[role]. */
 setup.inflectTranslationGender = function (template, replacements) {
-    if (setup.getLanguage() !== "fr" || !String(template).includes("[[")) return String(template);
+    // v0.3.94: every language may agree a word with a named role (he/she, -o/-a).
+    if (!String(template).includes("[[")) return String(template);
     const actor = typeof setup.PlayerState !== "undefined" && typeof setup.PlayerState.character === "function"
         ? setup.PlayerState.character() : null;
     const genders = replacements && replacements.genders && typeof replacements.genders === "object"

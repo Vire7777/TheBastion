@@ -216,7 +216,7 @@ setup.NPCLife.renderNotebook = function (content, options = {}) {
                 }
                 for (const person of matches) {
                     const row = setup.PilotUI.presentationControl(element("button", setup.NPC.displayName(person), "npc-notebook-person"));
-                    row.replaceChildren(setup.PilotUI.image("ui/person_blank"), document.createTextNode(setup.NPC.displayName(person)));
+                    row.replaceChildren(setup.PilotUI.residentPortraitOrBlank(person, "pilot-icon npc-notebook-portrait"), document.createTextNode(setup.NPC.displayName(person)));
                     row.type = "button";
                     row.dataset.npcId = person.id;
                     row.addEventListener("click", () => show(person.id));
@@ -237,8 +237,14 @@ setup.NPCLife.renderNotebook = function (content, options = {}) {
         back.type = "button";
         back.addEventListener("click", () => show(null));
         root.appendChild(back);
-        root.appendChild(element("h3", setup.NPC.displayName(person)));
-        if (setup.NPC.isOccupationKnown(person)) root.appendChild(element("p", `${setup.NPCLife.label("profession")}: ${setup.NPC.professionLabel(person)}`));
+        const heading = element("div", undefined, "npc-notebook-identity");
+        const portrait = setup.PilotUI.residentPortrait(person, "npc-notebook-identity-portrait");
+        const identity = element("div");
+        identity.appendChild(element("h3", setup.NPC.displayName(person)));
+        if (setup.NPC.isOccupationKnown(person)) identity.appendChild(element("p", `${setup.NPCLife.label("profession")}: ${setup.NPC.professionLabel(person)}`));
+        if (portrait) heading.appendChild(portrait);
+        heading.appendChild(identity);
+        root.appendChild(heading);
         root.appendChild(element("h4", setup.NPCLife.label("events")));
         const facts = setup.NPCLife.knownFacts(person);
         const events = setup.EventLedger.forActor(person.id, { limit: 24 });

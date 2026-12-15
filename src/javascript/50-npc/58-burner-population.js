@@ -318,29 +318,22 @@ setup.BurnerPopulation = setup.BurnerPopulation || {};
         });
         return changed;
     };
-    B.applyLoss = function (person, day, dueDay) {
-        if (!person || person.alive === false) return false;
-        // Only recorded direct kinship creates family grief. A shared familyId
-        // or householdId is not a claim to parenthood (nor to siblinghood).
-        const relatives = B.alive().filter(other => other.id !== person.id
+    /* The family side of a loss: grief, shaken stability, widowhood or a
+     * missing partner, the lost household income. Used for the Burners'
+     * abductions and, with options.death, for deaths in the Bastion. */
+    B.grieveRelatives = function (person, day, options = {}) {
+        if (!person) return [];
+        const death = options.death === true;
+        const dueDay = options.dueDay !== undefined ? options.dueDay : day;
+        // A death reads the stored population as it is (NPCState), like the
+        // life-history ledger; abductions keep the Burners' own census.
+        const living = death
+            ? (setup.NPCState.population() || []).filter(other => other && other.alive !== false)
+            : B.alive();
+        const relatives = living.filter(other => other.id !== person.id
             && (other.socialLinks || []).some(link => link.targetId === person.id
                 && (link.roles || []).some(role => ["parent", "child", "sibling", "spouse", "partner", "guardian", "ward"].includes(role))));
         const minor = person.age < 18, child = person.age < 13;
-        if (setup.Mentors?.onResidentLost) setup.Mentors.onResidentLost(person,day,dueDay);
-        // An abduction is final in the engine but its fatal outcome is NOT
-        // asserted as witnessed knowledge to the family or the player.
-        person.alive = false;
-        person.disappearance = { day, by:"burners", certainty:"unreturned", dueDay };
-        person.state = person.state || {};
-        person.state.departedFromBastion = true;
-        person.state.currentLocation = null;
-        person.state.currentVenue = null;
-        person.state.activity = "takenByBurners";
-        // A named captive cannot still be promised to tomorrow's expedition.
-        // Preserve concluded expedition records: those are historical facts.
-        if (setup.ExpeditionYard && typeof setup.ExpeditionYard.removeResidentFromFutureCrews === "function") {
-            setup.ExpeditionYard.removeResidentFromFutureCrews(person.id);
-        }
         const griefIds = [];
         relatives.forEach(relative => {
             const link = (relative.socialLinks || []).find(l => l.targetId === person.id);
@@ -361,11 +354,22 @@ setup.BurnerPopulation = setup.BurnerPopulation || {};
             relative.state.grief = Math.min(100, (Number(relative.state.grief) || 0) + change);
             relative.state.griefUntilDay = Math.max(Number(relative.state.griefUntilDay)||0,
                 day + (lostParent || child ? 60 : lostSibling || minor ? 42 : spouse ? 50 : 27));
-            relative.state.burnerLosses = Array.isArray(relative.state.burnerLosses) ? relative.state.burnerLosses : [];
-            relative.state.burnerLosses.push({personId:person.id,day,child,memberRole:parent?"parent":guardian?"guardian":ward?"ward":roles[0]||"family"});
+            const memberRole = parent?"parent":guardian?"guardian":ward?"ward":roles[0]||"family";
+            if (death) {
+                relative.state.deathLosses = Array.isArray(relative.state.deathLosses) ? relative.state.deathLosses : [];
+                relative.state.deathLosses.push({personId:person.id,day,child,memberRole,cause:String(options.cause||"unknown")});
+            } else {
+                relative.state.burnerLosses = Array.isArray(relative.state.burnerLosses) ? relative.state.burnerLosses : [];
+                relative.state.burnerLosses.push({personId:person.id,day,child,memberRole});
+            }
             relative.mental = relative.mental || {stability:50,resilience:45};
             relative.mental.stability = Math.max(1,(Number(relative.mental.stability)||50) - Math.round(change * .55));
-            if (spouse && relative.partnerId === person.id) {
+            if (spouse && relative.partnerId === person.id && death) {
+                // A body was buried: widowhood, not a missing partner.
+                relative.partnerId = null;
+                relative.relationshipStatus = "widowed";
+                relative.deceasedPartnerName = `${person.firstName} ${person.lastName}`;
+            } else if (spouse && relative.partnerId === person.id) {
                 relative.partnerId = null;
                 relative.relationshipStatus = "partnerMissing";
                 relative.state.missingPartnerId = person.id;
@@ -387,10 +391,47 @@ setup.BurnerPopulation = setup.BurnerPopulation || {};
                     economy.foodStock=Math.max(0,(Number(economy.foodStock)||0)-1);
                 }
             }
-            setup.NPC.setMood(relative,"grieving",{reason:"burnerFamilyLoss",durationMinutes:1440});
-            if (relative.age >= 18 && setup.NPCLife) setup.NPCLife.note(relative.id,{tag:"bereaved",status:"bereaved",eventId:`burner200:taken:${dueDay}:${person.id}`,targetId:person.id,untilDay:day+60});
+            setup.NPC.setMood(relative,"grieving",{reason:death?"familyDeath":"burnerFamilyLoss",durationMinutes:1440});
+            if (relative.age >= 18 && setup.NPCLife) setup.NPCLife.note(relative.id,{tag:"bereaved",status:"bereaved",eventId:options.eventId||`burner200:taken:${dueDay}:${person.id}`,targetId:person.id,untilDay:day+60});
             griefIds.push(relative.id);
         });
+        return griefIds;
+    };
+    /* A resident who died in the Bastion (crisis, accident...). The death
+     * itself is recorded by NPCState.markDead; this adds what the family and
+     * the trades lose. Nothing is made known to the player. */
+    B.onResidentDeath = function (person, day, cause) {
+        if (!person || person.alive !== false) return [];
+        const today = Number(day) || B.day();
+        // A death must always be recorded, even when the mentor registry
+        // cannot be built yet (very early world, partial population).
+        try { if (setup.Mentors?.onResidentLost) setup.Mentors.onResidentLost(person, today, today); }
+        catch (error) { if (typeof console !== "undefined") console.warn("mentor vacancy skipped", error && error.message); }
+        if (setup.ExpeditionYard && typeof setup.ExpeditionYard.removeResidentFromFutureCrews === "function")
+            setup.ExpeditionYard.removeResidentFromFutureCrews(person.id);
+        return B.grieveRelatives(person, today, { death: true, cause, eventId: `npc-death:${person.id}` });
+    };
+    B.applyLoss = function (person, day, dueDay) {
+        if (!person || person.alive === false) return false;
+        // Only recorded direct kinship creates family grief. A shared familyId
+        // or householdId is not a claim to parenthood (nor to siblinghood).
+        const minor = person.age < 18, child = person.age < 13;
+        if (setup.Mentors?.onResidentLost) setup.Mentors.onResidentLost(person,day,dueDay);
+        // An abduction is final in the engine but its fatal outcome is NOT
+        // asserted as witnessed knowledge to the family or the player.
+        person.alive = false;
+        person.disappearance = { day, by:"burners", certainty:"unreturned", dueDay };
+        person.state = person.state || {};
+        person.state.departedFromBastion = true;
+        person.state.currentLocation = null;
+        person.state.currentVenue = null;
+        person.state.activity = "takenByBurners";
+        // A named captive cannot still be promised to tomorrow's expedition.
+        // Preserve concluded expedition records: those are historical facts.
+        if (setup.ExpeditionYard && typeof setup.ExpeditionYard.removeResidentFromFutureCrews === "function") {
+            setup.ExpeditionYard.removeResidentFromFutureCrews(person.id);
+        }
+        const griefIds = B.grieveRelatives(person, day, { dueDay });
         // A witnessed disappearance can leave a named rumour, without
         // granting the player direct knowledge before they actually hear it.
         if (griefIds.length && setup.Rumours && B.unit(`rumourLoss:${person.id}:${day}`)<.35) {
@@ -500,6 +541,8 @@ setup.BurnerPopulation = setup.BurnerPopulation || {};
         const themes = recipe.a === 0 ? ["lostHome","brokenPromise","separatedFamily","mutualAid"] : B.STORIES;
         const story = themes[Math.floor(B.unit(`${id}:story`) * themes.length)];
         const members = [];
+        // Without the portrait module, the limit wrapper simply creates.
+        const P = setup.NPCPortraits || { withAgeLimit: (limit, make) => make() };
         const create = (age, occupation) => {
             const person = setup.NPC.createPerson(B.allocateArrivalId(population.concat(members),state),age,occupation,used);
             person.familyId = id; person.householdId = id;
@@ -515,8 +558,14 @@ setup.BurnerPopulation = setup.BurnerPopulation || {};
         // cannot arrive aged 19 with an eight-year-old biological child.
         const teenAges=Array.from({length:recipe.t},(_,i)=>13+Math.floor(B.unit(`${id}:adolescent:${i}`)*5));
         const childAges=Array.from({length:recipe.c},(_,i)=>6+Math.floor(B.unit(`${id}:child:${i}`)*7));
-        const oldestMinor=Math.max(0,...teenAges,...childAges);
-        const youngestMinor=Math.min(...teenAges,...childAges);
+        for (let i=0;i<recipe.t;i++) {
+            const person = P.withAgeLimit([13,17],()=>create(teenAges[i],"apprentice"));
+            person.workLocation = [5,6,7,8,9,12][Math.floor(B.unit(`${id}:training:${i}`)*6)];person.shift=[450,870];
+        }
+        for (let i=0;i<recipe.c;i++) P.withAgeLimit([0,12],()=>create(childAges[i],"child"));
+        // The children's faces set their ages; the adults' faces keep the gap.
+        const minorAges=members.map(p=>Number(p.age));
+        const oldest=minorAges.length?Math.max(...minorAges):0, youngest=minorAges.length?Math.min(...minorAges):0;
         for (let i=0;i<recipe.a;i++) {
             const specialty = missingTrainers[i] || null;
             const job = specialty ? setup.Mentors.replacementOccupation(specialty)
@@ -526,18 +575,13 @@ setup.BurnerPopulation = setup.BurnerPopulation || {};
             // Parents are at least eighteen years older than their oldest
             // child, with a plausible upper bound; guardians have no such
             // biological relationship and may be much older.
-            const age= ["singleParent","couple"].includes(recipe.kind) && oldestMinor
-                ? Math.max(oldestMinor+18,Math.min(youngestMinor+45,natural))
-                : recipe.kind === "guardian" && oldestMinor
-                    ? Math.max(oldestMinor+10,natural) : natural;
-            const adult=create(age,job);
+            const parent=["singleParent","couple"].includes(recipe.kind) && oldest;
+            const limit=parent ? [oldest+18,Math.max(oldest+18,youngest+45)]
+                : recipe.kind === "guardian" && oldest ? [oldest+10,90] : [18,90];
+            const age=Math.min(limit[1],Math.max(limit[0],natural));
+            const adult=P.withAgeLimit(limit,()=>create(age,job));
             if (specialty) adult.incomingMentorSkill=specialty;
         }
-        for (let i=0;i<recipe.t;i++) {
-            const person = create(teenAges[i],"apprentice");
-            person.workLocation = [5,6,7,8,9,12][Math.floor(B.unit(`${id}:training:${i}`)*6)];person.shift=[450,870];
-        }
-        for (let i=0;i<recipe.c;i++) create(childAges[i],"child");
         const adults = members.filter(p=>p.age>=18), minors=members.filter(p=>p.age<18);
         if (adults.length===2 && recipe.kind==="couple") {
             const a=adults[0],b=adults[1];a.partnerId=b.id;b.partnerId=a.id;

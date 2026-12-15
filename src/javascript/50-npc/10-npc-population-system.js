@@ -415,6 +415,9 @@ setup.NPC.initializeResidents = function (population) {
    population reserve. Keeping this core on the historical utility RNG stream
    means thirty extra residents do not reshuffle unrelated player-facing rolls. */
 setup.NPC.generatePreExpansionPopulation = function () {
+    // A fresh world: faces already held by a previous population in memory
+    // must not shape this one (11-npc-portraits.js).
+    if (setup.NPCPortraits) setup.NPCPortraits.beginWorld();
     const usedNames = new Set();
     const minorCount = setup.NPC.randomInt(10, 15);
     const adolescentCount = Math.max(5, Math.round(minorCount * 0.62));

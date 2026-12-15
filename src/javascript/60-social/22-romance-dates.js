@@ -609,6 +609,8 @@ setup.RomanceDates.ensureEncounterDefinition = function () {
                 return setup.t(`romance.intimacy.ending.${setup.RomanceDates.endingKey(state.ending)}`);
             },
             closeLabel: () => setup.t("romance.intimacy.close"),
+            visual: () => "assets/erotics/backgrounds/shadow_room_01.webp",
+            visualClass: "interactive-encounter-visual intimacy-encounter-visual",
             modalClass: "romance-intimacy-modal"
         }
     });

@@ -62,7 +62,8 @@ setup.GamingManagement = setup.GamingManagement || {};
         const g=G.state(),boss=U.boss(),deputy=V.deputy();
         const count=Math.min(20,kinds.reduce((n,k)=>n+g.open[k],0)*2+g.lounge);
         if (!count)return [];
-        return (setup.NPC.ensurePopulation()||[]).filter(p=>alive(p)
+        // Adults only: children of upper-district households do not gamble.
+        return (setup.NPC.ensurePopulation()||[]).filter(p=>alive(p) && U.adult(p)
             && Number(p.homeLocation)===13 && p.id!==boss?.id && p.id!==deputy?.id
             && !g.guardIds.includes(p.id))
             .sort((a,b)=>hash("gaming075:"+day()+":"+a.id)-hash("gaming075:"+day()+":"+b.id)

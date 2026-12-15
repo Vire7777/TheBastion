@@ -656,6 +656,7 @@ Object.assign(setup.translations.fr, {
     "profession.resident": "Habitant",
     "profession.dealer": "Revendeur",
     "profession.escort": "Accompagnatrice",
+    "profession.escort.male": "Accompagnateur",
     "profession.adviser": "Conseiller",
     "profession.secretary": "Secrétaire",
     "profession.caretaker": "Gardien des lieux",

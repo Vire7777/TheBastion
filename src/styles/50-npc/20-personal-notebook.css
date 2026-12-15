@@ -23,3 +23,9 @@
     overflow-y:auto; overscroll-behavior:contain; padding-right:.2rem;}
 .npc-notebook-results .modal-empty {margin:.5rem 0;}
 .chronicle-living-history-heading {margin:1.25rem 0 .5rem; color:var(--copper-light); font-size:1.05em;}
+/* Resident portraits from the portrait bank. */
+.npc-notebook-person .npc-notebook-portrait.resident-portrait {width:2.4rem;height:2.4rem;flex:0 0 auto;object-fit:cover;padding:0;border:1px solid #62503e;border-radius:3px;}
+.npc-notebook-identity {display:flex;align-items:center;gap:.85rem;margin:.6rem 0;}
+.npc-notebook-identity h3 {margin:0 0 .25rem;}
+.npc-notebook-identity p {margin:0;}
+.npc-notebook-identity-portrait {width:6.5rem;height:6.5rem;flex:0 0 auto;object-fit:cover;border:1px solid #62503e;border-radius:3px;background:#121313;}

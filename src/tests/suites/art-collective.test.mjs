@@ -89,7 +89,8 @@ export function registerArtCollective139Tests(h) {
         A.state().tools=true;
         assert(A.canCraft('hangingIron'));
         const before=setup.Economy.tokens();
-        const art=A.craft('hangingIron');
+        const roll=A.craftCheck;A.craftCheck=()=>({outcome:'success',chance:100});
+        let art;try{art=A.craft('hangingIron');}finally{A.craftCheck=roll;}
         assert(art && art.recipe==='hangingIron');
         assert.equal(S.stockTotal(),0);
         assert.equal(S.state().used,2);
@@ -210,7 +211,8 @@ export function registerArtCollective139Tests(h) {
         S.state().sharedStock={};S.state().lastStockDay=A.day();
         setup.Economy.inventory().push('wire','salvagedMetal');
         A.state().tools=true;
-        const work=A.craft('hangingIron');assert(work);
+        const roll=A.craftCheck;A.craftCheck=()=>({outcome:'success',chance:100});
+        let work;try{work=A.craft('hangingIron');}finally{A.craftCheck=roll;}assert(work);
         const token=A.token(work);
         assert.deepEqual(setup.Economy.inventory(),[token]);
         assert.equal(setup.Inventory.itemName(token),A.name(work));

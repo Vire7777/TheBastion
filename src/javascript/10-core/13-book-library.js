@@ -29,8 +29,8 @@ setup.BookLibrary.copy = {
         retry: "Try again", english: "Full novel · English", noProgress: "Start reading", chapter: "Chapter {number}", position: "Reading position saved locally",
         tabNovels: "Novels", tabBestiary: "Bestiary", bestiaryTitle: "The bestiary of SOUPIR",
         bestiaryIntro: "What lives beyond the walls, and sometimes within them.",
-        bestiaryNote: "Some entries describe creatures you have not yet met in the game.",
-        habitat: "Habitat:", returnBestiary: "All creatures"
+        bestiaryNote: "The others appear as you meet them: on expeditions, during the crises, in the works.",
+        habitat: "Habitat:", returnBestiary: "All creatures", bestiaryCount: "{known} of {total} creatures discovered", unknownCreature: "Unknown creature"
     },
     fr: {
         menu: "Encyclopédie", title: "Les romans de SOUPIR", intro: "Retrouvez gratuitement et hors connexion les trois romans à l'origine du Bastion.",
@@ -41,8 +41,8 @@ setup.BookLibrary.copy = {
         retry: "Réessayer", english: "Roman intégral · Anglais", noProgress: "Commencer la lecture", chapter: "Chapitre {number}", position: "Progression mémorisée sur cet appareil",
         tabNovels: "Romans", tabBestiary: "Bestiaire", bestiaryTitle: "Le bestiaire de SOUPIR",
         bestiaryIntro: "Ce qui vit au-delà des murs, et parfois en deçà.",
-        bestiaryNote: "Certaines fiches décrivent des créatures que vous n'avez pas encore croisées dans le jeu.",
-        habitat: "Habitat :", returnBestiary: "Toutes les créatures"
+        bestiaryNote: "Les autres apparaissent quand vous les croisez : en expédition, pendant les crises, dans les ateliers.",
+        habitat: "Habitat :", returnBestiary: "Toutes les créatures", bestiaryCount: "{known} créatures découvertes sur {total}", unknownCreature: "Créature inconnue"
     },
     es: {
         menu: "Enciclopedia", title: "Las novelas de SOUPIR", intro: "Lee gratuitamente y sin conexión las tres novelas que inspiraron The Bastion.",
@@ -53,8 +53,8 @@ setup.BookLibrary.copy = {
         retry: "Reintentar", english: "Novela completa · Inglés", noProgress: "Empezar a leer", chapter: "Capítulo {number}", position: "Progreso guardado en este dispositivo",
         tabNovels: "Novelas", tabBestiary: "Bestiario", bestiaryTitle: "El bestiario de SOUPIR",
         bestiaryIntro: "Lo que vive más allá de los muros, y a veces dentro de ellos.",
-        bestiaryNote: "Algunas fichas describen criaturas que aún no has encontrado en el juego.",
-        habitat: "Hábitat:", returnBestiary: "Todas las criaturas"
+        bestiaryNote: "Las demás aparecen cuando te cruzas con ellas: en las expediciones, durante las crisis, en los talleres.",
+        habitat: "Hábitat:", returnBestiary: "Todas las criaturas", bestiaryCount: "{known} de {total} criaturas descubiertas", unknownCreature: "Criatura desconocida"
     },
     hu: {
         menu: "Enciklopédia", title: "A SOUPIR regényei", intro: "Olvasd el ingyen és offline a The Bastion világát ihlető három teljes regényt.",
@@ -65,8 +65,8 @@ setup.BookLibrary.copy = {
         retry: "Újrapróbálás", english: "Teljes regény · Angol", noProgress: "Olvasás kezdése", chapter: "{number}. fejezet", position: "Az olvasási helyzetet a készülék menti",
         tabNovels: "Regények", tabBestiary: "Bestiárium", bestiaryTitle: "A SOUPIR bestiáriuma",
         bestiaryIntro: "Ami a falakon túl él, és néha azokon belül is.",
-        bestiaryNote: "Egyes bejegyzések olyan lényeket írnak le, amelyekkel még nem találkoztál a játékban.",
-        habitat: "Élőhely:", returnBestiary: "Összes lény"
+        bestiaryNote: "A többi akkor jelenik meg, amikor találkozol velük: expedíciókon, válságok idején, a műhelyekben.",
+        habitat: "Élőhely:", returnBestiary: "Összes lény", bestiaryCount: "{total} lényből {known} felfedezve", unknownCreature: "Ismeretlen lény"
     }
 };
 setup.BookLibrary.language = function () {
@@ -262,6 +262,15 @@ setup.BookLibrary.creatures = function () {
 setup.BookLibrary.creatureText = function (id, field) {
     return typeof setup.t === "function" ? setup.t("encyclopedia.creature." + id + "." + field) : id;
 };
+/* A page opens once the creature has been met (setup.Achievements keeps
+ * what was met across games). Without that store, everything is open. */
+setup.BookLibrary.creatureKnown = function (id) {
+    const A = setup.Achievements;
+    return !A || typeof A.creatureKnown !== "function" ? true : A.creatureKnown(id);
+};
+setup.BookLibrary.knownCreatures = function () {
+    return setup.BookLibrary.creatures().filter(creature => setup.BookLibrary.creatureKnown(creature.id));
+};
 setup.BookLibrary.creatureImage = function (creature, css) {
     const image = setup.BookLibrary.element("img", css);
     image.src = creature.image;
@@ -274,9 +283,21 @@ setup.BookLibrary.renderBestiary = function (host) {
     setup.BookLibrary._creatureId = null;
     host.append(setup.BookLibrary.element("h1", "soupir-books-heading", setup.BookLibrary.text("bestiaryTitle")),
         setup.BookLibrary.element("p", "soupir-books-intro", setup.BookLibrary.text("bestiaryIntro")),
+        setup.BookLibrary.element("p", "soupir-books-bestiary-count", setup.BookLibrary.text("bestiaryCount",
+            { known: setup.BookLibrary.knownCreatures().length, total: setup.BookLibrary.creatures().length })),
         setup.BookLibrary.element("p", "soupir-books-warning", setup.BookLibrary.text("bestiaryNote")));
     const grid = setup.BookLibrary.element("div", "soupir-books-bestiary-grid");
     for (const creature of setup.BookLibrary.creatures()) {
+        if (!setup.BookLibrary.creatureKnown(creature.id)) {
+            // A dark silhouette, no name: only meeting it opens the page.
+            const card = setup.BookLibrary.element("div", "soupir-books-creature-card soupir-books-creature-unknown");
+            const image = setup.BookLibrary.creatureImage(creature, "soupir-books-creature-thumb");
+            image.alt = setup.BookLibrary.text("unknownCreature");
+            card.setAttribute("aria-label", setup.BookLibrary.text("unknownCreature"));
+            card.append(image, setup.BookLibrary.element("span", "soupir-books-creature-name", "???"));
+            grid.appendChild(card);
+            continue;
+        }
         const card = setup.BookLibrary.button("", () => setup.BookLibrary.renderCreature(creature.id), "soupir-books-creature-card");
         card.append(setup.BookLibrary.creatureImage(creature, "soupir-books-creature-thumb"),
             setup.BookLibrary.element("span", "soupir-books-creature-name", setup.BookLibrary.creatureText(creature.id, "name")));
@@ -286,7 +307,7 @@ setup.BookLibrary.renderBestiary = function (host) {
 };
 setup.BookLibrary.renderCreature = function (id) {
     const host = setup.BookLibrary.content();
-    const list = setup.BookLibrary.creatures();
+    const list = setup.BookLibrary.knownCreatures();
     const index = list.findIndex(creature => creature.id === id);
     if (!host || index < 0) return;
     const creature = list[index];

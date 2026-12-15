@@ -541,6 +541,7 @@ Object.assign(setup.translations.hu, {
     "profession.resident": "Lakos",
     "profession.dealer": "Díler",
     "profession.escort": "Kísérő",
+    "profession.escort.male": "Kísérő",
     "profession.adviser": "Tanácsi tanácsadó",
     "profession.secretary": "Titkár",
     "profession.caretaker": "Gondnok",

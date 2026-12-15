@@ -8,7 +8,10 @@ export function registerNarrativeExperience054Tests(h) {
         resetExpeditionWorld({day,hour:10,minute:0,locationId:10,bastionMapSeen:true,
             rngState:{version:1,seed:'narrative-054',counters:{},persistent:{}}});
         State.passage=setup.World.locations[10].passage;
-        const p=setup.NPC.ensurePopulation().find(p=>p&&p.alive&&setup.NPCLife.adult(p));
+        // An adult actually in the district: a conversation needs them here.
+        const pop=setup.NPC.ensurePopulation();
+        const p=pop.find(p=>p&&p.alive&&setup.NPCLife.adult(p)&&setup.NPC.isVisibleToPlayer(p))
+            ||pop.find(p=>p&&p.alive&&setup.NPCLife.adult(p));
         assert(p);setup.NPC.beginConversation(p);return p;
     };
     const event=(p,id='first',type='loan',day=11,thread='lived')=>{

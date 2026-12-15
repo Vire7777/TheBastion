@@ -541,6 +541,7 @@ Object.assign(setup.translations.es, {
     "profession.resident": "Residente",
     "profession.dealer": "Traficante",
     "profession.escort": "Acompañante",
+    "profession.escort.male": "Acompañante",
     "profession.adviser": "Consejero del Consejo",
     "profession.secretary": "Secretario",
     "profession.caretaker": "Encargado",

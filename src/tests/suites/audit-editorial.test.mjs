@@ -6,8 +6,8 @@ export function registerAuditEditorial199Tests(h) {
         context.settings.soupirLanguage = "Français";
         try { return callback(); } finally { context.settings.soupirLanguage = previous; }
     };
-    testAt(970, "audit L2: player-specific full-word choices honor male, female and intersex identities", () => withFrench(() => {
-        for (const [sex, expected] of [["male", "promu"], ["female", "promue"], ["intersex", "nommé"]]) {
+    testAt(970, "audit L2: player-specific full-word choices honor male and female identities", () => withFrench(() => {
+        for (const [sex, expected] of [["male", "promu"], ["female", "promue"]]) {
             reset(); State.variables.character.sex = sex; State.variables.character.creationComplete = true;
             const text = setup.t("infirmary.district.result.promotion", { grade:"2" });
             assert(text.includes(`Vous êtes ${expected} au grade de 2`), `${sex}: ${text}`);

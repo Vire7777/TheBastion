@@ -27,7 +27,9 @@ export function registerReleaseFixes091Tests(h) {
     });
     t(2,'any occupation change has a saved opt-in, minimum age and firsthand record',()=>{
         const p=world('consent');
-        for(const x of p.filter(x=>x.state?.underworldWorkTransition073)) {
+        // The shared expedition-world snapshot keeps residents but not the
+        // ledger of the world that generated them: check the changes made here.
+        for(const x of p.filter(x=>Number(x.state?.underworldWorkTransition073?.day)>=12)) {
             const transition=x.state.underworldWorkTransition073;
             assert(Number(x.age)>=21 && Number(x.age)<=60);
             assert.equal(transition.voluntary,true);
@@ -168,6 +170,9 @@ export function registerReleaseFixes091Tests(h) {
         const victim=p.find(x=>Number(x.age)>=21 && C.closeKin(x).some(k=>Number(k.age)>=18));
         assert(victim,'at least one existing adult family relationship');
         const relatives=C.closeKin(victim).filter(k=>Number(k.age)>=18);
+        // The player is elsewhere: the hardship is learned only from the family.
+        const away=[4,6,7,9,12].find(id=>![victim,...relatives].some(k=>Number(k.state?.currentLocation)===id||Number(k.homeLocation)===id))||6;
+        setup.WorldState.setLocationId(away);
         const result=C.familyImpact(victim,5,'burglary',false);
         const record=E.findRecord(result.eventId);
         assert(record && record.truth.perpetratorKnown===false);
@@ -176,7 +181,14 @@ export function registerReleaseFixes091Tests(h) {
         setup.WorldState.setClock(13,17,0);
         const speaker=relatives.find(p=>R.atPerson(p));
         if(speaker){
-            const eligible=R.testimonyEligible091(speaker).find(x=>x.id===record.id);
+            // A relative offers three stories at a time, the most pressing
+            // first: set aside the others already told until this one comes.
+            let eligible=null;
+            for(let round=0;round<10&&!eligible;round++){
+                const rows=R.testimonyEligible091(speaker);
+                eligible=rows.find(x=>x.id===record.id);
+                if(!eligible)rows.forEach(x=>{R.testimonyState091().heard[`${speaker.id}:${x.id}`]=true;});
+            }
             assert(eligible);
             const line=R.testimony091(speaker,record.id);
             assert(line.text && !/enfants|children|niños/i.test(line.text));

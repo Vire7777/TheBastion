@@ -235,7 +235,10 @@ setup.GamingSociety = setup.GamingSociety || {};
     const oldPatrons=G.patrons;
     G.patrons=function (...args) {
         if(Q.closed())return [];
-        const guests=oldPatrons.apply(this,args).filter(p=>n(p.state?.clubBanUntil077)<day()),q=Q.state();
+        // Someone waiting at the infirmary or badly hurt stays away from the tables.
+        const fit=p=>p.state?.activity!=="waitingTreatment"
+            &&n(p.state?.illness?.severity)<40&&n(p.state?.injury?.severity)<40;
+        const guests=oldPatrons.apply(this,args).filter(p=>n(p.state?.clubBanUntil077)<day()&&fit(p)),q=Q.state();
         const count=guests.length;
         if(!count)return guests;
         const worn=tableIds.reduce((sum,k)=>sum+n(q.maintenance[k]),0);

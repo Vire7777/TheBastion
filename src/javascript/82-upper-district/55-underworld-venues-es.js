@@ -67,7 +67,7 @@ Object.assign(setup.translations.es, {
   "underworld323.work.pending": "Debes resolver el encargo actual antes de ascender o recibir un nombramiento.",
   "underworld323.work.junior": "Cuando cumplas los objetivos y no tengas encargos pendientes, solicita el ascenso al padrino en una audiencia real. No es automático.",
   "underworld323.work.senior": "A partir de este rango necesitas además 35 puntos de apoyo en la red y un nombramiento para un puesto real en la residencia del padrino. Pueden rechazar tu solicitud.",
-  "underworld323.work.deputy": "Ser lugarteniente no conduce automáticamente al puesto de padrino. El liderazgo cambia por sucesión o disputa de poder.",
+  "underworld323.work.deputy": "Si el padrino cae, el lugarteniente ocupa su sillón y todos los de abajo suben un escalón.",
   "underworld323.work.leader": "Diriges la red; no hay rango superior.",
   "underworld323.work.assignment": "Encargo actual",
   "underworld323.work.assignmentNone": "No tienes encargos en curso.",

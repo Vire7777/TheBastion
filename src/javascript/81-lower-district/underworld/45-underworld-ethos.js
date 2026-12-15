@@ -49,7 +49,7 @@ setup.UnderworldEthos = setup.UnderworldEthos || {};
         const former=U.person(s.favoriteId);
         if (!s.favoriteId) {
             const local=p=>Number(p.workLocation)===10||Number(p.homeLocation)===10;
-            const escorts=pop.filter(p=>living(p)&&p.sex==="female" && p.occupation==="escort"
+            const escorts=pop.filter(p=>living(p) && p.occupation==="escort"
                 && p.id!==boss.id && !s.crewIds.includes(p.id));
             const localEscort=E.sort(escorts.filter(local),"underworld071:beloved:"+boss.id)[0];
             const anyEscort=E.sort(escorts,"underworld071:beloved:"+boss.id)[0];
@@ -58,7 +58,7 @@ setup.UnderworldEthos = setup.UnderworldEthos || {};
                 // The shared adult workforce is maintained separately and
                 // narratively; never silently recast a random worker here.
                 setup.UnderworldSociety.ensureWorkers(pop);
-                beloved=E.sort(pop.filter(p=>living(p)&&p.sex==="female"&&p.occupation==="escort"
+                beloved=E.sort(pop.filter(p=>living(p)&&p.occupation==="escort"
                     && p.id!==boss.id&&!s.crewIds.includes(p.id)),"underworld071:beloved:"+boss.id)[0]||null;
             }
             if (beloved) {
@@ -80,7 +80,7 @@ setup.UnderworldEthos = setup.UnderworldEthos || {};
     };
     E.beloved = function () {
         const s=E.cast();const person=U.person(s.favoriteId);
-        return living(person)&&person.sex==="female"&&person.occupation==="escort"?person:null;
+        return living(person)&&person.occupation==="escort"?person:null;
     };
     E.isBeloved = p => Boolean(p&&p.id===E.state().favoriteId && living(p));
     E.exSmuggler = () => setup.Careers && setup.Careers.playerFormerOccupation
@@ -197,8 +197,8 @@ setup.UnderworldEthos = setup.UnderworldEthos || {};
             s.favoriteKnown=true;
             setup.NPC.revealPublicName(beloved);
             U.emit("belovedRumour071",[contact.id,beloved.id,U.ensure().bossId],{belovedId:beloved.id},[contact.id]);
-            U.message("underworld071.gossip.found",{name:U.name(beloved)},"neutral");
-        } else U.message("underworld071.gossip.missed",{},"neutral");
+            U.message("underworld071.gossip.found",{name:U.name(beloved),genders:{fav:beloved.sex,boss:U.person(U.ensure().bossId)?.sex}},"neutral");
+        } else U.message("underworld071.gossip.missed",{genders:{fav:beloved.sex,boss:U.person(U.ensure().bossId)?.sex}},"neutral");
         U.refresh();return true;
     };
     const priorBarActions=U.actions;

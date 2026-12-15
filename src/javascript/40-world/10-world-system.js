@@ -789,14 +789,15 @@ setup.GameModal.openPeople = function () {
                 const mark = document.createElement("span");
                 mark.className = "former-occupation-mark092";
                 mark.textContent = professionalMark.symbol;
-                mark.title = setup.t(professionalMark.key);
+                mark.title = setup.t(professionalMark.key, { genders: { w: person.sex } });
                 mark.setAttribute("aria-label", mark.title);
                 mark.style.cssText = "font-size:.85em;margin-left:.45em;opacity:.85";
                 name.appendChild(mark);
             }
             const identity = document.createElement("div");
             identity.className = "pilot-roster-identity";
-            identity.append(setup.PilotUI.image("ui/person_blank", "pilot-roster-portrait"), name);
+            const portrait = setup.PilotUI.residentPortrait(person, "pilot-roster-portrait");
+            identity.append(portrait || setup.PilotUI.image("ui/person_blank", "pilot-roster-portrait"), name);
             card.appendChild(identity);
 
             if (
@@ -1112,6 +1113,23 @@ setup.PilotUI = {
         img.setAttribute("aria-hidden", "true");
         img.draggable = false;
         return img;
+    },
+    // The resident's face from the portrait bank, or null (callers then show
+    // the blank silhouette). Decorative: the name and description sit beside it.
+    residentPortrait(person, className) {
+        const url = setup.NPCPortraits ? setup.NPCPortraits.url(person) : null;
+        if (!url) return null;
+        const img = document.createElement("img");
+        img.className = className + " resident-portrait";
+        img.src = url;
+        img.alt = "";
+        img.setAttribute("aria-hidden", "true");
+        img.loading = "lazy";
+        img.draggable = false;
+        return img;
+    },
+    residentPortraitOrBlank(person, className) {
+        return this.residentPortrait(person, className) || this.image("ui/person_blank", className);
     },
     itemImage(itemId, className = "pilot-item-icon") {
         return this.image(this.itemIcons[itemId] || "items/crate", className);

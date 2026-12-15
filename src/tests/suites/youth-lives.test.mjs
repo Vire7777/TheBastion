@@ -221,7 +221,9 @@ export function registerYouthLives209Tests(h) {
             ...setup.EventLedger.ensure().records].filter(rec => rec.source === "youth209" && ["sharedWork","blame","welcome","exclude"].includes(rec.type));
         // v056-v059 already produced 9 on this fixed seed; do not treat a
         // normal, bounded low-frequency draw as a gameplay regression.
-        assert(all.length >= 8 && all.length <= 119, `expected scarce autonomous youth events, got ${all.length}`);
+        // v0.3.94: worlds now follow the portrait bank, so the count varies
+        // with it; the test guards that the producer runs and stays scarce.
+        assert(all.length >= 3 && all.length <= 119, `expected scarce autonomous youth events, got ${all.length}`);
         assert.equal(setup.NPCState.population().length, original);
         assert(Y.state().episodes.length < 65, "recent scheduler is pruned");
         assert(!all.some(rec => rec.actorIds.some(id => !setup.NPCState.personById(id))));

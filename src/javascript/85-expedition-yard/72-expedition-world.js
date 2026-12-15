@@ -312,6 +312,7 @@
         for(const c of injured)c.at=k;
         const first=tile.visits===0;
         tile.visits++;
+        if(first&&r.official364)W.noteCreatures(tile.kind);
         if(first){r.visited.push(k);r.eventsSeen++;r.notes.unshift(W.terrainDescription(tile.kind));r.pending=W.makeEncounter(r,tile);}
         else{
             tile.revisitCount++;
@@ -358,6 +359,12 @@
             const box=stats[4],value=box.querySelector("strong"),label=box.querySelector("small");
             if(label)label.textContent=P.t("loot");if(value)value.textContent=String(r.loot);
         }
+    };
+    /* A live expedition fills the encyclopedia's bestiary. An insect clash is
+     * Ronde beetles tearing at the White Death's filaments. */
+    W.noteCreatures=kind=>{
+        if(!setup.Achievements||typeof setup.Achievements.noteCreature!=="function")return [];
+        return kind==="insect_clash"?setup.Achievements.noteCreature("ronde_beetles","white_death"):setup.Achievements.noteCreature(kind);
     };
     P.renderHex=(left,right,r)=>{
         left.append(P.el("h3","",P.t("modeHex")),P.el("p","expedition-test-muted",P.t("hexGuide")));

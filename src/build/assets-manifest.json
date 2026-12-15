@@ -1010,6 +1010,456 @@
       "path": "ui-pilot/ui/work.png",
       "kind": "image",
       "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-001.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-002.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-003.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-004.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-005.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-006.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-007.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-008.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-009.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-010.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-011.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-012.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adolescents/adolescents-013.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-001.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-002.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-003.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-004.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-005.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-006.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-007.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-008.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-009.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-010.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-011.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-012.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-013.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-014.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-015.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-016.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-017.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-018.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-019.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-020.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-021.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-022.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-023.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-024.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-025.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-026.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-027.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-028.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-029.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-030.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-031.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-032.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-033.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-034.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-035.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-036.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-037.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-038.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-039.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-040.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-041.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-042.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-043.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-044.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-045.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-046.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-047.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-048.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-049.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-bas/adultes-bas-050.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-001.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-002.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-003.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-004.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-005.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-006.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-007.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-008.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-009.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-010.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-011.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-012.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/adultes-hauts/adultes-hauts-013.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-001.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-002.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-003.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-004.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-005.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-006.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-007.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-008.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-009.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-010.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-011.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-012.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-013.webp",
+      "kind": "image",
+      "required": true
+    },
+    {
+      "path": "portraits/bank/enfants/enfants-014.webp",
+      "kind": "image",
+      "required": true
     }
   ]
 }

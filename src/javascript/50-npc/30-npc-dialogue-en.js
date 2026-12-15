@@ -680,6 +680,7 @@ Object.assign(setup.translations.en, {
     "profession.resident": "Resident",
     "profession.dealer": "Dealer",
     "profession.escort": "Escort",
+    "profession.escort.male": "Escort",
     "profession.adviser": "Council adviser",
     "profession.secretary": "Secretary",
     "profession.caretaker": "Caretaker",

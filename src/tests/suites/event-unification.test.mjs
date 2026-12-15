@@ -102,15 +102,18 @@ export function registerEventUnificationTests(h) {
 
     test("overwritten results cannot leave false recollections", () => {
         reset();
+        // Generating the residents may already record their own choices.
+        setup.NPC.ensurePopulation();
+        const base = setup.EventLedger.ensure().records.length;
         setup.Workshops.setResult("workshops.result.incident.injuredWorker.treat.success", { person: "Yana" }, "good");
         const unseen = setup.Workshops.ensure().lastResult;
         setup.Workshops.setResult("workshops.result.market.closed", {}, "neutral");
         const visible = setup.Workshops.ensure().lastResult;
         setup.EventLedger.observeResult(visible);
         assert.equal(setup.Chronicle.entries().length, 0);
-        assert.equal(setup.EventLedger.ensure().records.length, 1);
+        assert.equal(setup.EventLedger.ensure().records.length, base + 1);
         setup.EventLedger.observeResult(visible);
-        assert.equal(setup.EventLedger.ensure().records.length, 1, "rendering again must be idempotent");
+        assert.equal(setup.EventLedger.ensure().records.length, base + 1, "rendering again must be idempotent");
         assert.notEqual(unseen, visible);
     });
 
@@ -173,6 +176,8 @@ export function registerEventUnificationTests(h) {
 
     test("conversation provider decorations preserve staging and idempotence", () => {
         reset();
+        setup.NPC.ensurePopulation();
+        const base = setup.EventLedger.ensure().records.length;
         const provider = {
             id: "audit-clone-provider", priority: -100,
             decorateResult(_person, result) { return { text: result.text, mode: result.mode }; }
@@ -187,7 +192,7 @@ export function registerEventUnificationTests(h) {
             setup.EventLedger.observeConversationResult(decorated, decorated.text);
             const again = setup.ConversationProviders.decorateResult({ id: "npc-8" }, original, {});
             setup.EventLedger.observeConversationResult(again, again.text);
-            assert.equal(setup.EventLedger.ensure().records.length, 1);
+            assert.equal(setup.EventLedger.ensure().records.length, base + 1);
             assert.equal(setup.Chronicle.entries().length, 1);
         } finally {
             const index = setup.ConversationProviders._providers.findIndex(item => item.id === provider.id);

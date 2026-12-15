@@ -187,6 +187,44 @@ setup.UnderworldSuccession = setup.UnderworldSuccession || {};
         }
         return count;
     };
+    /* v0.3.94: when the parrain falls, the lieutenant (the business chief)
+       inherits; failing him, the street chief. Then each emptied seat is
+       taken by someone from the rank below, the player included. */
+    L.heirFor=function (former) {
+        const s=L.ensure(),career=U.ensure();
+        const holder=post=>{const id=s.posts[post];
+            if(id===PLAYER)return career.status==="member"?PLAYER:null;
+            return id&&id!==former&&L.isCrew(id)?id:null;};
+        const deputy=S.state().deputyId;
+        return holder("business")||(deputy&&deputy!==former&&L.isCrew(deputy)?deputy:null)||holder("street")||null;
+    };
+    L.promoteFrom=function (seat,leaving) {
+        const s=L.ensure(),career=U.ensure();
+        if(s.posts[seat]===leaving){s.posts[seat]=null;
+            if(leaving===PLAYER)s.playerOffice=null;else delete s.memberGrades[leaving];}
+        let post=seat;
+        for(let step=0;step<keys.length&&post;step++){
+            const grade=positions[post].grade,branch=positions[post].branch;
+            if(grade===4){
+                // A chief of the same branch moves up; the player first if they are one.
+                const below=keys.filter(k=>positions[k].grade===3&&s.posts[k]
+                    &&(s.posts[k]===PLAYER?career.status==="member":L.isCrew(s.posts[k])));
+                const ranked=below.sort((a,b)=>Number(positions[b].branch===branch)-Number(positions[a].branch===branch)
+                    ||Number(s.posts[b]===PLAYER)-Number(s.posts[a]===PLAYER)
+                    ||(s.posts[b]===PLAYER?0:L.standing(U.person(s.posts[b])))-(s.posts[a]===PLAYER?0:L.standing(U.person(s.posts[a])))
+                    ||a.localeCompare(b));
+                const from=ranked[0];
+                if(from){const who=s.posts[from];
+                    L.assign(post,who,"succession",who===PLAYER);
+                    if(who===PLAYER)U.message("underworld.succession.promoted",{office:L.officeLabel(post)},"good");
+                    post=from;continue;}
+            }
+            const member=L.chooseUnassigned(post);
+            if(member)L.assign(post,member.id,"succession",false);
+            break;
+        }
+        return true;
+    };
     L.fillVacancy=function (post) {
         const s=L.ensure();if(!positions[post]||s.posts[post])return false;
         const candidate=L.chooseUnassigned(post);

@@ -128,7 +128,6 @@ Object.assign(setup.translations.fr, {
     "occupation.rondeRunner.description": "Vous aviez le pied léger, vous couriez vite, et on vous jugeait assez sacrifiable pour approcher les Rondes là où les plus âgés ne se risquaient plus.",
     "option.sex.female": "Femme",
     "option.sex.male": "Homme",
-    "option.sex.intersex": "Variation intersexe",
     "option.skinTone.pale": "Très claire",
     "option.skinTone.fair": "Claire",
     "option.skinTone.olive": "Olive",

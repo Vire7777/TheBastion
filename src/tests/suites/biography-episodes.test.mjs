@@ -9,7 +9,9 @@ export function registerBiographyEpisodes249Tests(h) {
             rngState:{version:1,seed:'biography249-tests',counters:{},persistent:{}}});
         State.passage=setup.World.locations[loc].passage;
         setup.WorldState.setLocationId(loc);
-        const person=setup.NPC.ensurePopulation().find(p=>setup.NPCLife.adult(p));
+        // An adult actually in the district: a conversation needs them here.
+        const pop=setup.NPC.ensurePopulation();
+        const person=pop.find(p=>setup.NPCLife.adult(p)&&setup.NPC.isVisibleToPlayer(p))||pop.find(p=>setup.NPCLife.adult(p));
         assert(person);
         setup.NPC.beginConversation(person);
         return person;

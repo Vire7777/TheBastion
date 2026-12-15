@@ -95,6 +95,7 @@
 .pilot-roster-modal .person-card.is-unavailable {opacity:1;filter:none;background:#171817;border-color:#463e35;}
 .pilot-roster-modal .pilot-roster-identity {display:flex;align-items:center;gap:.65rem;padding-bottom:.5rem;margin-bottom:.6rem;border-bottom:1px solid #514131;}
 .pilot-roster-modal .pilot-roster-portrait {flex:0 0 auto;width:2.7rem;height:2.7rem;object-fit:contain;box-sizing:border-box;padding:.25rem;border:1px solid #62503e;border-radius:3px;background:#121313;}
+.pilot-roster-modal .pilot-roster-portrait.resident-portrait {object-fit:cover;padding:0;}
 .pilot-roster-modal .person-card h3 {margin:0;color:#e8c5a1;}
 .pilot-roster-modal .person-card dl {grid-template-columns:minmax(5rem,auto) minmax(0,1fr);gap:.25rem .55rem;}
 .pilot-roster-modal .person-card.is-interactive .person-availability strong {color:#a7bf91;}

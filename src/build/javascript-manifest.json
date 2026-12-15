@@ -2491,6 +2491,22 @@
       ]
     },
     {
+      "id": "npc.portrait-bank",
+      "path": "50-npc/07-npc-portrait-bank.js",
+      "after": [
+        "npc.population-system"
+      ]
+    },
+    {
+      "id": "npc.portraits",
+      "path": "50-npc/11-npc-portraits.js",
+      "after": [
+        "npc.portrait-bank",
+        "npc.generation-core",
+        "core.rng"
+      ]
+    },
+    {
       "id": "npc.skill-mentor-registry",
       "path": "50-npc/15-skill-mentor-registry.js",
       "after": [

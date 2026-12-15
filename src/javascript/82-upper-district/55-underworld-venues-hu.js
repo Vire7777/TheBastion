@@ -67,7 +67,7 @@ Object.assign(setup.translations.hu, {
   "underworld323.work.pending": "A folyamatban lévő megbízást rendezni kell előléptetés vagy kinevezés előtt.",
   "underworld323.work.junior": "A követelmények teljesítése és a megbízás lezárása után kérj előléptetést a főnöktől egy valódi kihallgatáson. Nem automatikus.",
   "underworld323.work.senior": "Ettől a rangtól legalább 35 hálózati támogatottság és egy valódi tisztségre szóló kinevezés is szükséges a főnök rezidenciáján. A kérelmet elutasíthatják.",
-  "underworld323.work.deputy": "A hadnagyi rang nem jelent automatikus utat a főnöki székbe. Az utódlás vagy hatalmi harc dönt.",
+  "underworld323.work.deputy": "Ha a főnök elbukik, a hadnagy veszi át a helyét, és alatta mindenki egy fokkal feljebb lép.",
   "underworld323.work.leader": "Te vezeted a hálózatot; nincs magasabb rang.",
   "underworld323.work.assignment": "Jelenlegi megbízás",
   "underworld323.work.assignmentNone": "Nincs folyamatban lévő megbízás.",

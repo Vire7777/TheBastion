@@ -45,7 +45,7 @@ export function registerCouncilConcordance100Tests(h) {
         const baseline=setup.CouncilSuccession.playerScore(voter,p);
         p.civic={joinedDay:1,actions:[{day:42,kind:'food',personId:receiver.id}]};
         p.civicAffairs093={endorsements:[{id:receiver.id,day:43}]};
-        assert.equal(setup.CouncilSuccession.playerScore(voter,p)-baseline,5);
+        assert(Math.abs(setup.CouncilSuccession.playerScore(voter,p)-baseline-5)<1e-9);
         assert.equal(A.knownActs(voter,p).length,0);
     });
     test(6,'a signed letter transmits documented testimony to ONE councillor',()=>{

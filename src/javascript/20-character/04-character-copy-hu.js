@@ -212,7 +212,6 @@ Object.assign(setup.translations.hu, {
     "record.medicalSentencePhysical": "{height}; {musculature} izomzat; {bodyMass} testtömeg; {skinTone} bőr; {eyeColor} szem; {hairLength}, {hairColor} haj. Megkülönböztető jegy: {feature}.",
     "option.sex.female": "Női",
     "option.sex.male": "Férfi",
-    "option.sex.intersex": "Interszexuális változat",
     "option.skinTone.pale": "Sápadt",
     "option.skinTone.fair": "Világos",
     "option.skinTone.olive": "Olívás",

@@ -40,7 +40,7 @@ setup.UnderworldSociety = setup.UnderworldSociety || {};
     };
     S.day = () => U.day();
     S.crew = () => E.cast().crewIds.map(U.person).filter(alive);
-    S.workerCount = pop => pop.filter(p => p && p.alive!==false && Number(p.age)>=18 && p.sex==="female" && p.occupation==="escort" && !p.state?.departedFromBastion && !p.state?.investigationMissing).length;
+    S.workerCount = pop => pop.filter(p => p && p.alive!==false && Number(p.age)>=18 && p.occupation==="escort" && !p.state?.departedFromBastion && !p.state?.investigationMissing).length;
     // A career change is an autonomous adult decision, not a vacancy filler.
     // People can decline indefinitely; an empty position remains empty.
     // Keep the cohort history separate from resident objects. Migration and
@@ -52,8 +52,9 @@ setup.UnderworldSociety = setup.UnderworldSociety || {};
             if(person && person.id && Number(person.age)<18)ids[person.id]=true;
     };
     S.workChoice = function (person) {
+        // v0.3.94: the bar employs women and men alike.
         if (!person || Number(person.age) < 21 || Number(person.age) > 60 ||
-            person.sex !== "female" || person.state?.underworldMinorHistory091 ||
+            person.state?.underworldMinorHistory091 ||
             S.minorHistory091()[person.id]) return false;
         person.state = person.state || {};
         const saved = person.state.underworldWorkChoice091;
@@ -80,7 +81,7 @@ setup.UnderworldSociety = setup.UnderworldSociety || {};
         for (const person of population) if (person && person.alive!==false && Number(person.age)>=18)
             counts[person.occupation]=(counts[person.occupation]||0)+1;
         const eligible=population.filter(p=>p && p.alive!==false && Number(p.age)>=21 && Number(p.age)<=60
-            && p.sex==="female" && !p.specialRole && !p.councilRole
+            && !p.specialRole && !p.councilRole
             && !p.state?.departedFromBastion && !p.state?.expeditionAwayId && !p.state?.investigationMissing
             && !p.state?.underworldMinorHistory091 && !S.minorHistory091()[p.id]
             && ["unemployed","server","vendor","porter","laborer","worker"].includes(p.occupation)
@@ -133,7 +134,7 @@ setup.UnderworldSociety = setup.UnderworldSociety || {};
                 || person.state?.investigationMissing || person.occupation!=="escort")) {
                 S.ensureWorkers(population);
                 workforceCache.set(population,population.filter(p=>p&&p.alive!==false&&Number(p.age)>=18
-                    && p.sex==="female"&&p.occupation==="escort"&&!p.state?.departedFromBastion&&!p.state?.investigationMissing).slice(0,3));
+                    && p.occupation==="escort"&&!p.state?.departedFromBastion&&!p.state?.investigationMissing).slice(0,3));
             }
         }
         return population;

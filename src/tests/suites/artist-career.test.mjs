@@ -19,7 +19,9 @@ export function registerArtistCareer107Tests(h) {
         if (trait) setup.CharacterCreation.ensureCharacter().traits.push('artisticMind');
         setup.Economy.inventory().push('salvagedMetal','wire');
         assert(A.buyTools());
-        const object=A.craft('hangingIron');
+        // The creation roll has its own tests: a plain success here.
+        const roll=A.craftCheck;A.craftCheck=()=>({outcome:'success',chance:100});
+        let object;try{object=A.craft('hangingIron');}finally{A.craftCheck=roll;}
         assert(object,'must craft at home with real inventory');
         assert(!setup.Economy.inventory().includes('wire') && !setup.Economy.inventory().includes('salvagedMetal'));
         return {A,object};
@@ -78,7 +80,11 @@ export function registerArtistCareer107Tests(h) {
         const traits=setup.CharacterCreation.ensureCharacter().traits;
         traits.push('artisticMind');
         home();setup.Economy.inventory().push('salvagedMetal','wire');
-        const another=A.craft('hangingIron');assert(another);
+        // The creation roll has its own tests; here a disaster would leave
+        // nothing to compare, so this second work is made without one.
+        const roll=A.craftCheck;A.craftCheck=()=>({outcome:'success',chance:100});
+        let another;try{another=A.craft('hangingIron');}finally{A.craftCheck=roll;}
+        assert(another);
         assert(another.quality>=1&&another.quality<=5);
         assert(A.value(another)>=value || another.quality>=quality);
     });

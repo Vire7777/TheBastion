@@ -812,6 +812,11 @@ setup.CouncilHouse.addAdvancedEvidence = function (caseRecord, evidenceIds) {
             added.push(id);
         }
     });
+    // A suspect swears there was a dead dog in the sack: the first word of a
+    // dog in years opens its page in the bestiary (whether or not it is a lie).
+    if (added.includes("deadDogClaim") && setup.Achievements && typeof setup.Achievements.noteCreature === "function") {
+        setup.Achievements.noteCreature("dog");
+    }
     const definition = setup.CouncilHouse.advancedDefinition(caseRecord);
     caseRecord.contradictions = Array.isArray(caseRecord.contradictions) ? caseRecord.contradictions : [];
     const evidence = new Set(caseRecord.evidence);
