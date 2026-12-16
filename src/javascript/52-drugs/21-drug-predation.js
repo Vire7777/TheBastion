@@ -362,6 +362,7 @@ setup.DrugPredation = setup.DrugPredation || {};
             setup.Economy.credit(price);
             DP.handOver(who, lot);
             DP.exploited(who, client, 12);
+            if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "drugSqueezed", kind: "grudge", people: [who] });
             return { text: setup.t("drugs.predation.client.squeeze.done", Object.assign({ price }, values)) };
         }
         if (choice === "credit") {
@@ -371,6 +372,7 @@ setup.DrugPredation = setup.DrugPredation || {};
             client.creditSince = client.creditSince || day();
             DP.handOver(who, lot, "playerGift");
             DP.exploited(who, client, 4);
+            if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "drugCredit", kind: "leverage", people: [who] });
             return { text: setup.t("drugs.predation.client.credit.done", Object.assign({ owed: client.credit }, values)) };
         }
         if (choice === "goodWord") {
@@ -381,6 +383,7 @@ setup.DrugPredation = setup.DrugPredation || {};
             if (career && typeof career.standing === "number") career.standing = clamp(career.standing + 10, -100, 100);
             relation(who, { trust: 6, fear: 6 });
             DP.exploited(who, client, 10);
+            if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "drugGoodWord", kind: "leverage", people: [who] });
             return { text: setup.t("drugs.predation.client.goodWord.done", values) };
         }
         if (choice === "favour") {
@@ -391,6 +394,7 @@ setup.DrugPredation = setup.DrugPredation || {};
             setup.Economy.credit(loot);
             DP.handOver(who, lot, "playerGift");
             DP.exploited(who, client, 10);
+            if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "drugTheft", kind: "leverage", people: [who] });
             if (roll(adverse(20))) {
                 who.jobLossRisk = (Number(who.jobLossRisk) || 0) + 1;
                 relation(who, { resentment: 10 });
@@ -404,6 +408,7 @@ setup.DrugPredation = setup.DrugPredation || {};
             DP.handOver(who, lot, "playerGift");
             client.intimate += 1;
             DP.exploited(who, client, 30);
+            if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "drugIntimate", kind: "grudge", people: [who] });
             DP.ensure().cruelty += 2;
             if (setup.GameTime && typeof setup.GameTime.advance === "function") setup.GameTime.advance(45);
             return { text: setup.t("drugs.predation.client.intimate.done", values) };
@@ -435,6 +440,7 @@ setup.DrugPredation = setup.DrugPredation || {};
         });
         client.resentment = clamp(client.resentment + 10, 0, 100);
         DP.ensure().cruelty += 1;
+        if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "drugCollected", kind: "grudge", people: [who], witnesses: 1 });
         if (result.success) {
             // Fear finds money where there was none: they borrow, sell or steal it.
             const paid = Math.min(client.credit, Math.max(available, Math.ceil(client.credit * 0.6)));

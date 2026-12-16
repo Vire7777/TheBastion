@@ -255,6 +255,7 @@
         }
         SW.career().standing = clamp(SW.career().standing - 5, 0, 100);
         setup.Reputation.individual.change(client, { familiarity: 2, affinity: -15, trust: -25, resentment: 15 });
+        if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "sexWorkTheft", kind: "grudge", people: [client] });
         if (SW.rollDanger(profile, 2)) return SW.openDanger("caughtStealing");
         return SW.closeSession("caughtStealing", {
             countMeeting: false, resultKey: "lower.sexwork.trouble.steal.caught", values: { name: nameOf(client) }, tone: "bad"
@@ -325,6 +326,7 @@
                 SW.riskState().bannedUntil = Math.max(SW.riskState().bannedUntil, day() + 5);
             }
             setup.Reputation.individual.change(who, { familiarity: 3, affinity: -10, trust: -10, fear: lost ? 0 : 6, resentment: 10 });
+            if (setup.WorldMemory) setup.WorldMemory.deed({ scene: { partner: "sexWorkPartner", stiBlame: "sexWorkIllness", theftAccusation: "sexWorkTheft" }[trouble.kind] || "sexWorkFight", kind: "grudge", people: [who], witnesses: 1 });
             SW.finishTrouble(`lower.sexwork.trouble.fight.${lost ? "lost" : "won"}`, values, "bad");
         };
         if (!setup.FightMinigame || typeof setup.FightMinigame.start !== "function") return done(null);
@@ -357,12 +359,14 @@
             }
             career.standing = clamp(career.standing - 5, 0, 100);
             setup.Reputation.individual.change(who, { familiarity: 2, affinity: -8, trust: -8, resentment: 8 });
+            if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "sexWorkIllness", kind: "grudge", people: [who], witnesses: 1 });
             if (SW.rollDanger(SW.profileFor(who), 1.2)) return SW.troubleFight(who, trouble, values);
             return SW.finishTrouble("lower.sexwork.trouble.stiBlame.scandal", values, "bad");
         }
         if (trouble.kind === "partner") {
             if (choice === "pay") {
                 SW.takeLoss(6);
+                if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "sexWorkPartner", kind: "leverage", people: [who] });
                 return SW.finishTrouble("lower.sexwork.trouble.partner.paid", values, "neutral");
             }
             const result = SW.troubleResolve(who, "sexWorkCalmPartner", trouble.real === false ? 20 : 26, { empathy: 5, persuasion: 4, composure: 3 });
@@ -497,6 +501,7 @@
             setup.PlayerState.adjustStress(16);
             setup.PlayerState.setHealth(clamp(Number(setup.PlayerState.health()) - 3, 1, 100));
             guards.forEach(g => setup.Reputation.individual.change(g, { familiarity: 4 }));
+            if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "sexWorkGuards", kind: "leverage", people: guards });
             return SW.finishTrouble("lower.sexwork.trouble.guardDemand.complied", values, "bad");
         }
         if (choice === "bribe") {
@@ -507,6 +512,7 @@
         if (result.success) {
             risks.guardEscalation = Math.max(0, risks.guardEscalation - 1);
             guards.forEach(g => setup.Reputation.individual.change(g, { familiarity: 2, affinity: -4, resentment: 6 }));
+            if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "sexWorkGuards", kind: "grudge", people: guards });
             return SW.finishTrouble("lower.sexwork.trouble.guardDemand.refused", values, "neutral");
         }
         return SW.guardsBeat(trouble, values);

@@ -807,7 +807,11 @@ setup.CityCrises = setup.CityCrises || {};
             if (choice === "real") {
                 setup.Economy.credit(CC.NAME_BOUNTY); values.name = nameOf(known);
                 if (known && setup.NPCEconomy) setup.NPCEconomy.changeStock(known, "food", -2);
-                if (known && roll(50)) { relate(known, { affinity: -20, trust: -20, resentment: 25 }); districtRep(10, -3, "crisisInformer"); return result("realKnown", "bad"); }
+                if (known && roll(50)) {
+                    relate(known, { affinity: -20, trust: -20, resentment: 25 }); districtRep(10, -3, "crisisInformer");
+                    if (setup.WorldMemory) setup.WorldMemory.deed({ scene: "names", kind: "grudge", people: [known] });
+                    return result("realKnown", "bad");
+                }
                 return result("real", "neutral");
             }
             if (choice === "innocent") {
@@ -817,6 +821,7 @@ setup.CityCrises = setup.CityCrises || {};
                     setup.Economy.credit(CC.NAME_BOUNTY); s.marks.cruel++;
                     if (hated && setup.NPCEconomy) setup.NPCEconomy.changeStock(hated, "food", -3);
                     if (hated) relate(hated, { resentment: 15 });
+                    if (hated && setup.WorldMemory) setup.WorldMemory.deed({ scene: "names", kind: "grudge", people: [hated] });
                     return result("innocentOk", "neutral");
                 }
                 bastionRep(-2, "crisisFalseName"); values.fine = Math.min(tokens(), 5); setup.Economy.pay(values.fine);
@@ -1061,4 +1066,47 @@ setup.CityCrises = setup.CityCrises || {};
             CC.onTimeStep(minutes);
         }, 81);
     }
+
+    /* v0.4.0: the world remembers. A choice during a crisis stays with the
+     * person it touched and with a few adults who saw it (SocialAftermath,
+     * SocialRipples). [scene, kind, person concerned, onlookers, onlookers' kind] */
+    CC.MEMORY = Object.freeze({
+        queue: { yield: ["waterYield", "respect", null, 2], shoveOk: ["waterShove", "grudge", null, 2], shoveFail: ["waterShove", "grudge", null, 2] },
+        thirsty: { give: ["waterGiven", "gratitude", "actor", 1, "respect"], sell: ["waterSold", "grudge", "actor", 0],
+            favour: ["waterForFavour", "grudge", "actor", 0], refuse: ["waterRefused", "grudge", "actor", 0] },
+        boarded: { nail: ["boardedNailed", "grudge", null, 2], pryOk: ["boardedFreed", "respect", null, 2] },
+        remedy: { exposeOk: ["charlatanExposed", "respect", null, 2], partner: ["charlatanPartner", "grudge", null, 1] },
+        child: { assembly: ["childSheltered", "respect", null, 2], home: ["childSheltered", "respect", null, 2] },
+        planks: { report: ["planksReported", "grudge", null, 2], stopOk: ["planksStopped", "respect", null, 1] },
+        granary: { wounded: ["riotWounded", "gratitude", null, 2], woundedHurt: ["riotWounded", "gratitude", null, 2],
+            guards: ["riotGuards", "grudge", null, 2], guardsHurt: ["riotGuards", "grudge", null, 2] },
+        lost: { guide: ["ashGuide", "respect", null, 1], robOk: ["ashRob", "grudge", null, 1], robFail: ["ashRob", "grudge", null, 1] },
+        masks: { cloths: ["ashCloths", "gratitude", null, 2] },
+        racks: { scrape: ["ironScrape", "respect", null, 1], scrapeHurt: ["ironScrape", "respect", null, 1] },
+        swarm: { help: ["locustHelp", "respect", null, 2], hoardOk: ["locustHoard", "grudge", null, 1] },
+        galleries: { volunteerOk: ["rondesVolunteer", "respect", null, 1], send: ["rondesSent", "grudge", null, 1] },
+        nests: { smoke: ["nestsBurnt", "gratitude", null, 2], smokeStung: ["nestsBurnt", "gratitude", null, 2], lootOk: ["nestsLooted", "grudge", null, 1] },
+        hunt: { huntOk: ["viperHunt", "respect", null, 1] },
+        webs: { burn: ["websBurnt", "respect", null, 1], burnHurt: ["websBurnt", "respect", null, 1] }
+    });
+    const answerBeforeMemory = CC.answer;
+    CC.answer = function (crisis, scene, choice, actor) {
+        const outcome = answerBeforeMemory.apply(this, arguments);
+        const suffix = outcome && String(outcome.key || "").split(".result.")[1];
+        const rule = suffix && CC.MEMORY[scene] && CC.MEMORY[scene][suffix];
+        if (rule && setup.WorldMemory) setup.WorldMemory.deed({ scene: rule[0], kind: rule[1],
+            people: rule[2] === "actor" && actor ? [actor] : [], witnesses: rule[3], witnessKind: rule[4] });
+        return outcome;
+    };
+    /* A death the player caused is not forgotten by the family. */
+    const finishBeforeMemory = CC.finishCrisis;
+    CC.finishCrisis = function (crisis) {
+        const result = finishBeforeMemory.apply(this, arguments);
+        const scenes = { refusedWater: "waterRefusedDeath", sentRondes: "rondesSentDeath" };
+        (crisis && crisis.links || []).forEach(link => {
+            if (!link.died || !scenes[link.kind] || !setup.WorldMemory) return;
+            setup.WorldMemory.deed({ scene: scenes[link.kind], kind: "grudge", people: setup.WorldMemory.kin(person(link.personId)) });
+        });
+        return result;
+    };
 }());

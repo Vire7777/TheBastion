@@ -34,3 +34,46 @@
     margin-top: 1.15rem;
     font-weight: 700;
 }
+
+/* =========================================================
+   OPTIONAL COMPACT LAYOUT (v0.4.0, off by default)
+   Set by setup.CompactLayout on <html>: less space between
+   paragraphs, blocks and actions, so a long scene fits on a
+   laptop screen. The usual layout is unchanged.
+   ========================================================= */
+
+html.soupir-compact body {
+    line-height: 1.42;
+}
+
+html.soupir-compact {
+    --action-gap: 0.5rem;
+}
+
+html.soupir-compact .story-text-block {
+    gap: 0.6rem;
+}
+
+html.soupir-compact .story-text-block + .story-text-block,
+html.soupir-compact .story-text-block + .creation-scene-note,
+html.soupir-compact .creation-scene-note + .story-text-block,
+html.soupir-compact .creation-scene-note + .passage-actions,
+html.soupir-compact .story-text-block + .passage-actions {
+    margin-top: 1.6rem;
+}
+
+html.soupir-compact .passage-actions {
+    margin-top: 0.8rem;
+}
+
+html.soupir-compact .passage p {
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+@media screen and (min-width: 900px) {
+    html.soupir-compact #story {
+        margin-top: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+}

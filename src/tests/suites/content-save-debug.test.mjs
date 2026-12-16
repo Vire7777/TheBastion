@@ -896,7 +896,7 @@ export function registerContentSaveDebugTests(h) {
         const saved = context.settings.soupirTextSize, root = context.document.documentElement;
         if (!root.style) root.style = {};
         try {
-            for (const [id, percent] of [["normal", 100], ["large", 112], ["larger", 125]]) {
+            for (const [id, percent] of [["smaller", 80], ["small", 90], ["normal", 100], ["large", 112], ["larger", 125]]) {
                 context.settings.soupirTextSize = id;
                 setup.TextSize.apply();
                 assert.equal(root.style.fontSize, percent + "%");
@@ -909,6 +909,25 @@ export function registerContentSaveDebugTests(h) {
             }
             const base = fs.readFileSync(path.join(STYLES, "00-core", "10-base.css"), "utf8");
             assert(!/font-size:\s*16px/.test(base), "the body text must follow the root size");
+            /* v0.4.0: an optional compact layout, off by default, set as a class on <html>. */
+            assert.equal(runtime.settingValues.get("soupirCompactLayout"), false, "the usual layout stays the default");
+            const classes = new Set();
+            const savedList = root.classList;
+            root.classList = { toggle: (name, on) => { if (on) classes.add(name); else classes.delete(name); } };
+            try {
+                context.settings.soupirCompactLayout = true;
+                setup.CompactLayout.apply();
+                assert(classes.has("soupir-compact"));
+                context.settings.soupirCompactLayout = false;
+                setup.CompactLayout.apply();
+                assert(!classes.has("soupir-compact"));
+            } finally {
+                root.classList = savedList;
+                context.settings.soupirCompactLayout = false;
+            }
+            for (const lang of ["en", "fr", "es", "hu"]) assert(setup.CompactLayout.COPY[lang].label && setup.CompactLayout.COPY[lang].description, lang);
+            const narrative = fs.readFileSync(path.join(STYLES, "00-core", "40-narrative.css"), "utf8");
+            assert(narrative.includes("html.soupir-compact .story-text-block"), "the compact layout has its rules");
         } finally {
             context.settings.soupirTextSize = saved;
             setup.TextSize.apply();

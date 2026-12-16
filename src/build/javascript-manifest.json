@@ -842,8 +842,32 @@
             "path": "85-expedition-yard/74-expedition-companions.js"
           },
           {
+            "id": "crew-acts",
+            "path": "85-expedition-yard/74b-expedition-crew-acts.js"
+          },
+          {
             "id": "field",
             "path": "85-expedition-yard/75-expedition-field.js"
+          },
+          {
+            "id": "crew-aftermath",
+            "path": "85-expedition-yard/76-expedition-crew-aftermath.js"
+          },
+          {
+            "id": "crew-acts-copy",
+            "path": "85-expedition-yard/77-expedition-crew-acts-copy.js"
+          },
+          {
+            "id": "crew-acts-copy-fr",
+            "path": "85-expedition-yard/77-expedition-crew-acts-copy-fr.js"
+          },
+          {
+            "id": "crew-acts-copy-es",
+            "path": "85-expedition-yard/77-expedition-crew-acts-copy-es.js"
+          },
+          {
+            "id": "crew-acts-copy-hu",
+            "path": "85-expedition-yard/77-expedition-crew-acts-copy-hu.js"
           }
         ]
       },
@@ -2893,6 +2917,42 @@
       "path": "50-npc/49-npc-social-ripples-translations-hu.js",
       "after": [
         "npc.social-ripples-translations"
+      ]
+    },
+    {
+      "id": "npc.world-memory",
+      "path": "50-npc/48y-world-memory.js",
+      "after": [
+        "npc.social-ripples",
+        "npc.social-aftermath"
+      ]
+    },
+    {
+      "id": "npc.world-memory-copy",
+      "path": "50-npc/48z-world-memory-copy.js",
+      "after": [
+        "npc.world-memory"
+      ]
+    },
+    {
+      "id": "npc.world-memory-copy-fr",
+      "path": "50-npc/48z-world-memory-copy-fr.js",
+      "after": [
+        "npc.world-memory-copy"
+      ]
+    },
+    {
+      "id": "npc.world-memory-copy-es",
+      "path": "50-npc/48z-world-memory-copy-es.js",
+      "after": [
+        "npc.world-memory-copy"
+      ]
+    },
+    {
+      "id": "npc.world-memory-copy-hu",
+      "path": "50-npc/48z-world-memory-copy-hu.js",
+      "after": [
+        "npc.world-memory-copy"
       ]
     },
     {
@@ -7281,10 +7341,54 @@
       ]
     },
     {
+      "id": "district.expedition-yard.crew-acts",
+      "path": "85-expedition-yard/74b-expedition-crew-acts.js",
+      "after": [
+        "district.expedition-yard.companions"
+      ]
+    },
+    {
       "id": "district.expedition-yard.field",
       "path": "85-expedition-yard/75-expedition-field.js",
       "after": [
-        "district.expedition-yard.companions"
+        "district.expedition-yard.companions",
+        "district.expedition-yard.crew-acts"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.crew-aftermath",
+      "path": "85-expedition-yard/76-expedition-crew-aftermath.js",
+      "after": [
+        "district.expedition-yard.field",
+        "npc.world-memory"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.crew-acts-copy",
+      "path": "85-expedition-yard/77-expedition-crew-acts-copy.js",
+      "after": [
+        "district.expedition-yard.crew-aftermath"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.crew-acts-copy-fr",
+      "path": "85-expedition-yard/77-expedition-crew-acts-copy-fr.js",
+      "after": [
+        "district.expedition-yard.crew-acts-copy"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.crew-acts-copy-es",
+      "path": "85-expedition-yard/77-expedition-crew-acts-copy-es.js",
+      "after": [
+        "district.expedition-yard.crew-acts-copy"
+      ]
+    },
+    {
+      "id": "district.expedition-yard.crew-acts-copy-hu",
+      "path": "85-expedition-yard/77-expedition-crew-acts-copy-hu.js",
+      "after": [
+        "district.expedition-yard.crew-acts-copy"
       ]
     }
   ],

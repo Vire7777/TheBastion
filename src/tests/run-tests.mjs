@@ -232,6 +232,8 @@ import { registerSpecialisedVoices045Tests } from "./suites/specialised-voices.t
 import { registerHumanDialogues043Tests } from "./suites/human-dialogues.test.mjs";
 import { registerLanguagePacksTests } from "./suites/language-packs.test.mjs";
 import { registerWorkshopOrdersTests, registerListTextKeysTests } from "./suites/workshop-orders.test.mjs";
+import { registerWorldMemoryTests } from "./suites/world-memory.test.mjs";
+import { registerExpeditionCrewActsTests } from "./suites/expedition-crew-acts.test.mjs";
 import { registerCareerViabilityTests } from "./suites/career-viability.test.mjs";
 import { registerCouncilWitnessesTests } from "./suites/council-witnesses.test.mjs";
 
@@ -547,6 +549,8 @@ registerBetaTelemetry121Tests(harness);
 registerClaudeFixes126Tests(harness);
 registerLanguagePacksTests(harness);
 registerWorkshopOrdersTests(harness);
+registerWorldMemoryTests(harness);
+registerExpeditionCrewActsTests(harness);
 registerListTextKeysTests(harness);
 registerCareerViabilityTests(harness);
 registerCouncilWitnessesTests(harness);

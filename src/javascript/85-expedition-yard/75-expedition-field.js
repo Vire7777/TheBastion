@@ -61,7 +61,7 @@
         // the old cap of 6 made a full crew's checkpoint unreadable after departure.
         requireField(Array.isArray(r.crew)&&r.crew.length>=2&&r.crew.length<=8&&r.crew[0]?.id===0&&new Set(r.crew.map(c=>c?.id)).size===r.crew.length,"crew");
         for(const c of r.crew){
-            requireField(record(c)&&Number.isInteger(c.id)&&["fit","injured","safe","waiting","dead"].includes(c.status),"crew status");
+            requireField(record(c)&&Number.isInteger(c.id)&&["fit","injured","safe","waiting","dead","gone"].includes(c.status),"crew status");
             if(c.id!==0)requireField(record(c.profile363)&&typeof c.profile363.sourceId==="string"&&!c.profile363.fictional&&record(c.profile363.relation)&&record(c.profile363.initial)&&Array.isArray(c.profile363.links),"crew profile");
         }
         if(entry){const ids=r.crew.slice(1).map(c=>c.profile363.sourceId);requireField(ids.length===(entry.crewIds||[]).length&&ids.every((id,i)=>id===entry.crewIds[i]),"roster mismatch");}

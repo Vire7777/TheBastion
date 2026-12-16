@@ -87,6 +87,7 @@ export function registerDrugPredationTests(h) {
             assert.ok(setup.Economy.tokens() > money);
             assert.equal(setup.Drugs.inventoryDoseCount(), 1);
             assert.ok(DP().client(who).resentment >= 12);
+            assert.ok(setup.SocialAftermath.entries(who).some(e => e.scene === "drugSqueezed" && e.kind === "grudge"), "the client remembers it");
             assert.equal(DP().canExploit(who), false, "once a day");
         } finally { restore(); }
     });

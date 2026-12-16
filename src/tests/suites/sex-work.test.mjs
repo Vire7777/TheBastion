@@ -600,8 +600,10 @@ export function registerSexWorkTests(h) {
         let index = SW.guardVisit();
         assert.equal(risks.troubles[index].kind, "guardDemand");
         assert.equal(risks.troubles[index].guardIds.length, 2);
+        const firstGuards = risks.troubles[index].guardIds.map(id => setup.NPC.personById(id)).filter(Boolean);
         SW.answerTrouble(index, "comply");
         assert.equal(risks.guardEscalation, 1);
+        firstGuards.filter(g => Number(g.age) >= 18).forEach(g => assert(setup.SocialAftermath.entries(g).some(e => e.scene === "sexWorkGuards" && e.kind === "leverage"), "the guards hold it over the player"));
         assert(risks.guardNextDay > setup.WorldState.currentDay(), "They announce they will come back");
         index = SW.guardVisit();
         assert.equal(risks.troubles[index].guardIds.length, 3, "More guards the second time");

@@ -414,7 +414,7 @@ export function specialAdapters(S) {
        the published departure, plays the field with the v9 driver, then
        comes home. Its "grade" is 0 once it has completed one expedition. */
     const XE = S.ExpeditionYard;
-    const xMemo = { completed: 0, lastWorkedDay: 0, salary: 0, outcomes: [] };
+    const xMemo = { completed: 0, lastWorkedDay: 0, salary: 0, outcomes: [], acts: [], dead: 0, gone: 0 };
     function expeditionEnroll(ctx) {
         if (XE.activePlayerEnrollment?.()) return true;
         const P = S.PlayerState, now = XE.currentAbsoluteMinute();
@@ -456,6 +456,9 @@ export function specialAdapters(S) {
         XE.Field364.load(run);
         const pilot = playField(S, { strategy: "cautious" });
         if (!pilot.ended || !run.reportPrepared) { ctx.block("expeditionUnresolved:" + pilot.reason); return false; }
+        const fieldRun = S.ExpeditionLab.active;
+        if (fieldRun && fieldRun.acts040) { for (const l of fieldRun.acts040.log) xMemo.acts.push(l.act + ":" + l.choice); }
+        if (fieldRun) { xMemo.dead += fieldRun.crew.filter(c => c.status === "dead").length; xMemo.gone += fieldRun.crew.filter(c => c.status === "gone").length; }
         const report = XE.completePlayerExpedition();
         if (S.GameModal?.close) S.GameModal.close({ silent: true });
         ctx.settle();
@@ -741,7 +744,7 @@ export function specialAdapters(S) {
                 expeditionEnroll(ctx);
                 return ok;
             },
-            stallReport: () => ({ expeditions: xMemo.completed, salary: xMemo.salary, outcomes: xMemo.outcomes })
+            stallReport: () => ({ expeditions: xMemo.completed, salary: xMemo.salary, outcomes: xMemo.outcomes, acts: xMemo.acts, crewDead: xMemo.dead, crewGone: xMemo.gone })
         },
         pegre: {
             label: "Pègre", key: "underworld", location: 10, passage: null,

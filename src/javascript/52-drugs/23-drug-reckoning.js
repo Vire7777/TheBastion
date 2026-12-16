@@ -414,4 +414,32 @@ setup.DrugReckoning = setup.DrugReckoning || {};
             DR.daily();
         }, 82);
     }
+
+    /* v0.4.0: the people who came to settle accounts remember how it went. */
+    DR.MEMORY = Object.freeze({ apologized: "respect", denied: "grudge", deniedFailed: "grudge",
+        paid: "leverage", threatened: "grudge", threatFailed: "grudge" });
+    const answerBeforeMemory = DR.answer;
+    DR.answer = function (trouble, choice) {
+        const who = trouble && person(trouble.personId);
+        const outcome = answerBeforeMemory.apply(this, arguments);
+        const kind = outcome && DR.MEMORY[String(outcome.key || "").split(".").pop()];
+        if (kind && who && setup.WorldMemory) setup.WorldMemory.deed({
+            scene: trouble.kind === "blackmail" ? "drugBlackmail" : "drugHarm", kind, people: [who] });
+        return outcome;
+    };
+    const fightBeforeMemory = DR.fightOutcome;
+    DR.fightOutcome = function (trouble, won) {
+        const who = trouble && person(trouble.personId);
+        const outcome = fightBeforeMemory.apply(this, arguments);
+        if (who && setup.WorldMemory) setup.WorldMemory.deed({
+            scene: trouble.kind === "blackmail" ? "drugBlackmail" : "drugHarm", kind: "grudge", people: [who], witnesses: 1 });
+        return outcome;
+    };
+    const confrontBeforeMemory = DR.confront;
+    DR.confront = function (dealer, intimidate) {
+        const before = DR.unconfrontedScam(dealer);
+        const outcome = confrontBeforeMemory.apply(this, arguments);
+        if (intimidate && before && dealer && setup.WorldMemory) setup.WorldMemory.deed({ scene: "drugScam", kind: "grudge", people: [dealer] });
+        return outcome;
+    };
 }());
