@@ -14,6 +14,7 @@
 # --- Ancien dossier d'images à la racine ---
 # Supprimé : la seule source des images et sons est src/assets.
 /assets/
+/portraits/
 
 # --- Tweego : on garde l'exécutable et SugarCube 2 (version 2.30.0, utilisée par les
 #     sauvegardes), pas les autres formats d'histoire ---

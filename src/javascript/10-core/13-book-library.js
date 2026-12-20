@@ -30,7 +30,7 @@ setup.BookLibrary.copy = {
         tabNovels: "Novels", tabBestiary: "Bestiary", bestiaryTitle: "The bestiary of SOUPIR",
         bestiaryIntro: "What lives beyond the walls, and sometimes within them.",
         bestiaryNote: "The others appear as you meet them: on expeditions, during the crises, in the works.",
-        habitat: "Habitat:", returnBestiary: "All creatures", bestiaryCount: "{known} of {total} creatures discovered", unknownCreature: "Unknown creature"
+        habitat: "Habitat:", returnBestiary: "All creatures", bestiaryCount: "Creatures discovered: {known} of {total}", unknownCreature: "Unknown creature"
     },
     fr: {
         menu: "Encyclopédie", title: "Les romans de SOUPIR", intro: "Retrouvez gratuitement et hors connexion les trois romans à l'origine du Bastion.",
@@ -42,7 +42,7 @@ setup.BookLibrary.copy = {
         tabNovels: "Romans", tabBestiary: "Bestiaire", bestiaryTitle: "Le bestiaire de SOUPIR",
         bestiaryIntro: "Ce qui vit au-delà des murs, et parfois en deçà.",
         bestiaryNote: "Les autres apparaissent quand vous les croisez : en expédition, pendant les crises, dans les ateliers.",
-        habitat: "Habitat :", returnBestiary: "Toutes les créatures", bestiaryCount: "{known} créatures découvertes sur {total}", unknownCreature: "Créature inconnue"
+        habitat: "Habitat :", returnBestiary: "Toutes les créatures", bestiaryCount: "Créatures découvertes : {known} sur {total}", unknownCreature: "Créature inconnue"
     },
     es: {
         menu: "Enciclopedia", title: "Las novelas de SOUPIR", intro: "Lee gratuitamente y sin conexión las tres novelas que inspiraron The Bastion.",
@@ -54,7 +54,7 @@ setup.BookLibrary.copy = {
         tabNovels: "Novelas", tabBestiary: "Bestiario", bestiaryTitle: "El bestiario de SOUPIR",
         bestiaryIntro: "Lo que vive más allá de los muros, y a veces dentro de ellos.",
         bestiaryNote: "Las demás aparecen cuando te cruzas con ellas: en las expediciones, durante las crisis, en los talleres.",
-        habitat: "Hábitat:", returnBestiary: "Todas las criaturas", bestiaryCount: "{known} de {total} criaturas descubiertas", unknownCreature: "Criatura desconocida"
+        habitat: "Hábitat:", returnBestiary: "Todas las criaturas", bestiaryCount: "Criaturas descubiertas: {known} de {total}", unknownCreature: "Criatura desconocida"
     },
     hu: {
         menu: "Enciklopédia", title: "A SOUPIR regényei", intro: "Olvasd el ingyen és offline a The Bastion világát ihlető három teljes regényt.",

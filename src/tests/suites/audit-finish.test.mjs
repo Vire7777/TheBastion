@@ -52,12 +52,18 @@ export function registerAuditFinish216Tests(h) {
             assert(setup.t('quarantine.p10').includes('dangereusement blessé'));
         } finally {context.settings.soupirLanguage=savedLanguage;}
     });
-    testAt(1154, 'v216: FR social aftermath avoids mixed vous/tu in narrative and direct address', () => {
+    testAt(1154, 'v216: FR social aftermath keeps narration in vous and residents in tu', () => {
         const fr=setup.translations.fr;
         for (const key of ['social.aftermath.open.grudge.hard','social.aftermath.open.respect.guarded','social.aftermath.result.answerQuiet','social.aftermath.result.gaveHelp','social.aftermath.open.rumour.grudge']) {
             const value=fr[key];
             assert(typeof value==='string',key);
-            assert(!/(?<!\p{L})(?:tu|toi|te|ta|ton|tes|tienne)(?!\p{L})/iu.test(value),`${key}: ${value}`);
+            // v0.4.0: the narrator says "vous"; residents speak to the player with "tu" inside « ».
+            // Speech is either between « » or on a line opened by a dialogue dash.
+            const speech=/«[^»]*»|^—[^\n]*/gm;
+            const quotes=(value.match(speech)||[]).join(' ');
+            const narration=value.replace(speech,' ');
+            assert(!/(?<!\p{L})(?:tu|toi|te|ta|ton|tes|tienne)(?!\p{L})/iu.test(narration),`${key} narration: ${value}`);
+            assert(!/(?<!\p{L})(?:vous|votre|vos|vôtre)(?!\p{L})/iu.test(quotes),`${key} quote: ${value}`);
         }
     });
     testAt(1155, 'v216: selected FR accents and HU bad-batch text are clean', () => {

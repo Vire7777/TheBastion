@@ -557,12 +557,14 @@ setup.BurnerPopulation = setup.BurnerPopulation || {};
         // Decide the minors' ages before generating their caregivers. A parent
         // cannot arrive aged 19 with an eight-year-old biological child.
         const teenAges=Array.from({length:recipe.t},(_,i)=>13+Math.floor(B.unit(`${id}:adolescent:${i}`)*5));
-        const childAges=Array.from({length:recipe.c},(_,i)=>6+Math.floor(B.unit(`${id}:child:${i}`)*7));
+        const childAgeLimit = [6, 12];
+        const [childMinAge, childMaxAge] = childAgeLimit;
+        const childAges=Array.from({length:recipe.c},(_,i)=>childMinAge+Math.floor(B.unit(`${id}:child:${i}`)*(childMaxAge-childMinAge+1)));
         for (let i=0;i<recipe.t;i++) {
             const person = P.withAgeLimit([13,17],()=>create(teenAges[i],"apprentice"));
             person.workLocation = [5,6,7,8,9,12][Math.floor(B.unit(`${id}:training:${i}`)*6)];person.shift=[450,870];
         }
-        for (let i=0;i<recipe.c;i++) P.withAgeLimit([0,12],()=>create(childAges[i],"child"));
+        for (let i=0;i<recipe.c;i++) P.withAgeLimit(childAgeLimit,()=>create(childAges[i],"child"));
         // The children's faces set their ages; the adults' faces keep the gap.
         const minorAges=members.map(p=>Number(p.age));
         const oldest=minorAges.length?Math.max(...minorAges):0, youngest=minorAges.length?Math.min(...minorAges):0;

@@ -104,7 +104,8 @@ body.soupir-books-open { overflow: hidden; }
 }
 
 .soupir-books-creature-unknown .soupir-books-creature-thumb {
-    filter: brightness(0) blur(1.5px);
+    /* Blurred grey shadows: a shape can be guessed, never recognised. */
+    filter: grayscale(1) brightness(0.55) contrast(1.35) blur(5px);
 }
 
 .soupir-books-creature-unknown .soupir-books-creature-name {
