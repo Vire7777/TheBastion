@@ -206,7 +206,7 @@ setup.CityCrises = setup.CityCrises || {};
         crisis.deaths.push({ id: who.id, name: nameOf(who), day: day(), cause });
         hope(-1, `crisis:${crisis.kind}:death`);
         CC.publish(crisis, `death:${who.id}`, { key: `crises.${crisis.kind}.death`, gazetteKey: `crises.${crisis.kind}.death`,
-            values: { name: nameOf(who) }, topics: ["death", CC.TOPIC[crisis.kind] || "social"], importance: 6, durationDays: 4 });
+            values: { name: nameOf(who), genders: { name: who.sex } }, topics: ["death", CC.TOPIC[crisis.kind] || "social"], importance: 6, durationDays: 4 });
         return true;
     };
 

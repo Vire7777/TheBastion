@@ -388,6 +388,7 @@ setup.NPC.voiceWeights = function (person) {
     return weights;
 };
 
+setup.NPC.VOICE_SHARPNESS = 3;
 setup.NPC.voiceLineIndex = function (person, lines, metadata, group, salt, serial) {
     if (!Array.isArray(lines) || !lines.length) return -1;
     const tags = Array.isArray(metadata) ? metadata : [];
@@ -402,7 +403,9 @@ setup.NPC.voiceLineIndex = function (person, lines, metadata, group, salt, seria
         if (tag.working && !["working", "sellingGoods", "apprenticeWork"].includes(activity)) return;
         if (tag.minimumAge && (!Number.isFinite(Number(person && person.age))
             || Number(person && person.age) < tag.minimumAge)) return;
-        const weight = weights[tag.tone || "plain"];
+        /* v0.4.0: the dominant voice now shapes about half of what a resident says
+         * (was under a third), so a quiet, suspicious person stops sounding like a chatterbox. */
+        const weight = Math.pow(Math.max(0, weights[tag.tone || "plain"]), setup.NPC.VOICE_SHARPNESS);
         if (weight > 0) candidates.push({ index, weight });
     });
     if (!candidates.length) return -1;
@@ -1056,7 +1059,7 @@ setup.NPC.refusalResult = function (person, topic, score) {
     session.attempts[topic] = (Number(session.attempts[topic]) || 0) + 1;
 
     return {
-        text: setup.NPC.dialogueLine(person, group, `${topic}:${memory.refusals[topic]}`),
+        text: setup.NPC.withTic(person, setup.NPC.dialogueLine(person, group, `${topic}:${memory.refusals[topic]}`), `refusal:${topic}:${memory.refusals[topic]}`, { asked: true }),
         followUp: {
             topic,
             severity: Math.abs(Math.min(-1, score))
@@ -1111,7 +1114,7 @@ setup.NPC.workDisclosure = function (person, exact, prefix) {
         });
     } else {
         knowledge.occupationLevel = Math.max(1, Number(knowledge.occupationLevel) || 0);
-        line = setup.NPC.dialogueLine(person, "workVague", "vague");
+        line = setup.NPC.withTic(person, setup.NPC.dialogueLine(person, "workVague", "vague"), "workVague", { asked: true });
     }
     return prefix ? `${prefix}\n\n${line}` : line;
 };
@@ -1166,6 +1169,154 @@ setup.NPC.smallTalkDialogueGroup = function (person, score) {
         return "smallTalkCold";
     }
     return "smallTalkReserved";
+};
+
+/* v0.4.0: what the resident is living through right now, most pressing first.
+ * Small talk draws on it often, so a grieving or indebted neighbour does not
+ * chat about the weather as if nothing had happened. */
+setup.NPC.livedContexts = function (person) {
+    const out = [];
+    if (!person) return out;
+    const state = person.state || {};
+    const status = kind => setup.NPCLife && typeof setup.NPCLife.getStatus === "function" && setup.NPCLife.getStatus(person, kind);
+    if (Number(state.grief) >= 50 || status("bereaved")) out.push("bereaved");
+    if (Number(state.injury) > 0 || status("injured")) out.push("injured");
+    if (status("indebted")) out.push("indebted");
+    if (status("sanctioned")) out.push("sanctioned");
+    const crisis = setup.CityCrises && typeof setup.CityCrises.activeKind === "function" ? setup.CityCrises.activeKind() : null;
+    if (crisis) out.push("crisis:" + crisis);
+    const hour = Number(setup.WorldState.currentHour()) || 0;
+    if (hour >= 22 || hour < 5) out.push("night");
+    return out;
+};
+
+/* v0.4.0: what this resident knows of the player and brings up unprompted. */
+setup.NPC.MEMORY_TOPICS = Object.freeze([
+    ["humiliation", "you_humiliated"], ["fear", "you_feared"], ["hostility", "you_feared"],
+    ["betrayal", "you_cheated"], ["money", "you_cheated"],
+    ["affection", "you_affection"], ["generosity", "you_kind"], ["kindness", "you_kind"], ["friendship", "you_friend"]
+]);
+setup.NPC.JOB_TOPICS = Object.freeze([
+    ["barracksGuard", "job_guard"], ["councilInspector", "job_inspector"], ["infirmary", "job_infirmary"],
+    ["workshop", "job_forge"], ["centralMarket", "job_market"], ["centralCourier", "job_courier"],
+    ["communalRestaurant", "job_restaurant"], ["insectWorks", "job_insect"], ["mycelium", "job_mycelium"],
+    ["warehouse", "job_warehouse"]
+]);
+setup.NPC.aboutPlayerContexts = function (person) {
+    const out = [];
+    if (!person || !setup.NPCMemory) return out;
+    const today = Number(setup.WorldState.currentDay()) || 1;
+    const memory = setup.NPCMemory.ensure(person);
+    const fresh = entry => entry && entry.weight >= 4 && today - entry.day <= 12;
+    const bad = setup.NPCMemory.strongest(person, -1), good = setup.NPCMemory.strongest(person, 1);
+    const pick = [bad, good].filter(fresh).sort((a, b) => b.weight - a.weight)[0];
+    if (pick) {
+        const topic = setup.NPC.MEMORY_TOPICS.find(([tag]) => pick.tags.includes(tag));
+        if (topic) out.push(topic[1]);
+    }
+    if (memory && memory.favorsFromNpc > 0) out.push("owesYou");
+    if (memory && memory.favorsOwed > 0) out.push("youOwe");
+    const job = setup.WorldState.employment();
+    const familiar = Number(person.playerRelation && person.playerRelation.familiarity) || 0;
+    const visible = /^(barracksGuard|councilInspector)/.test(job);
+    if (familiar >= 8 || visible) {
+        const topic = job === "none" ? [null, "job_none"] : setup.NPC.JOB_TOPICS.find(([prefix]) => job.startsWith(prefix));
+        if (topic) out.push(topic[1]);
+    }
+    return out;
+};
+
+setup.NPC.livedFollowUpFor = function (key) {
+    const base = String(key || "").replace(/Closed$/, "");
+    if (["bereaved", "injured", "indebted", "sanctioned", "night"].includes(base)) return key === base ? base : null;
+    if (base.startsWith("crisis_")) return "crisis";
+    if (["you_cheated", "you_humiliated", "you_feared"].includes(base)) return "apology";
+    if (["you_kind", "you_affection", "you_friend"].includes(base)) return key === base ? "thanks" : null;
+    if (base === "owesYou") return key === base ? "release" : null;
+    if (base === "youOwe") return "promise";
+    return null;
+};
+
+/* What a follow-up says and changes. Names come from the real records. */
+setup.NPC.resolveLivedFollowUp = function (person, id) {
+    const bank = (setup.NPC.LIVED_FOLLOWUPS || {})[setup.NPC.currentLanguage()] || setup.NPC.LIVED_FOLLOWUPS.en;
+    const entry = bank[id];
+    if (!entry) return null;
+    const session = setup.NPC.currentConversationSession(person);
+    session.livedFollowed = true;
+    const name = other => other && other.firstName ? String(other.firstName) : null;
+    const life = setup.NPCLife && typeof setup.NPCLife.getStatus === "function" ? setup.NPCLife : null;
+    let text = entry[1], values = {};
+    const change = { familiarity: 2 };
+    if (id === "bereaved") {
+        const status = life && life.getStatus(person, "bereaved");
+        const record = status && status.eventId && setup.EventLedger.findRecord(status.eventId);
+        const dead = record && record.actorIds && setup.NPC.personById(record.actorIds[0]);
+        if (name(dead)) values.dead = name(dead); else text = entry[2];
+        Object.assign(change, { trust: 2, affinity: 2 });
+    } else if (id === "indebted") {
+        const status = life && life.getStatus(person, "indebted");
+        const creditor = status && setup.NPC.personById(status.toId);
+        if (name(creditor)) Object.assign(values, { creditor: name(creditor), amount: status.amount || 0 }); else text = entry[2];
+        Object.assign(change, { trust: 2 });
+    } else if (id === "apology") {
+        Object.assign(change, { affinity: 3, respect: -1 });
+    } else if (id === "thanks") {
+        Object.assign(change, { affinity: 2 });
+    } else if (id === "release") {
+        const owed = setup.NPCMemory.favorsFromNpc(person);
+        if (owed > 0) setup.NPCMemory.settleFavorFromNpc(person, owed, true);
+        Object.assign(change, { affinity: 4, trust: 1 });
+    } else if (id === "promise") {
+        Object.assign(change, { trust: -1 });
+    } else {
+        Object.assign(change, { trust: 1, affinity: 1 });
+    }
+    if (setup.SocialActions && typeof setup.SocialActions.modifyRelation === "function") setup.SocialActions.modifyRelation(person, change);
+    return { text: setup.NPC.interpolateDialogue(text, values) };
+};
+
+/* v0.4.0: voice of each lived line, by position (same in every language). */
+setup.NPC.LIVED_VOICE_TAGS = Object.freeze({"bereaved":["reserved","warm","dry"],"bereavedClosed":["direct","reserved"],"injured":["plain","dry","direct"],"injuredClosed":["direct","reserved"],"indebted":["dry","anxious","anxious"],"indebtedClosed":["dry","anxious"],"sanctioned":["warm","direct"],"night":["warm","dry","anxious"],"crisis_water":["direct","warm"],"crisis_fever":["plain","anxious"],"crisis_cold":["plain","dry"],"crisis_riot":["plain","anxious"],"crisis_ashstorm":["plain","warm"],"crisis_ironEater":["plain","dry"],"crisis_locusts":["direct","anxious"],"crisis_rondes":["plain","warm"],"crisis_hornets":["plain","anxious"],"crisis_vipers":["direct","anxious"],"crisis_weavers":["plain","dry"],"you_kind":["reserved","warm"],"you_affection":["reserved","warm"],"you_friend":["dry","warm"],"you_humiliated":["direct","dry"],"you_feared":["anxious","reserved"],"you_cheated":["dry","direct"],"owesYou":["direct","warm"],"youOwe":["dry","direct"],"job_guard":["plain","direct"],"job_inspector":["anxious","dry"],"job_infirmary":["anxious","warm"],"job_forge":["dry","plain"],"job_market":["direct","warm"],"job_courier":["plain","dry"],"job_restaurant":["dry","warm"],"job_insect":["plain","dry"],"job_mycelium":["anxious","dry"],"job_warehouse":["plain","dry"],"job_none":["direct","warm"]});
+setup.NPC.livedSmallTalk = function (person, group, salt) {
+    /* Their own troubles first, then what they hold against or for the player,
+     * then the city and the hour, then the player's work. */
+    const lived = setup.NPC.livedContexts(person);
+    const own = lived.filter(c => !c.startsWith("crisis:") && c !== "night");
+    const contexts = own.concat(setup.NPC.aboutPlayerContexts(person).filter(c => !c.startsWith("job_")),
+        lived.filter(c => c.startsWith("crisis:") || c === "night"),
+        setup.NPC.aboutPlayerContexts(person).filter(c => c.startsWith("job_")));
+    if (!contexts.length) return "";
+    const bank = (setup.NPC.LIVED_LINES || {})[setup.NPC.currentLanguage()] || (setup.NPC.LIVED_LINES || {}).en || {};
+    const memory = setup.NPC.ensureConversationMemory(person);
+    const serial = memory.session && memory.session.serial || 0;
+    let hash = 0;
+    for (const ch of String(person.id) + "|" + salt + "|" + serial) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
+    /* Seven times in ten: the rest of the time, ordinary chatter still happens. */
+    if (hash % 10 >= 7) return "";
+    /* Mostly the most pressing subject, sometimes the next one. */
+    const context = contexts[contexts.length > 1 && Math.floor(hash / 7) % 3 === 0 ? 1 : 0];
+    const closed = group === "smallTalkCold";
+    const key = context.startsWith("crisis:")
+        ? (closed ? "crisisClosed" : "crisis_" + context.slice(7))
+        : (closed ? context + "Closed" : context);
+    /* A cold resident with no closed line for it falls back to ordinary chatter. */
+    const lines = bank[key] || [];
+    if (!lines.length) return "";
+    /* v0.4.0: the resident's voice picks among the lines, as for ordinary chatter. */
+    const voiced = setup.NPC.voiceLineIndex(person, lines, (setup.NPC.LIVED_VOICE_TAGS || {})[key], "lived:" + key, salt, serial);
+    let index = voiced >= 0 ? voiced : Math.floor(hash / 10) % lines.length;
+    /* Never the same sentence twice in a row with the same person. */
+    if (memory.lastLivedLine === lines[index]) {
+        if (lines.length === 1) { memory.lastLivedLine = null; return ""; }
+        index = (index + 1) % lines.length;
+    }
+    memory.lastLivedLine = lines[index];
+    /* Remember what was brought up, so the player can follow it up once. */
+    const session = setup.NPC.currentConversationSession(person);
+    session.livedTopic = setup.NPC.livedFollowUpFor(key);
+    session.livedFollowed = false;
+    return lines[index];
 };
 
 setup.NPC.resolveConversationTopic = function (person, topic) {
@@ -1225,23 +1376,19 @@ setup.NPC.resolveConversationTopic = function (person, topic) {
         if (score < -10) {
             result = setup.NPC.refusalResult(person, topic, score);
         } else {
-            response = setup.NPC.wellbeingResponse(
-                person,
-                score,
-                `wellbeing:${Number(memory.topics[topic]) || 0}:${person.state && person.state.mood}`,
-                false
-            );
+            const salt = `wellbeing:${Number(memory.topics[topic]) || 0}:${person.state && person.state.mood}`;
+            /* Asked how they are, people say what is actually weighing on them. */
+            const personal = setup.NPC.livedContexts(person).filter(c => !c.startsWith("crisis:") && c !== "night");
+            response = setup.NPC.withTic(person, (personal.length && setup.NPC.livedSmallTalk(person, "smallTalkReserved", salt))
+                || setup.NPC.wellbeingResponse(person, score, salt, false), salt, { asked: true });
             affinityChange = person.personality && person.personality.empathy >= 55 ? 3 : 1;
             trustChange = 1;
             result = { text: response };
         }
     } else {
         const group = setup.NPC.smallTalkDialogueGroup(person, score);
-        response = setup.NPC.dialogueLine(
-            person,
-            group,
-            `smallTalk:${Number(memory.topics[topic]) || 0}:${person.state && person.state.mood}`
-        );
+        const salt = `smallTalk:${Number(memory.topics[topic]) || 0}:${person.state && person.state.mood}`;
+        response = setup.NPC.withTic(person, setup.NPC.livedSmallTalk(person, group, salt) || setup.NPC.dialogueLine(person, group, salt), salt);
 
         if (group === "smallTalkWarm") {
             affinityChange = 3;
@@ -1352,7 +1499,7 @@ setup.NPC.resolveConvincingAttempt = function (person, topic, method, severity) 
         return { text: answer };
     }
 
-    const failure = setup.NPC.dialogueLine(person, "convinceFailure", salt);
+    const failure = setup.NPC.withTic(person, setup.NPC.dialogueLine(person, "convinceFailure", salt), salt, { asked: true });
     memory.refusals[topic] = (Number(memory.refusals[topic]) || 0) + 1;
     relation.affinity = setup.NPC.clamp((Number(relation.affinity) || 0) - (method === "intimidation" ? 8 : 3), -100, 100);
     relation.trust = setup.NPC.clamp((Number(relation.trust) || 0) - (method === "deception" ? 6 : 3), -100, 100);
@@ -1437,3 +1584,23 @@ setup.NPC.sortForDisplay = function (people) {
 
 /* Other modules add layers to this function: see 10-core/00-extensions.js. */
 setup.Extensions.extensible("NPC.conversationAvailability");
+
+/* v0.4.0: after a resident brings up what they live through, one follow-up. */
+setup.ConversationProviders.register({
+    id: "lived-followups-040", priority: 5,
+    actionGroups(person) {
+        if (!person) return [];
+        const session = setup.NPC.currentConversationSession(person);
+        if (!session.livedTopic || session.livedFollowed) return [];
+        const bank = (setup.NPC.LIVED_FOLLOWUPS || {})[setup.NPC.currentLanguage()] || setup.NPC.LIVED_FOLLOWUPS.en;
+        const entry = bank[session.livedTopic];
+        if (!entry) return [];
+        return [{ headingKey: "conversation.category.followUp", first: true, actions: [{
+            id: "lived040:" + session.livedTopic, label: entry[0], cssClass: "is-discussion"
+        }] }];
+    },
+    resolveAction(person, actionId) {
+        if (!String(actionId).startsWith("lived040:")) return undefined;
+        return setup.NPC.resolveLivedFollowUp(person, String(actionId).slice(9)) || { text: "" };
+    }
+});

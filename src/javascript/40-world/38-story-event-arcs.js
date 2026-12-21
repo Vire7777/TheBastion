@@ -16,8 +16,8 @@ Object.assign(setup.translations.en, {
   "arc.locker47.result.help_failure": "The metal lets out a long screech. You stop pulling. On the other side, {name} carries on a second too long.\n\n\"Stop!\"\n\"You're the one making the noise!\"\n\nFootsteps approach behind the stacks. The tool is pulled out of the lock; you both move away at once and get in each other's way.\n\n\"Not that way. Go.\"\n\nYou leave in different directions. The locker is still shut.",
   "arc.locker47.result.cut_success": "You ask for your share before touching anything.\n\n\"It's not even open!\" {name} protests.\n\"Exactly.\"\n\nA hand searches one pocket, stops, tries the other. You wait. Eventually, {amount} tokens are counted into your palm.\n\n\"Right. Now help. Don't stand there giving orders.\"\n\nThis time you both get to work. The lock gives; the tools and tickets disappear into a bag. Your advance is already in your pocket. The rest will depend on the sale.",
   "arc.locker47.result.cut_failure": "\"You want me to pay you to open my own locker?\"\n\"The one someone lent you.\"\n\n{name} starts to answer, thinks better of it, and puts the tool away.\n\n\"Forget it. Don't need you.\"\n\nYou stay a little longer. An exaggerated sigh reaches you.\n\n\"What? Want paying to leave as well?\"\n\nYou get nothing. The lock hasn't budged.",
-  "arc.locker47.result.question_success": "You ask who lent them the locker.\n\n\"Someone. What difference does it make?\"\n\"I could go and fetch their key.\"\n\"There isn't another one.\"\n\"Did you ask?\"\n\n{name} looks at the lock, then at the bent end of the tool.\n\n\"Fine. All right. It's not mine.\"\n\nYou step back from the door.\n\n\"Didn't have to make me go through all that, though. You knew from the start.\"\n\nThe tool disappears into a sleeve. You haven't taken part in the break-in.",
-  "arc.locker47.result.question_failure": "\"If someone lent you this one, why not empty your own locker?\"\n\"Because it's full.\"\n\"Of what?\"\n\n{name} finally looks up.\n\n\"My things. Want to go there together? Count them all?\"\n\nYou return to the key, the loan, the number. The explanations get longer without getting clearer. Then footsteps approach and the tool is put away.\n\n\"We'll talk some other time.\"\n\nYou've got neither an admission nor an explanation you can check.",
+  "arc.locker47.answer.question_success": "You ask who lent them the locker.\n\n\"Someone. What difference does it make?\"\n\"I could go and fetch their key.\"\n\"There isn't another one.\"\n\"Did you ask?\"\n\n{name} looks at the lock, then at the bent end of the tool.\n\n\"Fine. All right. It's not mine.\"\n\nYou step back from the door.\n\n\"Didn't have to make me go through all that, though. You knew from the start.\"\n\nThe tool disappears into a sleeve.\n\n\"So? Going to tell everyone?\"",
+  "arc.locker47.answer.question_failure": "\"If someone lent you this one, why not empty your own locker?\"\n\"Because it's full.\"\n\"Of what?\"\n\n{name} finally looks up.\n\n\"My things. Want to go there together? Count them all?\"\n\nYou return to the key, the loan, the number. The explanations get longer without getting clearer.\n\n{name} turns back to the lock.\n\n\"Well? Are you helping, or counting my things?\"",
   "arc.locker47.result.reported": "You call for the guards. {name} pulls the tool out sharply.\n\n\"Wait. Wait, all right, I'll leave it.\"\n\nYou call again. The hand holding the tool is tucked against a thigh.\n\n\"Why are you doing this? It's still shut. Look!\"\n\nYou report the attempt and point out the damaged lock. The explanation about the lost key starts again, louder, and no more convincing.",
   "arc.locker47.result.silent": "You carry on down the aisle. The scraping stops behind you.\n\n\"Hey.\"\n\nYou don't turn round.\n\n\"Nothing. Never mind.\"\n\nAs you reach the corner, you hear the tool working against the lock again.",
   "arc.locker47.market.title": "THE CONTENTS OF LOCKER 47",
@@ -46,7 +46,7 @@ Object.assign(setup.translations.en, {
   "arc.locker47.owner.result.lie_failure": "\"I didn't even look in the bag.\"\n\n{owner} stops you at once.\n\n\"What bag?\"\n\nYou try to start the sentence again.\n\n\"I told you about my tools. You're telling me about a bag you didn't look in. So stop it.\"\n\nBelieving you is no longer an option. The discussion ends with the six tokens in compensation. You work out the balance: {paid} token(s) paid, {owed} still owed.\n\n\"And don't go telling people I asked you for a gift.\"",
   "arc.locker47.owner.result.paid": "You agree to pay six tokens in compensation. {owner} lets you work out what you can pay.\n\n\"It's not just to replace the lock, you understand?\"\n\"I understand.\"\n\"Right.\"\n\nA moment passes.\n\n\"Now I'll have to go looking. Find some that hold up reasonably well. Don't even know if...\"\n\nThe sentence trails off. Together you check the balance: {paid} token(s) paid, {owed} still owed out of six. You're allowed to leave; there's no attempt to keep the conversation going.",
   "arc.locker47.owner.result.threaten_success": "You take a step closer.\n\n\"Going to keep this up much longer?\"\n\n{owner} backs away, then looks over their shoulder. You advance again.\n\n\"I'm asking if we're done.\"\n\"Yes.\"\n\nYou stay close enough to make that voice speak again.\n\n\"Yes, we're done. Keep your tokens.\"\n\nYou pass. No more questions follow.",
-  "arc.locker47.owner.result.threaten_failure": "You threaten {owner}. The reply comes almost in your face.\n\n\"Aren't you ashamed of yourself?\"\n\nYou repeat the warning.\n\n\"My tools! I'm asking about my tools, and this is what you do?\"\n\nThe voice carries down the passage. You gesture for quiet; that only makes it worse.\n\n\"No. You wanted to scare me, now you can listen.\"\n\nThe complaint continues loudly enough that your threat doesn't stay between the two of you. You've won neither silence nor retreat.",
+  "arc.locker47.owner.result.threaten_failure": "You threaten {owner}. The reply comes almost in your face.\n\n\"Aren't you ashamed of yourself?\"\n\nYou repeat the warning.\n\n\"My tools! I'm asking about my tools, and this is what you do?\"\n\nThe voice carries down the passage. You gesture for quiet; that only makes it worse.\n\n\"No. You wanted to scare me, now you can listen.\"\n\nThe complaint continues loudly enough that your threat doesn't stay between the two of you.",
   "arc.smallDebt.title": "FIVE TOKENS UNTIL NEXT WEEK",
   "arc.smallDebt.lead": "{name} catches up with you between two stalls. You've talked before, though not enough for this to be easy. \"Could you spare five tokens? Just till next week.\" A glance at the shoppers, then back at you. \"I'll pay you back, all right? I'm not asking you to give them to me.\"",
   "arc.smallDebt.choice.lend": "Lend five tokens",
@@ -214,8 +214,10 @@ SA.openLocker47 = function (instance) {
     const name = SA.name(thief);
     setup.ContextEvents.openScene(setup.t("arc.locker47.title"), content => {
         setup.ContextEvents.paragraph(content, setup.t("arc.locker47.lead", { name }));
+        setup.ContextEvents.answers(content, instance);
+        const admitted = (instance.asked || []).some(entry => entry && entry.admitted);
         const actions = ARCSE.actions(content);
-        setup.ContextEvents.addButton(actions, setup.t("arc.locker47.choice.help"), () => {
+        if (!admitted) setup.ContextEvents.addButton(actions, setup.t("arc.locker47.choice.help"), () => {
             const result = SA.resolve(thief, "locker47Force", 8, ["mechanics", "strength", "deception"], "work");
             if (result.success) {
                 SA.startLocker47(thief, false, instance.ownerId);
@@ -225,7 +227,7 @@ SA.openLocker47 = function (instance) {
             SA.rel(thief, { familiarity: 2, respect: -1 });
             return SA.finish(instance, "arc.locker47", "help_failure", "bad", { name });
         });
-        setup.ContextEvents.addButton(actions, setup.t("arc.locker47.choice.cut"), () => {
+        if (!admitted) setup.ContextEvents.addButton(actions, setup.t("arc.locker47.choice.cut"), () => {
             const result = SA.resolve(thief, "locker47Cut", 8, ["commerce", "intimidation", "streetwise"]);
             if (result.success) {
                 SA.credit(2);
@@ -236,10 +238,12 @@ SA.openLocker47 = function (instance) {
             SA.rel(thief, { familiarity: 2, affinity: -1, respect: -1 });
             return SA.finish(instance, "arc.locker47", "cut_failure", "neutral", { name });
         });
-        setup.ContextEvents.addButton(actions, setup.t("arc.locker47.choice.question"), () => {
+        if (!setup.ContextEvents.asked(instance, "question")) setup.ContextEvents.addButton(actions, setup.t("arc.locker47.choice.question"), () => {
             const result = SA.resolve(thief, "locker47Question", 7, ["instinct", "reasoning", "observation"]);
-            return SA.finish(instance, "arc.locker47", result.success ? "question_success" : "question_failure", result.success ? "good" : "neutral", { name });
-        });
+            /* v0.4.0: asking keeps the scene open; an admission leaves only report or silence. */
+            return setup.ContextEvents.ask(instance, "question", `arc.locker47.answer.question_${result.success ? "success" : "failure"}`,
+                setup.ContextEvents.withGenders(instance, { name }), { admitted: result.success });
+        }, { className: "is-discussion" });
         setup.ContextEvents.addButton(actions, setup.t("arc.locker47.choice.report"), () => {
             SA.rel(thief, { familiarity: 3, affinity: -4, trust: -4, resentment: 4 });
             setup.Reputation.district.change(SA.LOCATIONS.warehouses, 1, "locker47Reported");

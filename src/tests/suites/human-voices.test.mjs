@@ -9,6 +9,10 @@ const styleOverrides = JSON.parse(fs.readFileSync(new URL("../../reference/edito
 // v152 retains the exact historical snapshots except for explicitly reviewed,
 // localized revisions recorded in the campaign's before/after ledger.
 const v317Overrides = JSON.parse(fs.readFileSync(new URL("../../reference/editorial/v0.3.17/dialogue-overrides-044.json", import.meta.url), "utf8"));
+// v0.4.0: residents address the player with "tu" (officials keep "vous").
+const v040Overrides = JSON.parse(fs.readFileSync(new URL("../../reference/editorial/v0.4.0/dialogue-overrides-044.json", import.meta.url), "utf8"));
+// v0.4.0: some endings became in-scene answers (result.* -> answer.*).
+const v040Renamed = JSON.parse(fs.readFileSync(new URL("../../reference/editorial/v0.4.0/renamed-keys.json", import.meta.url), "utf8"));
 const v152Editorial = JSON.parse(fs.readFileSync(new URL("../../reference/editorial/v0.2.152/AVANT_APRES.json", import.meta.url), "utf8"));
 const v152Revisions = Object.fromEntries(Object.entries(v152Editorial.entries)
     .filter(([key]) => key in corpus.keyed)
@@ -74,8 +78,8 @@ export function registerHumanVoices044Tests(h) {
         assert.equal(Object.keys(v152Revisions).length,16,'only the 16 reviewed v152 corpus keys may override historical snapshots');
         assert.equal(Object.values(v152Revisions).reduce((sum,row)=>sum+Object.keys(row).length,0),47,'all 47 reviewed localized revisions remain enumerated');
         for (const [key, row] of Object.entries(corpus.keyed)) for (const lang of Object.keys(languages)) {
-            const expected=v317Overrides[key]?.[lang] ?? v152Revisions[key]?.[lang]?.after ?? styleOverrides[key]?.[lang] ?? v104Overrides[key]?.[lang] ?? row[lang];
-            assert.equal(normalizeFrenchQuotes(setup.translations[lang][key],lang),normalizeFrenchQuotes(expected,lang),`${lang}/${key}`);
+            const expected=v040Overrides[key]?.[lang] ?? v317Overrides[key]?.[lang] ?? v152Revisions[key]?.[lang]?.after ?? styleOverrides[key]?.[lang] ?? v104Overrides[key]?.[lang] ?? row[lang];
+            assert.equal(normalizeFrenchQuotes(setup.translations[lang][v040Renamed[key]||key],lang),normalizeFrenchQuotes(expected,lang),`${lang}/${key}`);
         }
         for (const [key,row] of Object.entries(v152Revisions)) {
             assert(key in corpus.keyed,`untracked v152 revision ${key}`);

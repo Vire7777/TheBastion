@@ -11,7 +11,7 @@ setup.translations.fr = setup.translations.fr || {};
             "ask.mentor": "Lui demander qui manque encore ici",
             "ask.bystander": "Lui demander ce qui a attiré son attention",
             unavailable: "« Pas maintenant. »",
-            "cue.youth.work.a": "« Les corvées sont moins lourdes quand quelqu'un vous aide. »",
+            "cue.youth.work.a": "« Les corvées sont moins lourdes quand quelqu'un t'aide. »",
             "cue.youth.work.b": "« Hier, quelqu'un a porté l'autre bout de ma caisse sans que je demande. Toute la journée a été plus légère. »",
             "cue.youth.strain.a": "« Certains jours, je rentre par l'autre côté. C'est plus long, mais on y croise moins de monde. »",
             "cue.youth.strain.b": "« Ceux qui décident toujours pour tout le monde, maintenant, je les laisse parler et je fais ce que je veux. »",
@@ -25,7 +25,7 @@ setup.translations.fr = setup.translations.fr || {};
             "cue.bystander.strain.b": "« Aux corvées, l'ambiance n'est plus la même. Ça se sent tout de suite. »",
             "cue.bystander.loss.a": "« Il y a une tête qu'on ne voit plus, ces temps-ci. »",
             "cue.bystander.loss.b": "« Chez les jeunes, il y a une place que personne ne prend. »",
-            "observer.work": "« Je vois leurs habitudes, pas ce qu'ils se racontent. Si vous voulez savoir, parlez-leur. »",
+            "observer.work": "« Je vois leurs habitudes, pas ce qu'ils se racontent. Si tu veux savoir, parle-leur. »",
             "observer.strain": "« Je les vois s'éviter, oui. Ce qui s'est passé entre eux, je n'en sais rien, et je ne demande pas. »",
             "observer.loss": "« Il y a une place vide. Pour le reste, demandez à quelqu'un d'autre. »"
         }

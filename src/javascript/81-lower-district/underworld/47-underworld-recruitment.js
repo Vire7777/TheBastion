@@ -29,7 +29,15 @@ setup.UnderworldRecruitment = setup.UnderworldRecruitment || {};
         || (Number(person.state?.currentLocation) === 10 &&
             (Number(person.state?.underworldBarVisit073) === today()
                 || Number(person.state?.underworldBarVisit074) === today()))));
-    R.atBar = person => Boolean(U.barOpen() && U.adult(person) && (R.present(person) ||
+    /* v0.4.0: someone already in the conversation tonight (the contact, or the person
+       named in it) does not walk off mid-sentence, even when it is the bar's owner whose
+       night schedule would otherwise take them elsewhere. */
+    R.inTalk = person => {
+        const scene = R.state().scene;
+        return Boolean(U.barOpen() && U.adult(person) && scene && Number(scene.originDay) === today()
+            && (scene.contactId === person.id || scene.targetId === person.id));
+    };
+    R.atBar = person => Boolean(U.barOpen() && U.adult(person) && (R.present(person) || R.inTalk(person) ||
         (setup.LowerDistrict.venueOwner("bar") || {}).id === person.id));
     R.canAsk = function (person) {
         if (!R.present(person) || E.introduced() || U.ensure().status !== "outsider") return false;
@@ -113,7 +121,7 @@ setup.UnderworldRecruitment = setup.UnderworldRecruitment || {};
         return {text:key(outcome)};
     };
     R.resolve = function (person, choice) {
-        if (!R.present(person)) return {text:key("notHere")};
+        if (!R.present(person) && !R.inTalk(person)) return {text:key("notHere")};
         if (choice==="work") return R.start(person);
         const scene=R.scene(person);
         if (!scene || E.introduced()) return {text:key("unavailable")};
@@ -280,7 +288,7 @@ setup.UnderworldRecruitment = setup.UnderworldRecruitment || {};
         },
         mode(person) {
             const scene=R.scene(person);
-            if(!R.present(person)||!scene||E.introduced())return null;
+            if((!R.present(person)&&!R.inTalk(person))||!scene||E.introduced())return null;
             return {preemptActive:true,groups:[{headingKey:"underworld072.scene.heading",
                 actions:R.actions(person).map(choice=>({id:"underworld072:"+choice,labelKey:"underworld072.choice."+choice,
                     cssClass:choice==="fight"?"is-hostile":choice==="pay"||choice==="betray"||choice==="acceptDebt"?"is-devious":"is-discussion"}))}]};

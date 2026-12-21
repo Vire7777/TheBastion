@@ -193,7 +193,7 @@ SK.recordBody = function(bodyId){
 SK.markContextUnique=function(eventId){ const s=setup.ContextEvents.ensure(); s.completedUnique[String(eventId)]=true; };
 SK.finish=function(instance,bodyId,outcome,tone,values){
     const body=SK.BODIES[bodyId];
-    setup.ContextEvents.showResult(instance,{title:setup.t(`serial.${bodyId}.result.title`),text:setup.t(`serial.${bodyId}.result.${outcome}`,values||{}),outcome,tone:tone||"neutral",details:{bodyId,clueId:body&&body.clueId}});
+    setup.ContextEvents.showResult(instance,{title:setup.t(`serial.${bodyId}.result.title`),text:setup.t(`serial.${bodyId}.result.${outcome}`,values||{}),outcome,tone:tone||"neutral",details:{bodyId,clueId:body&&body.clueId},effects:body&&body.clueId?[setup.t("fx040.clue")]:[]});
 };
 SK.recordOnOpen=function(bodyId){ const t=SK.recordBody(bodyId); return {thread:t,killer:SK.ensureKiller(t)}; };
 SK.clueSummary=function(clue){ return clue ? setup.t(`serial.clue.${clue.id}`) : ""; };
@@ -216,59 +216,78 @@ SK.resolveSkillText=function(skills,difficulty,salt){
     return score>=difficulty;
 };
 
+/* v0.4.0: looking and asking are questions. Their answers stay in the scene,
+ * and the player decides when to walk away. Walking away after asking
+ * reads differently from turning your back at once. */
+SK.closingChoice=function(instance,actions,bodyId,values){
+    const CE=setup.ContextEvents; const asked=Array.isArray(instance.asked)&&instance.asked.length>0;
+    CE.addButton(actions,setup.t(`serial.${bodyId}.choice.${asked?"done":"leave"}`,values||{}),()=>SK.finish(instance,bodyId,asked?"done":"leave","neutral",values||{}));
+};
 SK.openStandard=function(instance,bodyId,options){
-    const opts=options||{}; SK.recordOnOpen(bodyId);
-    setup.ContextEvents.openScene(setup.t(`serial.${bodyId}.title`),content=>{
-        setup.ContextEvents.paragraph(content,setup.t(`serial.${bodyId}.lead`,opts.values||{}));
-        if(opts.extraLead) setup.ContextEvents.paragraph(content,setup.t(opts.extraLead,opts.values||{}));
+    const opts=options||{}; const CE=setup.ContextEvents; SK.recordOnOpen(bodyId);
+    CE.openScene(setup.t(`serial.${bodyId}.title`),content=>{
+        CE.paragraph(content,setup.t(`serial.${bodyId}.lead`,opts.values||{}));
+        if(opts.extraLead) CE.paragraph(content,setup.t(opts.extraLead,opts.values||{}));
+        CE.answers(content,instance);
         const actions=SK.actions(content);
-        setup.ContextEvents.addButton(actions,setup.t(`serial.${bodyId}.choice.inspect`),()=>{
+        if(!CE.asked(instance,"inspect")) CE.addButton(actions,setup.t(`serial.${bodyId}.choice.inspect`),()=>{
             const success=!opts.inspectSkills||SK.resolveSkillText(opts.inspectSkills,opts.inspectDifficulty||8,`serial-${bodyId}-inspect`);
-            SK.finish(instance,bodyId,success?"inspect":"inspect_unclear",success?"good":"neutral",opts.values||{});
-        });
-        if(opts.secondChoiceKey){
-            setup.ContextEvents.addButton(actions,setup.t(`serial.${bodyId}.choice.${opts.secondChoiceKey}`),()=>SK.finish(instance,bodyId,opts.secondOutcome||opts.secondChoiceKey,"neutral",opts.values||{}));
+            CE.ask(instance,"inspect",`serial.${bodyId}.answer.${success?"inspect":"inspect_unclear"}`,opts.values||{},{success});
+        },{className:"is-discussion"});
+        if(opts.secondChoiceKey&&!CE.asked(instance,opts.secondChoiceKey)){
+            CE.addButton(actions,setup.t(`serial.${bodyId}.choice.${opts.secondChoiceKey}`),()=>CE.ask(instance,opts.secondChoiceKey,`serial.${bodyId}.answer.${opts.secondOutcome||opts.secondChoiceKey}`,opts.values||{}),{className:"is-discussion"});
         }
-        setup.ContextEvents.addButton(actions,setup.t(`serial.${bodyId}.choice.leave`),()=>SK.finish(instance,bodyId,"leave","neutral",opts.values||{}));
+        SK.closingChoice(instance,actions,bodyId,opts.values);
     },`serial-${bodyId}-modal`);
 };
 
 SK.openExpedition=function(instance){
-    const cancelled=SK.cancelExpeditionsToday(); SK.recordOnOpen("expedition");
-    setup.ContextEvents.openScene(setup.t("serial.expedition.title"),content=>{
-        setup.ContextEvents.paragraph(content,setup.t("serial.expedition.lead",{cancelled}));
-        setup.ContextEvents.paragraph(content,setup.t("serial.expedition.rumours"));
+    const CE=setup.ContextEvents;
+    if(instance.cancelled===undefined) instance.cancelled=SK.cancelExpeditionsToday();
+    const cancelled=instance.cancelled; SK.recordOnOpen("expedition");
+    CE.openScene(setup.t("serial.expedition.title"),content=>{
+        CE.paragraph(content,setup.t("serial.expedition.lead",{cancelled}));
+        CE.paragraph(content,setup.t("serial.expedition.rumours"));
+        CE.answers(content,instance);
         const actions=SK.actions(content);
-        setup.ContextEvents.addButton(actions,setup.t("serial.expedition.choice.inspect"),()=>SK.finish(instance,"expedition","inspect","good",{cancelled}));
-        setup.ContextEvents.addButton(actions,setup.t("serial.expedition.choice.listen"),()=>SK.finish(instance,"expedition","listen","neutral",{cancelled}));
-        setup.ContextEvents.addButton(actions,setup.t("serial.expedition.choice.leave"),()=>SK.finish(instance,"expedition","leave","neutral",{cancelled}));
+        if(!CE.asked(instance,"inspect")) CE.addButton(actions,setup.t("serial.expedition.choice.inspect"),()=>CE.ask(instance,"inspect","serial.expedition.answer.inspect",{cancelled}),{className:"is-discussion"});
+        if(!CE.asked(instance,"listen")) CE.addButton(actions,setup.t("serial.expedition.choice.listen"),()=>CE.ask(instance,"listen","serial.expedition.answer.listen",{cancelled}),{className:"is-discussion"});
+        SK.closingChoice(instance,actions,"expedition",{cancelled});
     },"serial-expedition-modal");
 };
 
 SK.openWarehouse=function(instance){
-    SK.recordOnOpen("warehouses"); const witness=SK.presentAdults(7)[0]; const name=SK.personName(witness);
-    setup.ContextEvents.openScene(setup.t("serial.warehouses.title"),content=>{
-        setup.ContextEvents.paragraph(content,setup.t("serial.warehouses.lead",{name}));
-        const actions=SK.actions(content);
-        const reveal=who=>setup.ContextEvents.openScene(setup.t("serial.warehouses.reveal.title"),c=>{
-            setup.ContextEvents.paragraph(c,setup.t(`serial.warehouses.reveal.${who}`,{name})); const aa=SK.actions(c);
-            setup.ContextEvents.addButton(aa,setup.t("serial.warehouses.choice.inspect"),()=>SK.finish(instance,"warehouses","inspect","good",{name}));
-            setup.ContextEvents.addButton(aa,setup.t("serial.warehouses.choice.leave"),()=>SK.finish(instance,"warehouses","leave","neutral",{name}));
+    const CE=setup.ContextEvents; SK.recordOnOpen("warehouses");
+    if(!instance.witnessName){ const witness=SK.presentAdults(7)[0]; instance.witnessName=SK.personName(witness); if(witness) instance.actorIds=[witness.id]; }
+    const name=instance.witnessName;
+    if(instance.revealed){
+        CE.openScene(setup.t("serial.warehouses.reveal.title"),c=>{
+            CE.paragraph(c,setup.t(`serial.warehouses.reveal.${instance.revealed}`,CE.withGenders(instance,{name})));
+            CE.answers(c,instance); const aa=SK.actions(c);
+            if(!CE.asked(instance,"inspect")) CE.addButton(aa,setup.t("serial.warehouses.choice.inspect"),()=>CE.ask(instance,"inspect","serial.warehouses.answer.inspect",{name}),{className:"is-discussion"});
+            SK.closingChoice(instance,aa,"warehouses",{name});
         },"serial-warehouse-reveal-modal");
-        setup.ContextEvents.addButton(actions,setup.t("serial.warehouses.choice.open"),()=>reveal("player"));
-        setup.ContextEvents.addButton(actions,setup.t("serial.warehouses.choice.refuse", { name }),()=>reveal("npc"));
+        return;
+    }
+    CE.openScene(setup.t("serial.warehouses.title"),content=>{
+        CE.paragraph(content,setup.t("serial.warehouses.lead",CE.withGenders(instance,{name})));
+        const actions=SK.actions(content);
+        CE.addButton(actions,setup.t("serial.warehouses.choice.open"),()=>{instance.revealed="player";SK.openWarehouse(instance);});
+        CE.addButton(actions,setup.t("serial.warehouses.choice.refuse", { name }),()=>{instance.revealed="npc";SK.openWarehouse(instance);});
     },"serial-warehouse-modal");
 };
 
 SK.openLower=function(instance){
-    SK.recordOnOpen("lower");
-    setup.ContextEvents.openScene(setup.t("serial.lower.title"),content=>{
-        setup.ContextEvents.paragraph(content,setup.t("serial.lower.lead")); const actions=SK.actions(content);
-        setup.ContextEvents.addButton(actions,setup.t("serial.lower.choice.buy"),()=>{
-            if(setup.Economy.tokens()>0) setup.Economy.pay(1);
-            SK.finish(instance,"lower",setup.Economy.tokens()>=0?"buy":"headline","good",{});
+    const CE=setup.ContextEvents; SK.recordOnOpen("lower");
+    CE.openScene(setup.t("serial.lower.title"),content=>{
+        CE.paragraph(content,setup.t("serial.lower.lead")); CE.answers(content,instance); const actions=SK.actions(content);
+        CE.addButton(actions,setup.t("serial.lower.choice.buy"),()=>{
+            if(setup.Economy.tokens()<1)return;
+            setup.Economy.pay(1);
+            SK.finish(instance,"lower","buy","good",{});
         },{disabled:setup.Economy.tokens()<1});
-        setup.ContextEvents.addButton(actions,setup.t("serial.lower.choice.listen"),()=>SK.finish(instance,"lower","headline","neutral"));
+        if(!CE.asked(instance,"listen")) CE.addButton(actions,setup.t("serial.lower.choice.listen"),()=>CE.ask(instance,"listen","serial.lower.answer.headline",{}),{className:"is-discussion"});
+        else CE.addButton(actions,setup.t("serial.lower.choice.leave"),()=>SK.finish(instance,"lower","leave","neutral",{}));
     },"serial-lower-modal");
 };
 

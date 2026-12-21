@@ -141,22 +141,22 @@ setup.NPC.CONVERSATION_LINES.fr = {
     workVague: [
         "Je fais ma part.",
         "Le travail, je le laisse au travail.",
-        "Un truc qu'il faut recommencer. C'est souvent ça, le travail.",
+        "Je déplace des choses lourdes d'un endroit où elles servent à rien vers un autre où elles servent à rien non plus.",
         "Je ne donne pas les détails.",
         "Oh, rien de passionnant, crois-moi. Parle-moi plutôt d'autre chose.",
         "Pourquoi tu veux savoir où je travaille ?",
-        "Le travail qu'on me confie.",
-        "Je préfère ne pas en parler.",
+        "Ce qu'on me donne le matin. Ça change. La paie, non.",
+        "Pas loin d'ici. Pas assez loin, certains jours.",
         "Tu veux vraiment parler boulot ? Tant qu'on y est, parlons de la Liste.",
         "Ce que je fais ne te regarde pas pour le moment.",
         "C'est juste une question comme ça, ou il y a une raison ?",
         "On en parlera peut-être quand on se connaîtra mieux.",
         "J'ai pas envie qu'on me résume à mon boulot.",
-        "Je me rends utile. Du moins, j'essaie.",
+        "Je répare ce que les autres cassent. Il y a toujours de quoi faire.",
         "Assez pour me casser le dos. Pas assez pour me nourrir.",
         "Pas de questions là-dessus.",
         "Je n'aime pas qu'on sache trop facilement où me trouver.",
-        "C'est un sujet que je garde pour moi.",
+        "Je me lève avant la cloche et je rentre après. Le reste, ça compte pas.",
         "Je peux te parler sans te raconter toute mon affaire, non ?",
         "Je vais rester vague, si ça ne te dérange pas."
     ],
@@ -164,9 +164,9 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "Plutôt bien, là.",
         "Ça va. Et ça me fait plaisir que tu demandes.",
         "Je pourrais me plaindre, mais il faudrait inventer un peu.",
-        "Bien. J'ai pas forcément envie d'en chercher la raison.",
+        "Bien. J'ai dormi d'une traite. Ça m'arrive pas souvent.",
         "Bien, oui. J'hésite toujours à le dire trop fort.",
-        "Ça va bien. Pas de longue histoire.",
+        "Ça va. On m'a payé en entier, pour une fois.",
         "J'ai envie de parler, pour une fois. Tu tombes bien.",
         "Je trouve même les gens supportables. C'est dire.",
         "J'ai mangé chaud ce matin. Ça aide.",
@@ -175,7 +175,7 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "Ça va. J'essaie de pas gâcher ça en pensant à tout ce qui pourrait arriver.",
         "Pour l'instant, je n'ai pas envie de mordre. C'est mon critère.",
         "Bien. Tant que ça dure, j'en profite.",
-        "Ça me fait du bien de ne pas avoir une longue réponse à cette question.",
+        "Ça va. Mon dos m'a laissé tranquille toute la matinée.",
         "Je me sens bien. Ça rend les conversations plus faciles, tu trouves pas ?",
         "Ça va mieux que ce que ma tête laisse croire.",
         "Si je dis « bien », tu vas me demander ce que je cache ?",
@@ -186,17 +186,17 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "Ça va. Pas beaucoup plus à dire.",
         "Comme ci, comme ça. Et toi ?",
         "Tu veux une note ? Je sais même pas sur combien.",
-        "Ni bien ni mal.",
+        "Ça va. Le travail, la soupe, le lit. Rien de neuf.",
         "Rien qui m'empêche de bosser. Ça me suffit.",
         "J'allais dire « ça va ». Maintenant que tu demandes, je réfléchis.",
         "Il y a pire. Il y a mieux aussi, j'imagine.",
         "Pas de grande nouvelle. Ça empêche pas de bavarder.",
         "Je cherche une réponse originale, mais non : ça va.",
-        "Je sais pas trop. Rien de particulier.",
-        "Une humeur ordinaire, pour une fois.",
+        "J'ai mal dormi. Les voisins, encore. À part ça, rien.",
+        "Ça va. J'attends la paie de la semaine, comme tout le monde.",
         "Ça tient. C'est déjà quelque chose.",
         "Ça va assez bien pour écouter ta réponse. Et toi, alors ?",
-        "J'ai des avis sur tout, mais sur ça, curieusement, pas grand-chose.",
+        "J'ai fait la queue une heure pour un savon. Tu veux vraiment savoir le reste ?",
         "Je vais dire que ça va. C'est pas un mensonge, juste pas très précis.",
         "J'ai pas très envie de faire le bilan.",
         "Je fais avec.",
@@ -214,7 +214,7 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "Merci de demander. Je n'ai pas une réponse très agréable, mais merci.",
         "Tout me demande un effort. Même expliquer ça.",
         "J'aimerais répondre « ça va » sans me demander si tu me crois.",
-        "Je n'ai pas les mots là. Pas des mots que j'ai envie de dire, en tout cas.",
+        "J'ai pas mangé depuis hier. Je dis pas ça pour que tu m'aides. Tu demandais.",
         "J'ai besoin qu'on me laisse souffler.",
         "On peut parler d'autre chose ? Ça m'aiderait peut-être plus.",
         "J'ai pas beaucoup de forces pour parler, aujourd'hui.",
@@ -229,10 +229,10 @@ setup.NPC.CONVERSATION_LINES.fr = {
     wellbeingTense: [
         "Je pense à trop de choses en même temps. Aucune ne veut attendre son tour.",
         "J'ai du mal à décrocher.",
-        "J'ai besoin de me concentrer.",
+        "On m'a promis une place, et maintenant plus personne en parle. Je surveille.",
         "Tu peux répéter ? Je te regardais sans écouter. Pardon.",
         "Ma tête travaille. Je ne sais pas si j'approuve ses résultats.",
-        "J'ai l'esprit occupé.",
+        "J'attends une réponse du Conseil. Ça fait trois jours. Je dors mal.",
         "C'est comme avant la Liste, tu vois ? Sauf que je sais même pas ce que j'attends.",
         "J'ai pas très envie qu'on me demande de m'expliquer.",
         "Je t'écoute, mais va au plus simple.",
@@ -258,12 +258,12 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "Mes soucis, c'est pas tes affaires.",
         "Moins je raconte, moins j'ai à me demander où ça va finir.",
         "Tu fais le tour des humeurs ? Pour la mienne, coche « rien à dire ».",
-        "Je n'ai rien à ajouter.",
+        "Ça va. Tu cherches quelqu'un en particulier ?",
         "Il y a des choses que je garde pour moi. Ça en fait partie.",
         "On laisse ça de côté.",
         "J'aime pas que ça se lise sur ma figure, que ça aille ou pas.",
         "Ça dépendra peut-être de la longueur de cette conversation.",
-        "Pas de commentaire là-dessus.",
+        "Demande à qui t'envoie. Moi, ça va.",
         "Pas besoin de tout savoir.",
         "Je n'ai pas demandé qu'on s'occupe de mon humeur.",
         "Je vais garder mes raisons. C'est plus simple.",
@@ -274,21 +274,21 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "« Tu préfères les gens qui parlent trop ou ceux qui disent rien ? Attention, je me vexe dans les deux cas. » Le sourire gâche un peu l'effet.",
         "La personne se lance dans une explication, s'arrête et rit. « Non, j'ai perdu le fil. Fais comme si c'était très intelligent. »",
         "Vous partez de rien, la meilleure façon de couper une ration en deux, et finissez par en débattre avec un sérieux ridicule. Personne n'a envie d'arrêter.",
-        "Des réponses courtes, mais chacune de vos questions vous revient, retournée avec soin.",
+        "« Tu as vu le gamin qui distribue les rations ? Il compte sur ses doigts, et il se trompe toujours en notre faveur. Faut pas le dire. »",
         "« J'aime bien parler de choses inutiles. Au moins, là, personne me demande de réussir. »",
         "« Imagine qu'on puisse choisir le menu. Tu demanderais quoi ? Et ne dis pas « quelque chose de bon », j'y ai déjà pensé. »",
         "Une objection se lit sur son visage, mais on vous laisse finir. « Bon. Maintenant attends, parce que là, je suis pas d'accord. »",
         "« Je parle trop ? » Pas le temps de répondre : « C'est bon signe, va. D'habitude, je sais jamais quoi dire. »",
         "Vous riez tous les deux d'un détail idiot. « Faudrait qu'on parle de choses sérieuses. » Personne ne s'y met.",
         "« Là, tu te trompes. » Sans méchanceté. Suit une explication, puis un silence qui attend votre réponse.",
-        "Il y a des blancs, et personne ne se dépêche de les remplir. Quand la discussion reprend, elle n'a rien perdu.",
+        "« Ce matin, il y avait un trou dans la file aux rations. Personne osait avancer. On a fini par rire, tous ensemble, comme des idiots. »",
         "« On devrait avoir des réponses toutes faites. Ça gagnerait du temps. » Une voix de crieur public : « Tout va mal, sauf quand ça va. »",
-        "Une remarque que vous pensiez perdue revient sur le tapis, presque mot pour mot. Rien n'avait échappé, finalement.",
-        "Vous n'êtes d'accord sur presque rien, et c'est justement ce qui rend la conversation drôle.",
+        "« Tu te souviens de ce que tu m'as dit, la dernière fois ? J'y ai repensé. Tu avais raison, et ça m'agace. »",
+        "Vous vous disputez gentiment pour savoir si la soupe de mardi était pire que celle de jeudi. Personne ne cède.",
         "Une excuse commence, pour une remarque maladroite, et s'arrête net devant votre sourire. « Bon. Je me faisais des idées. »",
         "« Continue, je t'écoute. » Cette fois, la phrase n'est pas une manière polie de penser à autre chose.",
         "Un argument s'emmêle tellement que les mains finissent par se lever. « D'accord, je me comprends plus moi-même. Tu gagnes, mais par abandon. »",
-        "Le sourire vient surtout quand c'est vous qui parlez, et les questions tombent juste.",
+        "« Raconte-moi ta journée. Pas la version polie. Celle avec les gens pénibles. »",
         "« Je préfère quand on se parle comme ça. Sans chercher ce qu'il y a derrière chaque mot. »",
         "Un sujet s'épuise, un autre arrive tout seul. Le Bourdon gronde toujours quelque part en dessous ; pour une fois, vous ne l'entendez presque plus."
     ],
@@ -297,41 +297,41 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "Quelques phrases sur les rations de la semaine, la cendre qui retombe. Ni malaise, ni grande complicité.",
         "« Ah, tu me demandes mon avis ? Je croyais que tu racontais. » Un temps de réflexion, et la réponse est honnête.",
         "« On parle du temps ? Il faudrait commencer par se mettre d'accord sur ce qu'on appelle du beau temps ici. »",
-        "La réponse met un peu de temps à venir. On dirait qu'il manque les mots, pas l'envie.",
+        "« Les gardes ont changé d'horaire à la porte. Je dis ça, je dis rien. » Un haussement d'épaules, et la conversation s'arrête là.",
         "« J'ai pas vraiment d'avis là-dessus. » Le sujet tourne court, mais on ne vous tourne pas le dos.",
         "« Je sais pas quoi te répondre. Mais je peux écouter. » Et c'est ce qui se passe, sans une interruption.",
-        "Un sujet vous occupe un moment, puis s'épuise de lui-même. Ni l'un ni l'autre ne relance.",
+        "Vous parlez un moment de la fuite près des citernes : qui l'a vue, qui devrait la réparer. Personne, évidemment.",
         "« Je parle pas beaucoup. Ça veut pas dire que je trouve ce que tu dis idiot. »",
         "Une remarque commence, se reprend, se perd en route. « Enfin. Tu vois ce que je veux dire. »",
         "« Au moins, pour l'instant, personne n'essaie de vendre quelque chose à l'autre. » Un petit sourire, pas davantage.",
         "Vous restez sur des sujets sans danger : la soupe, le froid, la file aux rations. Le reste attendra.",
         "« Et toi, t'en penses quoi ? » Pas de piège : la question attend juste une réponse.",
-        "Un hochement de tête, un détail auquel vous n'aviez pas pensé. Et puis plus rien.",
+        "« Le vieux du troisième tousse plus fort, ces temps-ci. On l'entend à travers le mur. » Un hochement de tête, et puis plus rien.",
         "« C'est pas un sujet qui me passionne, mais raconte. » La voix est plus accueillante que les mots.",
         "Un silence. « Je cherche quoi dire après ça. Je trouve pas. » Ça vous fait sourire tous les deux, et le silence pèse moins.",
         "« C'est une façon de voir. Y en a sûrement d'autres, mais j'ai pas la force de te contredire. »",
-        "Ça reste poli. Vous ne posez pas de questions trop personnelles ; personne n'a donc à vous dire non.",
+        "Vous échangez le prix du pain de mycélium, les tours de garde, l'heure de la soupe. Rien de personnel, et ça convient à tout le monde.",
         "« J'avais pas pensé à ça. » Ça travaille quelques secondes derrière son front, puis le sujet change.",
         "« On a fait le tour, non ? » Difficile de savoir si c'est une façon de vous congédier."
     ],
     smallTalkCold: [
         "« Tu attends quoi, comme réponse ? » Les yeux sont déjà ailleurs.",
-        "Les réponses raccourcissent à mesure que vous cherchez un sujet.",
+        "« La soupe ? Comme d'habitude. Le temps ? Comme d'habitude. Autre chose ? »",
         "« Tu as besoin d'un avis, ou d'un public ? »",
         "Des réponses, oui. Des questions en retour, jamais. C'est toujours à vous de relancer.",
         "« Tu veux en venir où, là ? » Même parler de la cendre semble suspect, dans votre bouche.",
         "« J'ai pas envie de discuter. Avec personne, si ça peut te consoler. »",
         "« Oui. Non. Peut-être. » Les mots changent, l'effort reste le même.",
         "« Y a des sujets qu'on peut très bien garder pour jamais. »",
-        "Le regard décroche avant la fin de chacune de vos phrases. Rien à quoi s'accrocher.",
+        "Le regard suit quelqu'un de l'autre côté de la place, pas vous. « Hm ? Oui. Sûrement. »",
         "« Tu poses beaucoup de questions, toi. » Et ça ne sonne pas comme un compliment.",
         "« On va pas se forcer, d'accord ? » Le reste, à vous de le comprendre.",
         "Vous attendez une question en retour. Elle ne vient pas.",
         "« Tu veux mon avis honnête ? Change de sujet. Ou de personne. »",
-        "La conversation n'est pas tout à fait interrompue. Elle n'avance plus non plus.",
+        "« Tu bloques le passage. » Pas méchant. Juste vrai.",
         "« Je préfère me taire. Tu retiendrais de travers. »",
         "« T'as entendu ? J'ai rien à ajouter. »",
-        "Chaque réponse est juste assez longue pour ne pas être un silence.",
+        "« J'ai une file d'attente qui m'attend. Tu veux la faire à ma place ? Non ? Alors. »",
         "« On fait une pause ? Tu as le droit de dire oui. »",
         "Un désaccord de rien du tout, et le ton se durcit. Vous laissez tomber.",
         "« Bon. J'ai écouté. » Visiblement, c'est déjà beaucoup demander."
@@ -343,9 +343,9 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "Ça me met mal à l'aise, d'en parler. Tu veux bien laisser ça ?",
         "Je vais te dire non, sans tourner autour.",
         "Je vais faire court. Non, mais poliment.",
-        "C'est quelque chose dont je parle peu.",
+        "La dernière fois que j'en ai parlé, ça a fait le tour de la file aux rations. Alors non.",
         "Je veux bien discuter avec toi. Pas de ça.",
-        "Je n'ai pas envie d'aller plus loin sur ce sujet.",
+        "Pas ici. Trop d'oreilles.",
         "Le prends pas mal, hein. C'est non, mais c'est pas contre toi.",
         "Ça, je le garde. Excuse-moi.",
         "Je n'ai pas de belle explication. Juste un non, en assez bon état.",
@@ -353,7 +353,7 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "Autant te le dire tout de suite : t'auras pas de réponse.",
         "Non. On peut parler d'autre chose.",
         "Si je commence, je vais en dire trop. Je me connais.",
-        "Je garde ça de mon côté.",
+        "Demande-moi plutôt le prix du pain. Ça, je peux répondre.",
         "Et cherche pas un oui caché là-dessous. Y en a pas.",
         "Pas la peine de reformuler. J'en parle pas, c'est tout.",
         "Je vois bien ce que tu demandes. Je vais quand même me taire, si ça t'ennuie pas."
@@ -366,8 +366,8 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "Je te donne rien que tu puisses retourner contre moi.",
         "Tu n'as pas besoin d'une explication pour me laisser tranquille.",
         "Une excellente question. Pose-la loin de moi.",
-        "Je n'ai rien à te raconter.",
-        "Trouve un autre sujet.",
+        "Tu poses la même question que l'inspecteur, la semaine dernière. Il a eu la même réponse.",
+        "Va demander aux gardes, ils adorent répondre.",
         "Je ne te dois pas de réponse.",
         "Je ne sais pas à qui tu répètes les choses. Ça me suffit pour me taire.",
         "Tu peux demander avec d'autres mots. Tu obtiendras le même non.",
@@ -405,7 +405,7 @@ setup.NPC.CONVERSATION_LINES.fr = {
     convinceFailure: [
         "On vous écoute jusqu'au bout. Puis la tête fait non, lentement.",
         "« J'ai compris. C'est toujours non. »",
-        "« Je n'ai rien de plus à dire. »",
+        "« J'ai vu ce que ça coûte de parler, ici. Non. »",
         "« C'est plus long, mais c'est la même demande. »",
         "« Si ça tourne mal, c'est pas toi qui paies. » Fin de la discussion.",
         "« T'es sincère, je veux bien le croire. Ça suffit pas. »",
@@ -421,7 +421,7 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "« Belle tentative. Mauvais public. »",
         "Plus vous insistez, plus ses yeux se plissent, comme pour lire ce qu'il y a sous vos mots.",
         "Un long moment de réflexion, sérieux, qui vous laisse espérer. Puis : « Non. »",
-        "« Je vais rester sur ma réponse. »",
+        "« Tu es la troisième personne cette semaine à me demander ça. Ça me rend pas plus bavard. »",
         "« Tu peux tourner ça dans tous les sens. C'est toujours toi qui demandes, et moi qui dis non. »"
     ],
     ambientLore: [
@@ -435,7 +435,7 @@ setup.NPC.CONVERSATION_LINES.fr = {
         "Un doigt suit une ligne dans la paume de l'autre main, encore et encore, sans y penser.",
         "Un petit signe de tête vous invite à poursuivre.",
         "Un sourire passe, vite ravalé. Inutile de demander.",
-        "La conversation trouve son rythme. Plus personne ne coupe l'autre.",
+        "Quelque part, une porte claque. Vous attendez tous les deux que l'écho passe avant de reprendre.",
         "Le regard s'attarde un instant sur vos mains avant de remonter vers votre visage.",
         "Ses épaules se redressent avant le sujet suivant, comme avant de soulever une caisse.",
         "Entre deux phrases, on n'entend plus que le Bourdon. Le silence dure un peu plus que prévu.",
@@ -694,7 +694,7 @@ Object.assign(setup.translations.fr, {
     "npc.activity.clergyResting": "se repose à l’écart entre deux obligations religieuses",
     "marek.train.title": "La gare",
     "marek.train.person.unknown": "La personne âgée",
-    "marek.train.firstIntro": "Le manteau boutonné de travers, une personne âgée s’arrête à quelques pas de vous. Un regard à droite, à gauche, puis vers les passants. Quelqu’un demande : « Comment vous vous appelez ? » La réponse vient sans hésiter : « Marek. »",
+    "marek.train.firstIntro": "Le manteau boutonné de travers, une personne âgée s’arrête à quelques pas de vous. Un regard à droite, à gauche, puis vers les passants. Quelqu’un demande : « Comment tu t’appelles ? » La réponse vient sans hésiter : « Marek. »",
     "marek.train.familiarIntro.0": "Vous reconnaissez {name} presque aussitôt.",
     "marek.train.familiarIntro.1": "C’est encore {name}, à scruter les alentours pendant que les autres continuent leur chemin.",
     "marek.train.familiarIntro.2": "{name} est de nouveau là, au milieu du passage, à dévisager les gens un par un.",
@@ -703,27 +703,313 @@ Object.assign(setup.translations.fr, {
     "marek.train.familiarIntro.5": "Vous apercevez {name}, toujours à la recherche de la gare.",
     "marek.train.familiarIntro.6": "Pas besoin de demander son nom cette fois : c’est {name}.",
     "marek.train.familiarIntro.7": "Vous croisez encore {name}. Toujours ce même air buté, comme si la gare allait finir par apparaître à force d’être cherchée.",
-    "marek.train.scene.1": "{name} s’arrête près de la porte de la caserne et demande à un garde si la gare se trouve derrière la grande porte extérieure. Le garde reste un moment sans répondre, puis détourne les yeux. Marek vous remarque. « Vous savez, vous, non ? Elle est où, la gare ? »",
-    "marek.train.scene.2": "{name} interroge les gens qui reviennent d’expédition. « Quel convoi va jusqu’à la gare ? Il me faut le train, pas un camion. » On lui répond sans s’arrêter. Marek finit par se tourner vers vous. « Vous connaissez le chemin ? »",
-    "marek.train.scene.3": "{name} se tient près de l’entrée de l’infirmerie et demande les horaires des trains à un aide-soignant. Celui-ci lui répond qu’il n’y en a pas. Marek fronce les sourcils puis se tourne vers vous. « Alors peut-être que vous savez où est la gare. »",
+    "marek.train.scene.1": "{name} s’arrête près de la porte de la caserne et demande à un garde si la gare se trouve derrière la grande porte extérieure. Le garde reste un moment sans répondre, puis détourne les yeux. Marek vous remarque. « Tu sais, toi, non ? Elle est où, la gare ? »",
+    "marek.train.scene.2": "{name} interroge les gens qui reviennent d’expédition. « Quel convoi va jusqu’à la gare ? Il me faut le train, pas un camion. » On lui répond sans s’arrêter. Marek finit par se tourner vers vous. « Tu connais le chemin ? »",
+    "marek.train.scene.3": "{name} se tient près de l’entrée de l’infirmerie et demande les horaires des trains à un aide-soignant. Celui-ci lui répond qu’il n’y en a pas. Marek fronce les sourcils puis se tourne vers vous. « Alors peut-être que tu sais où est la gare. »",
     "marek.train.scene.4": "{name} passe d’un étal à l’autre en demandant où l’on vend les billets. Un marchand lui ordonne de ne plus bloquer son comptoir. Marek vient vers vous. « La gare. C’est par quelle rue ? »",
     "marek.train.scene.5": "{name} regarde des ouvriers déplacer des caisses de larves. Le claquement métallique des machines lui arrache un sourire. « Un train », murmure Marek. Puis, à vous : « L’entrée de la gare, c’est de quel côté ? »",
-    "marek.train.scene.6": "{name} a arrêté deux ouvriers des presses pour leur demander où les rails traversent la manufacture de mycélium. Ils rient sans lui répondre. Marek cherche votre regard. « Eux, ils ne se souviennent plus. Vous, peut-être ? »",
+    "marek.train.scene.6": "{name} a arrêté deux ouvriers des presses pour leur demander où les rails traversent la manufacture de mycélium. Ils rient sans lui répondre. Marek cherche votre regard. « Eux, ils ne se souviennent plus. Toi, peut-être ? »",
     "marek.train.scene.7": "{name} demande à un porteur si les entrepôts étaient autrefois la consigne à bagages. Le porteur l’écarte d’un geste. Marek pointe plus loin dans le quartier. « Les quais doivent être par là-bas. C’est bien ça ? »",
     "marek.train.scene.8": "{name} demande à un forgeron si l’on répare les locomotives ici. Le forgeron sourit, mais la question revient, mot pour mot. Le sourire disparaît. Marek vous aperçoit. « On les répare où, les trains, maintenant ? »",
-    "marek.train.scene.9": "{name} a coincé un serveur et lui demande, pour la troisième fois, à quelle heure part le train après le repas du soir. « Il y avait un horaire, avant », insiste Marek. Quand le serveur finit par s’éloigner, Marek se tourne vers vous. « Vous, vous savez où est la gare ? »",
-    "marek.train.scene.10": "{name} hésite entre les ruelles et demande aux passants laquelle mène à la gare. La plupart l’ignorent. Marek accroche votre regard. « Vous habitez par ici ? Alors vous devez savoir. »",
+    "marek.train.scene.9": "{name} a coincé un serveur et lui demande, pour la troisième fois, à quelle heure part le train après le repas du soir. « Il y avait un horaire, avant », insiste Marek. Quand le serveur finit par s’éloigner, Marek se tourne vers vous. « Toi, tu sais où est la gare ? »",
+    "marek.train.scene.10": "{name} hésite entre les ruelles et demande aux passants laquelle mène à la gare. La plupart l’ignorent. Marek accroche votre regard. « Tu habites par ici ? Alors tu dois savoir. »",
     "marek.train.scene.11": "{name} tente de convaincre un employé qu’un bureau de la Maison du Conseil doit forcément conserver les horaires des chemins de fer. L’employé lui montre la sortie. Marek se tourne vers vous. « J’ai peut-être demandé au mauvais bureau. Elle est où, la gare ? »",
     "marek.train.scene.12": "{name} attend près de la Maison des Assemblées et demande aux fidèles qui sortent si le dernier train attend la fin du sermon. « Ça n’a aucun sens », marmonne quelqu’un. Marek vous demande : « Il n’est pas encore parti, hein ? »",
-    "marek.train.scene.13": "{name} interroge un domestique des Quartiers hauts pour savoir quelle avenue propre mène à la gare. Le domestique refuse de répondre. Marek vous adresse un regard plein d’espoir. « Vous, vous avez l’air de connaître le chemin. »",
+    "marek.train.scene.13": "{name} interroge un domestique des Quartiers hauts pour savoir quelle avenue propre mène à la gare. Le domestique refuse de répondre. Marek vous adresse un regard plein d’espoir. « Toi, tu as l’air de connaître le chemin. »",
     "marek.train.choice.lie": "Mentir et lui donner une fausse direction",
     "marek.train.choice.cruel": "Répondre sèchement qu’il n’y a pas de gare et lui dire d’arrêter d’ennuyer les gens",
     "marek.train.choice.leave": "Partir et le laisser seul",
     "marek.train.choice.kind": "Lui expliquer doucement qu’il n’y a plus de gare",
     "marek.train.result.lie": "Vous désignez avec assurance une direction au hasard et inventez même deux embranchements. Marek écoute vos indications très sérieusement, vous remercie, puis s’en va du côté indiqué. Vous ignorez jusqu’où mènera ce mensonge.",
     "marek.train.result.cruel": "Vous coupez court : « Il n’y a pas de gare. Arrêtez d’ennuyer tout le monde avec ça. » Marek baisse les yeux. Personne ne dit rien.",
-    "marek.train.result.cruel.defended": "Vous dites à Marek d’arrêter d’ennuyer les gens. {defender} se place entre vous. « Il n’y a pas de gare, d’accord. Mais vous voyez bien que Marek ne sait plus où aller. C’est une raison pour traiter quelqu’un comme de la merde ? » Quelques personnes se sont arrêtées pour écouter. Marek s’éloigne, et leurs regards restent sur vous.",
+    "marek.train.result.cruel.defended": "Vous dites à Marek d’arrêter d’ennuyer les gens. {defender} se place entre vous. « Il n’y a pas de gare, d’accord. Mais tu vois bien que Marek ne sait plus où aller. C’est une raison pour traiter quelqu’un comme de la merde ? » Quelques personnes se sont arrêtées pour écouter. Marek s’éloigne, et leurs regards restent sur vous.",
     "marek.train.result.leave": "Vous passez votre chemin sans répondre. Marek reste là et regarde les autres passants, à la recherche de quelqu’un qui voudra bien s’arrêter.",
     "marek.train.result.kind": "Vous expliquez doucement à Marek qu’il n’y a plus de gare ici. Tout cela a disparu avec l’ancien monde. Marek vous regarde longtemps, hoche la tête, puis reprend sa marche sans direction précise.",
-    "marek.train.result.kind.final": "Vous répétez doucement à Marek qu’il n’y a pas de gare. Cette fois, Marek ne s’éloigne pas. Les lèvres tremblent, puis viennent les sanglots. « Je sais. Je sais bien qu’il n’y en a pas. » Marek s’essuie le visage des deux mains. « Mais ce n’est pas une raison pour perdre espoir. » La voix hésite, puis les souvenirs se précisent : des machines d’acier plus longues que des maisons, des wagons pleins d’inconnus, le bruit des roues d’un pays à l’autre, les sifflements qu’on entendait de loin. Pendant quelques instants, les mots viennent sans hésitation. « Vous avez raison. Il n’y en a plus. » Un regard vers la porte du Bastion. « Alors il faut en construire une. » Marek reprend sa marche avant que vous ayez pu demander comment."
+    "marek.train.result.kind.final": "Vous répétez doucement à Marek qu’il n’y a pas de gare. Cette fois, Marek ne s’éloigne pas. Les lèvres tremblent, puis viennent les sanglots. « Je sais. Je sais bien qu’il n’y en a pas. » Marek s’essuie le visage des deux mains. « Mais ce n’est pas une raison pour perdre espoir. » La voix hésite, puis les souvenirs se précisent : des machines d’acier plus longues que des maisons, des wagons pleins d’inconnus, le bruit des roues d’un pays à l’autre, les sifflements qu’on entendait de loin. Pendant quelques instants, les mots viennent sans hésitation. « Tu as raison. Il n’y en a plus. » Un regard vers la porte du Bastion. « Alors il faut en construire une. » Marek reprend sa marche avant que vous ayez pu demander comment."
 });
+
+/* v0.4.0: small talk drawn from what the resident is living through (mourning, injury, debt, sanction, a city crisis, the night)
+ * and from what they know of the player (what was done to them, favours owed, the player's work). */
+setup.NPC.LIVED_LINES = setup.NPC.LIVED_LINES || {};
+setup.NPC.LIVED_LINES.fr = {
+    "bereaved": [
+        "« Pardon. J'écoute à moitié. » Un temps. « On a enterré quelqu'un, cette semaine. Je sais pas encore où ranger ça. »",
+        "« Parle-moi de n'importe quoi. Tant que ça me fait penser à autre chose qu'à la place vide à table. »",
+        "Le regard reste sur un point derrière votre épaule. « Tout le monde me dit que ça passe. Toi, tu dis rien. C'est mieux. »"
+    ],
+    "bereavedClosed": [
+        "« Pas aujourd'hui. On a perdu quelqu'un. » La conversation s'arrête là.",
+        "« Tu tombes mal. Vraiment mal. » Pas d'explication, mais les yeux sont rouges."
+    ],
+    "injured": [
+        "Une grimace en changeant d'appui. « Fais pas attention. Ça tire quand je bouge, depuis l'autre jour. »",
+        "« Tu sais ce qui coûte le plus cher, ici ? Pas la blessure. Les jours où tu peux pas travailler à cause d'elle. »",
+        "« On me dit de me reposer. Avec quoi ? Le repos, ça se paie aussi. »"
+    ],
+    "injuredClosed": [
+        "« J'ai mal partout et pas envie de faire la conversation. »",
+        "Une main presse le bandage. « Une autre fois. »"
+    ],
+    "indebted": [
+        "« Tu connais quelqu'un qui prête sans demander le double ? Non ? Moi non plus. »",
+        "« Je compte. Tout le temps. Les jetons, les jours, ce qui reste. Même en te parlant, je compte. »",
+        "« Si quelqu'un vient demander après moi, tu m'as pas vu. » Un sourire qui ne tient pas. « Je plaisante. À moitié. »"
+    ],
+    "indebtedClosed": [
+        "« Si c'est pour de l'argent, j'en ai pas. J'en dois, c'est pas pareil. »",
+        "« J'ai assez de gens qui me cherchent. Pas besoin d'un de plus. »"
+    ],
+    "sanctioned": [
+        "« Tu as entendu, je suppose. Tout le monde a entendu. » Un haussement d'épaules. « Au moins, toi, tu viens quand même me parler. »",
+        "« On me regarde de travers depuis la sanction. Toi aussi, ou pas encore ? »"
+    ],
+    "sanctionedClosed": [
+        "« Va parler à quelqu'un de bien vu. Ça t'évitera des ennuis. »"
+    ],
+    "night": [
+        "« Toi aussi, tu dors pas ? » Un regard vers les toits. « La nuit, le Bastion fait des bruits qu'on entend pas le jour. »",
+        "« À cette heure-ci, soit on travaille, soit on fuit quelque chose. Toi, c'est lequel ? »",
+        "« Parle doucement. Les murs sont fins, et les gardes s'ennuient. »"
+    ],
+    "nightClosed": [
+        "« Il est tard. Ce que tu veux, ça peut attendre demain. »"
+    ],
+    "crisisClosed": [
+        "« Avec ce qui se passe en ce moment, j'ai pas la tête à bavarder. »"
+    ],
+    "crisis_water": [
+        "« Tu as vu la file à la citerne ? Deux heures pour un fond de seau. Et on nous dit de pas gaspiller. »",
+        "« J'ai rêvé d'eau claire cette nuit. Au réveil, j'avais la gorge en carton. »"
+    ],
+    "crisis_fever": [
+        "« Tu tousses pas, toi ? Tant mieux. Reste loin de l'infirmerie, ils manquent de lits. »",
+        "« Ma voisine a de la fièvre depuis trois jours. On lui laisse de l'eau devant la porte. Personne entre. »"
+    ],
+    "crisis_cold": [
+        "« Le soleil s'est pas montré depuis des jours. On brûle tout ce qui brûle, même ce qu'on devrait garder. »",
+        "« Tu sens encore tes doigts, toi ? Moi, plus vraiment. »"
+    ],
+    "crisis_riot": [
+        "« T'étais dehors, hier soir ? Ça cassait du côté des rations. Personne sait qui a commencé, tout le monde sait qui va payer. »",
+        "« Fais attention à qui t'écoute. En ce moment, une phrase de travers, et t'es du mauvais côté. »"
+    ],
+    "crisis_ashstorm": [
+        "« Encore de la cendre plein la bouche. Ça fait combien de jours que le ciel est gris comme ça ? »",
+        "« Mets quelque chose sur ton visage avant de sortir. Ceux qui ont pas de masque crachent noir, le soir. »"
+    ],
+    "crisis_ironEater": [
+        "« La forge est fermée, tu savais ? Ces bestioles mangent le métal. Un outil coûte le prix d'une semaine, maintenant. »",
+        "« J'ai vu un Mange-Fer sur une charnière. Le temps de chercher un bâton, il restait plus de charnière. »"
+    ],
+    "crisis_locusts": [
+        "« Les criquets ont tout pris. Tu as vu le prix des rations ? »",
+        "« On les entend la nuit, ces criquets. Un bruit de papier qu'on froisse, partout. »"
+    ],
+    "crisis_rondes": [
+        "« Les presses sont fermées à cause des Rondes. Sans mycélium, l'infirmerie va manquer de tout. »",
+        "« Mon cousin travaille aux galeries. Il dit que les Rondes ont rongé un étai entier en une nuit. »"
+    ],
+    "crisis_hornets": [
+        "« Encore deux piqûres ce matin, à l'infirmerie. Il paraît qu'il y a une maison pleine de nids. »",
+        "« Si tu entends un bourdonnement grave, tu cours. Tu discutes pas, tu cours. »"
+    ],
+    "crisis_vipers": [
+        "« La manufacture d'insectes est fermée. Les vipères de suie mangeaient les élevages. Et nous, on mange quoi ? »",
+        "« Regarde où tu mets les pieds. Une vipère, ça se voit pas dans la suie. »"
+    ],
+    "crisis_weavers": [
+        "« Les entrepôts sont fermés, pleins de toiles grises. Les Tisseurs ont tout recouvert. »",
+        "« Tu as vu les toiles, aux entrepôts ? On dirait que quelqu'un a emballé le quartier pour le jeter. »"
+    ],
+    "you_kind": [
+        "« Tu sais, l'autre jour… » Un geste vague. « J'y repense encore. Les gens font pas ça, ici. Toi, si. »",
+        "« J'ai gardé ce que tu m'as donné. Enfin, pas tout. J'ai mangé le reste. » Un sourire. « Mais j'y ai pensé en mangeant. »"
+    ],
+    "you_affection": [
+        "Le regard s'attarde un peu plus que nécessaire. « Je me demandais si tu repasserais par ici. Voilà. Tu repasses. »",
+        "« On parle de tout et de rien, mais je pense à l'autre fois. Toi aussi, ou c'est juste moi ? »"
+    ],
+    "you_friend": [
+        "« Tu te rappelles ta blague, l'autre jour ? Je l'ai racontée à l'atelier. Personne a ri. C'est que je la raconte mal. »",
+        "« Avec toi, au moins, je peux dire n'importe quoi. Ça repose. »"
+    ],
+    "you_humiliated": [
+        "« Tu oses venir me faire la conversation, après ce que tu m'as dit devant tout le monde ? » La voix reste basse, ce qui est pire.",
+        "« Je te parle par politesse. Pas parce que j'ai oublié. »"
+    ],
+    "you_humiliatedClosed": [
+        "« Après ce que tu m'as balancé l'autre jour ? Tu plaisantes. »"
+    ],
+    "you_feared": [
+        "Un pas en arrière, presque malgré soi. « Je… oui. On peut parler. Tant que tu restes là où tu es. »",
+        "Les yeux cherchent la sortie avant de revenir sur vous. « Tu veux quoi, encore ? Je t'ai rien fait. »"
+    ],
+    "you_fearedClosed": [
+        "« Laisse-moi tranquille. S'il te plaît. » Le « s'il te plaît » coûte visiblement quelque chose."
+    ],
+    "you_cheated": [
+        "« Tu veux discuter ? D'accord. Mais je garde une main sur ma bourse. Tu comprendras pourquoi. »",
+        "« Les gens disent que t'es quelqu'un de bien. Moi, je sais ce qu'il manquait dans mes poches, l'autre jour. »"
+    ],
+    "you_cheatedClosed": [
+        "« Je parle pas aux gens qui m'ont volé. Même pour dire bonjour. »"
+    ],
+    "owesYou": [
+        "« J'oublie pas que je t'en dois une. Le jour où t'as besoin, tu viens me voir. »",
+        "« Tant que je t'ai pas rendu la pareille, je me sens pas tranquille. Dis-moi si je peux faire quelque chose. »"
+    ],
+    "youOwe": [
+        "« Au fait… » Le ton reste léger, les yeux non. « Tu te souviens que tu me dois quelque chose ? Je dis ça comme ça. »",
+        "« On discute, on discute. Mais j'attends toujours que tu me rendes ce que je t'ai avancé. »"
+    ],
+    "job_guard": [
+        "« Toi, avec l'uniforme, on te parle pas pareil. Tu l'avais remarqué ? »",
+        "« Dis-moi, à la caserne, vous savez qui vole les rations, ou vous faites semblant ? »"
+    ],
+    "job_inspector": [
+        "« Un inspecteur du Conseil qui fait la conversation. Je dois m'inquiéter ou c'est vraiment pour parler ? »",
+        "« Tu notes tout ce que je dis, là ? Non ? Dommage. Pour une fois que j'avais des choses à raconter. »"
+    ],
+    "job_infirmary": [
+        "« Tu travailles à l'infirmerie, toi ? Alors dis-moi franchement : cette toux, c'est grave ou pas ? »",
+        "« Ma sœur dit que vous avez été gentils avec elle, à l'infirmerie. Tu lui diras merci, à qui l'a soignée. »"
+    ],
+    "job_forge": [
+        "« Tu sens le métal chaud. Ça s'entend aussi, tu parles plus fort que les autres. La forge, ça rend sourd. »",
+        "« Si j'ai une lame à redresser, je peux passer te voir ? Pas cher, hein. »"
+    ],
+    "job_market": [
+        "« Toi, au marché, tu sais quand les prix vont monter avant tout le monde. Allez, dis-le-moi. »",
+        "« Tu m'avais vendu un truc, la semaine dernière. Il a tenu. Je m'y attendais pas. »"
+    ],
+    "job_courier": [
+        "« Toujours à courir dans tout le Bastion ? Tu dois en entendre, des choses, aux portes. »",
+        "« Si t'as un pli pour quelqu'un que je connais, tu me diras ce qu'il y avait dedans ? Non, bien sûr. »"
+    ],
+    "job_restaurant": [
+        "« C'est toi qui fais la soupe, au réfectoire ? Alors c'est à toi que je dois me plaindre. »",
+        "« La soupe d'hier était bonne. Je sais pas si c'était toi, mais je te le dis quand même. »"
+    ],
+    "job_insect": [
+        "« Tu travailles avec les insectes ? Ça te dégoûte pas, à la longue ? Moi, je pourrais pas. »",
+        "« Tu ramènes l'odeur de la manufacture sur toi. Pas grave. Ici, tout le monde sent quelque chose. »"
+    ],
+    "job_mycelium": [
+        "« Aux presses ? Fais attention à tes mains. J'ai connu quelqu'un, là-bas. Il lui manque deux doigts. »",
+        "« Le mycélium, c'est vrai que ça te rentre dans la peau ? Tu as la couleur, un peu. »"
+    ],
+    "job_warehouse": [
+        "« Aux entrepôts, vous savez ce qu'il reste vraiment dans les réserves. Ça va tenir, l'hiver ? »",
+        "« Il paraît que des caisses disparaissent, chez vous. Toi, tu vois rien, j'imagine. »"
+    ],
+    "job_none": [
+        "« Toujours pas de travail ? Moi, à ta place, j'irais voir à la caserne. Ils prennent n'importe qui. »",
+        "« Tu cherches encore une place ? Ça viendra. Ici, les places, elles se libèrent. Pas toujours pour de bonnes raisons. »"
+    ],
+    "you_kindClosed": [
+        "« Pour l'autre jour. Merci. » Le mot sort difficilement, et c'est tout ce que vous aurez."
+    ],
+    "you_affectionClosed": [
+        "« Pas ici. Pas devant tout le monde. »"
+    ],
+    "you_friendClosed": [
+        "« Pas d'humeur à rire aujourd'hui. Même avec toi. »"
+    ],
+    "owesYouClosed": [
+        "« Je t'en dois une, je sais. Pas la peine de me le rappeler. »"
+    ],
+    "youOweClosed": [
+        "« Tu viens parler ? Rends-moi d'abord ce que tu me dois. »"
+    ]
+};
+
+/* v0.4.0: one follow-up question on what the resident just brought up: [label, answer, answer without a known name]. */
+setup.NPC.LIVED_FOLLOWUPS = setup.NPC.LIVED_FOLLOWUPS || {};
+setup.NPC.LIVED_FOLLOWUPS.fr = {
+    "bereaved": [
+        "Demander qui est mort",
+        "« {dead}. » Un temps. « On mangeait ensemble, le soir. Maintenant je mange debout, pour pas voir la chaise. »",
+        "« Quelqu'un de proche. Le nom, je l'ai pas encore dit à voix haute. Pas aujourd'hui. »"
+    ],
+    "injured": [
+        "Demander comment c'est arrivé",
+        "« Au travail. Une seconde d'inattention, et voilà. Le pire, c'est qu'on m'a retenu la journée. »"
+    ],
+    "indebted": [
+        "Demander à qui l'argent est dû",
+        "« À {creditor}. {amount} jetons. Dit comme ça, ça a l'air de rien. Essaie de les trouver, toi. »",
+        "« À qui ? À trop de monde. Laisse tomber. »"
+    ],
+    "sanctioned": [
+        "Demander ce qu'on lui reproche",
+        "« Officiellement ? Un manquement. En vrai, j'ai dit non à quelqu'un qui avait l'habitude qu'on lui dise oui. »"
+    ],
+    "crisis": [
+        "Demander ce qu'on dit d'autre",
+        "« On dit que ça va durer. On dit que le Conseil le savait. On dit beaucoup de choses. Moi, je fais des réserves. »"
+    ],
+    "night": [
+        "Demander ce qui l'empêche de dormir",
+        "« Les comptes. Toujours les comptes. Et un bruit dans le mur que personne d'autre entend. »"
+    ],
+    "apology": [
+        "Présenter des excuses",
+        "« Des excuses. » Un long regard. « Je les prends. Je te pardonne pas pour autant. Mais je les prends. »"
+    ],
+    "thanks": [
+        "Dire que ça t'a fait plaisir aussi",
+        "« Alors on est deux. » Un sourire, rapide, mais vrai."
+    ],
+    "release": [
+        "Dire que vous êtes quittes",
+        "« Rien ? » Un silence surpris. « Personne m'a jamais dit ça, ici. Je l'oublierai pas, justement. »"
+    ],
+    "promise": [
+        "Promettre de rembourser bientôt",
+        "« Bientôt. » Le mot est répété lentement. « Je note. Moi aussi, je sais compter les jours. »"
+    ]
+};
+setup.translations.fr["conversation.category.followUp"] = "Rebondir";
+
+/* v0.4.0: verbal habits, see 40b-npc-speech-tics.js. */
+setup.NPC.SPEECH_TICS = setup.NPC.SPEECH_TICS || {};
+setup.NPC.SPEECH_TICS.fr = {
+    "swearer": [
+        "Putain. ",
+        "Bordel. ",
+        "Merde, à la fin. "
+    ],
+    "elder": [
+        "Écoute-moi bien. ",
+        "Je vais te dire une chose. "
+    ],
+    "child": [
+        " Un pied gratte la poussière.",
+        " Les mains restent enfoncées au fond des poches."
+    ],
+    "cynic": [
+        " Remarque, au cimetière, personne se plaint.",
+        " Bah. On crèvera tous. Mais pas aujourd'hui.",
+        " Enfin. Ça pourrait être pire. On pourrait siéger au Conseil."
+    ],
+    "seeker": [
+        " Tu vois ?",
+        " Enfin, tu me suis."
+    ],
+    "suspicious": [
+        " Pourquoi tu demandes ?",
+        " Qui veut savoir, au juste ?"
+    ],
+    "counter": [
+        "Des doigts comptent quelque chose sur le rebord le plus proche. ",
+        "Un coup d'œil à un carnet, d'abord. "
+    ],
+    "nervous": [
+        " Un petit rire nerveux suit.",
+        " Le regard file vers la porte, puis revient."
+    ],
+    "sigher": [
+        "Un soupir, d'abord. ",
+        "Un long souffle par le nez. "
+    ]
+};

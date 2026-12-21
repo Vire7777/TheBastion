@@ -26,7 +26,7 @@ setup.translations.fr = setup.translations.fr || {};
             "story243.plush.give": "Rendre la vieille peluche",
             "story243.plush.talkGuarded": "\u00ab Ce sont des histoires de chez nous. Laissez \u00e7a. \u00bb",
             "story243.plush.talkChild": "« J'avais une peluche. Je l'ai perdue, je crois que c'est vers les ateliers. Maman a crié très fort. Je veux pas rentrer sans. »",
-            "story243.plush.talkMother": "\u00ab Ma fille a encore perdu quelque chose. Depuis, les jetons nous manquent. Je lui ai cri\u00e9 dessus. Vous voulez quoi, que je sois fi\u00e8re ? \u00bb",
+            "story243.plush.talkMother": "\u00ab Ma fille a encore perdu quelque chose. Depuis, les jetons nous manquent. Je lui ai cri\u00e9 dessus. Tu veux quoi, que je sois fi\u00e8re ? \u00bb",
             "story243.plush.talkMotherPrivate": "\u00ab Il y avait quelques jetons cach\u00e9s dans son jouet. Elle l'a perdu. Je me suis emport\u00e9e contre elle. Je ne sais plus comment payer. Ne r\u00e9p\u00e9tez pas \u00e7a. \u00bb",
             "story243.plush.returnedWithMoney": "La peluche et les économies rentrent à la maison. La mère compte les jetons deux fois avant de vous dire merci.",
             "story243.plush.returnedWithoutMoney": "La peluche est rendue. L'enfant la serre contre elle. Sa mère passe le doigt sur la couture, là où étaient les jetons, et ne dit rien.",

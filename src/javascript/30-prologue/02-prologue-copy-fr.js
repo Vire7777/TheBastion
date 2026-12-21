@@ -134,7 +134,7 @@ Object.assign(setup.translations.fr, {
     "neighbour.bastion.q5": "En sécurité… Il y a dedans, et il y a dehors. C’est tout.",
     "woman.p1": "La femme remarque presque immédiatement votre attention.",
     "woman.p2": "Les deux mains sont bandées jusqu’au bout des doigts. Le tissu porte des taches sombres, sèches sur les bords ; elles ont déjà eu le temps de brunir.",
-    "woman.q1": "« Qu’est-ce que vous regardez ? » demande-t-elle.",
+    "woman.q1": "« Qu’est-ce que tu regardes ? » demande-t-elle.",
     "woman.p3": "Elle parle sec, mais sa voix faiblit avant la fin de la phrase.",
     "woman.askHands": "L’interroger sur ses mains",
     "woman.apologise": "S’excuser et détourner le regard",

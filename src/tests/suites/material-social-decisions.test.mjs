@@ -21,7 +21,9 @@ export function registerMaterialSocialDecisions038Tests(h){
         setup.WorldState.setLocationId(incident.locationId);
         const residents=S.waterResidents(incident.locationId);
         const actor=incident.affectedIds.map(id=>S.person(id)).find(p=>p.age>=18);
-        const target=residents.find(p=>p.id!==actor.id&&p.age>=18);
+        // v0.4.0: prefer a neighbour with no prior tie, so the measured changes start from zero.
+        const adults=residents.filter(p=>p.id!==actor.id&&p.age>=18);
+        const target=adults.find(p=>!setup.NPC.getLink(p,actor.id)&&!setup.NPC.getLink(actor,p.id))||adults[0];
         assert(actor&&target);
         // The two people are physically present at the same tested venue;
         // a story no longer teleports an absent witness there.

@@ -66,7 +66,8 @@ export function registerArtistStudio116Tests(h){
     assert.equal(A.canCraft('hangingIron'),false);
     setup.Economy.inventory().push('wire','salvagedMetal');
     assert(A.canCraft('hangingIron'));
-    const created=A.craft('hangingIron');
+    // v0.4.0: crafting rolls; these tests check tools and materials, not the roll.
+    const created=((fn)=>{const old=A.craftCheck;A.craftCheck=()=>({success:true,outcome:'success'});try{return fn();}finally{A.craftCheck=old;}})(()=>A.craft('hangingIron'));
     assert(created);
     assert.equal(setup.Economy.tokens(),93);
     assert.equal(setup.Economy.inventory().includes('wire'),false);

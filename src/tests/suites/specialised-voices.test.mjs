@@ -27,7 +27,11 @@ const v159Overrides = JSON.parse(fs.readFileSync(new URL('../../reference/editor
 // v149-v156 were not reflected in the v045-era expectation chain.
 const v158Legacy045 = JSON.parse(fs.readFileSync(new URL('../../reference/editorial/v0.2.158/legacy-045-reconciliation.json', import.meta.url), 'utf8'));
 const v317Overrides = JSON.parse(fs.readFileSync(new URL('../../reference/editorial/v0.3.17/dialogue-overrides-045.json', import.meta.url), 'utf8'));
-const currentExpected = (key,lang,fallback) => v317Overrides[key]?.[lang] ?? v159Overrides[key]?.[lang] ?? v158Overrides[key]?.[lang] ?? v157Overrides[key]?.[lang] ?? v158Legacy045[key]?.[lang] ?? v148Overrides[key]?.[lang] ?? v147Overrides[key]?.[lang] ?? v146Overrides[key]?.[lang] ?? v145Overrides[key]?.[lang] ?? v144Overrides[key]?.[lang] ?? v143Overrides[key]?.[lang] ?? v142Overrides[key]?.[lang] ?? preserved136[key]?.[lang] ?? styleOverrides[key]?.[lang] ?? fallback;
+// v0.4.0: residents address the player with "tu" (officials keep "vous").
+const v040Overrides = JSON.parse(fs.readFileSync(new URL('../../reference/editorial/v0.4.0/dialogue-overrides-045.json', import.meta.url), 'utf8'));
+// v0.4.0: questions in the killer scenes became in-scene answers (result.* -> answer.*).
+const v040Renamed = JSON.parse(fs.readFileSync(new URL('../../reference/editorial/v0.4.0/renamed-keys.json', import.meta.url), 'utf8'));
+const currentExpected = (key,lang,fallback) => v040Overrides[key]?.[lang] ?? v317Overrides[key]?.[lang] ?? v159Overrides[key]?.[lang] ?? v158Overrides[key]?.[lang] ?? v157Overrides[key]?.[lang] ?? v158Legacy045[key]?.[lang] ?? v148Overrides[key]?.[lang] ?? v147Overrides[key]?.[lang] ?? v146Overrides[key]?.[lang] ?? v145Overrides[key]?.[lang] ?? v144Overrides[key]?.[lang] ?? v143Overrides[key]?.[lang] ?? v142Overrides[key]?.[lang] ?? preserved136[key]?.[lang] ?? styleOverrides[key]?.[lang] ?? fallback;
 export function registerSpecialisedVoices045Tests(h) {
     const {testAt, assert, setup, State, context, resetExpeditionWorld} = h;
     let order = 17000;
@@ -59,7 +63,7 @@ export function registerSpecialisedVoices045Tests(h) {
             if (/^story249\.bio\.episode\.[0-5]$/.test(key)) {
                 assert.equal(typeof setup.translations[lang][key],"string",lang+'/'+key);
                 assert(setup.translations[lang][key].includes('{detail}'),lang+'/'+key);
-            } else assert.equal(normalizeFrenchQuotes(setup.translations[lang][key],lang),normalizeFrenchQuotes(currentExpected(key,lang,row[lang]),lang),lang+'/'+key);
+            } else assert.equal(normalizeFrenchQuotes(setup.translations[lang][v040Renamed[key]||key],lang),normalizeFrenchQuotes(currentExpected(key,lang,row[lang]),lang),lang+'/'+key);
             assert(row[lang].length > 0);
             if (key.startsWith('living.')) {
                 const dir=new URL('../../build/narratives/',import.meta.url);

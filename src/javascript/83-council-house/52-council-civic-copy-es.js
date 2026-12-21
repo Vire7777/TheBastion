@@ -30,7 +30,7 @@ Object.assign(setup.translations.es, {
     "council.civic.aid.food": "Entregar una ración (30 min)",
     "council.civic.aid.water": "Entregar un recipiente de agua (30 min)",
     "council.civic.aid.tokens": "Entregar dos fichas (30 min)",
-    "council.civic.aid.result": "Entregas {gift} a {name}. La persona vacila al recibirlo delante de toda la fila. «¿Es para mí?», pregunta una vez más. Luego lo guarda y se aparta de la ventanilla para dejar pasar a los demás.",
+    "council.civic.aid.result": "Entregas {gift} a {name}. Vacila al recibirlo delante de toda la fila. «¿Es para mí?», pregunta una vez más. Luego lo guarda y se aparta de la ventanilla para dejar pasar a los demás.",
     "council.civic.gift.food": "una ración",
     "council.civic.gift.water": "un recipiente de agua",
     "council.civic.gift.tokens": "dos fichas",

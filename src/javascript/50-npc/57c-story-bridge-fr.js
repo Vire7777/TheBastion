@@ -24,10 +24,10 @@ setup.translations.fr = setup.translations.fr || {};
 for (const [lang, texts] of Object.entries({
     fr: {
         "gossip.1":"On m'a raconté ceci :", "gossip.2":"Ce que j'ai entendu, sans savoir si c'est vrai :", "gossip.3":"Je n'étais pas là. On raconte ceci :", "gossip.4":"Les voisins parlent encore de ça :",
-        "bastion.quiet.0":"« J'entends surtout des gens compter leurs rations. Rien de nouveau à vous raconter. »",
+        "bastion.quiet.0":"« J'entends surtout des gens compter leurs rations. Rien de nouveau à te raconter. »",
         "bastion.quiet.1":"« Les ateliers tournent, les gardes passent. Je n'ai pas entendu grand-chose d'autre. »",
         "bastion.quiet.2":"« Demandez plutôt à quelqu'un du marché. Moi, je suis pris par mon travail. »",
-        "bastion.quiet.3":"« C'est difficile de savoir ce qui est vrai. Aujourd'hui je n'ai rien de précis à vous dire. »",
+        "bastion.quiet.3":"« C'est difficile de savoir ce qui est vrai. Aujourd'hui je n'ai rien de précis à te dire. »",
         "wellbeing.0":"« J'ai connu de meilleures journées. Mais je suis encore là. »",
         "wellbeing.1":"« Un peu fatigué. C'est tout ce que j'ai envie de dire pour l'instant. »",
         "wellbeing.2":"« Ça dépend de l'heure. Demain sera peut-être différent. »",

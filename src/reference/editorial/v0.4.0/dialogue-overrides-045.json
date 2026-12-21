@@ -1,0 +1,235 @@
+{
+  "central.workTalk.result.work.subordinate": {
+    "fr": "{name} écoute vos explications, puis revient sur un détail. « Donc, tu veux que je commence par ça ? » Vous prenez le temps de préciser. L'attention est là ; difficile de savoir quelle part revient à votre grade."
+  },
+  "central.workTalk.result.complain.supervisor": {
+    "fr": "{name} vous laisse exposer vos griefs. « Et tu proposes quoi ? » Vous n'avez pas fini que la même question revient, plus sèche."
+  },
+  "central.recruitment.doubt.general": {
+    "fr": "« La place, tu la veux, j'ai compris. Mais qu'est-ce qui me dit que tu vas me faire gagner du temps, et pas m'en faire perdre à te surveiller ? »"
+  },
+  "assembly.recruitment.offer.1": {
+    "fr": "On attend que les autres soient assez loin. « Ce qu'on raconte ici, ce n'est pas tout. Sous la Maison, il y a une autre assemblée. Je la connais. Nous ne cherchons pas à sauver l'ancien monde ; nous préparons la suite. » Un regard vers le passage. « Je voudrais t'y emmener. Tu accepterais le fil blanc ? »"
+  },
+  "assembly.recruitment.offer.2": {
+    "fr": "« Je ne te dirais pas ça si je ne te faisais pas confiance. » La voix baisse. « La Racine patiente, ce ne sont pas seulement des paroles pour tenir jusqu'au lendemain. Nous avons un but. Un avenir. Mais cela doit rester secret. Si tu acceptes de nous rejoindre, je t'ouvre le passage moi-même. »"
+  },
+  "assembly.recruitment.offer.3": {
+    "fr": "Un fil blanc apparaît entre deux doigts, puis disparaît dans la paume. « Tu crois encore qu'on peut réparer l'humanité ? Moi, non. Plus maintenant. Il y a des gens en bas qui l'ont compris. Rejoins-nous et je te montrerai l'escalier. »"
+  },
+  "assembly.recruitment.offer.4": {
+    "fr": "« Le mycélium n'abandonne pas les siens. Je sais, dit comme ça... » Un petit rire nerveux, aussitôt retenu. « Je le crois vraiment. Nous devrions apprendre de lui. Dis oui. Je parlerai de toi en bas ; tu n'auras pas à y arriver sans que personne sache qui tu es. »"
+  },
+  "assembly.recruitment.persuasion.1": {
+    "fr": "« Parce que je ne veux plus seulement tenir. Tenir pour quoi ? Pour recommencer la même chose demain ? Nous retirons à ce monde de quoi durer : ses machines, ses réserves, ses protections. Le mycélium prendra la suite. Tu n'es pas [[player|obligé|obligée]] de trouver cela beau pour comprendre. »"
+  },
+  "assembly.recruitment.persuasion.2": {
+    "fr": "« On répare. On obéit. On attend dans la file. Et le Conseil recommence à décider qui mangera. Tu appelles ça sauver quelque chose ? Moi, j'appelle ça prolonger. Notre voie retire les appuis, un par un. Jusqu'à ce que cette enceinte ne tienne plus. »"
+  },
+  "assembly.recruitment.persuasion.3": {
+    "fr": "« Le Bourdon lie les racines, les Rondes, les Crocheuses. Nous, on met des murs entre les gens, puis on s'étonne de se retrouver seuls. Tu appelles ça la liberté ? Je l'ai appelée comme ça aussi. Je ne peux plus. »"
+  },
+  "assembly.recruitment.persuasion.4": {
+    "fr": "« La Racine patiente n'oublie pas ceux qui la servent. De quoi manger, un abri, du travail, des gens pour te protéger. Il faudra donner aussi, ne crois pas le contraire. Mais tu ne seras pas simplement la personne qu'on pousse au bout de la file. »"
+  },
+  "assembly.recruitment.accepted.1": {
+    "fr": "Le fil blanc est noué sous votre manche. On vous fait répéter la séquence de pressions jusqu'à ce que vous la reteniez. « Ne te trompe pas de panneau. » L'accès caché à la Racine patiente vous est désormais ouvert."
+  },
+  "assembly.recruitment.accepted.2": {
+    "fr": "« Bien. Alors écoutez. » Les épaules se relâchent et les indications deviennent précises : une niche qui sent le sucre fermenté, des marques de racines, les heures où l'escalier est accessible. « En bas, ils sauront que tu arrives. »"
+  },
+  "assembly.recruitment.accepted.3": {
+    "fr": "Au lieu d'une poignée de main, vos doigts reçoivent le fil blanc. On le serre à votre poignet. « Montre-le quand tu descendras. Maintenant, ils te laisseront passer. »"
+  },
+  "assembly.recruitment.declined.1": {
+    "fr": "Le fil blanc disparaît. « Je ne vais pas te forcer. La Racine sait attendre. » Le calme de la réponse ne vous dit pas si votre refus a blessé. En tout cas, la proposition est retirée pour un temps."
+  },
+  "assembly.recruitment.declined.2": {
+    "fr": "Un hochement de tête, puis un autre, comme pour accepter enfin votre réponse. « D'accord. Je ne comprends pas ton choix, mais d'accord. » La conversation s'arrête là."
+  },
+  "assembly.recruitment.declined.4": {
+    "fr": "« Pas encore, alors. » Le ton reste doux jusqu'à la dernière phrase. « Mais ce que je t'ai dit reste entre nous. Là-dessus, je ne te demande pas ton avis. »"
+  },
+  "long.wrongDoor.lead": {
+    "fr": "Dans un couloir des Bas Quartiers, {owner} gratte du pouce la peinture écaillée d'une porte. Un outil dépasse de sa poche.\n\n— {tenant} me doit le loyer. Ça fait plusieurs jours que j'attends, et je ne peux pas louer la pièce à un fantôme.\n— Tu sais où cette personne est partie ?\n— Si je le savais, j'irais demander mes jetons là-bas.\n\nOn vous tend l'outil, manche en avant.\n\n— Donne-moi un coup de main. On regarde, c'est tout. Si la chambre est vide, on pourra au moins récupérer quelque chose.\n\nUne voisine entrouvre sa porte, reconnaît l'outil et la referme aussitôt. Le propriétaire attend, la main toujours tendue."
+  },
+  "npc.lived.memory.gift": {
+    "fr": "« Ce jour-là, tu as été [[player|correct|correcte]] avec moi. Je ne te l'ai peut-être pas dit sur le moment. Alors voilà : merci. »"
+  },
+  "npc.lived.memory.gift.alt1": {
+    "fr": "« Ce jour-là, ton geste m'a surpris. Je cherche toujours ce que tu attendais en retour. Rien ? Tu vois, j'ai du mal avec cette réponse. »"
+  },
+  "npc.lived.memory.insult": {
+    "fr": "« Tu m'as [[speaker|humilié|humiliée]] ce jour-là. Et maintenant, on parle de quoi ? Du repas ? Je sais pas faire comme si de rien n'était. »"
+  },
+  "npc.lived.memory.insult.alt1": {
+    "fr": "« Ce jour-là, j'ai très bien entendu. Tu peux me dire que ce n'était pas ce que tu voulais dire. C'est quand même ce que tu as dit. »"
+  },
+  "npc.lived.memory.threat": {
+    "fr": "« Depuis que tu m'as [[speaker|menacé|menacée]], ce jour-là, je regarde les sorties avant de te répondre. Oui, encore maintenant. Tu trouves ça ridicule ? »"
+  },
+  "npc.lived.memory.defiance": {
+    "fr": "« Ce jour-là, je t'ai [[player|vu|vue]] tenir tête. Franchement, je pensais que tu allais céder. C'était du courage, ou tu étais juste trop en colère ? »"
+  },
+  "npc.lived.memory.betrayal": {
+    "fr": "« Je repense à ce jour-là. Toi, tu es peut-être [[player|passé|passée]] à autre chose. Moi, pas encore. »"
+  },
+  "npc.lived.bio.food.hard": {
+    "fr": "« Tu me parleras de générosité après le repas. Là, je risque d'être franchement désagréable. »"
+  },
+  "npc.lived.bio.rank.wary": {
+    "fr": "« On te demande de comprendre les difficultés du service. Pour les tiennes, il faut revenir plus tard. Tu as remarqué ? »"
+  },
+  "npc.lived.bio.survive.wary": {
+    "fr": "« J'aimerais bien pouvoir m'ennuyer sans chercher ce que j'ai oublié de craindre. Tu y arrives, toi ? »"
+  },
+  "npc.lived.bio.food.wary.alt1": {
+    "fr": "« Tu peux me raconter ce que tu veux. Si tu regardes mon bol en parlant, j'écoute moins bien. »"
+  },
+  "upper.story.room.letters.lead": {
+    "fr": "En tirant un tiroir, vous sentez une résistance. Derrière le fond, plusieurs lettres ont été pliées si serré que le papier en garde les marques. Des habitants des Quartiers Hauts exigeaient que les anciens locataires quittent les lieux ; les demandes sont devenues des menaces.\n\n{landlord} entre sans frapper et voit les feuillets dans votre main.\n\n— Tu as démonté le meuble ?\n— J'ai ouvert un tiroir.\n— Eh bien, il faudra le remettre comme il était.\n\nVous lui lisez une ligne. {landlord} hausse le menton, mais n'essaie pas de nier qu'elle est écrite.\n\n— {rent} jetons par semaine. Tu cherches une chambre ou tu as décidé de refaire l'histoire de cette maison ?"
+  },
+  "upper.story.room.return.result.dismissed": {
+    "fr": "— Ce logement est à moi maintenant. Je ne vais pas discuter sur mon seuil.\n\n{former} regarde la clé dans votre main.\n\n— Je sais que c'est plus chez moi.\n— Alors qu'est-ce que tu veux encore ?\n— Tu m'as entendu.\n\nVous commencez à fermer. {former} ne met pas le pied dans l'entrebâillement, ne hausse pas la voix.\n\n— Dis au moins si tu as trouvé les lettres.\n\nVous fermez avant de répondre. De l'autre côté, il y a un mouvement, comme si {former} allait frapper encore. Puis plus rien. La serrure, elle, fonctionne parfaitement."
+  },
+  "serial.expedition.result.listen": {
+    "fr": "— J'ai pas dit que c'étaient eux. J'ai dit que ça leur ressemblait.\n— C'est pas la même chose ?\n— Justement, non.\n\nLa dispute repart. Une femme qui a vu le corps les coupe :\n— Vous pouvez vous taire deux secondes ? Il avait de la cendre dans la bouche. Et ça sentait la résine. Fort.",
+    "en": "“I never said it was them. I said it looked like them.”\n“Isn't that the same thing?”\n“No. That's the point.”\n\nThe argument starts up again. A woman who saw the body cuts them off:\n“Can you shut up for two seconds? He had ash in his mouth. And it smelled of resin. Strongly.”",
+    "es": "—No dije que fueran ellos. Dije que se parecía a lo que hacen ellos.\n—¿No es lo mismo?\n—Precisamente, no.\n\nLa discusión vuelve a empezar. Una mujer que vio el cuerpo los corta:\n—¿Os podéis callar dos segundos? Tenía ceniza en la boca. Y olía a resina. Mucho.",
+    "hu": "– Nem mondtam, hogy ők voltak. Azt mondtam, hogy rájuk vall.\n– Nem ugyanaz?\n– Éppen hogy nem.\n\nÚjra kitör a vita. Egy nő, aki látta a holttestet, közbevág:\n– Be tudnátok fogni két másodpercre? Hamu volt a szájában. És gyantaszaga volt. Erős."
+  },
+  "serial.infirmary.result.ask": {
+    "fr": "— « On soigne tout le monde. Même ceux qui boivent cette eau. » C'était sa phrase.\n\nL'aide baisse la voix.\n\n— Les sevrages, c'était son affaire. Et dès qu'on parlait de punir les dépendants au lieu de les soigner, ça gueulait. Ici, tout le monde le savait.\n\nAutour, des regards se détournent.",
+    "en": "“‘We treat everyone. Even the ones who drink that water.’ That was what they always said.”\n\nThe orderly lowers their voice.\n\n“Withdrawals were their business. And the moment anyone talked about punishing addicts instead of treating them, there'd be shouting. Everyone here knew it.”\n\nAround you, eyes turn away.",
+    "es": "—«Aquí se cura a todo el mundo. Incluso a los que beben esa agua». Era su frase.\n\nEl ayudante baja la voz.\n\n—Las desintoxicaciones eran lo suyo. Y en cuanto alguien hablaba de castigar a los dependientes en vez de curarlos, se armaba. Aquí lo sabía todo el mundo.\n\nA tu alrededor, las miradas se apartan.",
+    "hu": "– „Itt mindenkit ellátunk. Még azokat is, akik azt a vizet isszák.” Ez volt a mondása.\n\nA segéd lehalkítja a hangját.\n\n– A leszoktatás volt a dolga. És amint valaki azzal jött, hogy büntetni kell a függőket ahelyett, hogy kezelnék őket, kiabálás lett belőle. Itt mindenki tudta.\n\nKörülötted elfordulnak a tekintetek."
+  },
+  "serial.central.result.listen": {
+    "fr": "Personne n'a vu le meurtre.\n\n— Il portait de l'eau de mycélium, parfois, dit une femme. Pour ceux qui veulent pas se montrer chez les dealers. Tu vois ?\n\nD'autres hochent la tête. Un homme ajoute, plus bas :\n\n— Moi, je lui en prenais. Ça veut dire que je suis le prochain ?",
+    "en": "Nobody saw the killing.\n\n“He carried mycelium water sometimes,” a woman says. “For people who don't want to be seen at the dealers'. You know?”\n\nOthers nod. A man adds, more quietly:\n\n“I used to get mine from him. Does that make me next?”",
+    "es": "Nadie vio el asesinato.\n\n—A veces llevaba agua de micelio —dice una mujer—. Para los que no quieren dejarse ver donde los camellos. ¿Entiendes?\n\nOtros asienten. Un hombre añade, más bajo:\n\n—Yo se la compraba. ¿Eso quiere decir que soy el siguiente?",
+    "hu": "A gyilkosságot senki sem látta.\n\n– Néha micéliumvizet hordott – mondja egy nő. – Azoknak, akik nem akarnak a dílereknél mutatkozni. Érted?\n\nMások bólogatnak. Egy férfi halkabban hozzáteszi:\n\n– Én tőle vettem. Akkor most én jövök?"
+  },
+  "serial.mycelium.result.ask": {
+    "fr": "— Il en prélevait un peu, dit une ouvrière. Pour revendre.\n— Tu le savais ? demande un collègue.\n— J'avais vu le tuyau. C'est pas pareil.\n\nLe collègue va répliquer, puis regarde de nouveau le canal.\n\n— Alors celui qui l'a tué savait où chercher.",
+    "en": "“He skimmed a bit,” says a worker. “To sell on.”\n“You knew?” a colleague asks.\n“I'd seen the pipe. That's not the same.”\n\nThe colleague is about to answer back, then looks at the channel again.\n\n“So whoever killed him knew where to look.”",
+    "es": "—Sacaba un poco —dice una obrera—. Para revender.\n—¿Lo sabías? —pregunta un compañero.\n—Había visto el tubo. No es lo mismo.\n\nEl compañero va a replicar y luego vuelve a mirar el canal.\n\n—Entonces el que lo mató sabía dónde buscar.",
+    "hu": "– Lecsapolt belőle egy keveset – mondja egy munkásnő. – Továbbadásra.\n– Te tudtad? – kérdezi egy kolléga.\n– Láttam a csövet. Az nem ugyanaz.\n\nA kolléga visszavágna, aztán újra a csatornára néz.\n\n– Akkor aki megölte, tudta, hol keresse."
+  },
+  "serial.warehouses.result.inspect": {
+    "fr": "Un manutentionnaire se penche sur le double nœud, serré, compact.\n\n— C'est pour leurs fagots. Les braseros de cérémonie.\n\nUn nœud de gardien de flamme. Pas la ligature d'une caisse de fret.",
+    "en": "A handler leans over the double knot, tight and compact.\n\n“That's for their bundles. The ceremonial braziers.”\n\nA flamekeeper's knot. Not the lashing on a freight crate.",
+    "es": "Un mozo se inclina sobre el doble nudo, apretado, compacto.\n\n—Es para sus haces. Los braseros de ceremonia.\n\nUn nudo de guardián de la llama. No el amarre de una caja de carga.",
+    "hu": "Egy rakodó a szoros, tömör kettős csomó fölé hajol.\n\n– Ez a nyalábjaikhoz való. A szertartási parázstartókhoz.\n\nLángőrcsomó. Nem egy teherláda kötözése."
+  },
+  "serial.workshops.result.ask": {
+    "fr": "— Le cuivre, là, c'est moi.\n\nLe forgeron reconnaît la perle : elle appartenait à quelqu'un qui prêche pour la Dernière Flamme.\n\n— J'avais proposé de la remplacer. Rien à faire. Il fallait garder toutes les pièces d'origine. Toutes.",
+    "en": "“The copper there, that's mine.”\n\nThe smith recognises the bead: it belonged to someone who preaches for the Last Flame.\n\n“I offered to replace it. No chance. Every original piece had to stay. Every one.”",
+    "es": "—El cobre de ahí es mío.\n\nEl herrero reconoce la cuenta: pertenecía a alguien que predica para la Última Llama.\n\n—Me ofrecí a cambiarla. Ni hablar. Había que conservar todas las piezas originales. Todas.",
+    "hu": "– Az a réz ott az enyém.\n\nA kovács felismeri a gyöngyöt: valakié volt, aki az Utolsó Lángnak prédikál.\n\n– Felajánlottam, hogy kicserélem. Szó se lehetett róla. Minden eredeti darabot meg kellett tartani. Mindet."
+  },
+  "serial.restaurant.result.ask": {
+    "fr": "Le cuisinier fait mine de ne pas entendre, puis pose son couteau.\n\n— Cette personne essayait d'arrêter l'eau de mycélium. Certains jours, tenir une cuillère, c'était déjà dur.\n— Et ici, personne n'a rien dit ?\n— Si. Beaucoup. Surtout ceux qui préfèrent traiter les dépendants comme des déchets.\n\nIl regarde la porte qu'on vient de forcer.\n\n— Je dis pas que je sais qui. Je dis que je me souviens de qui parlait.",
+    "en": "The cook pretends not to hear, then puts down the knife.\n\n“They were trying to come off mycelium water. Some days, holding a spoon was hard enough.”\n“And nobody here said anything?”\n“Oh, plenty. Mostly the ones who'd rather treat addicts like rubbish.”\n\nThe cook looks at the door they've just forced.\n\n“I'm not saying I know who. I'm saying I remember who was talking.”",
+    "es": "El cocinero hace como que no oye y luego deja el cuchillo.\n\n—Esa persona intentaba dejar el agua de micelio. Algunos días, sostener una cuchara ya le costaba.\n—¿Y aquí nadie dijo nada?\n—Sí. Mucho. Sobre todo los que prefieren tratar a los dependientes como basura.\n\nMira la puerta que acaban de forzar.\n\n—No digo que sepa quién. Digo que me acuerdo de quién hablaba.",
+    "hu": "A szakács úgy tesz, mintha nem hallaná, aztán leteszi a kését.\n\n– Le akart szokni a micéliumvízről. Volt, amikor már egy kanalat is nehéz volt megtartania.\n– És itt senki nem szólt semmit?\n– De. Sokat. Főleg azok, akik a függőket inkább szemétként kezelik.\n\nAz imént feltört ajtóra néz.\n\n– Nem mondom, hogy tudom, ki volt. Azt mondom, emlékszem, ki beszélt."
+  },
+  "serial.council.result.read": {
+    "fr": "Un employé pose une feuille de sermon à côté des annotations. Mêmes lettres, mêmes habitudes d'écriture.\n\n— C'était sur le panneau. Tout le monde pouvait le lire.\n\nLe sermon est de la Dernière Flamme.",
+    "en": "A clerk lays a sermon sheet beside the annotations. Same letters, same habits of hand.\n\n“It was on the notice board. Anyone could read it.”\n\nThe sermon is from the Last Flame.",
+    "es": "Un empleado coloca una hoja de sermón junto a las anotaciones. Las mismas letras, los mismos hábitos de escritura.\n\n—Estaba en el tablón. Cualquiera podía leerlo.\n\nEl sermón es de la Última Llama.",
+    "hu": "Egy hivatalnok egy prédikációs lapot tesz a jegyzetek mellé. Ugyanazok a betűk, ugyanazok az írási szokások.\n\n– Kint volt a hirdetőtáblán. Bárki elolvashatta.\n\nA prédikáció az Utolsó Lángé."
+  },
+  "serial.assembly.result.ask": {
+    "fr": "— Tout le monde traverse ce couloir, affirme un religieux.\n— Tout le monde, vraiment ? demande une collègue. Même pendant les offices ?\n— J'ai dit que tout le monde peut. Pas que j'ai vu tout le monde.\n\nElle hésite, puis se tourne vers le registre.\n\n— Pour la Dernière Flamme, il y a eu des remplacements. La même personne manquait. Chaque fois avec une excuse différente.",
+    "en": "“Everybody goes through this corridor,” a cleric insists.\n“Everybody, really?” a colleague asks. “Even during services?”\n“I said everybody can. Not that I've seen everybody.”\n\nShe hesitates, then turns towards the register.\n\n“For the Last Flame, there were replacements. The same person was missing. Every time with a different excuse.”",
+    "es": "—Todo el mundo pasa por este pasillo —afirma un religioso.\n—¿Todo el mundo, de verdad? —pregunta una compañera—. ¿Incluso durante los oficios?\n—Dije que todo el mundo puede. No que haya visto a todo el mundo.\n\nElla duda y luego se vuelve hacia el registro.\n\n—Para la Última Llama hubo sustituciones. Faltaba la misma persona. Cada vez con una excusa distinta.",
+    "hu": "– Ezen a folyosón mindenki átjár – állítja egy pap.\n– Tényleg mindenki? – kérdezi egy társa. – Szertartás alatt is?\n– Azt mondtam, mindenki átjárhat. Nem azt, hogy mindenkit láttam.\n\nA nő habozik, aztán a nyilvántartás felé fordul.\n\n– Az Utolsó Lángnál voltak helyettesítések. Ugyanaz az ember hiányzott. Minden alkalommal más kifogással."
+  },
+  "serial.upper.result.listen": {
+    "fr": "— Il s'est défendu.\n\nLe garde parle bas et montre le tissu arraché dans la main du mort.\n\n— Ça, ça vient de celui qui l'a tué. Un collègue est parti le comparer aux robes de l'Assemblée.\n\nUne habitante, derrière vous, remonte son col.\n\n— Ici. Dans notre rue.",
+    "en": "“He fought back.”\n\nThe guard speaks quietly and points to the cloth torn off in the dead man's hand.\n\n“That came from whoever killed him. A colleague's gone to compare it with the Assembly robes.”\n\nA resident behind you turns up her collar.\n\n“Here. In our street.”",
+    "es": "—Se defendió.\n\nEl guardia habla bajo y señala la tela arrancada en la mano del muerto.\n\n—Eso viene de quien lo mató. Un compañero ha ido a compararla con las túnicas de la Asamblea.\n\nUna vecina, detrás de ti, se sube el cuello.\n\n—Aquí. En nuestra calle.",
+    "hu": "– Védekezett.\n\nAz őr halkan beszél, és a halott kezében szorongatott, kitépett szövetre mutat.\n\n– Ez attól van, aki megölte. Egy kolléga már elvitte, hogy összevesse a Gyűlések Házának köntöseivel.\n\nMögötted egy lakó feljebb húzza a gallérját.\n\n– Itt. A mi utcánkban."
+  },
+  "drugs.event.drug_infirmary_leak.result.ignore": {
+    "en": "You say nothing. The worker glances at you, as though checking whether you really saw, then returns to the count.\n\n\"Six... seven... eight.\"\n\nThe wrapped vial stays in the pocket. An orderly comes in asking for clean linen; the worker points to a shelf without looking up.\n\nYou leave before the count ends.",
+    "fr": "Vous ne dites rien. La personne vous regarde une seconde, comme pour vérifier que vous avez bien vu, puis se remet au compte.\n\n— Six... sept... huit.\n\nLa fiole enveloppée reste dans la poche. Une aide entre, demande où est passé le linge propre ; la personne lui indique une étagère sans lever la tête.\n\nVous sortez avant la fin du comptage.",
+    "es": "No dices nada. Esa persona te mira un instante, como para comprobar que de verdad lo has visto, y vuelve a contar.\n\n— Seis... siete... ocho.\n\nEl frasco envuelto sigue en el bolsillo. Entra un auxiliar buscando ropa limpia; esa persona señala una estantería sin levantar la cabeza.\n\nTe marchas antes de que termine el recuento.",
+    "hu": "Nem szólsz. Az ott dolgozó egy pillantást vet rád, mintha azt nézné, valóban láttad-e, majd újra számolni kezd.\n\n– Hat... hét... nyolc.\n\nA rongyba tekert fiola a zsebben marad. Egy segítő tiszta vásznat keresve lép be; az ott dolgozó fel sem nézve a polcra mutat.\n\nMég a számolás vége előtt távozol."
+  },
+  "drugs.event.drug_infirmary_leak.scene": {
+    "en": "Between patients, {name} lines up the vials of mycelium water on a shelf. A nurse calls for clean linen from the next room. No one answers.\n\n\"Coming!\" comes the answer, without anyone moving.\n\n{name} counts under their breath: “Five... six...” A hand stops on one vial. With a small, unhurried movement, they wrap it in a stained cloth and slip it into an inside pocket, casually, as if it were part of the job. Then the count picks up where it left off: “...six, seven.”\n\n\"You missed one,\" you say.\n\nThe worker turns so sharply that another vial nearly falls. A hand catches it.\n\n\"Missed what?\"\n\nYou look at the pocket. They follow your eyes and place the rescued vial very gently on the shelf.\n\n\"There are people waiting back there,\" comes the reply. \"Can you let me finish?\"",
+    "fr": "Entre deux patients, {name} aligne les fioles d'eau de mycélium sur une tablette. Une infirmière réclame du linge propre depuis l'autre pièce. Personne ne répond.\n\n— J'arrive ! répond-on depuis la tablette, sans bouger.\n\n{name} compte à mi-voix : « Cinq… six… » La main s'arrête sur une fiole. D'un geste discret, [[name|il|elle]] l'enroule dans un chiffon taché et la glisse dans une poche intérieure, l'air de rien. Puis le comptage reprend comme si rien ne s'était passé : « … six, sept. »\n\n— Tu en as oublié une, dites-vous.\n\n[[name|Il|Elle]] se retourne si vite qu'une fiole manque de tomber. Une main la rattrape.\n\n— Une quoi ?\n\nVous regardez la poche. [[name|Il|Elle]] suit votre regard, puis pose très doucement la fiole sauvée sur la tablette.\n\n— Il y a du monde derrière. Tu peux me laisser finir ?",
+    "es": "Entre un paciente y otro, {name} alinea los frascos de agua de micelio en una repisa. Desde la habitación contigua, una enfermera pide ropa limpia. Nadie contesta.\n\n— ¡Ya voy! —responden desde la repisa, sin moverse.\n\n{name} cuenta a media voz: «Cinco... seis...». La mano se detiene sobre un frasco. Con un gesto discreto, lo envuelve en un trapo manchado y lo desliza en un bolsillo interior, como quien no quiere la cosa. Luego la cuenta sigue como si nada hubiera pasado: «... seis, siete».\n\n— Te has saltado uno —dices.\n\n{name} se vuelve tan deprisa que casi tira otro frasco. Una mano lo sujeta.\n\n— ¿Uno de qué?\n\nMiras el bolsillo. Sigue tu mirada y deja con muchísimo cuidado el frasco salvado sobre la repisa.\n\n— Hay gente esperando ahí detrás. ¿Me dejas terminar?",
+    "hu": "Két beteg között {name} sorba rakja a micéliumvizes fiolákat egy polcon. A szomszéd szobából egy ápoló tiszta vásznat kér. Senki sem válaszol.\n\n– Megyek! – hangzik a válasz, de senki sem mozdul.\n\n{name} félhangosan számol: „Öt... hat...” A keze megáll az egyik fiolán. Egy észrevétlen mozdulattal foltos rongyba csavarja, és becsúsztatja egy belső zsebbe, mintha mi sem történne. Aztán a számolás ugyanott folytatódik: „...hat, hét.”\n\n– Egyet kihagytál – mondod.\n\nOlyan hirtelen fordul meg, hogy egy másik fiola majdnem leesik. Az utolsó pillanatban elkapja.\n\n– Mit hagytam ki?\n\nA zsebre nézel. Követi a tekinteted, aztán nagyon óvatosan visszateszi a megmentett fiolát a polcra.\n\n– Betegek várnak odabent. Hagynád, hogy befejezzem?"
+  },
+  "barracks.daily.bucket.result.witness": {
+    "en": "You call to someone who was crossing the yard at the same time.\n\n'Hold on. Did you see who knocked the bucket?'\n\n'Yes. It wasn't [[player|him|her]].'\n\n'Are you sure?' asks {name}.\n\n'I still know where my eyes are.'\n\nThe witness points towards the gap between the huts. {name} picks up the handle, annoyed at having someone else to find.\n\n'Fine. Thank you, then. Well... not you. The others.'",
+    "fr": "Vous appelez quelqu'un qui traversait la cour au même moment.\n\n— Attends. Tu as vu qui a cogné le seau ?\n\n— Oui. C'était pas [[player|lui|elle]].\n\n— Tu es sûr ? demande {name}.\n\n— Je sais encore où je mets les yeux.\n\nLe témoin indique le passage entre les baraquements. {name} ramasse l'anse, visiblement contrarié d'avoir une nouvelle personne à chercher.\n\n— Bon. Merci, alors. Enfin... pas à toi, aux autres.",
+    "es": "Llamas a quien cruzaba el patio en ese momento.\n\n— Espera. ¿Viste quién tiró el cubo?\n\n— Sí. No fue [[player|él|ella]].\n\n— ¿Seguro? —pregunta {name}.\n\n— Todavía sé dónde tengo los ojos.\n\nEl testigo señala el paso entre los barracones. {name} agarra el asa, molesto por tener ahora a otra persona que buscar.\n\n— Bueno. Gracias. Quiero decir... no a ti. A los demás.",
+    "hu": "Megszólítasz valakit, aki akkor ment át az udvaron.\n\n– Várj. Láttad, ki lökte fel a vödröt?\n\n– Láttam. Nem [[player|ő|ő]] volt.\n\n– Biztos? – kérdezi {name}.\n\n– Még tudom, hol van a szemem.\n\nA tanú a barakkok közti átjáróra mutat. {name} felveszi a vödör fülét, bosszankodik, hogy most mást kell keresnie.\n\n– Jó. Akkor kösz. Vagyis... nem neked. A többieknek."
+  },
+  "barracks.daily.bucket.result.notbelieved": {
+    "fr": "Vous essayez d'expliquer que vous n'avez touché personne.\n\n— Bien sûr, dit {name}. Le seau s'est jeté par terre.\n\nQuelqu'un ricane. Vous désignez l'endroit où le véritable responsable a disparu, mais les curieux regardent surtout votre visage.\n\n— J'ai pas besoin d'un discours. J'ai besoin de ce que j'ai perdu.\n\nVous reprenez votre défense. Deux personnes parlent déjà d'autre chose, comme si l'affaire était réglée et que vous étiez simplement [[player|mauvais perdant|mauvaise perdante]]."
+  },
+  "upper.story.room.result.rented": {
+    "en": "You pay {rent} tokens for the first week. The landlord counts them again quite openly, then hands you the key.\n\n'It catches when it rains. Lift it a little as you turn.'\n\nYou try it. The key turns perfectly.\n\n'Oh. Good,' says the landlord, almost disappointed that the advice wasn't needed.\n\nFor now, the room is yours. The cup and coat are still there. You can move them, but nobody has told you whom to give them back to.",
+    "fr": "Vous versez {rent} jetons pour la première semaine. Le propriétaire les recompte sans se cacher, puis vous remet la clé.\n\n— Elle accroche un peu quand il pleut. Il faut la pousser vers le haut.\n\nVous essayez. La clé tourne sans difficulté.\n\n— Ah, tant mieux, répond le propriétaire, presque déçu d'avoir perdu son conseil.\n\nLe logement est à vous pour l'instant. La tasse et le manteau sont toujours là. Vous pouvez les déplacer ; personne ne vous a dit à qui les rendre.",
+    "es": "Pagas {rent} fichas por la primera semana. El propietario las vuelve a contar sin disimulo y te da la llave.\n\n— Se atasca cuando llueve. Hay que levantarla un poco.\n\nLo pruebas. Gira perfectamente.\n\n— Ah. Mejor —dice el propietario, casi con pena de no haber podido ayudarte.\n\nDe momento, el alojamiento es tuyo. La taza y el abrigo siguen allí. Puedes moverlos, pero nadie te ha dicho a quién devolvérselos.",
+    "hu": "Kifizeted az első hétre a {rent} zsetont. A bérbeadó szemérmetlenül újraszámolja, aztán átadja a kulcsot.\n\n– Esőben néha szorul. Felfelé kell nyomni közben.\n\nKipróbálod. A kulcs akadálytalanul fordul.\n\n– Ó, jó – mondja a bérbeadó, szinte csalódottan, hogy a tanácsára nem volt szükség.\n\nEgyelőre a tiéd a lakás. A csésze és a kabát még ott van. Elteheted őket, de senki sem mondta meg, kinek add vissza."
+  },
+  "upper.story.room.result.formerNotFound": {
+    "en": "You look for the former tenants. One neighbour remembers their footsteps on the stairs, another the coat that remained hanging by the door.\n\n'We never said goodbye,' says the first. 'I thought they'd come back.'\n'You just wanted their shelf,' says the other.\n\nNobody knows where they went.\n\nWhen you come back, {landlord} is waiting on the landing, key in hand.\n\n'Well? Found your ghosts?'",
+    "fr": "Vous cherchez les anciens locataires. Une voisine se souvient de leurs pas dans l'escalier, une autre du manteau qui pendait toujours à la porte.\n\n— On ne s'est pas dit au revoir, dit la première. Je pensais qu'ils reviendraient.\n— Tu pensais surtout récupérer leur étagère, répond l'autre.\n\nPersonne ne sait où ils sont.\n\nQuand vous revenez, {landlord} vous attend sur le palier, la clé à la main.\n\n— Alors ? Tu les as retrouvés, tes fantômes ?",
+    "es": "Buscas a los antiguos inquilinos. Una vecina recuerda sus pasos por la escalera; otra, el abrigo que quedó en la puerta.\n\n— Ni nos despedimos —dice la primera—. Pensé que volverían.\n— Tú solo querías su estantería —responde la otra.\n\nNadie sabe adónde fueron.\n\nCuando vuelves, {landlord} te espera en el rellano, con la llave en la mano.\n\n— ¿Y bien? ¿Has encontrado a tus fantasmas?",
+    "hu": "Az előző bérlőket keresed. Egy szomszéd emlékszik a lépteikre a lépcsőn, egy másik a kabátra, amelyik ott maradt az ajtónál.\n\n– El sem búcsúztunk – mondja az első. – Azt hittem, visszajönnek.\n– Te csak a polcukra pályáztál – feleli a másik.\n\nSenki sem tudja, hová mentek.\n\nMire visszaérsz, {landlord} a lépcsőfordulóban vár, kezében a kulccsal.\n\n– Na? Megtaláltad a kísérteteidet?"
+  },
+  "upper.story.notable.result.compensated": {
+    "en": "{parent} pays {amount} tokens. {victim} counts them slowly, then counts them again.\n\n\"Is that right?\" asks {parent}.\n\n\"The amount is.\"\n\n\"Then we're agreed.\"\n\n\"Agreed that I'll take the money. Not that nothing happened.\"\n\n{parent} thinks the sum excessive; {victim} thinks it meagre. The tokens are put away, not returned.",
+    "fr": "{parent} verse {amount} jetons. {victim} les compte sans se presser, puis les recompte.\n\n— C'est bon ? demande {parent}.\n\n— Pour la somme, oui.\n\n— Alors nous sommes d'accord.\n\n— D'accord pour prendre l'argent. Pas pour dire qu'il ne s'est rien passé.\n\n{parent} trouve la somme excessive ; {victim} la trouve bien maigre. Les jetons sont pourtant rangés, pas rendus.",
+    "es": "{parent} entrega {amount} fichas. {victim} las cuenta sin prisa y vuelve a contarlas.\n\n—¿Está bien? —pregunta {parent}.\n\n—La cantidad, sí.\n\n—Entonces estamos de acuerdo.\n\n—En aceptar el dinero. No en decir que no ha pasado nada.\n\n{parent} considera excesiva la suma; a {victim} le parece muy escasa. Aun así, las fichas se guardan, no se devuelven.",
+    "hu": "{parent} kifizet {amount} zsetont. {victim} lassan megszámolja, majd újraszámolja.\n\n– Rendben van? – kérdezi {parent}.\n\n– Az összeg igen.\n\n– Akkor megegyeztünk.\n\n– Abban, hogy elfogadom a pénzt. Nem abban, hogy semmi sem történt.\n\n{parent} sokallja, {victim} kevésnek tartja. A zsetonokat mégis elteszik, nem adják vissza."
+  },
+  "upper.story.notable.result.investigationUnclear": {
+    "en": "You ask exactly when {victim} fell. The answers contradict each other. One places another threat before the last blow; another insists it was already over.\n\n{son} breaks in to correct a detail. {victim} disputes that same detail, and the argument starts again.\n\n{parent} turns to you.\n\n\"See? Nobody agrees. So it's up to you to say what you saw.\"",
+    "fr": "Vous demandez à quel moment {victim} a touché le sol. Les réponses se contredisent. L'une place encore une menace avant le dernier coup ; une autre affirme que tout était fini.\n\n{son} intervient pour corriger un détail. {victim} conteste le même détail, et la dispute repart.\n\n{parent} se tourne vers vous.\n\n— Tu vois ? Personne n'est d'accord. Alors c'est à toi de dire ce que tu as vu.",
+    "es": "Preguntas en qué momento cayó {victim}. Las respuestas se contradicen. Una sitúa otra amenaza antes del último golpe; otra afirma que todo había terminado ya.\n\n{son} interviene para corregir un detalle. {victim} discute ese mismo detalle y la disputa vuelve a empezar.\n\n{parent} se vuelve hacia ti.\n\n—¿Lo ves? Nadie se pone de acuerdo. Así que te toca a ti decir lo que has visto.",
+    "hu": "Megkérdezed, pontosan mikor esett el {victim}. A válaszok ellentmondanak egymásnak. Az egyik szerint az utolsó ütés előtt még elhangzott egy fenyegetés; a másik szerint addigra már mindennek vége volt.\n\n{son} közbeszól, hogy kijavítson egy részletet. {victim} ugyanazt a részletet vitatja, és a veszekedés újrakezdődik.\n\n{parent} feléd fordul.\n\n– Látod? Senki sem ért egyet. Akkor neked kell megmondanod, mit láttál."
+  },
+  "arc.locker47.result.question_success": {
+    "en": "You ask who lent them the locker.\n\n\"Someone. What difference does it make?\"\n\"I could go and fetch their key.\"\n\"There isn't another one.\"\n\"Did you ask?\"\n\n{name} looks at the lock, then at the bent end of the tool.\n\n\"Fine. All right. It's not mine.\"\n\nYou step back from the door.\n\n\"Didn't have to make me go through all that, though. You knew from the start.\"\n\nThe tool disappears into a sleeve.\n\n\"So? Going to tell everyone?\"",
+    "fr": "Vous demandez qui a prêté le casier.\n\n— Quelqu'un. Qu'est-ce que ça change ?\n— Je peux aller chercher sa clé.\n— Il y en a pas d'autre.\n— Tu lui as demandé ?\n\n{name} regarde la serrure, puis le bout tordu de l'outil.\n\n— Bon, d'accord. C'est pas à moi.\n\nVous vous écartez de la porte.\n\n— Mais t'étais pas obligé de me faire raconter tout ça. Tu le savais depuis le début.\n\nL'outil disparaît dans une manche.\n\n— Et maintenant ? Tu vas aller le raconter ?",
+    "es": "Preguntas quién le ha prestado la taquilla.\n\n—Alguien. ¿Qué más da?\n—Puedo ir a buscar su llave.\n—No hay otra.\n—¿Se lo has preguntado?\n\n{name} mira la cerradura y después la punta torcida de la herramienta.\n\n—Vale. De acuerdo. No es mía.\n\nTe apartas de la puerta.\n\n—Pero no hacía falta que me hicieras contar todo eso. Lo sabías desde el principio.\n\nLa herramienta desaparece en una manga.\n\n—¿Y ahora qué? ¿Vas a ir contándolo?",
+    "hu": "Megkérdezed, ki adta kölcsön a szekrényt.\n\n– Valaki. Nem mindegy?\n– Elhozhatom a kulcsát.\n– Nincs másik.\n– Megkérdezted?\n\n{name} a zárat nézi, aztán a szerszám elgörbült végét.\n\n– Jó, rendben. Nem az enyém.\n\nEllépsz az ajtótól.\n\n– De nem kellett volna ezt mind elmondatnod velem. Az elejétől tudtad.\n\nA szerszám egy ruhaujjba tűnik.\n\n– És most? Elmeséled mindenkinek?"
+  },
+  "arc.locker47.result.question_failure": {
+    "en": "\"If someone lent you this one, why not empty your own locker?\"\n\"Because it's full.\"\n\"Of what?\"\n\n{name} finally looks up.\n\n\"My things. Want to go there together? Count them all?\"\n\nYou return to the key, the loan, the number. The explanations get longer without getting clearer.\n\n{name} turns back to the lock.\n\n\"Well? Are you helping, or counting my things?\"",
+    "fr": "— Si on te l'a prêté, pourquoi tu vides pas ton casier à toi ?\n— Parce qu'il est plein.\n— De quoi ?\n\n{name} lève enfin les yeux.\n\n— De mes affaires. Tu veux qu'on y aille ensemble ? Tu vas les compter ?\n\nVous revenez à la clé, au prêt, au numéro. Les explications s'allongent sans devenir plus claires.\n\n{name} se remet à la serrure.\n\n— Bon. Tu m'aides, ou tu comptes mes affaires ?",
+    "es": "—Si te han prestado esta, ¿por qué no vacías la tuya?\n—Porque está llena.\n—¿De qué?\n\n{name} levanta por fin la vista.\n\n—De mis cosas. ¿Quieres que vayamos a verlas? ¿Las vas a contar?\n\nVuelves a la llave, al préstamo, al número. Las explicaciones se alargan sin aclarar nada.\n\n{name} vuelve a la cerradura.\n\n—Bueno. ¿Me ayudas o vas a contar mis cosas?",
+    "hu": "– Ha ezt kölcsönkaptad, miért nem pakolod ki a sajátodat?\n– Mert tele van.\n– Mivel?\n\n{name} végre felnéz.\n\n– A holmimmal. Odamenjünk együtt? Meg is számolod?\n\nVisszatérsz a kulcsra, a kölcsönre, a számra. A magyarázat egyre hosszabb, de semmivel sem világosabb.\n\n{name} visszafordul a zárhoz.\n\n– Na. Segítesz, vagy a holmimat számolod?"
+  },
+  "long.priceSilence.result.leverageFailed": {
+    "es": "Le dices tu precio a {lender}. Te deja terminar y apoya tranquilamente lo que llevaba en la mano sobre la mesa.\n\n— Sabes mi nombre y crees que eso te da derecho a mi dinero.\n\nInsistes. Mira hacia la puerta.\n\n— Voy a dejarte salir antes de que esto se convierta en un espectáculo. Aprovéchalo.\n\nTe marchas sin una sola ficha. Inquieta más la calma que la propia amenaza.",
+    "fr": "Vous dites votre prix à {lender}. Le prêteur vous laisse terminer, puis pose tranquillement ce qu'[[lender|il|elle]] tenait sur la table.\n\n— Tu connais mon nom, et tu crois que ça te donne droit à ma bourse ?\n\nVous insistez. [[lender|Il|Elle]] regarde vers la porte.\n\n— Je vais te laisser sortir sans que ça devienne une scène. Profites-en.\n\nVous repartez sans un jeton. Ce qui vous inquiète, ce n'est pas tant la menace que le calme avec lequel elle a été dite."
+  },
+  "long.priceSilence.lead": {
+    "fr": "À l'Infirmerie, {patient} maintient un linge sur une entaille profonde au ventre. Vous essayez de l'écarter pour voir la plaie.\n\n— Je suis [[patient|tombé|tombée]]... enfin, c'est une chute, souffle-t-on aussitôt.\n— Sur quoi ?\n— Le bord d'une caisse. Je sais plus.\n\nVous annoncez qu'il faudra inscrire la blessure dans le registre. [[patient|Il|Elle]] fouille sa manche de la main libre et laisse quatre jetons dans le creux du drap.\n\n— Vous pourriez juste écrire « chute » ?\n\nVous regardez les jetons, puis le visage qui attend votre réponse.\n\n— Je vous demande pas de me soigner mieux, reprend-on. Juste de pas poser de questions devant tout le monde."
+  },
+  "long.wrongDoorAfter.result.protectedThanks": {
+    "fr": "{tenant} vous rattrape au bout du couloir.\n\n— Attends. J'ai rien à te donner aujourd'hui. Pas un jeton, je veux dire.\n— Je ne t'ai rien demandé.\n— Je sais. C'est pour ça que ça m'embête.\n\n[[tenant|Il|Elle]] tire sur sa manche, renonce à trouver autre chose à dire.\n\n— Si tu as besoin d'un coup de main, viens me voir. Un vrai service, pas juste une politesse.\n\nVous acceptez. Le locataire retourne vers sa chambre, où quelqu'un l'attend déjà pour parler des médicaments."
+  },
+  "long.wrongDoorAfter.result.protectedNoDebt": {
+    "fr": "— Non, répondrez-vous. Ne me dois rien.\n\n{tenant} plisse les yeux.\n\n— Tu peux pas juste me laisser dire merci ?\n— Tu viens de le faire.\n— Oui, mais j'aimerais bien que tu arrêtes de répondre à tout.\n\nCette fois vous riez. {tenant} aussi, brièvement, puis reprend son air fatigué. Vous vous serrez la main. La réserve est sauve ; personne n'a encore réglé la question du loyer."
+  },
+  "long.wrongDoorAfter.result.intimidationFailed": {
+    "fr": "Votre menace tombe assez fort pour traverser le couloir. {tenant} n'abaisse pas la voix.\n\n— Ah non. Tu vas pas faire ça chez moi, maintenant.\n— J'ai dit qu'on avait fini.\n— Moi, j'ai pas fini.\n\nUne porte s'ouvre un peu plus loin. {tenant} continue, les mains tremblantes mais le regard fixe.\n\n— Tu peux me faire peur. Ça remplacera toujours pas ce qu'il manque.\n\nVous n'obtenez pas le silence."
+  },
+  "council.investigator.aftermath.retaliation.text": {
+    "fr": "À la sortie d'un passage étroit, {name} se place devant vous. Vous reconnaissez le visage avant de retrouver le nom du dossier.\n\n— Regarde-moi. Pas ton papier. Moi.\n\nVous essayez de passer sur le côté. [[name|Il|Elle]] se décale aussi.\n\n— Ils ont lu ce que t'as écrit. Chez moi, ils n'ont pas attendu les explications. Alors, tu vas m'écouter deux minutes. Pour une fois.\n\nLa main se referme sur votre manche. Vous comprenez que cette conversation ne se terminera pas simplement en refermant le dossier."
+  },
+  "council.investigator.advanced.burnerLedger.answer.adviser.decisions": {
+    "fr": "{adviser} reprend les votes un à un : le tribut, les patrouilles, les concessions.\n— Celui-là a peut-être empêché une attaque. Enfin, je l'espérais.\nVous montrez une décision qui a livré des habitants aux Brûleurs.\n— Oui. Celle-là aussi porte mon nom.\n[[adviser|Il|Elle]] essaie de reprendre l'énumération. N'y arrive pas.\n— Vous voulez une phrase qui explique tout ? Je n'en ai pas. J'ai voulu sauver ma fille. Et j'ai accepté que d'autres familles paient. Je peux vous donner les dates, si c'est ce qu'il faut au dossier.",
+    "es": "{adviser} repasa los votos uno a uno: tributos, patrullas, concesiones.\n—Ese quizá evitó un ataque. Al menos eso esperaba.\nUsted señala una decisión que entregó habitantes a los Quemadores.\n—Sí. Esa también lleva mi nombre.\n{adviser} intenta seguir enumerando. No puede.\n—¿Quiere una frase que lo explique todo? No la tengo. Quería salvar a mi hija. Y acepté que pagaran otras familias. Puedo darle las fechas, si son lo que necesita el expediente."
+  }
+}

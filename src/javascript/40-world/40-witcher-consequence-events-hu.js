@@ -67,7 +67,7 @@ Object.assign(setup.translations.hu, {
     "long.wrongDoor.choice.alone": "Menj be a tulaj előtt",
     "long.wrongDoor.choice.refuse": "Ne nyúlj az ajtóhoz",
     "long.wrongDoor.search.title": "NEM TŰNT EL. CSAK TÁVOL VAN.",
-        "long.wrongDoor.search.failure": "Végigkopogtatod az ajtókat. Az egyik lakó semmit sem hallott, egy másik azt kérdezi, lakbért szedsz-e. Senki sem tudja, hol van {tenant}, vagy mikor jön vissza.\n\nA szoba előtt {owner} az ujjai között forgatja a szerszámot.\n\n– Na?\n– Senki sem tud semmit.\n– Ezt az egész folyosó bejárása nélkül is megmondhattam volna.\n\nNem találtál bizonyítékot arra, hogy elhagyták a szobát.",
+        "long.wrongDoor.search.failure": "Végigkopogtatod az ajtókat. Az egyik lakó semmit sem hallott, egy másik azt kérdezi, lakbért szedsz-e. Senki sem tudja, hol van {tenant}, vagy mikor jön vissza.\n\nA szoba előtt {owner} az ujjai között forgatja a szerszámot.\n\n– Na?\n– Senki sem tud semmit.\n– Ezt az egész folyosó bejárása nélkül is megmondhattam volna.",
     "long.wrongDoor.search.choice.openUnknown": "Nyisd ki annak ellenére, hogy nem tudod",
     "long.wrongDoor.search.choice.stop": "Állj meg, és hagyd zárva az ajtót",
 "long.wrongDoor.search.success": "Egy szomszéd megállít, mielőtt továbbmennél.\n\n– {tenant} napszámos munkát talált a Bástya másik végén. Csak néhány napra ment el. Azt kérte, figyeljek az ajtóra, nem azt, hogy helyette fizessek.\n\nAmikor elmondod a hírt, a szerszámot tartó kéz meg sem mozdul.\n\n– Tehát visszajön. És a tartozásával én mit csináljak?\n\nA szomszéd hamarosan visszavárja. Ettől még nincs vége a vitának.",

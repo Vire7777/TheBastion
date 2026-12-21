@@ -14,6 +14,9 @@ export function registerUnderworldRecruitment072Tests(h) {
         const contact=E.barContact();assert(contact && U.adult(contact) && E.isNetworkPerson(contact));
         return contact;
     }
+    // v0.4.0: in some portrait-bank worlds the contact sleeps elsewhere on the chosen
+    // night; seat them at the bar the way a nightly visit does, before the talk starts.
+    const seat=x=>{if(x&&!R.present(x)){x.state=x.state||{};x.state.currentLocation=10;x.state.underworldBarVisit073=setup.WorldState.currentDay();}};
     function force(result,action) {
         const old=setup.InteractionResolution.resolve;
         setup.InteractionResolution.resolve=()=>({success:result,outcome:result?'success':'failure'});
@@ -23,6 +26,7 @@ export function registerUnderworldRecruitment072Tests(h) {
         const p=start(tag);setup.NPC.revealPublicOccupation(p);
         for(let d=17;d<44 && R.testType(p)!==wanted;d++){setup.WorldState.setClock(d+1,1,0);setup.NPC.updateAllLocations();}
         assert.equal(R.testType(p),wanted);
+        seat(p);
         assert(R.start(p).text);assert.equal(R.state().scene.type,wanted);
         return p;
     }
@@ -149,6 +153,13 @@ export function registerUnderworldRecruitment072Tests(h) {
         assert(U.adult(person));assert(R.verify(person).text);
         assert(scene.verified);assert(R.resolve(p,'refuseDebt').text);
         assert(E.introduced());assert.equal(R.state().lastOutcome.outcome,'introduced');
+    });
+    test('v0.4.0: the contact does not walk off in the middle of the conversation',()=>{
+        const p=type('stays','debt');
+        p.state.currentLocation=13;p.state.underworldBarVisit073=0;p.state.underworldBarVisit074=0;
+        assert(!R.present(p));assert(R.inTalk(p),'someone mid-talk stays for it');
+        assert.notEqual(R.resolve(p,'leave').text,undefined);
+        assert.notEqual(R.state().lastOutcome,null,'the choice is resolved, not refused as absent');
     });
     test('refusing without proof uses observation and is not an automatic success',()=>{
         const p=type('refuse-debt','debt');force(false,()=>R.resolve(p,'refuseDebt'));

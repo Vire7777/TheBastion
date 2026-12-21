@@ -141,22 +141,22 @@ setup.NPC.CONVERSATION_LINES.es = {
     workVague: [
         "Hago mi parte.",
         "El trabajo lo dejo en el trabajo.",
-        "Algo que hay que volver a hacer. El trabajo suele ser eso.",
+        "Muevo cosas pesadas de un sitio donde no sirven a otro donde tampoco.",
         "No voy a darte detalles.",
         "Bah, nada emocionante, créeme. Cuéntame otra cosa.",
         "¿Por qué quieres saber dónde trabajo?",
-        "El trabajo que me encargan.",
-        "Prefiero no hablar de eso.",
+        "Lo que me den por la mañana. Cambia. La paga, no.",
+        "No lejos de aquí. No lo bastante lejos, algunos días.",
         "¿De verdad quieres hablar de trabajo? Ya puestos, hablemos de la Lista.",
         "Lo que hago no te incumbe por ahora.",
         "¿Es por conversar o hay algún motivo?",
         "Quizá lo hablemos cuando nos conozcamos mejor.",
         "No me apetece que me resuman en mi trabajo.",
-        "Hago algo útil. O lo intento, al menos.",
+        "Arreglo lo que rompen los demás. Siempre hay trabajo.",
         "Lo bastante para romperme la espalda. No lo bastante para comer.",
         "Sobre eso, nada de preguntas.",
         "No me gusta que se sepa tan fácilmente dónde encontrarme.",
-        "Eso me lo guardo.",
+        "Me levanto antes de la campana y vuelvo después. Lo demás no importa.",
         "Podemos hablar sin que te cuente todos mis asuntos, ¿no?",
         "Voy a quedarme en lo general, si no te importa."
     ],
@@ -164,9 +164,9 @@ setup.NPC.CONVERSATION_LINES.es = {
         "Bastante bien, ahora mismo.",
         "Bien. Y me alegra que lo preguntes.",
         "Podría quejarme, pero tendría que inventarme algo.",
-        "Bien. Tampoco me apetece buscarle una explicación.",
+        "Bien. He dormido de un tirón. No me pasa a menudo.",
         "Bien, sí. Siempre me da cosa decirlo muy alto.",
-        "Bien. No hay una historia larga detrás.",
+        "Bien. Me han pagado entero, por una vez.",
         "Por una vez me apetece hablar. Llegas a tiempo.",
         "Hasta la gente me parece soportable. Ya es decir.",
         "Esta mañana he comido caliente. Ayuda.",
@@ -175,7 +175,7 @@ setup.NPC.CONVERSATION_LINES.es = {
         "Bien. Intento no estropearlo pensando en todo lo que podría pasar.",
         "De momento no me apetece morder a nadie. Ese es mi criterio.",
         "Bien. Mientras dure, lo aprovecho.",
-        "Da gusto no tener una respuesta larga para esa pregunta.",
+        "Bien. La espalda me ha dejado en paz toda la mañana.",
         "Me encuentro bien. Así es más fácil conversar, ¿no?",
         "Mejor de lo que parece por mi cara.",
         "Si digo «bien», ¿me vas a preguntar qué escondo?",
@@ -186,17 +186,17 @@ setup.NPC.CONVERSATION_LINES.es = {
         "Voy tirando. No hay mucho más que decir.",
         "Regular. ¿Y tú?",
         "¿Quieres una nota? No sé ni sobre cuánto.",
-        "Ni bien ni mal.",
+        "Bien. Trabajo, sopa, cama. Nada nuevo.",
         "Nada que me impida trabajar. Me basta con eso.",
         "Iba a decir «bien». Ahora que preguntas, me lo estoy pensando.",
         "Podría ir peor. Mejor también, supongo.",
         "Sin grandes novedades. Eso no impide charlar.",
         "Busco una respuesta original, pero no: bien.",
-        "No sé muy bien. Nada en especial.",
-        "Un humor normal, por una vez.",
+        "He dormido mal. Los vecinos, otra vez. Aparte de eso, nada.",
+        "Bien. Esperando la paga de la semana, como todos.",
         "Aguanto. Ya es algo.",
         "Lo bastante bien como para escuchar tu respuesta. ¿Y tú?",
-        "Opino de todo. De eso, curiosamente, no tengo gran cosa que decir.",
+        "He hecho cola una hora por una pastilla de jabón. ¿De verdad quieres saber el resto?",
         "Diré que bien. No es mentira, solo poco preciso.",
         "No me apetece mucho hacer balance.",
         "Me apaño.",
@@ -214,7 +214,7 @@ setup.NPC.CONVERSATION_LINES.es = {
         "Gracias por preguntar. La respuesta no es muy agradable, pero gracias.",
         "Todo me cuesta. Hasta explicarlo.",
         "Me gustaría decir «bien» sin preguntarme si me crees.",
-        "Ahora no tengo palabras. Ninguna que me apetezca decir, al menos.",
+        "No he comido desde ayer. No lo digo para que me ayudes. Tú preguntabas.",
         "Necesito que me dejen respirar.",
         "¿Podemos hablar de otra cosa? Quizá eso ayude más.",
         "Hoy no me quedan muchas fuerzas para hablar.",
@@ -229,10 +229,10 @@ setup.NPC.CONVERSATION_LINES.es = {
     wellbeingTense: [
         "Pienso en demasiadas cosas a la vez. Ninguna espera su turno.",
         "Me cuesta desconectar.",
-        "Necesito concentrarme.",
+        "Me prometieron un puesto, y ahora nadie habla de ello. Estoy atento.",
         "¿Puedes repetir? Te miraba sin escucharte. Perdona.",
         "Mi cabeza está trabajando. No sé si apruebo los resultados.",
-        "Tengo la cabeza ocupada.",
+        "Espero una respuesta del Consejo. Ya van tres días. Duermo mal.",
         "Es como antes de la Lista, ¿sabes? Solo que ni siquiera sé qué estoy esperando.",
         "No me apetece mucho tener que explicarme.",
         "Te escucho, pero ve a lo sencillo.",
@@ -258,12 +258,12 @@ setup.NPC.CONVERSATION_LINES.es = {
         "Mis problemas no son asunto tuyo.",
         "Cuanto menos cuento, menos tengo que preguntarme dónde acabará.",
         "¿Estás haciendo una encuesta de ánimos? Para el mío, apunta «nada que decir».",
-        "No tengo nada que añadir.",
+        "Bien. ¿Buscas a alguien en concreto?",
         "Hay cosas que me guardo. Esta es una.",
         "Eso lo dejamos aparte.",
         "No me gusta que se me note en la cara, vaya bien o mal.",
         "Quizá dependa de lo que dure esta conversación.",
-        "Sin comentarios sobre eso.",
+        "Pregúntale a quien te envía. Yo estoy bien.",
         "No tienes que saberlo todo.",
         "No he pedido que nadie se ocupe de mi humor.",
         "Mis razones me las guardo. Es más sencillo.",
@@ -274,21 +274,21 @@ setup.NPC.CONVERSATION_LINES.es = {
         "«¿Prefieres a la gente que habla demasiado o a la que no dice nada? Cuidado, que me ofendo en los dos casos.» La sonrisa estropea un poco el efecto.",
         "Empieza una explicación, se detiene y se ríe. «No, he perdido el hilo. Haz como si fuera muy inteligente.»",
         "Empezáis por una tontería, la mejor forma de partir una ración en dos, y acabáis debatiéndolo con una seriedad ridícula. Nadie quiere parar.",
-        "Respuestas cortas, pero cada pregunta tuya vuelve a ti, devuelta con cuidado.",
+        "«¿Has visto al crío que reparte las raciones? Cuenta con los dedos y siempre se equivoca a nuestro favor. No lo digas.»",
         "«Me gusta hablar de cosas inútiles. Al menos ahí nadie me pide que lo haga bien.»",
         "«Imagínate que pudiéramos elegir el menú. ¿Qué pedirías? Y no digas «algo bueno», eso ya se me ha ocurrido.»",
         "Se le nota la objeción en la cara, pero te deja terminar. «Bueno. Ahora espera, porque ahí no estoy de acuerdo.»",
         "«¿Hablo demasiado?» No te da tiempo a contestar: «Buena señal, ¿eh? Normalmente nunca sé qué decir.»",
         "Os reís los dos de un detalle tonto. «Deberíamos hablar de cosas serias.» Nadie se pone a ello.",
         "«Ahí te equivocas.» Sin maldad. Sigue una explicación y luego un silencio que espera tu respuesta.",
-        "Hay silencios y nadie se apresura a llenarlos. Cuando vuelve la charla, no se ha perdido nada.",
+        "«Esta mañana había un hueco en la cola de las raciones. Nadie se atrevía a avanzar. Acabamos riéndonos todos, como tontos.»",
         "«Deberíamos tener respuestas hechas. Ahorraríamos tiempo.» Con voz de pregonero: «Todo va mal, salvo cuando va bien.»",
-        "Un comentario que creías perdido vuelve a salir, casi palabra por palabra. Al final, no se le escapaba nada.",
-        "No estáis de acuerdo en casi nada, y justo eso hace que la conversación sea divertida.",
+        "«¿Te acuerdas de lo que me dijiste la última vez? Lo he pensado. Tenías razón, y me fastidia.»",
+        "Discutís en broma sobre si la sopa del martes era peor que la del jueves. Nadie cede.",
         "Empieza una disculpa por un comentario torpe y se corta en seco al ver tu sonrisa. «Bueno. Eran imaginaciones mías.»",
         "«Sigue, te escucho.» Esta vez no es una manera educada de pensar en otra cosa.",
         "Un argumento se enreda tanto que acaba levantando las manos. «Vale, ya ni yo me entiendo. Ganas tú, pero por abandono.»",
-        "La sonrisa aparece sobre todo cuando hablas tú, y las preguntas dan en el clavo.",
+        "«Cuéntame tu día. No la versión educada. La de la gente pesada.»",
         "«Prefiero hablar así. Sin buscar qué hay detrás de cada palabra.»",
         "Un tema se agota y otro llega solo. El Zumbido sigue rugiendo en algún lugar debajo; por una vez, casi no lo oyes."
     ],
@@ -297,41 +297,41 @@ setup.NPC.CONVERSATION_LINES.es = {
         "Unas frases sobre las raciones de la semana, la ceniza que vuelve a caer. Ni incomodidad ni gran complicidad.",
         "«Ah, ¿me pides mi opinión? Creía que me lo estabas contando.» Se lo piensa un momento, y la respuesta es sincera.",
         "«¿Hablamos del tiempo? Primero habría que acordar qué es buen tiempo aquí.»",
-        "La respuesta tarda un poco en llegar. Parece que faltan las palabras, no las ganas.",
+        "«Los guardias han cambiado de turno en la puerta. Lo digo por decir.» Se encoge de hombros, y ahí se queda la cosa.",
         "«No tengo mucha opinión sobre eso.» El tema se agota, pero no te da la espalda.",
         "«No sé qué contestarte. Pero puedo escuchar.» Y eso hace, sin interrumpirte ni una vez.",
-        "Un tema os entretiene un rato y luego se agota solo. Ninguno de los dos lo retoma.",
+        "Habláis un rato de la fuga junto a las cisternas: quién la vio, quién debería arreglarla. Nadie, claro.",
         "«Hablo poco. No significa que me parezca tonto lo que dices.»",
         "Empieza un comentario, lo corrige, se pierde por el camino. «Bueno. Ya me entiendes.»",
         "«Al menos, de momento, nadie intenta venderle nada al otro.» Una pequeña sonrisa, nada más.",
         "Os quedáis en temas sin peligro: la sopa, el frío, la cola de las raciones. Lo demás puede esperar.",
         "«¿Y tú qué piensas?» No hay trampa: la pregunta solo espera una respuesta.",
-        "Un gesto de asentimiento, un detalle en el que no habías pensado. Y luego nada más.",
+        "«El viejo del tercero tose más fuerte estos días. Se le oye a través de la pared.» Un gesto con la cabeza, y nada más.",
         "«No es un tema que me apasione, pero cuenta.» La voz acoge más que las palabras.",
         "Un silencio. «Busco qué decir después de eso. No encuentro nada.» Os hace sonreír a los dos, y el silencio pesa menos.",
         "«Es una forma de verlo. Seguro que hay otras, pero no tengo fuerzas para llevarte la contraria.»",
-        "Todo sigue siendo cortés. No haces preguntas demasiado personales y nadie te dice que no.",
+        "Comentáis el precio del pan de micelio, los turnos de guardia, la hora de la sopa. Nada personal, y a todos les va bien así.",
         "«No había pensado en eso.» Algo le da vueltas por la cabeza unos segundos y luego cambia de tema.",
         "«Ya está todo dicho, ¿no?» Difícil saber si es una forma de despedirte."
     ],
     smallTalkCold: [
         "«¿Qué respuesta esperas?» La mirada ya está en otra parte.",
-        "Las respuestas se acortan mientras buscas un tema.",
+        "«¿La sopa? Como siempre. ¿El tiempo? Como siempre. ¿Algo más?»",
         "«¿Necesitas una opinión o un público?»",
         "Respuestas, sí. Preguntas de vuelta, nunca. Siempre te toca a ti seguir.",
         "«¿Adónde quieres llegar?» Hasta hablar de la ceniza suena sospechoso en tu boca.",
         "«No tengo ganas de hablar. Con nadie, si te sirve de consuelo.»",
         "«Sí. No. Quizá.» Cambian las palabras, no el esfuerzo.",
         "«Hay temas que se pueden guardar para siempre, sin más.»",
-        "La mirada se aparta antes de que termines cada frase. No hay de dónde agarrarse.",
+        "La mirada sigue a alguien al otro lado de la plaza, no a ti. «¿Hm? Sí. Seguramente.»",
         "«Tú preguntas mucho, ¿no?» Y no suena a cumplido.",
         "«No vamos a forzarlo, ¿vale?» Lo demás te toca entenderlo a ti.",
         "Esperas una pregunta de vuelta. No llega.",
         "«¿Quieres mi opinión sincera? Cambia de tema. O de persona.»",
-        "La conversación no se ha cortado del todo. Tampoco avanza.",
+        "«Estás bloqueando el paso.» Sin maldad. Solo es verdad.",
         "«Prefiero callarme. Lo entenderías mal.»",
         "«¿Me has oído? No tengo nada que añadir.»",
-        "Cada respuesta dura lo justo para no ser silencio.",
+        "«Tengo una cola esperándome. ¿Quieres hacerla tú por mí? ¿No? Pues eso.»",
         "«¿Hacemos una pausa? Puedes decir que sí.»",
         "Un desacuerdo de nada y el tono se endurece. Lo dejas estar.",
         "«Bueno. Ya te he escuchado.» Por lo visto, ya es pedir mucho."
@@ -343,9 +343,9 @@ setup.NPC.CONVERSATION_LINES.es = {
         "Hablar de eso me incomoda. ¿Lo dejamos?",
         "Te digo que no, sin rodeos.",
         "Voy a ser breve. No, pero con educación.",
-        "Es algo de lo que hablo poco.",
+        "La última vez que hablé de eso, lo supo toda la cola de las raciones. Así que no.",
         "Me parece bien hablar contigo. De eso no.",
-        "No quiero profundizar en ese tema.",
+        "Aquí no. Demasiadas orejas.",
         "No te lo tomes a mal, ¿eh? Es un no, pero no es contra ti.",
         "Eso me lo guardo. Perdona.",
         "No tengo una explicación bonita. Solo un no, en bastante buen estado.",
@@ -353,7 +353,7 @@ setup.NPC.CONVERSATION_LINES.es = {
         "Mejor te lo digo ya: no vas a tener respuesta.",
         "No. Podemos hablar de otra cosa.",
         "Si empiezo, voy a hablar de más. Me conozco.",
-        "Eso se queda de mi lado.",
+        "Pregúntame mejor el precio del pan. Eso sí te lo contesto.",
         "Y no busques un sí escondido debajo. No lo hay.",
         "No hace falta que lo digas de otra forma. No hablo de eso, y ya está.",
         "Ya veo lo que preguntas. Aun así me voy a callar, si no te importa."
@@ -366,8 +366,8 @@ setup.NPC.CONVERSATION_LINES.es = {
         "No te doy nada que puedas volver contra mí.",
         "No necesitas una explicación para dejarme en paz.",
         "Una pregunta excelente. Hazla lejos de mí.",
-        "No tengo nada que contarte.",
-        "Busca otro tema.",
+        "Haces la misma pregunta que el inspector la semana pasada. Se llevó la misma respuesta.",
+        "Ve a preguntar a los guardias, les encanta contestar.",
         "No te debo una respuesta.",
         "No sé a quién le repites las cosas. Me basta para callarme.",
         "Puedes preguntarlo con otras palabras. Te llevarás el mismo no.",
@@ -405,7 +405,7 @@ setup.NPC.CONVERSATION_LINES.es = {
     convinceFailure: [
         "Te escucha hasta el final. Luego niega con la cabeza, despacio.",
         "«Lo entiendo. Sigue siendo no.»",
-        "«No tengo más que decir.»",
+        "«Ya he visto lo que cuesta hablar aquí. No.»",
         "«Es más largo, pero es la misma petición.»",
         "«Si sale mal, no eres tú quien paga.» Fin de la conversación.",
         "«Que lo dices de verdad, me lo creo. No basta.»",
@@ -421,7 +421,7 @@ setup.NPC.CONVERSATION_LINES.es = {
         "«Buen intento. Público equivocado.»",
         "Cuanto más insistes, más entorna los ojos, como si leyera lo que hay debajo de tus palabras.",
         "Un largo momento de reflexión, en serio, que te da esperanzas. Luego: «No.»",
-        "«Me quedo con mi respuesta.»",
+        "«Eres la tercera persona esta semana que me lo pregunta. Eso no me suelta la lengua.»",
         "«Dale todas las vueltas que quieras. Sigues siendo tú quien pide y yo quien dice que no.»"
     ],
     ambientLore: [
@@ -435,7 +435,7 @@ setup.NPC.CONVERSATION_LINES.es = {
         "Un dedo recorre una línea en la palma de la otra mano, una y otra vez, sin darse cuenta.",
         "Un pequeño gesto de cabeza te invita a seguir.",
         "Asoma una sonrisa, enseguida contenida. No hace falta preguntar.",
-        "La conversación encuentra su ritmo. Ya nadie le corta la palabra al otro.",
+        "En algún sitio da un portazo. Los dos esperáis a que se apague el eco para seguir.",
         "La mirada se detiene un instante en tus manos antes de volver a tu cara.",
         "Endereza los hombros antes del siguiente tema, como quien va a levantar una caja.",
         "Entre dos frases solo se oye el Zumbido. El silencio dura un poco más de lo previsto.",
@@ -727,3 +727,289 @@ Object.assign(setup.translations.es, {
     "marek.train.result.kind": "Le explicas con calma a Marek que aquí ya no hay estación. Desapareció con el viejo mundo. Marek te mira un buen rato, asiente y se aleja sin rumbo.",
     "marek.train.result.kind.final": "Vuelves a explicarle a Marek, con calma, que no hay estación. Esta vez Marek no se marcha. Le tiemblan los labios y rompe a llorar. «Lo sé. Ya sé que no hay ninguna.» Se seca la cara con las dos manos. «Pero eso no es motivo para perder la esperanza.» Al principio las palabras salen a trompicones; luego los recuerdos se vuelven precisos: máquinas de acero más largas que casas, vagones llenos de desconocidos, ruedas que cruzaban países, silbidos que se oían desde muy lejos. Durante unos instantes, habla sin vacilar. «Tienes razón. Ya no hay estación.» Mira hacia la puerta del Bastión. «Entonces habrá que construir una.» Se marcha antes de que puedas preguntar cómo."
 });
+
+/* v0.4.0: small talk drawn from what the resident is living through (mourning, injury, debt, sanction, a city crisis, the night)
+ * and from what they know of the player (what was done to them, favours owed, the player's work). */
+setup.NPC.LIVED_LINES = setup.NPC.LIVED_LINES || {};
+setup.NPC.LIVED_LINES.es = {
+    "bereaved": [
+        "«Perdona. Te escucho a medias.» Una pausa. «Esta semana enterramos a alguien. Todavía no sé dónde poner eso.»",
+        "«Háblame de lo que sea. Mientras me haga pensar en otra cosa que en el sitio vacío de la mesa.»",
+        "La mirada se queda en un punto detrás de tu hombro. «Todo el mundo me dice que se pasa. Tú no dices nada. Mejor.»"
+    ],
+    "bereavedClosed": [
+        "«Hoy no. Hemos perdido a alguien.» La conversación termina ahí.",
+        "«Llegas en mal momento. Muy malo.» No explica nada, pero tiene los ojos rojos."
+    ],
+    "injured": [
+        "Una mueca al cambiar de apoyo. «No me hagas caso. Me tira al moverme, desde el otro día.»",
+        "«¿Sabes qué es lo más caro aquí? No la herida. Los días que no puedes trabajar por culpa de ella.»",
+        "«Me dicen que descanse. ¿Con qué? El descanso también se paga.»"
+    ],
+    "injuredClosed": [
+        "«Me duele todo y no tengo ganas de charlar.»",
+        "Una mano aprieta el vendaje. «Otro día.»"
+    ],
+    "indebted": [
+        "«¿Conoces a alguien que preste sin pedir el doble? ¿No? Yo tampoco.»",
+        "«Cuento. Todo el rato. Las fichas, los días, lo que queda. Hasta hablando contigo, cuento.»",
+        "«Si alguien viene preguntando por mí, no me has visto.» Una sonrisa que no aguanta. «Es broma. A medias.»"
+    ],
+    "indebtedClosed": [
+        "«Si es por dinero, no tengo. Lo debo, que no es lo mismo.»",
+        "«Ya me busca bastante gente. No necesito a nadie más.»"
+    ],
+    "sanctioned": [
+        "«Ya te habrás enterado. Se ha enterado todo el mundo.» Se encoge de hombros. «Por lo menos tú sigues viniendo a hablarme.»",
+        "«Desde la sanción me miran de reojo. ¿Tú también, o todavía no?»"
+    ],
+    "sanctionedClosed": [
+        "«Ve a hablar con alguien bien visto. Te ahorrarás problemas.»"
+    ],
+    "night": [
+        "«¿Tú tampoco duermes?» Una mirada a los tejados. «De noche, el Bastión hace ruidos que de día no se oyen.»",
+        "«A estas horas, o se trabaja o se huye de algo. ¿Lo tuyo qué es?»",
+        "«Habla bajo. Las paredes son finas y los guardias se aburren.»"
+    ],
+    "nightClosed": [
+        "«Es tarde. Lo que quieras puede esperar a mañana.»"
+    ],
+    "crisisClosed": [
+        "«Con lo que está pasando ahora, no tengo la cabeza para charlas.»"
+    ],
+    "crisis_water": [
+        "«¿Has visto la cola de la cisterna? Dos horas por el fondo de un cubo. Y encima nos dicen que no malgastemos.»",
+        "«Anoche soñé con agua clara. Me desperté con la garganta de cartón.»"
+    ],
+    "crisis_fever": [
+        "«¿Tú no toses? Mejor. Aléjate de la enfermería, faltan camas.»",
+        "«Mi vecina lleva tres días con fiebre. Le dejamos agua delante de la puerta. Nadie entra.»"
+    ],
+    "crisis_cold": [
+        "«Hace días que no sale el sol. Quemamos todo lo que arde, hasta lo que deberíamos guardar.»",
+        "«¿Tú todavía sientes los dedos? Yo, ya no mucho.»"
+    ],
+    "crisis_riot": [
+        "«¿Estabas fuera anoche? Rompían cosas por la zona de las raciones. Nadie sabe quién empezó; todos saben quién va a pagar.»",
+        "«Cuidado con quién te escucha. Ahora mismo, una frase torcida y estás en el lado equivocado.»"
+    ],
+    "crisis_ashstorm": [
+        "«Otra vez la boca llena de ceniza. ¿Cuántos días lleva el cielo así de gris?»",
+        "«Tápate la cara antes de salir. Los que no tienen máscara escupen negro por la noche.»"
+    ],
+    "crisis_ironEater": [
+        "«La forja está cerrada, ¿lo sabías? Esos bichos se comen el metal. Una herramienta cuesta ya lo de una semana.»",
+        "«Vi un Come-Hierro en una bisagra. Mientras buscaba un palo, ya no quedaba bisagra.»"
+    ],
+    "crisis_locusts": [
+        "«Las langostas se lo han llevado todo. ¿Has visto el precio de las raciones?»",
+        "«Por la noche se las oye. Como papel arrugándose, por todas partes.»"
+    ],
+    "crisis_rondes": [
+        "«Las prensas están cerradas por las Rondas. Sin micelio, a la enfermería le va a faltar de todo.»",
+        "«Mi primo trabaja en las galerías. Dice que las Rondas royeron un puntal entero en una noche.»"
+    ],
+    "crisis_hornets": [
+        "«Dos picaduras más esta mañana en la enfermería. Dicen que hay una casa llena de nidos.»",
+        "«Si oyes un zumbido grave, corres. No discutes, corres.»"
+    ],
+    "crisis_vipers": [
+        "«La manufactura de insectos está cerrada. Las víboras de hollín se comían la cría. ¿Y nosotros qué comemos?»",
+        "«Mira dónde pisas. En el hollín, una víbora no se ve.»"
+    ],
+    "crisis_weavers": [
+        "«Los almacenes están cerrados, llenos de telarañas grises. Los Tejedores lo han cubierto todo.»",
+        "«¿Has visto las telas de los almacenes? Parece que alguien ha envuelto el barrio para tirarlo.»"
+    ],
+    "you_kind": [
+        "«¿Sabes? El otro día…» Un gesto vago. «Todavía lo pienso. Aquí la gente no hace eso. Tú sí.»",
+        "«Guardé lo que me diste. Bueno, no todo. Lo demás me lo comí.» Una sonrisa. «Pero pensé en ti mientras comía.»"
+    ],
+    "you_affection": [
+        "La mirada se queda un poco más de lo necesario. «Me preguntaba si volverías a pasar. Pues nada. Aquí estás.»",
+        "«Hablamos de cualquier cosa, pero yo pienso en la otra vez. ¿Tú también, o solo yo?»"
+    ],
+    "you_friend": [
+        "«¿Te acuerdas de tu chiste del otro día? Lo conté en el trabajo. Nadie se rio. Lo contaré mal.»",
+        "«Contigo por lo menos puedo decir cualquier tontería. Descansa.»"
+    ],
+    "you_humiliated": [
+        "«¿Tienes la cara de venir a darme conversación después de lo que me dijiste delante de todos?» La voz sigue baja, y eso es peor.",
+        "«Te hablo por educación. No porque lo haya olvidado.»"
+    ],
+    "you_humiliatedClosed": [
+        "«¿Después de lo que me soltaste el otro día? Ni hablar.»"
+    ],
+    "you_feared": [
+        "Un paso atrás, casi sin querer. «Yo… sí. Podemos hablar. Mientras te quedes ahí.»",
+        "Los ojos buscan la salida antes de volver a ti. «¿Qué quieres ahora? Yo no te he hecho nada.»"
+    ],
+    "you_fearedClosed": [
+        "«Déjame en paz. Por favor.» El «por favor» le cuesta, se nota."
+    ],
+    "you_cheated": [
+        "«¿Quieres charlar? Vale. Pero no suelto la bolsa. Ya entiendes por qué.»",
+        "«Dicen que eres buena gente. Yo sé lo que me faltaba en los bolsillos el otro día.»"
+    ],
+    "you_cheatedClosed": [
+        "«No hablo con quien me ha robado. Ni para saludar.»"
+    ],
+    "owesYou": [
+        "«No olvido que te debo una. El día que lo necesites, vienes a buscarme.»",
+        "«Hasta que no te devuelva el favor, no me quedo en paz. Dime si puedo hacer algo.»"
+    ],
+    "youOwe": [
+        "«Por cierto…» El tono sigue ligero; los ojos no. «¿Te acuerdas de que me debes algo? Lo digo por decir.»",
+        "«Charlamos y charlamos. Pero sigo esperando que me devuelvas lo que te adelanté.»"
+    ],
+    "job_guard": [
+        "«Con el uniforme, la gente no te habla igual. ¿Te habías dado cuenta?»",
+        "«Dime, en el cuartel, ¿sabéis quién roba las raciones o hacéis como que no?»"
+    ],
+    "job_inspector": [
+        "«Un inspector del Consejo dando conversación. ¿Me tengo que preocupar o de verdad es solo hablar?»",
+        "«¿Apuntas todo lo que digo? ¿No? Lástima. Por una vez que tenía cosas que contar.»"
+    ],
+    "job_infirmary": [
+        "«¿Trabajas en la enfermería? Entonces dime con franqueza: esta tos, ¿es grave o no?»",
+        "«Mi hermana dice que fuisteis amables con ella en la enfermería. Dale las gracias de mi parte a quien la atendió.»"
+    ],
+    "job_forge": [
+        "«Hueles a metal caliente. Y se nota, hablas más alto que los demás. La forja deja sordo a cualquiera.»",
+        "«Si tengo una hoja que enderezar, ¿puedo pasarme a verte? Barato, eh.»"
+    ],
+    "job_market": [
+        "«Tú, en el mercado, sabes cuándo van a subir los precios antes que nadie. Venga, dímelo.»",
+        "«La semana pasada me vendiste una cosa. Aguantó. Me sorprendió.»"
+    ],
+    "job_courier": [
+        "«¿Sigues corriendo por todo el Bastión? Algo oirás en las puertas.»",
+        "«Si llevas una carta para alguien que conozco, ¿me dirás qué pone? No, claro.»"
+    ],
+    "job_restaurant": [
+        "«¿Eres tú quien hace la sopa en el comedor? Entonces es a ti a quien me tengo que quejar.»",
+        "«La sopa de ayer estaba buena. No sé si fuiste tú, pero te lo digo igual.»"
+    ],
+    "job_insect": [
+        "«¿Trabajas con los insectos? ¿No te da asco, a la larga? Yo no podría.»",
+        "«Traes encima el olor de la manufactura. Da igual. Aquí todo el mundo huele a algo.»"
+    ],
+    "job_mycelium": [
+        "«¿En las prensas? Cuidado con las manos. Conocí a uno de allí. Le faltan dos dedos.»",
+        "«¿Es verdad que el micelio se te mete en la piel? Algo de color tienes.»"
+    ],
+    "job_warehouse": [
+        "«En los almacenes sabéis lo que queda de verdad en las reservas. ¿Aguantará el invierno?»",
+        "«Dicen que en tu trabajo desaparecen cajas. Tú no ves nada, me imagino.»"
+    ],
+    "job_none": [
+        "«¿Sigues sin trabajo? Yo que tú probaría en el cuartel. Cogen a cualquiera.»",
+        "«¿Sigues buscando sitio? Ya llegará. Aquí los sitios se quedan libres. No siempre por buenas razones.»"
+    ],
+    "you_kindClosed": [
+        "«Por lo del otro día. Gracias.» La palabra sale con esfuerzo, y es todo lo que vas a sacar."
+    ],
+    "you_affectionClosed": [
+        "«Aquí no. Delante de todos, no.»"
+    ],
+    "you_friendClosed": [
+        "«Hoy no estoy para risas. Ni contigo.»"
+    ],
+    "owesYouClosed": [
+        "«Te debo una, ya lo sé. No hace falta que me lo recuerdes.»"
+    ],
+    "youOweClosed": [
+        "«¿Vienes a charlar? Primero devuélveme lo que me debes.»"
+    ]
+};
+
+/* v0.4.0: one follow-up question on what the resident just brought up: [label, answer, answer without a known name]. */
+setup.NPC.LIVED_FOLLOWUPS = setup.NPC.LIVED_FOLLOWUPS || {};
+setup.NPC.LIVED_FOLLOWUPS.es = {
+    "bereaved": [
+        "Preguntar a quién ha perdido",
+        "«{dead}.» Una pausa. «Cenábamos juntos. Ahora como de pie, para no ver la silla.»",
+        "«A alguien cercano. Todavía no he dicho el nombre en voz alta. Hoy no.»"
+    ],
+    "injured": [
+        "Preguntar cómo pasó",
+        "«En el trabajo. Un segundo de despiste, y ya está. Lo peor es que me descontaron el día.»"
+    ],
+    "indebted": [
+        "Preguntar a quién le debe dinero",
+        "«A {creditor}. {amount} fichas. Dicho así parece poco. Búscalas tú.»",
+        "«¿A quién? A demasiada gente. Déjalo.»"
+    ],
+    "sanctioned": [
+        "Preguntar de qué le acusan",
+        "«¿Oficialmente? Una falta. En realidad, le dije que no a alguien acostumbrado a oír que sí.»"
+    ],
+    "crisis": [
+        "Preguntar qué más se dice",
+        "«Dicen que va a durar. Dicen que el Consejo lo sabía. Dicen muchas cosas. Yo hago reservas.»"
+    ],
+    "night": [
+        "Preguntar qué no le deja dormir",
+        "«Las cuentas. Siempre las cuentas. Y un ruido en la pared que nadie más oye.»"
+    ],
+    "apology": [
+        "Pedir perdón",
+        "«Una disculpa.» Una mirada larga. «La acepto. No te perdono por eso. Pero la acepto.»"
+    ],
+    "thanks": [
+        "Decir que a ti también te alegró",
+        "«Entonces ya somos dos.» Una sonrisa, rápida, pero de verdad."
+    ],
+    "release": [
+        "Decir que no te debe nada",
+        "«¿Nada?» Un silencio sorprendido. «Aquí nadie me había dicho eso nunca. Por eso no lo voy a olvidar.»"
+    ],
+    "promise": [
+        "Prometer que se lo devolverás pronto",
+        "«Pronto.» Repite la palabra despacio. «Apuntado. Yo también sé contar días.»"
+    ]
+};
+setup.translations.es["conversation.category.followUp"] = "Seguir el hilo";
+
+/* v0.4.0: verbal habits, see 40b-npc-speech-tics.js. */
+setup.NPC.SPEECH_TICS = setup.NPC.SPEECH_TICS || {};
+setup.NPC.SPEECH_TICS.es = {
+    "swearer": [
+        "Joder. ",
+        "Mierda. ",
+        "Me cago en la ceniza. "
+    ],
+    "elder": [
+        "Escúchame bien. ",
+        "Te voy a decir una cosa. "
+    ],
+    "child": [
+        " Un pie rasca el polvo.",
+        " Las manos siguen hundidas en los bolsillos."
+    ],
+    "cynic": [
+        " Eso sí, en el cementerio nadie se queja.",
+        " Bah. Todos vamos a palmarla. Pero hoy no.",
+        " En fin. Podría ser peor. Podríamos estar en el Consejo."
+    ],
+    "seeker": [
+        " ¿Ves?",
+        " En fin, ya me entiendes."
+    ],
+    "suspicious": [
+        " ¿Por qué lo preguntas?",
+        " ¿Quién quiere saberlo, exactamente?"
+    ],
+    "counter": [
+        "Unos dedos cuentan algo sobre el borde más cercano. ",
+        "Primero, un vistazo a una libreta. "
+    ],
+    "nervous": [
+        " Le sigue una risita nerviosa.",
+        " La mirada se escapa hacia la puerta y vuelve."
+    ],
+    "sigher": [
+        "Primero, un suspiro. ",
+        "Un largo resoplido por la nariz. "
+    ]
+};

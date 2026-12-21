@@ -357,6 +357,7 @@ LSA.openInfirmaryDebt = function (instance) {
     const colleagueName = LSA.name(colleague), dealerName = LSA.name(dealer);
     setup.ContextEvents.openScene(setup.t("long.infirmaryDebt.title"), content => {
         setup.ContextEvents.paragraph(content, setup.t("long.infirmaryDebt.lead", { dealer: dealerName }));
+        setup.ContextEvents.answers(content, instance);
         const actions = LSA.actions(content);
         setup.ContextEvents.addButton(actions, setup.t("long.infirmaryDebt.choice.force"), () => {
             setup.GameTime.advance(45, { source: "smallAction", suppressEvents: true });
@@ -383,11 +384,13 @@ LSA.openInfirmaryDebt = function (instance) {
             LSA.rel(dealer, { familiarity: 3, affinity: 1 });
             LSA.openInfirmaryTruth(instance, colleague, dealer, true);
         }, { disabled: setup.Economy.tokens() < 8 });
-        setup.ContextEvents.addButton(actions, setup.t("long.infirmaryDebt.choice.question"), () => {
+        if (!setup.ContextEvents.asked(instance, "question")) setup.ContextEvents.addButton(actions, setup.t("long.infirmaryDebt.choice.question"), () => {
             setup.GameTime.advance(30, { source: "smallAction", suppressEvents: true });
             const result = LSA.resolve(colleague, "infirmaryDebtQuestionStaff", 8, ["empathy", "reasoning", "instinct"], "work", LSA.LOC.infirmary);
             if (result.success) return LSA.openInfirmaryTruth(instance, colleague, dealer, false);
-            return LSA.finishInfirmaryDebt(instance, "staff_silent", "neutral", { colleague: colleagueName });
+            /* v0.4.0: a silent staff no longer ends the scene; the crate is still on the counter. */
+            LSA.flag("infirmaryDebt", "staff_silent");
+            return setup.ContextEvents.ask(instance, "question", "long.infirmaryDebt.answer.staff_silent", { colleague: colleagueName, dealer: dealerName });
         });
         setup.ContextEvents.addButton(actions, setup.t("long.infirmaryDebt.choice.supervisor"), () => {
             LSA.rel(colleague, { familiarity: 5, affinity: -8, trust: -10, resentment: 10 });
@@ -1053,7 +1056,7 @@ Object.assign(setup.translations.en, {
   "long.infirmaryDebt.result.lost_for_favor": "You promise to keep {colleague}'s name out of it. In return, one day, you'll ask for a favour.\n\n\"Yes. All right.\"\n\nYour colleague looks towards the empty shelf.\n\n\"What about the crate? You're still going to get it back, aren't you?\"\n\nYou don't insist on its return. {colleague} owes you a favour now, but no medicine has come back. As work resumes, your colleague reaches towards the empty space out of habit, then stops.",
   "long.infirmaryDebt.result.force_failed": "You try to get close to the crate once more. A hand slams onto the counter in front of yours.\n\n\"No. You're leaving. Now.\"\n\nThe fight has got you nothing. You leave without the medicine. Back at the Infirmary, you'll have to explain why your hands are empty.",
   "long.infirmaryDebt.result.negotiation_failed": "Every turn of the conversation comes back to the price.\n\n\"Are you done? Keep this up and you'll be asking me to deliver it as well.\"\n\nYou make your case again. The crate disappears beneath the counter.\n\n\"No. We're finished.\"\n\nYou leave without the medicine and without learning who sold it.",
-  "long.infirmaryDebt.result.staff_silent": "At the Infirmary, the answers get you nowhere.\n\n\"Did you see it leave?\"\n\n\"Crates go out all day.\"\n\n\"The medicine crate.\"\n\n\"I know which crate you mean. I'm saying I don't watch everything people carry.\"\n\nNobody gives you a name. When you return to the counter, the crate is gone.",
+  "long.infirmaryDebt.answer.staff_silent": "At the Infirmary, the answers get you nowhere.\n\n\"Did you see it leave?\"\n\n\"Crates go out all day.\"\n\n\"The medicine crate.\"\n\n\"I know which crate you mean. I'm saying I don't watch everything people carry.\"\n\nNobody gives you a name. When you return to the counter, {dealer} hasn't moved.\n\n\"Well? Still eight tokens.\"",
   "long.infirmaryDebt.result.reported_immediately": "You tell the Infirmary management what was said at the counter. They interrupt to ask for directions.\n\n\"After the turn? Which side?\"\n\nYou explain where it is. Then comes another question.\n\n\"This business about one of our people... Do you have a name?\"\n\nNot yet. They take down the details. You've handed over the problem, not recovered the medicine.",
 
   "long.condemned.title": "THE CONDEMNED ROOM",

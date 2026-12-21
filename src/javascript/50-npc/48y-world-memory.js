@@ -68,6 +68,7 @@ setup.WorldMemory = setup.WorldMemory || {};
         const signal = (p, k) => ({ personId: String(p.id), kind: k, scene });
         const social = unique.map(p => signal(p, kind)).concat(onlookers.map(p => signal(p, witnessKind)));
         const witnessIds = unique.concat(onlookers).map(p => String(p.id));
+        if (setup.EventEffects) setup.EventEffects.noteDeed(unique, onlookers);
         return setup.EventLedger.emit({
             id: `deed040:${scene}:${setup.WorldState.currentDay()}:${s.serial}`,
             source: "worldMemory", family: "playerDeeds", type: "playerDeed", outcome: scene,

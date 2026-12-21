@@ -15,10 +15,10 @@ EE.name=p=>p?(setup.World&&typeof setup.World.encounterName==="function"?setup.W
 EE.skill=id=>setup.CharacterCreation.effectiveSkillValue(id);
 EE.actions=function(c){const d=document.createElement("div");d.className="central-action-list context-event-actions";c.appendChild(d);return d;};
 EE.rel=function(p,c){if(p&&setup.Reputation.individual)setup.Reputation.individual.change(p,c);};
-EE.finish=function(i,key,outcome,tone,values,details){setup.ContextEvents.showResult(i,{title:setup.t(`${key}.result.title`),text:setup.t(`${key}.result.${outcome}`,values||{}),outcome,tone:tone||"neutral",details:details||{}});};
+EE.finish=function(i,key,outcome,tone,values,details){values=setup.ContextEvents.withGenders(i,values);setup.ContextEvents.showResult(i,{title:setup.t(`${key}.result.title`),text:setup.t(`${key}.result.${outcome}`,values||{}),outcome,tone:tone||"neutral",details:details||{}});};
 EE.startFight=function(i,opponents,key,winnings){const list=opponents.filter(Boolean);setup.ContextEvents.setResolving(true);setup.FightMinigame.start({opponents:list,opponent:list[0],context:key,stakes:"brawl",maxExchanges:list.length>1?8:6,openingDisadvantage:list.length>=3,onFinish:r=>{setup.ContextEvents.setResolving(false);EE.finish(i,key,`fight_${r.outcome}`,r.outcome==="loss"?"bad":"neutral",{count:list.length,winnings:winnings||0});}});};
 EE.hostileGamblers=function(people){return people.filter((p,index)=>{if(index===0)return true;const rel=p.playerRelation||{};const shield=(Number(rel.affinity)||0)+(Number(rel.trust)||0)+(Number(rel.respect)||0)*0.5;return setup.RNG.chance(setup.Utils.clamp(55-shield,5,90),`gambling-hostile-${p.id}`);});};
-EE.openGambling=function(instance){const people=(instance.actorIds||[]).map(EE.person).filter(Boolean);setup.ContextEvents.openScene(setup.t("everyday.gambling.title"),content=>{setup.ContextEvents.paragraph(content,setup.t("everyday.gambling.lead",{count:people.length}));const a=EE.actions(content);const play=cheat=>{if(setup.Economy.tokens()<2)return;setup.Economy.pay(2);const base=(Number(EE.skill("commerce"))||0)+(Number(EE.skill("commerce"))||0)+(cheat?(Number(EE.skill("deception"))||0):0);const roll=base+setup.RNG.int(1,10,cheat?"gamble-cheat":"gamble-fair");if(roll<9)return EE.finish(instance,"everyday.gambling",cheat?"lose_cheat":"lose","bad",{}, {cheat});const winnings=setup.Utils.clamp(2+Math.floor((roll-8)/2)+(cheat?2:0),3,9);setup.Economy.setTokens(setup.Economy.tokens()+winnings);const accused=winnings>=5||cheat||setup.RNG.chance(25,"gambling-accuse");if(!accused)return EE.finish(instance,"everyday.gambling","win","good",{winnings});const hostiles=EE.hostileGamblers(people);setup.ContextEvents.openScene(setup.t("everyday.gambling.accused.title"),c=>{setup.ContextEvents.paragraph(c,setup.t("everyday.gambling.accused.lead",{winnings,count:hostiles.length}));const aa=EE.actions(c);setup.ContextEvents.addButton(aa,setup.t("everyday.gambling.choice.return"),()=>{setup.Economy.setTokens(Math.max(0,setup.Economy.tokens()-winnings));EE.finish(instance,"everyday.gambling","returned","neutral",{winnings});});setup.ContextEvents.addButton(aa,setup.t("everyday.gambling.choice.oratory"),()=>{const r=setup.InteractionResolution.resolveGroup(people,{action:"gamblingDefence",context:"social",difficulty:9,skills:["oratory","composure"],randomRange:7,threshold:0,slope:2,locationId:setup.WorldState.locationId()});if(r.success)EE.finish(instance,"everyday.gambling","speech","good",{winnings});else EE.startFight(instance,hostiles,"everyday.gambling",winnings);});setup.ContextEvents.addButton(aa,setup.t("everyday.gambling.choice.fight",{count:hostiles.length}),()=>EE.startFight(instance,hostiles,"everyday.gambling",winnings),{className:"is-danger"});},"everyday-gambling-accused-modal");};setup.ContextEvents.addButton(a,setup.t("everyday.gambling.choice.play"),()=>play(false),{disabled:setup.Economy.tokens()<2});setup.ContextEvents.addButton(a,setup.t("everyday.gambling.choice.cheat"),()=>play(true),{disabled:setup.Economy.tokens()<2});setup.ContextEvents.addButton(a,setup.t("everyday.gambling.choice.leave"),()=>EE.finish(instance,"everyday.gambling","leave","neutral"));},"everyday-gambling-modal");};
+EE.openGambling=function(instance){const people=(instance.actorIds||[]).map(EE.person).filter(Boolean);setup.ContextEvents.openScene(setup.t("everyday.gambling.title"),content=>{setup.ContextEvents.paragraph(content,setup.t("everyday.gambling.lead",{count:people.length}));setup.ContextEvents.answers(content,instance);const a=EE.actions(content);if(!setup.ContextEvents.asked(instance,"watch"))setup.ContextEvents.addButton(a,setup.t("everyday.gambling.choice.watch"),()=>setup.ContextEvents.ask(instance,"watch","everyday.gambling.answer.watch",{}),{className:"is-discussion"});const play=cheat=>{if(setup.Economy.tokens()<2)return;setup.Economy.pay(2);const base=(Number(EE.skill("commerce"))||0)+(Number(EE.skill("commerce"))||0)+(cheat?(Number(EE.skill("deception"))||0):0)+(setup.ContextEvents.asked(instance,"watch")?2:0);const roll=base+setup.RNG.int(1,10,cheat?"gamble-cheat":"gamble-fair");if(roll<9)return EE.finish(instance,"everyday.gambling",cheat?"lose_cheat":"lose","bad",{}, {cheat});const winnings=setup.Utils.clamp(2+Math.floor((roll-8)/2)+(cheat?2:0),3,9);setup.Economy.setTokens(setup.Economy.tokens()+winnings);const accused=winnings>=5||cheat||setup.RNG.chance(25,"gambling-accuse");if(!accused)return EE.finish(instance,"everyday.gambling","win","good",{winnings});const hostiles=EE.hostileGamblers(people);setup.ContextEvents.openScene(setup.t("everyday.gambling.accused.title"),c=>{setup.ContextEvents.paragraph(c,setup.t("everyday.gambling.accused.lead",{winnings,count:hostiles.length}));const aa=EE.actions(c);setup.ContextEvents.addButton(aa,setup.t("everyday.gambling.choice.return"),()=>{setup.Economy.setTokens(Math.max(0,setup.Economy.tokens()-winnings));EE.finish(instance,"everyday.gambling","returned","neutral",{winnings});});setup.ContextEvents.addButton(aa,setup.t("everyday.gambling.choice.oratory"),()=>{const r=setup.InteractionResolution.resolveGroup(people,{action:"gamblingDefence",context:"social",difficulty:9,skills:["oratory","composure"],randomRange:7,threshold:0,slope:2,locationId:setup.WorldState.locationId()});if(r.success)EE.finish(instance,"everyday.gambling","speech","good",{winnings});else EE.startFight(instance,hostiles,"everyday.gambling",winnings);});setup.ContextEvents.addButton(aa,setup.t("everyday.gambling.choice.fight",{count:hostiles.length}),()=>EE.startFight(instance,hostiles,"everyday.gambling",winnings),{className:"is-danger"});},"everyday-gambling-accused-modal");};setup.ContextEvents.addButton(a,setup.t("everyday.gambling.choice.play"),()=>play(false),{disabled:setup.Economy.tokens()<2});setup.ContextEvents.addButton(a,setup.t("everyday.gambling.choice.cheat"),()=>play(true),{disabled:setup.Economy.tokens()<2});setup.ContextEvents.addButton(a,setup.t("everyday.gambling.choice.leave"),()=>EE.finish(instance,"everyday.gambling","leave","neutral"));},"everyday-gambling-modal");};
 EE.openContest=function(instance){const p=EE.person(instance.actorIds&&instance.actorIds[0]);const v=instance.variant;const skill=({arm:"strength",hold:"endurance",throw:"agility",drink:"willpower",slap:"endurance"})[v];setup.ContextEvents.openScene(setup.t("everyday.contest.title"),content=>{setup.ContextEvents.paragraph(content,setup.t(`everyday.contest.lead.${v}`,{name:EE.name(p)}));const a=EE.actions(content);setup.ContextEvents.addButton(a,setup.t("everyday.contest.choice.join"),()=>{const score=(Number(EE.skill(skill))||0)*2+setup.RNG.int(1,10,"contest-roll");if(score>=10){setup.Economy.setTokens(setup.Economy.tokens()+2);EE.rel(p,{respect:2,familiarity:2});EE.finish(instance,"everyday.contest","win","good",{skill:setup.t(`skill.${skill}.name`)});}else{setup.PlayerState.setFatigue(setup.Utils.clamp(setup.PlayerState.fatigue()+5,0,100));setup.PlayerState.adjustStress(2);EE.finish(instance,"everyday.contest","lose","neutral",{skill:setup.t(`skill.${skill}.name`)});}});setup.ContextEvents.addButton(a,setup.t("everyday.contest.choice.leave"),()=>EE.finish(instance,"everyday.contest","leave","neutral"));},"everyday-contest-modal");};
 EE.openDebt=function(instance){const aPerson=EE.person(instance.actorIds&&instance.actorIds[0]);const bPerson=EE.person(instance.actorIds&&instance.actorIds[1]);setup.ContextEvents.openScene(setup.t("everyday.debt.title"),content=>{setup.ContextEvents.paragraph(content,setup.t("everyday.debt.lead",{a:EE.name(aPerson),b:EE.name(bPerson)}));const a=EE.actions(content);setup.ContextEvents.addButton(a,setup.t("everyday.debt.choice.truth"),()=>{EE.rel(aPerson,{respect:1});EE.rel(bPerson,{respect:1});EE.finish(instance,"everyday.debt","truth","neutral",{a:EE.name(aPerson),b:EE.name(bPerson)});});setup.ContextEvents.addButton(a,setup.t("everyday.debt.choice.sideA", { a: EE.name(aPerson) }),()=>{const r=setup.InteractionResolution.resolve(bPerson,{action:"falseWitness",context:"social",difficulty:8,skills:["deception","streetwise"],randomRange:7,threshold:0,slope:2,locationId:setup.WorldState.locationId()});EE.rel(aPerson,{affinity:r.success?3:1,trust:r.success?1:-1});EE.rel(bPerson,{affinity:-3,resentment:3});EE.finish(instance,"everyday.debt",r.success?"side":"caught","bad",{name:EE.name(aPerson),a:EE.name(aPerson),b:EE.name(bPerson)});});setup.ContextEvents.addButton(a,setup.t("everyday.debt.choice.reconstruct"),()=>{const r=setup.InteractionResolution.resolveGroup([aPerson,bPerson],{action:"debtReconstruct",context:"commerce",difficulty:7,skills:["appraisal","commerce","reasoning"],randomRange:7,threshold:0,slope:2,locationId:setup.WorldState.locationId()});if(r.success){EE.rel(aPerson,{respect:2});EE.rel(bPerson,{respect:2});EE.finish(instance,"everyday.debt","reconstructed","good",{a:EE.name(aPerson),b:EE.name(bPerson)});}else EE.finish(instance,"everyday.debt","mess","neutral",{a:EE.name(aPerson),b:EE.name(bPerson)});});},"everyday-debt-modal");};
 if(setup.ContextEvents&&setup.ContextEvents.register){
@@ -60,6 +60,7 @@ SE.rel = function (person, changes) {
     }
 };
 SE.finish = function (instance, key, outcome, tone, values, details) {
+    values = setup.ContextEvents.withGenders(instance, values);
     setup.ContextEvents.showResult(instance, {
         title: setup.t(`${key}.result.title`),
         text: setup.t(`${key}.result.${outcome}`, values || {}),
@@ -136,7 +137,8 @@ SE.openMissingCrate = function (instance) {
     const accuser = SE.person(instance.actorIds && instance.actorIds[0]);
     const name = SE.name(accuser);
     setup.ContextEvents.openScene(setup.t("story.missingCrate.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("story.missingCrate.lead", { name }));
+        setup.ContextEvents.paragraph(content, setup.t("story.missingCrate.lead", setup.ContextEvents.withGenders(instance, { name })));
+        setup.ContextEvents.answers(content, instance);
         const actions = SE.actions(content);
         setup.ContextEvents.addButton(actions, setup.t("story.missingCrate.choice.deny"), () => {
             const result = SE.resolve(accuser, "missingCrateDeny", 9, ["persuasion", "composure", "reasoning"]);
@@ -147,7 +149,7 @@ SE.openMissingCrate = function (instance) {
             setup.Reputation.bastion.change(-1, "missingCrateScapegoat");
             return SE.finish(instance, "story.missingCrate", "deny_failure", "bad", { name, paid: fine.paid });
         });
-        setup.ContextEvents.addButton(actions, setup.t("story.missingCrate.choice.inspect"), () => {
+        if (!setup.ContextEvents.asked(instance, "inspect")) setup.ContextEvents.addButton(actions, setup.t("story.missingCrate.choice.inspect"), () => {
             setup.GameTime.advance(30, { source: "smallAction", suppressEvents: true });
             const result = SE.resolve(accuser, "missingCrateInspect", 8, ["observation", "reasoning", "appraisal"], "work");
             if (result.success) {
@@ -156,7 +158,8 @@ SE.openMissingCrate = function (instance) {
                 return SE.finish(instance, "story.missingCrate", "inspect_success", "good", { name });
             }
             setup.Reputation.district.change(SE.LOCATIONS.warehouses, -1, "missingCrateUnproven");
-            return SE.finish(instance, "story.missingCrate", "inspect_failure", "bad", { name });
+            /* v0.4.0: finding nothing does not settle the accusation; the player still answers it. */
+            return setup.ContextEvents.ask(instance, "inspect", "story.missingCrate.answer.inspect_failure", { name });
         });
         setup.ContextEvents.addButton(actions, setup.t("story.missingCrate.choice.pay"), () => {
             const fine = SE.takeFine(4);
@@ -186,14 +189,21 @@ SE.openNewcomerPrice = function (instance) {
         return true;
     };
     setup.ContextEvents.openScene(setup.t("story.newcomerPrice.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("story.newcomerPrice.lead", { name, ask }));
+        setup.ContextEvents.paragraph(content, setup.t("story.newcomerPrice.lead", setup.ContextEvents.withGenders(instance, { name, ask })));
+        setup.ContextEvents.answers(content, instance);
         const actions = SE.actions(content);
-        setup.ContextEvents.addButton(actions, setup.t("story.newcomerPrice.choice.pay", { ask }), () => {
+        const around = setup.ContextEvents.answerOf(instance, "askAround");
+        if (around && around.success) setup.ContextEvents.addButton(actions, setup.t("story.newcomerPrice.choice.payFair", { fair }), () => {
+            if (!buy(fair)) return;
+            SE.rel(vendor, { familiarity: 2, respect: -1 });
+            return SE.finish(instance, "story.newcomerPrice", "paidFair", "good", { name, ask, fair });
+        }, { disabled: setup.Economy.tokens() < fair || !canCarry });
+        if (!(around && around.success)) setup.ContextEvents.addButton(actions, setup.t("story.newcomerPrice.choice.pay", { ask }), () => {
             if (!buy(ask)) return;
             SE.rel(vendor, { familiarity: 3, affinity: 1 });
             SE.finish(instance, "story.newcomerPrice", "paid", "neutral", { name, ask, fair });
         }, { disabled: setup.Economy.tokens() < ask || !canCarry });
-        setup.ContextEvents.addButton(actions, setup.t("story.newcomerPrice.choice.haggle"), () => {
+        if (!(around && around.success)) setup.ContextEvents.addButton(actions, setup.t("story.newcomerPrice.choice.haggle"), () => {
             const result = SE.resolve(vendor, "newcomerPriceHaggle", 8, ["commerce", "appraisal", "persuasion"]);
             if (result.success && buy(fair)) {
                 SE.rel(vendor, { familiarity: 3, respect: 2 });
@@ -202,12 +212,12 @@ SE.openNewcomerPrice = function (instance) {
             SE.rel(vendor, { familiarity: 2, affinity: -1 });
             return SE.finish(instance, "story.newcomerPrice", "haggle_failure", "neutral", { name, ask, fair });
         }, { disabled: setup.Economy.tokens() < fair || !canCarry });
-        setup.ContextEvents.addButton(actions, setup.t("story.newcomerPrice.choice.askAround"), () => {
+        if (!around) setup.ContextEvents.addButton(actions, setup.t("story.newcomerPrice.choice.askAround"), () => {
             setup.GameTime.advance(15, { source: "smallAction", suppressEvents: true });
             const result = SE.resolve(vendor, "newcomerPriceAskAround", 7, ["streetwise", "commerce", "empathy"]);
             SE.rel(vendor, { familiarity: 2, respect: result.success ? -1 : 0 });
-            SE.finish(instance, "story.newcomerPrice", result.success ? "exposed" : "uncertain", result.success ? "good" : "neutral", { name, ask, fair });
-        });
+            return setup.ContextEvents.ask(instance, "askAround", `story.newcomerPrice.answer.${result.success ? "exposed" : "uncertain"}`, { name, ask, fair }, { success: result.success });
+        }, { className: "is-discussion" });
         setup.ContextEvents.addButton(actions, setup.t("story.newcomerPrice.choice.leave"), () => SE.finish(instance, "story.newcomerPrice", "left", "neutral", { name, ask, fair }));
     }, "story-newcomer-price-modal");
 };
@@ -217,7 +227,7 @@ SE.openBagEmptied = function (instance) {
     const name = SE.name(guard);
     const hasContraband = setup.Drugs && typeof setup.Drugs.inventoryDoseCount === "function" && setup.Drugs.inventoryDoseCount() > 0;
     setup.ContextEvents.openScene(setup.t("story.bagEmptied.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("story.bagEmptied.lead", { name }));
+        setup.ContextEvents.paragraph(content, setup.t("story.bagEmptied.lead", setup.ContextEvents.withGenders(instance, { name })));
         const actions = SE.actions(content);
         setup.ContextEvents.addButton(actions, setup.t("story.bagEmptied.choice.obey"), () => {
             setup.PlayerState.adjustStress(2);
@@ -252,7 +262,7 @@ SE.openSoupFloor = function (instance) {
     const name = SE.name(aggressor);
     const witnessName = SE.name(witness);
     setup.ContextEvents.openScene(setup.t("story.soupFloor.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("story.soupFloor.lead", { name }));
+        setup.ContextEvents.paragraph(content, setup.t("story.soupFloor.lead", setup.ContextEvents.withGenders(instance, { name })));
         const actions = SE.actions(content);
         setup.ContextEvents.addButton(actions, setup.t("story.soupFloor.choice.eat"), () => {
             setup.PlayerState.setHunger(setup.Utils.clamp(setup.PlayerState.hunger() - 12, 0, 100));
@@ -299,28 +309,33 @@ SE.openThreeTokens = function (instance) {
     const claimant = SE.person(instance.actorIds && instance.actorIds[0]);
     const name = SE.name(claimant);
     setup.ContextEvents.openScene(setup.t("story.threeTokens.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("story.threeTokens.lead", { name }));
+        setup.ContextEvents.paragraph(content, setup.t("story.threeTokens.lead", setup.ContextEvents.withGenders(instance, { name })));
+        setup.ContextEvents.answers(content, instance);
         const actions = SE.actions(content);
+        const tried = id => setup.ContextEvents.asked(instance, id);
         setup.ContextEvents.addButton(actions, setup.t("story.threeTokens.choice.pay"), () => {
             setup.Economy.pay(3);
             SE.rel(claimant, { familiarity: 3, respect: -2, affinity: 1 });
             SE.finish(instance, "story.threeTokens", "paid", "neutral", { name });
         }, { disabled: setup.Economy.tokens() < 3 });
-        setup.ContextEvents.addButton(actions, setup.t("story.threeTokens.choice.ask"), () => {
+        if (!tried("ask")) setup.ContextEvents.addButton(actions, setup.t("story.threeTokens.choice.ask"), () => {
             setup.GameTime.advance(15, { source: "smallAction", suppressEvents: true });
             const result = SE.resolve(claimant, "threeTokensAskAround", 7, ["streetwise", "reasoning", "empathy"]);
             SE.rel(claimant, { familiarity: 2, respect: result.success ? -2 : 0 });
-            SE.finish(instance, "story.threeTokens", result.success ? "exposed" : "uncertain", result.success ? "good" : "neutral", { name });
-        });
-        setup.ContextEvents.addButton(actions, setup.t("story.threeTokens.choice.threaten", { name }), () => {
+            if (result.success) return SE.finish(instance, "story.threeTokens", "exposed", "good", { name });
+            return setup.ContextEvents.ask(instance, "ask", "story.threeTokens.answer.uncertain", { name });
+        }, { className: "is-discussion" });
+        if (!tried("threaten")) setup.ContextEvents.addButton(actions, setup.t("story.threeTokens.choice.threaten", { name }), () => {
             const result = SE.resolve(claimant, "threeTokensThreaten", 8, ["intimidation", "composure"]);
             SE.rel(claimant, result.success ? { familiarity: 3, fear: 4, respect: 1 } : { familiarity: 3, affinity: -3, respect: -2 });
-            SE.finish(instance, "story.threeTokens", result.success ? "threat_success" : "threat_failure", result.success ? "neutral" : "bad", { name });
+            if (result.success) return SE.finish(instance, "story.threeTokens", "threat_success", "neutral", { name });
+            return setup.ContextEvents.ask(instance, "threaten", "story.threeTokens.answer.threat_failure", { name });
         });
-        setup.ContextEvents.addButton(actions, setup.t("story.threeTokens.choice.bluff"), () => {
+        if (!tried("bluff")) setup.ContextEvents.addButton(actions, setup.t("story.threeTokens.choice.bluff"), () => {
             const result = SE.resolve(claimant, "threeTokensBluff", 8, ["deception", "streetwise", "composure"]);
             SE.rel(claimant, result.success ? { familiarity: 3, respect: 2 } : { familiarity: 3, affinity: -2 });
-            SE.finish(instance, "story.threeTokens", result.success ? "bluff_success" : "bluff_failure", result.success ? "good" : "bad", { name });
+            if (result.success) return SE.finish(instance, "story.threeTokens", "bluff_success", "good", { name });
+            return setup.ContextEvents.ask(instance, "bluff", "story.threeTokens.answer.bluff_failure", { name });
         });
         setup.ContextEvents.addButton(actions, setup.t("story.threeTokens.choice.walk"), () => {
             SE.rel(claimant, { familiarity: 2, respect: 1 });
@@ -335,8 +350,11 @@ SE.openForemanFavor = function (instance) {
     const active = setup.Careers.active();
     const data = active && active.district === "warehouses" && setup.Warehouses ? setup.Warehouses.careerData(active.type, active.state) : null;
     setup.ContextEvents.openScene(setup.t("story.foremanFavor.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("story.foremanFavor.lead", { name }));
+        setup.ContextEvents.paragraph(content, setup.t("story.foremanFavor.lead", setup.ContextEvents.withGenders(instance, { name })));
+        setup.ContextEvents.answers(content, instance);
         const actions = SE.actions(content);
+        if (!setup.ContextEvents.asked(instance, "ration")) setup.ContextEvents.addButton(actions, setup.t("story.foremanFavor.choice.ration"),
+            () => setup.ContextEvents.ask(instance, "ration", "story.foremanFavor.answer.ration", { name }), { className: "is-discussion" });
         setup.ContextEvents.addButton(actions, setup.t("story.foremanFavor.choice.accept"), () => {
             SE.rel(foreman, { familiarity: 5, affinity: 4, trust: 5, respect: 2 });
             if (data && data.career) data.career.standing = setup.Utils.clamp((Number(data.career.standing) || 0) + 4, -100, 100);
@@ -373,29 +391,34 @@ SE.openForemanFavor = function (instance) {
 SE.openClearWater = function (instance) {
     const worker = SE.person(instance.actorIds && instance.actorIds[0]);
     const name = SE.name(worker);
-    setup.ContextEvents.openScene(setup.t("story.clearWater.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("story.clearWater.lead", { name }));
+    const CE = setup.ContextEvents;
+    /* v0.4.0: asking where the water comes from is a question, not an ending. */
+    const source = CE.answerOf(instance, "source");
+    const closed = Boolean(source && !source.success);
+    CE.openScene(setup.t("story.clearWater.title"), content => {
+        CE.paragraph(content, setup.t("story.clearWater.lead", CE.withGenders(instance, { name })));
+        CE.answers(content, instance);
         const actions = SE.actions(content);
-        setup.ContextEvents.addButton(actions, setup.t("story.clearWater.choice.try"), () => {
+        if (!closed) CE.addButton(actions, setup.t("story.clearWater.choice.try"), () => {
             const sample = SE.sampleMyceliumWater();
             SE.rel(worker, { familiarity: 4, affinity: 2, trust: 2 });
-            setup.ContextEvents.setFact("sampledPressWater", { day: setup.WorldState.currentDay(), workerId: worker && worker.id });
+            CE.setFact("sampledPressWater", { day: setup.WorldState.currentDay(), workerId: worker && worker.id });
             return SE.finish(instance, "story.clearWater", "tried", sample ? "good" : "neutral", { name });
         });
-        setup.ContextEvents.addButton(actions, setup.t("story.clearWater.choice.refuse"), () => {
+        CE.addButton(actions, setup.t(closed ? "story.clearWater.choice.back" : "story.clearWater.choice.refuse"), () => {
             SE.rel(worker, { familiarity: 2 });
-            return SE.finish(instance, "story.clearWater", "refused", "neutral", { name });
+            return SE.finish(instance, "story.clearWater", closed ? "backed" : "refused", "neutral", { name });
         });
-        setup.ContextEvents.addButton(actions, setup.t("story.clearWater.choice.source"), () => {
+        if (!source) CE.addButton(actions, setup.t("story.clearWater.choice.source"), () => {
             const result = SE.resolve(worker, "clearWaterSource", 8, ["streetwise", "empathy", "mycology"]);
             SE.rel(worker, result.success ? { familiarity: 4, trust: 3 } : { familiarity: 3, trust: -1 });
-            if (result.success) setup.ContextEvents.setFact("pressWaterDiversionKnown", true);
-            return SE.finish(instance, "story.clearWater", result.success ? "source_success" : "source_failure", result.success ? "good" : "neutral", { name });
-        });
-        setup.ContextEvents.addButton(actions, setup.t("story.clearWater.choice.report"), () => {
+            if (result.success) CE.setFact("pressWaterDiversionKnown", true);
+            return CE.ask(instance, "source", `story.clearWater.answer.${result.success ? "source_success" : "source_failure"}`, { name }, { success: result.success });
+        }, { className: "is-discussion" });
+        CE.addButton(actions, setup.t("story.clearWater.choice.report", { name }), () => {
             SE.rel(worker, { familiarity: 5, affinity: -5, trust: -6, resentment: 5 });
             setup.Reputation.district.change(SE.LOCATIONS.mycelium, 1, "reportedPressWater");
-            setup.ContextEvents.setFact("reportedPressWater", { day: setup.WorldState.currentDay(), workerId: worker && worker.id });
+            CE.setFact("reportedPressWater", { day: setup.WorldState.currentDay(), workerId: worker && worker.id });
             return SE.finish(instance, "story.clearWater", "reported", "neutral", { name });
         });
     }, "story-clear-water-modal");
@@ -407,7 +430,8 @@ SE.openNotEvenThere = function (instance) {
     const accuserName = SE.name(accuser);
     const defenderName = SE.name(defender);
     setup.ContextEvents.openScene(setup.t("story.notEvenThere.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("story.notEvenThere.lead", { accuser: accuserName, defender: defenderName }));
+        setup.ContextEvents.paragraph(content, setup.t("story.notEvenThere.lead", setup.ContextEvents.withGenders(instance, { accuser: accuserName, defender: defenderName })));
+        setup.ContextEvents.answers(content, instance);
         const actions = SE.actions(content);
         setup.ContextEvents.addButton(actions, setup.t("story.notEvenThere.choice.thank", { defender: defenderName }), () => {
             SE.rel(defender, { familiarity: 4, affinity: 3, trust: 3, respect: 1 });
@@ -424,10 +448,10 @@ SE.openNotEvenThere = function (instance) {
             SE.rel(accuser, result.success ? { familiarity: 4, fear: 3, respect: -1 } : { familiarity: 4, affinity: -3, resentment: 3 });
             return SE.finish(instance, "story.notEvenThere", result.success ? "confront_success" : "confront_failure", result.success ? "good" : "bad", { accuser: accuserName, defender: defenderName });
         });
-        setup.ContextEvents.addButton(actions, setup.t("story.notEvenThere.choice.askWhy", { defender: defenderName }), () => {
+        if (!setup.ContextEvents.asked(instance, "askWhy")) setup.ContextEvents.addButton(actions, setup.t("story.notEvenThere.choice.askWhy", { defender: defenderName }), () => {
             SE.rel(defender, { familiarity: 4, affinity: 2, trust: 2 });
-            return SE.finish(instance, "story.notEvenThere", "asked", "good", { accuser: accuserName, defender: defenderName });
-        });
+            return setup.ContextEvents.ask(instance, "askWhy", "story.notEvenThere.answer.asked", { accuser: accuserName, defender: defenderName });
+        }, { className: "is-discussion" });
     }, "story-not-even-there-modal");
 };
 
@@ -436,14 +460,21 @@ SE.openVerrierObject = function (instance) {
     const name = SE.name(medic);
     const relicId = instance.relicId;
     const item = relicId ? setup.t(`item.${relicId}`) : setup.t("ui.unknown");
-    setup.ContextEvents.openScene(setup.t("story.verrierObject.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("story.verrierObject.lead", { name }));
+    const CE = setup.ContextEvents;
+    CE.openScene(setup.t("story.verrierObject.title"), content => {
+        CE.paragraph(content, setup.t("story.verrierObject.lead", CE.withGenders(instance, { name })));
+        CE.answers(content, instance);
         const actions = SE.actions(content);
-        setup.ContextEvents.addButton(actions, setup.t("story.verrierObject.choice.observe"), () => {
+        /* v0.4.0: looking and asking stay in the scene; helping or leaving decides. */
+        if (!CE.asked(instance, "observe")) CE.addButton(actions, setup.t("story.verrierObject.choice.observe"), () => {
             const result = SE.resolve(medic, "verrierObjectObserve", 8, ["observation", "mycology", "reasoning"], "work");
-            return SE.finish(instance, "story.verrierObject", result.success ? "observe_success" : "observe_failure", result.success ? "good" : "neutral", { name, item });
-        });
-        setup.ContextEvents.addButton(actions, setup.t("story.verrierObject.choice.help"), () => {
+            return CE.ask(instance, "observe", `story.verrierObject.answer.${result.success ? "observe_success" : "observe_failure"}`, { name, item }, { success: result.success });
+        }, { className: "is-discussion" });
+        if (!CE.asked(instance, "ask")) CE.addButton(actions, setup.t("story.verrierObject.choice.ask", { name }), () => {
+            SE.rel(medic, { familiarity: 2, trust: 1 });
+            return CE.ask(instance, "ask", "story.verrierObject.answer.asked", { name, item });
+        }, { className: "is-discussion" });
+        CE.addButton(actions, setup.t("story.verrierObject.choice.help"), () => {
             setup.GameTime.advance(30, { source: "smallAction", suppressEvents: true });
             const result = SE.resolve(medic, "verrierObjectHelp", 9, ["medicine", "mycology", "composure", "crafting"], "work");
             if (result.success && relicId && setup.Inventory && setup.Inventory.canAdd(1) && setup.Inventory.addItem(relicId, { silent: true })) {
@@ -454,11 +485,7 @@ SE.openVerrierObject = function (instance) {
             setup.PlayerState.adjustStress(4);
             return SE.finish(instance, "story.verrierObject", "help_failure", "bad", { name, item });
         });
-        setup.ContextEvents.addButton(actions, setup.t("story.verrierObject.choice.ask", { name }), () => {
-            SE.rel(medic, { familiarity: 2, trust: 1 });
-            return SE.finish(instance, "story.verrierObject", "asked", "neutral", { name, item });
-        });
-        setup.ContextEvents.addButton(actions, setup.t("story.verrierObject.choice.leave"), () => SE.finish(instance, "story.verrierObject", "left", "neutral", { name, item }));
+        CE.addButton(actions, setup.t("story.verrierObject.choice.leave", { name }), () => SE.finish(instance, "story.verrierObject", "left", "neutral", { name, item }));
     }, "story-verrier-object-modal");
 };
 
@@ -500,26 +527,29 @@ SE.openIgnifereForge = function (instance) {
 SE.openHumStops = function (instance) {
     if(setup.HumActivity?.mode?.()!=="silence")setup.HumActivity?.applyShift?.("silence");
     const locationId = Number(instance.context && instance.context.locationId) || setup.WorldState.locationId();
-    setup.ContextEvents.openScene(setup.t("story.humStops.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("story.humStops.lead"));
+    const CE = setup.ContextEvents;
+    CE.openScene(setup.t("story.humStops.title"), content => {
+        CE.paragraph(content, setup.t("story.humStops.lead"));
+        CE.answers(content, instance);
         const actions = SE.actions(content);
-        setup.ContextEvents.addButton(actions, setup.t("story.humStops.choice.observe"), () => {
+        /* v0.4.0: watching and asking stay in the scene; staying still or going on decides. */
+        if (!CE.asked(instance, "observe")) CE.addButton(actions, setup.t("story.humStops.choice.observe"), () => {
             const result = SE.resolve(null, "humStopsObserve", 8, ["observation", "empathy", "instinct"]);
-            setup.ContextEvents.setFact("humSilenceWitnessed", true);
-            return SE.finish(instance, "story.humStops", result.success ? "observe_success" : "observe_failure", result.success ? "good" : "neutral");
-        });
-        setup.ContextEvents.addButton(actions, setup.t("story.humStops.choice.ask"), () => {
+            CE.setFact("humSilenceWitnessed", true);
+            return CE.ask(instance, "observe", `story.humStops.answer.${result.success ? "observe_success" : "observe_failure"}`, {}, { success: result.success });
+        }, { className: "is-discussion" });
+        if (!CE.asked(instance, "ask")) CE.addButton(actions, setup.t("story.humStops.choice.ask"), () => {
             const result = SE.resolve(null, "humStopsAsk", 7, ["learning", "persuasion", "empathy"]);
-            setup.ContextEvents.setFact("humSilenceWitnessed", true);
-            return SE.finish(instance, "story.humStops", result.success ? "ask_success" : "ask_failure", result.success ? "good" : "neutral");
-        });
-        setup.ContextEvents.addButton(actions, setup.t("story.humStops.choice.listen"), () => {
-            setup.ContextEvents.setFact("humSilenceWitnessed", true);
+            CE.setFact("humSilenceWitnessed", true);
+            return CE.ask(instance, "ask", `story.humStops.answer.${result.success ? "ask_success" : "ask_failure"}`, {}, { success: result.success });
+        }, { className: "is-discussion" });
+        CE.addButton(actions, setup.t("story.humStops.choice.listen"), () => {
+            CE.setFact("humSilenceWitnessed", true);
             setup.PlayerState.adjustStress(3);
             if (locationId === SE.LOCATIONS.assembly) setup.Reputation.district.change(SE.LOCATIONS.assembly, 1, "humSilenceShared");
             return SE.finish(instance, "story.humStops", "listened", "neutral");
         });
-        setup.ContextEvents.addButton(actions, setup.t("story.humStops.choice.ignore"), () => SE.finish(instance, "story.humStops", "ignored", "neutral"));
+        CE.addButton(actions, setup.t("story.humStops.choice.ignore"), () => SE.finish(instance, "story.humStops", "ignored", "neutral"));
     }, "story-hum-stops-modal");
 };
 
@@ -529,7 +559,7 @@ SE.openNextNewcomer = function (instance) {
     const guardName = SE.name(guard);
     const mockerName = SE.name(mocker);
     setup.ContextEvents.openScene(setup.t("story.nextNewcomer.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("story.nextNewcomer.lead", { guard: guardName, mocker: mockerName }));
+        setup.ContextEvents.paragraph(content, setup.t("story.nextNewcomer.lead", setup.ContextEvents.withGenders(instance, { guard: guardName, mocker: mockerName })));
         const actions = SE.actions(content);
         setup.ContextEvents.addButton(actions, setup.t("story.nextNewcomer.choice.defend", { mocker: mockerName }), () => {
             const result = SE.resolve(mocker, "nextNewcomerDefend", 7, ["persuasion", "oratory", "intimidation"]);

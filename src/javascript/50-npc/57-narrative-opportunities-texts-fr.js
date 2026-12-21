@@ -24,8 +24,8 @@ Object.assign(setup.translations.fr, {
     "npc.opportunity.action.silence": "Exiger des jetons pour taire la paie retenue (30 minutes)",
     "npc.opportunity.action.report": "Déposer une accusation officielle (45 minutes)",
     "npc.opportunity.statement.supports": "{name} regarde la porte. « Oui. On m'a pris quelque chose. J'étais là. » La voix tremble. La peur, ou le mensonge : de là où vous êtes, impossible de trancher.",
-    "npc.opportunity.statement.denies": "{name} secoue la tête. « Vous avez mal entendu. Ne me mêlez pas à ça. » Un démenti ne prouve rien non plus.",
-    "npc.opportunity.statement.evasive": "{name} fixe la pâtée grise. « Je n'ai rien à vous dire. » Le Bourdon remplit le silence.",
+    "npc.opportunity.statement.denies": "{name} secoue la tête. « Tu as mal entendu. Ne me mêle pas à ça. » Un démenti ne prouve rien non plus.",
+    "npc.opportunity.statement.evasive": "{name} fixe la pâtée grise. « Je n'ai rien à te dire. » Le Bourdon remplit le silence.",
     "npc.opportunity.result.inconclusive": "Les chiffres sont tachés ; deux lignes ont été réécrites. Impossible d'établir ce qui s'est passé.",
     "npc.opportunity.result.supports": "Les heures travaillées et les jetons versés ne correspondent pas. Vous tenez mieux qu'une parole glanée dans un couloir.",
     "npc.opportunity.result.contradicts": "Les écritures contredisent l'accusation. Quelqu'un se trompe, ou se sert de la rumeur comme d'une arme.",
@@ -56,8 +56,8 @@ Object.assign(setup.translations.fr, {
     "npc.opportunity.result.redeemed": "Vous payez {amount} jetons sur la dette. Le créancier recompte les jetons, raye un chiffre et en écrit un plus petit. Personne ne vous dit merci.",
     "npc.opportunity.result.mediated": "Ils se reparlent, avec prudence. Rien n’est oublié, mais les mains se desserrent un peu.",
     "npc.opportunity.result.mediationFailed": "Ils vous écoutent juste le temps de dire non. En repartant, chacun prend soin de ne pas passer près de l'autre.",
-    "npc.opportunity.memory.help": "« Ce jour-là, vous m’avez mis {amount} jetons dans la main. Je ne savais pas pourquoi. » Un silence. « J’ai tenu une semaine de plus. »",
-    "npc.opportunity.memory.wary": "« Ce jour-là. {amount} jetons. » La somme est restée gravée. « Vous venez les réclamer, maintenant ? »"
+    "npc.opportunity.memory.help": "« Ce jour-là, tu m’as mis {amount} jetons dans la main. Je ne savais pas pourquoi. » Un silence. « J’ai tenu une semaine de plus. »",
+    "npc.opportunity.memory.wary": "« Ce jour-là. {amount} jetons. » La somme est restée gravée. « Tu viens les réclamer, maintenant ? »"
 });
 
 Object.assign(setup.translations.fr, {

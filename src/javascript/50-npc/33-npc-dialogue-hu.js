@@ -141,22 +141,22 @@ setup.NPC.CONVERSATION_LINES.hu = {
     workVague: [
         "Kiveszem a részem.",
         "A munkát a munkahelyen hagyom.",
-        "Olyasmit, amit újra meg kell csinálni. A munka többnyire ilyen.",
+        "Nehéz dolgokat viszek egyik helyről, ahol semmire sem jók, a másikra, ahol szintén nem.",
         "Részleteket nem mondok.",
         "Ó, semmi izgalmas, higgy nekem. Inkább mesélj valami másról.",
         "Miért akarod tudni, hol dolgozom?",
-        "Amit rám bíznak.",
-        "Inkább nem beszélnék róla.",
+        "Amit reggel a kezembe adnak. Változik. A bér nem.",
+        "Nem messze innen. Néha nem elég messze.",
         "Tényleg a munkáról beszéljünk? Ennyi erővel az Égetők listájáról is beszélhetnénk.",
         "Egyelőre nem tartozik rád, mivel foglalkozom.",
         "Csak beszélgetsz, vagy oka is van a kérdésnek?",
         "Talán beszélünk róla, ha jobban ismerjük egymást.",
         "Nem szeretném, ha a munkámra szűkítenének le.",
-        "Hasznossá teszem magam. Legalábbis próbálom.",
+        "Megjavítom, amit mások eltörnek. Mindig van mit csinálni.",
         "Eleget ahhoz, hogy tönkremenjen a hátam. Ahhoz nem, hogy jóllakjak.",
         "Erről ne kérdezz.",
         "Nem szeretem, ha túl könnyű tudni, hol találnak meg.",
-        "Ezt megtartom magamnak.",
+        "A harang előtt kelek, és utána érek haza. A többi nem számít.",
         "Beszélgethetünk anélkül is, hogy minden ügyemet elmondanám, nem?",
         "Ha nem bánod, nem megyek bele a részletekbe."
     ],
@@ -164,9 +164,9 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "Most egész jól.",
         "Jól. És jólesik, hogy megkérdezed.",
         "Panaszkodhatnék, de egy részét ki kellene találnom.",
-        "Jól. Nem feltétlenül akarom megkeresni az okát.",
+        "Jól. Végigaludtam az éjszakát. Ritkán esik meg.",
         "Jól, igen. Ezt valahogy mindig félek hangosan kimondani.",
-        "Jól vagyok. Nincs mögötte hosszú történet.",
+        "Jól. Most az egyszer kifizettek rendesen.",
         "Most az egyszer kedvem van beszélgetni. Jókor jöttél.",
         "Még az embereket is elviselem. Ez azért mond valamit.",
         "Ma reggel meleget ettem. Az sokat segít.",
@@ -175,7 +175,7 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "Jól. Próbálom nem elrontani azzal, hogy azon gondolkodom, mi minden történhet.",
         "Most épp senkit sem harapnék meg. Nálam ez a mérce.",
         "Jól. Amíg tart, kihasználom.",
-        "Jó érzés, hogy erre most nem kell hosszan válaszolnom.",
+        "Jól. A hátam egész délelőtt békén hagyott.",
         "Jól érzem magam. Így könnyebb beszélgetni, nem?",
         "Jobban, mint amilyennek az arcom alapján látszik.",
         "Ha azt mondom, jól, megkérdezed, mit titkolok?",
@@ -186,17 +186,17 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "Megvagyok. Sokkal többet nem tudok mondani.",
         "Közepesen. És te?",
         "Pontozzam? Azt se tudom, hányból.",
-        "Se jól, se rosszul.",
+        "Megvagyok. Munka, leves, ágy. Semmi új.",
         "Semmi, ami miatt ne tudnék dolgozni. Nekem ez elég.",
         "Azt mondtam volna, jól. Most, hogy kérdezed, elgondolkodtam rajta.",
         "Lehetne rosszabb. Jobb is, gondolom.",
         "Nincs nagy újság. Beszélgetni attól még lehet.",
         "Keresek valami eredeti választ, de nincs: megvagyok.",
-        "Nem is tudom. Semmi különös.",
-        "Most az egyszer teljesen átlagos a hangulatom.",
+        "Rosszul aludtam. Megint a szomszédok. Azon kívül semmi.",
+        "Megvagyok. Várom a heti bért, mint mindenki.",
         "Bírom. Ez is valami.",
         "Elég jól ahhoz, hogy a te válaszodat is meghallgassam. És veled mi van?",
-        "Mindenről van véleményem. Erről furcsa módon nem sok.",
+        "Egy órát álltam sorban egy szappanért. Tényleg tudni akarod a többit?",
         "Azt mondom, megvagyok. Nem hazugság, csak nem túl pontos.",
         "Nincs nagyon kedvem mérleget vonni.",
         "Elboldogulok.",
@@ -214,7 +214,7 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "Köszönöm, hogy megkérdezed. Nem kellemes a válasz, de köszönöm.",
         "Minden erőfeszítésbe kerül. Még elmondani is.",
         "Jó lenne azt mondani, jól vagyok, anélkül, hogy azon járnék, elhiszed-e.",
-        "Most nincsenek rá szavaim. Olyanok legalábbis nem, amiket ki is mondanék.",
+        "Tegnap óta nem ettem. Nem azért mondom, hogy segíts. Te kérdezted.",
         "Kell egy kis nyugalom.",
         "Beszélhetnénk másról? Talán az többet segítene.",
         "Ma nincs sok erőm beszélgetni.",
@@ -229,10 +229,10 @@ setup.NPC.CONVERSATION_LINES.hu = {
     wellbeingTense: [
         "Túl sok dolog jár egyszerre a fejemben. Egyik sem várja ki a sorát.",
         "Nehezen kapcsolok ki.",
-        "Össze kell szednem a gondolataimat.",
+        "Megígértek nekem egy helyet, és most senki sem beszél róla. Figyelek.",
         "Megismételnéd? Néztelek, de nem figyeltem. Bocsánat.",
         "Dolgozik az agyam. Az eredménnyel nem biztos, hogy egyetértek.",
-        "Máshol jár az eszem.",
+        "Választ várok a Tanácstól. Három napja. Rosszul alszom.",
         "Olyan, mint a Lista előtt, érted? Csak azt sem tudom, mire várok.",
         "Nem nagyon szeretnék magyarázkodni.",
         "Figyelek, de fogalmazz egyszerűen.",
@@ -258,12 +258,12 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "A gondjaim nem tartoznak rád.",
         "Minél kevesebbet mondok, annál kevésbé kell azon törnöm a fejem, hová jut el.",
         "Hangulatfelmérést végzel? Az enyémhez írd be, hogy nincs mit mondani.",
-        "Nincs mit hozzátennem.",
+        "Megvagyok. Keresel valakit?",
         "Vannak dolgok, amiket megtartok magamnak. Ez is ilyen.",
         "Ezt hagyjuk.",
         "Nem szeretem, ha az arcomra van írva, jól vagyok-e vagy sem.",
         "Talán attól függ, meddig tart ez a beszélgetés.",
-        "Erről nincs mondanivalóm.",
+        "Kérdezd azt, aki küldött. Én megvagyok.",
         "Nem kell mindent tudnod.",
         "Nem kértem, hogy a hangulatommal foglalkozzanak.",
         "Az okaimat megtartom magamnak. Egyszerűbb így.",
@@ -274,21 +274,21 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "„Azokat szereted jobban, akik túl sokat beszélnek, vagy akik meg se szólalnak? Vigyázz, mindkettőn megsértődöm.” A mosoly kicsit elrontja a hatást.",
         "Magyarázni kezd, aztán megáll és felnevet. „Nem, elvesztettem a fonalat. Tegyél úgy, mintha nagyon okosat mondtam volna.”",
         "A semmiből indultok, hogyan kell a legjobban kettévágni egy adagot, és nevetséges komolysággal vitatkoztok róla. Senki sem akarja abbahagyni.",
-        "Rövid válaszok, de minden kérdésed gondosan visszafordítva érkezik vissza hozzád.",
+        "„Láttad a kölyköt, aki az adagokat osztja? Az ujjain számol, és mindig a mi javunkra téved. Ne mondd el senkinek.”",
         "„Szeretek haszontalan dolgokról beszélni. Legalább itt senki sem várja, hogy sikerüljön.”",
         "„Képzeld el, hogy mi választhatnánk a menüt. Mit kérnél? És ne mondd, hogy valami finomat. Az már nekem is eszembe jutott.”",
         "Az arcára van írva az ellenvetés, de hagyja, hogy befejezd. „Jó. Most várj, mert ebben nem értek egyet.”",
         "„Túl sokat beszélek?” Nincs időd felelni: „Ez jó jel. Máskor sosem tudom, mit mondjak.”",
         "Mindketten nevettek egy buta apróságon. „Komoly dolgokról kéne beszélnünk.” Egyikőtök sem kezd bele.",
         "„Ebben tévedsz.” Nem bántóan. Jön egy magyarázat, aztán egy csend, ami a válaszodra vár.",
-        "Csendek is vannak, és senki sem siet megtölteni őket. Amikor folytatjátok, semmi sem veszett el.",
+        "„Ma reggel volt egy lyuk az adagsorban. Senki sem mert előrelépni. A végén mind nevettünk, mint a bolondok.”",
         "„Kéne pár előre gyártott válasz. Időt spórolnánk.” Kikiáltói hangon: „Minden rossz, kivéve amikor nem.”",
-        "Egy megjegyzésed, amiről azt hitted, elsikkadt, szinte szó szerint visszajön. Semmi sem kerülte el a figyelmét.",
-        "Szinte semmiben nem értetek egyet, és épp ettől olyan mulatságos a beszélgetés.",
+        "„Emlékszel, mit mondtál legutóbb? Gondolkodtam rajta. Igazad volt, és ez bosszant.”",
+        "Barátságosan vitatkoztok, hogy a keddi leves volt-e rosszabb, vagy a csütörtöki. Egyikőtök sem enged.",
         "Bocsánatkérésbe kezd egy ügyetlen megjegyzés miatt, aztán a mosolyodat látva elakad. „Jó. Csak beképzeltem.”",
         "„Folytasd, figyelek.” Ez most nem udvarias módja annak, hogy másra gondoljon.",
         "Egy érv annyira összegabalyodik, hogy végül felemeli a kezét. „Jó, már magamat sem értem. Nyertél, de csak feladással.”",
-        "Főleg akkor mosolyog, amikor te beszélsz, és mindig jókor kérdez.",
+        "„Meséld el a napodat. Ne az udvarias változatot. Azt, amelyikben a bosszantó emberek vannak.”",
         "„Jobban szeretek így beszélgetni. Nem kell minden szó mögött keresni valamit.”",
         "Egy téma kifullad, jön magától a következő. A Zúgás ott dübörög valahol alattatok; most az egyszer alig hallod."
     ],
@@ -297,41 +297,41 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "Pár mondat a heti adagokról, a hamuról, ami megint hullik. Se kínos, se különösebben bensőséges.",
         "„Ó, a véleményemet kérdezed? Azt hittem, csak mesélsz.” Gondolkodik egy kicsit, és őszintén felel.",
         "„Az időjárásról beszéljünk? Előbb meg kellene egyeznünk, mit nevezünk itt szép időnek.”",
-        "Kicsit várat magára a válasz. Mintha a szavak hiányoznának, nem a kedv.",
+        "„Az őrök műszakot váltottak a kapunál. Csak mondom.” Vállvonás, és ennyi volt a beszélgetés.",
         "„Nincs igazán véleményem erről.” A téma elakad, de nem fordít hátat neked.",
         "„Nem tudom, mit feleljek. De meghallgatlak.” És így is lesz, egyszer sem vág közbe.",
-        "Egy téma elfoglal titeket egy darabig, aztán magától kifullad. Egyikőtök sem viszi tovább.",
+        "Egy ideig a ciszternák melletti szivárgásról beszéltek: ki látta, kinek kéne megjavítania. Senkinek, persze.",
         "„Nem beszélek sokat. Ettől még nem tartom butaságnak, amit mondasz.”",
         "Belekezd egy megjegyzésbe, javítja, aztán elveszíti a fonalat. „Na mindegy. Érted, mire gondolok.”",
         "„Legalább egyelőre egyikőnk sem akar eladni valamit a másiknak.” Egy apró mosoly, nem több.",
         "Biztonságos témáknál maradtok: a leves, a hideg, a sor az adagokért. A többi várhat.",
         "„És te mit gondolsz?” Nincs benne csapda: a kérdés csak választ vár.",
-        "Egy bólintás, egy részlet, ami neked eszedbe se jutott. Aztán semmi több.",
+        "„A harmadikon lakó öreg mostanában erősebben köhög. Áthallatszik a falon.” Egy biccentés, aztán semmi.",
         "„Nem ez a kedvenc témám, de mesélj.” A hangja barátságosabb a szavainál.",
         "Csend. „Keresem, mit mondhatnék erre. Nem jut eszembe semmi.” Mindkettőtöket megmosolyogtatja, és a csend már nem olyan nehéz.",
         "„Ez is egy nézőpont. Biztos van más is, de nincs erőm vitatkozni veled.”",
-        "Udvarias marad. Nem kérdezel túl személyeset, így elutasítás sem ér.",
+        "Szóba kerül a micéliumkenyér ára, az őrségváltás, a levesosztás ideje. Semmi személyes, és ez mindenkinek megfelel.",
         "„Erre nem gondoltam.” Pár másodpercig látszik, hogy dolgozik benne, aztán témát vált.",
         "„Ezt már kitárgyaltuk, nem?” Nehéz eldönteni, hogy ezzel csak udvariasan elküld-e."
     ],
     smallTalkCold: [
         "„Milyen választ vársz?” A tekintete már máshol jár.",
-        "Ahogy témát keresel, egyre rövidebbek a válaszok.",
+        "„A leves? A szokásos. Az idő? A szokásos. Még valami?”",
         "„Véleményre van szükséged, vagy közönségre?”",
         "Válasz, az van. Visszakérdezés soha. Mindig neked kell továbbvinni.",
         "„Mire akarsz kilyukadni?” Még az is gyanúsan hangzik a te szádból, ha a hamuról beszélsz.",
         "„Nincs kedvem beszélgetni. Senkivel, ha ez vigasztal.”",
         "„Igen. Nem. Talán.” A szavak változnak, az erőfeszítés nem.",
         "„Vannak témák, amiket nyugodtan elő se kell venni soha.”",
-        "Minden mondatod vége előtt elkalandozik a tekintete. Nincs mibe kapaszkodni.",
+        "A tekintet valakit követ a tér túloldalán, nem téged. „Hm? Igen. Biztosan.”",
         "„Sokat kérdezel, te.” És nem dicséretnek hangzik.",
         "„Ne erőltessük, jó?” A többit neked kell kitalálnod.",
         "Visszakérdezésre vársz. Nem jön.",
         "„Őszinte véleményt akarsz? Válts témát. Vagy embert.”",
-        "A beszélgetés nem állt meg egészen. De nem is halad.",
+        "„Útban vagy.” Nem bántóan. Csak igaz.",
         "„Inkább hallgatok. Úgyis félreértenéd.”",
         "„Hallottad? Nincs mit hozzátennem.”",
-        "Minden válasz épp csak annyival hosszabb, hogy ne legyen csend.",
+        "„Vár rám egy sor. Beállsz helyettem? Nem? Hát akkor.”",
         "„Tartsunk szünetet? Szabad igent mondani.”",
         "Egy apróság, amiben nem értetek egyet, és máris megkeményedik a hangja. Hagyod.",
         "„Jó. Meghallgattalak.” Láthatóan már ez is sok volt."
@@ -343,9 +343,9 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "Kényelmetlen erről beszélnem. Hagyjuk, jó?",
         "Nem kerülgetem: nem.",
         "Rövid leszek. Nem, de udvariasan.",
-        "Erről ritkán beszélek.",
+        "Legutóbb, amikor beszéltem róla, az egész adagsor megtudta. Szóval nem.",
         "Szívesen beszélgetek veled. Erről nem.",
-        "Ebbe nem szeretnék jobban belemenni.",
+        "Itt nem. Túl sok a fül.",
         "Ne vedd magadra, jó? Nem, de nem ellened szól.",
         "Ezt megtartom magamnak. Bocsáss meg.",
         "Nincs szép magyarázatom. Csak egy nem, elég jó állapotban.",
@@ -353,7 +353,7 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "Jobb, ha most megmondom: nem fogsz választ kapni.",
         "Nem. Beszélhetünk másról.",
         "Ha belekezdek, túl sokat mondok. Ismerem magam.",
-        "Ez nálam marad.",
+        "Inkább a kenyér áráról kérdezz. Arra tudok válaszolni.",
         "És ne keress mögötte titkos igent. Nincs ott.",
         "Nem kell másképp megfogalmaznod. Erről nem beszélek, ennyi.",
         "Értem, mit kérdezel. Azért inkább hallgatok, ha nem bánod."
@@ -366,8 +366,8 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "Nem adok semmit, amit ellenem fordíthatsz.",
         "Nem kell magyarázat ahhoz, hogy békén hagyj.",
         "Kitűnő kérdés. Tedd fel tőlem jó messze.",
-        "Nincs mit mondanom neked.",
-        "Keress másik témát.",
+        "Ugyanazt kérdezed, mint az ellenőr a múlt héten. Ő is ugyanezt a választ kapta.",
+        "Kérdezd az őröket, imádnak válaszolni.",
         "Nem tartozom neked válasszal.",
         "Nem tudom, kinek mondod tovább a dolgokat. Nekem ez elég ok a hallgatásra.",
         "Kérdezheted más szavakkal. Ugyanazt a nemet kapod.",
@@ -405,7 +405,7 @@ setup.NPC.CONVERSATION_LINES.hu = {
     convinceFailure: [
         "Végighallgat. Aztán lassan megrázza a fejét.",
         "„Értem. Akkor is nem.”",
-        "„Nincs több mondanivalóm.”",
+        "„Láttam, mibe kerül itt a beszéd. Nem.”",
         "„Hosszabb lett, de a kérés ugyanaz.”",
         "„Ha rosszul sül el, nem te fizetsz meg érte.” Ennyi volt a vita.",
         "„Elhiszem, hogy komolyan gondolod. Nem elég.”",
@@ -421,7 +421,7 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "„Szép próbálkozás. Rossz közönség.”",
         "Minél jobban erősködsz, annál jobban összehúzza a szemét, mintha a szavaid mögé akarna látni.",
         "Hosszan, komolyan gondolkodik, már reménykedni kezdesz. Aztán: „Nem.”",
-        "„Maradok a válaszomnál.”",
+        "„Te vagy a harmadik ezen a héten, aki ezt kérdezi. Ettől nem leszek beszédesebb.”",
         "„Forgathatod, ahogy akarod. Akkor is te kérsz, én meg nemet mondok.”"
     ],
     ambientLore: [
@@ -435,7 +435,7 @@ setup.NPC.CONVERSATION_LINES.hu = {
         "Egyik ujja újra meg újra végigjár egy vonalat a másik tenyerén, észre sem veszi.",
         "Egy apró bólintással jelzi, hogy folytasd.",
         "Átfut egy mosoly, gyorsan elnyeli. Kár rákérdezni.",
-        "A beszélgetés megtalálja a ritmusát. Már senki sem vág a másik szavába.",
+        "Valahol becsapódik egy ajtó. Mindketten megvárjátok, hogy elhaljon a visszhang, mielőtt folytatjátok.",
         "Egy pillanatra a kezeden időzik a tekintete, aztán visszatér az arcodra.",
         "A következő téma előtt kihúzza a vállát, mintha egy ládát készülne felemelni.",
         "Két mondat között csak a Zúgás hallatszik. A csend kicsit tovább tart a vártnál.",
@@ -727,3 +727,289 @@ Object.assign(setup.translations.hu, {
     "marek.train.result.kind": "Szelíden elmagyarázod Mareknek, hogy itt már nincs állomás. Eltűnt azzal a világgal együtt, amelyik megépítette. Marek sokáig néz rád, aztán bólint, és céltalanul továbbindul.",
     "marek.train.result.kind.final": "Ismét szelíden elmondod Mareknek, hogy nincs állomás. Ezúttal Marek nem megy tovább. Megremeg a szája, aztán sírva fakad. „Tudom. Tudom én, hogy nincs.” Mindkét kezével megtörli az arcát. „De azért még nem kell feladni a reményt.” Eleinte akadoznak a szavak, aztán egyre pontosabbak az emlékek: házaknál hosszabb acélgépek, idegenekkel teli vagonok, országokon átgördülő kerekek, messzire hallatszó sípszó. Néhány pillanatig eltűnik a bizonytalanság a hangjából. „Igazad van. Már nincs állomás.” A Bástya kapuja felé néz. „Akkor építeni kell egyet.” Elindul, mielőtt megkérdezhetnéd, hogyan."
 });
+
+/* v0.4.0: small talk drawn from what the resident is living through (mourning, injury, debt, sanction, a city crisis, the night)
+ * and from what they know of the player (what was done to them, favours owed, the player's work). */
+setup.NPC.LIVED_LINES = setup.NPC.LIVED_LINES || {};
+setup.NPC.LIVED_LINES.hu = {
+    "bereaved": [
+        "„Bocs. Csak félig figyelek.” Szünet. „Ezen a héten temettünk valakit. Még nem tudom, hová tegyem ezt.”",
+        "„Beszélj bármiről. Csak gondoljak másra, mint az üres helyre az asztalnál.”",
+        "A tekintete egy pontra mered a vállad mögött. „Mindenki azt mondja, majd elmúlik. Te nem mondasz semmit. Ez jobb.”"
+    ],
+    "bereavedClosed": [
+        "„Ma nem. Elvesztettünk valakit.” A beszélgetés itt véget ér.",
+        "„Rosszkor jössz. Nagyon rosszkor.” Nem magyarázza, de vörös a szeme."
+    ],
+    "injured": [
+        "Elfintorodik, ahogy áthelyezi a súlyát. „Ne törődj vele. Húzódik, ha mozdulok, mióta megsérültem.”",
+        "„Tudod, mi a legdrágább itt? Nem a sérülés. A napok, amikor miatta nem dolgozhatsz.”",
+        "„Azt mondják, pihenjek. Miből? A pihenésért is fizetni kell.”"
+    ],
+    "injuredClosed": [
+        "„Mindenem fáj, és nincs kedvem beszélgetni.”",
+        "Egy kéz rászorít a kötésre. „Majd máskor.”"
+    ],
+    "indebted": [
+        "„Ismersz valakit, aki úgy ad kölcsön, hogy nem kéri vissza a dupláját? Nem? Én sem.”",
+        "„Számolok. Folyton. A zsetonokat, a napokat, ami maradt. Még most is, miközben veled beszélek.”",
+        "„Ha valaki utánam érdeklődik, nem láttál.” A mosoly nem tart ki. „Csak vicceltem. Félig.”"
+    ],
+    "indebtedClosed": [
+        "„Ha pénzről van szó, nincs. Tartozom vele, az nem ugyanaz.”",
+        "„Elég ember keres már. Nem kell még egy.”"
+    ],
+    "sanctioned": [
+        "„Gondolom, hallottad. Mindenki hallotta.” Vállat von. „Legalább te azért szóba állsz velem.”",
+        "„A büntetés óta ferde szemmel néznek rám. Te is, vagy még nem?”"
+    ],
+    "sanctionedClosed": [
+        "„Menj, beszélj valakivel, akit jó szemmel néznek. Megspórolsz magadnak pár bajt.”"
+    ],
+    "night": [
+        "„Te sem alszol?” Egy pillantás a tetőkre. „Éjjel a Bástya olyan hangokat ad, amiket nappal nem hallani.”",
+        "„Ilyenkor az ember vagy dolgozik, vagy menekül valami elől. Nálad melyik?”",
+        "„Halkabban. Vékonyak a falak, és az őrök unatkoznak.”"
+    ],
+    "nightClosed": [
+        "„Késő van. Ami kell, ráér holnap is.”"
+    ],
+    "crisisClosed": [
+        "„Azzal, ami most történik, nincs kedvem fecsegni.”"
+    ],
+    "crisis_water": [
+        "„Láttad a sort a ciszternánál? Két óra egy vödör aljáért. És még azt mondják, ne pazaroljunk.”",
+        "„Tiszta vízről álmodtam az éjjel. Kartonszáraz torokkal ébredtem.”"
+    ],
+    "crisis_fever": [
+        "„Te nem köhögsz? Akkor jó. Maradj távol a gyengélkedőtől, nincs elég ágy.”",
+        "„A szomszédom három napja lázas. Vizet hagyunk az ajtaja előtt. Senki sem megy be.”"
+    ],
+    "crisis_cold": [
+        "„Napok óta nem láttuk a napot. Elégetünk mindent, ami ég, azt is, amit meg kéne tartani.”",
+        "„Érzed még az ujjaidat? Én már nem nagyon.”"
+    ],
+    "crisis_riot": [
+        "„Kint voltál tegnap este? Törtek-zúztak az adagosztásnál. Senki sem tudja, ki kezdte; azt mindenki tudja, ki fogja megfizetni.”",
+        "„Figyelj, ki hallgat. Most egy rossz mondat, és máris a rossz oldalon állsz.”"
+    ],
+    "crisis_ashstorm": [
+        "„Megint tele a szám hamuval. Hány napja ilyen szürke az ég?”",
+        "„Takard el az arcod, mielőtt kimész. Akiknek nincs maszkjuk, este feketét köhögnek.”"
+    ],
+    "crisis_ironEater": [
+        "„Bezárt a kovácsműhely, tudtad? Azok a dögök megeszik a fémet. Egy szerszám most egy heti bér.”",
+        "„Láttam egy Vasfalót egy zsanéron. Mire botot kerestem, már nem volt zsanér.”"
+    ],
+    "crisis_locusts": [
+        "„A sáskák mindent elvittek. Láttad, mennyibe kerülnek most az adagok?”",
+        "„Éjjel hallani őket. Mintha mindenhol papírt gyűrnének.”"
+    ],
+    "crisis_rondes": [
+        "„A préseket bezárták a Rondák miatt. Micélium nélkül a gyengélkedőn mindenből hiány lesz.”",
+        "„Az unokatestvérem a tárnákban dolgozik. Azt mondja, a Rondák egy éjszaka alatt átrágtak egy egész dúcot.”"
+    ],
+    "crisis_hornets": [
+        "„Ma reggel újabb két csípés a gyengélkedőn. Azt mondják, van egy ház, tele fészkekkel.”",
+        "„Ha mély zümmögést hallasz, futsz. Nem vitatkozol, futsz.”"
+    ],
+    "crisis_vipers": [
+        "„A rovarüzem zárva van. A koromviperák a tenyészetet ették. És mi mit eszünk?”",
+        "„Nézd, hová lépsz. A koromban nem látni a viperát.”"
+    ],
+    "crisis_weavers": [
+        "„A raktárak zárva, tele szürke hálóval. A Szövők mindent beborítottak.”",
+        "„Láttad a hálókat a raktáraknál? Mintha valaki becsomagolta volna a negyedet, hogy kidobja.”"
+    ],
+    "you_kind": [
+        "„Tudod, a minap…” Egy bizonytalan mozdulat. „Még mindig eszembe jut. Itt az emberek nem csinálnak ilyet. Te igen.”",
+        "„Megtartottam, amit adtál. Na jó, nem az egészet. A többit megettem.” Egy mosoly. „De közben rád gondoltam.”"
+    ],
+    "you_affection": [
+        "A tekintet a kelleténél kicsit tovább időzik rajtad. „Azon gondolkodtam, erre jársz-e még. Hát tessék. Erre jársz.”",
+        "„Mindenféléről beszélünk, de én a múltkorira gondolok. Te is, vagy csak én?”"
+    ],
+    "you_friend": [
+        "„Emlékszel a viccedre a minap? Elmeséltem a munkahelyen. Senki sem nevetett. Biztos rosszul mondtam.”",
+        "„Veled legalább bármit mondhatok. Ez pihentető.”"
+    ],
+    "you_humiliated": [
+        "„Van képed csevegni velem azok után, amit mindenki előtt a fejemhez vágtál?” A hang halk marad, és ez még rosszabb.",
+        "„Udvariasságból beszélek veled. Nem azért, mert elfelejtettem.”"
+    ],
+    "you_humiliatedClosed": [
+        "„Azok után, amit a minap hozzám vágtál? Viccelsz.”"
+    ],
+    "you_feared": [
+        "Egy lépés hátra, szinte akaratlanul. „Én… igen. Beszélhetünk. Csak maradj ott, ahol vagy.”",
+        "A szem a kijáratot keresi, mielőtt visszatér hozzád. „Mit akarsz már megint? Nem csináltam neked semmit.”"
+    ],
+    "you_fearedClosed": [
+        "„Hagyj békén. Kérlek.” Láthatóan nehezére esik kimondani, hogy „kérlek”."
+    ],
+    "you_cheated": [
+        "„Beszélgetni akarsz? Rendben. De a kezemet az erszényemen tartom. Megérted, miért.”",
+        "„Azt mondják, rendes ember vagy. Én tudom, mi hiányzott a zsebemből a minap.”"
+    ],
+    "you_cheatedClosed": [
+        "„Nem beszélek azokkal, akik meglopnak. Még köszönni sem.”"
+    ],
+    "owesYou": [
+        "„Nem felejtettem el, hogy tartozom neked. Ha egyszer szükséged lesz valamire, gyere el hozzám.”",
+        "„Amíg nem viszonzom, nem nyugszom. Szólj, ha tehetek valamit.”"
+    ],
+    "youOwe": [
+        "„Apropó…” A hangja könnyed marad, a szeme nem. „Emlékszel, hogy tartozol nekem valamivel? Csak mondom.”",
+        "„Beszélgetünk, beszélgetünk. De még mindig várom, hogy megadd, amit kölcsönadtam.”"
+    ],
+    "job_guard": [
+        "„Egyenruhában másképp beszélnek veled az emberek. Észrevetted?”",
+        "„Mondd csak, a laktanyában tudjátok, ki lopja az adagokat, vagy csak úgy tesztek, mintha nem?”"
+    ],
+    "job_inspector": [
+        "„A Tanács ellenőre cseveg velem. Aggódjak, vagy tényleg csak beszélgetünk?”",
+        "„Felírod, amit mondok? Nem? Kár. Most az egyszer lett volna mit mesélnem.”"
+    ],
+    "job_infirmary": [
+        "„A gyengélkedőn dolgozol? Akkor mondd meg őszintén: ez a köhögés komoly vagy sem?”",
+        "„A húgom azt mondja, kedvesek voltatok vele a gyengélkedőn. Köszönd meg a nevemben annak, aki ellátta.”"
+    ],
+    "job_forge": [
+        "„Forró fém szaga van rajtad. Hallani is, hangosabban beszélsz, mint a többiek. A kovácsműhely megsüketít.”",
+        "„Ha ki kell egyenesíteni egy pengét, átmehetek hozzád? Olcsón, ugye.”"
+    ],
+    "job_market": [
+        "„Te a piacon mindenki előtt tudod, mikor mennek fel az árak. Na, áruld el.”",
+        "„Múlt héten eladtál nekem valamit. Kitartott. Meglepett.”"
+    ],
+    "job_courier": [
+        "„Még mindig az egész Bástyát rohanod végig? Biztos sok mindent hallasz a kapuknál.”",
+        "„Ha valakinek viszel levelet, akit ismerek, elmondod, mi áll benne? Nem, persze.”"
+    ],
+    "job_restaurant": [
+        "„Te főzöd a levest az étkezdében? Akkor neked kell panaszkodnom.”",
+        "„A tegnapi leves jó volt. Nem tudom, te főzted-e, de azért mondom.”"
+    ],
+    "job_insect": [
+        "„Rovarokkal dolgozol? Nem undorodsz tőlük hosszú távon? Én nem bírnám.”",
+        "„Hazahozod magadon az üzem szagát. Sebaj. Itt mindenkinek van valami szaga.”"
+    ],
+    "job_mycelium": [
+        "„A préseknél? Vigyázz a kezedre. Ismertem ott valakit. Két ujja hiányzik.”",
+        "„Igaz, hogy a micélium a bőröd alá megy? Kicsit olyan színed van.”"
+    ],
+    "job_warehouse": [
+        "„A raktárban tudjátok, mi maradt valójában a készletekben. Kitart a télig?”",
+        "„Azt mondják, nálatok eltűnnek ládák. Te persze semmit sem látsz.”"
+    ],
+    "job_none": [
+        "„Még mindig nincs munkád? A helyedben a laktanyában próbálkoznék. Bárkit felvesznek.”",
+        "„Még mindig helyet keresel? Majd lesz. Itt felszabadulnak a helyek. Nem mindig jó okból.”"
+    ],
+    "you_kindClosed": [
+        "„A minapiért. Köszönöm.” Nehezen jön ki a szó, és ennyit kapsz."
+    ],
+    "you_affectionClosed": [
+        "„Ne itt. Ne mindenki előtt.”"
+    ],
+    "you_friendClosed": [
+        "„Ma nincs kedvem nevetni. Még veled sem.”"
+    ],
+    "owesYouClosed": [
+        "„Tudom, tartozom neked. Nem kell emlékeztetned.”"
+    ],
+    "youOweClosed": [
+        "„Beszélgetni jöttél? Előbb add meg, amivel tartozol.”"
+    ]
+};
+
+/* v0.4.0: one follow-up question on what the resident just brought up: [label, answer, answer without a known name]. */
+setup.NPC.LIVED_FOLLOWUPS = setup.NPC.LIVED_FOLLOWUPS || {};
+setup.NPC.LIVED_FOLLOWUPS.hu = {
+    "bereaved": [
+        "Megkérdezni, kit vesztett el",
+        "„{dead}.” Szünet. „Esténként együtt ettünk. Most állva eszem, hogy ne lássam a széket.”",
+        "„Valakit, aki közel állt hozzám. A nevét még nem mondtam ki hangosan. Ma sem fogom.”"
+    ],
+    "injured": [
+        "Megkérdezni, hogyan történt",
+        "„Munka közben. Egy pillanatnyi figyelmetlenség, és kész. A legrosszabb, hogy levonták a napot.”"
+    ],
+    "indebted": [
+        "Megkérdezni, kinek tartozik",
+        "„{creditor}. {amount} zseton. Így kimondva semmiségnek hangzik. Próbáld meg előteremteni.”",
+        "„Kinek? Túl sok embernek. Hagyd.”"
+    ],
+    "sanctioned": [
+        "Megkérdezni, mivel vádolják",
+        "„Hivatalosan? Kötelességszegés. Valójában nemet mondtam valakinek, aki megszokta, hogy igent mondanak neki.”"
+    ],
+    "crisis": [
+        "Megkérdezni, mit beszélnek még",
+        "„Azt mondják, sokáig tart. Azt mondják, a Tanács tudta. Sok mindent mondanak. Én tartalékolok.”"
+    ],
+    "night": [
+        "Megkérdezni, mi nem hagyja aludni",
+        "„A számok. Mindig a számok. Meg egy zaj a falban, amit rajtam kívül senki sem hall.”"
+    ],
+    "apology": [
+        "Bocsánatot kérni",
+        "„Bocsánatkérés.” Hosszú pillantás. „Elfogadom. Ettől még nem bocsátok meg. De elfogadom.”"
+    ],
+    "thanks": [
+        "Elmondani, hogy neked is jólesett",
+        "„Akkor ketten vagyunk.” Egy mosoly, gyors, de őszinte."
+    ],
+    "release": [
+        "Elmondani, hogy nem tartozik semmivel",
+        "„Semmivel?” Meglepett csend. „Itt még senki sem mondott nekem ilyet. Épp ezért nem fogom elfelejteni.”"
+    ],
+    "promise": [
+        "Megígérni, hogy hamarosan megadod",
+        "„Hamarosan.” Lassan ismétli a szót. „Megjegyeztem. Én is tudom számolni a napokat.”"
+    ]
+};
+setup.translations.hu["conversation.category.followUp"] = "Visszakérdezni";
+
+/* v0.4.0: verbal habits, see 40b-npc-speech-tics.js. */
+setup.NPC.SPEECH_TICS = setup.NPC.SPEECH_TICS || {};
+setup.NPC.SPEECH_TICS.hu = {
+    "swearer": [
+        "A francba. ",
+        "Basszus. ",
+        "Hamu és rothadás. "
+    ],
+    "elder": [
+        "Figyelj rám. ",
+        "Mondok neked valamit. "
+    ],
+    "child": [
+        " Egy láb a port kaparja.",
+        " A kezek mélyen a zsebekben maradnak."
+    ],
+    "cynic": [
+        " Bár a temetőben senki sem panaszkodik.",
+        " Á. Mind megdöglünk. Csak nem ma.",
+        " Na mindegy. Lehetne rosszabb is. Ülhetnénk a Tanácsban."
+    ],
+    "seeker": [
+        " Érted?",
+        " Na, érted, mire gondolok."
+    ],
+    "suspicious": [
+        " Miért kérdezed?",
+        " Pontosan ki akarja tudni?"
+    ],
+    "counter": [
+        "Az ujjak számolnak valamit a legközelebbi peremen. ",
+        "Előbb egy pillantás a noteszbe. "
+    ],
+    "nervous": [
+        " Egy kis ideges nevetés követi.",
+        " A tekintet az ajtóra rebben, aztán vissza."
+    ],
+    "sigher": [
+        "Előbb egy sóhaj. ",
+        "Hosszú fújtatás az orron át. "
+    ]
+};

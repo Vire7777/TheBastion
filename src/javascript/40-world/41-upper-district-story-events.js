@@ -325,23 +325,26 @@ US.openEmptyRoom = function (instance) {
     const landlord = US.person(instance.actorIds && instance.actorIds[0]);
     setup.ContextEvents.openScene(setup.t("upper.story.room.title"), content => {
         setup.ContextEvents.paragraph(content, setup.t("upper.story.room.lead", { landlord: US.name(landlord), rent: US.EMPTY_ROOM_RENT }));
+        setup.ContextEvents.answers(content, instance);
         const actions = US.actions(content);
+        const asked = id => setup.ContextEvents.asked(instance, id);
+        const answer = (id, key) => setup.ContextEvents.ask(instance, id, `upper.story.room.answer.${key}`, setup.ContextEvents.withGenders(instance, { landlord: US.name(landlord) }));
         setup.ContextEvents.addButton(actions, setup.t("upper.story.room.choice.rent", { rent: US.EMPTY_ROOM_RENT }), () => US.rentEmptyRoom(instance, landlord, "unknown"));
-        setup.ContextEvents.addButton(actions, setup.t("upper.story.room.choice.inspect"), () => {
+        if (!asked("inspect")) setup.ContextEvents.addButton(actions, setup.t("upper.story.room.choice.inspect"), () => {
             const result = US.resolve(landlord, "upperEmptyRoomInspect", 8, ["observation", "appraisal", "reasoning"], "social", US.LOC.upper);
             if (result.success) return US.openEmptyRoomLetters(instance, landlord);
-            US.finish(instance, "upper.story.room", "inspectionNothing", "neutral", {});
-        });
-        setup.ContextEvents.addButton(actions, setup.t("upper.story.room.choice.ask"), () => {
+            answer("inspect", "inspectionNothing");
+        }, { className: "is-discussion" });
+        if (!asked("ask")) setup.ContextEvents.addButton(actions, setup.t("upper.story.room.choice.ask"), () => {
             const result = US.resolve(landlord, "upperEmptyRoomAsk", 9, ["empathy", "persuasion", "streetwise"], "social", US.LOC.upper);
             if (result.success) return US.openEmptyRoomLetters(instance, landlord);
-            US.rel(landlord, { familiarity: 2, trust: -1 }); US.finish(instance, "upper.story.room", "landlordEvasive", "neutral", { landlord: US.name(landlord) });
-        });
-        setup.ContextEvents.addButton(actions, setup.t("upper.story.room.choice.search"), () => {
+            US.rel(landlord, { familiarity: 2, trust: -1 }); answer("ask", "landlordEvasive");
+        }, { className: "is-discussion" });
+        if (!asked("search")) setup.ContextEvents.addButton(actions, setup.t("upper.story.room.choice.search"), () => {
             const result = US.resolve(landlord, "upperEmptyRoomSearch", 10, ["streetwise", "reasoning", "empathy"], "social", US.LOC.upper);
             if (result.success) return US.openEmptyRoomLetters(instance, landlord);
-            US.finish(instance, "upper.story.room", "formerNotFound", "neutral", {});
-        });
+            answer("search", "formerNotFound");
+        }, { className: "is-discussion" });
         setup.ContextEvents.addButton(actions, setup.t("upper.story.room.choice.refuse"), () => { US.flag("upperEmptyRoom", "refused"); US.finish(instance, "upper.story.room", "refused", "neutral", {}); });
     }, "upper-empty-room-modal");
 };
@@ -515,6 +518,7 @@ US.openNotableSon = function (instance) {
     US.prepareNotableFamily(parent, son);
     setup.ContextEvents.openScene(setup.t("upper.story.notable.title"), content => {
         setup.ContextEvents.paragraph(content, setup.t("upper.story.notable.lead", { parent: US.name(parent), son: US.name(son), victim: US.name(victim) }));
+        setup.ContextEvents.answers(content, instance);
         const actions = US.actions(content);
         setup.ContextEvents.addButton(actions, setup.t("upper.story.notable.choice.family"), () => {
             US.rep(US.LOC.upper, 4, "upperNotableProtectedBlind"); US.rep(US.LOC.lower, -5, "upperNotableProtectedBlind"); US.rel(parent, { affinity: 7, trust: 8, respect: 4 }); US.rel(victim, { affinity: -10, trust: -12 }); US.favor(parent, "upperNotableProtectedBlind");
@@ -525,11 +529,11 @@ US.openNotableSon = function (instance) {
             US.publish("notableCharged", "upper.rumour.notable.charged", "upper.gazette.notable.charged", ["class", "violence", "justice"], 8, { son: US.name(son) }, { valence: -1 });
             US.notableOutcome(instance, parent, son, victim, "victim", "neutral");
         });
-        setup.ContextEvents.addButton(actions, setup.t("upper.story.notable.choice.investigate"), () => {
+        if (!setup.ContextEvents.asked(instance, "investigate")) setup.ContextEvents.addButton(actions, setup.t("upper.story.notable.choice.investigate"), () => {
             const result = US.resolve(victim, "upperNotableInvestigate", 8, ["observation", "empathy", "reasoning"], "social", US.LOC.upper);
             if (result.success) return US.openNotableInformed(instance, parent, son, victim);
-            US.notableOutcome(instance, parent, son, victim, "investigationUnclear", "neutral");
-        });
+            setup.ContextEvents.ask(instance, "investigate", "upper.story.notable.answer.investigationUnclear", setup.ContextEvents.withGenders(instance, { parent: US.name(parent), son: US.name(son), victim: US.name(victim) }));
+        }, { className: "is-discussion" });
         setup.ContextEvents.addButton(actions, setup.t("upper.story.notable.choice.compensate"), () => US.openNotableInformed(instance, parent, son, victim));
         setup.ContextEvents.addButton(actions, setup.t("upper.story.notable.choice.bribe"), () => US.openNotableInformed(instance, parent, son, victim));
         setup.ContextEvents.addButton(actions, setup.t("upper.story.notable.choice.neutral"), () => US.notableOutcome(instance, parent, son, victim, "neutral", "neutral"));

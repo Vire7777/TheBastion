@@ -23,6 +23,10 @@ export function registerUnderworldSuccession081Tests(h){
         for(const entry of Object.values(S.state().gang)){entry.loyalty=90;entry.resentment=0;}
         career.jobsCompleted=20;career.totalTribute=110;career.crimes=7;career.mission=null;
         const state=L.ensure();
+        // v0.4.0: worlds drawn from the portrait bank may leave the pit without a
+        // crew manager; these tests need a real incumbent, so give it to a free member.
+        if(!state.posts.pit){const free=L.chooseUnassigned('pit')?.id||state.posts.collections;
+            if(free){if(state.posts.collections===free)state.posts.collections=null;state.posts.pit=free;state.memberGrades[free]=3;}}
         return {state,career,crew:S.staff(),boss:U.boss()};
     }
     function audience(day=20){

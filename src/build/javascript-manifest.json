@@ -1757,6 +1757,41 @@
       ]
     },
     {
+      "id": "world.event-effects",
+      "path": "40-world/35b-event-effects.js",
+      "after": [
+        "world.context-events-system"
+      ]
+    },
+    {
+      "id": "world.event-effects-copy",
+      "path": "40-world/35c-event-effects-copy.js",
+      "after": [
+        "world.event-effects"
+      ]
+    },
+    {
+      "id": "world.event-effects-copy-fr",
+      "path": "40-world/35c-event-effects-copy-fr.js",
+      "after": [
+        "world.event-effects-copy"
+      ]
+    },
+    {
+      "id": "world.event-effects-copy-es",
+      "path": "40-world/35c-event-effects-copy-es.js",
+      "after": [
+        "world.event-effects-copy"
+      ]
+    },
+    {
+      "id": "world.event-effects-copy-hu",
+      "path": "40-world/35c-event-effects-copy-hu.js",
+      "after": [
+        "world.event-effects-copy"
+      ]
+    },
+    {
       "id": "world.bastion-hope-system",
       "path": "40-world/28-bastion-hope-system.js",
       "after": [
@@ -2629,6 +2664,13 @@
       "after": [
         "core.core-utils",
         "npc.dialogue-hu"
+      ]
+    },
+    {
+      "id": "npc.speech-tics",
+      "path": "50-npc/40b-npc-speech-tics.js",
+      "after": [
+        "npc.conversation-system"
       ]
     },
     {

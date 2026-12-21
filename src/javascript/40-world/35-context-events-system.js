@@ -440,6 +440,7 @@ setup.ContextEvents.openPending = function () {
     state.pendingEvent = null;
     state.activeEvent = instance;
     setup.ContextEvents.markOpened();
+    if (setup.EventEffects) setup.EventEffects.capture(instance);
     definition.open(instance);
     return true;
 };
@@ -533,6 +534,8 @@ setup.ContextEvents.showResult = function (instance, options) {
     if (setup.ContextEvents.ensure().history.some(item =>
         item.instanceId && item.instanceId === (instance && instance.instanceId))) return false;
     const definition = setup.ContextEvents.definition(instance && instance.eventId);
+    /* v0.4.0: what the whole event changed, measured before the ledger closes it. */
+    const effects = setup.EventEffects ? setup.EventEffects.forResult(instance, settings.effects) : [];
     const finished = setup.ContextEvents.finish(instance, settings.outcome, settings.details, { deferLedger: true });
     setup.EventLedger.contextResult(instance, settings, definition, finished, true);
     setup.ContextEvents.openScene(settings.title || setup.t("context.event.result.title"), content => {
@@ -540,6 +543,7 @@ setup.ContextEvents.showResult = function (instance, options) {
         result.className = `context-event-result is-${settings.tone || "neutral"}`;
         setup.ContextEvents.feedback(result, settings.feedback || "", settings.feedbackTone || settings.tone);
         setup.ContextEvents.paragraph(result, settings.text || "", "context-event-result-text");
+        if (setup.EventEffects) setup.EventEffects.render(result, effects);
         content.appendChild(result);
         const actions = document.createElement("div");
         actions.className = "central-action-list context-event-actions";
@@ -549,6 +553,72 @@ setup.ContextEvents.showResult = function (instance, options) {
         }, { className: "is-highlighted" });
         content.appendChild(actions);
     }, "context-event-result-modal");
+};
+
+/* v0.4.0: a question is not an ending. ask() records the answer on the event
+ * (so it survives a reload), then reopens the same scene: the open function
+ * prints answers() under its lead and hides the question with asked(). The
+ * player still has to decide. */
+/* v0.4.0: let [[role|il|elle]] agree with the people the event is about.
+ * Every value that is the name of one of the event's actors gives that
+ * placeholder the actor's sex, so "{name}, [[name|appuyé|appuyée]]" works. */
+setup.ContextEvents.withGenders = function (instance, values) {
+    const out = Object.assign({}, values || {});
+    const genders = Object.assign({}, out.genders || {});
+    const ids = (instance && Array.isArray(instance.actorIds) ? instance.actorIds : []).concat(instance && instance.personId ? [instance.personId] : []);
+    const people = ids.map(id => setup.NPC && setup.NPC.personById ? setup.NPC.personById(id) : null).filter(Boolean);
+    const label = person => setup.World && typeof setup.World.encounterName === "function"
+        ? setup.World.encounterName(person) : (setup.NPC && setup.NPC.displayName ? setup.NPC.displayName(person) : "");
+    Object.entries(out).forEach(([role, value]) => {
+        if (role === "genders" || typeof value !== "string" || Object.prototype.hasOwnProperty.call(genders, role)) return;
+        const person = people.find(p => label(p) === value);
+        if (person && (person.sex === "female" || person.sex === "male")) genders[role] = person.sex;
+    });
+    out.genders = genders;
+    return out;
+};
+
+setup.ContextEvents.asked = function (instance, choice) {
+    return Boolean(instance && Array.isArray(instance.asked) && instance.asked.some(entry => entry && entry.choice === choice));
+};
+setup.ContextEvents.answerOf = function (instance, choice) {
+    return instance && Array.isArray(instance.asked) ? instance.asked.find(entry => entry && entry.choice === choice) || null : null;
+};
+setup.ContextEvents.ask = function (instance, choice, key, values, extra) {
+    if (!instance) return false;
+    instance.asked = Array.isArray(instance.asked) ? instance.asked : [];
+    if (!setup.ContextEvents.asked(instance, choice)) {
+        instance.asked.push(Object.assign({ choice, key, values: values || {} }, extra || {}));
+    }
+    const definition = setup.ContextEvents.definition(instance.eventId);
+    if (definition && typeof definition.open === "function") definition.open(instance);
+    return true;
+};
+/* v0.4.0: after a question the scene shows only the latest answer. What was
+ * said before (the lead and earlier answers) is folded behind a "read the
+ * beginning again" link, so the screen stays short on a laptop. */
+setup.ContextEvents.answers = function (container, instance) {
+    const entries = (instance && Array.isArray(instance.asked) ? instance.asked : []).filter(entry => entry && entry.key);
+    if (!entries.length || !container) return;
+    const text = entry => setup.t(entry.key, setup.ContextEvents.withGenders(instance, entry.values));
+    const earlier = document.createElement("div");
+    earlier.className = "context-event-earlier";
+    earlier.hidden = true;
+    while (container.firstChild) earlier.appendChild(container.firstChild);
+    entries.slice(0, -1).forEach(entry => setup.ContextEvents.paragraph(earlier, text(entry), "context-event-text context-event-answer"));
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "context-event-reread";
+    toggle.textContent = setup.t("context.event.reread");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.addEventListener("click", () => {
+        earlier.hidden = !earlier.hidden;
+        toggle.setAttribute("aria-expanded", earlier.hidden ? "false" : "true");
+        toggle.textContent = setup.t(earlier.hidden ? "context.event.reread" : "context.event.rereadHide");
+    });
+    container.appendChild(toggle);
+    container.appendChild(earlier);
+    setup.ContextEvents.paragraph(container, text(entries[entries.length - 1]), "context-event-text context-event-answer is-latest");
 };
 
 setup.ContextEvents.resumeInterrupted = function () {

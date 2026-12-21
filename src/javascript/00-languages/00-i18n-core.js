@@ -139,12 +139,59 @@ setup.inflectTranslationGender = function (template, replacements) {
         ? replacements.genders : {};
     return String(template).replace(/\[\[([a-zA-Z][a-zA-Z0-9_]*)\|([^|\]]*)\|([^|\]]*)(?:\|([^|\]]*))?\]\]/g,
         (full, role, masculine, feminine, neutral) => {
-            const gender = role === "player" ? (actor && actor.creationComplete === true ? actor.sex : null) : genders[role];
-            if (role !== "player" && !Object.prototype.hasOwnProperty.call(genders, role)) return full;
+            let gender = role === "player" ? (actor && actor.creationComplete === true ? actor.sex : null) : genders[role];
+            if (role !== "player" && !Object.prototype.hasOwnProperty.call(genders, role)) {
+                // v0.4.0: a role given only as a resident's name ({name}, {owner}...) agrees with that resident.
+                const value = replacements ? replacements[role] : undefined;
+                if (typeof value !== "string" || !value.trim()) return full;
+                gender = setup.residentSexByName(value);
+            }
             if (gender === "female") return feminine;
             if (gender === "male") return masculine;
             return neutral !== undefined ? neutral : masculine;
         });
+};
+
+/* v0.4.0: resident shown under this name (first or full name), or null. */
+setup.residentByName = function (value) {
+    const wanted = String(value).replace(/<[^>]*>/g, "").replace(/&#(\d+);/g, (m, code) => String.fromCodePoint(Number(code))).trim();
+    if (!wanted) return null;
+    const pop = typeof setup.NPCState !== "undefined" && typeof setup.NPCState.population === "function"
+        ? (setup.NPCState.population() || []) : [];
+    return pop.find(p => p && (p.firstName === wanted || p.name === wanted
+        || (p.firstName && p.lastName && p.firstName + " " + p.lastName === wanted))) || null;
+};
+
+/* v0.4.0: "hard", "soft" or null. Harsh residents: aggressive, cold, domineering.
+ * Gentle ones: empathetic and calm. Most people are neither. */
+setup.residentTone = function (person) {
+    if (!person) return null;
+    const p = person.personality || {};
+    const n = (v, d = 50) => Number.isFinite(Number(v)) ? Number(v) : d;
+    const traits = new Set(Array.isArray(person.traits) ? person.traits : []);
+    const aggression = n(p.aggression), empathy = n(p.empathy);
+    if (aggression >= 72 || empathy <= 20 || ["hotTempered", "domineering", "sadistic", "abusive"].some(t => traits.has(t))) return "hard";
+    if ((empathy >= 66 && aggression <= 40) || ["kind", "empathetic", "generous"].some(t => traits.has(t))) return "soft";
+    return null;
+};
+
+setup.textToneFor = function (replacements) {
+    if (!replacements) return null;
+    if (replacements.tone === "hard" || replacements.tone === "soft") return replacements.tone;
+    for (const role of ["name", "npc", "actor", "person"]) {
+        const value = replacements[role];
+        if (typeof value === "string" && value.trim()) {
+            const person = setup.residentByName(value);
+            if (person) return setup.residentTone(person);
+        }
+    }
+    return null;
+};
+
+/* v0.4.0: sex of the resident shown under this name (first or full name), or null. */
+setup.residentSexByName = function (value) {
+    const found = setup.residentByName(value);
+    return found && (found.sex === "female" || found.sex === "male") ? found.sex : null;
 };
 
 /* N8: A passage contains two kinds of translated strings: the <<i18n>>
@@ -251,6 +298,18 @@ setup.getTranslation = function (key, variables, fallback, wikiSafe = false) {
         replacements.bastionName = bastionName;
     }
 
+    /* v0.4.0: daily variants. "key~2", "key~3"... are other wordings of the
+     * same outcome. One is chosen per in-game day, in turn, so a job does not
+     * end on the same paragraph every evening. */
+    /* v0.4.0: tone. "key@hard" / "key@soft" are the same scene told by a
+     * harsh or a gentle resident; the resident is the one named in the text. */
+    if (!wikiSafe && (currentDictionary[key + "@hard"] !== undefined || currentDictionary[key + "@soft"] !== undefined)) {
+        const tone = setup.textToneFor(replacements);
+        if (tone && typeof currentDictionary[key + "@" + tone] === "string") text = currentDictionary[key + "@" + tone];
+    }
+    if (!wikiSafe && currentDictionary[key + "~2"] !== undefined) {
+        text = setup.pickTextVariant(key, text, currentDictionary, replacements);
+    }
     /* Gender markers belong to the trusted language template, never to a
      * player- or NPC-supplied interpolation. */
     text = setup.inflectTranslationGender(text, replacements);
@@ -340,6 +399,41 @@ setup.getTranslation = function (key, variables, fallback, wikiSafe = false) {
     }
     if (!wikiSafe) setup.captureLiveTranslation(language, key, replacements, agreedText);
     return agreedText;
+};
+
+setup.textVariantHash = function (key) {
+    let hash = 0;
+    for (const ch of String(key)) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
+    return hash;
+};
+/* A colleague present at the player's workplace, named in some variants. */
+setup.workColleague = function (key) {
+    try {
+        if (!setup.NPCState || !setup.WorldState || typeof setup.WorldState.locationId !== "function") return null;
+        const here = Number(setup.WorldState.locationId());
+        const people = setup.NPCState.population().filter(p => p && p.alive !== false && Number(p.age) >= 16
+            && p.state && Number(p.state.currentLocation) === here && p.state.activity === "working")
+            .sort((a, b) => String(a.id).localeCompare(String(b.id)));
+        if (!people.length) return null;
+        const day = Number(setup.WorldState.get("day", 1)) || 1;
+        const p = people[(day * 7 + setup.textVariantHash(key)) % people.length];
+        return { name: p.firstName || p.name || "", sex: p.sex };
+    } catch (error) { return null; }
+};
+setup.pickTextVariant = function (key, text, dictionary, replacements) {
+    const variants = [text];
+    for (let i = 2; i < 10 && dictionary[key + "~" + i] !== undefined; i++) variants.push(dictionary[key + "~" + i]);
+    if (variants.some(v => String(v).includes("{colleague}")) && !replacements.colleague) {
+        const colleague = setup.workColleague(key);
+        if (colleague && colleague.name) {
+            replacements.colleague = colleague.name;
+            replacements.genders = Object.assign({}, replacements.genders || {}, { colleague: colleague.sex });
+        }
+    }
+    const pool = variants.filter(v => replacements.colleague || !String(v).includes("{colleague}"));
+    if (!pool.length) return text;
+    const day = typeof State !== "undefined" ? Number(setup.WorldState.get("day", 1)) || 1 : 1;
+    return pool[(day + setup.textVariantHash(key)) % pool.length];
 };
 
 setup.t = setup.getTranslation;

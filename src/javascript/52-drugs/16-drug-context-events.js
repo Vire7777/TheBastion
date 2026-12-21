@@ -121,18 +121,26 @@ setup.DrugEvents.finish = function (instance, suffix, options) {
     const settings = options || {};
     setup.ContextEvents.showResult(instance, {
         title: setup.t(`drugs.event.${instance.eventId}.result.title`),
-        text: setup.t(`drugs.event.${instance.eventId}.result.${suffix}`, { name: setup.DrugEvents.actorName(instance), ...(settings.values || {}) }),
+        text: setup.t(`drugs.event.${instance.eventId}.result.${suffix}`, setup.ContextEvents.withGenders(instance, { name: setup.DrugEvents.actorName(instance), ...(settings.values || {}) })),
         outcome: settings.outcome || suffix,
         tone: settings.tone || "neutral",
         details: settings.details || {}
     });
 };
 
+/* v0.4.0: asking or watching is a question. The answer stays in the scene
+ * (the network is still discovered) and the player then decides. */
+setup.DrugEvents.ask = function (instance, choice, values, onAsk) {
+    if (typeof onAsk === "function") onAsk();
+    return setup.ContextEvents.ask(instance, choice, `drugs.event.${instance.eventId}.answer.${choice}`,
+        Object.assign({ name: setup.DrugEvents.actorName(instance) }, values || {}));
+};
 setup.DrugEvents.openSimple = function (instance, render) {
     setup.ContextEvents.openScene(setup.t(`drugs.event.${instance.eventId}.title`), content => {
-        setup.ContextEvents.paragraph(content, setup.t(`drugs.event.${instance.eventId}.scene`, {
+        setup.ContextEvents.paragraph(content, setup.t(`drugs.event.${instance.eventId}.scene`, setup.ContextEvents.withGenders(instance, {
             name: setup.DrugEvents.actorName(instance)
-        }), "context-event-lead");
+        })), "context-event-lead");
+        setup.ContextEvents.answers(content, instance);
         render(content);
     }, `drug-context-event ${instance.eventId}`);
 };
@@ -213,10 +221,8 @@ setup.ContextEvents.register({
                 setup.DrugEvents.discover("lowerBar", person, "event:barHandoff");
                 setup.DrugEvents.finish(instance, "approach", { tone: "good", values: { name: setup.DrugEvents.actorName(instance) } });
             }, { className: "is-highlighted" });
-            setup.ContextEvents.addButton(actions, setup.t("drugs.event.bar.watch"), () => {
-                setup.Clandestine.discoverNetwork("lowerBar", "event:barObserved", null);
-                setup.DrugEvents.finish(instance, "watch", { tone: "neutral" });
-            });
+            if (!setup.ContextEvents.asked(instance, "watch")) setup.ContextEvents.addButton(actions, setup.t("drugs.event.bar.watch"), () =>
+                setup.DrugEvents.ask(instance, "watch", {}, () => setup.Clandestine.discoverNetwork("lowerBar", "event:barObserved", null)), { className: "is-discussion" });
             setup.ContextEvents.addButton(actions, setup.t("drugs.event.common.leave"), () => setup.DrugEvents.finish(instance, "leave"));
         });
     }
@@ -239,11 +245,8 @@ setup.ContextEvents.register({
     open(instance) {
         setup.DrugEvents.openSimple(instance, content => {
             const actions = setup.DrugEvents.actionList(content);
-            setup.ContextEvents.addButton(actions, setup.t("drugs.event.press.ask"), () => {
-                const person = setup.DrugEvents.actor(instance);
-                setup.DrugEvents.discover("pressDiversion", person, "event:pressDiversion");
-                setup.DrugEvents.finish(instance, "ask", { tone: "good", values: { name: setup.DrugEvents.actorName(instance) } });
-            }, { className: "is-highlighted" });
+            if (!setup.ContextEvents.asked(instance, "ask")) setup.ContextEvents.addButton(actions, setup.t("drugs.event.press.ask"), () =>
+                setup.DrugEvents.ask(instance, "ask", {}, () => setup.DrugEvents.discover("pressDiversion", setup.DrugEvents.actor(instance), "event:pressDiversion")), { className: "is-discussion" });
             setup.ContextEvents.addButton(actions, setup.t("drugs.event.press.warn"), () => {
                 const person = setup.DrugEvents.actor(instance);
                 if (person && setup.SocialActions) setup.SocialActions.changeRelation(person, { familiarity: 4, trust: 4, affinity: 1 });
@@ -272,11 +275,8 @@ setup.ContextEvents.register({
     open(instance) {
         setup.DrugEvents.openSimple(instance, content => {
             const actions = setup.DrugEvents.actionList(content);
-            setup.ContextEvents.addButton(actions, setup.t("drugs.event.infirmary.ask"), () => {
-                const person = setup.DrugEvents.actor(instance);
-                setup.DrugEvents.discover("infirmaryLeak", person, "event:infirmaryLeak");
-                setup.DrugEvents.finish(instance, "ask", { tone: "good", values: { name: setup.DrugEvents.actorName(instance) } });
-            }, { className: "is-highlighted" });
+            if (!setup.ContextEvents.asked(instance, "ask")) setup.ContextEvents.addButton(actions, setup.t("drugs.event.infirmary.ask"), () =>
+                setup.DrugEvents.ask(instance, "ask", {}, () => setup.DrugEvents.discover("infirmaryLeak", setup.DrugEvents.actor(instance), "event:infirmaryLeak")), { className: "is-discussion" });
             setup.ContextEvents.addButton(actions, setup.t("drugs.event.infirmary.report"), () => {
                 const person = setup.DrugEvents.actor(instance);
                 const network = setup.Clandestine.network("infirmaryLeak");
@@ -348,11 +348,8 @@ setup.ContextEvents.register({
                     details: { quality, networkId: "ritualCircle" }
                 });
             }, { className: "is-highlighted" });
-            setup.ContextEvents.addButton(actions, setup.t("drugs.event.ritual.ask"), () => {
-                const person = setup.DrugEvents.actor(instance);
-                setup.DrugEvents.discover("ritualCircle", person, "event:ritualQuestions");
-                setup.DrugEvents.finish(instance, "ask", { tone: "good", values: { name: setup.DrugEvents.actorName(instance) } });
-            });
+            if (!setup.ContextEvents.asked(instance, "ask")) setup.ContextEvents.addButton(actions, setup.t("drugs.event.ritual.ask"), () =>
+                setup.DrugEvents.ask(instance, "ask", {}, () => setup.DrugEvents.discover("ritualCircle", setup.DrugEvents.actor(instance), "event:ritualQuestions")), { className: "is-discussion" });
             setup.ContextEvents.addButton(actions, setup.t("drugs.event.common.refuse"), () => setup.DrugEvents.finish(instance, "refuse"));
         });
     }
@@ -392,15 +389,12 @@ setup.ContextEvents.register({
                     });
                 });
             } else {
-                setup.ContextEvents.addButton(actions, setup.t("drugs.event.withdrawal.askSource"), () => {
+                if (!setup.ContextEvents.asked(instance, "source")) setup.ContextEvents.addButton(actions, setup.t("drugs.event.withdrawal.askSource"), () => {
                     const supplier = setup.DrugEvents.supplierFor("streetDealers", setup.WorldState.locationId());
                     if (supplier) setup.DrugEvents.discover("streetDealers", supplier, "event:withdrawalSource");
                     else setup.Clandestine.discoverNetwork("streetDealers", "event:withdrawalSource", null);
-                    setup.DrugEvents.finish(instance, "source", {
-                        tone: "good",
-                        values: { contact: supplier ? setup.NPC.displayName(supplier) : setup.t("drugs.event.withdrawal.contactUnknown") }
-                    });
-                }, { className: "is-highlighted" });
+                    setup.DrugEvents.ask(instance, "source", { contact: supplier ? setup.NPC.displayName(supplier) : setup.t("drugs.event.withdrawal.contactUnknown") });
+                }, { className: "is-discussion" });
             }
             setup.ContextEvents.addButton(actions, setup.t("drugs.event.common.leave"), () => setup.DrugEvents.finish(instance, "leave"));
         });

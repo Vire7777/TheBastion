@@ -30,7 +30,7 @@ Object.assign(setup.translations.fr, {
     "council.civic.aid.food": "Donner une ration (30 min)",
     "council.civic.aid.water": "Donner une gourde d’eau (30 min)",
     "council.civic.aid.tokens": "Donner deux jetons (30 min)",
-    "council.civic.aid.result": "Vous remettez {gift} à {name}. La personne hésite à le prendre devant toute la file. « C'est pour moi ? » demande-t-elle encore une fois. Puis elle le range et s'écarte du guichet pour laisser avancer les autres.",
+    "council.civic.aid.result": "Vous remettez {gift} à {name}. [[name|Il|Elle]] hésite à le prendre devant toute la file. « C'est pour moi ? » demande-t-[[name|il|elle]] encore une fois. Puis [[name|il|elle]] le range et s'écarte du guichet pour laisser avancer les autres.",
     "council.civic.gift.food": "une ration",
     "council.civic.gift.water": "une gourde d’eau",
     "council.civic.gift.tokens": "deux jetons",
@@ -54,7 +54,7 @@ Object.assign(setup.translations.fr, {
     "council.civic.letter.refused.unavailable": "{name} ne siège plus au Conseil. Votre lettre reste sans destinataire.",
     "council.civic.letter.refused.service": "{name} vous répond par écrit : « Vous me demandez de vous guider. Je veux bien croire que vous êtes sincère, mais avec quoi pourrais-je appuyer votre demande ? J'ai besoin de gestes concrets, pas seulement de bonnes intentions. » La réponse est un refus, pour le moment.",
     "council.civic.letter.refused.confidence": "{name} ne conteste pas vos démarches. La lettre hésite pourtant au moment de conclure : « Ce que vous avez fait compte. Mais donner un avis n'est pas engager mon nom à côté du vôtre. Je n'en suis pas là. » Le conseiller refuse de vous guider pour le moment.",
-    "council.civic.listen.result.reserved": "{name} observe longtemps le bord du guichet. « Je sais pas par où commencer. » Après un silence : « Enfin, si. Mais ça ne changera peut-être rien. » Vous restez. La personne finit par raconter ce qui l’a amenée ici.",
+    "council.civic.listen.result.reserved": "{name} observe longtemps le bord du guichet. « Je sais pas par où commencer. » Après un silence : « Enfin, si. Mais ça ne changera peut-être rien. » Vous restez. [[name|Il|Elle]] finit par raconter ce qui l’a [[name|amené|amenée]] ici.",
     "council.civic.listen.result.talkative": "{name} parle si vite que vous perdez le fil au bout de quelques phrases. « Attendez, je reprends. Vous devez croire que je raconte n’importe quoi. » Puis un rire bref : « Non, en fait, c’est eux qui vont me faire perdre la tête. » Vous laissez la personne retrouver son histoire.",
     "council.civic.listen.result.ordinary": "{name} explique son problème sans hausser la voix. À un moment, la personne s’interrompt pour demander l’heure. Vous la lui donnez ; elle fait un calcul de tête, soupire et termine ce qu’elle avait à dire. Vous n’avez pas de solution immédiate.",
 });

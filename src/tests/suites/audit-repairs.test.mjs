@@ -12,7 +12,7 @@ export function registerAuditRepairs059Tests(h) {
     reset('hum');
     for(const lang of ['fr','en','es','hu']){
       const dict=setup.translations[lang];
-      const lines=['lead','result.observe_failure','result.listened','result.ignored']
+      const lines=['lead','answer.observe_failure','result.listened','result.ignored']
         .map(k=>dict[`story.humStops.${k}`]);
       assert(lines.every(s=>typeof s==='string'&&s.length>60));
       assert(!/quelques secondes|for a few seconds|durante unos segundos|néhány másodpercre/i.test(lines.join(' ')));

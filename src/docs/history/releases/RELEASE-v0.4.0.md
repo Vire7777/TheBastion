@@ -60,3 +60,18 @@ Les compagnons partis reviennent quelques jours plus tard. 24 nouveaux actes ent
 - La taille du texte propose maintenant « Petite » (90 %) et « Très petite » (80 %), en plus de Normale, Grande et Très grande.
 - Nouvelle option « Mise en page compacte », désactivée par défaut : moins d'espace entre les paragraphes, les blocs et les choix, pour qu'une longue scène tienne mieux sur un écran de portable. La mise en page habituelle ne change pas.
 - Corrigé : le réglage de taille du texte restait en anglais dans la fenêtre des options.
+
+## Voix des habitants et comptes rendus de travail
+- La voix dominante d'un habitant (chaleureuse, sèche, réservée, directe, anxieuse) choisit désormais environ la moitié de ses répliques ordinaires, contre moins d'un tiers avant (`setup.NPC.VOICE_SHARPNESS`).
+- Chaque habitant peut avoir un tic de langage tiré de son caractère et de son âge : jurons, aîné qui fait la leçon, enfant qui tripote ses poches, cynique à l'humour noir, méfiant qui demande « pourquoi tu demandes ? », soupirs, rire nerveux. Il apparaît dans environ un tiers de ses répliques (`50-npc/40b-npc-speech-tics.js`, textes `setup.NPC.SPEECH_TICS`).
+- Les répliques sur ce que vit l'habitant suivent aussi sa voix (`setup.NPC.LIVED_VOICE_TAGS`).
+- Variantes de textes : une clé `cle~2`, `cle~3` donne d'autres formulations du même résultat ; le jeu en change chaque jour. Une variante peut nommer un collègue présent (`{colleague}`, accord `[[colleague|…|…]]`), et elle est écartée s'il n'y a personne.
+- 65 nouvelles formulations de fin de service, en 4 langues : forge, réparation, presses, découpe, insectes, cantine, entrepôts, infirmerie, caserne, et les emplois de la cantine, des entrepôts, de l'infirmerie, des bas et hauts quartiers.
+
+## Émotions, humour noir et accords
+- Les marqueurs d'accord `[[role|m|f]]` s'accordent désormais tout seuls quand le rôle est le prénom d'un habitant (`setup.residentSexByName`), sans que le code ait à fournir son sexe.
+- « La personne » (126 occurrences comme sujet) a été remplacée par « il » / « elle » accordé, ou par le prénom, dans 66 textes français et 16 textes espagnols, avec les accords qui suivent (venu/venue, surpris/surprise, désolé/désolée…).
+- Les annonces de décès pendant les crises s'accordent avec la personne morte (« est morte », « retrouvée gelée »).
+- Nouvelles variantes, en 4 langues : repas, eau, Ronde, sommeil, repos, réveil à l'infirmerie, mort du personnage, repas de la cuisinière des bas quartiers. Elles ajoutent de l'humour noir de survivant et des moments d'émotion (un rêve d'avant le Bastion, une main qui tenait la vôtre à l'infirmerie).
+- Ton des scènes : une clé `cle@hard` ou `cle@soft` donne la même scène racontée par un habitant dur ou doux. Le jeu choisit seul, d'après le caractère de l'habitant nommé dans le texte (`setup.residentTone` : agressivité, empathie, traits colérique, dominateur, gentil, généreux…). Environ un tiers des habitants sont durs, un quart doux, les autres gardent le texte habituel. Un code peut aussi forcer le ton avec `{ tone: "hard" }`.
+- Versions dure et douce, en 4 langues, des 7 scènes où un habitant vient vers le joueur : aide spontanée, offre de service, prêt, rappel d'un service dû, dette réclamée, rancune, avance amoureuse.

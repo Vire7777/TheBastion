@@ -13,7 +13,7 @@ Object.assign(setup.translations.fr, {
   "insect078.repaid": "Le preneur de paris compte {amount} jetons et les pousse vers vous. « J'ai pas oublié », dit-il. « C'est juste que si je vide la caisse, demain tout le monde criera au voleur. » Il reste {remain} jetons dus. Vous rangez ce qui vous a été remis.",
   "insect078.accounts": "Mises connues : {stakes} jetons en {games} combats. Commissions vers\u00e9es au responsable : {cuts} jetons.",
   "insect078.audit": "Examiner les comptes du preneur de paris",
-  "insect078.auditGood": "{name} vous tend le carnet de mauvaise grâce. « Ne pliez pas les pages. » Certaines lignes méritent une seconde lecture. « Vous voyez bien que les mises changent d'une soirée à l'autre », dit {name}. Vous pouvez enfin recouper les comptes, sans pouvoir conclure à un vol.",
+  "insect078.auditGood": "{name} vous tend le carnet de mauvaise grâce. « Ne pliez pas les pages. » Certaines lignes méritent une seconde lecture. « Tu vois bien que les mises changent d'une soirée à l'autre », dit {name}. Vous pouvez enfin recouper les comptes, sans pouvoir conclure à un vol.",
   "insect078.auditBad": "{name} referme le carnet avant que vous ayez fini. « Tu as vu des chiffres. Pas mes affaires. » Le soigneur, près de la cage, fait semblant de ne rien entendre. Vous ne pouvez pas recouper les mises et les versements.",
   "insect078.insolvent": "{winner} remporte le combat. Le preneur de paris compte {payout} jetons, puis retourne la caisse vide. « C'est tout ce que j'ai ici. » Quelqu'un dans les gradins crie qu'il devrait payer de sa poche. « Et je vis avec quoi, moi ? » Il reste {owed} jetons que le réseau vous doit."
 });

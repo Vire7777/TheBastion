@@ -500,7 +500,7 @@ Object.assign(setup.translations.en, {
     "long.wrongDoor.choice.alone": "Go in before the owner does",
     "long.wrongDoor.choice.refuse": "Refuse to touch the door",
     "long.wrongDoor.search.title": "NOT MISSING. JUST ABSENT.",
-        "long.wrongDoor.search.failure": "You knock on doors. One person claims to have heard nothing; another asks whether you've come about rent. Nobody can say where {tenant} is or when to expect a return.\n\nBack at the room, {owner} turns the tool between their fingers.\n\n\"Well?\"\n\"Nobody knows.\"\n\"I could've told you that without walking the whole corridor.\"\n\nYou found no proof that the room has been abandoned.",
+        "long.wrongDoor.search.failure": "You knock on doors. One person claims to have heard nothing; another asks whether you've come about rent. Nobody can say where {tenant} is or when to expect a return.\n\nBack at the room, {owner} turns the tool between their fingers.\n\n\"Well?\"\n\"Nobody knows.\"\n\"I could've told you that without walking the whole corridor.\"",
     "long.wrongDoor.search.choice.openUnknown": "Open the room despite not knowing",
     "long.wrongDoor.search.choice.stop": "Stop here and leave the door closed",
 "long.wrongDoor.search.success": "A neighbor stops you before you leave.\n\n\"{tenant} found day work on the other side of the Bastion. Only meant to be gone a few days. I was asked to watch the door, not pay the rent.\"\n\nWhen you relay the news, the hand holding the tool doesn't move.\n\n\"So they're coming back. And what am I supposed to do about what's owed?\"\n\nThe neighbor expects a return soon. That doesn't seem to settle the argument.",

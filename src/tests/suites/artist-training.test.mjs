@@ -38,7 +38,8 @@ export function registerArtistTraining115Tests(h){
     assert.equal(A.buyTools(),true);
     assert.equal(A.state().tools,true);
     assert.equal(A.canCraft('hangingIron'),true);
-    const work=A.craft('hangingIron');
+    // v0.4.0: crafting rolls; these tests check tools and materials, not the roll.
+    const work=((fn)=>{const old=A.craftCheck;A.craftCheck=()=>({success:true,outcome:'success'});try{return fn();}finally{A.craftCheck=old;}})(()=>A.craft('hangingIron'));
     assert(work);assert.equal(work.status,'home');
     assert.equal(setup.Economy.tokens(),cash-7,'six for tools plus one fixation');
     assert.equal(inventory.includes('wire'),false);
@@ -65,7 +66,8 @@ export function registerArtistTraining115Tests(h){
     assert.equal(A.atHome(),true);assert.equal(A.atWorkshop(),true);
     h.storedItems.push('wire','salvagedMetal');
     assert(A.buyTools());assert(A.canCraft('hangingIron'));
-    assert(A.craft('hangingIron'));
+    // v0.4.0: crafting rolls; these tests check tools and materials, not the roll.
+    assert(((fn)=>{const old=A.craftCheck;A.craftCheck=()=>({success:true,outcome:'success'});try{return fn();}finally{A.craftCheck=old;}})(()=>A.craft('hangingIron')));
   });
   test('public bench uses the same action and is translated in all four languages',()=>{
     const A=start();

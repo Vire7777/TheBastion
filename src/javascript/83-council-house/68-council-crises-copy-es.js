@@ -19,7 +19,7 @@ Object.assign(setup.translations.es, {
   "council.affairs093.support.no": "{name} prefiere no respaldarte.",
   "council.affairs093.support.no.service": "{name} no da su nombre. «Me pide que tome partido por usted. Pero ¿qué podría contar si alguien me preguntara por qué? No voy a inventarme una respuesta». Prefiere esperar a ver hechos. No se registra ningún apoyo.",
   "council.affairs093.support.no.confidence": "{name} le deja terminar. «No digo que no haya hecho nada. Digo que poner mi nombre en su lista es otra cosa. No estoy preparado». La negativa es cortés, pero clara: hoy no habrá apoyo.",
-  "council.affairs093.support.no.no": "{name} niega despacio con la cabeza. «Me escuchó, y no lo olvido. Pero no puede pedirme que responda por sus decisiones solo porque hayamos hablado». La persona no firma. Una conversación no equivale a un apoyo público.",
+  "council.affairs093.support.no.no": "{name} niega despacio con la cabeza. «Me escuchó, y no lo olvido. Pero no puede pedirme que responda por sus decisiones solo porque hayamos hablado». {name} no firma. Una conversación no equivale a un apoyo público.",
   "council.affairs093.petition.accepted": "Tu solicitud queda registrada. El Consejo la examinará a partir del {date}.",
   "council.affairs093.decision.approved": "El Consejo autorizó un reparto. El registro indica {count} entregas efectivamente realizadas; no dice cuántas personas se marcharon con las manos vacías.",
   "council.affairs093.decision.declined": "El Consejo no autorizó el reparto. La petición queda archivada junto a la decisión. No se ordenó ninguna entrega.",

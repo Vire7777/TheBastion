@@ -265,6 +265,11 @@ setup.GameModal.renderConversationOrdinaryActions = function (person, conversati
         return;
     }
 
+    /* v0.4.0: a follow-up on what was just said comes first, under its own heading. */
+    const providerGroups = setup.ConversationProviders && typeof setup.ConversationProviders.actionGroups === "function"
+        ? setup.ConversationProviders.actionGroups(person, { conversationResult, playerLocation }) : [];
+    renderProviderGroups(providerGroups.filter(group => group && group.first));
+
     const discussionActions = [];
     if (setup.NPC.canAskConversationTopic(person, "name")) {
         const nameLevel = Number(setup.NPC.ensureKnowledge(person).nameLevel) || 0;
@@ -285,9 +290,7 @@ setup.GameModal.renderConversationOrdinaryActions = function (person, conversati
         addHeading("conversation.category.discussion");
         discussionActions.forEach(action => addAction(action.labelKey, action.id));
     }
-    if (setup.ConversationProviders && typeof setup.ConversationProviders.actionGroups === "function") {
-        renderProviderGroups(setup.ConversationProviders.actionGroups(person, { conversationResult, playerLocation }));
-    }
+    renderProviderGroups(providerGroups.filter(group => group && !group.first));
     if (setup.SocialActions && typeof setup.SocialActions.availableConversationActions === "function") {
         setup.SocialActions.availableConversationActions(person).forEach(group => {
             addHeading(group.key);

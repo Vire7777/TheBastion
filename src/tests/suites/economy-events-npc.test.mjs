@@ -2796,13 +2796,15 @@ export function registerEconomyEventsNpcTests(h) {
             setup.ContextEvents.openScene = (_title, render) => render({ appendChild() {} });
             setup.ContextEvents.paragraph = () => null;
             setup.StoryEvents.actions = () => ({});
-            setup.ContextEvents.addButton = (_container, _label, handler) => { handlers.push(handler); return null; };
+            setup.ContextEvents.addButton = (_container, label, handler) => { handlers.push({ label, handler }); return null; };
             setup.StoryEvents.finish = () => true;
             setup.Careers.active = () => null;
             setup.SocialActions.changeRelation = (person, changes) => { capturedRelation = { person, changes: Object.assign({}, changes) }; return changes; };
             setup.StoryEvents.openForemanFavor({ actorIds: [foreman.id] });
             assert(handlers.length >= 1, "the corrupt favor must expose an acceptance choice");
-            handlers[0]();
+            const accept = handlers.find(entry => entry.label === setup.t("story.foremanFavor.choice.accept"));
+            assert(accept, "the acceptance choice is labelled as such");
+            accept.handler();
             assert(capturedRelation && capturedRelation.person === foreman);
             assert(capturedRelation.changes.affinity > 0, "acceptance must make the foreman like the player more");
             assert(capturedRelation.changes.trust > 0, "acceptance must increase the foreman's trust");

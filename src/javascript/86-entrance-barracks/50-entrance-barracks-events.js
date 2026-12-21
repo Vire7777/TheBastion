@@ -302,7 +302,7 @@ EBD.skill = id => setup.CharacterCreation && setup.CharacterCreation.effectiveSk
 EBD.changeRel = function (p, change) { if (p && setup.Reputation && setup.Reputation.individual) setup.Reputation.individual.change(p, change); };
 EBD.actions = function (content) { const d = document.createElement("div"); d.className = "central-action-list context-event-actions"; content.appendChild(d); return d; };
 EBD.finish = function (instance, key, outcome, tone, values, details) {
-    setup.ContextEvents.showResult(instance, { title: setup.t(`${key}.result.title`), text: setup.t(`${key}.result.${outcome}`, values || {}), outcome, tone: tone || "neutral", details: details || {} });
+    setup.ContextEvents.showResult(instance, { title: setup.t(`${key}.result.title`), text: setup.t(`${key}.result.${outcome}`, setup.ContextEvents.withGenders(instance, values || {})), outcome, tone: tone || "neutral", details: details || {} });
 };
 EBD.resolve = function (person, action, skills, difficulty, context) {
     return setup.InteractionResolution.resolve(person, { action, context: context || "social", difficulty: difficulty || 7, skills, randomRange: 7, threshold: 0, slope: 2, locationId: 1 });
@@ -375,7 +375,7 @@ EBD.openGuardProvocation = function (instance) {
     const guard = EBD.person(instance.actorIds && instance.actorIds[0]);
     const name = EBD.name(guard);
     setup.ContextEvents.openScene(setup.t("barracks.daily.guardbait.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("barracks.daily.guardbait.lead", { name }));
+        setup.ContextEvents.paragraph(content, setup.t("barracks.daily.guardbait.lead", setup.ContextEvents.withGenders(instance, { name })));
         const a = EBD.actions(content);
         setup.ContextEvents.addButton(a, setup.t("barracks.daily.guardbait.choice.walk"), () => { setup.PlayerState.adjustStress(3); EBD.changeRel(guard,{ respect:-1, familiarity:2 }); EBD.finish(instance,"barracks.daily.guardbait","walk","neutral",{name}); });
         setup.ContextEvents.addButton(a, setup.t("barracks.daily.guardbait.choice.uniform"), () => {
@@ -400,7 +400,9 @@ EBD.openSoup = function (instance) {
     const quality = instance.quality;
     setup.ContextEvents.openScene(setup.t("barracks.daily.soup.title"), content => {
         setup.ContextEvents.paragraph(content, setup.t("barracks.daily.soup.lead"));
+        setup.ContextEvents.answers(content, instance);
         const a = EBD.actions(content);
+        const inspected = setup.ContextEvents.asked(instance, "inspect");
         const eat = inspected => {
             const effects = { good:[-28,-4,2], thin:[-14,1,0], sour:[-10,8,5], rancid:[-6,14,10] }[quality];
             setup.PlayerState.setHunger(setup.Utils.clamp(setup.PlayerState.hunger()+effects[0],0,100));
@@ -409,12 +411,11 @@ EBD.openSoup = function (instance) {
             if (quality === "rancid" && setup.RNG.chance(38,"barracks-soup-sick")) setup.PlayerState.setHealth(setup.Utils.clamp(setup.PlayerState.health()-4,0,100));
             EBD.finish(instance,"barracks.daily.soup",`eat_${quality}`,quality === "good" ? "good" : quality === "rancid" ? "bad" : "neutral",{}, {quality,inspected});
         };
-        setup.ContextEvents.addButton(a, setup.t("barracks.daily.soup.choice.eat"), () => eat(false));
-        setup.ContextEvents.addButton(a, setup.t("barracks.daily.soup.choice.inspect"), () => {
+        setup.ContextEvents.addButton(a, setup.t("barracks.daily.soup.choice.eat"), () => eat(inspected));
+        if (!inspected) setup.ContextEvents.addButton(a, setup.t("barracks.daily.soup.choice.inspect"), () => {
             const score = EBD.skill("cooking") + EBD.skill("preservation") + setup.RNG.int(1,7,"barracks-soup-inspect");
-            if (score >= 8) EBD.finish(instance,"barracks.daily.soup",`inspect_${quality}`,quality === "rancid" ? "bad" : "good");
-            else EBD.finish(instance,"barracks.daily.soup","inspect_unclear","neutral");
-        });
+            setup.ContextEvents.ask(instance, "inspect", score >= 8 ? `barracks.daily.soup.answer.inspect_${quality}` : "barracks.daily.soup.answer.inspect_unclear");
+        }, { className: "is-discussion" });
         setup.ContextEvents.addButton(a, setup.t("barracks.daily.soup.choice.leave"), () => EBD.finish(instance,"barracks.daily.soup","leave","neutral"));
     }, "barracks-daily-soup-modal");
 };
@@ -430,16 +431,17 @@ EBD.createPackageThread = function (owner) {
 EBD.openPackage = function (instance) {
     const owner = EBD.person(instance.actorIds && instance.actorIds[0]); const name = EBD.name(owner);
     setup.ContextEvents.openScene(setup.t("barracks.daily.package.title"), content => {
-        setup.ContextEvents.paragraph(content, setup.t("barracks.daily.package.lead",{name}));
+        setup.ContextEvents.paragraph(content, setup.t("barracks.daily.package.lead",setup.ContextEvents.withGenders(instance,{name})));
+        setup.ContextEvents.answers(content, instance);
         const a=EBD.actions(content);
         setup.ContextEvents.addButton(a, setup.t("barracks.daily.package.choice.hold"), () => {
             EBD.createPackageThread(owner);
             EBD.finish(instance,"barracks.daily.package","accepted","neutral",{name});
         });
-        setup.ContextEvents.addButton(a, setup.t("barracks.daily.package.choice.ask"), () => {
+        if (!setup.ContextEvents.asked(instance,"ask")) setup.ContextEvents.addButton(a, setup.t("barracks.daily.package.choice.ask"), () => {
             const r=EBD.resolve(owner,"questionPackage",["streetwise","appraisal"],7);
-            EBD.finish(instance,"barracks.daily.package",r.success?"warning":"evasive",r.success?"good":"neutral",{name});
-        });
+            setup.ContextEvents.ask(instance,"ask",r.success?"barracks.daily.package.answer.warning":"barracks.daily.package.answer.evasive",setup.ContextEvents.withGenders(instance,{name}));
+        }, { className: "is-discussion" });
         setup.ContextEvents.addButton(a, setup.t("barracks.daily.package.choice.refuse"), () => { EBD.changeRel(owner,{affinity:-1,respect:1}); EBD.finish(instance,"barracks.daily.package","refused","neutral",{name}); });
     },"barracks-daily-package-modal");
 };
@@ -475,7 +477,7 @@ EBD.openPackageReturn=function(instance){ const t=EBD.packageThread(); const own
 
 /* 7 - Mattress sale with real bedding improvement. */
 EBD.applyMattressEffect=function(quality){ const h=setup.Housing.ensure(); if(quality==="good"){ h.levels.bedding=Math.min(setup.Housing.TRACKS.bedding.max,(Number(h.levels.bedding)||0)+1); h.durability.bedding=Math.max(Number(h.durability.bedding)||0,72); } else if(quality==="usable") h.durability.bedding=setup.Utils.clamp((Number(h.durability.bedding)||0)+22,0,100); else if(quality==="infested"){ h.durability.bedding=Math.max(0,(Number(h.durability.bedding)||0)-12); setup.PlayerState.adjustStress(6); } return h; };
-EBD.openMattress=function(instance){ const seller=EBD.person(instance.actorIds&&instance.actorIds[0]); const name=EBD.name(seller); setup.ContextEvents.openScene(setup.t("barracks.daily.mattress.title"),content=>{ setup.ContextEvents.paragraph(content,setup.t("barracks.daily.mattress.lead",{name,price:instance.price})); const a=EBD.actions(content); const buy=()=>{ const price=instance.price; if(!setup.Economy.canAfford(price))return; setup.Economy.pay(price); EBD.applyMattressEffect(instance.quality); EBD.finish(instance,"barracks.daily.mattress",`buy_${instance.quality}`,instance.quality==="good"?"good":instance.quality==="infested"?"bad":"neutral",{name,price}); }; setup.ContextEvents.addButton(a,setup.t("barracks.daily.mattress.choice.buy",{price:instance.price}),buy,{disabled:!setup.Economy.canAfford(instance.price)}); setup.ContextEvents.addButton(a,setup.t("barracks.daily.mattress.choice.inspect"),()=>{ const score=EBD.skill("commerce")+EBD.skill("preservation")+setup.RNG.int(1,7,"mattress-inspect"); EBD.finish(instance,"barracks.daily.mattress",score>=8?`inspect_${instance.quality}`:"inspect_unclear",score>=8?"good":"neutral",{name}); }); setup.ContextEvents.addButton(a,setup.t("barracks.daily.mattress.choice.leave"),()=>EBD.finish(instance,"barracks.daily.mattress","leave","neutral",{name})); },"barracks-mattress-modal"); };
+EBD.openMattress=function(instance){ const seller=EBD.person(instance.actorIds&&instance.actorIds[0]); const name=EBD.name(seller); setup.ContextEvents.openScene(setup.t("barracks.daily.mattress.title"),content=>{ setup.ContextEvents.paragraph(content,setup.t("barracks.daily.mattress.lead",setup.ContextEvents.withGenders(instance,{name,price:instance.price}))); setup.ContextEvents.answers(content,instance); const a=EBD.actions(content); const buy=()=>{ const price=instance.price; if(!setup.Economy.canAfford(price))return; setup.Economy.pay(price); EBD.applyMattressEffect(instance.quality); EBD.finish(instance,"barracks.daily.mattress",`buy_${instance.quality}`,instance.quality==="good"?"good":instance.quality==="infested"?"bad":"neutral",{name,price}); }; setup.ContextEvents.addButton(a,setup.t("barracks.daily.mattress.choice.buy",{price:instance.price}),buy,{disabled:!setup.Economy.canAfford(instance.price)}); if(!setup.ContextEvents.asked(instance,"inspect")) setup.ContextEvents.addButton(a,setup.t("barracks.daily.mattress.choice.inspect"),()=>{ const score=EBD.skill("commerce")+EBD.skill("preservation")+setup.RNG.int(1,7,"mattress-inspect"); setup.ContextEvents.ask(instance,"inspect",score>=8?`barracks.daily.mattress.answer.inspect_${instance.quality}`:"barracks.daily.mattress.answer.inspect_unclear",setup.ContextEvents.withGenders(instance,{name,price:instance.price})); },{className:"is-discussion"}); setup.ContextEvents.addButton(a,setup.t("barracks.daily.mattress.choice.leave"),()=>EBD.finish(instance,"barracks.daily.mattress","leave","neutral",{name})); },"barracks-mattress-modal"); };
 
 
 /* 8 - A desperate outsider claims the player is family at the gate. */

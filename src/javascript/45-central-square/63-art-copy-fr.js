@@ -25,7 +25,7 @@ setup.translations.fr = setup.translations.fr || {};
         "yard.offer":"{price} jetons · Quantité disponible : {remaining}", "yard.buy":"Acheter ce fragment", "yard.soldOut":"Il ne reste plus de fragments à vendre cette semaine.",
         "yard.open":"Examiner les rebuts des expéditions", "dealer.title":"Le revendeur d'objets singuliers",
         "dealer.absent":"Le comptoir est désert, un chiffon jeté sur les marchandises. Le revendeur reviendra plus tard.",
-        "dealer.intro":"{person} tient le comptoir encombré du fond et retourne vos assemblages entre ses doigts, sans se presser. « Je peux vous les prendre tout de suite, pour pas grand-chose. Ou les garder ici jusqu'à ce que quelqu'un s'arrête devant. Ça peut prendre du temps. »",
+        "dealer.intro":"{person} tient le comptoir encombré du fond et retourne vos assemblages entre ses doigts, sans se presser. « Je peux te les prendre tout de suite, pour pas grand-chose. Ou les garder ici jusqu'à ce que quelqu'un s'arrête devant. Ça peut prendre du temps. »",
         "dealer.waiting":"{count} pièce(s) attendent encore un acheteur. Vous pouvez revenir demander des nouvelles.",
         "dealer.check":"Demander si une œuvre a trouvé preneur", "dealer.noWorks":"Vous n'avez pas d'œuvre prête à confier.",
         "dealer.prices":"Rachat immédiat : {buyout} jetons · Prix envisagé à la vente : {possible} jetons",
@@ -34,14 +34,14 @@ setup.translations.fr = setup.translations.fr || {};
         "dealer.report.consigned":"« Je vais garder {item} en vitrine. Revenez dans quelques jours. Je prendrai ma part si elle se vend. »",
         "dealer.report.wait":"« Pas encore. Les gens ralentissent devant, c'est déjà ça. Laissez-leur le temps. »",
         "dealer.report.sold":"« {item} a trouvé quelqu'un. Je l'ai vu hésiter longtemps avant de sortir ses jetons. »",
-        "dealer.report.unsold":"« {item} n'a pas trouvé preneur. Les gens regardaient, puis repartaient. Vous pouvez reprendre la pièce si elle était en dépôt. »",
+        "dealer.report.unsold":"« {item} n'a pas trouvé preneur. Les gens regardaient, puis repartaient. Tu peux reprendre la pièce si elle était en dépôt. »",
         "dealer.open":"Parler au revendeur", "market.title":"Les œuvres et leurs acheteurs",
         "market.description":"Au début, un revendeur prend les pièces à petit prix. Plus tard, vous pouvez les mettre en dépôt ou vendre directement depuis votre étal.",
         "market.stock":"Mettre sur l'étal : {item}",
         "voice.ask":"Lui demander son avis sur mes œuvres", "voice.soldDealer":"« Votre pièce, {item}, est partie. Quelqu'un est revenu trois fois la regarder avant de l'emporter chez lui. »",
-        "voice.soldBuyer":"« C'est vous qui avez fait cette œuvre, {item} ? Elle me rappelait quelque chose que j'ai perdu. Je n'ai pas pu la laisser là. »",
-        "voice.unsold":"« Votre œuvre, {item}, est restée là plusieurs jours. Les gens la regardent, puis passent. Essayez autre chose, pas trop loin de celle-là. »",
-        "voice.none":"« On verra ce que les gens auront à dire quand ils auront vu vos pièces. »"
+        "voice.soldBuyer":"« C'est toi qui as fait cette œuvre, {item} ? Elle me rappelait quelque chose que j'ai perdu. Je n'ai pas pu la laisser là. »",
+        "voice.unsold":"« Ton œuvre, {item}, est restée là plusieurs jours. Les gens la regardent, puis passent. Essaie autre chose, pas trop loin de celle-là. »",
+        "voice.none":"« On verra ce que les gens auront à dire quand ils auront vu tes pièces. »"
       }
     };
     // v0.3.93 ash statuettes.

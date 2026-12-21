@@ -7,7 +7,7 @@ Object.assign(setup.translations.es, {
   "underworld072.notHere": "Solo puedes hablar con alguien qué esté realmente presente en el bar.",
   "underworld072.already": "Ya tienes una presentación.",
   "underworld072.learnWork": "Ni siquiera sabes a qué se dedica. Pregunta primero.",
-  "underworld072.ordinary": "{name} te mira con sorpresa.\n—¿Trabajo? ¿Para ti?\nAsientes.\n—Ah. No, mira, con eso no puedo ayudarte. No voy a soltarte el primer nombre que se me ocurra solo para que me dejes en paz.\nLa persona vuelve a lo suyo. No has conseguido ninguna pista.",
+  "underworld072.ordinary": "{name} te mira con sorpresa.\n—¿Trabajo? ¿Para ti?\nAsientes.\n—Ah. No, mira, con eso no puedo ayudarte. No voy a soltarte el primer nombre que se me ocurra solo para que me dejes en paz.\nVuelve a lo suyo. No has conseguido ninguna pista.",
   "underworld072.anotherNight": "—Ya hemos hablado esta noche.\nIntentas volver a tu pregunta.\n—Sí, me acuerdo de lo que me preguntaste. Y te respondí. Por repetirlo no va a convertirse en otra respuesta.\nLa conversación no va más lejos esta noche.",
   "underworld072.patrons.title": "ROSTROS DEL BAR",
   "underworld072.patrons.intro": "En el bar, un empleado recibe una reprimenda por llevar la bebida equivocada. «¿La has pagado tú?», gruñe el cliente. «No, pero la he traído yo.» En otras mesas las conversaciones se cortan cuando pasas. Nadie lleva escrita su lealtad a la red.",

@@ -229,7 +229,7 @@ setup.NPCInitiatives.render = function (instance) {
     const name = setup.NPCInitiatives.personLabel(person);
     const key = `npc.initiative.${instance.initiativeType}`;
     const debt = instance.initiativeType === "debtDemand" ? setup.EconomicPressure.debtById(instance.debtId) : null;
-    const variables = { name, amount: debt ? debt.amount : (Number(instance.amount) || 0) };
+    const variables = setup.ContextEvents.withGenders(instance, { name, amount: debt ? debt.amount : (Number(instance.amount) || 0) });
     setup.ContextEvents.openScene(setup.t(`${key}.title`, variables), content => {
         const sceneKey = instance.initiativeType === "requestHelp"
             ? `${key}.scene.${instance.pressureKind || "ordinary"}`
@@ -249,6 +249,7 @@ setup.NPCInitiatives.render = function (instance) {
             const memory = setup.NPCMemory.strongest(person, -1);
             if (memory) setup.ContextEvents.paragraph(content, setup.t("npc.initiative.grudge.memory", { memory: setup.t(`npc.memory.${memory.type}`, {}, setup.t("npc.memory.hurt")) }));
         }
+        setup.ContextEvents.answers(content, instance);
         const actions = document.createElement("div");
         actions.className = "central-action-list context-event-actions";
         setup.NPCInitiatives.renderActions(instance, person, actions);
@@ -273,6 +274,10 @@ setup.NPCInitiatives.renderActions = function (instance, person, actions) {
         setup.ContextEvents.addButton(actions, setup.t("npc.initiative.favorOffer.decline"), () => setup.NPCInitiatives.resolveFavorOffer(instance, person, false));
     } else if (type === "loanOffer") {
         setup.ContextEvents.addButton(actions, setup.t("npc.initiative.loanOffer.accept", { amount: instance.amount }), () => setup.NPCInitiatives.resolveLoanOffer(instance, person, true), { className: "is-highlighted" });
+        if (!setup.ContextEvents.asked(instance, "terms")) setup.ContextEvents.addButton(actions, setup.t("npc.initiative.loanOffer.ask"), () => {
+            const amount = Math.max(1, Number(instance.amount) || 4);
+            setup.ContextEvents.ask(instance, "terms", "npc.initiative.loanOffer.answer.terms", { name: setup.NPCInitiatives.personLabel(person), amount, owed: amount + setup.NPCInitiatives.loanFee(person), days: Math.round(setup.EconomicPressure.CREDIT_DUE_MINUTES / 1440) });
+        }, { className: "is-discussion" });
         setup.ContextEvents.addButton(actions, setup.t("npc.initiative.loanOffer.decline"), () => setup.NPCInitiatives.resolveLoanOffer(instance, person, false));
     } else if (type === "callFavor") {
         setup.ContextEvents.addButton(actions, setup.t("npc.initiative.callFavor.accept"), () => setup.NPCInitiatives.resolveCallFavor(instance, person, true), { className: "is-highlighted" });
@@ -282,7 +287,7 @@ setup.NPCInitiatives.renderActions = function (instance, person, actions) {
         if (debt && setup.Economy.tokens() > 0) {
             setup.ContextEvents.addButton(actions, setup.t("npc.initiative.debtDemand.pay", { amount: Math.min(debt.amount, setup.Economy.tokens()) }), () => setup.NPCInitiatives.resolveDebtDemand(instance, person, "pay"), { className: "is-highlighted" });
         }
-        setup.ContextEvents.addButton(actions, setup.t("npc.initiative.debtDemand.extend"), () => setup.NPCInitiatives.resolveDebtDemand(instance, person, "extend"));
+        if (!setup.ContextEvents.asked(instance, "extend")) setup.ContextEvents.addButton(actions, setup.t("npc.initiative.debtDemand.extend"), () => setup.NPCInitiatives.resolveDebtDemand(instance, person, "extend"));
         setup.ContextEvents.addButton(actions, setup.t("npc.initiative.debtDemand.refuse"), () => setup.NPCInitiatives.resolveDebtDemand(instance, person, "refuse"), { className: "is-danger" });
     } else if (type === "requestHelp") {
         const kind = instance.requestKind || "tokens";
@@ -313,11 +318,13 @@ setup.NPCInitiatives.renderActions = function (instance, person, actions) {
 
 setup.NPCInitiatives.resolveAftermath = function (instance, person, choice) {
     const result = setup.SocialAftermath.respond(person, instance.echoId, choice);
+    const effects = setup.EventEffects ? setup.EventEffects.forResult(instance) : [];
     // The resolved conversation already emitted exactly one EventLedger fact.
     // Closing the spontaneous context may not duplicate that outcome.
     setup.ContextEvents.finish(instance, "resolved", { personId: person.id }, { deferLedger: true });
     setup.ContextEvents.openScene(setup.t("social.aftermath.heading"), content => {
         setup.ContextEvents.paragraph(content, result.text, "context-event-result-text");
+        if (setup.EventEffects) setup.EventEffects.render(content, effects);
         const actions = document.createElement("div");
         actions.className = "central-action-list context-event-actions";
         setup.ContextEvents.addButton(actions, setup.t("context.event.continue"), () => {
@@ -332,7 +339,7 @@ setup.NPCInitiatives.resolveAftermath = function (instance, person, choice) {
 setup.NPCInitiatives.finish = function (instance, type, outcome, textKey, tone, values) {
     setup.ContextEvents.showResult(instance, {
         title: setup.t(`npc.initiative.${type}.resultTitle`),
-        text: setup.t(textKey, values || {}),
+        text: setup.t(textKey, setup.ContextEvents.withGenders(instance, values)),
         outcome,
         tone: tone || "neutral"
     });
@@ -366,6 +373,12 @@ setup.NPCInitiatives.resolveFavorOffer = function (instance, person, accepted) {
     });
 };
 
+setup.NPCInitiatives.loanFee = function (person) {
+    const opportunism = setup.NPCBehaviour.dimension(person, "opportunism");
+    const moneyDriven = setup.NPCBehaviour.hasMotivation(person, "money");
+    return Math.min(2, (opportunism >= 70 ? 2 : (opportunism >= 50 ? 1 : 0)) + (moneyDriven && opportunism >= 50 ? 1 : 0));
+};
+
 setup.NPCInitiatives.resolveLoanOffer = function (instance, person, accepted) {
     const profile = setup.SocialActions.ensureProfile(person);
     const capacity = setup.NPCEconomy ? setup.NPCEconomy.loanCapacity(person) : (Number(profile.wallet) || 0);
@@ -377,9 +390,7 @@ setup.NPCInitiatives.resolveLoanOffer = function (instance, person, accepted) {
     if (amount > room) {
         return setup.NPCInitiatives.finish(instance, "loanOffer", "declined", "npc.initiative.loanOffer.result.decline", "neutral", { name: setup.NPCInitiatives.personLabel(person) });
     }
-    const opportunism = setup.NPCBehaviour.dimension(person, "opportunism");
-    const moneyDriven = setup.NPCBehaviour.hasMotivation(person, "money");
-    const fee = Math.min(2, (opportunism >= 70 ? 2 : (opportunism >= 50 ? 1 : 0)) + (moneyDriven && opportunism >= 50 ? 1 : 0));
+    const fee = setup.NPCInitiatives.loanFee(person);
     profile.wallet -= amount;
     setup.Economy.changeTokens(amount);
     setup.NPC.revealPublicName(person);
@@ -440,7 +451,8 @@ setup.NPCInitiatives.resolveDebtDemand = function (instance, person, response) {
             return setup.NPCInitiatives.finish(instance, "debtDemand", "extended", "npc.initiative.debtDemand.result.extended", "neutral", { name: setup.NPCInitiatives.personLabel(person), amount: setup.EconomicPressure.debtById(debt.id).amount });
         }
         setup.Reputation.individual.change(person, { affinity: -2, respect: -1, resentment: 2 });
-        return setup.NPCInitiatives.finish(instance, "debtDemand", "extensionRefused", "npc.initiative.debtDemand.result.extensionRefused", "bad", { name: setup.NPCInitiatives.personLabel(person) });
+        /* v0.4.0: a refused delay is an answer, not an ending: the player still pays or refuses. */
+        return setup.ContextEvents.ask(instance, "extend", "npc.initiative.debtDemand.answer.extensionRefused", { name: setup.NPCInitiatives.personLabel(person) });
     }
     setup.Reputation.individual.change(person, { affinity: -3, trust: -4, respect: -2, resentment: 5 });
     setup.NPCMemory.record(person, { source: "npcDebt", type: "debtRefused", valence: -1, weight: 7, tags: ["money", "betrayal"] });
