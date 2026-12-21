@@ -21,6 +21,7 @@ import { registerDrugsSimulationTests } from "./suites/drugs-simulation.test.mjs
 import { registerLongStoryArcTests } from "./suites/long-story-arcs.test.mjs";
 import { registerRumourTests } from "./suites/rumours.test.mjs";
 import { registerSexWorkTests } from "./suites/sex-work.test.mjs";
+import { registerPlayerReportedFixesTests } from "./suites/player-reported-fixes.test.mjs";
 import { registerDrugPredationTests } from "./suites/drug-predation.test.mjs";
 import { registerCityCrisesTests } from "./suites/city-crises.test.mjs";
 import { registerEncyclopediaAchievementsTests } from "./suites/encyclopedia-achievements.test.mjs";
@@ -340,6 +341,7 @@ registerDrugsSimulationTests(harness);
 registerLongStoryArcTests(harness);
 registerRumourTests(harness);
 registerSexWorkTests(harness);
+registerPlayerReportedFixesTests(harness);
 registerDrugPredationTests(harness);
 registerCityCrisesTests(harness);
 registerEncyclopediaAchievementsTests(harness);

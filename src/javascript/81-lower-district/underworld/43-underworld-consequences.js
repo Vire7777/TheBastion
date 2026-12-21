@@ -194,7 +194,7 @@ setup.UnderworldConsequences = setup.UnderworldConsequences || {};
             context:"social", difficulty:9 + Math.max(0,U.ensure().grade),
             skills:["intimidation","streetwise","persuasion"], randomRange:10, threshold:0, slope:2 });
         if (!outcome.success) {
-            U.failOperation(m, person, m.kind);
+            U.failOperation(m, person, m.kind, { quiet: true });
             return { text:setup.t("underworld070.resisted", { name:U.name(person) }) };
         }
         const wallet = setup.SocialActions.ensureProfile(person);
@@ -483,7 +483,7 @@ setup.UnderworldConsequences = setup.UnderworldConsequences || {};
             context:"physical", difficulty:17, skills:["stealth","combat","agility"],
             randomRange:12, threshold:0, slope:2 });
         if (!result.success || !U.adult(person)) {
-            U.failOperation(m, person, "hit");
+            U.failOperation(m, person, "hit", { quiet: true });
             return { text:setup.t("underworld070.hitFailed", { name:U.name(person) }) };
         }
         if (!setup.NPCState.markDead(person, "underworldContract070")) return { text:setup.t("underworld070.unavailable") };

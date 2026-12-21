@@ -45,6 +45,16 @@ function checkBuild(version) {
         ? fs.readdirSync(path.join(ASSETS, "i18n")).filter(name => name.endsWith(".js")) : [];
     const inline = /SoupirLanguagePacks|languageDefinitions/.test(html) && packs.length === 0;
     if (!packs.length && !inline) fail("build/assets/i18n ne contient aucun pack de langue.");
+    // Never ship a program with the language packs of another build: the game
+    // would mix old English texts and markers it cannot read.
+    const build = /BUILD_ID\s*=\s*"([^"]+)"/.exec(html)?.[1];
+    for (const name of packs) {
+        const head = fs.readFileSync(path.join(ASSETS, "i18n", name), "utf8");
+        const packBuild = /\bbuild:\s*"([^"]+)"/.exec(head)?.[1];
+        if (!build || packBuild !== build) {
+            fail(`le pack ${name} (${packBuild || "sans empreinte"}) ne vient pas de la même compilation que le jeu (${build || "sans empreinte"}). Relancez build-game.bat.`);
+        }
+    }
     return packs;
 }
 

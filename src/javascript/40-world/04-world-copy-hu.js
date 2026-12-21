@@ -144,6 +144,7 @@ Object.assign(setup.translations.hu, {
     "inventory.items": "Tulajdon",
     "inventory.empty": "Nincs nálad más tárgy.",
     "ui.game.version": "Verzió {version}",
+    "ui.game.mixedFiles": "a fájlok két különböző buildből származnak, telepítsd újra a játékot",
     "inventory.capacity": "Teherbírás",
     "inventory.capacityValue": "{count} / {capacity} tárgy",
     "inventory.equipment": "Felszerelés",

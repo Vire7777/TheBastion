@@ -178,8 +178,10 @@ setup.Rumours.economyCandidates = function (source) {
             id: `current:economy:${sector}:${severity}`,
             source: "economy",
             day: setup.Rumours.day(), expiresDay: setup.Rumours.day() + 1,
-            key: `rumour.economy.street.${severity}`,
-            gazetteKey: `rumour.economy.gazette.${severity}`,
+            // The social climate is not a stock: it has its own wording
+            // (tension, calm), never "a shortage of the social climate".
+            key: sector === "social" ? `rumour.economy.street.social.${severity}` : `rumour.economy.street.${severity}`,
+            gazetteKey: sector === "social" ? `rumour.economy.gazette.social.${severity}` : `rumour.economy.gazette.${severity}`,
             values: { sector: setup.t(`rumour.sector.${sector}`) },
             topics: ["economy", sector], importance, valence: positive ? 1 : severity === "normal" ? 0 : -1,
             reliability: "confirmed", truth: "confirmed", scope: "bastion", locations: [], gazetteVisibility: 1,

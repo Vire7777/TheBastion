@@ -10,7 +10,8 @@ Object.assign(setup.translations.es, {
     "ui.notSelected": "Sin seleccionar",
     "ui.unknown": "Desconocido",
     "ui.none": "Ninguno",
-    "modal.close": "Cerrar"
+    "modal.close": "Cerrar",
+    "modal.renderError": "Algo ha fallado al mostrar esta escena. Puedes cerrarla y seguir."
 });
 Object.assign(setup.translations.es, {
     "resource.foodRations": "raciones de comida",

@@ -402,7 +402,7 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
         U.message("underworld.mission.cancelled", {}, "neutral");
         return true;
     };
-    U.completeOperation = function (kind, actor, gross) {
+    U.completeOperation = function (kind, actor, gross, options) {
         const s = U.ensure(), m = s.mission;
         if (s.status !== "member" || !m || m.done || m.kind !== kind || gross <= 0) return false;
         if (m.targetId && (!actor || actor.id !== m.targetId)) return false;
@@ -417,11 +417,12 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
         if (kind === "pickpocket") s.pickpockets++;
         if (kind === "courier") s.couriers++;
         U.emit("missionFulfilled", [s.bossId, m.targetId, m.actorId], { missionId: m.id, kind, gross: m.gross, tribute: m.due });
-        U.message("underworld.mission.ready", { due: m.due }, "good"); return true;
+        if (!(options && options.quiet)) U.message("underworld.mission.ready", { due: m.due }, "good");
+        return true;
     };
     U.onDrugSale = function (person, payment) { return U.completeOperation("water", person, payment); };
     U.onPickpocket = function (person, amount) { return U.completeOperation("pickpocket", person, amount); };
-    U.failOperation = function (m, person, kind) {
+    U.failOperation = function (m, person, kind, options) {
         const s = U.ensure(); s.jobsFailed++;
         const network = setup.Clandestine && setup.Clandestine.network("lowerBar");
         if (network) network.heat = Math.min(100, network.heat + 5);
@@ -429,7 +430,8 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
             { familiarity: 4, trust: -7, resentment: 6, fear: 1 });
         if (setup.Reputation && setup.Reputation.district) setup.Reputation.district.change(10, -2, "underworldCaught069");
         U.emit("missionFailed", [s.bossId, person && person.id], { kind, missionId: m.id }, person ? [person.id] : []);
-        U.message("underworld.mission.failed", {}, "bad");
+        // A caller that tells its own scene (quiet) does not add the generic line.
+        if (!(options && options.quiet)) U.message("underworld.mission.failed", {}, "bad");
     };
     // Balance v0.3.93: the underworld is an exclusive career, so one run a
     // night has to feed the member: 24 tokens for a recruit, 48 at the top.
@@ -448,7 +450,7 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
         setup.GameTime.advance(60, { source: "social", spontaneousOpportunity: false });
         const partial = !outcome.success && outcome.outcome === "partial";
         if (!outcome.success && !partial) {
-            U.failOperation(m, person, "courier");
+            U.failOperation(m, person, "courier", { quiet: true });
             return { text: setup.t("underworld.courier.failed") };
         }
         const earned = Math.round(U.courierReward(s.grade) * (partial ? 0.7 : 1));
@@ -462,7 +464,7 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
         const fromBoss = bossWallet ? Math.min(earned - fromTreasury, Math.max(0, Number(bossWallet.wallet || 0))) : 0;
         if (bossWallet) bossWallet.wallet -= fromBoss;
         setup.Economy.credit(earned);
-        U.completeOperation("courier", person, earned);
+        U.completeOperation("courier", person, earned, { quiet: true });
         setup.SocialActions.changeRelation(person, { familiarity: 2, trust: 1 });
         return { text: setup.t("underworld.courier.completed", { money: earned, due: s.mission.due }) };
     };
@@ -491,12 +493,29 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
             // A victim notices a theft, but does not magically know the burglar.
             U.emit("homeBurgled", [target.id], { missingTokens: amount, suspected: false });
             U.message("underworld.burglary.success", { money: amount, name: U.name(target) }, "good");
+            U.foldMissionNotice("underworld.mission.ready", "underworld.burglary.success", true);
         } else {
             U.failOperation(m, target, "burglary");
             setup.PlayerState.adjustStress(5);
             U.message("underworld.burglary.failure", { name: U.name(target) }, "bad");
+            U.foldMissionNotice("underworld.mission.failed", "underworld.burglary.failure", false);
         }
         U.refresh(); return true;
+    };
+    /* One click, one result: the generic mission notice ("the job is done,
+     * report with N tokens" / "the attempt went wrong") is folded into the
+     * scene's own result instead of appearing as a second outcome. The
+     * report instruction is kept as a note under the scene. */
+    U.foldMissionNotice = function (genericKey, sceneKey, keepAsNote) {
+        const transaction = setup.ActionResults && setup.ActionResults._transaction;
+        if (!transaction || !Array.isArray(transaction.results)) return false;
+        const generic = transaction.results.find(item => item && item.key === genericKey);
+        const scene = transaction.results.find(item => item && item.key === sceneKey);
+        if (!generic || !scene) return false;
+        if (keepAsNote && generic.text) scene.extra = scene.extra ? `${generic.text}\n\n${scene.extra}` : generic.text;
+        transaction.results.splice(transaction.results.indexOf(generic), 1);
+        if (transaction.identities && generic._identity) transaction.identities.delete(generic._identity);
+        return true;
     };
     U.reportMission = function () {
         if(U.ensure().mission?.kind==="mycelium082")return setup.UnderworldBusinessStreet?.reportMission()||false;
@@ -657,10 +676,8 @@ setup.UnderworldCareer = setup.UnderworldCareer || {};
     };
     U.renderMission = function (content) {
         const s = U.ensure(), m = s.mission;
-        const message = document.createElement("p"); message.className = "central-modal-lead";
-        const grade = setup.t("underworld.rank." + s.grade);
-        message.textContent = setup.t("underworld.meeting.status", { grade, jobs:s.jobsCompleted, tribute:s.totalTribute, crimes:s.crimes });
-        content.appendChild(message);
+        // No counter line in the middle of the boss's words: members read their
+        // progress at the end of the meeting and their grade in the bar panel.
         if (["exiled", "resigned"].includes(s.status)) { U.renderText(content, s.status === "resigned" ? "underworld.meeting.resigned" : "underworld.meeting.exiled"); return; }
         if (s.status === "leader") { U.renderText(content, "underworld.meeting.leader"); return; }
         if (s.status === "outsider") {

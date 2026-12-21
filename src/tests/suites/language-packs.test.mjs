@@ -2,7 +2,7 @@
  * The full bundle used by every other test is the reference: the main bundle
  * plus one pack must give exactly the same text tables, and the main bundle
  * alone must start without error and keep every English text. */
-import { createBundle } from "../../build/javascript-tools.mjs";
+import { createBundle, computeBuildId } from "../../build/javascript-tools.mjs";
 import { planLanguagePacks, createLanguagePack, createHeadPreloader, packLanguageOf } from "../../build/language-packs.mjs";
 import { createRuntime } from "../runtime-fixture.mjs";
 import vm from "node:vm";
@@ -86,6 +86,35 @@ export function registerLanguagePacksTests(h) {
             console.warn = warn;
         }
         assert.equal(runtime.setup.LanguagePacks.isReady("hu"), false);
+    });
+
+    testAt(3000.071, "language packs: a pack from another build of the same version is applied but reported", () => {
+        const load = pack => {
+            const runtime = createRuntime(mainBundle);
+            new vm.Script(pack).runInContext(runtime.context);
+            const warn = console.warn;
+            console.warn = () => {};
+            try { runtime.setup.LanguagePacks.apply("fr"); } finally { console.warn = warn; }
+            return runtime.setup.LanguagePacks;
+        };
+        const pack = createLanguagePack(validation, split, "fr");
+        const line = `    build: ${JSON.stringify(validation.buildId)},`;
+        assert(pack.includes(line), "the pack carries the build id");
+        assert(mainBundle.includes(`setup.BUILD_ID = ${JSON.stringify(validation.buildId)};`));
+        assert.equal(load(pack).mismatched.has("fr"), false);
+        for (const other of ['    build: "000000000000",', ""]) {
+            const packs = load(pack.replace(line, other));
+            assert.equal(packs.isReady("fr"), true);
+            assert.equal(packs.mismatched.has("fr"), true);
+        }
+    });
+
+    testAt(3000.072, "language packs: any source change gives another build id", () => {
+        const modules = [{ path: "a.js", source: "one" }];
+        const id = computeBuildId("0.4.1", modules);
+        assert.equal(computeBuildId("0.4.1", [{ path: "a.js", source: "one" }]), id);
+        assert.notEqual(computeBuildId("0.4.1", [{ path: "a.js", source: "two" }]), id);
+        assert(createHeadPreloader(validation, split).includes(`-${validation.buildId}"`));
     });
 
     testAt(3000.08, "language packs: the head preloader asks for the right file", () => {

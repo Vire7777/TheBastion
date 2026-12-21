@@ -9,6 +9,7 @@ Object.assign(setup.translations.en, {
     "ui.sidebar.restart": "RESTART",
     "ui.notSelected": "Not selected",
     "modal.close": "Close",
+    "modal.renderError": "Something went wrong while displaying this scene. You can close it and carry on.",
     "ui.unknown": "Unknown",
     "ui.none": "None"
 });

@@ -144,6 +144,7 @@ Object.assign(setup.translations.es, {
     "inventory.items": "Posesiones",
     "inventory.empty": "No llevas ningún otro objeto.",
     "ui.game.version": "Versión {version}",
+    "ui.game.mixedFiles": "archivos de dos compilaciones distintas, reinstala el juego",
     "inventory.capacity": "Capacidad de carga",
     "inventory.capacityValue": "{count} / {capacity} objetos",
     "inventory.equipment": "Equipo",

@@ -9,6 +9,7 @@ Object.assign(setup.translations.fr, {
     "ui.sidebar.restart": "RECOMMENCER",
     "ui.notSelected": "Non sélectionné",
     "modal.close": "Fermer",
+    "modal.renderError": "Un problème est survenu en affichant cette scène. Vous pouvez la fermer et continuer.",
     "ui.unknown": "Inconnu",
     "ui.none": "Aucun"
 });

@@ -10,7 +10,8 @@ Object.assign(setup.translations.hu, {
     "ui.notSelected": "Nincs kiválasztva",
     "ui.unknown": "Ismeretlen",
     "ui.none": "Nincs",
-    "modal.close": "Bezárás"
+    "modal.close": "Bezárás",
+    "modal.renderError": "Hiba történt a jelenet megjelenítésekor. Bezárhatod, és folytathatod."
 });
 Object.assign(setup.translations.hu, {
     "resource.foodRations": "élelmiszeradagok",

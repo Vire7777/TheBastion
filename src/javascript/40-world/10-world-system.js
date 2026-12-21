@@ -467,6 +467,24 @@ setup.GameModal._captureInstalled = false;
 setup.GameModal.guardTransition = function (duration = setup.GameModal.CLICK_TRANSITION_MS) {
     setup.GameModal._transitionUntil = Math.max(setup.GameModal._transitionUntil || 0, Date.now() + duration);
 };
+/* Wall-clock moment of a physical input. event.timeStamp is on the monotonic
+ * clock (performance.now), which stops while a phone sleeps, whereas Date.now
+ * keeps running. Adding it to performance.timeOrigin therefore drifts behind
+ * Date.now by the whole time the device slept: after the screen had been off,
+ * every later click looked older than the guard window and was swallowed,
+ * including the modal's X, and the game seemed frozen until restarted.
+ * Measure the event's AGE on the monotonic clock instead (both ends on the
+ * same clock, so sleep cancels out) and subtract it from Date.now. */
+setup.GameModal.eventEpoch = function (event) {
+    const now = Date.now();
+    const stamp = Number(event && event.timeStamp);
+    if (!Number.isFinite(stamp) || stamp <= 0) return now;
+    if (stamp > 1000000000000) return stamp; // legacy engines: already an epoch time
+    if (typeof performance === "undefined" || typeof performance.now !== "function") return now;
+    const age = performance.now() - stamp;
+    if (!Number.isFinite(age) || age < 0) return now;
+    return now - Math.min(age, 60000);
+};
 setup.GameModal.installTransitionGuard = function () {
     if (setup.GameModal._captureInstalled || typeof document === "undefined"
         || typeof document.addEventListener !== "function") return;
@@ -474,11 +492,7 @@ setup.GameModal.installTransitionGuard = function () {
     const suppress = event => {
         // Event delivery can be delayed 400-900 ms by SugarCube/save compression.
         // Trust the moment of physical input, not when the busy UI processes it.
-        const stamp = Number(event.timeStamp);
-        const stampEpoch = Number.isFinite(stamp) && stamp > 0
-            ? (stamp > 1000000000000 ? stamp : (typeof performance !== "undefined"
-                && Number.isFinite(performance.timeOrigin) ? performance.timeOrigin + stamp : Date.now()))
-            : Date.now();
+        const stampEpoch = setup.GameModal.eventEpoch(event);
         if (stampEpoch >= setup.GameModal._transitionUntil) return;
         // An intentional press on the new panel's X after it appeared must
         // never be mistaken for a queued click on the previous panel.
@@ -673,7 +687,33 @@ setup.GameModal.open = function (title, renderContent, className, onClose, optio
         }
     });
 
-    renderContent(content);
+    try {
+        renderContent(content);
+    } catch (error) {
+        // A scene that fails half-way must never leave a locked window with
+        // no button: the player could only kill the game. Unlock it, show the
+        // X and a plain way out, and keep the error visible for the beta log.
+        if (typeof console !== "undefined" && typeof console.error === "function")
+            console.error("Modal content failed:", className, error);
+        setup.GameModal._locked = false;
+        setup.GameModal._recoveryLocked = false;
+        close.hidden = false;
+        close.disabled = false;
+        close.addEventListener("click", setup.GameModal.close);
+        settings.locked = false;
+        const notice = document.createElement("p");
+        notice.className = "soupir-modal-error";
+        notice.textContent = setup.t("modal.renderError", {}, "Something went wrong while displaying this scene.");
+        const leave = document.createElement("button");
+        leave.type = "button";
+        leave.className = "central-action";
+        leave.textContent = setup.t("modal.close");
+        leave.addEventListener("click", () => {
+            setup.GameModal.close({ force: true });
+            if (typeof State !== "undefined" && State.passage && setup.Navigation?.refresh) setup.Navigation.refresh(State.passage);
+        });
+        content.append(notice, leave);
+    }
     // Reset the protection AFTER the replacement screen has been populated.
     // SugarCube/save compression can take >1s; a physical double click made
     // 320ms after the first must not hit the newly rendered action while its
@@ -1417,6 +1457,9 @@ setup.GameUI.renderTitleVersion = function () {
         title.insertAdjacentElement("afterend", version);
     }
     version.textContent = setup.t("ui.game.version", { version: setup.GAME_VERSION || "dev" });
+    // Program and texts from two different builds: tell the player why.
+    if (setup.LanguagePacks?.mismatched?.has(setup.getLanguage()))
+        version.textContent += ` — ${setup.t("ui.game.mixedFiles")}`;
 
     let bastionName = Array.from(title.parentElement.children).find(element => element.classList && element.classList.contains("sidebar-bastion-name"));
     if (!bastionName) {

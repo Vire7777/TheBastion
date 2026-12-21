@@ -222,6 +222,9 @@ setup.ActionResults.captureChanged = function () {
     setup.ActionResults.PATHS.forEach((path, index) => {
         const current = setup.ActionResults._pathValue(path);
         if (!current || setup.ActionResults.resultSignature320(current) === transaction.before[index]) return;
+        // Something that happened elsewhere while time passed (a Council vote
+        // during the player's sleep) is not the outcome of this click.
+        if (typeof current === "object" && current.background === true) return;
         if (typeof current === "string" && path[path.length - 1] === "lastResultKey") {
             const civic = setup.WorldState.get("councilHouse", null)?.politics?.civic;
             setup.ActionResults.note({ key: current, values: civic?.lastResultParams || {},

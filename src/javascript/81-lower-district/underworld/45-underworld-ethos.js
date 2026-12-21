@@ -205,6 +205,14 @@ setup.UnderworldEthos = setup.UnderworldEthos || {};
     U.actions=function (container) {
         priorBarActions.call(this,container);
         if (!U.barOpen() || E.state().favoriteKnown || E.state().rumourDay===E.day()) return;
+        // The gossip belongs to the network's own panel, next to its other actions.
+        const lists=typeof container.querySelectorAll==="function"
+            ? container.querySelectorAll("section[data-ui-icon='handshake'] .central-action-list") : [];
+        const panelList=lists.length ? lists[lists.length-1] : null;
+        if (panelList) {
+            setup.DistrictUI.addButton(panelList,setup.t("underworld071.gossip.ask"),()=>E.gossip());
+            return;
+        }
         const row=document.createElement("div");row.className="central-inline-actions";
         setup.DistrictUI.addButton(row,setup.t("underworld071.gossip.ask"),()=>E.gossip());
         container.appendChild(row);

@@ -5,7 +5,7 @@
 | Dossier | Contenu | À lire ? |
 |---|---|---|
 | `current/` | Règles en vigueur : architecture, canon politique, charte d'écriture, contrats (EventLedger, StateAccess, districts), catalogues d'outils, procédure de release et de QA. | **Oui, avant toute modification.** |
-| `design/` | Anciens GDD/TDD v0.2, feuille de route, rapport v0.0.53i. | Pour retrouver une intention de départ. |
+| `design/` | TDD v0.2 et rapport v0.0.53i de **SOUPIR: Beyond Survival** (anciennes copies ; les versions à jour sont dans le projet BeyondSurvival). | Non : ne concerne pas The Bastion. |
 | `history/releases/` | `RELEASE-v0.3.x` et `RELEASE_QA_v0.3.x` : notes de version et preuves de QA. | Historique. |
 | `history/reprises/` | `REPRISE-*` : notes de reprise entre sessions. | Historique. |
 | `history/changelogs/` | Tous les `CHANGELOG-*` (v0.2.x, thématiques). | Historique. |

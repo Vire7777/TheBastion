@@ -24,6 +24,8 @@ setup.translations = setup.translations || {};
 setup.LanguagePacks = {
     STORAGE_KEY: "soupir-the-bastion.language",
     _applied: new Set(),
+    /* Packs that come from another build of this same version. */
+    mismatched: new Set(),
     /* Increases whenever a pack adds texts, for caches built from them. */
     revision: 0,
     _pending: Object.create(null),
@@ -43,6 +45,12 @@ setup.LanguagePacks = {
             console.warn(`Language pack ${code} is for version ${pack.version}, not ${setup.GAME_VERSION}.`);
             return false;
         }
+        /* Same version number but another build: its texts still help more than
+         * English alone, but some will be missing. Say so on screen. */
+        if (setup.BUILD_ID && pack.build !== setup.BUILD_ID) {
+            console.warn(`Language pack ${code} comes from build ${pack.build || "unknown"}, not ${setup.BUILD_ID}.`);
+            setup.LanguagePacks.mismatched.add(code);
+        }
         pack.apply(setup);
         setup.LanguagePacks._applied.add(code);
         setup.LanguagePacks.revision += 1;
@@ -61,7 +69,7 @@ setup.LanguagePacks = {
         }
         const pending = setup.LanguagePacks._pending;
         if (!pending[code]) {
-            const version = encodeURIComponent(String(setup.GAME_VERSION || ""));
+            const version = encodeURIComponent([setup.GAME_VERSION, setup.BUILD_ID].filter(Boolean).join("-"));
             pending[code] = (typeof importScripts === "function"
                 ? importScripts(`assets/i18n/${code}.js?v=${version}`)
                 : Promise.reject(new Error("importScripts is unavailable")))

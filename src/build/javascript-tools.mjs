@@ -23,6 +23,15 @@ export function readGameVersion(versionPath = DEFAULT_VERSION_PATH) {
     return version;
 }
 
+/* Fingerprint of every source module. The version number alone cannot tell two
+ * different builds of the same version apart: the program and its language
+ * packs both carry this id, so files from two builds are recognised. */
+export function computeBuildId(gameVersion, moduleSources) {
+    const hash = crypto.createHash("sha256").update(gameVersion, "utf8");
+    for (const module of moduleSources) hash.update(`\0${module.path}\0${module.source}`, "utf8");
+    return hash.digest("hex").slice(0, 12);
+}
+
 function toPosix(value) {
     return value.split(path.sep).join("/");
 }
@@ -402,6 +411,7 @@ export function loadAndValidateManifest(manifestPath = DEFAULT_MANIFEST_PATH) {
         manifest,
         rawManifest,
         gameVersion,
+        buildId: computeBuildId(gameVersion, moduleSources),
         absoluteManifestPath,
         manifestDirectory,
         sourceRoot,
@@ -440,7 +450,7 @@ export function createBundle(validation, { developerTools = false, split = null 
         " */"
     ].join("\n");
 
-    const generatedVersion = `/* Generated from src/version.json and build profile. */\nsetup.GAME_VERSION = ${JSON.stringify(validation.gameVersion)};\nsetup.DEVELOPER_TOOLS = ${developerTools === true};\nsetup.LANGUAGE_PACKS = ${JSON.stringify(split ? split.languages : [])};`;
+    const generatedVersion = `/* Generated from src/version.json and build profile. */\nsetup.GAME_VERSION = ${JSON.stringify(validation.gameVersion)};\nsetup.BUILD_ID = ${JSON.stringify(validation.buildId)};\nsetup.DEVELOPER_TOOLS = ${developerTools === true};\nsetup.LANGUAGE_PACKS = ${JSON.stringify(split ? split.languages : [])};`;
     // Packs preloaded by the page head are applied once every module exists.
     const footer = split ? "\n\n/* Generated: apply the language pack preloaded by the page head. */\nsetup.LanguagePacks.applyPreloaded();" : "";
     // One strict directive for the WHOLE generated script, before build metadata.

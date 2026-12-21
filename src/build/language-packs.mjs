@@ -112,6 +112,7 @@ export function createLanguagePack(validation, split, language) {
         " */",
         "(window.SoupirLanguagePacks = window.SoupirLanguagePacks || {})[" + JSON.stringify(language) + "] = {",
         `    version: ${JSON.stringify(validation.gameVersion)},`,
+        `    build: ${JSON.stringify(validation.buildId)},`,
         "    apply: function (setup) {",
         "\"use strict\";",
         body,
@@ -128,7 +129,8 @@ export function createLanguagePack(validation, split, language) {
  * setup.detectBrowserLanguageName(). */
 export function createHeadPreloader(validation, split) {
     const packs = JSON.stringify(split.languages);
-    const version = encodeURIComponent(validation.gameVersion);
+    // The build id also keeps a browser from reusing the pack of an older build.
+    const version = `${encodeURIComponent(validation.gameVersion)}-${validation.buildId}`;
     return `<script id="soupir-language-preload">
 (function () {
     var packs = ${packs};

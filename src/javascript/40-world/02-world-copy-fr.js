@@ -144,6 +144,7 @@ Object.assign(setup.translations.fr, {
     "location.description.12": "Les salles publiques de la Maison des Assemblées accueillent des cultes qui n'ont pas la même idée du salut. Le Cercle se réunit ouvertement. D'autres croyances se suivent plus discrètement, par des noms, des fils et des interprétations du Bourdon. Derrière certaines portes, on prie à voix haute ; derrière d'autres, on se tait quand vous entrez.",
     "location.description.13": "Les quartiers hauts ont leurs propres murs. Les passages sont plus propres, le bruit plus lointain. On pourrait presque oublier le reste du bastion. Presque : quand le vent tourne, la cendre passe quand même par-dessus.",
     "ui.game.version": "Version {version}",
+    "ui.game.mixedFiles": "fichiers de deux compilations différentes, réinstallez le jeu",
     "inventory.capacity": "Capacité de transport",
     "inventory.capacityValue": "{count} / {capacity} objets",
     "inventory.equipment": "Équipement",

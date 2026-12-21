@@ -902,6 +902,12 @@ setup.CouncilHouse.resolvePoliticalVote = function (politics) {
     });
     if (state.history.length > 24) state.history.splice(0, state.history.length - 24);
     state.lastResult = setup.EventLedger.prepareResult("CouncilHouse", { key: `council.politics.vote.${proposal.result}`, params: { yes, no }, tone: proposal.result === "passed" ? "good" : "neutral" });
+    // The vote happens on the Council's own clock. Unless the player is in the
+    // Council House to hear it, it is not the outcome of what they just did
+    // (sleeping, working...): it stays on the Council's board, not in the
+    // action-result window.
+    if (state.lastResult && Number(setup.WorldState.locationId()) !== setup.CouncilHouse.LOCATION_ID)
+        state.lastResult.background = true;
     if (setup.CouncilAutonomy?.afterVote)
         setup.CouncilAutonomy.afterVote(state, proposal);
     return proposal;

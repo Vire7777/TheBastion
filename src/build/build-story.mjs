@@ -115,14 +115,6 @@ try {
         console.log(`Custom assets overlaid from ${assembledAssets.override}; missing files supplied by bundled src/assets.`);
     }
 
-    const packDestination = path.join(outputDir, "assets", "i18n");
-    fs.rmSync(packDestination, { recursive: true, force: true });
-    if (!inlineLanguages) {
-        fs.mkdirSync(packDestination, { recursive: true });
-        for (const file of fs.readdirSync(packCache)) fs.copyFileSync(path.join(packCache, file), path.join(packDestination, file));
-        console.log(`Language packs: ${fs.readdirSync(packDestination).join(", ")} -> ${packDestination}`);
-    }
-
     if (options.favicon) {
         if (!fs.existsSync(options.favicon)) throw new Error(`Favicon does not exist: ${options.favicon}`);
         fs.copyFileSync(options.favicon, path.join(outputDir, "favicon.ico"));
@@ -137,6 +129,16 @@ try {
         bundle
     ];
     run(options.tweego, tweegoArgs, options.storyformats ? { TWEGO_PATH: options.storyformats } : {});
+
+    // Only once Tweego has succeeded: a failed build must not leave the previous
+    // HTML next to new language packs.
+    const packDestination = path.join(outputDir, "assets", "i18n");
+    fs.rmSync(packDestination, { recursive: true, force: true });
+    if (!inlineLanguages) {
+        fs.mkdirSync(packDestination, { recursive: true });
+        for (const file of fs.readdirSync(packCache)) fs.copyFileSync(path.join(packCache, file), path.join(packDestination, file));
+        console.log(`Language packs: ${fs.readdirSync(packDestination).join(", ")} -> ${packDestination}`);
+    }
 
     const bytes = fs.readFileSync(options.output);
     const hash = crypto.createHash("sha256").update(bytes).digest("hex");

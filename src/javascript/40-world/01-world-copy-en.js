@@ -144,6 +144,7 @@ Object.assign(setup.translations.en, {
     "location.description.12": "The Assembly House's public rooms host faiths that disagree about salvation. The Circle meets openly. Other beliefs are followed more quietly, through names, threads and interpretations of the Hum. Behind some doors, people pray out loud; behind others, they fall silent when you walk in.",
     "location.description.13": "The upper quarters have walls of their own. The passages are cleaner, the noise farther away. You could almost forget the rest of the bastion. Almost: when the wind turns, the ash still comes over the top.",
     "ui.game.version": "Version {version}",
+    "ui.game.mixedFiles": "game files come from two different builds, reinstall the game",
     "inventory.capacity": "Carrying capacity",
     "inventory.capacityValue": "{count} / {capacity} objects",
     "inventory.equipment": "Equipment",
