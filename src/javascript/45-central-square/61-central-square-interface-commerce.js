@@ -5,6 +5,17 @@
  * Market, notice board and career modals.
  */
 
+/* After a trade the stall stays open with the outcome shown inside it. If the
+ * market closed meanwhile, leave it: the result then has its own window. */
+setup.CentralSquare.continueAtStall = function (kind) {
+    if (!setup.CentralSquare.marketIsOpen()) {
+        setup.GameModal.close({ silent: true });
+        setup.CentralSquare.refresh();
+        return;
+    }
+    setup.DistrictUI.keepShopOpen(() => setup.CentralSquare.openMarketModal(kind));
+};
+
 setup.CentralSquare.openMarketModal = function (stallKind = "food") {
     // v110: the two ordinary-goods counters share the original market service
     // and its single inventory, stock, price shifts and negotiation outcome.
@@ -52,9 +63,12 @@ setup.CentralSquare.openMarketModal = function (stallKind = "food") {
             details.textContent = setup.t("central.market.itemDetails", { price, stock });
             const actions = document.createElement("div");
             actions.className = "central-inline-actions";
-            setup.CentralSquare.addButton(actions, setup.t("central.market.buy", { price }), () => {
-                setup.CentralSquare.buyItem(item.id);
-                setup.CentralSquare.openMarketModal(kind);
+            const quantity = setup.DistrictUI.addQuantity(actions, setup.CentralSquare.maxPurchase(item.id), count => {
+                buy.textContent = setup.t("central.market.buy", { price: price * count });
+            });
+            const buy = setup.CentralSquare.addButton(actions, setup.t("central.market.buy", { price }), () => {
+                setup.CentralSquare.buyItem(item.id, quantity.count);
+                setup.CentralSquare.continueAtStall(kind);
             }, {
                 disabled: stock <= 0 || !setup.CentralSquare.marketIsOpen() || Number(setup.Economy.tokens()) < price || (setup.Inventory && !setup.Inventory.canAdd(item.type === "resource" ? Math.max(1, Number(item.amount) || 1) : 1)),
                 disabledReason:setup.t(!setup.CentralSquare.marketIsOpen() ? "central316.reason.closed"
@@ -65,7 +79,7 @@ setup.CentralSquare.openMarketModal = function (stallKind = "food") {
             if (["foodRation", "waterFlask"].includes(item.id) && Number(setup.Economy.tokens()) < price) {
                 setup.CentralSquare.addButton(actions, setup.t("economy.credit.market"), () => {
                     setup.CentralSquare.buyItemOnCredit(item.id);
-                    setup.CentralSquare.openMarketModal(kind);
+                    setup.CentralSquare.continueAtStall(kind);
                 }, { disabled: !setup.CentralSquare.canBuyItemOnCredit(item.id), disabledReason:setup.t("central316.reason.credit") });
             }
             card.append(name);
@@ -107,7 +121,7 @@ setup.CentralSquare.openMarketModal = function (stallKind = "food") {
                     const price = setup.CentralSquare.objectStallBuybackPrice(id);
                     setup.CentralSquare.addButton(row, setup.t("central.market.sell", { price }), () => {
                         setup.CentralSquare.sellItem(id, "objects");
-                        setup.CentralSquare.openMarketModal(kind);
+                        setup.CentralSquare.continueAtStall(kind);
                     }, {
                         disabled: !setup.CentralSquare.marketIsOpen() || !buybackAvailable ||
                             (setup.Inventory && setup.Inventory.findRemovableIndex(id, {sealedOnly:true}) < 0),
@@ -129,7 +143,7 @@ setup.CentralSquare.openMarketModal = function (stallKind = "food") {
                     setup.CentralSquare.addButton(row, setup.t("story243.plush.buyBack", {price:6}), () => {
                         if (setup.StoryObjects.buyBack("central")) {
                             setup.GameTime.advance(15);
-                            setup.CentralSquare.openMarketModal(kind);
+                            setup.CentralSquare.continueAtStall(kind);
                         }
                     }, {disabled: !setup.CentralSquare.marketIsOpen() || !setup.Inventory.canAdd(1) || Number(setup.Economy.tokens()) < 6});
                     content.appendChild(row);

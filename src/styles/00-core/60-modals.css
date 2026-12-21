@@ -130,3 +130,29 @@ body.soupir-modal-open {
 .action-result-318-entry p { margin: 0.25rem 0; line-height: 1.6; white-space: pre-line; }
 .action-result-318-entry strong { display:block; margin-bottom: 0.4rem; color: var(--copper-light); }
 .action-result-318-entry .story-discovery-note { margin-top: 0.75rem; font-style: italic; }
+
+/* Shops stay open after a trade: outcome on top, quantity next to the price. */
+.shop-notice {
+    position: sticky;
+    top: -1rem;
+    z-index: 2;
+    margin: 0 0 0.9rem;
+    padding: 0.55rem 0.85rem;
+    background: #211c17;
+    border: 1px solid rgba(212, 154, 109, 0.5);
+    border-left-width: 3px;
+}
+.shop-quantity { display: inline-flex; align-items: center; gap: 0.35rem; }
+.shop-quantity-step {
+    min-width: 2.5rem;
+    min-height: 2.5rem;
+    padding: 0;
+    color: #e7c7a6;
+    background: #241d18;
+    border: 1px solid #77583e;
+    border-radius: 3px;
+    font-size: 1.15rem;
+    line-height: 1;
+}
+.shop-quantity-step:disabled { opacity: 0.4; cursor: not-allowed; }
+.shop-quantity-value { min-width: 1.8rem; color: var(--text-light); text-align: center; font-variant-numeric: tabular-nums; }

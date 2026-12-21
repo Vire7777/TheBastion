@@ -165,6 +165,7 @@ Object.assign(setup.translations.es, {
     "central.result.outOfStock": "La última unidad de esa mercancía ya se ha vendido.",
     "central.result.notEnoughMoney": "Necesitas {price} fichas y no las tienes.",
     "central.result.bought": "Compras {item} por {price} fichas.",
+    "central.result.boughtMany": "{item} × {count}: pagas {price} fichas.",
     "central.result.sold": "Un vendedor acepta {item} y te paga {price} fichas.",
     "central.result.vendorRefuses": "Los vendedores del mercado público no quieren comprarte eso.",
     "central.result.haggleAlready": "Hoy ya has puesto a prueba la paciencia de los vendedores.",

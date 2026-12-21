@@ -49,6 +49,49 @@ export function registerMarketAssortment110Tests(h) {
         assert.strictEqual(C.marketAssortment110('food').find(x=>x.id==='foodRation'),C.MARKET_ITEMS.find(x=>x.id==='foodRation'));
         assert.strictEqual(C.marketAssortment110('objects').find(x=>x.id==='workGloves'),C.MARKET_ITEMS.find(x=>x.id==='workGloves'));
     });
+    test('several units are bought in one visit, for the exact price, stock and time', () => {
+        const C=reset(), stock=C.ensure().stock;
+        stock.waterFlask=5;
+        const price=C.dailyPrice('waterFlask'), water=setup.Economy.supply('waterFlasks');
+        const tokens=setup.Economy.tokens(), minute=setup.WorldState.absoluteMinute();
+        const each=C.item('waterFlask').amount;
+        assert.equal(C.buyItem('waterFlask',3),true);
+        assert.equal(setup.Economy.supply('waterFlasks')-water,3*each);
+        assert.equal(tokens-setup.Economy.tokens(),3*price);
+        assert.equal(stock.waterFlask,2);
+        assert.equal(setup.WorldState.absoluteMinute()-minute,15);
+        assert.equal(C.ensure().lastResult.key,'central.result.boughtMany');
+        assert.equal(C.buyItem('waterFlask',3),false,'never more than the stock');
+        assert.equal(stock.waterFlask,2);
+    });
+    test('the quantity is limited by stock, purse and bag', () => {
+        const C=reset(), stock=C.ensure().stock;
+        stock.workGloves=4;
+        assert.equal(C.maxPurchase('workGloves'),Math.min(4,setup.Inventory.freeSpace()));
+        const price=C.dailyPrice('workGloves');
+        setup.Economy.changeTokens(2*price+price-1-setup.Economy.tokens());
+        assert.equal(C.maxPurchase('workGloves'),Math.min(2,setup.Inventory.freeSpace()));
+        assert.equal(C.buyItem('workGloves',3),false);
+        assert.equal(C.buyItem('workGloves',2),true);
+        assert.equal(setup.Economy.inventory().filter(id=>id==='workGloves').length,2);
+        stock.workGloves=0;
+        assert.equal(C.maxPurchase('workGloves'),0);
+    });
+    test('a result shown inside the open stall is not shown again in a separate window', () => {
+        const C=reset(), A=setup.ActionResults, saved=A._transaction;
+        const queued=A.state().queue.length;
+        const transaction={label:'',results:[],identities:new Set(),before:A.snapshot()};
+        A._transaction=transaction;
+        try {
+            C.ensure().stock.waterFlask=5;
+            C.buyItem('waterFlask',2);
+            const taken=A.takeInline();
+            assert.equal(taken.length,1);
+            assert.equal(taken[0].key,'central.result.boughtMany');
+            A.end(transaction);
+            assert.equal(A.state().queue.length,queued);
+        } finally { A._transaction=saved; }
+    });
     test('objects counter is unavailable until discovered, unlike the food counter', () => {
         const C=reset();
         assert.equal(C.openMarketModal('objects'),false);

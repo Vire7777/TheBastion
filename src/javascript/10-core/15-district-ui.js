@@ -302,6 +302,66 @@ setup.ActionResults.end = function (transaction) {
 setup.ActionResults.shouldHideInline = function (result) {
     return Boolean(result && result._actionModal318);
 };
+/* The player has read these results: record them once in the ledger. */
+setup.ActionResults.observe = function (results) {
+    results.forEach(item => {
+        if (item.key && item.recordLedger !== false && setup.EventLedger) {
+            const prepared = setup.EventLedger.prepareResult(item.source, {
+                key: item.key, values: item.values, tone: item.tone
+            }, item.meta);
+            setup.EventLedger.observeResult(prepared);
+        }
+        // Dealer testimony was historically learned only if its report
+        // node was actually shown. Moving the node into this modal must
+        // not silently erase that player knowledge.
+        const testimony = item.meta?.testimony;
+        if (testimony && setup.EventLedger?.findRecord?.(testimony.eventId)) {
+            setup.EventLedger.teach(testimony.eventId, "player", {
+                key: `art107.dealer.report.${testimony.kind}`,
+                evidenceKind: "testimony", sourceId: testimony.sellerId,
+                firsthand: true, level: 2, reliability: "personalAccount"
+            });
+        }
+    });
+};
+setup.ActionResults.renderEntries = function (container, results) {
+    results.forEach(item => {
+        const block = document.createElement("div");
+        block.className = `action-result-318-entry is-${item.tone}`;
+        if (item.title) {
+            const heading = document.createElement("strong");
+            heading.textContent = item.title;
+            block.appendChild(heading);
+        }
+        const paragraph = document.createElement("p");
+        paragraph.textContent = setup.ActionResults.displayText322(item);
+        block.appendChild(paragraph);
+        if (item.extra) {
+            const note = document.createElement("p");
+            note.className = "story-discovery-note";
+            note.textContent = item.extra;
+            block.appendChild(note);
+        }
+        container.appendChild(block);
+    });
+};
+/* Withdraw the results of the click in progress so that the caller shows them
+ * itself (an open shop) instead of the separate result window. */
+setup.ActionResults.takeInline = function () {
+    const transaction = setup.ActionResults._transaction;
+    if (!transaction) return [];
+    setup.ActionResults.captureChanged();
+    const results = transaction.results.splice(0);
+    transaction.identities.clear();
+    // What was just taken must not be captured again when the click ends.
+    transaction.before = setup.ActionResults.snapshot();
+    // Preparing a ledger record announces it to the click in progress: pause
+    // that click, or the result would come back in the separate window.
+    setup.ActionResults._transaction = null;
+    try { setup.ActionResults.observe(results); }
+    finally { setup.ActionResults._transaction = transaction; }
+    return results;
+};
 setup.ActionResults.showNext = function () {
     if (setup.ActionResults._opening || typeof document === "undefined"
         || !document.body || !setup.GameModal) return false;
@@ -316,49 +376,13 @@ setup.ActionResults.showNext = function () {
         // Snapshot every text now: no later navigation, expulsion or save/load
         // may change the bet result the player is about to acknowledge.
         const opened = setup.GameModal.open(next.heading || setup.t("action318.title"), content => {
-            next.results.forEach(item => {
-                const block = document.createElement("div");
-                block.className = `action-result-318-entry is-${item.tone}`;
-                if (item.title) {
-                    const heading = document.createElement("strong");
-                    heading.textContent = item.title;
-                    block.appendChild(heading);
-                }
-                const paragraph = document.createElement("p");
-                paragraph.textContent = setup.ActionResults.displayText322(item);
-                block.appendChild(paragraph);
-                if (item.extra) {
-                    const note = document.createElement("p");
-                    note.className = "story-discovery-note";
-                    note.textContent = item.extra;
-                    block.appendChild(note);
-                }
-                content.appendChild(block);
-            });
+            setup.ActionResults.renderEntries(content, next.results);
         }, "action-result-318", () => setup.ActionResults.acknowledge(next.id),
         { persistOnOpen: true });
         if (opened === false) return false;
         if (!next.observed) {
             next.observed = true;
-            next.results.forEach(item => {
-                if (item.key && item.recordLedger !== false && setup.EventLedger) {
-                    const prepared = setup.EventLedger.prepareResult(item.source, {
-                        key: item.key, values: item.values, tone: item.tone
-                    }, item.meta);
-                    setup.EventLedger.observeResult(prepared);
-                }
-                // Dealer testimony was historically learned only if its report
-                // node was actually shown. Moving the node into this modal must
-                // not silently erase that player knowledge.
-                const testimony = item.meta?.testimony;
-                if (testimony && setup.EventLedger?.findRecord?.(testimony.eventId)) {
-                    setup.EventLedger.teach(testimony.eventId, "player", {
-                        key: `art107.dealer.report.${testimony.kind}`,
-                        evidenceKind: "testimony", sourceId: testimony.sellerId,
-                        firsthand: true, level: 2, reliability: "personalAccount"
-                    });
-                }
-            });
+            setup.ActionResults.observe(next.results);
         }
     } finally { setup.ActionResults._opening = false; }
     return true;
@@ -592,6 +616,64 @@ setup.DistrictUI.addButton = function (container, label, handler, options) {
         container.appendChild(explanation);
     }
     return button;
+};
+
+/* A shop stays open after a trade: redraw it at the same scroll position with
+ * the outcome at the top, so the player can go on buying. */
+setup.DistrictUI.keepShopOpen = function (open) {
+    const results = setup.ActionResults.takeInline();
+    const scroller = () => document.querySelector(".soupir-modal-content");
+    const position = Number(scroller()?.scrollTop) || 0;
+    open();
+    const content = scroller();
+    if (!content) return;
+    if (results.length) {
+        const notice = document.createElement("div");
+        notice.className = "shop-notice";
+        notice.setAttribute("role", "status");
+        setup.ActionResults.renderEntries(notice, results);
+        content.insertBefore(notice, content.firstChild);
+    }
+    content.scrollTop = position;
+};
+
+/* "- 3 +" selector. Returns an object whose count is read when buying. The
+ * steps are pure display: they spend no time and do not commit the save. */
+setup.DistrictUI.addQuantity = function (container, max, onChange) {
+    const limit = Math.max(1, Math.floor(Number(max) || 1));
+    const selection = { count: 1 };
+    if (limit < 2) return selection;
+    const group = document.createElement("div");
+    group.className = "shop-quantity";
+    group.setAttribute("role", "group");
+    group.setAttribute("aria-label", setup.t("ui.shop.quantity"));
+    const step = (label, name, delta) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "shop-quantity-step";
+        button.textContent = label;
+        button.setAttribute("aria-label", setup.t(name));
+        button.setAttribute("data-pilot-ui-only", "true");
+        button.addEventListener("click", () => {
+            selection.count = Math.max(1, Math.min(limit, selection.count + delta));
+            update();
+            onChange(selection.count);
+        });
+        return button;
+    };
+    const less = step("\u2212", "ui.shop.less", -1);
+    const more = step("+", "ui.shop.more", 1);
+    const value = document.createElement("output");
+    value.className = "shop-quantity-value";
+    const update = () => {
+        value.textContent = String(selection.count);
+        less.disabled = selection.count <= 1;
+        more.disabled = selection.count >= limit;
+    };
+    update();
+    group.append(less, value, more);
+    container.appendChild(group);
+    return selection;
 };
 
 setup.DistrictUI.addInfoRow = function (container, label, value, options) {

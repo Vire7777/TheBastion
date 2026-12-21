@@ -383,7 +383,7 @@ setup.GamingSupplies = setup.GamingSupplies || {};
             if(!setup.Housing.MATERIALS[id].sources.includes(source))continue;
             const price=setup.Housing.materialPrice(id,source);
             setup.DistrictUI.addButton(buttons,t("buy",{material:setup.Housing.materialName(id),price}),()=>{
-                if(M.buyDirect(id,source))setup.Housing.openMaterialShop(source);
+                if(M.buyDirect(id,source))setup.Housing.continueAtMaterialShop(source);
             },{disabled:!M.canBuyDirect(id,source)});
         }
         section.appendChild(buttons);container.appendChild(section);return result;

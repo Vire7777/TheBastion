@@ -165,6 +165,7 @@ Object.assign(setup.translations.hu, {
     "central.result.outOfStock": "Az utolsó darab is elfogyott ebből az áruból.",
     "central.result.notEnoughMoney": "{price} zsetonra lenne szükséged, de nincs ennyid.",
     "central.result.bought": "Megveszed ezt: {item}, {price} zsetonért.",
+    "central.result.boughtMany": "{item} × {count}: {price} zsetont fizetsz.",
     "central.result.sold": "Egy kereskedő átveszi ezt: {item}, és {price} zsetont fizet érte.",
     "central.result.vendorRefuses": "A nyílt piacon egyik kereskedő sem hajlandó ezt megvenni tőled.",
     "central.result.haggleAlready": "Ma már próbára tetted a kereskedők türelmét.",

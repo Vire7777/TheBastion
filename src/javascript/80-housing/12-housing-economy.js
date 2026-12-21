@@ -181,7 +181,13 @@ setup.Housing.renderMaterialShop = function (container, source, options) {
         });
         const actions = document.createElement("div");
         actions.className = "central-inline-actions";
-        setup.Housing.addButton(actions, setup.t("housing.materials.buy"), () => setup.Housing.buyMaterial(id, source), {
+        const affordable = price > 0 ? Math.floor((Number(setup.Economy.tokens()) || 0) / price) : 0;
+        const quantity = setup.DistrictUI.addQuantity(actions, Math.min(count, affordable), chosen => {
+            buy.textContent = chosen > 1
+                ? setup.t("housing.materials.buyMany", { count: chosen, price: price * chosen })
+                : setup.t("housing.materials.buy");
+        });
+        const buy = setup.Housing.addButton(actions, setup.t("housing.materials.buy"), () => setup.Housing.buyMaterial(id, source, quantity.count), {
             disabled: count < 1 || price < 1 || Number(setup.Economy.tokens()) < price
         });
         card.append(title, details, actions);
@@ -200,24 +206,37 @@ setup.Housing.openMaterialShop = function (source) {
     return true;
 };
 
-setup.Housing.buyMaterial = function (id, source) {
+/* The counter stays open after a purchase, unless it closed meanwhile. */
+setup.Housing.continueAtMaterialShop = function (source, wasOpen = true) {
+    if (wasOpen && !setup.Housing.materialSourceIsOpen(source)) {
+        setup.GameModal.close({ silent: true });
+        setup.Housing.refreshMaterialSource(source);
+        return;
+    }
+    setup.DistrictUI.keepShopOpen(() => setup.Housing.openMaterialShop(source));
+};
+
+setup.Housing.buyMaterial = function (id, source, quantity = 1) {
     const material = setup.Housing.MATERIALS[id];
     if (!material || !material.sources.includes(source)) return false;
     const stock = setup.Housing.sourceStock(source);
-    const price = setup.Housing.materialPrice(id, source);
-    if (price < 1 || (Number(stock[id]) || 0) < 1 || (Number(setup.Economy.tokens()) || 0) < price) return false;
-    stock[id] -= 1;
+    const count = Math.max(1, Math.floor(Number(quantity) || 1));
+    const price = setup.Housing.materialPrice(id, source) * count;
+    if (price < 1 || (Number(stock[id]) || 0) < count || (Number(setup.Economy.tokens()) || 0) < price) return false;
+    const wasOpen = setup.Housing.materialSourceIsOpen(source);
+    stock[id] -= count;
     setup.Economy.changeTokens(-(price));
-    setup.Housing.addMaterial(id, 1);
+    setup.Housing.addMaterial(id, count);
     setup.GameTime.advance(15);
-    const resultValues = { material: setup.Housing.materialName(id), price };
-    setup.Housing.ensure().lastResult = { key: "housing.result.materialBought", values: resultValues, tone: "good" };
+    const resultKey = count > 1 ? "housing.result.materialBoughtMany" : "housing.result.materialBought";
+    const resultValues = Object.assign({ material: setup.Housing.materialName(id), price }, count > 1 ? { count } : {});
+    setup.Housing.ensure().lastResult = { key: resultKey, values: resultValues, tone: "good" };
 
     if (source === "black" && State.passage === "BastionLowerMaterialDealer" && setup.LowerDistrict) {
-        setup.LowerDistrict.setResult("housing.result.materialBought", resultValues, "good");
+        setup.LowerDistrict.setResult(resultKey, resultValues, "good");
         setup.LowerDistrict.refresh();
     } else {
-        setup.Housing.openMaterialShop(source);
+        setup.Housing.continueAtMaterialShop(source, wasOpen);
     }
     return true;
 };

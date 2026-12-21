@@ -58,16 +58,29 @@ setup.CentralSquare.sellPrice = function (itemId) {
     return Math.max(0, Math.min(normalSellPrice, currentBuyPrice - 1));
 };
 
-setup.CentralSquare.buyItem = function (itemId) {
+/* How many of this item the player can take now: stock, purse and bag. */
+setup.CentralSquare.maxPurchase = function (itemId) {
+    const item = setup.CentralSquare.item(itemId);
+    if (!item) return 0;
+    const stock = Number(setup.CentralSquare.ensure().stock[itemId]) || 0;
+    const affordable = Math.floor((Number(setup.Economy.tokens()) || 0) / setup.CentralSquare.dailyPrice(itemId));
+    const units = item.type === "resource" ? Math.max(1, Number(item.amount) || 1) : 1;
+    const room = setup.Inventory ? Math.floor(setup.Inventory.freeSpace() / units) : Infinity;
+    return Math.max(0, Math.min(stock, affordable, room));
+};
+
+/* One purchase, whatever the quantity: 15 minutes at the counter. */
+setup.CentralSquare.buyItem = function (itemId, quantity = 1) {
     const state = setup.CentralSquare.ensure();
     const item = setup.CentralSquare.item(itemId);
-    const price = setup.CentralSquare.dailyPrice(itemId);
+    const count = Math.max(1, Math.floor(Number(quantity) || 1));
+    const price = setup.CentralSquare.dailyPrice(itemId) * count;
 
     if (!setup.CentralSquare.marketIsOpen()) {
         setup.CentralSquare.setResult("central.result.marketClosed", {}, "bad");
         return false;
     }
-    if (!item || (Number(state.stock[itemId]) || 0) <= 0) {
+    if (!item || (Number(state.stock[itemId]) || 0) < count) {
         setup.CentralSquare.setResult("central.result.outOfStock", {}, "bad");
         return false;
     }
@@ -76,23 +89,21 @@ setup.CentralSquare.buyItem = function (itemId) {
         return false;
     }
 
-    const carryingUnits = item.type === "resource" ? Math.max(1, Number(item.amount) || 1) : 1;
+    const carryingUnits = (item.type === "resource" ? Math.max(1, Number(item.amount) || 1) : 1) * count;
     if (setup.Inventory && !setup.Inventory.canAdd(carryingUnits)) {
         setup.CentralSquare.setResult("inventory.full", { count: setup.Inventory.count(), capacity: setup.Inventory.capacity() }, "bad");
         return false;
     }
     setup.Economy.changeTokens(-(price));
-    state.stock[itemId] -= 1;
+    state.stock[itemId] -= count;
     if (item.type === "resource") {
-        setup.Inventory.addSupply(item.resource, item.amount, { silent: true });
+        setup.Inventory.addSupply(item.resource, item.amount * count, { silent: true });
     } else {
-        setup.Inventory.addItem(item.id, { silent: true });
+        for (let unit = 0; unit < count; unit += 1) setup.Inventory.addItem(item.id, { silent: true });
     }
     setup.GameTime.advance(15);
-    setup.CentralSquare.setResult("central.result.bought", {
-        item: setup.CentralSquare.itemName(itemId),
-        price
-    }, "good");
+    setup.CentralSquare.setResult(count > 1 ? "central.result.boughtMany" : "central.result.bought",
+        Object.assign({ item: setup.CentralSquare.itemName(itemId), price }, count > 1 ? { count } : {}), "good");
     return true;
 };
 

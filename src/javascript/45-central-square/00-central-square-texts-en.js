@@ -165,6 +165,7 @@ Object.assign(setup.translations.en, {
     "central.result.outOfStock": "The last of that stock is already gone.",
     "central.result.notEnoughMoney": "You need {price} tokens and do not have them.",
     "central.result.bought": "You buy {item} for {price} tokens.",
+    "central.result.boughtMany": "{item} × {count}: you pay {price} tokens.",
     "central.result.sold": "A vendor takes {item} from you and pays {price} tokens.",
     "central.result.vendorRefuses": "The open market vendors will not buy that from you.",
     "central.result.haggleAlready": "You have already tested the vendors' patience today.",

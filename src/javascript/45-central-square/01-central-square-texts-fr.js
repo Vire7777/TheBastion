@@ -165,6 +165,7 @@ Object.assign(setup.translations.fr, {
     "central.result.outOfStock": "Le dernier exemplaire vient déjà de partir.",
     "central.result.notEnoughMoney": "Il vous faut {price} jetons et vous ne les avez pas.",
     "central.result.bought": "Vous achetez {item} pour {price} jetons.",
+    "central.result.boughtMany": "{item} × {count} : vous payez {price} jetons.",
     "central.result.sold": "Un vendeur prend {item} et vous paie {price} jetons.",
     "central.result.vendorRefuses": "Les vendeurs du marché public refusent de vous acheter cela.",
     "central.result.haggleAlready": "Vous avez déjà mis la patience des vendeurs à l’épreuve aujourd’hui.",

@@ -293,12 +293,13 @@ setup.ArtSites = setup.ArtSites || {};
         return s.shopStock[site];
     };
     R.shopPrice = (site, id) => Math.max(1, A.yardPrice(id) + (site === "market" ? 1 : 0));
-    R.buy = (site, id) => {
+    R.buy = (site, id, quantity = 1) => {
         if (!R.shopAt(site) || !R.COMMON.includes(id)) return false;
-        const stock = R.shopStock(site), price = R.shopPrice(site,id);
-        if (!(Number(stock[id]) > 0) || setup.Economy.tokens() < price || !setup.Inventory.canAdd(1)) return false;
-        if (!setup.Inventory.addItem(id, {silent:true})) return false;
-        stock[id] -= 1;
+        const count = Math.max(1, Math.floor(Number(quantity) || 1));
+        const stock = R.shopStock(site), price = R.shopPrice(site,id) * count;
+        if (!(Number(stock[id]) >= count) || setup.Economy.tokens() < price || !setup.Inventory.canAdd(count)) return false;
+        for (let unit = 0; unit < count; unit += 1) setup.Inventory.addItem(id, {silent:true});
+        stock[id] -= count;
         setup.Economy.changeTokens(-price);
         setup.GameTime.advance(15, {source:`art123:buy:${site}`});
         return true;
@@ -352,9 +353,19 @@ setup.ArtSites = setup.ArtSites || {};
             const price = R.shopPrice(site,id);
             const row = setup.ArtCareer.row(section, setup.Inventory.itemName(id),
                 setup.t("art123.shop.offer", {count, price}));
-            setup.DistrictUI.addButton(row, setup.t("art123.shop.buy"), () => {
-                if (!R.buy(site,id)) return;
-                if (site === "market") setup.Housing.openMaterialShop("market");
+            const most = Math.min(Number(count), Math.floor(setup.Economy.tokens() / price), setup.Inventory.freeSpace());
+            const quantity = setup.DistrictUI.addQuantity(row, most, chosen => {
+                buy.textContent = chosen > 1 ? setup.t("housing.materials.buyMany", {count:chosen, price:price * chosen})
+                    : setup.t("art123.shop.buy");
+            });
+            const buy = setup.DistrictUI.addButton(row, setup.t("art123.shop.buy"), () => {
+                const chosen = quantity.count, wasOpen = setup.Housing.materialSourceIsOpen("market");
+                if (!R.buy(site,id,chosen)) return;
+                if (site === "market") {
+                    setup.ActionResults.noteText(setup.t(chosen > 1 ? "central.result.boughtMany" : "central.result.bought",
+                        {item:setup.Inventory.itemName(id), price:price * chosen, count:chosen}), "ArtSupplies");
+                    setup.Housing.continueAtMaterialShop("market", wasOpen);
+                }
                 else setup.LowerDistrict.refresh();
             }, {disabled:!setup.Inventory.canAdd(1) || setup.Economy.tokens() < price});
         }
