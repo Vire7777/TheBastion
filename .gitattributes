@@ -1,0 +1,20 @@
+# Fins de ligne : LF partout (les tests comparent des empreintes SHA-256
+# et certains cherchent des "\n" dans le code). Seuls les .bat restent en CRLF,
+# car cmd.exe en a besoin.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Fichiers binaires : jamais convertis.
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.ogg binary
+*.mp3 binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.exe binary
+*.zip binary
