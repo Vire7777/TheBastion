@@ -644,8 +644,8 @@ Object.assign(setup.translations.hu, {
 Object.assign(setup.translations.hu, {
     "romance.date.task.title": "Randevú {name} társaságában",
     "romance.date.task.description": "{name} és te itt találkoztok: {place}. Időpont: {date}, {time}. Legfeljebb egy órával korábban is érkezhetsz.",
-    "romance.date.scheduled": "{name} beleegyezik, de egy kapkodó pillanat helyett valódi randevút akar. Megbeszélitek: {place}, {date}, {time}. A találkozó bekerült a feladataid közé.",
-    "romance.date.immediate": "{name} láthatóan nem akar egy másik napra tervezni. A válaszul kapott pillantás sokkal közvetlenebb.",
+    "romance.date.scheduled": "\"Ne két ajtó között, mint a tolvajok. Rendes randevút.\" {name} láthatóan már végiggondolta: {place}, {date}, {time}. A találkozó bekerült a feladataid közé.",
+    "romance.date.immediate": "\"Majd máskor?\" {name} a falat nézi, a plafont, aztán téged. \"Aki itt holnapra halaszt valamit, azt a terveivel együtt temetik el.\"",
     "romance.date.scheduleFailed": "Mindketten szeretnétek újra találkozni, de a következő napokban nem találtok megfelelő időpontot.",
     "romance.date.unavailable": "Ebből a helyzetből nem lehet intim találkozás.",
     "romance.date.meetAction": "Találkozás vele: {name}",
@@ -694,3 +694,379 @@ Object.assign(setup.translations.hu, {
     "romance.intimacy.ending.stop": "Megálltok, mielőtt bármelyikőtök átlépne egy határt. Nem erőltetitek tovább a pillanatot.",
     "romance.intimacy.close": "Bezárás"
 });
+
+/* v0.4.3: the same social reaction from a harsh or a gentle resident, see
+ * setup.SocialActions.toneLine. Everyone else keeps the lines above. */
+setup.SocialActions.TONE_LINES = setup.SocialActions.TONE_LINES || {};
+setup.SocialActions.TONE_LINES.hu = {
+    complimentGood: {
+        hard: [
+            "\"Ja. Tudom.\" Aztán egy féloldalas mosoly, amit nem neked szántak.",
+            "\"Ne olyan hangosan, még azt hiszik, kedves vagyok.\" A bókot azért megtartja."
+        ],
+        soft: [
+            "\"Tényleg?\" Egy kéz a karodon, csak egy pillanatra. \"Tudod, ezt régen mondta nekem bárki.\"",
+            "\"Köszönöm. És neked mondja néha valaki?\" Komolyan kérdezi. Várja is a választ."
+        ]
+    },
+    complimentBad: {
+        hard: [
+            "\"Tartsd meg a kenőcsödet. Nem égettem meg magam.\"",
+            "\"Aki utoljára így beszélt velem, annak a csizmám kellett. Neked mi kell?\""
+        ],
+        soft: [
+            "\"Kedves tőled. De nem gondolod komolyan, és ez látszik. Nem baj.\"",
+            "Zavart mosoly, nem találja a helyét. \"Erre sosem tudom, mit mondjak. Tehetünk úgy, mintha nem mondtad volna?\""
+        ]
+    },
+    friendlyGood: {
+        hard: [
+            "\"Mi van?\" Aztán halkabban: \"Ja. Szia. Azt hittem, követelni jöttél valamit.\"",
+            "Egy biccentés az állával. A Bastion ezen felén ez ölelésnek számít."
+        ],
+        soft: [
+            "\"Ó, szia! Ettél legalább?\" Ez jön minden más előtt.",
+            "Két kézzel integet vissza. Az egyikben egy tál volt; a fele megmaradt."
+        ]
+    },
+    friendlyBad: {
+        hard: [
+            "\"Ismerjük egymást? Nem. Akkor tedd el a kezed.\"",
+            "Úgy méregeti a mozdulatodat, mint egy foltot. \"Végeztél?\""
+        ],
+        soft: [
+            "\"Ne haragudj. Ma ne. Nem miattad.\" Talán egy kicsit mégis.",
+            "Egy mosoly bocsánatot kér helyetted is, aztán szelíden másfelé fordul."
+        ]
+    },
+    hugGood: {
+        hard: [
+            "Az ölelés inkább birkózófogás. Két ütés a hátadra, a tüdőd is belerendül. \"Na. Rá ne szokj.\"",
+            "\"Ha ezt elmeséled valakinek, azt mondom, sírtál.\" Pedig nem te engeded el később."
+        ],
+        soft: [
+            "Úgy ölel, ahogy egy gyereket takarnak be. \"Jól van. Remegsz. Tudtad, hogy remegsz?\"",
+            "Arca a válladon, hosszan kifújja a levegőt. \"Még egy kicsit. Kérlek. Senki sem néz.\""
+        ]
+    },
+    hugBad: {
+        hard: [
+            "\"Érj hozzám, és eltöröm az ujjad. Válaszd ki, melyiket.\"",
+            "Egy nyitott tenyér a mellkasodon tart távol. Ott is marad, amíg meg nem érted."
+        ],
+        soft: [
+            "\"Ne. Bocsánat, nem ellened szól. Nem bírom, ha hozzám érnek.\" Helyette kapsz egy mosolyt.",
+            "Félúton megállítja a karodat, nem durván, és visszateszi a helyére. \"Inkább beszélgessünk.\""
+        ]
+    },
+    flirtGood: {
+        hard: [
+            "\"Tíz perce kerülgeted. Térj a tárgyra, tetszel nekem.\"",
+            "\"Van benned mersz. Vagy rossz a szemed.\" Ráérősen végigmér. \"Mindegy is, folytasd.\""
+        ],
+        soft: [
+            "\"Ó. Te... nekem mondod?\" Hátrapillant, a biztonság kedvéért. Nincs ott senki más.",
+            "\"Ha most rögtön felelek, butaságot mondok.\" Fülig vörös. \"De igen. Én is.\""
+        ]
+    },
+    flirtBad: {
+        hard: [
+            "\"Egy heti fejadagért sem.\" Kis szünet. \"Kettőért sem.\"",
+            "\"Nem. Ha még egyszer próbálkozol, hangosabban mondom, hadd élvezze mindenki.\""
+        ],
+        soft: [
+            "\"Kedves tőled, tényleg. De hazudnék neked, és te jobbat érdemelsz egy hazugságnál.\"",
+            "\"Nem... úgy nem.\" Az ujjai a ruhája ujját csavargatják. \"Ugye nem haragszol?\""
+        ]
+    },
+    dateGood: {
+        hard: [
+            "\"Jó. De ha késel, elmegyek. És megeszem a te részedet is.\"",
+            "\"Egy randevú. Itt. Láttad már ezt a helyet?\" Rövid, rekedt nevetés. \"Igen. Persze hogy igen.\""
+        ],
+        soft: [
+            "\"Igen!\" Túl gyors, túl hangos. A szája elé kapja a kezét. \"Vagyis... igen. Szívesen.\"",
+            "\"Kerítenem kell egy inget, ami nem lyukas.\" Elmosolyodik. \"Vagy jó helyen lyukas. Igen, ott leszek.\""
+        ]
+    },
+    dateBad: {
+        hard: [
+            "\"Te meg én?\" Magától jön a nevetés, és nem kedves. \"Nem. De kösz, ez jólesett.\"",
+            "\"Hetente egy szabad estém van. Nem fogom elpazarolni.\""
+        ],
+        soft: [
+            "\"Biztos nehéz volt megkérdezni.\" Csend. \"A válasz nem. Szomorú vagyok, hogy ezt kell mondanom.\"",
+            "\"Inkább maradj olyasvalaki, akivel beszélgetek. Nincs belőlük sok.\""
+        ]
+    },
+    kissGood: {
+        hard: [
+            "\"Hallgass, és gyere ide.\" Megmarkolja a gallérodat, és ezzel el is dőlt.",
+            "A csók kicsit fogat koccant. \"Au.\" Káromkodás, nevetés. \"Még egyszer. De jobban.\""
+        ],
+        soft: [
+            "\"Igen.\" A csók előtt az arcodra teszi a kezét, mintha meg akarna győződni róla, hogy tényleg ott vagy.",
+            "\"Igen, szeretném.\" A csóknak hamu- és levesíze van. Egyikőtök sem panaszkodik."
+        ]
+    },
+    kissBad: {
+        hard: [
+            "\"Hátrébb.\" Egyetlen szó. Hátrálsz.",
+            "\"Nem. Mit hittél? Hogy köszöntem, és ezzel meg is volt?\""
+        ],
+        soft: [
+            "Két ujjal a szádon állít meg. \"Nem. Ezt ne. Jól megvoltunk így, beszélgetve.\"",
+            "\"Nem.\" Kicsit elcsuklik a hangja. \"Ne vedd rossz néven. De nem.\" Ott maradsz, ahol vagy."
+        ]
+    },
+    jokeGreat: {
+        hard: [
+            "Ugatásszerű nevetés, ököllel a válladba. \"Te hülye.\" Ez nyilván dicséret. A vállad nem biztos benne.",
+            "\"A fenébe, ez jó. Holnap elsütöm, és azt mondom, az enyém.\""
+        ],
+        soft: [
+            "Könnyesre neveti magát. \"Hagyd abba, fáj a hasam.\" A csuklójával törli meg a szemét. \"Köszönöm. Rég volt ilyen.\"",
+            "\"Jaj, ez gonosz!\" És újra rátör a nevetés, a karodba kapaszkodik, hogy el ne essen."
+        ]
+    },
+    jokeFlat: {
+        hard: [
+            "\"Temettem már nálad viccesebb embert.\"",
+            "\"Meséld el az őröknek. Lecsuknak, és végre nyugtunk lesz.\""
+        ],
+        soft: [
+            "\"Várj, mindjárt értem.\" Őszintén igyekszik, ráncolja a homlokát. \"Nem. De jól mesélted.\"",
+            "Megérkezik egy kis nevetés, későn és kissé túl udvariasan. \"A szándék a fontos.\""
+        ]
+    },
+    jokeHurt: {
+        hard: [
+            "\"Mondd még egyszer.\" Nagyon nyugodt a hangja. \"Gyerünk. Mondd el úgy, hogy rám nézel.\" Nem mondod.",
+            "\"Szerencséd, hogy jó kedvem van.\" Azon az arcon semmi sem hasonlít jókedvre."
+        ],
+        soft: [
+            "\"Ó.\" Lesüti a szemét. \"Nem gondoltam, hogy így látsz.\"",
+            "Bólogat, többször, túl gyorsan. \"Nem, nem, vicces. Bennem van a hiba.\" Nem vicces, és a hiba benned van."
+        ]
+    },
+    badJokeOffended: {
+        hard: [
+            "\"Ismételd meg.\" Feltűri az ujját, egyiket a másik után. \"Erre a fülemre rosszul hallok.\"",
+            "\"Egyszer valaki lenyeleti veled a nyelvedet. Remélem, az első sorban ülök majd.\""
+        ],
+        soft: [
+            "\"Miért mondasz ilyeneket?\" Nem is szemrehányás. Tényleg tudni szeretné.",
+            "Kinyitja a száját, becsukja. \"Tudod, kedveltelek.\" Múlt időben."
+        ]
+    },
+    insult: {
+        hard: [
+            "\"Ennyi telik tőled? Anyám reggelinél is jobbakat mondott.\"",
+            "Egy köpés landol egyujjnyira a lábadtól. \"Te meg az a szar vagy, amit a Rondék maguk után hagynak.\""
+        ],
+        soft: [
+            "Először semmi. Aztán: \"Rossz napod lehet.\" Nincs benne gúny, és ezt nehéz lenyelni.",
+            "\"Rendben.\" A keze keres valamit, amit elrakhatna, de nem talál. \"Rendben.\""
+        ]
+    },
+    spit: {
+        hard: [
+            "Hüvelykujjal törli le a köpést, aztán az ujját a te ruhádba. \"Megtalállak még.\"",
+            "\"Jó.\" Csupa fog mosoly. \"Most már tudom, hányadán állunk.\" És hátra sem nézve elmegy."
+        ],
+        soft: [
+            "Könnybe lábad a szeme, mielőtt végigtörölné az arcát. Gyorsan elmegy, hogy ne lehessen örömöd benne.",
+            "\"Nem bántottalak.\" Ruhaujj az arcán, egy lépés hátra, aztán még egy. \"Soha nem bántottalak.\""
+        ]
+    },
+    intimidateSuccess: {
+        hard: [
+            "\"Jól van, jól van.\" Az ökle zárva marad, de lent. \"Beszélj. De gyorsan, mielőtt meggondolom magam.\"",
+            "Hamisan csengő vigyorgás. \"Te nyertél. Ma. Mit akarsz?\""
+        ],
+        soft: [
+            "\"Erre semmi szükség.\" Remeg a keze. \"Elég lett volna kérni. Mondd, mit akarsz.\"",
+            "Összehúzza a vállát, mint zuhogó esőben. \"Igen. Jó. Amit akarsz. Csak ne kiabálj.\""
+        ]
+    },
+    intimidateFailure: {
+        hard: [
+            "\"Gyere közelebb.\" Az ujjai udvariasan hívogatnak. \"Nem? Mindjárt gondoltam.\"",
+            "\"Ma reggel a levesemtől jobban féltem.\""
+        ],
+        soft: [
+            "\"Te nem ilyen vagy.\" Meg sem remeg a hangja. \"És ha mégis, akkor is nem.\"",
+            "Látszik rajta a félelem. A lába viszont nem mozdul. \"Nem. Sajnállak, de nem.\""
+        ]
+    },
+    extortSuccess: {
+        hard: [
+            "{amount} zseton csattan a tenyeredben. \"Költsd el gyorsan. Sosem tudni, mi történik az emberrel.\"",
+            "\"{amount} zseton. Előtted számolom ki, hogy egyetértsünk abban, mennyivel tartozol nekem.\""
+        ],
+        soft: [
+            "{amount} zseton, még meleg a sokáig szorongató kéztől. \"Ennivalóra volt. De vidd.\"",
+            "\"{amount} zseton.\" Alig hallani. \"Ha tényleg kell neked, jó. Ha nem, remélem, rosszul alszol majd.\""
+        ]
+    },
+    extortFailure: {
+        hard: [
+            "\"Gyere, vedd el.\" Széttárja a karját, a zsebei jól látszanak. Nem mész oda.",
+            "\"Rossz ajtón kopogtatsz. Itt én szoktam zsarolni.\""
+        ],
+        soft: [
+            "\"Nem. Számítanak rám, ezekre a zsetonokra.\" Remeg az álla; a válasza egyáltalán nem.",
+            "\"Ha éhes vagy, mondd meg. De így nem kapsz semmit.\""
+        ]
+    },
+    scamFailure: {
+        hard: [
+            "\"Tíz éve én is eladtam ugyanezt a mesét. Az enyém megállt a lábán.\"",
+            "Három lassú taps. \"Most tűnj el, mielőtt hívok valakit, akinek kevesebb a humora.\""
+        ],
+        soft: [
+            "\"Szerettem volna hinni neked.\" A zsetonok egyenként visszakerülnek az erszénybe. \"Tényleg.\"",
+            "\"Rosszul hazudsz.\" Szinte gyengéden mondja. \"Tudod, ez inkább jó jel.\""
+        ]
+    },
+    pickpocketFailure: {
+        hard: [
+            "Kicsavarja a csuklódat, mielőtt a zseb aljáig érnél. \"Kell még neked ez a kéz?\"",
+            "\"Három éve senki sem merte.\" Hideg mosoly. \"Majdnem elfelejtettem, milyen jó érzés szorítani.\""
+        ],
+        soft: [
+            "Szelíden kihúzza a kezedet a zsebéből, és visszaadja. \"Kérhettél volna. Most már nem.\"",
+            "Összerezzen, aztán egy pillantás, ami egy pofonnál is jobban fáj. \"Ó. Te voltál az.\" És elmegy."
+        ]
+    },
+    giftExcellent: {
+        hard: [
+            "\"Azt akarod, hogy sírjak?\" Az ajándék gyorsan eltűnik, az arca még gyorsabban elfordul. \"Kösz. Na. Kimondtam.\"",
+            "\"Aki hozzányúl, annak kiverem a fogát.\" Ennél szebb köszönetet aligha kapsz."
+        ],
+        soft: [
+            "\"Nekem?\" Két kézzel a melléhez szorítja az ajándékot. \"Előre szólok, ezzel fogok aludni.\"",
+            "\"Emlékeztél...\" A mondat itt elakad. Gyors puszi az arcodra, aztán a pirulás."
+        ]
+    },
+    giftGood: {
+        hard: [
+            "\"Mi a csapda?\" Minden oldalról megforgatja. \"Nincs? Jó. Elteszem.\"",
+            "Mordulás. Aztán némi gondolkodás után: \"Kösz.\" Látszik, hogy ritkán használja ezt a szót."
+        ],
+        soft: [
+            "\"Ó, nem kellett volna. Neked is olyan kevés van.\" De csillog a szeme, és az ajándék már otthonra talált.",
+            "\"Megosztom valakivel, nem baj?\" A szeme már keresi is, hogy kivel."
+        ]
+    },
+    giftRejected: {
+        hard: [
+            "\"Engem nem lehet megvenni. Legalábbis ezzel nem.\"",
+            "\"Vidd vissza a vackodat, mielőtt eldobom.\""
+        ],
+        soft: [
+            "\"Nem fogadhatom el.\" Óvatosan rázárja az ujjaidat az ajándékra. \"Tartsd meg. Neked előbb lesz rá szükséged.\"",
+            "\"Nem, tényleg. Nem tudnám viszonozni, és nem hagyna aludni.\""
+        ]
+    },
+    npcGift: {
+        hard: [
+            "\"Vidd: {gift}. Mielőtt meggondolom magam. És ne köszönd meg, attól ideges leszek.\"",
+            "Mellbe taszít valamivel: {gift}, a tiéd. \"Úgy nézel ki, mint egy hulla. Rossz fényt vetsz rám.\""
+        ],
+        soft: [
+            "\"Gondoltam rád.\" Amit kapsz: {gift}. Jó ideje várhatott már abban a zsebben. \"Ne mondj nemet.\"",
+            "\"Nekem megvan mindenem.\" Nem igaz, és ezt hallani is. Mégis a tiéd: {gift}."
+        ]
+    },
+    npcGiftEmpty: {
+        hard: [
+            "\"Adni akartam valamit.\" A zsebei üresek. Káromkodik. \"Ne nézz ide, ez megalázó.\"",
+            "\"Egyszer akarok kedves lenni, és nincs semmim. Micsoda élet.\""
+        ],
+        soft: [
+            "\"Várj, volt nálam...\" Minden zsebét átnézi, kétszer is. \"Azt hiszem, már odaadtam valakinek. Buta vagyok. Majd holnap.\"",
+            "\"Ma nincs semmim.\" Jobb híján a kezedre teszi a kezét. Meleg. \"Tessék. Ennyim van.\""
+        ]
+    },
+    npcRacket: {
+        hard: [
+            "\"{amount} zseton. Rohadt éjszakám volt, úgyhogy ne vitatkozz.\" Egy váll már el is állja az utadat.",
+            "Egy ujj megkopogtatja a zsebedet, ott, ahol csörög. \"{amount} zseton. Látod, jó zenei hallásom van.\""
+        ],
+        soft: [
+            "\"Kell {amount} zseton.\" Kerüli a tekintetedet. \"Ez nem kérés. Bárcsak az lenne, de nem az.\"",
+            "\"{amount} zseton, és békén hagylak.\" Nem erre való hang. \"Ne nézz így rám. Kérlek. Add ide.\""
+        ]
+    },
+    npcRacketPaid: {
+        hard: [
+            "A {amount} zseton egyet ugrik a tenyerében, a súlya kedvéért. \"Józan eszed van. Nem szeretem az ilyet, de most kapóra jön.\"",
+            "\"{amount}. Megvan mind.\" Kacsintás. \"Legközelebb készítsd elő, úgy gyorsabb.\""
+        ],
+        soft: [
+            "Egyenként veszi el a {amount} zsetont, mintha égetne. \"Nem kérem, hogy megértsd.\"",
+            "\"Köszönöm.\" Kicsúszik a száján, zsarolás közben. A {amount} zseton eltűnik, az arca pedig ég a szégyentől."
+        ]
+    },
+    npcRacketRefused: {
+        hard: [
+            "Elismerő füttyentés. \"Nem, mi?\" Egy ujj messziről megszámolja a fogaidat. \"Élvezd, amíg mind megvan.\"",
+            "\"Te választottál.\" Egy köpés a csizmád mellé. Szorosan mellé. \"Én mindent feljegyzek.\""
+        ],
+        soft: [
+            "\"Jó.\" Egy pillanatnyi megkönnyebbülés, amit gyorsan elrejt. \"Jó. Felejtsd el, amit mondtam.\"",
+            "Leereszti a kezét. \"Azt se tudom, mit csináltam volna, ha igent mondasz.\" Megmaradnak a zsetonjaid."
+        ]
+    },
+    npcScam: {
+        hard: [
+            "\"Hivatalos engedély. {amount} zseton.\" Egy hüvelykujj takarja a pecsétet. \"Ne kérdezz, mert megsértődöm.\"",
+            "\"{amount} zseton az engedély. Meg is lehetsz nélküle. Az őrök imádják, aki megvan nélküle.\""
+        ],
+        soft: [
+            "\"Ez egy engedély. Vagyis hát, segít.\" Gondosan válogatja a szót. \"{amount} zseton. Neked olcsóbban adom.\"",
+            "\"Nem szeretném, ha bajba kerülnél.\" Előkerül egy engedély, kissé túl messze a szemedtől. \"{amount} zseton, és nyugodtan alszom.\""
+        ]
+    },
+    npcIntimidation: {
+        hard: [
+            "\"Tudod, mit szeretek benned?\" Csend. \"Én sem. Úgyhogy vigyázz magadra.\"",
+            "Lassan leporolja a válladat, ahogy öltönyt készítenek elő temetésre. \"Vigyázz magadra.\""
+        ],
+        soft: [
+            "\"Nem vagyok rossz ember.\" Kicsit remeg a keze. \"Ne tegyél azzá.\"",
+            "\"Sokáig türelmes voltam mindenkivel.\" Nagyon halkan. \"Ennek vége. Azt akartam, hogy tőlem tudd meg.\""
+        ]
+    },
+    npcRumor: {
+        hard: [
+            "\"Három változatom van a történetedre. A legjobbikban kirabolsz egy halottat.\" Szélesedik a mosolya. \"Melyikkel kezdjük?\"",
+            "\"Egy mondat a fejadagos sorban, és holnap beleköpnek a levesedbe. Egyetlenegy. Még a szavakat válogatom.\""
+        ],
+        soft: [
+            "\"Kérdezgettek rólad.\" Az ujjai egy szegélyt babrálnak. \"Nem feleltem. Egyelőre. Jó lenne, ha volna okom rá, hogy ez így maradjon.\"",
+            "\"Nem szeretek másokról beszélni.\" Bánatos sóhaj. \"De ha bántanak, beszélek. Nem tehetek róla.\""
+        ]
+    },
+    npcCounterSuccess: {
+        hard: [
+            "Megfeszül az orrcimpája, ökölbe szorul a keze, aztán kinyílik. \"Mi ketten még találkozunk, ha sötét lesz.\" És hátralép.",
+            "\"Hohó.\" Feltartja a kezét, játszott derűvel. \"Ez harap.\" De a hátralépés valódi."
+        ],
+        soft: [
+            "A kölcsönvett bátorság egyszerre elszáll. \"Bocsánat. Bocsánat. Nem tudom, mi ütött belém.\"",
+            "\"Ne bánts.\" Megszokásból az arca elé kapta a karját. Ezt a szokást nem te tanítottad neki."
+        ]
+    },
+    npcCounterFailure: {
+        hard: [
+            "\"Még egyszer, mélyebb hangon.\" Egy ujj megigazítja a tartásodat. \"És húzd ki magad, ha fenyegetsz valakit.\"",
+            "Őszinte, szinte meleg nevetés. \"Ó, ez jólesett. Gyere máskor is.\""
+        ],
+        soft: [
+            "\"Látod, te is csak játszod.\" Szelíd a hangja, de semmit sem enged. \"Nekem legalább okom van rá.\"",
+            "Egy pislogás, ennyi. \"Mondtak már nekem rosszabbat is. Otthon.\" Nem jut eszedbe válasz."
+        ]
+    }
+};

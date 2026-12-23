@@ -350,10 +350,15 @@ setup.getTranslation = function (key, variables, fallback, wikiSafe = false) {
             });
     }
 
-    const translated = String(text).replace(/\{([a-zA-Z0-9_]+)\}/g, (match, variableName) => {
-        return Object.prototype.hasOwnProperty.call(replacements, variableName)
-            ? (wikiSafe ? setup.escapeWikiValue(replacements[variableName]) : String(replacements[variableName]))
-            : match;
+    const translated = String(text).replace(/\{([a-zA-Z0-9_]+)\}/g, (match, variableName, offset, whole) => {
+        if (!Object.prototype.hasOwnProperty.call(replacements, variableName)) return match;
+        let value = String(replacements[variableName]);
+        // v0.4.3: an unknown resident is a description ("Une femme, de petite
+        // taille..."). In the middle of a sentence it takes no capital.
+        if (/^(?:Une?|Una|An?|Egy) \p{Ll}/u.test(value) && /[\p{Ll},] $/u.test(whole.slice(Math.max(0, offset - 2), offset))) {
+            value = value[0].toLowerCase() + value.slice(1);
+        }
+        return wikiSafe ? setup.escapeWikiValue(value) : value;
     });
     // Hungarian definite article depends on the spoken initial sound of an
     // ordinal. The templates use numbers: első (1), ötödik (5), ötven- (50s)

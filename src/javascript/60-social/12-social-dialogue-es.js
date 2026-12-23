@@ -644,8 +644,8 @@ Object.assign(setup.translations.es, {
 Object.assign(setup.translations.es, {
     "romance.date.task.title": "Cita con {name}",
     "romance.date.task.description": "Reúnete con {name} en {place} el {date} a las {time}. Puedes llegar hasta una hora antes.",
-    "romance.date.scheduled": "{name} acepta, pero prefiere una cita de verdad a un momento apresurado. Quedáis en {place}, el {date} a las {time}. La cita se ha añadido a tus tareas.",
-    "romance.date.immediate": "{name} no parece tener interés en hacer planes para otro día. La mirada que recibes es mucho más inmediata.",
+    "romance.date.scheduled": "\"Entre dos puertas no, como ladrones. Una cita de verdad.\" Está claro que {name} ya lo había pensado: {place}, el {date} a las {time}. La cita se ha añadido a tus tareas.",
+    "romance.date.immediate": "\"¿Otro día?\" {name} mira la pared, el techo y luego a ti. \"Aquí, a los que lo dejan todo para mañana los entierran con sus planes.\"",
     "romance.date.scheduleFailed": "Los dos queréis volver a veros, pero no encontráis ningún momento viable en los próximos días.",
     "romance.date.unavailable": "Esta situación no puede convertirse en un encuentro íntimo.",
     "romance.date.meetAction": "Encontrarte con {name} para vuestra cita",
@@ -694,3 +694,379 @@ Object.assign(setup.translations.es, {
     "romance.intimacy.ending.stop": "Os detenéis antes de que alguno cruce un límite. El encuentro termina sin forzar más el momento.",
     "romance.intimacy.close": "Cerrar"
 });
+
+/* v0.4.3: the same social reaction from a harsh or a gentle resident, see
+ * setup.SocialActions.toneLine. Everyone else keeps the lines above. */
+setup.SocialActions.TONE_LINES = setup.SocialActions.TONE_LINES || {};
+setup.SocialActions.TONE_LINES.es = {
+    complimentGood: {
+        hard: [
+            "\"Ya. Lo sé.\" Luego, una sonrisa torcida que creía fuera de tu vista.",
+            "\"No lo digas tan alto, van a pensar que soy amable.\" Pero el cumplido se lo queda."
+        ],
+        soft: [
+            "\"¿De verdad?\" Una mano se posa en tu brazo, solo un segundo. \"Hacía mucho que nadie me lo decía.\"",
+            "\"Gracias. ¿Y a ti? ¿Te lo dice alguien de vez en cuando?\" Lo pregunta en serio. Espera la respuesta."
+        ]
+    },
+    complimentBad: {
+        hard: [
+            "\"Guárdate la pomada. No tengo ninguna quemadura.\"",
+            "\"Quien me habló así la última vez quería mis botas. ¿Tú qué quieres?\""
+        ],
+        soft: [
+            "\"Eres amable. Pero no lo piensas, y se nota. No pasa nada.\"",
+            "Una sonrisa incómoda que no sabe dónde ponerse. \"Nunca sé qué contestar a eso. ¿Hacemos como si no lo hubieras dicho?\""
+        ]
+    },
+    friendlyGood: {
+        hard: [
+            "\"¿Qué?\" Luego, más bajo: \"Ah. Hola. Creía que venías a reclamar algo.\"",
+            "Un golpe de barbilla. En esta parte del Bastión, eso vale por un abrazo."
+        ],
+        soft: [
+            "\"¡Ah, hola! ¿Has comido, por lo menos?\" Eso va antes que todo lo demás.",
+            "Te devuelve el saludo con las dos manos. En una había un cuenco; queda la mitad."
+        ]
+    },
+    friendlyBad: {
+        hard: [
+            "\"¿Nos conocemos? No. Pues guarda esa mano.\"",
+            "Mira tu gesto de arriba abajo, como si fuera una mancha. \"¿Has acabado?\""
+        ],
+        soft: [
+            "\"Perdona. Hoy no. No es por ti.\" Puede que un poco sí.",
+            "Una sonrisa se disculpa por ti y luego se vuelve, despacio, hacia otra cosa."
+        ]
+    },
+    hugGood: {
+        hard: [
+            "El abrazo parece una llave de lucha. Dos palmadas en la espalda capaces de soltarte un pulmón. \"Ya está. No te acostumbres.\"",
+            "\"Si se lo cuentas a alguien, digo que estabas llorando.\" Y, sin embargo, no eres tú quien tarda en soltar."
+        ],
+        soft: [
+            "Te abraza como quien arropa a un niño. \"Ya está. Tiemblas. ¿Sabías que estabas temblando?\"",
+            "La mejilla en tu hombro, un suspiro largo. \"Un poco más. Por favor. No mira nadie.\""
+        ]
+    },
+    hugBad: {
+        hard: [
+            "\"Tócame y te rompo un dedo. Elige cuál.\"",
+            "Una palma abierta en el pecho te mantiene a distancia. Se queda ahí hasta que lo entiendes."
+        ],
+        soft: [
+            "\"No. Perdona, no es contra ti. No soporto que me toquen.\" A cambio, te ofrece una sonrisa.",
+            "Detiene tus brazos a medio camino, sin brusquedad, y los devuelve a su sitio. \"Prefiero que hablemos.\""
+        ]
+    },
+    flirtGood: {
+        hard: [
+            "\"Llevas diez minutos dando vueltas. Ve al grano: me gustas.\"",
+            "\"Tienes agallas. O mala vista.\" Te mira de arriba abajo, sin prisa. \"En cualquier caso, sigue.\""
+        ],
+        soft: [
+            "\"Ah. ¿Me... me lo dices a mí?\" Mira hacia atrás, por si acaso. No hay nadie más.",
+            "\"Si contesto ahora mismo, diré una tontería.\" Tiene las orejas encendidas. \"Pero sí. Yo también.\""
+        ]
+    },
+    flirtBad: {
+        hard: [
+            "\"Ni por una semana de raciones.\" Una pausa. \"Ni por dos.\"",
+            "\"No. Y si insistes, lo digo más alto, para que lo disfruten todos.\""
+        ],
+        soft: [
+            "\"Es un detalle, de verdad. Pero te estaría mintiendo, y mereces algo mejor que una mentira.\"",
+            "\"No... así no.\" Los dedos retuercen el puño de la manga. \"¿No te enfadas conmigo?\""
+        ]
+    },
+    dateGood: {
+        hard: [
+            "\"Vale. Pero si llegas tarde, me voy. Y me como tu parte.\"",
+            "\"Una cita. Aquí. ¿Tú has visto este sitio?\" Una risa corta y ronca. \"Sí. Claro que sí.\""
+        ],
+        soft: [
+            "\"¡Sí!\" Demasiado rápido, demasiado alto. Se tapa la boca. \"Digo... sí. Con gusto.\"",
+            "\"Tendré que buscar una camisa sin agujeros.\" Una sonrisa. \"O con los agujeros bien puestos. Sí, iré.\""
+        ]
+    },
+    dateBad: {
+        hard: [
+            "\"¿Tú y yo?\" La risa sale sola, y no es amable. \"No. Pero gracias, me hacía falta.\"",
+            "\"Tengo una noche libre a la semana. No la voy a malgastar.\""
+        ],
+        soft: [
+            "\"Te habrá costado preguntarlo.\" Un silencio. \"Es que no. Me da pena decírtelo.\"",
+            "\"Mejor sigue siendo alguien con quien hablo. No tengo tanta gente así.\""
+        ]
+    },
+    kissGood: {
+        hard: [
+            "\"Cállate y ven.\" Te agarra del cuello de la ropa, y asunto resuelto.",
+            "El beso choca un poco con los dientes. \"Ay.\" Un taco, una risa. \"Otra vez. Pero mejor.\""
+        ],
+        soft: [
+            "\"Sí.\" Una mano te toca la mejilla antes del beso, como para comprobar que estás ahí de verdad.",
+            "\"Sí, quiero.\" El beso sabe a ceniza y a sopa. Ninguno de los dos se queja."
+        ]
+    },
+    kissBad: {
+        hard: [
+            "\"Atrás.\" Una sola palabra. Retrocedes.",
+            "\"No. ¿Qué te creías? ¿Que por decirte hola ya estaba hecho?\""
+        ],
+        soft: [
+            "Dos dedos en tus labios te detienen. \"No. Eso no. Estábamos bien así, hablando.\"",
+            "\"No.\" Se le quiebra un poco la voz. \"No te lo tomes a mal. Pero no.\" Te quedas donde estás."
+        ]
+    },
+    jokeGreat: {
+        hard: [
+            "Una carcajada como un ladrido, un puñetazo en el hombro. \"Serás idiota.\" Es claramente un cumplido. El hombro lo duda.",
+            "\"Joder, qué buena. Mañana la cuento yo y digo que es mía.\""
+        ],
+        soft: [
+            "La risa llega hasta las lágrimas. \"Para, me duele la tripa.\" Se seca los ojos con la muñeca. \"Gracias. Hacía tiempo.\"",
+            "\"¡Ay, qué malo es eso!\" Y vuelve el ataque de risa, con una mano en tu brazo para no caerse."
+        ]
+    },
+    jokeFlat: {
+        hard: [
+            "\"He enterrado a gente más graciosa que tú.\"",
+            "\"Cuéntasela a los guardias. Te encerrarán y nos dejarás en paz.\""
+        ],
+        soft: [
+            "\"Espera, que lo pillo.\" Un esfuerzo sincero, el ceño fruncido. \"No. Pero lo has contado bien.\"",
+            "Llega una risita, tarde y demasiado educada. \"La intención es lo que cuenta.\""
+        ]
+    },
+    jokeHurt: {
+        hard: [
+            "\"Repítelo.\" Con mucha calma. \"Venga. Repítelo mirándome.\" No lo repites.",
+            "\"Tienes suerte de que esté de buen humor.\" Nada en esa cara se parece al buen humor."
+        ],
+        soft: [
+            "\"Ah.\" Baja la mirada. \"No pensaba que me vieras así.\"",
+            "Asiente varias veces, demasiado rápido. \"No, no, tiene gracia. Soy yo.\" No tiene gracia, y la culpa es tuya."
+        ]
+    },
+    badJokeOffended: {
+        hard: [
+            "\"Repite.\" Se sube las mangas, primero una, luego la otra. \"De este oído no oigo bien.\"",
+            "\"Un día alguien te hará tragar esa lengua. Espero estar en primera fila.\""
+        ],
+        soft: [
+            "\"¿Por qué dices esas cosas?\" Ni siquiera es un reproche. De verdad quiere saberlo.",
+            "Abre la boca, la cierra. \"Me caías bien, ¿sabes?\" En pasado."
+        ]
+    },
+    insult: {
+        hard: [
+            "\"¿Eso es todo? Mi madre los decía mejores en el desayuno.\"",
+            "Un escupitajo cae a un dedo de tus pies. \"Y tú eres la mierda que dejan las Rondes a su paso.\""
+        ],
+        soft: [
+            "Al principio, nada. Luego: \"Debes de tener un día horrible.\" Lo dice sin ironía, y eso cuesta encajarlo.",
+            "\"Vale.\" Las manos buscan algo que ordenar y no encuentran nada. \"Vale.\""
+        ]
+    },
+    spit: {
+        hard: [
+            "Se limpia el escupitajo con el pulgar, y el pulgar en tu manga. \"Ya te encontraré.\"",
+            "\"Bien.\" Una sonrisa llena de dientes. \"Ahora ya sé a qué atenerme.\" Y se marcha sin volverse."
+        ],
+        soft: [
+            "Se le llenan los ojos antes de terminar de limpiarse. Se aleja deprisa, para que no lo disfrutes.",
+            "\"No te he hecho nada.\" Una manga por la mejilla, un paso atrás, luego otro. \"Nunca te he hecho nada.\""
+        ]
+    },
+    intimidateSuccess: {
+        hard: [
+            "\"Vale, vale.\" Los puños siguen cerrados, pero abajo. \"Habla. Y rápido, antes de que cambie de idea.\"",
+            "Una risita que suena falsa. \"Tú ganas. Hoy. ¿Qué quieres?\""
+        ],
+        soft: [
+            "\"No hace falta que hagas eso.\" Le tiemblan las manos. \"Bastaba con pedirlo. Dime qué quieres.\"",
+            "Encoge los hombros, como bajo un chaparrón. \"Sí. Vale. Lo que quieras. Pero no grites.\""
+        ]
+    },
+    intimidateFailure: {
+        hard: [
+            "\"Acércate.\" Te hace un gesto amable con los dedos. \"¿No? Ya me parecía.\"",
+            "\"Esta mañana me ha dado más miedo la sopa.\""
+        ],
+        soft: [
+            "\"Tú no eres así.\" La voz no le tiembla. \"Y si lo eres, sigue siendo no.\"",
+            "El miedo se le nota. Los pies, en cambio, no se mueven. \"No. Me das pena, pero no.\""
+        ]
+    },
+    extortSuccess: {
+        hard: [
+            "{amount} fichas te golpean la palma. \"Gástalas pronto. Nunca se sabe lo que te puede pasar.\"",
+            "\"{amount} fichas. Las cuento delante de ti, para que estemos de acuerdo en lo que me debes.\""
+        ],
+        soft: [
+            "{amount} fichas, tibias de tanto apretarlas. \"Eran para comer. Pero cógelas.\"",
+            "\"{amount} fichas.\" Un hilo de voz. \"Si de verdad las necesitas, bien. Si no, espero que duermas mal.\""
+        ]
+    },
+    extortFailure: {
+        hard: [
+            "\"Ven a por ellas.\" Abre los brazos, con los bolsillos bien a la vista. No vas.",
+            "\"Te has equivocado de puerta. Aquí las extorsiones las hago yo.\""
+        ],
+        soft: [
+            "\"No. Hay gente que cuenta con estas fichas.\" Le tiembla la barbilla; la respuesta, en absoluto.",
+            "\"Si tienes hambre, dilo. Pero así no te llevas nada.\""
+        ]
+    },
+    scamFailure: {
+        hard: [
+            "\"Yo vendí esa misma historia hace diez años. La mía se tenía en pie.\"",
+            "Tres palmadas lentas. \"Ahora lárgate, antes de que llame a alguien con menos sentido del humor.\""
+        ],
+        soft: [
+            "\"Quería creerte.\" Las fichas vuelven a la bolsa, una a una. \"De verdad.\"",
+            "\"Mientes mal.\" Lo dice casi con ternura. \"Es buena señal, ¿sabes?\""
+        ]
+    },
+    pickpocketFailure: {
+        hard: [
+            "Te retuerce la muñeca antes de que llegues al fondo del bolsillo. \"¿Todavía quieres esta mano?\"",
+            "\"Tres años sin que nadie se atreviera.\" Una sonrisa sin calor. \"Casi había olvidado lo bien que sienta apretar.\""
+        ],
+        soft: [
+            "Te saca la mano del bolsillo, con suavidad, y te la devuelve. \"Podías haberlo pedido. Ahora ya no.\"",
+            "Un sobresalto, y luego una mirada que duele más que una bofetada. \"Ah. Eras tú.\" Y se marcha."
+        ]
+    },
+    giftExcellent: {
+        hard: [
+            "\"¿Qué quieres, que llore?\" El regalo desaparece rápido; la cara se aparta más rápido aún. \"Gracias. Ya está. Dicho.\"",
+            "\"Al primero que lo toque le rompo los dientes.\" Seguramente sea el gracias más bonito que vas a recibir."
+        ],
+        soft: [
+            "\"¿Para mí?\" Aprieta el regalo contra el pecho con las dos manos. \"Pienso dormir con él, te aviso.\"",
+            "\"Te has acordado...\" La frase no va más allá. Un beso rápido en tu mejilla, y luego el rubor."
+        ]
+    },
+    giftGood: {
+        hard: [
+            "\"¿Dónde está la trampa?\" Le da vueltas por todos lados. \"¿No hay? Bueno. Me lo quedo.\"",
+            "Un gruñido. Tras pensárselo un poco: \"Gracias.\" A la palabra le falta práctica."
+        ],
+        soft: [
+            "\"Ay, no hacía falta. Tú también tienes muy poco.\" Pero le brillan los ojos, y el regalo ya tiene dueño.",
+            "\"Lo voy a compartir, ¿te importa?\" Ya está buscando con la mirada con quién."
+        ]
+    },
+    giftRejected: {
+        hard: [
+            "\"A mí no se me compra. Bueno, con eso no.\"",
+            "\"Llévate ese trasto antes de que lo tire.\""
+        ],
+        soft: [
+            "\"No puedo aceptarlo.\" Te cierra los dedos sobre el regalo, con cuidado. \"Quédatelo. Te hará falta antes que a mí.\"",
+            "\"No, de verdad. No sabría cómo devolvértelo, y no podría dormir.\""
+        ]
+    },
+    npcGift: {
+        hard: [
+            "\"Coge {gift} antes de que cambie de idea. Y no me des las gracias, que me pone de los nervios.\"",
+            "Recibes {gift}, de un empujón en el pecho. \"Pareces un cadáver. Me haces quedar mal.\""
+        ],
+        soft: [
+            "\"He pensado en ti.\" Recibes {gift}, sacado de un bolsillo donde llevaba un rato esperando. \"No digas que no.\"",
+            "\"Yo ya tengo lo que necesito.\" No es verdad, y se nota. Aun así, recibes {gift}."
+        ]
+    },
+    npcGiftEmpty: {
+        hard: [
+            "\"Iba a darte algo.\" Los bolsillos están vacíos. Un taco. \"No mires, que es humillante.\"",
+            "\"Para una vez que me apetece ser amable, no tengo nada. Vaya vida.\""
+        ],
+        soft: [
+            "\"Espera, tenía...\" Se registra todos los bolsillos, dos veces. \"Creo que ya lo he dado. Qué cabeza. Mañana.\"",
+            "\"Hoy no tengo nada.\" A falta de otra cosa, pone una mano sobre la tuya. Está tibia. \"Toma. Es todo lo que tengo.\""
+        ]
+    },
+    npcRacket: {
+        hard: [
+            "\"{amount} fichas. He pasado una noche de perros, así que no discutas.\" Un hombro ya te corta el paso.",
+            "Un dedo te toca el bolsillo, justo donde tintinea. \"{amount} fichas. Ya ves, tengo oído musical.\""
+        ],
+        soft: [
+            "\"Necesito {amount} fichas.\" Evita tu mirada. \"No te las estoy pidiendo. Ojalá fuera pedir, pero no lo es.\"",
+            "\"{amount} fichas y te dejo en paz.\" No es una voz hecha para esto. \"No me mires así. Por favor. Dámelas.\""
+        ]
+    },
+    npcRacketPaid: {
+        hard: [
+            "Las {amount} fichas saltan una vez en la palma, para sopesarlas. \"Eres razonable. No me gusta la gente razonable, pero me viene bien.\"",
+            "\"{amount}. Está todo.\" Un guiño. \"La próxima vez tenlas preparadas y ganamos tiempo.\""
+        ],
+        soft: [
+            "Coge las {amount} fichas una a una, como si quemaran. \"No te pido que lo entiendas.\"",
+            "\"Gracias.\" Se le escapa la palabra, en plena extorsión. Las {amount} fichas desaparecen, y tiene las mejillas rojas de vergüenza."
+        ]
+    },
+    npcRacketRefused: {
+        hard: [
+            "Un silbido de admiración. \"Que no, ¿eh?\" Un dedo te cuenta los dientes desde lejos. \"Disfrútalos mientras estén todos.\"",
+            "\"Tú lo has querido.\" Un escupitajo junto a tu bota. Muy junto. \"Yo lo apunto todo.\""
+        ],
+        soft: [
+            "\"Vale.\" Un alivio fugaz, enseguida escondido. \"Vale. Olvida lo que he dicho.\"",
+            "La mano cae. \"Ni siquiera sé qué habría hecho si hubieras dicho que sí.\" Te quedas con tus fichas."
+        ]
+    },
+    npcScam: {
+        hard: [
+            "\"Permiso oficial. {amount} fichas.\" Un pulgar tapa el sello. \"No hagas preguntas, que me ofendo.\"",
+            "\"{amount} fichas por el permiso. También puedes ir sin él. A los guardias les encanta la gente que va sin él.\""
+        ],
+        soft: [
+            "\"Es un permiso. Bueno, ayuda.\" Elige la palabra con cuidado. \"{amount} fichas. A ti te hago precio.\"",
+            "\"No quisiera que te metieras en líos.\" Aparece un permiso, un poco demasiado lejos de tus ojos. \"{amount} fichas, y podré dormir.\""
+        ]
+    },
+    npcIntimidation: {
+        hard: [
+            "\"¿Sabes qué me gusta de ti?\" Un silencio. \"Yo tampoco. Así que ándate con ojo.\"",
+            "Te sacude el hombro, despacio, como quien prepara un traje para un entierro. \"Cuídate mucho.\""
+        ],
+        soft: [
+            "\"No soy mala persona.\" Le tiemblan un poco las manos. \"No hagas que me convierta en una.\"",
+            "\"He tenido paciencia con todo el mundo durante mucho tiempo.\" Muy bajito. \"Se acabó. Quería que lo supieras por mí.\""
+        ]
+    },
+    npcRumor: {
+        hard: [
+            "\"Tengo tres versiones de tu historia. En la mejor, le robas a un muerto.\" La sonrisa se ensancha. \"¿Por cuál empezamos?\"",
+            "\"Una frase en la cola de las raciones, y mañana te escupen en la sopa. Una sola. Estoy eligiendo las palabras.\""
+        ],
+        soft: [
+            "\"Me han hecho preguntas sobre ti.\" Los dedos juegan con un dobladillo. \"No he contestado. Por ahora. Me gustaría tener un motivo para seguir así.\"",
+            "\"No me gusta ir contando cosas de la gente.\" Un suspiro apenado. \"Pero cuando me hacen daño, hablo. Es superior a mí.\""
+        ]
+    },
+    npcCounterSuccess: {
+        hard: [
+            "Se le tensan las aletas de la nariz, cierra los puños, los abre. \"Tú y yo nos veremos cuando esté oscuro.\" Y un paso atrás.",
+            "\"Eh, eh.\" Levanta las manos, fingiendo que le hace gracia. \"Si muerde.\" Pero el paso atrás es de verdad."
+        ],
+        soft: [
+            "El valor prestado se esfuma de golpe. \"Perdón. Perdón. No sé qué me ha dado.\"",
+            "\"No me hagas daño.\" Un brazo se ha levantado delante de la cara, por costumbre. Esa costumbre no se la has enseñado tú."
+        ]
+    },
+    npcCounterFailure: {
+        hard: [
+            "\"Repítelo, con la voz más grave.\" Un dedo te corrige la postura. \"Y la espalda recta cuando amenaces a la gente.\"",
+            "La risa es franca, casi cálida. \"Ay, qué bien me ha sentado. Vuelve cuando quieras.\""
+        ],
+        soft: [
+            "\"¿Ves? Tú también finges.\" La voz es suave, y nada retrocede. \"Yo, al menos, tengo un motivo.\"",
+            "Un parpadeo, y nada más. \"Me han dicho cosas peores. En casa.\" No se te ocurre qué contestar."
+        ]
+    }
+};

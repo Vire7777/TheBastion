@@ -718,8 +718,8 @@ Object.assign(setup.translations.en, {
 Object.assign(setup.translations.en, {
     "romance.date.task.title": "Rendezvous with {name}",
     "romance.date.task.description": "Meet {name} at {place} on {date} at {time}. You may arrive up to one hour early.",
-    "romance.date.scheduled": "{name} agrees, but wants a real rendezvous rather than a hurried moment. You settle on {place}, {date} at {time}. The appointment has been added to your tasks.",
-    "romance.date.immediate": "{name} does not seem interested in making plans for another day. The look you get back is much more immediate.",
+    "romance.date.scheduled": "\"Not between two doors, like thieves. A proper date.\" {name} has clearly thought about this already: {place}, {date} at {time}. The appointment has been added to your tasks.",
+    "romance.date.immediate": "\"Another day?\" {name} looks at the wall, the ceiling, then you. \"Around here, people who put things off get buried with their plans.\"",
     "romance.date.scheduleFailed": "You both want to meet again, but no workable time can be found in the next few days.",
     "romance.date.unavailable": "This cannot turn into an intimate encounter.",
     "romance.date.meetAction": "Meet {name} for your rendezvous",
@@ -768,3 +768,379 @@ Object.assign(setup.translations.en, {
     "romance.intimacy.ending.stop": "You stop before either of you crosses a limit. The encounter ends without forcing the moment further.",
     "romance.intimacy.close": "Close"
 });
+
+/* v0.4.3: the same social reaction from a harsh or a gentle resident, see
+ * setup.SocialActions.toneLine. Everyone else keeps the lines above. */
+setup.SocialActions.TONE_LINES = setup.SocialActions.TONE_LINES || {};
+setup.SocialActions.TONE_LINES.en = {
+    complimentGood: {
+        hard: [
+            "\"Yeah. I know.\" Then a crooked smile, meant to be out of your sight.",
+            "\"Not so loud, people will think I'm nice.\" The compliment is kept all the same."
+        ],
+        soft: [
+            "\"Really?\" A hand rests on your arm, just for a second. \"You know, nobody's told me that in a long time.\"",
+            "\"Thank you. And you, does anyone ever tell you?\" It's a real question. The answer is awaited."
+        ]
+    },
+    complimentBad: {
+        hard: [
+            "\"Keep your ointment. I'm not burned.\"",
+            "\"Last one who talked to me like that wanted my boots. What do you want?\""
+        ],
+        soft: [
+            "\"That's kind. But you don't mean it, and it shows. It's all right.\"",
+            "An awkward smile, looking for somewhere to land. \"I never know what to say to that. Can we pretend you didn't?\""
+        ]
+    },
+    friendlyGood: {
+        hard: [
+            "\"What?\" Then, a notch lower: \"Oh. Hello. Thought you'd come to ask for something.\"",
+            "A jerk of the chin. In this part of the Bastion, that counts as an embrace."
+        ],
+        soft: [
+            "\"Oh, hello! Have you eaten, at least?\" That comes before anything else.",
+            "The greeting is returned with both hands. One of them was holding a bowl; half of it is left."
+        ]
+    },
+    friendlyBad: {
+        hard: [
+            "\"Do we know each other? No. So put your hand away.\"",
+            "Your gesture is looked up and down, like a stain. \"You done?\""
+        ],
+        soft: [
+            "\"Sorry. Not today. It isn't you.\" Maybe it is, a little.",
+            "A smile apologises on your behalf, then turns gently to something else."
+        ]
+    },
+    hugGood: {
+        hard: [
+            "The hug feels like a wrestling hold. Two slaps on the back that could loosen a lung. \"There. Don't make a habit of it.\"",
+            "\"Tell anyone about this and I'll say you were crying.\" Yet you're not the last one to let go."
+        ],
+        soft: [
+            "You're held the way a child is tucked in. \"There. You're shaking. Did you know you were shaking?\"",
+            "A cheek against your shoulder, a long breath. \"A bit longer. Please. No one's looking.\""
+        ]
+    },
+    hugBad: {
+        hard: [
+            "\"Touch me and I break a finger. You pick which.\"",
+            "A flat palm on your chest keeps you off. It stays there until you understand."
+        ],
+        soft: [
+            "\"No. Sorry, it's not about you. I can't stand being touched.\" You get a smile instead.",
+            "Your arms are stopped halfway, not roughly, and put back where they were. \"I'd rather we talked.\""
+        ]
+    },
+    flirtGood: {
+        hard: [
+            "\"You've been circling for ten minutes. Get to the point. I like you.\"",
+            "\"You've got nerve. Or bad eyesight.\" You're looked over, unhurriedly. \"Either way, go on.\""
+        ],
+        soft: [
+            "\"Oh. You... you mean me?\" A quick look behind, just to check. There's no one else.",
+            "\"If I answer right now I'll say something stupid.\" Scarlet to the ears. \"But yes. Me too.\""
+        ]
+    },
+    flirtBad: {
+        hard: [
+            "\"Not for a week's rations.\" A pause. \"Not for two, either.\"",
+            "\"No. Try it again and I'll say it louder, so everyone can enjoy it.\""
+        ],
+        soft: [
+            "\"That's sweet, truly. But I'd be lying to you, and you deserve better than a lie.\"",
+            "\"No... not like that.\" Fingers twist the end of a sleeve. \"You're not angry with me?\""
+        ]
+    },
+    dateGood: {
+        hard: [
+            "\"Fine. But if you're late, I leave. And I eat your share.\"",
+            "\"A date. Here. Have you seen this place?\" A short, rough laugh. \"Yes. Of course, yes.\""
+        ],
+        soft: [
+            "\"Yes!\" Too fast, too loud. A hand over the mouth. \"I mean... yes. Gladly.\"",
+            "\"I'll have to find a shirt without holes.\" A smile. \"Or with holes in the right places. Yes, I'll come.\""
+        ]
+    },
+    dateBad: {
+        hard: [
+            "\"You and me?\" The laugh comes by itself, and it isn't a kind one. \"No. But thanks, I needed that.\"",
+            "\"I get one free evening a week. I'm not wasting it.\""
+        ],
+        soft: [
+            "\"It must have taken courage to ask.\" A silence. \"It's no. I'm sad to be the one saying it.\"",
+            "\"Stay someone I can talk to instead. I don't have that many.\""
+        ]
+    },
+    kissGood: {
+        hard: [
+            "\"Shut up and come here.\" A fistful of your collar, and the matter is settled.",
+            "The kiss knocks teeth a little. \"Ow.\" A curse, a laugh. \"Again. Better than that.\""
+        ],
+        soft: [
+            "\"Yes.\" A hand touches your cheek before the kiss, as if to make sure you're really there.",
+            "\"Yes, I'd like that.\" The kiss tastes of ash and soup. Neither of you complains."
+        ]
+    },
+    kissBad: {
+        hard: [
+            "\"Back off.\" Two words. You back off.",
+            "\"No. What did you think? That I said hello, so you'd won?\""
+        ],
+        soft: [
+            "Two fingers on your lips stop you. \"No. Not that. We were fine, just talking.\"",
+            "\"No.\" The voice cracks a little. \"Don't take it badly. But no.\" You stay where you are."
+        ]
+    },
+    jokeGreat: {
+        hard: [
+            "A bark of laughter, a punch on your shoulder. \"You idiot.\" Clearly a compliment. The shoulder has doubts.",
+            "\"Damn, that's a good one. I'm telling it tomorrow, and I'm saying it's mine.\""
+        ],
+        soft: [
+            "The laughter ends in tears. \"Stop, my stomach hurts.\" A wrist wipes them away. \"Thank you. It's been a while.\"",
+            "\"Oh, that's mean!\" And the giggles start all over again, a hand on your arm for balance."
+        ]
+    },
+    jokeFlat: {
+        hard: [
+            "\"I've buried funnier people than you.\"",
+            "\"Tell it to the guards. They'll lock you up and we'll get some peace.\""
+        ],
+        soft: [
+            "\"Wait, I'll get it.\" An honest effort, brow furrowed. \"No. But you told it well.\"",
+            "A little laugh arrives, too late and a touch too polite. \"It's the thought that counts.\""
+        ]
+    },
+    jokeHurt: {
+        hard: [
+            "\"Say it again.\" Very calm. \"Go on. Say it again, looking at me.\" You don't.",
+            "\"You're lucky I'm in a good mood.\" Nothing on that face looks like a good mood."
+        ],
+        soft: [
+            "\"Oh.\" Eyes down. \"I didn't think you saw me like that.\"",
+            "A nod, several of them, too fast. \"No, no, it's funny. It's just me.\" It isn't funny, and the fault is yours."
+        ]
+    },
+    badJokeOffended: {
+        hard: [
+            "\"Say again?\" The sleeves go up, one after the other. \"I'm hard of hearing on this side.\"",
+            "\"One day somebody will make you swallow that tongue. I hope I get a front seat.\""
+        ],
+        soft: [
+            "\"Why do you say things like that?\" It isn't even a reproach. The question is real.",
+            "The mouth opens, closes. \"I liked you, you know.\" Past tense."
+        ]
+    },
+    insult: {
+        hard: [
+            "\"That all you've got? My mother did better over breakfast.\"",
+            "A gob of spit lands an inch from your feet. \"And you're the shit the Rondes leave behind.\""
+        ],
+        soft: [
+            "At first, nothing. Then: \"You must be having a rotten day.\" There's no irony in it, which makes it hard to take.",
+            "\"All right.\" The hands look for something to tidy and find nothing. \"All right.\""
+        ]
+    },
+    spit: {
+        hard: [
+            "A thumb wipes off the spit, then the thumb is wiped on your sleeve. \"I'll find you.\"",
+            "\"Good.\" A smile that's all teeth. \"Now I know where we stand.\" No backward glance."
+        ],
+        soft: [
+            "The eyes fill before the hand has finished wiping. A quick exit, so you don't get to enjoy it.",
+            "\"I never did anything to you.\" A sleeve across the cheek, one step away, then another. \"Not once.\""
+        ]
+    },
+    intimidateSuccess: {
+        hard: [
+            "\"All right, all right.\" The fists stay closed, but they stay down. \"Talk. Quickly, before I change my mind.\"",
+            "A sneer that rings hollow. \"You win. Today. What do you want?\""
+        ],
+        soft: [
+            "\"You don't need to do that.\" The hands are shaking. \"You could have just asked. Tell me what you want.\"",
+            "The shoulders fold in, as if under a downpour. \"Yes. All right. Whatever you want. Just don't shout.\""
+        ]
+    },
+    intimidateFailure: {
+        hard: [
+            "\"Come closer.\" The fingers beckon, politely. \"No? That's what I thought.\"",
+            "\"My soup scared me more this morning.\""
+        ],
+        soft: [
+            "\"You're not like that.\" The voice is quite steady. \"And if you are, it's still no.\"",
+            "The fear shows. The feet, though, don't move. \"No. I feel sorry for you, but no.\""
+        ]
+    },
+    extortSuccess: {
+        hard: [
+            "{amount} tokens smack into your palm. \"Spend them soon. You never know what might happen to you.\"",
+            "\"{amount} tokens. I'm counting them in front of you, so we agree on what you owe me.\""
+        ],
+        soft: [
+            "{amount} tokens, still warm from being held so long. \"That was for food. But take it.\"",
+            "\"{amount} tokens.\" Barely a voice. \"If you really need them, good. If not, I hope you sleep badly.\""
+        ]
+    },
+    extortFailure: {
+        hard: [
+            "\"Come and get them.\" Arms wide, pockets in plain view. You don't.",
+            "\"Wrong door for a shakedown. Around here, that's my line.\""
+        ],
+        soft: [
+            "\"No. There are people counting on these tokens.\" The chin trembles; the answer doesn't.",
+            "\"If you're hungry, say so. But like this, you get nothing.\""
+        ]
+    },
+    scamFailure: {
+        hard: [
+            "\"I sold that same story ten years ago. Mine held together.\"",
+            "Three slow claps. \"Now get lost, before I call someone with less of a sense of humour.\""
+        ],
+        soft: [
+            "\"I wanted to believe you.\" The tokens go back in the purse, one by one. \"I really did.\"",
+            "\"You're a bad liar.\" It's said almost tenderly. \"That's rather a good sign, you know.\""
+        ]
+    },
+    pickpocketFailure: {
+        hard: [
+            "Your wrist is twisted before you reach the bottom of the pocket. \"Still want this hand?\"",
+            "\"Three years since anyone dared.\" A smile with no warmth. \"I'd almost forgotten how nice it is to squeeze.\""
+        ],
+        soft: [
+            "Your hand is taken out of the pocket, gently, and given back. \"You could have asked. Now you can't.\"",
+            "A start, then a look that hurts more than a slap. \"Oh. It was you.\" And that's the end of it."
+        ]
+    },
+    giftExcellent: {
+        hard: [
+            "\"You trying to make me cry?\" The gift vanishes fast, the face turns away faster. \"Thanks. There. I've said it.\"",
+            "\"First one to touch it loses teeth.\" It's probably the finest thank-you you'll get."
+        ],
+        soft: [
+            "\"For me?\" The gift is hugged close with both hands. \"I'm sleeping with it, I warn you.\"",
+            "\"You remembered...\" The sentence goes no further. A quick kiss lands on your cheek, and the blush follows."
+        ]
+    },
+    giftGood: {
+        hard: [
+            "\"What's the catch?\" It's turned over from every side. \"There isn't one? Fine. I'll have it.\"",
+            "A grunt. Then, after some thought: \"Thanks.\" The word is out of practice."
+        ],
+        soft: [
+            "\"Oh, you shouldn't have. You have so little yourself.\" But the eyes are shining, and the gift already has a home.",
+            "\"I'll share it, if you don't mind?\" The eyes are already looking for someone to share with."
+        ]
+    },
+    giftRejected: {
+        hard: [
+            "\"I can't be bought. Not with that, anyway.\"",
+            "\"Take your thing back before I throw it.\""
+        ],
+        soft: [
+            "\"I can't accept it.\" Your fingers are carefully closed around the gift. \"Keep it. You'll need it before I do.\"",
+            "\"No, really. I wouldn't know how to repay you, and it would keep me awake.\""
+        ]
+    },
+    npcGift: {
+        hard: [
+            "\"Take {gift} before I change my mind. And don't thank me, it gets on my nerves.\"",
+            "You get {gift}, shoved into your chest. \"You look like a corpse. It makes me look bad.\""
+        ],
+        soft: [
+            "\"I thought of you.\" You get {gift}, pulled from a pocket where it had been waiting for a while. \"Don't say no.\"",
+            "\"I've got all I need.\" It isn't true, and you can hear it. You get {gift} all the same."
+        ]
+    },
+    npcGiftEmpty: {
+        hard: [
+            "\"I was going to give you something.\" The pockets are empty. A curse. \"Don't look, it's humiliating.\"",
+            "\"The one time I feel like being nice, I've got nothing. What a life.\""
+        ],
+        soft: [
+            "\"Wait, I had...\" Every pocket gets searched, twice. \"I think I've already given it away. Silly me. Tomorrow.\"",
+            "\"I've nothing today.\" A hand is laid on yours instead. It's warm. \"There. It's all I've got.\""
+        ]
+    },
+    npcRacket: {
+        hard: [
+            "\"{amount} tokens. I've had a rotten night, so don't argue.\" A shoulder is already in your way.",
+            "A finger taps your pocket, right where it jingles. \"{amount} tokens. See, I've an ear for music.\""
+        ],
+        soft: [
+            "\"I need {amount} tokens.\" Eyes avoid yours. \"I'm not asking. I wish I were asking, but I'm not.\"",
+            "\"{amount} tokens and I'll leave you be.\" It isn't a voice made for this. \"Don't look at me like that. Please. Hand them over.\""
+        ]
+    },
+    npcRacketPaid: {
+        hard: [
+            "The {amount} tokens bounce once in the palm, for the weight. \"Sensible. I don't like sensible people, but it suits me.\"",
+            "\"{amount}. All there.\" A wink. \"Next time have them ready, it'll save us both some time.\""
+        ],
+        soft: [
+            "The {amount} tokens are taken one by one, as if they burned. \"I'm not asking you to understand.\"",
+            "\"Thank you.\" The word slips out, in the middle of a shakedown. The {amount} tokens vanish, and the cheeks are red with shame."
+        ]
+    },
+    npcRacketRefused: {
+        hard: [
+            "An admiring whistle. \"No, eh?\" A finger counts your teeth from a distance. \"Enjoy them while you've still got the set.\"",
+            "\"You've chosen.\" A gob of spit beside your boot. Very close beside it. \"I keep count.\""
+        ],
+        soft: [
+            "\"All right.\" A flash of relief, quickly hidden. \"All right. Forget what I said.\"",
+            "The hand drops. \"I don't even know what I'd have done if you'd said yes.\" You keep your tokens."
+        ]
+    },
+    npcScam: {
+        hard: [
+            "\"Official permit. {amount} tokens.\" A thumb covers the stamp. \"Don't ask questions, you'll hurt my feelings.\"",
+            "\"{amount} tokens for the permit. Or go without. The guards love people who go without.\""
+        ],
+        soft: [
+            "\"It's a permit. Well, it helps.\" The word is chosen with care. \"{amount} tokens. For you, that's a special price.\"",
+            "\"I'd hate for you to get into trouble.\" A permit appears, held a little too far from your eyes. \"{amount} tokens, and I'll sleep easy.\""
+        ]
+    },
+    npcIntimidation: {
+        hard: [
+            "\"Know what I like about you?\" A silence. \"Me neither. So watch your step.\"",
+            "Your shoulder is dusted off, slowly, like a suit before a funeral. \"You take care of yourself.\""
+        ],
+        soft: [
+            "\"I'm not a bad person.\" The hands tremble a little. \"Don't make me into one.\"",
+            "\"I've been patient with everyone for a long time.\" Very softly. \"That's over. I wanted you to hear it from me.\""
+        ]
+    },
+    npcRumor: {
+        hard: [
+            "\"I've got three versions of your story. In the best one, you rob a corpse.\" The smile widens. \"Which shall we start with?\"",
+            "\"One sentence in the ration queue, and tomorrow they'll be spitting in your soup. Just one. I'm still picking the words.\""
+        ],
+        soft: [
+            "\"People have been asking me about you.\" Fingers worry at a hem. \"I haven't answered. So far. I'd like a reason to keep it that way.\"",
+            "\"I don't like telling tales.\" A sorry sigh. \"But when I'm hurt, I talk. I can't help it.\""
+        ]
+    },
+    npcCounterSuccess: {
+        hard: [
+            "Nostrils flare, fists close, then open. \"You and me, we'll meet again when it's dark.\" And a step back.",
+            "\"Whoa.\" The hands go up, pretending to be amused. \"It bites.\" But the step back is real enough."
+        ],
+        soft: [
+            "The borrowed courage goes all at once. \"Sorry. Sorry. I don't know what came over me.\"",
+            "\"Don't hurt me.\" An arm has come up in front of the face, out of habit. It wasn't you who taught that habit."
+        ]
+    },
+    npcCounterFailure: {
+        hard: [
+            "\"Do it again, deeper voice.\" A finger corrects your posture. \"And stand up straight when you threaten people.\"",
+            "The laugh is hearty, almost warm. \"Oh, I needed that. Come back any time.\""
+        ],
+        soft: [
+            "\"See, you're pretending too.\" The voice is soft, and nothing gives way. \"At least I have a reason.\"",
+            "A blink, that's all. \"I've been told worse. At home.\" You can't think of an answer."
+        ]
+    }
+};

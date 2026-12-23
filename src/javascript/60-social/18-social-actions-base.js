@@ -21,11 +21,32 @@ setup.SocialActions.localizedText = function (values) {
     return values[language] || values.en || "";
 };
 
+/* v0.4.3: harsh and gentle adults answer in their own words about two times in
+ * three. Selection only: the outcome is already decided, no RNG is consumed and
+ * the choice is the same in every language. Grief or illness keeps the usual lines. */
+setup.SocialActions.TONE_LINE_PERCENT = 65;
+setup.SocialActions.toneLine = function (person, group, salt, serial) {
+    if (!person || !setup.Utils.isAdult(person)) return "";
+    const mood = String(person.state && person.state.mood || "");
+    if (["grieving", "suffering", "sick", "exhausted"].includes(mood)) return "";
+    const tone = setup.residentTone(person);
+    const banks = setup.SocialActions.TONE_LINES || {};
+    const bank = banks[setup.SocialActions.language()];
+    const lines = tone && bank && bank[group] && bank[group][tone];
+    if (!lines || !lines.length) return "";
+    const seed = `${person.id}:tone:${group}:${salt || "default"}:${serial || 0}`;
+    if (setup.NPC.voiceLineIndex(person, setup.SocialActions.TONE_ROLL, null, seed) >= setup.SocialActions.TONE_LINE_PERCENT) return "";
+    return lines[setup.NPC.voiceLineIndex(person, lines, null, `${seed}:pick`)] || "";
+};
+setup.SocialActions.TONE_ROLL = Array.from({ length: 100 }, () => "-");
+
 setup.SocialActions.line = function (person, group, salt, variables) {
     const language = setup.SocialActions.language();
     const lines = setup.SocialActions.LINES[language][group] || [];
     if (lines.length === 0) return "";
     const session = setup.NPC.currentConversationSession(person);
+    const toned = setup.SocialActions.toneLine(person, group, salt, session.serial);
+    if (toned) return setup.NPC.interpolateDialogue(toned, variables || {});
     const index = setup.NPC.voiceLineIndex(person, lines,
         setup.SocialActions.VOICE_TAGS && setup.SocialActions.VOICE_TAGS[group],
         `social:${group}`, salt, session.serial);

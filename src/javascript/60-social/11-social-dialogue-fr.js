@@ -138,13 +138,13 @@ setup.SocialActions.LINES.fr = {
         "« Merci d'avoir demandé. Mais je n'en ai pas envie. » Un temps, le temps que ça arrive jusqu'à vous."
     ],
     kissGood: [
-        "« Oui. » La personne s'approche et vous embrasse. Au moment de s'écarter, un sourire lui échappe.",
+        "« Oui. » Deux mains prennent votre visage, et le baiser suit. Au moment de se séparer, un sourire s'échappe.",
         "Un oui presque murmuré. Le baiser est bref, et personne ne sait très bien quoi dire juste après.",
-        "« Tu vas encore demander longtemps ? » Après ce oui déguisé, la personne vient elle-même chercher votre baiser.",
+        "« Tu vas encore demander longtemps ? » Après ce oui déguisé, on vient chercher le baiser sans vous attendre.",
         "La réponse est oui, et le baiser prend son temps. Ensuite, vous restez proches sans vous presser de parler."
     ],
     kissBad: [
-        "« Non. » La personne recule. Il n'y aura pas de baiser.",
+        "« Non. » Un pas en arrière. Il n'y aura pas de baiser.",
         "Le visage se détourne. « Je veux pas. » Vous vous arrêtez.",
         "« N'approche pas. » Vous gardez vos distances.",
         "« Non, s'il te plaît. » Le refus est doux, pas incertain. Vous n'insistez pas."
@@ -199,12 +199,12 @@ setup.SocialActions.LINES.fr = {
     ],
     intimidateSuccess: [
         "« Bon. D'accord. Qu'est-ce que tu veux ? » La voix a perdu de sa force, pas de son hostilité.",
-        "Le regard tombe un instant. « J'ai compris. » La personne attend votre demande.",
+        "Le regard tombe un instant. « J'ai compris. Vas-y, demande. »",
         "« Pas la peine de continuer. Dis ce que tu veux. » Le ton tient encore; les mains, moins bien.",
-        "« Attends. Fais pas ça. » La personne parle plus vite maintenant. « On peut s'arranger. »"
+        "« Attends. Fais pas ça. » Les mots se bousculent, maintenant. « On peut s'arranger. »"
     ],
     intimidateFailure: [
-        "« C'est censé me faire peur ? » La personne ne recule pas.",
+        "« C'est censé me faire peur ? » Pas un pas en arrière.",
         "La réponse tarde. « Non. » Il vous reste tout votre discours et aucun effet.",
         "« Tu t'écoutes parler, parfois ? » Votre menace vient de devenir embarrassante.",
         "« Essaie. » Le regard reste fixe. Vous n'avez obtenu aucune soumission."
@@ -223,7 +223,7 @@ setup.SocialActions.LINES.fr = {
     ],
     scamSuccess: [
         "« Bon, je te crois. » Les {amount} jetons passent dans votre main. Aucune accusation ne suit.",
-        "La personne recompte ses jetons, puis vous en remet {amount}. « C'est bien ce qu'on a dit ? » Votre histoire tient encore.",
+        "Les jetons sont recomptés, puis {amount} passent de votre côté. « C'est bien ce qu'on a dit ? » Votre histoire tient encore.",
         "« D'accord. {amount} jetons. » On vous paie, puis on vous laisse finir votre explication en hochant la tête. Ça a marché.",
         "« Je vais te faire confiance. » Les {amount} jetons sont comptés deux fois avant de passer dans votre main. Pas assez de fois."
     ],
@@ -295,9 +295,9 @@ setup.SocialActions.LINES.fr = {
     ],
     npcIntimidation: [
         "« Fais attention à la façon dont tu me parles. » Le conseil a tout d'une menace.",
-        "La personne se rapproche sans hausser la voix. « On va bien se comprendre, toi et moi. »",
+        "Un pas vers vous, puis un autre, sans hausser la voix. « On va bien se comprendre, toi et moi. »",
         "« J'adore les gens qui ont réponse à tout. Ils apprennent vite le silence. » Le sourire s'arrête avant les yeux.",
-        "« Me cherche pas. » La personne reste trop près de vous pour que ce soit une simple remarque."
+        "« Me cherche pas. » C'est dit de trop près pour être une simple remarque."
     ],
     npcRumor: [
         "« Tu sais ce qu'on raconte sur toi ? » Un temps. On prend visiblement plaisir à vous faire attendre la suite.",
@@ -336,7 +336,7 @@ setup.SocialActions.LINES.fr = {
         "Vos {amount} jetons sont empochés en un clin d'œil. Vous regardez enfin ce qu'on vous a donné : une pièce sans valeur, qui n'autorise rien du tout."
     ],
     npcScamInspectSuccess: [
-        "Vous montrez ce qui ne va pas sur le sceau. La personne retire la pièce avant que vous ayez fini.",
+        "Vous montrez ce qui ne va pas sur le sceau. La pièce disparaît avant que vous ayez fini.",
         "Le faux se voit enfin. Vous le dites sans hausser la voix. L'offre disparaît avec le permis.",
         "« J'allais te le dire. » Le faux permis disparaît dans une poche. Libre à vous de croire cette nouvelle histoire.",
         "« C'est un faux. » Votre verdict suffit : l'offre s'arrête là, sans paiement."
@@ -354,21 +354,21 @@ setup.SocialActions.LINES.fr = {
         "« Tant pis pour toi. » Le permis disparaît aussi vite qu'il était apparu."
     ],
     npcIntimidationYield: [
-        "Vous ne contestez pas la menace. La personne hoche la tête, satisfaite de n'avoir pas à la répéter.",
+        "Vous ne contestez pas la menace. Un hochement de tête satisfait : pas besoin de la répéter.",
         "Vous laissez passer les mots. Le silence est pris pour un accord.",
         "« Tu vois, on se comprend. » La phrase vous attribue un accord que vous n'avez pas prononcé.",
-        "« Bien. » La personne cesse d'insister. Vous n'avez pas relevé le défi."
+        "« Bien. » Et l'on vous lâche. Vous n'avez pas relevé le défi."
     ],
     npcIntimidationStandSuccess: [
-        "Vous restez sur votre position. La personne attend un recul qui ne vient pas, puis détourne les yeux.",
-        "Le silence s'allonge. Vous ne bougez pas. C'est finalement l'autre personne qui rompt le face-à-face.",
-        "« Bon, on va pas y passer la journée. » La personne recule en prétendant que c'est une question d'emploi du temps.",
+        "Vous restez sur votre position. On attend un recul qui ne vient pas, puis les yeux se détournent.",
+        "Le silence s'allonge. Vous ne bougez pas. Ce n'est pas vous qui rompez le face-à-face.",
+        "« Bon, on va pas y passer la journée. » Et l'on recule, comme si c'était une question d'emploi du temps.",
         "« Très bien. » Le ton reste mauvais, mais la pression cesse."
     ],
     npcIntimidationStandFailure: [
-        "Vous tenez votre place, mais votre voix accroche. La personne l'entend et ne l'oublie pas tout de suite.",
+        "Vous tenez votre place, mais votre voix accroche. On l'a entendue, et on ne l'oubliera pas tout de suite.",
         "Vous tentez de soutenir le regard. Un instant de trop, et vos yeux cèdent les premiers.",
-        "« Faut y croire, quand on prend cet air-là. » La personne a remarqué votre hésitation.",
+        "« Faut y croire, quand on prend cet air-là. » Votre hésitation n'est pas passée inaperçue.",
         "« Tu trembles. » Que ce soit peu ou beaucoup, votre assurance ne convainc pas."
     ],
     npcRumorIgnored: [
@@ -405,16 +405,16 @@ setup.SocialActions.LINES.fr = {
         "Un regard autour de vous, puis la réponse. {information}",
         "« Ne dis pas que ça vient de moi. » La voix devient très basse. {information}",
         "« C'est tout ce que je te donne. » La réponse est brève. {information}",
-        "« Tu vas me laisser tranquille après ? » La personne parle sans attendre votre promesse. {information}"
+        "« Tu vas me laisser tranquille après ? » Vous n'avez pas le temps de promettre. {information}"
     ],
     intimidateOtherNone: [
         "« J'ai rien d'autre. » Aucun renseignement utilisable ne vient.",
-        "La personne secoue la tête. Vous avez obtenu de la peur, pas un nouveau nom.",
+        "Un non de la tête, plusieurs fois. Vous avez obtenu de la peur, pas un nouveau nom.",
         "« Je vais pas te sortir un nom au hasard. » La demande reste sans résultat.",
         "« Je sais pas. Je te jure. » Aucun fait nouveau ne suit les protestations."
     ],
     intimidateTokens: [
-        "La personne vous tend {amount} jetons. « Prends-les. » Vous les prenez.",
+        "{amount} jetons au bout d'un bras tendu, le plus loin possible du corps. « Prends-les. » Vous les prenez.",
         "{amount} jetons sont comptés en silence, puis laissés dans votre main.",
         "« Voilà tes {amount} jetons. » Les mots vous sont jetés plus durement que le paiement.",
         "Les doigts s'emmêlent dans le comptage. {amount} jetons vous sont finalement remis."
@@ -423,31 +423,31 @@ setup.SocialActions.LINES.fr = {
         "« J'en ai pas. » La recherche ne produit aucun jeton.",
         "Des poches sont montrées. Rien à vous donner, et toujours aucun mot.",
         "« Vide. Tu veux que je fasse quoi ? » Aucun paiement ne suit.",
-        "« Je te les donnerais. Regarde. » La personne insiste pour vous montrer qu'elle n'a rien à payer."
+        "« Je te les donnerais. Regarde. Mais regarde ! » Les poches sont retournées l'une après l'autre. Rien."
     ],
     intimidateItem: [
-        "« Tiens. » Vous recevez {item}. La personne retire aussitôt la main.",
-        "La personne hésite avant de se séparer de {item}. Vous le prenez sans obtenir un mot de plus.",
+        "« Tiens. » Vous recevez {item}. La main se retire aussitôt, comme d'un feu.",
+        "Les doigts tardent à lâcher {item}. Ils finissent par céder, sans un mot de plus.",
         "« Prends ça, alors. » {item} rejoint vos affaires. Le ton ne laisse pas confondre la remise avec un cadeau.",
         "« Ça te suffit ? » Vous recevez {item}. La question reste sans garantie."
     ],
     intimidateNoItem: [
         "Rien parmi ses affaires ne peut vous être remis. La menace ne vous rapporte aucun objet.",
-        "Les mains reviennent vides. La personne attend la suite, en silence.",
+        "Les mains reviennent vides et restent ouvertes devant vous, en attendant la suite.",
         "« Y a rien à prendre. » La fouille ne vous donne pas de raison de contredire.",
         "« Je peux pas te donner ce que j'ai pas. » Aucun objet ne change de mains."
     ],
     intimidateWalkAway: [
-        "Vous arrêtez là. La personne attend de vous voir reculer avant de relâcher les épaules.",
+        "Vous arrêtez là. Les épaules ne se relâchent qu'une fois que vous avez reculé.",
         "Vous n'exigez rien d'autre. Le silence vous accompagne jusqu'à la fin de l'échange.",
         "« C'est bon ? » Vous mettez fin à la pression. La question n'avait rien d'un remerciement.",
-        "La personne vérifie que vous ne demandez vraiment plus rien. Alors seulement, sa respiration ralentit."
+        "Un regard, pour vérifier que vous ne demandez vraiment plus rien. Alors seulement, la respiration ralentit."
     ],
     intimidateAlreadyStripped: [
         "« Tu m'as déjà fait le coup. » Vous ne tirerez rien de plus de cette pression pour le moment.",
-        "La personne reconnaît la menace et ferme la bouche. Rien de plus ne vous est cédé.",
+        "La menace est connue, maintenant. La bouche se ferme, et vous n'obtenez rien de plus.",
         "« Encore ? Non. » La menace reste désagréable, mais ne rapporte pas une seconde prise.",
-        "« J'ai déjà fait ce que tu voulais. » La personne se répète, sans rien vous remettre de plus."
+        "« J'ai déjà fait ce que tu voulais. J'ai déjà tout fait. » Vous n'obtenez rien de plus."
     ]
 };
 
@@ -665,8 +665,8 @@ Object.assign(setup.translations.fr, {
 Object.assign(setup.translations.fr, {
     "romance.date.task.title": "Rendez-vous avec {name}",
     "romance.date.task.description": "Retrouvez {name} à {place} le {date} à {time}. Vous pouvez arriver jusqu’à une heure en avance.",
-    "romance.date.scheduled": "{name} accepte, mais préfère un vrai rendez-vous à un moment précipité. Vous convenez de {place}, le {date} à {time}. Le rendez-vous a été ajouté à vos tâches.",
-    "romance.date.immediate": "{name} ne semble pas avoir envie d’organiser quelque chose pour un autre jour. Le regard qui vous répond est beaucoup plus immédiat.",
+    "romance.date.scheduled": "« Pas entre deux portes, comme des voleurs. Un vrai rendez-vous. » {name} y a manifestement déjà réfléchi : {place}, le {date} à {time}. Le rendez-vous a été ajouté à vos tâches.",
+    "romance.date.immediate": "« Un autre jour ? » {name} regarde le mur, le plafond, puis vous. « Ici, les gens qui remettent à demain, on les enterre avec leurs projets. »",
     "romance.date.scheduleFailed": "Vous avez tous les deux envie de vous revoir, mais aucun créneau convenable ne se dégage dans les prochains jours.",
     "romance.date.unavailable": "Cette situation ne peut pas devenir une rencontre intime.",
     "romance.date.meetAction": "Retrouver {name} pour votre rendez-vous",
@@ -715,3 +715,379 @@ Object.assign(setup.translations.fr, {
     "romance.intimacy.ending.stop": "Vous vous arrêtez avant de franchir la limite. Personne n’essaie de négocier avec le non qui vient d’être posé.",
     "romance.intimacy.close": "Fermer"
 });
+
+/* v0.4.3: the same social reaction from a harsh or a gentle resident, see
+ * setup.SocialActions.toneLine. Everyone else keeps the lines above. */
+setup.SocialActions.TONE_LINES = setup.SocialActions.TONE_LINES || {};
+setup.SocialActions.TONE_LINES.fr = {
+    complimentGood: {
+        hard: [
+            "« Ouais. Je sais. » Puis un sourire de côté, qu'on croyait hors de votre vue.",
+            "« Dis pas ça trop fort, on va croire que je suis aimable. » Le compliment est gardé quand même."
+        ],
+        soft: [
+            "« C'est vrai ? » La main se pose sur votre bras, juste une seconde. « Tu sais, on me l'avait pas dit depuis longtemps. »",
+            "« Merci. Et toi, on te le dit, des fois ? » La question est sérieuse. On attend la réponse."
+        ]
+    },
+    complimentBad: {
+        hard: [
+            "« Garde ta pommade. J'ai pas de brûlure. »",
+            "« La dernière personne qui m'a parlé comme ça voulait mes bottes. Tu veux quoi, toi ? »"
+        ],
+        soft: [
+            "« C'est gentil. Mais tu le penses pas, et ça se voit. C'est pas grave, va. »",
+            "Un sourire gêné, qui cherche où se poser. « Je sais jamais quoi répondre à ça. On peut faire comme si tu l'avais pas dit ? »"
+        ]
+    },
+    friendlyGood: {
+        hard: [
+            "« Quoi ? » Puis, un ton plus bas : « Ah. Salut. J'ai cru que tu venais réclamer quelque chose. »",
+            "Un coup de menton. De ce côté du Bastion, ça vaut une embrassade."
+        ],
+        soft: [
+            "« Oh, bonjour ! Tu as mangé, au moins ? » La question vient avant tout le reste.",
+            "Le salut vous est rendu des deux mains. Il y avait un bol dans l'une d'elles ; il en reste la moitié."
+        ]
+    },
+    friendlyBad: {
+        hard: [
+            "« On se connaît ? Non. Alors range ta main. »",
+            "Votre geste est regardé de haut en bas, comme une tache. « T'as fini ? »"
+        ],
+        soft: [
+            "« Pardon. Pas aujourd'hui. C'est pas toi. » Peut-être un peu quand même.",
+            "Un sourire s'excuse à votre place, puis on se tourne doucement vers autre chose."
+        ]
+    },
+    hugGood: {
+        hard: [
+            "L'accolade ressemble à une prise de lutte. Deux claques dans le dos, à décoller un poumon. « Voilà. Va pas en faire une habitude. »",
+            "« Si tu racontes ça à quelqu'un, je dis que tu pleurais. » Pourtant, ce n'est pas vous qui lâchez en dernier."
+        ],
+        soft: [
+            "On vous serre comme on borde un enfant. « Là. Tu trembles. Tu savais que tu tremblais ? »",
+            "La joue contre votre épaule, un long souffle. « Encore un peu. S'il te plaît. Personne regarde. »"
+        ]
+    },
+    hugBad: {
+        hard: [
+            "« Tu me touches, je te casse un doigt. Choisis lequel. »",
+            "Une paume à plat sur votre poitrine vous tient à distance. Elle y reste, le temps que vous compreniez."
+        ],
+        soft: [
+            "« Non. Pardon, c'est pas contre toi. Je supporte pas qu'on me touche. » On vous offre un sourire à la place.",
+            "Vos bras sont arrêtés à mi-chemin, sans brusquerie, et reposés là où ils étaient. « Je préfère qu'on se parle. »"
+        ]
+    },
+    flirtGood: {
+        hard: [
+            "« Tu tournes autour depuis dix minutes. Viens-en au fait, tu me plais. »",
+            "« T'as du cran. Ou t'es aveugle. » Le regard vous détaille sans se presser. « Dans les deux cas, continue. »"
+        ],
+        soft: [
+            "« Oh. Tu... c'est à moi que tu parles ? » Un coup d'œil derrière soi, pour vérifier. Il n'y a personne d'autre.",
+            "« Je vais dire une bêtise si je réponds tout de suite. » Les oreilles sont écarlates. « Mais oui. Moi aussi. »"
+        ]
+    },
+    flirtBad: {
+        hard: [
+            "« Même contre une semaine de rations, non. » Un temps. « Deux semaines, non plus. »",
+            "« Non. Et si tu recommences, je le dis plus fort, que tout le monde en profite. »"
+        ],
+        soft: [
+            "« C'est gentil, vraiment. Mais je te mentirais, et tu mérites mieux qu'un mensonge. »",
+            "« Non... pas comme ça. » Les doigts tordent un bout de manche. « Tu m'en veux pas ? »"
+        ]
+    },
+    dateGood: {
+        hard: [
+            "« D'accord. Mais si tu es en retard, je m'en vais. Et je mange ta part. »",
+            "« Un rendez-vous. Ici. T'as vu l'endroit ? » Un rire bref, rauque. « Oui. Bien sûr que oui. »"
+        ],
+        soft: [
+            "« Oui ! » Trop vite, trop fort. Une main sur la bouche. « Enfin... oui. Volontiers. »",
+            "« Je vais devoir trouver une chemise sans trou. » Un sourire. « Ou avec des trous bien placés. Oui, je viendrai. »"
+        ]
+    },
+    dateBad: {
+        hard: [
+            "« Toi et moi ? » Le rire part tout seul, et il n'est pas gentil. « Non. Mais merci, j'en avais besoin. »",
+            "« J'ai une soirée de libre par semaine. Je vais pas la gâcher. »"
+        ],
+        soft: [
+            "« Tu as dû prendre ton courage à deux mains, pour demander. » Un silence. « C'est non. Je suis triste de te le dire. »",
+            "« Reste plutôt quelqu'un avec qui je discute. J'en ai pas tant que ça. »"
+        ]
+    },
+    kissGood: {
+        hard: [
+            "« Tais-toi et viens. » Une poignée de votre col, et la question est réglée.",
+            "Le baiser cogne un peu les dents. « Aïe. » Un juron, un rire. « Recommence. Mieux que ça. »"
+        ],
+        soft: [
+            "« Oui. » Une main se pose sur votre joue avant le baiser, comme pour s'assurer que vous êtes bien là.",
+            "« Oui, je veux bien. » Le baiser a un goût de cendre et de soupe. Aucun de vous deux ne s'en plaint."
+        ]
+    },
+    kissBad: {
+        hard: [
+            "« Recule. » Un seul mot. Vous reculez.",
+            "« Non. T'as cru quoi ? Que j'avais dit bonjour, donc que c'était gagné ? »"
+        ],
+        soft: [
+            "Deux doigts se posent sur vos lèvres pour vous arrêter. « Non. Pas ça. On était bien, là, à parler. »",
+            "« Non. » La voix se brise un peu. « Ne le prends pas mal. Mais non. » Vous restez où vous êtes."
+        ]
+    },
+    jokeGreat: {
+        hard: [
+            "Un aboiement de rire, un coup de poing dans votre épaule. « T'es con. » C'est visiblement un compliment. L'épaule en doute.",
+            "« Putain, elle est bonne. Je la ressors demain, et je dirai qu'elle est de moi. »"
+        ],
+        soft: [
+            "Le rire monte jusqu'aux larmes. « Arrête, j'ai mal au ventre. » On s'essuie les yeux d'un revers de poignet. « Merci. Ça faisait longtemps. »",
+            "« Oh, c'est méchant ! » Et le fou rire repart de plus belle, une main sur votre bras pour ne pas tomber."
+        ]
+    },
+    jokeFlat: {
+        hard: [
+            "« J'ai enterré des gens plus drôles que toi. »",
+            "« Raconte-la aux gardes. Ils te mettront au trou, et on sera tranquilles. »"
+        ],
+        soft: [
+            "« Attends, je vais comprendre. » Un effort sincère, le front plissé. « Non. Mais tu l'as bien racontée. »",
+            "Un petit rire arrive, trop tard et un peu trop poli. « C'est l'intention qui compte. »"
+        ]
+    },
+    jokeHurt: {
+        hard: [
+            "« Redis-la. » Le ton est très calme. « Vas-y. Redis-la en me regardant. » Vous ne la redites pas.",
+            "« T'as de la chance que je sois de bonne humeur. » Rien, sur ce visage, ne ressemble à de la bonne humeur."
+        ],
+        soft: [
+            "« Ah. » Les yeux se baissent. « Je pensais pas que tu me voyais comme ça. »",
+            "Un hochement de tête, plusieurs fois, trop vite. « Non, non, c'est drôle. C'est moi. » Ce n'est pas drôle, et ce n'est pas sa faute."
+        ]
+    },
+    badJokeOffended: {
+        hard: [
+            "« Répète. » Les manches remontent, l'une après l'autre. « J'entends mal de cette oreille. »",
+            "« Un jour, quelqu'un te fera avaler ta langue. J'espère être au premier rang. »"
+        ],
+        soft: [
+            "« Pourquoi tu dis des choses comme ça ? » Ce n'est même pas un reproche. On voudrait vraiment savoir.",
+            "La bouche s'ouvre, se referme. « Je t'aimais bien, tu sais. » Au passé."
+        ]
+    },
+    insult: {
+        hard: [
+            "« C'est tout ce que t'as ? Ma mère faisait mieux au petit déjeuner. »",
+            "Un crachat atterrit à un doigt de vos pieds. « Et toi, t'es la merde que les Rondes laissent derrière elles. »"
+        ],
+        soft: [
+            "Rien ne vient, d'abord. Puis : « Tu dois avoir une sale journée. » C'est dit sans ironie, et c'est difficile à encaisser.",
+            "« D'accord. » Les mains cherchent quelque chose à ranger et ne trouvent rien. « D'accord. »"
+        ]
+    },
+    spit: {
+        hard: [
+            "Le crachat est essuyé avec le pouce, puis le pouce essuyé sur votre manche. « Je te retrouverai. »",
+            "« Bien. » Un sourire tout en dents. « Maintenant je sais où on en est. » Et l'on s'en va sans se retourner."
+        ],
+        soft: [
+            "Les yeux se remplissent avant que la main ait fini d'essuyer. On s'éloigne vite, pour que vous n'en profitiez pas.",
+            "« Je t'ai rien fait. » Une manche sur la joue, un pas, puis un autre. « Je t'ai jamais rien fait. »"
+        ]
+    },
+    intimidateSuccess: {
+        hard: [
+            "« Ça va, ça va. » Les poings restent fermés, mais ils restent en bas. « Parle. Et vite, avant que je change d'avis. »",
+            "Un ricanement qui sonne faux. « Tu gagnes. Aujourd'hui. Qu'est-ce que tu veux ? »"
+        ],
+        soft: [
+            "« Pas la peine de faire ça. » Les mains tremblent. « Il suffisait de demander. Dis-moi ce que tu veux. »",
+            "Les épaules se replient, comme sous une averse. « Oui. D'accord. Ce que tu veux. Mais crie pas. »"
+        ]
+    },
+    intimidateFailure: {
+        hard: [
+            "« Approche. » Les doigts vous font signe, gentiment. « Non ? C'est bien ce que je pensais. »",
+            "« J'ai eu plus peur de ma soupe, ce matin. »"
+        ],
+        soft: [
+            "« Tu n'es pas comme ça. » Rien ne tremble dans la voix. « Et si tu l'es, c'est encore non. »",
+            "La peur se voit. Les pieds, eux, ne bougent pas. « Non. Tu me fais de la peine, mais non. »"
+        ]
+    },
+    extortSuccess: {
+        hard: [
+            "{amount} jetons claquent dans votre paume. « Dépense-les vite. On sait jamais ce qui peut t'arriver. »",
+            "« {amount} jetons. Je les compte devant toi, pour qu'on soit d'accord sur ce que tu me dois. »"
+        ],
+        soft: [
+            "{amount} jetons, encore tièdes d'avoir été tenus longtemps. « C'était pour manger. Mais prends. »",
+            "« {amount} jetons. » Un filet de voix. « Si tu en as vraiment besoin, tant mieux. Sinon, j'espère que tu dormiras mal. »"
+        ]
+    },
+    extortFailure: {
+        hard: [
+            "« Viens les chercher. » Les bras s'écartent, poches bien en vue. Vous n'y allez pas.",
+            "« Tu rackettes au mauvais étage. Ici, c'est moi qui fais ça. »"
+        ],
+        soft: [
+            "« Non. J'ai des gens qui comptent sur ces jetons. » Le menton tremble ; la réponse, pas du tout.",
+            "« Si tu as faim, dis-le. Mais comme ça, tu n'auras rien. »"
+        ]
+    },
+    scamFailure: {
+        hard: [
+            "« J'ai vendu la même histoire, il y a dix ans. La mienne tenait debout. »",
+            "Un applaudissement, lent, trois fois. « Maintenant, dégage, avant que j'appelle quelqu'un qui rit moins que moi. »"
+        ],
+        soft: [
+            "« J'aurais voulu te croire. » Les jetons retournent dans la bourse, un par un. « Vraiment. »",
+            "« Tu mens mal. » C'est dit presque avec tendresse. « C'est plutôt bon signe, tu sais. »"
+        ]
+    },
+    pickpocketFailure: {
+        hard: [
+            "Votre poignet est tordu avant que vous ayez touché le fond de la poche. « Tu la veux encore, cette main ? »",
+            "« Trois ans que personne a osé. » Un sourire sans chaleur. « J'avais presque oublié comme c'est agréable de serrer. »"
+        ],
+        soft: [
+            "Votre main est retirée de la poche, doucement, et rendue. « Tu pouvais demander. Maintenant, non. »",
+            "Un sursaut, puis un regard qui fait plus mal qu'une gifle. « Oh. C'était toi. » On s'en va."
+        ]
+    },
+    giftExcellent: {
+        hard: [
+            "« Tu veux que je pleure, c'est ça ? » Le cadeau disparaît vite, le visage se détourne plus vite encore. « Merci. Voilà. C'est dit. »",
+            "« Le premier qui y touche, je lui casse les dents. » C'est sans doute le plus beau merci que vous aurez."
+        ],
+        soft: [
+            "« Pour moi ? » Le cadeau est serré à deux mains contre la poitrine. « Je vais dormir avec, je te préviens. »",
+            "« Tu t'es souvenu... » La phrase ne va pas plus loin. Un baiser rapide se pose sur votre joue, et la rougeur suit."
+        ]
+    },
+    giftGood: {
+        hard: [
+            "« C'est quoi, le piège ? » L'objet est retourné dans tous les sens. « Y en a pas ? Bon. Je prends. »",
+            "Un grognement. Après quelques secondes de réflexion : « Merci. » Le mot manque d'entraînement."
+        ],
+        soft: [
+            "« Oh, fallait pas. Tu as si peu, toi aussi. » Mais les yeux brillent, et le cadeau est déjà adopté.",
+            "« Je vais le partager, ça te dérange pas ? » On cherche déjà des yeux avec qui."
+        ]
+    },
+    giftRejected: {
+        hard: [
+            "« On m'achète pas. Enfin, pas avec ça. »",
+            "« Reprends ton machin avant que je le jette. »"
+        ],
+        soft: [
+            "« Je peux pas accepter. » Vos doigts sont refermés sur le cadeau, avec soin. « Garde-le. Tu en auras besoin avant moi. »",
+            "« Non, vraiment. Je ne saurais pas comment te le rendre, et ça m'empêcherait de dormir. »"
+        ]
+    },
+    npcGift: {
+        hard: [
+            "« Prends {gift} avant que je change d'avis. Et dis pas merci, ça m'énerve. »",
+            "Vous recevez {gift}, en pleine poitrine. « T'as l'air d'un cadavre. Ça fait mauvais genre, à côté de moi. »"
+        ],
+        soft: [
+            "« J'ai pensé à toi. » Vous recevez {gift}, tiré d'une poche où cela attendait depuis un moment. « Dis pas non. »",
+            "« Moi, j'ai ce qu'il me faut. » Ce n'est pas vrai, et ça s'entend. Vous recevez {gift} quand même."
+        ]
+    },
+    npcGiftEmpty: {
+        hard: [
+            "« J'allais te filer quelque chose. » Les poches sont vides. Un juron. « Regarde pas, c'est humiliant. »",
+            "« Pour une fois que j'ai envie d'être sympa, j'ai rien. Tu parles d'une vie. »"
+        ],
+        soft: [
+            "« Attends, j'avais... » Toutes les poches y passent, deux fois. « Je l'ai déjà donné, je crois. Je suis bête. Demain. »",
+            "« J'ai rien aujourd'hui. » Une main se pose sur la vôtre, à défaut. Elle est tiède. « Voilà. C'est tout ce que j'ai. »"
+        ]
+    },
+    npcRacket: {
+        hard: [
+            "« {amount} jetons. J'ai passé une sale nuit, alors discute pas. » Une épaule vous barre déjà le passage.",
+            "Un doigt tapote votre poche, là où ça tinte. « {amount} jetons. Tu vois, j'ai l'oreille musicale. »"
+        ],
+        soft: [
+            "« J'ai besoin de {amount} jetons. » Le regard évite le vôtre. « Je demande pas. Je voudrais bien demander, mais là, je demande pas. »",
+            "« {amount} jetons, et je te laisse. » La voix n'est pas faite pour ça. « Me regarde pas comme ça. S'il te plaît. Donne. »"
+        ]
+    },
+    npcRacketPaid: {
+        hard: [
+            "Les {amount} jetons sautent une fois dans la paume, pour le poids. « T'es raisonnable. J'aime pas les gens raisonnables, mais ça m'arrange. »",
+            "« {amount}. Le compte y est. » Un clin d'œil. « La prochaine fois, prépare-les d'avance, on gagnera du temps. »"
+        ],
+        soft: [
+            "Les {amount} jetons sont pris un par un, comme s'ils brûlaient. « Je te demande pas de comprendre. »",
+            "« Merci. » Le mot échappe, au milieu d'un racket. Les {amount} jetons disparaissent, et les joues sont rouges de honte."
+        ]
+    },
+    npcRacketRefused: {
+        hard: [
+            "Un sifflement admiratif. « Non, hein ? » Un doigt compte vos dents, à distance. « Profites-en, tant qu'elles y sont toutes. »",
+            "« T'as choisi. » Un crachat, à côté de votre botte. Très près. « Je note tout, moi. »"
+        ],
+        soft: [
+            "« D'accord. » Un soulagement passe, vite caché. « D'accord. Oublie ce que j'ai dit. »",
+            "La main retombe. « Je sais même pas ce que j'aurais fait, si tu avais dit oui. » Vous gardez vos jetons."
+        ]
+    },
+    npcScam: {
+        hard: [
+            "« Permis officiel. {amount} jetons. » Un pouce cache le tampon. « Pose pas de questions, tu vas me vexer. »",
+            "« {amount} jetons, le permis. Tu peux aussi t'en passer. Les gardes adorent les gens qui s'en passent. »"
+        ],
+        soft: [
+            "« C'est un permis. Enfin, ça aide. » Le mot est choisi avec soin. « {amount} jetons. Pour toi, je fais un prix. »",
+            "« Je voudrais pas qu'il t'arrive des ennuis. » Un permis apparaît, tenu un peu trop loin de vos yeux. « {amount} jetons, et je dors tranquille. »"
+        ]
+    },
+    npcIntimidation: {
+        hard: [
+            "« Tu sais ce que j'aime, chez toi ? » Un silence. « Moi non plus. Alors marche droit. »",
+            "On époussette votre épaule, lentement, comme on prépare un costume pour un enterrement. « Fais attention à toi. »"
+        ],
+        soft: [
+            "« Je suis pas quelqu'un de méchant. » Les mains tremblent un peu. « Fais pas en sorte que je le devienne. »",
+            "« J'ai eu de la patience, longtemps, avec tout le monde. » Très doucement. « C'est fini. Je voulais que tu l'apprennes par moi. »"
+        ]
+    },
+    npcRumor: {
+        hard: [
+            "« J'ai trois versions de ton histoire. Dans la meilleure, tu voles un mort. » Le sourire s'élargit. « On commence par laquelle ? »",
+            "« Une phrase à la file des rations, et demain on te crache dans la soupe. Une seule phrase. J'hésite sur les mots. »"
+        ],
+        soft: [
+            "« On m'a posé des questions sur toi. » Un ourlet est tripoté. « J'ai rien répondu. Pour l'instant. J'aimerais avoir une raison de continuer. »",
+            "« J'aime pas raconter des choses sur les gens. » Un soupir navré. « Mais quand on me fait du mal, je parle. C'est plus fort que moi. »"
+        ]
+    },
+    npcCounterSuccess: {
+        hard: [
+            "Les narines se pincent, les poings se ferment, se rouvrent. « Toi, on se recroisera quand il fera noir. » Et un pas en arrière.",
+            "« Ho, ho. » Les mains se lèvent, faussement amusées. « Ça mord. » Mais l'on recule bel et bien."
+        ],
+        soft: [
+            "Le courage emprunté s'en va d'un coup. « Pardon. Pardon. Je sais pas ce qui m'a pris. »",
+            "« Fais-moi pas de mal. » Un bras s'est levé devant le visage, par habitude. Ce n'est pas vous qui avez donné cette habitude-là."
+        ]
+    },
+    npcCounterFailure: {
+        hard: [
+            "« Refais-la, en plus grave. » Un doigt vous corrige la posture. « Et le dos droit, quand tu menaces les gens. »",
+            "Le rire est franc, presque chaleureux. « Oh, ça m'a fait du bien. Tu reviens quand tu veux. »"
+        ],
+        soft: [
+            "« Tu vois, toi aussi, tu fais semblant. » La voix est douce, et rien ne recule. « Moi, au moins, j'ai une raison. »",
+            "Un battement de cils, c'est tout. « On m'a déjà dit pire. À la maison. » Vous ne trouvez rien à répondre."
+        ]
+    }
+};

@@ -37,7 +37,7 @@ setup.LowerDistrict.listenAtBar = function () {
     if (["failure", "disaster"].includes(observer.outcome)) {
         const person = setup.Utils.pick(patrons);
         setup.SocialActions.changeRelation(person, { familiarity: 2, affinity: -1, trust: -1 });
-        setup.LowerDistrict.setResult("lower.result.barCaughtListening", { name: setup.NPC.displayName(person) }, "bad");
+        setup.LowerDistrict.setResult("lower.result.barCaughtListening", { name: setup.NPC.displayName(person), tone: setup.residentTone(person) }, "bad");
         setup.LowerDistrict.refresh();
         return;
     }

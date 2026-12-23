@@ -170,10 +170,50 @@ export function registerHumanVoices044Tests(h) {
             const seen = [];
             for (const lang of Object.keys(languages)) language(lang, () => {
                 const answer = setup.SocialActions.line(p, group, "locale-invariant");
-                seen.push(setup.SocialActions.LINES[lang][group].indexOf(answer));
+                const toned = setup.SocialActions.TONE_LINES[lang][group] || { hard: [], soft: [] };
+                seen.push([...setup.SocialActions.LINES[lang][group], ...toned.hard, ...toned.soft].indexOf(answer));
             });
             assert(seen.every(i => i >= 0 && i === seen[0]), `${group}: ${seen}`);
         }
+    });
+    test("v0.4.3: harsh and gentle replies exist in four languages with the same placeholders", () => {
+        const T = setup.SocialActions.TONE_LINES;
+        const groups = Object.keys(T.en);
+        assert(groups.length >= 37);
+        for (const lang of Object.keys(languages)) {
+            assert.deepEqual(Object.keys(T[lang]), groups, lang);
+            for (const group of groups) for (const tone of ["hard", "soft"]) {
+                assert(setup.SocialActions.LINES[lang][group], `${lang}/${group}: no ordinary replies`);
+                assert.equal(T[lang][group][tone].length, T.en[group][tone].length, `${lang}/${group}/${tone}`);
+                T[lang][group][tone].forEach((line, i) => {
+                    assert(line.length > 3 && !/[‹›]/u.test(line), `${lang}/${group}/${tone}`);
+                    assert.equal(tokens(line), tokens(T.en[group][tone][i]), `${lang}/${group}/${tone}/${i}`);
+                });
+            }
+        }
+    });
+    test("v0.4.3: a harsh and a gentle adult answer differently; children and mourners keep the ordinary replies", () => {
+        const A = setup.SocialActions, bank = A.TONE_LINES[A.language()].insult;
+        const answers = p => Array.from({ length: 200 }, (_, i) => A.toneLine(p, "insult", `t${i}`, 1)).filter(Boolean);
+        const make = extra => person({ id: "tone-test", age: 30, ...extra });
+        const hard = answers(make({ personality: { aggression: 90, empathy: 30 } }));
+        const soft = answers(make({ personality: { aggression: 20, empathy: 85 } }));
+        assert(hard.length > 90 && hard.length < 170, `hard ${hard.length}`);
+        assert(soft.length > 90 && soft.length < 170, `soft ${soft.length}`);
+        assert(bank.hard.every(l => hard.includes(l)) && hard.every(l => bank.hard.includes(l)));
+        assert(bank.soft.every(l => soft.includes(l)) && soft.every(l => bank.soft.includes(l)));
+        assert.equal(answers(make({ personality: { aggression: 50, empathy: 50 } })).length, 0);
+        assert.equal(answers(make({ age: 12, personality: { aggression: 90, empathy: 30 } })).length, 0);
+        assert.equal(answers(make({ personality: { aggression: 90, empathy: 30 }, state: { mood: "grieving" } })).length, 0);
+    });
+    test("v0.4.3: an unknown resident's description takes no capital in the middle of a sentence", () => {
+        const describe = { en: "A woman, short", fr: "Une femme, petite", es: "Una mujer, baja", hu: "Egy nő, alacsony" };
+        for (const [lang, value] of Object.entries(describe)) language(lang, () => {
+            const lower = value[0].toLowerCase() + value.slice(1);
+            assert(setup.t("restaurant.result.shared", { name: value }).includes(lang === "hu" ? `teszel ${lower}` : lower), lang);
+            assert(setup.t("lower.result.barCaughtListening", { name: value }).startsWith(value), lang);
+            assert(setup.t("restaurant.result.shared", { name: "Una" }).includes("Una"), lang);
+        });
     });
     test("repeated reads and save-shaped clones do not reroll a reply", () => {
         const p = scene();
